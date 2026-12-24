@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Brégançon liegt auf einem mit dem Festland verbundenen Felsinselchen mit Fort. Cap Bénat bildet den hohen, rauen Südostvorsprung der anschließenden Küste. Östlich liegt ein markierter Fels, nördlich vor Pointe de l’Esquillette ein felsiger Sporn. Bormes-La Favière ist ein durch Wellenbrecher geschützter Yachthafen. La Fourmigue nordöstlich des Kaps ist von unter Wasser liegenden Felsen umgeben und darf nicht nur nach dem sichtbaren Kopf beurteilt werden.
+Brégançon liegt auf einem mit dem Festland verbundenen Felsinselchen mit Fort. Cap Bénat bildet den hohen, rauen Südostvorsprung der anschließenden Küste. Östlich des Kaps liegt ein markierter Fels; die Pointe de l’Esquillette nördlich davon trägt einen felsigen Sporn nach Osten. Bormes-La Favière ist ein durch Wellenbrecher geschützter Yachthafen. La Fourmigue nordöstlich des Kaps ist von unter Wasser liegenden Felsen umgeben und darf nicht nur nach dem sichtbaren Kopf beurteilt werden.

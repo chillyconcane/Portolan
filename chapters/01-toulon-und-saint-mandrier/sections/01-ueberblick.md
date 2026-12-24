@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Toulons Grande Rade öffnet sich zwischen Cap Cépet und Pointe de Carqueiranne. Die Halbinsel Saint-Mandrier bildet ihre Südwestseite, die Grande Jetée die Grenze zur Petite Rade. Die Haupteinfahrt liegt zwischen deren südlichem Ende und Saint-Mandrier. Die NGA beschreibt guten natürlichen Schutz außer gegen Süd und Südost. Militäranlagen säumen große Teile des Ufers; Handels-, Marine- und Freizeitflächen sind zu unterscheiden.
+Toulons Grande Rade öffnet sich zwischen Cap Cépet und Pointe de Carqueiranne. Die Halbinsel Saint-Mandrier bildet ihre Südwestseite, die Grande Jetée die Grenze zur Petite Rade. Die Haupteinfahrt liegt zwischen deren südlichem Ende und Saint-Mandrier. Die NGA (National Geospatial-Intelligence Agency, USA) beschreibt guten natürlichen Schutz außer gegen Süd und Südost. Militäranlagen säumen große Teile des Ufers; Handels-, Marine- und Freizeitflächen sind zu unterscheiden.

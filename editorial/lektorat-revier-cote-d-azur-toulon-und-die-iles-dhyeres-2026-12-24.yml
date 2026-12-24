@@ -1,0 +1,147 @@
+bericht: editorial/lektorat-revier-cote-d-azur-toulon-und-die-iles-dhyeres-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-wind-untiefen-und-hafenbetrieb
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-hyeres-und-die-noerdlichen-haefen
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-006
+  abschnitt: sec-03-02-zonierung-der-meeresnutzung
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-02-ile-du-levant-und-militaerische-nutzung
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-008
+  abschnitt: sec-05-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-009
+  abschnitt: sec-05-02-le-lavandou
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Belegbare Angaben aus Pub. 131 (9.36 bis 9.45) und Betreiber-/Amtsseiten fehlen; Einzelheiten
+    im Bericht, Tabelle „Ausführlichkeit je Abschnitt“.'
+  richtung: Belegbare Angaben ergänzen (Q1.4), nie Fülltext.
+  status: offen
+- id: b-010
+  abschnitt: sec-01-02-wind-untiefen-und-hafenbetrieb
+  art: aufbau
+  schweregrad: gering
+  befund: Die Absätze „Redaktionsstand“ und „Positionsangaben dienen …“ sind bandweite Hinweise im Sachabschnitt.
+  richtung: In einen bandweiten Hinweis (Abschnitt 1.1) verschieben.
+  status: offen
+- id: b-011
+  abschnitt: sec-05-02-le-lavandou
+  art: aufbau
+  schweregrad: gering
+  befund: „Kabelbedingte Verbote nördlich Bormes“ gehört zu Bormes-La Favière (5.1).
+  richtung: Satz nach 5.1 verschieben.
+  status: offen
+- id: b-012
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Letzter Satz zur unplausiblen Position ist eine Redaktionsnotiz ohne Nutzen für den Leser.
+  richtung: Streichen oder als allgemeinen Positionshinweis fassen.
+  status: offen
+- id: b-013
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Steinkai: über 15 m nur dort, Steinkai nimmt 15 bis 30 m; Fahrzeuge über 30 m offen.'
+  richtung: Am Merkblatt des Parks klären.
+  status: offen
+  frage: Wo liegen Fahrzeuge über 30 m im Hafen von Port-Cros?
+- id: b-014
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: '`description_short` endet mit „Kapitel 5 –.“ (abgeschnitten); `description` nennt Formalitäten, die der Band nicht
+    behandelt.'
+  richtung: Bandbeschreibung neu fassen (Q1.4).
+  status: offen
+- id: b-015
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Schreibweise „Bormes-La Favière“ uneinheitlich zum Kapitel „Bormes-les-Mimosas“.
+  richtung: Im Faktenlauf klären.
+  status: offen
+- id: b-016
+  abschnitt: sec-02-02-hyeres-und-die-noerdlichen-haefen
+  art: fakt
+  schweregrad: gering
+  befund: „Ayguade-Ceinturon“ gegenüber Pub. 131 „Port d’Ayguarde-Ceinturon“.
+  richtung: Amtliche Schreibweise klären.
+  status: offen
+- id: b-017
+  abschnitt: sec-01-02-wind-untiefen-und-hafenbetrieb
+  art: rechtschreibung
+  schweregrad: gering
+  befund: „Banc de l’Ane“ ohne Zirkumflex.
+  richtung: Zu „Banc de l’Âne“ korrigiert.
+  status: erledigt
+- id: b-018
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Lage des Sporns an der Pointe de l’Esquillette weicht von Pub. 131 9.44 ab (Sporn reicht nach Osten, Pointe liegt
+    nördlich des Kaps).
+  richtung: Satz berichtigt.
+  status: erledigt
+- id: b-019
+  abschnitt: sec-01-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: Abkürzung NGA ungeklärt.
+  richtung: Beim ersten Auftreten ausgeschrieben.
+  status: erledigt
