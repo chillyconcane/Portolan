@@ -234,3 +234,17 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-corinthcanal-kanalordnung
+  type: webpage
+  title: Κανονισμός Ναυσιπλοΐας (Kanalordnung)
+  author:
+  - literal: Corinth Canal S.A.
+  URL: https://corinthcanal.com/κανονισμός-ναυσιπλοΐας/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+

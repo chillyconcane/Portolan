@@ -28,6 +28,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Geringe Befunde 23.12.2026:** Ortsregister: Position der Südosteinfahrt (Isthmia) aus Pub. 113 (Nov. 2025) Nr. 15316 gesetzt, Lage vereinbar mit Pub. 132 (2026) Abschn. 7.27; nicht gegen die Seekarte geprüft. Golf von Itea und Alkyonischer Golf bleiben ohne Position (Befund b-006). Keine Freigabe.
 
+**Q8.2 24.12.2026:** Betreiberseite corinthcanal.com: Kanalordnung (Art. 1, 3, 4), Yachting transits, Ankündigungen; Quelle `src-web-corinthcanal-kanalordnung`. 6-kn-Grenze, wöchentlicher Wartungstag (06:00–20:00) und Schlepppflicht für Segler ohne ausreichende Maschine bestätigt; 3 kn beim Einlaufen, UKW-Kanal 11 und Anmeldeverfahren nicht belegt (Stand 12/2026), im Text gekennzeichnet. Befund b-002 entschieden.
+
 ## Manuskript
 
 ### Nordwesteinfahrt
@@ -44,4 +46,4 @@ Die Südosteinfahrt liegt bei Isthmia, zwischen einem gebogenen Nordwellenbreche
 
 An beiden Enden ist der Kanal an der Oberfläche viel breiter als am Grund; man hält sich im tiefsten Teil. Durch den Kanal fahren starke Winde, die an den steilen Wänden wie in einem Windkanal gebündelt werden. Am günstigsten fährt man gegen den Strom.
 
-Nach dem Quellenstand 2024 gilt: höchstens 3 kn beim Einlaufen und 6 kn im Kanal. Die Kanalverwaltung hört UKW-Kanal 11 ab und erwartet eine Anmeldung mit Schiffsdaten. Dienstags von 06:00 bis 18:00 Uhr ist der Kanal zur Wartung gesperrt, sonst ist die Durchfahrt Tag und Nacht möglich. Ob diese Regeln heute gelten, sagt der Betreiber (Abschnitt 4.3).
+Die Kanalordnung des Betreibers (Abruf 24.12.2026) legt fest: Im Kanal fährt man höchstens 6 kn, beim Ein- und Auslaufen so langsam wie möglich, damit die in Isthmia und Posidonia liegenden Fahrzeuge keinen Schaden nehmen. Der Wert von 3 kn beim Einlaufen aus Pub. 132 steht dort nicht. Einen Tag je Woche ist der Kanal von 06:00 bis 20:00 Uhr für Wartungsarbeiten gesperrt; den Wochentag bestimmt der Betreiber (Pub. 132 nannte den Dienstag und 18:00 Uhr als Ende). Segelboote ohne Maschine oder mit zu schwacher Maschine müssen sich schleppen lassen; auf Wunsch stellt der Betreiber auch kleinen Fahrzeugen einen Schlepper. Die Durchfahrt dauert etwa 40 Minuten. Für Gebühren und Voranmeldung verweist der Betreiber auf seine Online-Dienste (Gebührenrechner, Ankunftsmeldung); der Gebührentarif gilt seit 04.07.2026 neu. UKW-Kanal 11 und die Anmeldung mit Schiffsdaten stammen nur aus Pub. 132 und sind beim Betreiber nicht belegt (Stand 12/2026). Ob der Kanal gerade befahrbar ist, steht in Abschnitt 4.3.
