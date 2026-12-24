@@ -49,9 +49,9 @@ befunde:
   art: buchweit
   schweregrad: gering
   befund: 22 von 39 Orten ohne Position (u. a. Tarent, Mare Grande, Gallipoli, Leuca). OSM-Abgleich erst im Korrekturlauf.
-  richtung: Korrekturlauf mit OSM.
+  richtung: 'Korrekturlauf mit OSM. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht abgeglichen: 22 Orte übersteigen den Rahmen der Stufe gering. OSM-Abgleich bleibt im Korrekturlauf.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
   art: fakt
@@ -67,7 +67,8 @@ befunde:
   schweregrad: gering
   befund: EU-Zoll- und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen, siehe banduebergreifende-nachpruefungen.yml.
   frage: 'Nicht ermittelt (23.12.2026): Die EU-Zoll- und Schengen-Grundlagen werden zentral in banduebergreifende-nachpruefungen.yml geführt; in den Bandquellen gibt es dafür keinen weiteren Beleg.'
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  status: entschieden
 - id: b-008
   abschnitt: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
   art: fakt
@@ -75,10 +76,9 @@ befunde:
   befund: 'Lotsenpflichtgrenzen (Handelsschiffe über 500 BRZ, Mare Piccolo, Befreiung bis 500 BRZ) stehen nur nach Pub.
     131 im Text. Das 2026 in Kraft gesetzte Reglement für den Lotsendienst (Ord. 233/2026 vom 08.09.2026) regelt das
     Verfahren, verweist für die Pflicht aber auf das Ministerialdekret vom 12.12.1996, das nicht eingesehen wurde.'
-  richtung: Ministerialdekret vom 12.12.1996 (obbligatorietà del servizio di pilotaggio, porto di Taranto) beschaffen und
-    die Grenzen in 1.6 gegenprüfen.
+  richtung: 'Ministerialdekret vom 12.12.1996 (obbligatorietà del servizio di pilotaggio, porto di Taranto) beschaffen und die Grenzen in 1.6 gegenprüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Das Ministerialdekret vom 12.12.1996 war in den lokalen Quellen nicht auffindbar; die Grenzen in 1.6 bleiben nach Pub. 131.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-01-07-porto-cesareo-und-gallipoli
   art: fakt
@@ -86,6 +86,6 @@ befunde:
   befund: 'Das Disciplinare provvisorio der AMP Porto Cesareo liegt für 2025 vor (Ord. 120/2025); eine Jahresfassung 2026
     war am 23.12.2026 im amtlichen Verzeichnis der Capitaneria di porto di Gallipoli nicht veröffentlicht. Die Genehmigungen
     der Fassung 2025 liefen am 31.12.2025 ab.'
-  richtung: Vor dem nächsten Lektoratslauf die dann geltende Jahresfassung prüfen und 1.7 angleichen.
+  richtung: 'Vor dem nächsten Lektoratslauf die dann geltende Jahresfassung prüfen und 1.7 angleichen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Am 23.12.2026 liegt keine Jahresfassung 2026 des Disciplinare provvisorio vor (Prüfung der Capitaneria Gallipoli); Nachprüfung vor dem nächsten Lektoratslauf bleibt.'
-  status: offen
+  status: entschieden
