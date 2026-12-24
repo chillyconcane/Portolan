@@ -33,4 +33,4 @@ Für Yachten in griechischen Gewässern gilt eine Pflicht zur Haftpflichtversich
 
 Das Gesetz 4926/2022 schreibt für Sportboote unter 300 BRZ (Bruttoraumzahl) diese Mindestdeckung vor: Personenschäden 150.000 € je Person und 700.000 € insgesamt, Sachschäden 150.000 €, Meeresverschmutzung 150.000 €. Die Bestätigung der Versicherung gehört auf Griechisch oder Englisch an Bord; fehlt sie bei der Ankunft, drohen 150 € Bußgeld. Wie sich die Summen aufteilen, bestätigt der Versicherer am besten vor der Reise schriftlich.
 
-Als Befähigungsnachweis für den Skipper gilt ein anerkanntes Zertifikat wie das ICC. Ein Mitglied der Besatzung muss ein Funkzeugnis besitzen, und die Funkgenehmigung des Schiffs ist mitzuführen. Ob für Eigner- und Charteryachten unterschiedliche Anforderungen bestehen, ist nicht gesichert belegt.
+Als Befähigungsnachweis für den Skipper gilt nach Segelportalen ein anerkanntes Zertifikat wie das ICC (nicht amtlich belegt, Stand 12/2026). Ein Mitglied der Besatzung muss ein Funkzeugnis besitzen, und die Funkgenehmigung des Schiffs ist mitzuführen. Ob für Eigner- und Charteryachten unterschiedliche Anforderungen bestehen, ist nicht gesichert belegt.
