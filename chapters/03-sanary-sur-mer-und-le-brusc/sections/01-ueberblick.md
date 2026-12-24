@@ -38,7 +38,7 @@ Südsüdwestlich der Hafeneinfahrt ankert man auf 10 bis 12 m über Sand und See
 
 #### Feuer
 
-Westmole, Kopf Fl R 4s, Feuerhöhe 9 m, Tragweite 8 sm, weißer Kegelstumpfturm mit rotem Kopf (Stand 2025).
+Westmole, Kopf Fl.R 4 s, Feuerhöhe 9 m, Tragweite 8 sm, weißer Kegelstumpfturm mit rotem Kopf (Stand 2025).
 
 ### La Coudoulière
 
@@ -46,17 +46,17 @@ Der kleine Hafen 1,2 sm südsüdöstlich von Sanary liegt zwischen zwei Molen un
 
 #### Feuer
 
-Westmole, Kopf Fl(2) R 6s, Feuerhöhe 8 m, Tragweite 6 sm (Stand 2025).
+Westmole, Kopf Fl(2)R 6 s, Feuerhöhe 8 m, Tragweite 6 sm (Stand 2025).
 
 #### Minengebiet
 
-Wegen Minen liegt mit Mitte 1 sm südsüdwestlich der Pointe de la Cride ein Gebiet, in dem Ankern, Tauchen und Fischen verboten sind. Die Grenzen zeigt die Seekarte.
+Wegen Minen liegt, mit dem Mittelpunkt 1 sm südsüdwestlich der Pointe de la Cride, ein Gebiet, in dem Ankern, Tauchen und Fischen verboten sind. Die Grenzen zeigt die Seekarte.
 
 #### Häfen Sanary und La Coudoulière (Stand 12/2026)
 
 Die Angaben stammen aus Hafenführern, Betreiber- und Gemeindeseiten, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
 
-**Sanary-sur-Mer:** 630 Liegeplätze für Boote bis 26 m, davon 70 für Gäste (abhängig von den Abfahrten der Kreuzfahrer), Wassertiefe 0,5 bis 3 m. Capitainerie am Quai Wilson (Tel. +33 4 94 74 20 95, UKW 9): vom 1. Juli bis 31. August täglich 7 bis 19.30 Uhr, sonst montags bis freitags 8 bis 12 und 14 bis 18 Uhr. Gäste reservieren 48 Stunden im Voraus über ein Formular, höchstens zwei Nächte in der Hochsaison, und legen am Ende der Panne A an.
+**Sanary-sur-Mer:** 630 Liegeplätze für Boote bis 26 m, davon 70 für Gäste (je nachdem, wie viele Dauerlieger gerade auf Fahrt sind), Wassertiefe 0,5 bis 3 m. Capitainerie am Quai Wilson (Tel. +33 4 94 74 20 95, UKW 9): vom 1. Juli bis 31. August täglich 7 bis 19.30 Uhr, sonst montags bis freitags 8 bis 12 und 14 bis 18 Uhr. Gäste reservieren 48 Stunden im Voraus über ein Formular, höchstens zwei Nächte in der Hochsaison, und legen am Ende der Panne A an.
 
 **La Coudoulière (Six-Fours-les-Plages):** 450 Liegeplätze, davon 20 für Gäste bis 13 m; Capitainerie Tel. +33 4 94 34 80 34, vom 2. Mai bis 30. September täglich 8 bis 19 Uhr, sonst montags bis freitags 8 bis 12 und 13.30 bis 17 Uhr, samstags 8 bis 12 Uhr. Wassertiefe 1,9 m (Hafenverzeichnis). Der Hafen ist stark abgeschirmt und wird von der Gemeinde betrieben.
 (Hafenführer Figaro Nautisme; Stadt Six-Fours-les-Plages; Hello Nautic, Abruf 24.12.2026.)

@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Sanary und La Coudoulière | `revision` |
-| 3.2 | Le Brusc, Embiez und Rouveau | `revision` |
+| 3.2 | Le Brusc, Embiez, Rouveau und Cap Sicié | `revision` |
 
 ## Kapitelstatus
 

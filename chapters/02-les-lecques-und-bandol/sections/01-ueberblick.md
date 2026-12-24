@@ -30,11 +30,11 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Les Lecques
 
-Port des Lecques im Nordostteil der Baie de la Ciotat besteht aus zwei Becken hinter einem Wellenbrecher und hat umfangreiche Anlagen für Kleinfahrzeuge und Yachten. Ortskundige ankern dicht südöstlich des Hafens auf 9 m.
+Der Port des Lecques im Nordostteil der Baie de la Ciotat besteht aus zwei Becken hinter einem Wellenbrecher und hat umfangreiche Anlagen für Kleinfahrzeuge und Yachten. Ortskundige ankern dicht südöstlich des Hafens auf 9 m.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Südwellenbrecher, Südwestkopf Iso G 4s, Feuerhöhe 10 m, Tragweite 6 sm; Knick Q R, Feuerhöhe 8 m, Tragweite 4 sm; Gegenmole, Kopf Iso R 4s, Feuerhöhe 3 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Südwellenbrecher, Südwestkopf Iso.G 4 s, Feuerhöhe 10 m, Tragweite 6 sm; Knick Q.R, Feuerhöhe 8 m, Tragweite 4 sm; Gegenmole, Kopf Iso.R 4 s, Feuerhöhe 3 m, Tragweite 3 sm.
 
 ### Les Beaumelles
 
@@ -42,7 +42,7 @@ Der kleine Hafen liegt knapp 1 sm südlich von Les Lecques an der Ostseite der B
 
 #### Feuer
 
-Ostmole, Kopf Fl(4) G 15s, Feuerhöhe 8 m, Tragweite 4 sm (Stand 2025).
+Ostmole, Kopf Fl(4)G 15 s, Feuerhöhe 8 m, Tragweite 4 sm (Stand 2025).
 
 ### Pointe du Deffend
 

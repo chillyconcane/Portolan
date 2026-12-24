@@ -4,8 +4,8 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | La Ciotat und Île Verte | `revision` |
-| 1.2 | Reede und Haltegrund | `revision` |
+| 1.1 | Bec de l'Aigle und La Ciotat | `revision` |
+| 1.2 | Reede von La Ciotat | `revision` |
 
 ## Kapitelstatus
 

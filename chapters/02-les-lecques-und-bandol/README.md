@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Les Lecques | `revision` |
+| 2.1 | Les Lecques und Baie de la Moutte | `revision` |
 | 2.2 | Bandol und Bendor | `revision` |
 
 ## Kapitelstatus

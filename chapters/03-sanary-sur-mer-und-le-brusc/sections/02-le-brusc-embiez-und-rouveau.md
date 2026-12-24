@@ -36,7 +36,7 @@ Der kleine Hafen 1,3 sm südsüdwestlich von La Coudoulière ist durch eine Mole
 
 #### Feuer
 
-Feuer (alle Stand 2025): Nordostmole, Kopf Iso G 4s, Feuerhöhe 4 m, Tragweite 6 sm; Mole, Kopf Iso WR 12s, Feuerhöhe 10 m, Tragweite weiß 9 sm, rot 6 sm, weiß 156°–166°.
+Feuer (alle Stand 2025): Nordostmole, Kopf Iso.G 4 s, Feuerhöhe 4 m, Tragweite 6 sm; Mole, Kopf Iso.WR 12 s, Feuerhöhe 10 m, Tragweite weiß 9 sm, rot 6 sm, weiß 156°–166°.
 
 ### Grand Rouveau und die Magnons
 
@@ -44,7 +44,7 @@ Die Île du Grand Rouveau, 1,5 sm westlich von Port du Brusc, ist die äußerste
 
 #### Feuer
 
-Île du Grand Rouveau Oc(2) W 6s, Feuerhöhe 45 m, Tragweite 15 sm, weißer viereckiger Turm, sichtbar 297°–225° (Stand 2025).
+Île du Grand Rouveau Oc(2)W 6 s, Feuerhöhe 45 m, Tragweite 15 sm, weißer viereckiger Turm, sichtbar 297°–225° (Stand 2025).
 
 ### Île des Embiez
 
@@ -54,7 +54,7 @@ Port Saint-Pierre (Port des Embiez) an der Nordseite der Insel wird über ein du
 
 #### Feuer
 
-Feuer (alle Stand 2025): Tour Fondue, Nordspitze Fl(4) WR 15s, Feuerhöhe 6 m, Tragweite weiß 8 sm, rot 6 sm, weiß 132°–275°; Port Saint-Pierre, Nordseite der Einfahrt Fl G 4s, Feuerhöhe 5 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Tour Fondue, Nordspitze Fl(4)WR 15 s, Feuerhöhe 6 m, Tragweite weiß 8 sm, rot 6 sm, weiß 132°–275°; Port Saint-Pierre, Nordseite der Einfahrt Fl.G 4 s, Feuerhöhe 5 m, Tragweite 6 sm.
 
 ### Rade du Brusc
 
@@ -70,11 +70,11 @@ Das dunkle Vorgebirge 3,5 sm ostsüdöstlich der Île des Embiez steigt zu zwei 
 
 #### Feuer
 
-Cap Sicié Fl(2) W 6s, Feuerhöhe 47 m, Tragweite 9 sm, weißer Mast, sichtbar 147°–094° (Stand 2025).
+Cap Sicié Fl(2)W 6 s, Feuerhöhe 47 m, Tragweite 9 sm, weißer Mast, sichtbar 147°–094° (Stand 2025).
 
 #### Häfen Le Brusc und Port Saint-Pierre (Stand 12/2026)
 
-Der Hafen hat 835 Liegeplätze, davon 333 für Gäste bis 18 m; Gäste legen an der Panne Ricard an. Die Wassertiefe beträgt im Vorhafen 5 m, in den Becken 0,3 bis 4 m. Capitainerie am Quai Saint-Pierre (Tel. +33 4 94 10 65 35); Betreiber sind die Ports TPM. Die Tankstelle im Norden ist nur für Boote mit weniger als 1,5 m Tiefgang zugänglich.
+Der Hafen Le Brusc hat 835 Liegeplätze, davon 333 für Gäste bis 18 m; Gäste legen an der Panne Ricard an. Die Wassertiefe beträgt im Vorhafen 5 m, in den Becken 0,3 bis 4 m. Capitainerie am Quai Saint-Pierre (Tel. +33 4 94 10 65 35); Betreiber sind die Ports TPM. Die Tankstelle im Norden ist nur für Boote mit weniger als 1,5 m Tiefgang zugänglich.
 
 **Port Saint-Pierre (Port des Embiez):** Der Hafen auf der Île des Embiez hat 750 Liegeplätze, davon 100 für Gäste, für Boote bis 40 m Länge, 7,5 m Breite und 3 m Tiefgang. Capitainerie am Hafeneingang (Tel. +33 4 94 10 65 21, UKW 9), täglich von 9 bis 18 Uhr besetzt; Reservierung über die Capitainerie oder die Plattform Navily, in der Sommerzeit im Voraus.
 (Hafenführer Figaro Nautisme; Betreiberseite iledesembiez.com, Abruf 24.12.2026.)

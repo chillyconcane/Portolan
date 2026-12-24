@@ -46,11 +46,11 @@ Der kleine Hafen besteht vor allem aus einer großen Werft. Frachtumschlag finde
 
 #### Lotsen und Funk
 
-Lotsenpflicht gilt für Fahrzeuge über 70 m Länge und für Gefahrgut; die Lotsen kommen aus Marseille und steigen bei 43°09,6′N 5°38,6′E über. Der Hafen ist über UKW erreichbar, nach dem Berichtigungsstand 2026 auf Kanal 8.
+Lotsenpflicht gilt für Fahrzeuge über 70 m Länge sowie für Fahrzeuge mit Kohlenwasserstoffen oder gefährlicher Ladung; die Lotsen kommen aus Marseille und steigen bei 43°09,6′N 5°38,6′E über. Der Hafen ist über UKW erreichbar, nach dem Berichtigungsstand 2026 auf Kanal 8.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Môle Bérouard, Westseite der Einfahrt Iso G 4s, Feuerhöhe 15 m, Tragweite 9 sm; Pier, Kopf Fl R 4s, Feuerhöhe 21 m, Tragweite 4 sm; Mole, Kopf Fl(2) R, Feuerhöhe 18 m, Tragweite 4 sm; Yachtbecken, Südwellenbrecher Fl G 4s, Feuerhöhe 8 m, Tragweite 4 sm.
+Feuer (alle Stand 2025): Môle Bérouard, Westseite der Einfahrt, Iso.G 4 s, Feuerhöhe 15 m, Tragweite 9 sm; Pier, Kopf Fl.R 4 s, Feuerhöhe 21 m, Tragweite 4 sm; Mole, Kopf Fl(2)R 4 s, Feuerhöhe 18 m, Tragweite 4 sm; Yachtbecken, Südwellenbrecher Fl.G 4 s, Feuerhöhe 8 m, Tragweite 4 sm.
 
 #### Häfen von La Ciotat (Stand 12/2026)
 
