@@ -1,0 +1,61 @@
+date: '2026-12-24'
+zweck: Hafenangaben für b-001 (Betreiber, Liegeplätze, Versorgung, Behörde) in den Abschnitten 1.2 Leuca und 2.2 Otranto; Nebenbefunde für 1.3 Tricase/Castro und 2.3 San Cataldo.
+bericht: editorial/haefen-b-001-2026-12-24.md
+methode:
+- Suchlauf über eine Suchmaschine, danach Abruf der Seiten direkt aus der Cloud am 24.12.2026 und Auswertung des ausgelieferten Texts (HTML beziehungsweise PDF).
+- Prüfsummen der abgerufenen Dateien in sources/sources.yml (gw.snapshot); Aussagezuordnung in sources/belege.yml bel-0047 bis bel-0050.
+abrufe:
+- ort: Leuca
+  abschnitt: sec-01-02-capo-santa-maria-di-leuca
+  quelle: src-porto-turistico-marina-di-leuca
+  url: https://www.portodileuca.it/ormeggio-puglia/
+  abgerufen: '2026-12-24'
+  ergebnis: 'Stammdaten des Hafenbeckens gelesen: 39°47,60''N, 18°21,76''E, 760 Liegeplätze, VHF 12, durchgehende
+    Öffnung, größte Tiefe 7,5 m, Höchstlänge 40 m, 3 kn. Weitere Seiten: /il-porto/ (gleiche Stammdaten),
+    /servizi-2/ (Wasser, Strom, Treibstoff, Travelift 50 t, Werft, Segelreparatur, Wetterdienst, Bilgenwasser,
+    Altöl, Batterien).'
+- ort: Leuca
+  abschnitt: sec-01-02-capo-santa-maria-di-leuca
+  quelle: src-guardiacostiera-ulm-santa-maria-di-leuca
+  url: https://www.guardiacostiera.gov.it/portale/l/197530
+  abgerufen: '2026-12-24'
+  ergebnis: 'Ufficio locale marittimo di Santa Maria di Leuca, Anschrift Doppia Croce, Telefon 0833 758580,
+    Öffnungszeiten, Abhängigkeit von der Compamare Gallipoli. Keine Angaben zu Liegeplätzen oder Tiefen.'
+- ort: Otranto
+  abschnitt: sec-02-02-porto-di-otranto
+  quelle: src-portodiotranto
+  url: https://www.portodiotranto.it/otranto-il-porto/
+  abgerufen: '2026-12-24'
+  ergebnis: 'Etwa 700 Liegeplätze bei approdo turistico del Comune, Lega Navale Italiana, A.N.C.O. und AssoNautica;
+    Tiefen 1 bis 5 m im Sportbootbereich, 5 bis 8 m an der Handelskaje; Grund Sand und Schlick; Einfahrt mit
+    zylindrischer Seitentonne (grüne Blinker) und rotem Feuer am Molo S. Nicola; Untiefen im Südwesten des Beckens;
+    offen zu Tramontana und Grecale; Ufficio Circondariale Marittimo, Via del Porto 1, Telefon 0836 801073,
+    UKW 16; Abfertigung für Yachten ab 24 m über eine Schiffsagentur.'
+- ort: Otranto
+  abschnitt: sec-02-02-porto-di-otranto
+  quelle: src-comune-otranto-posti-barca-2025
+  url: https://comune.otranto.le.it/wp-content/uploads/2025/01/Avviso-pubblico.pdf
+  abgerufen: '2026-12-24'
+  ergebnis: 'Amtliche Bekanntmachung gelesen: Konzession vom 24.05.2021 für Schwimmstege an den Bastioni Pelasgi,
+    Località Aia delle Fabbriche; 184 Plätze nach Umlegung der Stege und Verlandung eines Teils des Beckens,
+    davon 170 Dauer- und 14 Transitplätze; Platzmaße 2,0 × 6,0 m (104 Plätze), 2,5 × 7,0 m (37), 3,0 × 8,5 m (24),
+    4,5 × 13,0 m (15), 5,5 × 16,0 m (4); Vergabe für vier Jahre nach Rangfolge, Eigentum am Boot erforderlich;
+    Jahresgebühren 2025 bis 2028 je Platzklasse und Wohnsitz (nicht in den Lesetext übernommen).'
+- ort: Tricase, Castro
+  abschnitt: sec-01-03-kueste-bis-castro
+  quelle: keine belastbare Quelle
+  abgerufen: '2026-12-24'
+  ergebnis: 'Regionale Hafendatenbank (Porti e Servizi, Regione Puglia) nennt für Tricase 211 Plätze, 15 m
+    Höchstlänge und 2 m Tiefe; ein Hafenführer im Netz nennt 150 Plätze, 3 bis 6 m Tiefe, Pescaggio max 3,0 m,
+    UKW 16; für Castro nennt derselbe Führer 250 Plätze und 4 bis 8 m, ein Portalführer 110 Plätze und 30 m
+    Höchstlänge. Keine Betreiber- oder Behördenquelle. Widersprüche nicht gemittelt, Text unverändert.'
+- ort: San Cataldo
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  quelle: keine Quelle
+  abgerufen: '2026-12-24'
+  ergebnis: 'Kein Treffer auf Betreiber- oder Behördenangaben zum kleinen Hafen; Text unverändert.'
+grenzen:
+- Betreiberangaben sind keine amtliche Bestätigung; die Platzzahl der Marina di Leuca bleibt einfach belegt.
+- guardiacostiera.gov.it war erreichbar; die Ordinanzensuche des Portals ist eine eingebundene Tabelle ohne abrufbare Einzeladressen, die einschlägigen Verordnungen sind nicht gezielt gelesen.
+- Suchmaschine und Verlagsführer liefern für kleine Häfen widersprüchliche Zahlen; sie ersetzen keinen Betreiber- oder Behördenbeleg.
+- Keine Aussage zu Ansteuerungstiefen, Sperrgebieten oder Gebühren für Gastliegeplätze.

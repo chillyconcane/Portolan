@@ -359,3 +359,51 @@ belege:
   sections:
   - sec-05-05-ankern-und-gefahren
   use: image
+- id: bel-0047
+  src: src-porto-turistico-marina-di-leuca
+  claim: 'Leuca: Liegeplätze, Höchstlänge, größte Wassertiefe, UKW-Kanal, Höchstgeschwindigkeit und durchgehende Öffnung des Sportboothafens sowie die Versorgungs- und Werkstattleistungen an der Kaikante'
+  locator: Seiten „Il porto“, „Servizi“ und „Ormeggio Puglia“, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-01-02-capo-santa-maria-di-leuca
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://www.portodileuca.it/servizi-2/
+    note: Betreiberangaben als Fakten übernommen, kein Wortlaut
+- id: bel-0048
+  src: src-guardiacostiera-ulm-santa-maria-di-leuca
+  claim: 'Leuca: zuständige Behörde ist das Ufficio locale marittimo di Santa Maria di Leuca als Außenstelle der Compamare Gallipoli, Telefon 0833 758580'
+  locator: Seite „Ufficio locale marittimo di Santa Maria di Leuca“, abgerufen 24.12.2026
+  certainty: confirmed
+  sections:
+  - sec-01-02-capo-santa-maria-di-leuca
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://www.guardiacostiera.gov.it/portale/l/197530
+    note: amtliche Kontaktangaben
+- id: bel-0049
+  src: src-portodiotranto
+  claim: 'Otranto: Zahl und Träger der Liegeplätze, Tiefen im Sportboot- und Handelsbereich, Grund, Bezeichnung der Einfahrt, Untiefen im Südwesten, Offenheit zu Tramontana und Grecale, Behörde mit UKW 16 und Abfertigung ab 24 m über eine Schiffsagentur'
+  locator: Seite „Il Porto di Otranto“, abgerufen 24.12.2026
+  certainty: likely
+  sections:
+  - sec-02-02-porto-di-otranto
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://www.portodiotranto.it/otranto-il-porto/
+    note: Betreiberangaben als Fakten übernommen, kein Wortlaut
+- id: bel-0050
+  src: src-comune-otranto-posti-barca-2025
+  claim: 'Otranto: kommunale Schwimmstege an den Bastioni Pelasgi auf Grundlage der Konzession vom 24.05.2021 mit 184 Plätzen (170 Dauer-, 14 Transitplätze), Platzmaßen und vierjähriger Vergabe nach Rangfolge'
+  locator: Avviso pubblico 2025, Abschnitte „Premesso che“ und Platzverteilung, abgerufen 24.12.2026
+  certainty: confirmed
+  sections:
+  - sec-02-02-porto-di-otranto
+  use: paraphrase
+  rights:
+    status: ok
+    ref: https://comune.otranto.le.it/wp-content/uploads/2025/01/Avviso-pubblico.pdf
+    note: amtliche Bekanntmachung, Zahlen übernommen

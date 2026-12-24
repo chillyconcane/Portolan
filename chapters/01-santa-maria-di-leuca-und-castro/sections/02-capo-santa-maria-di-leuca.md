@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Orten gegliedert und neu gefasst; Bucht und Reede von Leuca aus Pub. 131 (2025) Abschn. 16.14, S. 417 ergänzt. Feuer nach Pub. 113 (Nov. 2025) Nr. 10780 (Fl.(3)W. 15s, 102 m, 24 sm). Belege: Pub. 131 (2025) 17.2, S. 420 (Kap, Landmarken, Gagliano del Capo); 16.14, S. 417 (Punta Ristola, Banco la Scala, Reede, Vorsicht bei verminderter Sicht). Quellenmarker und QUELLE-PRÜFEN-Vermerk entfernt; Hafen von Leuca als Befund (Nachlauf). Keine Freigabe.
 
+**Hafenangaben 24.12.2026 (b-001):** Hafen und Versorgung aus den Seiten des Betreibers (Porto Turistico Marina di Leuca s.p.a., „Il porto“, „Servizi“ und „Ormeggio Puglia“: 760 Plätze, 7 bis 40 m, 7,5 m, UKW 12, 3 kn, durchgehend geöffnet, Wasser, Strom und Treibstoff, Travelift 50 t) und aus den Behördenangaben des Ufficio locale marittimo di Santa Maria di Leuca (Guardia Costiera, Compamare Gallipoli). Ein Hafenführer im Netz nennt abweichend 450 Plätze, 30 m Höchstlänge und UKW 09/16; diese Angaben sind nicht übernommen. Offen bleiben eine amtliche Bestätigung der Platzzahl und die Ansteuerungstiefe. Bericht `editorial/haefen-b-001-2026-12-24.md`. Keine Freigabe.
+
 ## Manuskript
 
 ### Capo Santa Maria di Leuca
@@ -41,4 +43,10 @@ Der Badeort Leuca liegt am Ende einer kleinen Bucht zwischen Punta Ristola (39°
 
 Vor der Bucht liegt der Banco la Scala mit 11 bis 18 m; er reicht bis 1,7 sm SSE der Punta Ristola. Vor dem Ort ankert man auf 12 m. Die Reede schützt gegen Nordostwind und ist bei Südwind gefährlich. Bei verminderter Sicht hält man in der Nähe des Banco la Scala Abstand von der Küste und bleibt in Wassertiefen über 30 m.
 
-Für den Hafen von Leuca, seine Liegeplätze und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
+#### Hafen und Liegeplätze
+
+Der Sportboothafen Marina di Leuca hat nach den Angaben des Betreibers 760 Liegeplätze für Boote von 7 bis 40 m Länge; die größte Wassertiefe im Becken beträgt 7,5 m. Im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. Er ist durchgehend geöffnet und über UKW-Kanal 12 zu erreichen, der rund um die Uhr besetzt ist.
+
+An der Kaikante stehen Wasser, Strom und Treibstoff bereit. Sanitärräume mit Duschen, Wäscherei, Internet und ein Wetterdienst gehören zum Betrieb, ebenso ein Travelift bis 50 t, ein Werftbetrieb und eine Segelreparatur; Bilgenwasser, Altöl und Batterien werden angenommen.
+
+Zuständige Behörde ist das Ufficio locale marittimo di Santa Maria di Leuca, eine Außenstelle der Compamare Gallipoli, Telefon 0833 758580 (Stand 2026).
