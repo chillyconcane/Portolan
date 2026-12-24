@@ -32,3 +32,7 @@ Wer in den Gewässern des Nationalparks fährt, festmacht oder ankert, braucht e
 **Charter und Vermietung.** Gewerbliche Vermietung mit Skipper (noleggio) und ohne Skipper (locazione) ist in der allgemeinen Schutzzone MB des Parks nur mit einer eigenen Zulassung erlaubt, die der Park im Wettbewerb vergibt. Für 2026 waren es 450 Zulassungen für die Vermietung mit Skipper, davon 338 für Betriebe, die seit mindestens fünf Jahren in La Maddalena ansässig sind, und 530 für die Vermietung ohne Skipper, davon 449 für Boote bis 10 m und 81 für größere. Gemietete Boote nehmen höchstens 12 Fahrgäste auf, und in den Zufahrtskorridoren der Strände sind Verbrennungsmotoren verboten. Der Park lässt insgesamt höchstens 2500 Zugänge am Tag zu. Die Regeln gelten vorläufig, bis der Parkplan in Kraft ist (Unione Sarda, 7.7.2026). Die Listen der für 2026 zugelassenen Betriebe veröffentlicht der Park auf seiner Internetseite; wer eine Yacht chartert, fragt den Vercharterer, ob sein Boot darauf steht.
 
 Die Regeln für das Fahren und Ankern im Park stehen in 6.1.
+
+### Gebühren 2026
+
+Nach dem Tarifportal des Parks kostet der Tag für Freizeitfahrzeuge von 10,01 bis 24 m 3,00 € je Meter, von 24,01 bis 35 m 4,50 € und über 35 m 5,00 € je Meter. Für längere Aufenthalte gibt es Pauschalen je Längenklasse, zum Beispiel 34 € für sieben Tage bei Fahrzeugen bis 6 m. Die Gebühr für Boote bis 10 m und mögliche Nachlässe hat das Buch nicht eingetragen; maßgeblich ist das Portal.

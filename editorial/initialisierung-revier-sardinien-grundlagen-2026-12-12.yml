@@ -8,6 +8,7 @@ befunde:
     Tagen im Jahr gilt für Marseille, nicht für die Insel (ilmeteo.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-002
   abschnitt: sec-05-04-von-korsika-nach-sardinien
   art: fakt
@@ -15,14 +16,16 @@ befunde:
   befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine besondere Regel für Yachtcrews war nicht
     zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Ergebnis: keine besondere Regel für Yachtcrews; allgemeine Regeln des Schengener Grenzkodex (VO (EU) 2016/399, Anhang VI Nr. 3.2.4 bis 3.2.6 für Sportboote; 90 Tage in 180 Tagen), nach Formular der französischen Zollverwaltung douane.gouv.fr und ialacolreg.com. Text ergänzt.'
 - id: b-003
   abschnitt: sec-05-05-nationalpark-la-maddalena
   art: fakt
   schweregrad: mittel
   befund: Die Gebühren für 2026 waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Tarife 2026 nach Tarifportal des Parks (autorizzazioni.lamaddalenapark.it, Abruf 24.12.2026): Tagesgebühr 3,00 € je Meter (10,01 bis 24 m), 4,50 € (24,01 bis 35 m), 5,00 € (über 35 m); Mehrtagespauschalen je Längenklasse. Tabelle für Natanti bis 10 m nicht gelesen.'
 - id: b-004
   abschnitt: sec-06-01-schutzgebiete
   art: fakt
@@ -30,6 +33,7 @@ befunde:
   befund: Wie das Hauptverfahren ausging, war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-005
   abschnitt: sec-06-04-fischerei
   art: fakt
@@ -37,6 +41,7 @@ befunde:
   befund: Genaue Zeiten, in denen die Netze stehen, waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-006
   abschnitt: sec-02-03-sued-und-ostkueste
   art: fakt
@@ -45,6 +50,7 @@ befunde:
     Gewitterneigung im Spätsommer.
   richtung: Mit Revierführer, Wetterdienst (ARPAS) oder Ortskenntnis ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-007
   abschnitt: sec-04-02-leuchtfeuer
   art: fakt
@@ -69,6 +75,7 @@ befunde:
     Sperrzonen um Budelli, Razzoli, Santa Maria ungeklärt.
   richtung: Vor Abschluss aktuelle Disciplinare der AMP und den Plan zur Verordnung 33/2026 einsehen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-010
   abschnitt: sec-04-01-betonnung
   art: fakt
@@ -76,3 +83,4 @@ befunde:
   befund: Abschnitte 4.1, 5.1 und 6.3 sind sehr knapp (26 bis 44 Wörter).
   richtung: Im Lektorat ausbauen (Betonnungssystem A, Seekabel aus Seekarte und Pub. 131).
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
