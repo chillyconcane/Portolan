@@ -1,0 +1,333 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-01-01-ueberblick: sha256:f332a8dcdf11f87b
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-02-mdiq-und-cabo-negro
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-01-02-mdiq-und-cabo-negro: sha256:f535e7a2f4265738
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-003
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-02-01-ueberblick: sha256:ad7c58f7549e5854
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-02-02-pescadores-cala-iris-und-cap-baba: sha256:556dd1936fb2fdfa
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-03-01-ueberblick: sha256:cb97e1e942978947
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 1
+- id: pr-006
+  kind: structure
+  scope:
+  - sec-03-02-reeden-und-sportbootbereich
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-03-02-reeden-und-sportbootbereich: sha256:5de5498872cf0b77
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 1
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-04-01-ueberblick: sha256:d71bbb05239ca50f
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-008
+  kind: structure
+  scope:
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen: sha256:7213b358934c2750
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 1
+- id: pr-009
+  kind: structure
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-05-01-ueberblick: sha256:c60504dfdec71a39
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 1
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-05-02-moulouya-und-saidia
+  date: '2026-12-24'
+  result: failed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-05-02-moulouya-und-saidia: sha256:2da65f1aa32f9987
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 1
+- id: pr-011
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-01-01-ueberblick: sha256:f332a8dcdf11f87b
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-012
+  kind: language
+  scope:
+  - sec-01-02-mdiq-und-cabo-negro
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-01-02-mdiq-und-cabo-negro: sha256:f535e7a2f4265738
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-013
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-02-01-ueberblick: sha256:ad7c58f7549e5854
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-014
+  kind: language
+  scope:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-02-02-pescadores-cala-iris-und-cap-baba: sha256:556dd1936fb2fdfa
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 1
+- id: pr-015
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-03-01-ueberblick: sha256:cb97e1e942978947
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 1
+- id: pr-016
+  kind: language
+  scope:
+  - sec-03-02-reeden-und-sportbootbereich
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-03-02-reeden-und-sportbootbereich: sha256:5de5498872cf0b77
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-017
+  kind: language
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-04-01-ueberblick: sha256:d71bbb05239ca50f
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-018
+  kind: language
+  scope:
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen: sha256:7213b358934c2750
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 1
+- id: pr-019
+  kind: language
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-05-01-ueberblick: sha256:c60504dfdec71a39
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-020
+  kind: language
+  scope:
+  - sec-05-02-moulouya-und-saidia
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-05-02-moulouya-und-saidia: sha256:2da65f1aa32f9987
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-021
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-01-01-ueberblick: sha256:f332a8dcdf11f87b
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-022
+  kind: proofreading
+  scope:
+  - sec-01-02-mdiq-und-cabo-negro
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-01-02-mdiq-und-cabo-negro: sha256:f535e7a2f4265738
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-023
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-02-01-ueberblick: sha256:ad7c58f7549e5854
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-024
+  kind: proofreading
+  scope:
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-02-02-pescadores-cala-iris-und-cap-baba: sha256:556dd1936fb2fdfa
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-025
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-03-01-ueberblick: sha256:cb97e1e942978947
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-026
+  kind: proofreading
+  scope:
+  - sec-03-02-reeden-und-sportbootbereich
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-03-02-reeden-und-sportbootbereich: sha256:5de5498872cf0b77
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-027
+  kind: proofreading
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-04-01-ueberblick: sha256:d71bbb05239ca50f
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-028
+  kind: proofreading
+  scope:
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen: sha256:7213b358934c2750
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-029
+  kind: proofreading
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-05-01-ueberblick: sha256:c60504dfdec71a39
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
+- id: pr-030
+  kind: proofreading
+  scope:
+  - sec-05-02-moulouya-und-saidia
+  date: '2026-12-24'
+  result: passed
+  commit: 6a5049171f546ce6edd2515c937616d8fbc18ed4
+  digests:
+    sec-05-02-moulouya-und-saidia: sha256:2da65f1aa32f9987
+  report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+  notes: 0
