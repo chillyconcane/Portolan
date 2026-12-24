@@ -22,6 +22,7 @@ befunde:
   befund: 'Rethymno: Marina und Liegeplätze für Yachten nicht belegt; Lotsenpflicht für Yachten offen.'
   richtung: Marina Rethymno mit Datum ergänzen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis: Hafenamt Rethymno UKW 12 (24 h), Marina UKW 67 nach Fremdliste; Anmeldung beim Hafenamt (08:00 bis 15:00), Auskunft beim städtischen Hafenfonds (rethymno.gr). Plätze, Tiefen und Lotsenpflicht für Yachten nicht ermittelt."
 - id: b-004
   abschnitt: sec-02-02-panormo-und-die-kuestenfortsetzung
   art: fakt
@@ -45,6 +46,7 @@ befunde:
   befund: 'Agios Nikolaos: Marina (Plätze, Tiefen, Betreiber) nicht belegt; Feuer Konida nicht abgeglichen.'
   richtung: Marina Agios Nikolaos mit Datum ergänzen, Feuer Konida prüfen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis Marina Agios Nikolaos: UKW 12, 35°11,3′N 025°43,0′E, 255 Liegeplätze bis 50 m laut allovergreece.com (Betreiber daean.gr); eine Fremdliste nennt 35 Plätze, Widerspruch ungeklärt. Feuer Konida nicht geprüft."
 - id: b-007
   abschnitt: sec-04-02-spinalonga-und-die-inneren-buchten
   art: fakt
