@@ -22,6 +22,8 @@ Vier gelbliche Inseln, durch Dämme mit dem Land verbunden; Sommet d'Orcica als 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.38, S. 278–279; 11.39, S. 278–279. Feuer Pub. 113 (Nov. 2025) Nr. 8068, 8072. Sonderregeln für Segler und kleine Fahrzeuge nach NGA Pub. 140, 18. Aufl. 2025, France (`src-nga-pub140-2025`). Keine Freigabe.
 
+**Fakten Q2.2 24.12.2026:** L'Île-Rousse nach Figaro Nautisme Bloc Marine (`src-web-figaronautisme-info-port-ile-rousse`) und Agence du Tourisme de la Corse (`src-web-visit-corsica-ports-plaisance`): Liegeplätze, Tiefen, UKW 9.
+
 ## Manuskript
 
 ### L'Île-Rousse
@@ -33,3 +35,5 @@ Der kleine, nur teilweise geschützte Hafen (42°38′N 8°56′E) wird von eine
 Schiffe jeder Größe ankern nordöstlich der Stadt auf 14 bis 27 m; die Reede ist gegen Wind von Nordwest bis Nordost offen. Kleine Fahrzeuge ankern näher unter Land südlich des Molenkopfs. Um 42°38,2′N 8°57,1′E liegt ein Landegebiet für Wasserflugzeuge.
 
 Für Zufahrt und Ankerflächen von L'Île-Rousse gelten dieselben Regeln der Préfecture maritime für Segler und kleine Fahrzeuge wie in Calvi: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese nicht, Sportboote fahren nur zum Ein- und Auslaufen oder zum Ankerplatz, und Schwimmen, Tauchen und Windsurfen sind verboten; die Grenzen zeigt die Seekarte.
+
+Der Yachthafen Isula Grande hat nach Figaro Nautisme 174 Jahresplätze, 7 Gästeplätze bis 35 m, 30 Plätze am äußeren Schwimmsteg und 41 Bojen in zwei Zonen; das Tourismusamt nennt 152 Liegeplätze für Yachten. Der Hafen ist außen 3,5 m, innen 1,8 m tief; am Außenkai finden 7 bis 9 Boote bis 3,15 m Tiefgang Platz. Das Hafenbüro hört auf UKW 9 und ist unter 04 95 60 26 51 zu erreichen (Stand 12/2026).

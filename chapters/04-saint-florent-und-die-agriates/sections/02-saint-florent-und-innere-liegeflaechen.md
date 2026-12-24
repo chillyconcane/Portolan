@@ -22,6 +22,8 @@ Golf mit mäßigem Ankergrund und starker Dünung; Cap Fornali und Pointe Vecchi
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.41, S. 279. Feuer Pub. 113 (Nov. 2025) Nr. 8080, 8084, 8088, 8092, 8096. Hinweis auf die Regeln des Meeresnaturparks nach `src-pnm-cap-corse-navigation`. Keine Freigabe.
 
+**Fakten Q2.2 24.12.2026:** Saint-Florent nach Figaro Nautisme Bloc Marine (`src-web-figaronautisme-info-port-saint-florent`): Liegeplätze, Tiefen, UKW 9, Anmeldung. Die Zahl der Liegeplätze weicht je nach Verzeichnis ab.
+
 ## Manuskript
 
 Der Golfe de Saint-Florent (42°42′N 9°18′E) öffnet sich zwischen der Punta Mortella und der Pointe Vecchiaia, 3 sm östlich. Sein Ankergrund ist mäßig: Starke Dünung läuft ein, und der Grund hält schlecht. Die Punta del Cepo, 1,2 sm südsüdöstlich der Punta Mortella, trägt eine alte Batterie. Wegen Seekabeln reicht von der Golfeinfahrt ein Anker- und Fischereiverbotsgebiet nach Nordwesten, dessen Grenzen die Seekarte zeigt. Löschflugzeuge nehmen im Golf Wasser auf.
@@ -35,6 +37,8 @@ Das Cap Fornali mit einem alten Turm liegt an der Westseite des Golfs, 1 sm vor 
 Zitadelle und Dorf Saint-Florent stehen an der Ostseite des Golfendes, 3 sm südöstlich der Punta Mortella. Vor dem Dorf liegt ein großer Hafen für Yachten und kleine Fahrzeuge hinter Wellenbrechern; das Hafenfeuer zeigt Fl(2) WR 6s, 6 m, 9/6 sm, der Kopf der Südmole Fl(2) G 6s, 4 m, 3 sm (Stand 2025). Etwa 0,3 sm westlich der Zitadelle liegt der Écueil de Tegnosa, eine Felsbank mit fast überspülten Teilen, bezeichnet durch eine 8 m hohe rote Bake mit Fl R 4s, 6 m, 3 sm (Stand 2025); etwa 0,2 sm nordöstlich der Bake liegt eine Felsstelle mit 1,7 m. Kleinere Fahrzeuge mit Ortskenntnis ankern dicht südlich der Bake auf 6 m über Sand und Seegras.
 
 Der Golf gehört zum Meeresnaturpark Cap Corse et de l'Agriate, der zu Seegras, Navigation und örtlichen Schutzflächen eigene Regeln herausgibt; maßgeblich ist der jeweils gültige amtliche Zonenplan (Stand Dezember 2026).
+
+Der Hafen hat je nach Verzeichnis 910 bis 1.080 Liegeplätze an Stegen, Kais und den Ufern des Aliso, davon rund 240 bis 280 für Gäste bis 45 m. Die Einfahrt ist 35 m breit und 3 m tief, der Vorhafen 3 m, das Becken 3,5 m und der Quai d'Honneur 4 m tief; die Mündung des Aliso trägt nur kleine Boote (1 m). Gäste melden sich auf UKW 9, die Plätze vor der Kirche Sainte-Anne weist das Personal zu; in der Hochsaison ist eine Reservierung über das Internet angeraten (Stand 12/2026).
 
 ### Pointe Vecchiaia
 
