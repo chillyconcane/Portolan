@@ -7,6 +7,7 @@ befunde:
   befund: 'Yachthafen Toga und Vieux-Port Bastia: Liegeplätze, Tiefen, Funkkanal, Gastplätze nicht belegt.'
   richtung: Hafenseiten (Port de Toga, Capitainerie Bastia) im Browser prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: 'Hafen Macinaggio: Tiefen, Liegeplätze, Funkkanal und Einfahrt nicht belegt.'
   richtung: Hafenseite Macinaggio-Rogliano im Browser prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
