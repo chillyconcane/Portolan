@@ -20,11 +20,10 @@ Ankerplätze bei gutem Wetter, bei Nordost und bei Ost, Grund prüfen, Sportboot
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 5.10, S. 99; 5.11, S. 99; Agence Nationale des Ports, Pressemitteilung „Nouvelle zone de plaisance au port d’Al-Hoceima“ (`src-anp-hoceima-west`, ohne Datum, abgerufen 15.12.2026); Feuer Pub. 113 (Nov. 2025) Nr. 22784. Gastbedingungen, Tiefen und Funk der Sportbootzone nicht ermittelt; Nachlauf. Keine Freigabe.
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 5.10, S. 99; 5.11, S. 99; Agence Nationale des Ports, Pressemitteilung „Nouvelle zone de plaisance au port d’Al-Hoceima“ (`src-anp-hoceima-west`, ohne Datum, abgerufen 15.12.2026); Feuer Pub. 113 (Nov. 2025) Nr. 22784. Gastbedingungen, Tiefen und Funk der Sportbootzone nicht ermittelt; Nachlauf. Keine Freigabe.
 
 **Geringe Befunde 23.12.2026:** b-003 bleibt offen: Pub. 131 (2026) Abschn. 5.9 und 5.10 nennen keine Sportbootzone; ANP-Meldung weiter ohne Datum und Angaben zu Tiefen, Funk, Gästen. Nichts ergänzt. Keine Freigabe.
 
@@ -44,11 +43,11 @@ Die Agence Nationale des Ports hat im Hafen von Al Hoceïma eine Sportbootzone i
 
 Das Kap (Jebel Quilates), 3,5 sm ostnordöstlich von Ras Sidi Chaib, ist das Nordwestende eines niedrigen, runden Vorgebirges, das sanft von einem 443 m hohen Höhenzug an der Ostseite der Bucht abfällt. Das Feuer steht auf einem dreistöckigen, 32 m hohen Turm. Ras Tasemsalt, 3,5 sm südöstlich, ist an steil aufsteigenden Kliffs mit mehreren schwarzen Felsen davor zu erkennen; ein gelber Fleck am Fuß der Kliffs bezeichnet den Eingang einer tiefen Höhle. Südöstlich davon steht auf einem Küstenhügel der auffällige, allein stehende weiße Schrein Sidi Dris.
 
-Feuer (Stand 2025): Cabo Quilates Fl(3) W 12s, Feuerhöhe 82 m, Tragweite 23 sm.
+Feuer (Stand 2025): Cabo Quilates Fl(3)W 12 s, Feuerhöhe 82 m, Tragweite 23 sm.
 
 ### Pointe Afraou
 
-Die mäßig hohe Spitze (Punta Afrau), 12,3 sm ostsüdöstlich von Cabo Quilates, ist von einer Bank gesäumt und endet als Kliff eines Bergsporns. An ihrer Westseite liegt ein Erzliegeplatz mit mehreren Festmachebojen und gemeldet 7 m; Schiffe über 107 m Länge und 6,4 m Tiefgang sollen dort nicht laden. 2 sm westlich steht das einzige große Haus der Gegend; wird ein Schiff erwartet, zeigt es bis 22 Uhr ein Licht. Etwa 1,8 sm nordöstlich des Hauses ankert man auf 16 m über Sand und Kies. Der 924 m hohe Monte Barcaiztegui, 3,7 sm südsüdöstlich, ist der auffälligste Berg dieses Küstenabschnitts.
+Die mäßig hohe Spitze (Punta Afrau), 12,3 sm ostsüdöstlich von Cabo Quilates, ist von einer Bank gesäumt und endet als Kliff eines Bergsporns. An ihrer Westseite liegt ein Erzliegeplatz mit mehreren Festmachebojen und mit gemeldeten 7 m Wassertiefe; Schiffe über 107 m Länge und 6,4 m Tiefgang sollen dort nicht laden. 2 sm westlich steht das einzige große Haus der Gegend; wird ein Schiff erwartet, zeigt es bis 22 Uhr ein Licht. Etwa 1,8 sm nordöstlich des Hauses ankert man auf 16 m über Sand und Kies. Der 924 m hohe Monte Barcaiztegui, 3,7 sm südsüdöstlich, ist der auffälligste Berg dieses Küstenabschnitts.
 
 ### Punta Betoya und Punta Negri
 
