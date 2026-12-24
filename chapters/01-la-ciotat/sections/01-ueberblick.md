@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.30, 9.31, S. 178–179; Abgleichsfassung Stand 27.08.2026, Abschn. 9.31, PDF-S. 193–194; Feuer Pub. 113 (Nov. 2025) Nr. 6708, 6712, 6716, 6720. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Häfen La Ciotat nach Kontaktliste des Parc national des Calanques, Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Hafenverzeichnissen; Gastplatzzahlen nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Bec de l'Aigle
@@ -49,3 +51,9 @@ Lotsenpflicht gilt für Fahrzeuge über 70 m Länge und für Gefahrgut; die Lots
 #### Feuer
 
 Feuer (alle Stand 2025): Môle Bérouard, Westseite der Einfahrt Iso G 4s, Feuerhöhe 15 m, Tragweite 9 sm; Pier, Kopf Fl R 4s, Feuerhöhe 21 m, Tragweite 4 sm; Mole, Kopf Fl(2) R, Feuerhöhe 18 m, Tragweite 4 sm; Yachtbecken, Südwellenbrecher Fl G 4s, Feuerhöhe 8 m, Tragweite 4 sm.
+
+#### Häfen von La Ciotat (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, Betreiber- und Gemeindeseiten, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
+
+Der Nouveau Port hat ein Becken (Bassin Bérouard) mit rund 180 Liegeplätzen bei 1,5 bis 4 m Wassertiefe; es ist bei Wind aus Ost bis Süd stark bewegt. Capitainerie Nouveau Port: Tel. +33 4 42 08 62 90; Port-Vieux (Semidep): Tel. +33 4 42 83 80 27. Im 300-m-Streifen vor der Küste gelten höchstens 5 kn, im Hafen weniger als 3 kn. Das Sémaphore du Bec de l'Aigle ist unter Tel. +33 4 42 08 42 08 erreichbar. Gastplätze sind in beiden Häfen begrenzt und nicht verlässlich beziffert (nicht belegt, Stand 12/2026); in der Saison empfiehlt sich die telefonische Reservierung.

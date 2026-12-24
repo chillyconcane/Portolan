@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.33, S. 179; Feuer Pub. 113 (Nov. 2025) Nr. 6764, 6768. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Sanary nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026); Coudoulière nach Stadt Six-Fours-les-Plages und Hello Nautic. Keine Freigabe.
+
 ## Manuskript
 
 ### Sanary-sur-Mer
@@ -49,3 +51,12 @@ Westmole, Kopf Fl(2) R 6s, Feuerhöhe 8 m, Tragweite 6 sm (Stand 2025).
 #### Minengebiet
 
 Wegen Minen liegt mit Mitte 1 sm südsüdwestlich der Pointe de la Cride ein Gebiet, in dem Ankern, Tauchen und Fischen verboten sind. Die Grenzen zeigt die Seekarte.
+
+#### Häfen Sanary und La Coudoulière (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, Betreiber- und Gemeindeseiten, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
+
+**Sanary-sur-Mer:** 630 Liegeplätze für Boote bis 26 m, davon 70 für Gäste (abhängig von den Abfahrten der Kreuzfahrer), Wassertiefe 0,5 bis 3 m. Capitainerie am Quai Wilson (Tel. +33 4 94 74 20 95, UKW 9): vom 1. Juli bis 31. August täglich 7 bis 19.30 Uhr, sonst montags bis freitags 8 bis 12 und 14 bis 18 Uhr. Gäste reservieren 48 Stunden im Voraus über ein Formular, höchstens zwei Nächte in der Hochsaison, und legen am Ende der Panne A an.
+
+**La Coudoulière (Six-Fours-les-Plages):** 450 Liegeplätze, davon 20 für Gäste bis 13 m; Capitainerie Tel. +33 4 94 34 80 34, vom 2. Mai bis 30. September täglich 8 bis 19 Uhr, sonst montags bis freitags 8 bis 12 und 13.30 bis 17 Uhr, samstags 8 bis 12 Uhr. Wassertiefe 1,9 m (Hafenverzeichnis). Der Hafen ist stark abgeschirmt und wird von der Gemeinde betrieben.
+(Hafenführer Figaro Nautisme; Stadt Six-Fours-les-Plages; Hello Nautic, Abruf 24.12.2026.)

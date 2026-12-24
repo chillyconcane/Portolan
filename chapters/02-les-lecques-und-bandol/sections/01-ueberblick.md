@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.30, S. 178; Feuer Pub. 113 (Nov. 2025) Nr. 6732, 6736, 6740, 6742. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Häfen Les Lecques nach Stadt Saint-Cyr-sur-Mer und Hello Nautic. Keine Freigabe.
+
 ## Manuskript
 
 ### Les Lecques
@@ -49,3 +51,10 @@ Die Spitze ist an ihren 29 m hohen weißen Kliffs zu erkennen, die vom höheren 
 ### Baie de la Moutte
 
 Die von auffälligen rötlichen Kliffs gesäumte Bucht öffnet sich zwischen der Pointe du Deffend und der Pointe des Engraviers, 1,2 sm südöstlich. 0,2 sm südöstlich der Pointe des Engraviers liegt die 18 m hohe Île Rousse. In der Bucht liegt eine Landefläche für Wasserflugzeuge, die die Seekarte zeigt.
+
+#### Häfen der Baie de la Ciotat (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, Betreiber- und Gemeindeseiten, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
+
+**Les Lecques (Saint-Cyr-sur-Mer):** Der neue Hafen hat 434 Liegeplätze für Boote von 6 bis 15 m, ist täglich von 7 bis 20 Uhr besetzt und hält ständig Wache auf UKW 9 (Tel. +33 4 94 26 21 98). Der alte Hafen hat 200 Liegeplätze, davon 40 für Gäste; im Sommer ist er von Montag bis Samstag besetzt (8 bis 12 und 13.30 bis 17.30 Uhr), von Oktober bis April nur donnerstagvormittags. Die Stadt Saint-Cyr-sur-Mer führt beide Häfen.
+(Stadt Saint-Cyr-sur-Mer, „Ports“; Hello Nautic; Abruf 24.12.2026.)

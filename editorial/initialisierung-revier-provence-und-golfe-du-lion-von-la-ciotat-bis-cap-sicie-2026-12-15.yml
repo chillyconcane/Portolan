@@ -6,9 +6,12 @@ befunde:
   schweregrad: wesentlich
   befund: Yachthäfen (La Ciotat, Les Lecques, Bandol, Bendor, Sanary, Coudoulière, Le Brusc, Port Saint-Pierre) ohne Gastplätze,
     Tiefen und Kontakt.
-  richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  richtung: 'Im Nachlauf Hafenseiten der Betreiber lesen. Entschieden 24.12.2026 (Q4.2, E11): Hafendaten La Ciotat (Teil),
+    Les Lecques, Bandol, Sanary, Coudoulière, Le Brusc und Port Saint-Pierre ergänzt (nicht amtlich); Bendor, Bandol-Kontakt und La-Ciotat-Gastplätze
+    als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Port Saint-Pierre (Embiez) ergänzt; Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
   art: fakt
@@ -23,6 +26,10 @@ befunde:
   schweregrad: mittel
   befund: Ankerbeschränkungen in der Baie de la Ciotat und Pflichtzonen für große Fahrzeuge ohne Grenzen; Registerort pl-haltegrund
     trägt noch den alten Namen.
-  richtung: Im Nachlauf Anordnung der Préfecture maritime lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  richtung: 'Im Nachlauf Anordnung der Préfecture maritime lesen. Entschieden 24.12.2026 (Q4.2, E11): Regeln für große Fahrzeuge
+    (099/2021) und Pflichtzonen im Text ergänzt; Grenzen als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Registerort trägt
+    bereits den Namen „Rade de Ceyreste“; Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext
+    ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan
+    und Reglement.'

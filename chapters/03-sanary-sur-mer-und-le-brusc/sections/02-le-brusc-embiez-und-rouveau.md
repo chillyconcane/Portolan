@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Kapelle auf dem Westgipfel des Cap Sicié: Die regionale Tourismusseite der Region Provence-Alpes-Côte d’Azur (`src-paca-notre-dame-du-mai-2026`, Abruf 23.12.2026) nennt sie Notre-Dame-du-Mai (auch Notre-Dame-de-Bonne-Garde), 1625 erbaut, auf dem Gipfel des Cap Sicié in 352 m Höhe; Pub. 131 nennt Notre-Dame-de-la-Garde. Name im Text ergänzt. SHOM und IGN lagen nicht vor. Befund b-002 erledigt. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafen Le Brusc nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026). Keine Freigabe.
+
 ## Manuskript
 
 ### Le Brusc
@@ -69,3 +71,10 @@ Das dunkle Vorgebirge 3,5 sm ostsüdöstlich der Île des Embiez steigt zu zwei 
 #### Feuer
 
 Cap Sicié Fl(2) W 6s, Feuerhöhe 47 m, Tragweite 9 sm, weißer Mast, sichtbar 147°–094° (Stand 2025).
+
+#### Häfen Le Brusc und Port Saint-Pierre (Stand 12/2026)
+
+Der Hafen hat 835 Liegeplätze, davon 333 für Gäste bis 18 m; Gäste legen an der Panne Ricard an. Die Wassertiefe beträgt im Vorhafen 5 m, in den Becken 0,3 bis 4 m. Capitainerie am Quai Saint-Pierre (Tel. +33 4 94 10 65 35); Betreiber sind die Ports TPM. Die Tankstelle im Norden ist nur für Boote mit weniger als 1,5 m Tiefgang zugänglich.
+
+**Port Saint-Pierre (Port des Embiez):** Der Hafen auf der Île des Embiez hat 750 Liegeplätze, davon 100 für Gäste, für Boote bis 40 m Länge, 7,5 m Breite und 3 m Tiefgang. Capitainerie am Hafeneingang (Tel. +33 4 94 10 65 21, UKW 9), täglich von 9 bis 18 Uhr besetzt; Reservierung über die Capitainerie oder die Plattform Navily, in der Sommerzeit im Voraus.
+(Hafenführer Figaro Nautisme; Betreiberseite iledesembiez.com, Abruf 24.12.2026.)
