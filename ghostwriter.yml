@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Die Felsküste der Côte Vermeille von Cerbère bis Collioure und die flache Sandküste des Roussillon bis Cap Leucate.'
-  description: 'Der Band beschreibt die französische Mittelmeerküste von Cap Cerbère an der spanischen Grenze bis Cap Leucate. Im Süden die Felsküste der Côte Vermeille mit Banyuls-sur-Mer und dem Meeresschutzgebiet Cerbère-Banyuls, Paulilles, Cap Béar, dem Naturhafen Port-Vendres und Collioure; nördlich davon die niedrige Sandküste mit den Häfen Argelès-sur-Mer, Saint-Cyprien, Canet-en-Roussillon, Port-Barcarès und Port Leucate. Dazu Ankerplätze, Landmarken, Feuer mit Stand 2025, Strom vor Port-Vendres, Ostwindnebel, Tramontane sowie Sperr- und Wrackgebiete vor Canet.'
+  description: 'Der Band beschreibt die französische Mittelmeerküste von Cap Cerbère an der spanischen Grenze bis Cap Leucate. Im Süden die Felsküste der Côte Vermeille mit Banyuls-sur-Mer und dem Meeresschutzgebiet Cerbère-Banyuls, Paulilles, Cap Béar, dem Naturhafen Port-Vendres und Collioure; nördlich davon die niedrige Sandküste mit den Häfen Argelès-sur-Mer, Saint-Cyprien, Canet-en-Roussillon, Port-Barcarès und Port Leucate. Dazu Ankerplätze, Bojenfelder, Hafenangaben mit Stand 12/2026, Landmarken, Feuer mit Stand 2025, die Regeln des Meeresschutzgebiets, Strom vor Port-Vendres, Ostwindnebel, Tramontane sowie Sperr- und Wrackgebiete vor Canet.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -116,7 +116,7 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Argelès, Saint-Cyprien und Canet
+      title: Argelès, Saint-Cyprien, Canet und Sainte-Marie
       path: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon/sections/01-ueberblick.md
     - id: sec-03-02-canet-hindernis-und-wrackflaechen
       public: false

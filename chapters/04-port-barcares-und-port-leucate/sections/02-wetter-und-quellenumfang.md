@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Quellenreferat entfernt. Belege: Pub. 131 (2025) Abschn. 9.1, S. 154; 9.5, S. 155. Keine Freigabe.
 
+**Umsetzung Q4.4 24.12.2026 (Stufe gering):** Die bandweiten Absätze „Redaktionsstand“ und „Positionsangaben“ aus 1.2 ans Bandende verlegt (Befund b-003). Wortlaut unverändert. Keine Freigabe.
+
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Sendezeiten, Kanäle und Sonderberichte nach DIRM Méditerranée; Namen Tramontane nach Revierportal. Keine Freigabe.
 
 ## Manuskript
@@ -47,3 +49,9 @@ Meeresschutzgebiete reichen von der Küste seewärts, im Roussillon vor Banyuls-
 Das CROSS Méditerranée (La Garde) sendet dreimal täglich die Küstenwetterberichte von Météo-France auf UKW, um 7.30, 13.30 und 19.30 Uhr Ortszeit. Für die Küste von Cerbère bis Port-Camargue sendet der Sender Pic de Néoulos auf Kanal 64, der Sender Agde auf Kanal 79. Bei Wind über Stärke 7 folgt ein Sonderbericht (BMS côte), den das CROSS nach der Ankündigung auf Kanal 16 sofort und danach stündlich ab Minute 03 auf Französisch und Englisch sendet. Für das offene Meer dient NAVTEX auf 518 kHz (international) und 490 kHz (national).
 
 (Direction interrégionale de la mer Méditerranée, „Diffusion de la météo et des avis urgents aux navigateurs“, Abruf 24.12.2026.)
+
+#### Redaktionsstand und Positionsangaben
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
