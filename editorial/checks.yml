@@ -163,3 +163,51 @@ checks:
   result: unknown
   report: editorial/lektorat-strukturlektorat-2026-12-23.md
   note: 'Häkchen im NACHARBEIT-Issue ohne Beleg (K2, 23.12.2026): Bericht bewertet 6.1 mit „strecken“; eine Strukturnachprüfung nach dem Strecken liegt nicht vor. Ungeprüft.'
+- id: pr-013
+  kind: structure
+  scope:
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+  - sec-06-05-ankern-ueber-seegraswiesen
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '21:54'
+  commit: bc28304
+  digests:
+    sec-05-02-frankreich: sha256:9b5c476baafff3a8
+    sec-05-03-monaco: sha256:9075feffddb775e4
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:7871fd3334461413
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 5
+- id: pr-014
+  kind: language
+  scope:
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+  - sec-06-05-ankern-ueber-seegraswiesen
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '21:54'
+  commit: bc28304
+  digests:
+    sec-05-02-frankreich: sha256:9b5c476baafff3a8
+    sec-05-03-monaco: sha256:9075feffddb775e4
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:7871fd3334461413
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 5
+- id: pr-015
+  kind: proofreading
+  scope:
+  - sec-05-02-frankreich
+  - sec-05-03-monaco
+  - sec-06-05-ankern-ueber-seegraswiesen
+  date: '2026-12-24'
+  result: passed
+  time: '21:54'
+  commit: bc28304
+  digests:
+    sec-05-02-frankreich: sha256:9b5c476baafff3a8
+    sec-05-03-monaco: sha256:9075feffddb775e4
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:7871fd3334461413
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 0

@@ -25,9 +25,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Nach den NGA-Unterlagen meldet ein Schiff seine Ankunft 48 Stunden vorher beim Hafenmeister an und bestätigt sie 24 Stunden vorher.
-
-Heute gilt: Jede Yacht, die in Port Hercule, im Hafen Fontvieille oder in der Marina des Yacht Club de Monaco festmacht oder in monegassischen Gewässern ankert, erledigt die Formalitäten bei der Division de Police Maritime et Aéroportuaire am Quai Antoine Ier. Vorzulegen sind ein Formular der Polizei zum Schiff, Crew- und Passagierlisten, alle Pässe und eine Gesundheitserklärung; Bargeld über 10 000 Euro ist anzumelden.
+Jede Yacht, die in Port Hercule, im Hafen Fontvieille oder in der Marina des Yacht Club de Monaco festmacht oder in monegassischen Gewässern ankert, erledigt die Formalitäten bei der Division de Police Maritime et Aéroportuaire am Quai Antoine Ier. Vorzulegen sind ein Formular der Polizei zum Schiff, Crew- und Passagierlisten, alle Pässe und eine Gesundheitserklärung; Bargeld über 10 000 Euro ist anzumelden. Nach den NGA-Unterlagen (Stand 2011) meldet ein Schiff seine Ankunft 48 Stunden vorher beim Hafenmeister an und bestätigt sie 24 Stunden vorher.
 
 Port Hercule hat rund 760 Liegeplätze, davon etwa 30 für Gäste; der Hafen Fontvieille hat 290, davon 16 für Gäste, und nimmt Boote bis 3 m Tiefgang auf. Liegeplätze fragt man über das Kundenportal der Häfen von Monaco an, die Marina des Yacht Club über ein eigenes Buchungsformular. Vor dem Einlaufen muss der Platz zugeteilt sein.
 
