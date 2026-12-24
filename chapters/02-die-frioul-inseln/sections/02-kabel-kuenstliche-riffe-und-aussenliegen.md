@@ -24,9 +24,11 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Liegezonen des Nationalparks (src-calanques-west, Abrufstand 04.12.2026) beibehalten. Belege: Pub. 131 (2025) Abschn. 9.25, 9.26, S. 170; 9.27, S. 177. Keine Freigabe.
 
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Überschriften geordnet, Lage und Liegezone von Cambara und Sanlafond in einem Ortsabschnitt; Inhalt unverändert, Parkseite am 24.12.2026 erneut abgerufen (Ankerzone unter 10 m bestätigt). Keine Freigabe.
+
 ## Manuskript
 
-#### Ankerverbote und Riffe
+### Ankerverbote und Riffe
 
 Wegen Seekabeln und Leitungen reicht ein Ankerverbotsgebiet von den Inseln bis zur Pointe d'Endoume, ein weiteres liegt wegen Kabeln zwischen der Île de Planier und Tiboulen de Maire.
 
@@ -36,10 +38,6 @@ Südöstlich der Île d'If liegt eine Fläche mit künstlichen Riffen, in der An
 
 Die Bucht westlich des Damms zwischen Ratonneau und Pomègues bietet bei Nordwind vorübergehend Schutz. Geankert wird auf 20 m.
 
-#### Liegezonen des Nationalparks
+### Cambara und Sanlafond
 
-Der Nationalpark der Calanques beschränkt in den Buchten Cambara und Sanlafond bestimmte Liegezonen auf Fahrzeuge unter 10 m (Abrufstand 04.12.2026).
-
-### Lage von Cambara und Sanlafond
-
-Die beiden Buchten Cambara und Sanlafond liegen im Archipel Frioul vor Marseille.
+Die beiden Buchten liegen im Archipel Frioul vor Marseille. Der Nationalpark der Calanques behält dort eine Ankerzone Fahrzeugen unter 10 m vor (Abrufstand 04.12.2026).

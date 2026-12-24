@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Hafen Frioul nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Parc national. Keine Freigabe.
 
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Lage und Einfahrt nach Pub. 131 (2025) Abschn. 9.26 und Figaro-Nautisme-Hafenblatt 9357 (Abruf 24.12.2026) geklärt: Quelle nennt „passe large de 85 m, orientée à 300° environ“ und Abstand zur Basse Saint-Estève von Norden; Bezug der 300° bleibt offen und ist so vermerkt. Keine Freigabe.
+
 ## Manuskript
 
 ### Île d'If
@@ -64,4 +66,4 @@ Feuer (alle Stand 2025): Mole, Kopf Iso.G 4 s, Feuerhöhe 7 m, Tragweite 4 sm; B
 
 Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
 
-Der Hafen liegt im Südosten zwischen Pomègues und Ratonneau. Die Einfahrt ist 85 m breit und zeigt nach rund 300°. Der Hafen hat 600 Liegeplätze, davon 100 für Gäste, bei 5 bis 6 m Wassertiefe. Er ist gegen Mistral und Westwind geschützt, bei Ostwind steht starker Schwell. Capitainerie am Quai Berry (Tel. +33 4 91 99 76 01, UKW 9): Juli und August 8 bis 18 Uhr, sonst 9 bis 17.30 Uhr. In den Calanques von Cambara und Sanlafond gibt es eine Ankerzone für Boote unter 10 m.
+Der Hafen öffnet sich an der Ostseite des Archipels zwischen Pomègues und Ratonneau. Der Hafenführer gibt die Passe mit rund 85 m Breite und einer Ausrichtung von etwa 300° an; ob damit die Öffnungsrichtung oder der Anlaufkurs gemeint ist, sagt er nicht (nicht belegt, Stand 12/2026), maßgeblich ist die Seekarte. Wer von Norden kommt, hält Abstand von der Basse Saint-Estève mit ihrer Süd-Kardinal-Leuchttonne. Der Hafen hat 600 Liegeplätze, davon 100 für Gäste, bei 5 bis 6 m Wassertiefe. Er ist gegen Mistral und Westwind geschützt, bei Ostwind steht starker Schwell. Capitainerie am Quai Berry (Tel. +33 4 91 99 76 01, UKW 9): Juli und August 8 bis 18 Uhr, sonst 9 bis 17.30 Uhr. In den Calanques von Cambara und Sanlafond gibt es eine Ankerzone für Boote unter 10 m (siehe Abschnitt 2.2).

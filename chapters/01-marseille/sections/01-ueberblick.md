@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Hafen Marseille mit Wind, Sicht und Wasserstand, den Ansteuerungen, Nord- und Südeinfahrt, Vieux Port, den kleinen Häfen von L'Estaque, Lotsen, Verkehrsüberwachung, Gefahren, den Sonderregeln für Sportboote und den Feuern.
+Der Abschnitt beschreibt den Hafen Marseille mit Wind, Sicht und Wasserstand, den Ansteuerungen, Nord- und Südeinfahrt, Vieux Port mit Capitainerie, den kleinen Häfen von L'Estaque, Lotsen, Verkehrsüberwachung, Gefahren, Löschflugzeugen, den Sonderregeln für Sportboote und den Feuern.
 
 ## Kurzbeschreibung
 
-Hafen hinter der Digue du Large, Mistral vor allem Oktober bis April, Morgennebel, kaum Gezeiten, tiefe Ansteuerung nördlich Ratonneau und Südweg zwischen If und Endoume, Nord- und Südeinfahrt, Vieux Port, Häfen von L'Estaque, Notre-Dame de la Garde, Lotsen, Pflichtzufahrtsweg, Verkehrsüberwachung auf UKW 12, Hindernisse, Wracks, Kabel, Löschflugzeuge, Sonderregeln der Préfecture maritime, Feuer.
+Hafen hinter der Digue du Large, Mistral vor allem Oktober bis April, Morgennebel, kaum Gezeiten, tiefe Ansteuerung nördlich Ratonneau und Südweg zwischen If und Endoume, Nord- und Südeinfahrt, Digue des Catalans, Vieux Port mit Capitainerie und Liegeplätzen, Häfen von L'Estaque, Notre-Dame de la Garde, Lotsenübernahme auf UKW 8, Pflichtzufahrtsweg, Verkehrsüberwachung auf UKW 12, Hindernisse, Wracks, Kabel, Löschflugzeuge, Sonderregeln der Préfecture maritime, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,13 +26,15 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.24, S. 169; 9.27, S. 170–178; Pub. 140 (2025, Stand 24.09.2026) Frankreich PDF-S. 280; Feuer Pub. 113 (Nov. 2025) Nr. 6572, 6624, 6628, 6636, 6644. Keine Freigabe.
 
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Block Vieux-Port unter den Ort Marseille verschoben; ergänzt Digue des Catalans und Höhe der Digue du Large (Pub. 131 9.27), Ablegeerlaubnis, Radarberatung, Telefon Port Control und Hafenbehörde, Lotsenübernahme mit Positionen und UKW 8 (Pub. 131 9.27, Kontakttabelle), Verhalten bei Löschflugzeugen (Pub. 140, 18. Aufl. 2025, Frankreich PDF-S. 280). Keine Freigabe.
+
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Vieux-Port nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Kontaktliste des Parc national des Calanques. Keine Freigabe.
 
 ## Manuskript
 
 ### Marseille
 
-Der größte Hafen Frankreichs liegt hinter einem langen System abgesetzter Wellenbrecher, der Digue du Large. Der Hafen zieht sich 3,7 sm an der Küste entlang, besteht aus einer Reihe verbundener Becken und hat eine Nord- und eine Südeinfahrt; die Digue du Large ist 3,5 sm lang; die Südeinfahrt hat 11 m, die Nordeinfahrt 20 m Wassertiefe. Die auffälligste Landmarke der Stadt ist die Kirche Notre-Dame de la Garde auf einem 143 m hohen Hügel.
+Der größte Hafen Frankreichs liegt hinter einem langen System abgesetzter Wellenbrecher, der Digue du Large. Der Hafen zieht sich 3,7 sm an der Küste entlang, besteht aus einer Reihe verbundener Becken und hat eine Nord- und eine Südeinfahrt; die Südeinfahrt hat 11 m, die Nordeinfahrt 20 m Wassertiefe. Die Digue du Large ist 3,5 sm lang, 9 m hoch und auf der Innenseite mit Kais versehen. Den Südteil schützt zusätzlich die Digue des Catalans, ein kleiner abgesetzter Wellenbrecher 0,5 sm nördlich der Pointe d'Endoume. Die auffälligste Landmarke der Stadt ist die Kirche Notre-Dame de la Garde auf einem 143 m hohen Hügel.
 
 #### Wind, Sicht und Wasserstand
 
@@ -44,15 +46,25 @@ Von Südwesten führt eine tiefe, freie Ansteuerung nördlich an der Île Ratonn
 
 #### Verkehrsüberwachung und Lotsen
 
-In der Ansteuerung hört jedes Fahrzeug UKW-Kanal 12 der Verkehrsüberwachung Marseille Port Control mit. Wer den Zufahrtsweg queren will, ohne den Hafen anzulaufen, meldet sich bei der Zentrale. Lotsenpflicht gilt in der Ansteuerung für Fahrzeuge über 70 m Länge und für Fahrzeuge über 50 m mit Öl oder Gefahrgut an Bord.
+In der Ansteuerung hört jedes Fahrzeug UKW-Kanal 12 der Verkehrsüberwachung Marseille Port Control mit. Wer den Zufahrtsweg queren will, ohne den Hafen anzulaufen, meldet sich bei der Zentrale. Auslaufende Fahrzeuge holen auf Kanal 12 die Erlaubnis zum Ablegen ein. Bei schlechter Sicht gibt die Zentrale auf Anfrage Radarberatung. Telefonisch ist Marseille Port Control unter +33 4 91 39 42 41 erreichbar, die Hafenbehörde unter +33 4 91 39 40 00 (Stand 2025).
+
+Lotsenpflicht gilt in der Ansteuerung für Fahrzeuge über 70 m Länge und für Fahrzeuge über 50 m mit Öl oder Gefahrgut an Bord. Die Lotsen steigen an zwei Positionen über: Marseille auf 43°19,1′N 5°14,7′E und Endoume auf 43°14,7′N 5°18,1′E. Lotspflichtige Fahrzeuge rufen den Lotsen eine Stunde vor Ankunft auf UKW-Kanal 8 und nennen die erwartete Übernahmeposition.
 
 #### Vieux Port
 
 Das alte Hafenbecken liegt dicht östlich der Südeinfahrt und dient vor allem Kleinfahrzeugen und Fischern.
 
+Die folgenden Hafenangaben (Stand 12/2026) stammen aus Hafenführern und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften.
+
+Die Capitainerie des Vieux-Port liegt am Quai Marcel Pagnol (Tel. +33 4 91 99 75 60, UKW 9). Der Hafen hat rund 3 200 Liegeplätze an Kaimauern und Pontons und im Durchschnitt etwa 20 Gastplätze, im Sommer bis zu 50, für Boote unter 13 m, dazu zwei Plätze bis 40 m. Gäste legen nach dem Palais du Pharo an Steuerbord an der schwimmenden Panne vor der Capitainerie an (15 Plätze). Die Wassertiefe beträgt 4 bis 6 m, die Einfahrt ist 50 m breit, im Hafen sind höchstens 4 kn erlaubt und das Ankern ist verboten. Der Hafen ist dem Mistral ausgesetzt, das Auslaufen ist bei starkem Mistral schwierig.
+
 #### Gefahren
 
 Dicht nordwestlich des Nordendes der Digue du Large liegt ein Hindernis, das durch eine Leuchttonne bezeichnet ist. In der Ansteuerung liegen mehrere Wracks und wegen Seekabeln mehrere Ankerverbotsgebiete; einige kartierte Wracks wurden 2016 als geräumt gemeldet. Die Becken innerhalb der Digue du Large werden möglicherweise nicht mehr gebaggert und können flacher sein als kartiert; wer dort festmachen will, fragt vorher die Hafenbehörde. In der Rade de Marseille können Löschflugzeuge Wasser aufnehmen.
+
+#### Löschflugzeuge
+
+Im Sommer füllen Löschflugzeuge bei Waldbränden ihre Tanks auf offenen, ruhigen Wasserflächen, ohne Vorwarnung. Sie überfliegen die gewählte Landeachse vorher in sehr geringer Höhe. Wer das sieht, verlässt die Achse sofort auf einem Kurs rechtwinklig zu ihr, bis 0,25 sm Abstand erreicht sind; das gilt auch für Segelboote, Kleinfahrzeuge und Taucher. Die Fläche bleibt bis eine Stunde nach dem letzten Flugzeug frei.
 
 #### Regeln für Sportboote
 
@@ -69,9 +81,3 @@ Im Nordteil des Golfs liegen Port de la Corbière, Port de la Lave, Port Abri un
 #### Feuer
 
 Feuer (alle Stand 2025): Port de la Lave, Außenmole, Kopf Fl.R 4 s, Feuerhöhe 11 m, Tragweite 4 sm; Passe de l'Estaque Q.R, Feuerhöhe 11 m, Tragweite 3 sm; Digue de Saumaty, Kopf Fl(2)R 6 s, Feuerhöhe 12 m, Tragweite 8 sm.
-
-#### Vieux-Port: Capitainerie und Liegeplätze (Stand 12/2026)
-
-Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
-
-Die Capitainerie des Vieux-Port liegt am Quai Marcel Pagnol (Tel. +33 4 91 99 75 60, UKW 9). Der Hafen hat rund 3 200 Liegeplätze an Kaimauern und Pontons und im Durchschnitt etwa 20 Gastplätze, im Sommer bis zu 50, für Boote unter 13 m, dazu zwei Plätze bis 40 m. Gäste legen nach dem Palais du Pharo an Steuerbord an der schwimmenden Panne vor der Capitainerie an (15 Plätze). Die Wassertiefe beträgt 4 bis 6 m, die Einfahrt ist 50 m breit, im Hafen sind höchstens 4 kn erlaubt und das Ankern ist verboten. Der Hafen ist dem Mistral ausgesetzt, das Auslaufen ist bei starkem Mistral schwierig.

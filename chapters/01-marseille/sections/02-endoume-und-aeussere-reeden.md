@@ -28,6 +28,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Pointe Rouge nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Parc national; Prado, Madrague, Goudes nicht belegt. Keine Freigabe.
 
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Hafendaten Pointe Rouge und Vermerk Prado in die Ortsabschnitte verschoben, Madrague und Goudes nach 3.1; Hinweise „Redaktionsstand“ und „Positionsangaben“ entfernt, sie stehen bandweit im Grundlagenband (Kapitel 1, Abschnitte 1.3 und 1.5). Keine Freigabe.
+
 ## Manuskript
 
 ### Pointe d'Endoume
@@ -54,6 +56,8 @@ Fahrzeuge ab 24 m Länge dürfen an weiten Teilen der französischen Südküste 
 
 Der private Hafen (Port du Roucas-Blanc) 1,2 sm nördlich von Pointe Rouge ist Sitz mehrerer Segelvereine und besteht aus mehreren großen Yachtbecken.
 
+Gastplätze, Wassertiefen und Kontakt der Capitainerie sind nicht belegt (Stand 12/2026).
+
 #### Feuer
 
 Port du Prado Fl(2)R 6 s, Feuerhöhe 7 m, Tragweite 4 sm (Stand 2025).
@@ -62,19 +66,8 @@ Port du Prado Fl(2)R 6 s, Feuerhöhe 7 m, Tragweite 4 sm (Stand 2025).
 
 Der große Yachthafen 2 sm nordnordöstlich von Cap Croisette ist durch einen Wellenbrecher und eine Pier geschützt.
 
+Nach Hafenführern (Stand 12/2026, nicht amtlich) hat der Hafen rund 1 200 Liegeplätze und 650 Trockenplätze, eine 30 m breite Einfahrt und 3 bis 7 m Wassertiefe. Die Capitainerie ist unter Tel. +33 4 91 99 75 67 und auf UKW-Kanal 9 erreichbar. Ein Molenkopf im Norden und ein Wellenbrecher im Westen schützen das Becken; nur starker Mistral macht das Einlaufen schwierig, man hält dann mit Kurs Süd auf die Einfahrt zu.
+
 #### Feuer
 
 Wellenbrecher, Kopf Fl(2)G 6 s, Feuerhöhe 10 m, Tragweite 6 sm, weißer Turm mit grünem Kopf (Stand 2025).
-
-
-#### Südhäfen (Stand 12/2026)
-
-Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
-
-**Pointe Rouge:** Der Hafen im Süden der Stadt hat rund 1 200 Liegeplätze und 650 Trockenplätze, eine 30 m breite Einfahrt und 3 bis 7 m Wassertiefe; Capitainerie Tel. +33 4 91 99 75 67. Ein Molenkopf im Norden und ein Wellenbrecher im Westen schützen ihn; nur starker Mistral macht das Einlaufen schwierig, man hält mit Kurs Süd auf die Einfahrt zu.
-
-**Prado, Madrague und Goudes:** Gastplätze, Tiefen und Kontakt sind nicht belegt (Stand 12/2026).
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

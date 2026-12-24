@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Feuer Tiboulen de Maire = Pub. 113 (Nov. 2025) Nr. 6680 „Ile Tiboulen“, 43°12,8′N 5°19,6′E, Fl WG 4s, 58 m, weiß 11 sm, grün 8 sm, Sektoren grün 316°–327°, weiß 327°–142°, grün 142°–276° (Ausgabe 2011 gleich). Sektoren im Text ergänzt. Befund b-004 erledigt. Keine Freigabe.
 
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Anse des Goudes nach Pub. 131 (2025) Abschn. 9.25 ergänzt; Vermerk „nicht belegt“ für die Hafendaten Madrague und Goudes aus 1.2 hierher verschoben. Keine Freigabe.
+
 ## Manuskript
 
 ### Golfe de Marseille
@@ -42,7 +44,7 @@ Tiboulen de Maire Fl.WG 4 s, Feuerhöhe 58 m, Tragweite weiß 11 sm, grün 8 sm,
 
 ### La Madrague und Les Goudes
 
-Der 83 m hohe Mont Rose mit Funkmast, 1,2 sm nordnordöstlich von Cap Croisette, ist gut zu erkennen. An seiner Nordseite liegt der kleine Fischerei- und Yachthafen Port de la Madrague. Südlich davon liegt der kleine Hafen Les Goudes.
+Der 83 m hohe Mont Rose mit Funkmast, 1,2 sm nordnordöstlich von Cap Croisette, ist gut zu erkennen. An seiner Nordseite liegt der kleine Fischerei- und Yachthafen Port de la Madrague. Südlich davon liegt der kleine Hafen Les Goudes in der Anse des Goudes, einer geschützten Bucht 0,5 sm östlich von Cap Croisette; ihren kleinen Kai nutzen Yachten und Kleinfahrzeuge. Gastplätze, Wassertiefen und Kontakt der Capitainerien beider Häfen sind nicht belegt (Stand 12/2026).
 
 #### Feuer
 
