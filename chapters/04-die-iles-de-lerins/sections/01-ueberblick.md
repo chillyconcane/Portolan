@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Inseln auf felsiger Bank.
+Îles de Lérins: felsige Bank, Untiefen, Bankmarkierung und Landmarken von Sainte-Marguerite und Saint-Honorat.
 
 ## Kurzbeschreibung
 
-Inseln auf felsiger Bank.
+Felsige Bank der Îles de Lérins mit Untiefen und Landmarken.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
