@@ -38,8 +38,8 @@ Das niedrige, mit Buschwerk bewachsene Inselchen Agios Nikolaos mit einer Kapell
 
 ### Oreoi
 
-Die Bucht Oreoi (Ormos Oreon) öffnet sich östlich von Kap Nisiotissa, 2,8 sm östlich von Kap Agios Sostis, und bietet Ankergrund auf 29 bis 31 m Sand. Der kleine Ort Oreoi liegt am Buchtkopf; vor ihm liegt ein Kleinfahrzeughafen, den Fischer nutzen; Liegeplätze für Yachten sind nicht belegt (Stand 12/2026). Der Kopf der Nordpier von Skala Oreon zeigt Fl R 1,5s, 7 m, 3 sm (Stand 2025). Zwei kleine Inselchen liegen auf einer felsigen Bank an der Südseite der Bucht, 0,3 sm östlich von Kap Nisiotissa.
+Die Bucht Oreoi (Ormos Oreon) öffnet sich östlich von Kap Nisiotissa, 2,8 sm östlich von Kap Agios Sostis, und bietet Ankergrund auf 29 bis 31 m Sand. Der kleine Ort Oreoi liegt am Buchtkopf; vor ihm liegt ein Kleinfahrzeughafen, den Fischer nutzen; Liegeplätze für Yachten sind nicht belegt (Stand 12/2026). Der Kopf der Nordpier von Skala Oreon zeigt Fl.R 1,5 s, 7 m, 3 sm (Stand 2025). Zwei kleine Inselchen liegen auf einer felsigen Bank an der Südseite der Bucht, 0,3 sm östlich von Kap Nisiotissa.
 
 ### Neos Pyrgos
 
-Der Molenkopf von Neos Pyrgos westlich von Oreoi zeigt Fl G 3s, 7 m, 3 sm (Stand 2025).
+Der Molenkopf von Neos Pyrgos westlich von Oreoi zeigt Fl.G 3 s, 7 m, 3 sm (Stand 2025).

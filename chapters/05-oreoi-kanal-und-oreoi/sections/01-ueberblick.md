@@ -30,7 +30,7 @@ Der Oreoi-Kanal (Dhiavlos Oreon, 38°56′N 23°00′E) ist mindestens 1,5 sm br
 
 ### Kap Vasilina
 
-Kap Vasilina (38°52′N 22°51′E), 2,9 sm nordnordöstlich der Westspitze von Euböa, ist eine niedrige, sandige Spitze. Das Feuer auf einem auffälligen Bauwerk an der Südeinfahrt zeigt Oc WG 5s, 11 m, 14/11 sm (Stand 2025).
+Kap Vasilina (38°52′N 22°51′E), 2,9 sm nordnordöstlich der Westspitze von Euböa, ist eine niedrige, sandige Spitze. Das Feuer auf einem auffälligen Bauwerk an der Südeinfahrt zeigt Oc.WG 5 s, 11 m, 14/11 sm (Stand 2025).
 
 ### Achladi
 
@@ -38,15 +38,15 @@ Der kleine Ort Achladi liegt an der Nordseite des Kanals, 2 sm nordwestlich von 
 
 ### Kap Agios Sostis
 
-Kap Agios Sostis (38°59′N 22°57′E), eine vorspringende Spitze an der Nordseite des Kanals 7,8 sm nordöstlich von Kap Vasilina, hat an der Ostseite auffällige weiße Kliffs und zeigt Fl W 8s, 16 m, 6 sm (Stand 2025).
+Kap Agios Sostis (38°59′N 22°57′E), eine vorspringende Spitze an der Nordseite des Kanals 7,8 sm nordöstlich von Kap Vasilina, hat an der Ostseite auffällige weiße Kliffs und zeigt Fl.W 8 s, 16 m, 6 sm (Stand 2025).
 
 ### Ifalos Oreon
 
-**Ifalos Oreon (38°57′N 23°03′E), ein felsiges, gefährliches Riff, liegt an der Südseite des Kanals, 0,6 sm nördlich von Kap Nisiotissa.** Es ist durch eine befeuerte Einzelgefahrenbake bezeichnet: Fl(2) W 12s, 5 m, 9 sm (Stand 2025).
+**Ifalos Oreon (38°57′N 23°03′E), ein felsiges, gefährliches Riff, liegt an der Südseite des Kanals, 0,6 sm nördlich von Kap Nisiotissa.** Es ist durch eine befeuerte Einzelgefahrenbake bezeichnet: Fl(2)W 12 s, 5 m, 9 sm (Stand 2025).
 
 ### Argyronisos
 
-Die große, 66 m hohe Insel Argyronisos (Nisis Aryironisos) liegt an der Nordseite des Kanals, 1,9 sm südlich von Kap Stavros. An ihrem Ostende zeigt ein Feuer Fl W 5s, 32 m, 16 sm (Stand 2025). **An ihrer Nord- und Südseite liegen mehrere kleine Inselchen und Felsen; man passiert sie mindestens 0,5 sm südlich.**
+Die große, 66 m hohe Insel Argyronisos (Nisis Aryironisos) liegt an der Nordseite des Kanals, 1,9 sm südlich von Kap Stavros. An ihrem Ostende zeigt ein Feuer Fl.W 5 s, 32 m, 16 sm (Stand 2025). **An ihrer Nord- und Südseite liegen mehrere kleine Inselchen und Felsen; man passiert sie mindestens 0,5 sm südlich.**
 
 ### Kap Stavros
 

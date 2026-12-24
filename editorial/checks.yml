@@ -1,0 +1,81 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+  - sec-04-03-amtliche-baumeldung-von-2026
+  - sec-05-01-ueberblick
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:41'
+  commit: 3c7c7a28988f936bf61dcbb8a98e0b98514f6014
+  digests:
+    sec-01-01-ueberblick: sha256:f271c9e49dcd77ad
+    sec-02-01-ueberblick: sha256:bea17e003cb50712
+    sec-03-01-ueberblick: sha256:1005160ae5842c48
+    sec-04-01-ueberblick: sha256:90bbb67833916ea2
+    sec-04-02-stylida-altes-fahrwasser-und-quelle: sha256:eda254cadb733671
+    sec-04-03-amtliche-baumeldung-von-2026: sha256:a48359ff8cd716bf
+    sec-05-01-ueberblick: sha256:54b675fd5e46753b
+    sec-05-02-oreoi-glyfa-und-gardiki: sha256:04d1bf99bcee3cee
+  report: editorial/lektorat-revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf-2026-12-24.md
+  notes: 6
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+  - sec-04-03-amtliche-baumeldung-von-2026
+  - sec-05-01-ueberblick
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:41'
+  commit: 3c7c7a28988f936bf61dcbb8a98e0b98514f6014
+  digests:
+    sec-01-01-ueberblick: sha256:f271c9e49dcd77ad
+    sec-02-01-ueberblick: sha256:bea17e003cb50712
+    sec-03-01-ueberblick: sha256:1005160ae5842c48
+    sec-04-01-ueberblick: sha256:90bbb67833916ea2
+    sec-04-02-stylida-altes-fahrwasser-und-quelle: sha256:eda254cadb733671
+    sec-04-03-amtliche-baumeldung-von-2026: sha256:a48359ff8cd716bf
+    sec-05-01-ueberblick: sha256:54b675fd5e46753b
+    sec-05-02-oreoi-glyfa-und-gardiki: sha256:04d1bf99bcee3cee
+  report: editorial/lektorat-revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf-2026-12-24.md
+  notes: 6
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+  - sec-04-03-amtliche-baumeldung-von-2026
+  - sec-05-01-ueberblick
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:41'
+  commit: 3c7c7a28988f936bf61dcbb8a98e0b98514f6014
+  digests:
+    sec-01-01-ueberblick: sha256:f271c9e49dcd77ad
+    sec-02-01-ueberblick: sha256:bea17e003cb50712
+    sec-03-01-ueberblick: sha256:1005160ae5842c48
+    sec-04-01-ueberblick: sha256:90bbb67833916ea2
+    sec-04-02-stylida-altes-fahrwasser-und-quelle: sha256:eda254cadb733671
+    sec-04-03-amtliche-baumeldung-von-2026: sha256:a48359ff8cd716bf
+    sec-05-01-ueberblick: sha256:54b675fd5e46753b
+    sec-05-02-oreoi-glyfa-und-gardiki: sha256:04d1bf99bcee3cee
+  report: editorial/lektorat-revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf-2026-12-24.md
+  notes: 6

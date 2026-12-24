@@ -34,7 +34,7 @@ Guter Ankergrund liegt auf 11 bis 18 m festem Sand zwischen der Insel Atalanti u
 
 ### Insel Atalanti
 
-Die große, 125 m hohe Insel Atalanti liegt dicht vor dem Westufer der Bucht. Auf einem Fels dicht vor ihrer Nordwestseite steht ein Feuer, Fl W 1,5s, 10 m, 5 sm; ein Molenkopf in der Nähe zeigt Fl G 2s, 7 m, 3 sm (Stand 2025).
+Die große, 125 m hohe Insel Atalanti liegt dicht vor dem Westufer der Bucht. Auf einem Fels dicht vor ihrer Nordwestseite steht ein Feuer, Fl.W 1,5 s, 10 m, 5 sm; ein Molenkopf in der Nähe zeigt Fl.G 2 s, 7 m, 3 sm (Stand 2025).
 
 ### Gaidharos
 
@@ -42,16 +42,16 @@ Das Inselchen Gaidharos (Nisis Gaidharos) liegt im Südwestteil der Bucht und is
 
 ### Skala Livanates
 
-Skala Livanates nahe Kap Livanates zeigt Fl G 3s, 7 m, 3 sm (Stand 2025).
+Skala Livanates nahe Kap Livanates zeigt Fl.G 3 s, 7 m, 3 sm (Stand 2025).
 
 ### Kap Arkitsa
 
-Kap Arkitsa, eine niedrige, sandige Spitze, liegt 3 sm nordnordwestlich von Kap Livanates. Das Feuer auf einem auffälligen, 15 m hohen Bauwerk zeigt Fl(2) W 7s, 15 m, 19 sm (Stand 2025).
+Kap Arkitsa, eine niedrige, sandige Spitze, liegt 3 sm nordnordwestlich von Kap Livanates. Das Feuer auf einem auffälligen, 15 m hohen Bauwerk zeigt Fl(2)W 7 s, 15 m, 19 sm (Stand 2025).
 
 ### Golf von Edipsos
 
-Der Golf von Edipsos (Kolpos Aidhipsou, 38°52′N 23°01′E) liegt an der Nordseite des Golfs. Fahrzeuge mit Ortskenntnis finden geschützten Ankergrund auf 35 m im Nordwestteil des Buchtkopfs. Die Bucht Yialtrou zeigt Fl W 3s, 7 m, 5 sm (Stand 2025).
+Der Golf von Edipsos (Kolpos Aidhipsou, 38°52′N 23°01′E) liegt an der Nordseite des Golfs. Fahrzeuge mit Ortskenntnis finden geschützten Ankergrund auf 35 m im Nordwestteil des Buchtkopfs. Die Bucht Yialtrou zeigt Fl.W 3 s, 7 m, 5 sm (Stand 2025).
 
 ### Loutra Edipsou
 
-Das Dorf Loutra Edipsou liegt dicht innerhalb der östlichen Einfahrtsspitze der Bucht. Vor ihm liegt ein Kleinfahrzeughafen, den Fähren nutzen; Liegeplätze und Tiefen für Yachten sind nicht belegt (Stand 12/2026). Auf der Mitte der Rampe stehen drei Feuer F Or als Dreieck mit der Spitze nach unten, 6 m, 3 sm (Stand 2025).
+Das Dorf Loutra Edipsou liegt dicht innerhalb der östlichen Einfahrtsspitze der Bucht. Vor ihm liegt ein Kleinfahrzeughafen, den Fähren nutzen; Liegeplätze und Tiefen für Yachten sind nicht belegt (Stand 12/2026). Auf der Mitte der Rampe stehen drei Feuer F.Or als Dreieck mit der Spitze nach unten, 6 m, 3 sm (Stand 2025).

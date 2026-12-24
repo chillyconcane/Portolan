@@ -1,0 +1,82 @@
+bericht: editorial/lektorat-revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-02-stylida-altes-fahrwasser-und-quelle
+  schweregrad: gering
+  art: aufbau
+  befund: 'Titel „Stylida: altes Fahrwasser und Quelle“ beschreibt den Arbeitsstand,
+    nicht den Inhalt.'
+  richtung: 'Titel „Stylida: Hafen, Erzterminal und Rohrleitung“; Frontmatter, H1,
+    Kapitel-README und Index ändern.'
+  status: offen
+- id: b-002
+  abschnitt: sec-03-01-ueberblick
+  schweregrad: mittel
+  art: kontinuitaet
+  befund: „Gaidharos“ bezeichnet Kap Gaidharos (1.1), „Nisis Gaidharos“ als Zweitname
+    des Inselchens Ktiponisi (1.1) und das Inselchen Gaidharos im Golf von Atalanti
+    (3.1).
+  richtung: Namen gegen Pub. 132 Abschn. 15.18 und 15.19 abgleichen; Zweitname Ktiponisi
+    streichen, falls nicht gedeckt.
+  status: offen
+  frage: Stimmt der Zweitname Ktiponisi (Nisis Gaidharos) mit Pub. 132?
+- id: b-003
+  abschnitt: sec-04-02-stylida-altes-fahrwasser-und-quelle
+  schweregrad: gering
+  art: fakt
+  befund: '„die Rinne ist rund 1 km davon … bezeichnet“: Bezugspunkt unklar, einzige
+    Entfernung in km statt sm.'
+  richtung: Quelle prüfen, Bezug klären, in sm angeben.
+  status: offen
+  frage: Wovon ist die Rinne rund 1 km entfernt bezeichnet?
+- id: b-004
+  abschnitt: sec-05-01-ueberblick
+  schweregrad: gering
+  art: aufbau
+  befund: Kap Nisiotissa erscheint bei Ifalos Oreon, bevor 5.2 es einordnet.
+  richtung: Lage (Südseite des Kanals) bei der ersten Nennung.
+  status: offen
+- id: b-005
+  abschnitt: sec-05-01-ueberblick
+  schweregrad: gering
+  art: sprache
+  befund: „Der Agronivest-Kai“ steht ohne Anschluss an den 200 m langen Kai davor.
+  richtung: „Dieser Kai (Agronivest)“, wenn Pub. 132 es deckt.
+  status: offen
+- id: b-006
+  abschnitt: sec-03-01-ueberblick
+  schweregrad: gering
+  art: satzbau
+  befund: Erzverladepiers am „Inselchen Gaidharos“ stehen vor dessen Einführung; „5
+    sm westnordwestlich“ lässt den Bezug offen.
+  richtung: Reihenfolge und Bezug klären, Quelle prüfen.
+  status: offen
+- id: b-007
+  abschnitt: book
+  schweregrad: gering
+  art: sprache
+  befund: 'Feuerkennungen nach #1102 angeglichen (31 Stellen in 7 Abschnitten).'
+  richtung: erledigt
+  status: erledigt
+- id: b-008
+  abschnitt: sec-01-01-ueberblick
+  schweregrad: gering
+  art: sprache
+  befund: „Das Terminal“ ohne Bezug; jetzt „Das Terminal an der Erzschmelze“.
+  richtung: erledigt
+  status: erledigt
+- id: b-009
+  abschnitt: sec-04-02-stylida-altes-fahrwasser-und-quelle
+  schweregrad: gering
+  art: sprache
+  befund: „hat 6 m“ und „hat 9,4 m“ ohne Größe, „Richtlinie“; jetzt „Tiefe“ und „Leitlinie“;
+    Rohrleitung unter eigener Überschrift.
+  richtung: erledigt
+  status: erledigt
+- id: b-010
+  abschnitt: sec-04-03-amtliche-baumeldung-von-2026
+  schweregrad: gering
+  art: rechtschreibung
+  befund: Quellenschlüssel im Fließtext (Textrest).
+  richtung: entfernt
+  status: erledigt
