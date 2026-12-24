@@ -27,15 +27,33 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Ergänzung 24.12.2026 (Ausführlichkeit, Befunde L-05/b-008 und S-06, #1632):** Liegemöglichkeiten in Tučepi, Podgora, Igrane und Drvenik sowie Schutz in Baška Voda nach dem älteren Hafenführer croatiacharter.com, „Ports and small yacht harbours“ (Datenstand um 1991/1995, gelesen 24.12.2026); dort ist für Podgora ein Ausbau für 130 Yachten als im Bau genannt. Heutige Platzzahlen in Tučepi und Podgora nicht bestätigt; im Text als ältere Angaben gekennzeichnet. Baška Voda: Hafen und Marina getrennt benannt (S-06), Zahlen aus der Recherche vom 27.11.2026. Keine Freigabe.
+
 ## Manuskript
 
 ### Baška Voda
 
-Der kleine Hafen von Baška Voda nimmt höchstens etwa 30 Yachten auf, meist Einheimische. Die Marina Baška Voda hat rund 130 Plätze bis 24 m Länge, UKW-Kanal 17.
+Der Hafen von Baška Voda liegt hinter einem Wellenbrecher mit rotem Feuer; die Kirche des Orts ist eine gute Landmarke. Bora und Scirocco sind in der Bucht stark zu spüren. Revierportale nennen zwei Liegemöglichkeiten: den kleinen Ortshafen, der höchstens etwa 30 Yachten aufnimmt und überwiegend von Booten Einheimischer belegt ist, und die Marina Baška Voda mit rund 130 Plätzen bis 24 m Länge, UKW-Kanal 17. Läden und Wasser gibt es im Ort.
 
 ### Marina Ramova (Krvavica)
 
-Die Marina Ramova in Krvavica, 2,5 sm von Baška Voda, hat 195 Plätze. Weitere kleine Häfen liegen in Tučepi, Podgora und Drvenik; Einzelheiten sind hier nicht belegt.
+Die Marina Ramova in Krvavica, 2,5 sm von Baška Voda, hat 195 Plätze.
+
+### Tučepi
+
+Tučepi, 2 sm SO von Makarska, hat hinter einem äußeren Wellenbrecher mit rotem Feuer einen kleinen Yachthafen, der bei allen Winden schützt. Ein älterer Hafenführer nennt am inneren Ende des Wellenbrechers, auf etwa 4,5 m, 23 Gastplätze für Yachten bis 15 m; die übrigen rund 100 Plätze gehören Einheimischen. Alle Plätze haben Strom und Wasser, Treibstoff gibt es an der Tankstelle. Die heutige Zahl der Gastplätze vor dem Anlaufen erfragen.
+
+### Podgora
+
+Podgora, 5 sm SO von Makarska, ist an dem weißen, geschwungenen Denkmal „Galebova krila“ auf dem Hügel über Rt Lijak gut zu erkennen. Der Ort hat zwei kleine Häfen. Der westliche schützt bei allen Winden, hat am Wellenbrecher aber nur 1,1 bis 2,5 m. Der östliche schützt nur vor Bora; dort liegen kleinere Yachten auf etwa 2,7 m. Winde aus SO bauen vor dem Ort schweren Seegang auf. Ein älterer Hafenführer meldet einen Ausbau für rund 130 Boote; wie viele Plätze heute Gästen offenstehen, vorher erfragen. Lebensmittel und Wasser gibt es im Ort, Treibstoff an der Tankstelle an der Küstenstraße oberhalb.
+
+### Igrane
+
+Igrane, 4 sm SO von Podgora, liegt im Nordwestteil der gleichnamigen Bucht; der Glockenturm auf dem steilen Hügel über dem Dorf ist von See aus auffällig. Der kleine Hafen ist durch einen Wellenbrecher gegen alle Winde außer aus Ost geschützt. Kleinere Yachten liegen längsseits am Wellenbrecher auf 1,3 bis 3,4 m. Bei Bora ankert man besser westlich von Rt Igrane auf 20 bis 25 m. Lebensmittel und Wasser gibt es im Dorf.
+
+### Drvenik
+
+Drvenik liegt dort, wo der Hvarski kanal in den Neretvanski kanal übergeht; von hier fährt die Fähre nach Sućuraj (siehe 7.4). Der kleine Hafen ist nach S und SW offen, im Nordwestteil macht Scirocco Unruhe. Der Anleger ist der Fähre vorbehalten. Kleinere Yachten ankern im Ostteil der Bucht und bringen Leinen an Land aus. Lebensmittel gibt es im Ort, Wasser nur begrenzt; eine private Werft übernimmt kleinere Reparaturen.
 
 ### Rt Podkapec
 

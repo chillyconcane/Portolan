@@ -27,6 +27,20 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Text nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst, Ortsgliederung beibehalten. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 10.1 und 10.12–10.34, PDF-S. 161–175, elektronisch gelesen). Feuer nur gegen Pub. 113, Ausgabe 2011, verglichen; die Ausgabe November 2025 war aus der Arbeitsumgebung nicht lesbar. Angaben zu Marinas, Kanälen, Telefonnummern und Preisen aus der Recherche vom 27.11.2026 (Revierportale) übernommen, nicht beim Betreiber bestätigt; Betreiber- und Behördenseiten waren aus der Arbeitsumgebung nicht abrufbar. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-mitteldalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Ergänzung 24.12.2026 (Ausführlichkeit, Befund L-01, #1632):** Yachtorte der Insel ergänzt. Okrug Gornji: Hafen Toče 2 m, von Einheimischen belegt (euro-agent.com, gelesen 24.12.2026); Bojen vor dem Strand und Liegemöglichkeit in Slatine (splendid.hr, gelesen 24.12.2026; dort steht Saldun irrtümlich an der Südküste, nicht übernommen). Ankerplätze im Zaliv Saldun, Uvala Racetinovac, 800 m S von Rt Čubrijan auf 28 m, Windlage nach älterem Hafenführer (croatiacharter.com, „Ports and small yacht harbours“, Datenstand um 1991/1995, gelesen 24.12.2026). Insel und Südküste nach NGA Pub. 132, 17. Aufl. 2026, Abschn. 10.22, PDF-S. 179. Keine Freigabe.
+
 ## Manuskript
 
 Čiovo (43°30'N, 16°18'E), 218 m hoch, bildet die Südwestseite der Einfahrt und des inneren Kaštelanski zaljev. Von weitem wirkt die Insel wie ein gleichmäßig ansteigender Hügel mit flachem Ostende. Die Südküste ist steil, nur vor dem Westende liegen Inselchen und Riffe. In der Mitte der Nordseite verbindet die alte Brücke Čiovo mit der Altstadt von Trogir, seit 2018 eine zweite Brücke weiter östlich direkt mit dem Festland (siehe 1.4). Auf Rt Čiovo, der Ostspitze, steht ein Leuchtfeuer.
+
+### Okrug Gornji und Uvala Racetinovac
+
+Okrug Gornji zieht sich an der Westseite von Čiovo über dem östlichen Arm des Trogirski zaljev hin (Zaliv Saldun, siehe 1.3) und hat einen langen Kiesstrand. Der kleine Hafen Toče hat etwa 2 m Wassertiefe und ist von Booten der Einheimischen belegt. Vor dem Strand liegen im Sommer einige Muringbojen. Kleinere Yachten ankern in den Einbuchtungen an der Süd- und Ostseite des Zaliv Saldun, am besten in der Uvala Racetinovac. Die Bucht ist nach SW offen; Bora und Scirocco sind spürbar, bauen hier aber keinen hohen Seegang auf. Größere Yachten ankern etwa 800 m südlich von Rt Čubrijan auf 28 m. Treibstoff, Werkstätten und Marinas gibt es in Trogir, gut 1 sm entfernt.
+
+### Slatine
+
+Slatine liegt an der Ostspitze der Insel gegenüber Split. Der kleine Hafen dient der Schiffsverbindung nach Split; Gäste finden nur wenige Plätze längsseits.
+
+### Südküste
+
+Zwischen Okrug und Slatine öffnen sich an der steilen Südküste kleine Buchten, die bei ruhigem Wetter zum Baden taugen. Nach Süden sind sie offen und als Nachtplatz nur bei sicherer Wetterlage geeignet.
