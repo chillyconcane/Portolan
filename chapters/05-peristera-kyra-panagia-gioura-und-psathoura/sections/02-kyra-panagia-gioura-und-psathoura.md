@@ -26,11 +26,11 @@ Gebirgige Kyra Panagia mit den Schutzbuchten Kyra Panagia und Planitis für klei
 
 ### Kyra Panagia
 
-Kyra Panagia (Nisis Pelagos) ist 300 m hoch und sehr gebirgig. Der steil abfallende Felsen Melissa liegt etwa 1 sm östlich ihres Südendes. Das Inselchen Pelerissa liegt 1,8 sm nordwestlich des Südendes in der Anfahrt zur Bucht Kyra Panagia (Ormos Kira Panayia), die in die Südwestseite einschneidet und kleinen Fahrzeugen mit Ortskenntnis Schutz bietet. Pelerissa zeigt Fl W 3s, 25 m, 7 sm (Stand 2025) und kann auf beiden Seiten passiert werden.
+Kyra Panagia (Nisis Pelagos) ist 300 m hoch und sehr gebirgig. Der steil abfallende Felsen Melissa liegt etwa 1 sm östlich ihres Südendes. Das Inselchen Pelerissa liegt 1,8 sm nordwestlich des Südendes in der Anfahrt zur Bucht Kyra Panagia (Ormos Kira Panayia), die in die Südwestseite einschneidet und kleinen Fahrzeugen mit Ortskenntnis Schutz bietet. Pelerissa zeigt Fl.W 3 s, 25 m, 7 sm (Stand 2025) und kann auf beiden Seiten passiert werden.
 
 ### Planitis
 
-Die Bucht Planitis (Limin Planitis) an der Nordseite von Kyra Panagia gibt kleinen Fahrzeugen mit Ortskenntnis Schutz. Ankern und Übernachten richten sich nach den Regeln des Nationalparks.
+Die Bucht Planitis (Limin Planitis) an der Nordseite von Kyra Panagia gibt kleinen Fahrzeugen mit Ortskenntnis Schutz. Ankern und Übernachten richten sich nach den Regeln des Nationalparks (Abschnitt 5.3).
 
 ### Pelagos-Straße
 
@@ -50,4 +50,4 @@ Piperi, die östliche Insel der Nördlichen Sporaden, liegt 6,5 sm östlich von 
 
 ### Psathoura
 
-Psathoura (39°30′N 24°10′E), die nördliche Insel der Gruppe, ist niedrig und von Untiefen gesäumt. Dicht südsüdwestlich des Nordendes, bei Resten einer Befestigung, steht ein auffälliger, 25 m hoher Rundturm mit Wohnhaus und Fl W 10s, 41 m, 17 sm (Stand 2025). Das Inselchen Miga liegt 0,6 sm südlich des Südendes, von Felsen und Untiefen umgeben; die Durchfahrt zwischen Miga und Psathoura ist unrein und wird nicht benutzt. Bei Nordwind und bei Windstille setzt der Strom kräftig auf Psathoura zu; er hat schon viele Unglücke verursacht.
+Psathoura (39°30′N 24°10′E), die nördliche Insel der Gruppe, ist niedrig und von Untiefen gesäumt. Dicht südsüdwestlich des Nordendes, bei Resten einer Befestigung, steht ein auffälliger, 25 m hoher Rundturm mit Wohnhaus und Fl.W 10 s, 41 m, 17 sm (Stand 2025). Das Inselchen Miga liegt 0,6 sm südlich des Südendes, von Felsen und Untiefen umgeben; die Durchfahrt zwischen Miga und Psathoura ist unrein und wird nicht benutzt. Bei Nordwind und bei Windstille setzt der Strom kräftig auf Psathoura zu; er hat schon viele Unglücke verursacht.

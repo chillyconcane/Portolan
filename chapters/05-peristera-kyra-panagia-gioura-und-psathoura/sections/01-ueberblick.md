@@ -26,7 +26,7 @@ Peristera parallel vor der Südostküste mit Feuer; Likorema; Gaidouronisia mit 
 
 ### Peristera
 
-Peristera (Nisis Peristera, 39°11′N 23°58′E) liegt parallel und dicht vor der Südostküste von Alonnisos. Die Insel ist 260 m hoch und kahl. Ihr Feuer steht in einem weißen Rundhäuschen an der Westseite des Südteils und zeigt Fl W 3s, 10 m, 5 sm (Stand 2025). Das steil abfallende Inselchen Likorema liegt 1 sm östlich des Nordendes.
+Peristera (Nisis Peristera, 39°11′N 23°58′E) liegt parallel und dicht vor der Südostküste von Alonnisos. Die Insel ist 260 m hoch und kahl. Ihr Feuer steht in einem weißen Rundhäuschen an der Westseite des Südteils und zeigt Fl.W 3 s, 10 m, 5 sm (Stand 2025). Das steil abfallende Inselchen Likorema liegt 1 sm östlich des Nordendes.
 
 ### Gaidouronisia
 

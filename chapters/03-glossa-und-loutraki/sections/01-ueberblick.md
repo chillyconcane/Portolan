@@ -26,12 +26,12 @@ Akra Gourouni mit großem Feuer und Untiefe; Hafen Loutraki hinter Wellenbrecher
 
 ### Akra Gourouni
 
-Akra Gourouni ist das Nordende von Skopelos; vor dem Kap liegt eine Untiefe. Das Feuer steht auf einem auffälligen, 14 m hohen viereckigen Turm mit Wohnhaus, 0,5 sm westsüdwestlich des Kaps, und zeigt Fl(3) W 30s, 69 m, 20 sm (Stand 2025).
+Akra Gourouni ist das Nordende von Skopelos; vor dem Kap liegt eine Untiefe. Das Feuer steht auf einem auffälligen, 14 m hohen viereckigen Turm mit Wohnhaus, 0,5 sm westsüdwestlich des Kaps, und zeigt Fl(3)W 30 s, 69 m, 20 sm (Stand 2025).
 
 ### Loutraki
 
-Der Hafen von Glossa ist Loutraki. Er liegt 2,8 sm südsüdöstlich des Feuers und ist durch Wellenbrecher geschützt. Das Dorf Glossa mit seiner auffälligen Kirche steht 0,5 sm nordöstlich auf einem Hügel, das Dorf Klima 0,7 sm südöstlich des Hafens. Der Hafen hat bis 4,2 m und dient kleinen Fahrzeugen, Fischerbooten und Fähren. Etwa 0,3 sm südlich des Nordwellenbrecherkopfs ankert man auf 13 m. Die Molenköpfe zeigen Fl R 3s und Fl G 3s, 6 m, 3 sm (Stand 2025).
+Der Hafen von Glossa ist Loutraki. Er liegt 2,8 sm südsüdöstlich des Feuers und ist durch Wellenbrecher geschützt. Das Dorf Glossa mit seiner auffälligen Kirche steht 0,5 sm nordöstlich auf einem Hügel, das Dorf Klima 0,7 sm südöstlich des Hafens. Der Hafen hat bis 4,2 m und dient kleinen Fahrzeugen, Fischerbooten und Fähren. Etwa 0,3 sm südlich des Nordwellenbrecherkopfs ankert man auf 13 m. Die Molenköpfe zeigen Fl.R 3 s und Fl.G 3 s, 6 m, 3 sm (Stand 2025).
 
 ### Neo Klima
 
-Weiter südlich liegt der kleine Hafen Neo Klima mit Fl R 3s an der West- und Fl G 3s an der Ostmole, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Weiter südlich liegt der kleine Hafen Neo Klima mit Fl.R 3 s an der West- und Fl.G 3 s an der Ostmole, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).

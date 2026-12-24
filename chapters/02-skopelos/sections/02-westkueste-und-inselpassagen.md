@@ -26,17 +26,21 @@ Akra Stafilos als rötliche Landmarke; Hafen Agnontas; Dhasia, Strongylo, Kasidh
 
 ### Akra Stafilos
 
-Akra Kiourto (39°07′N 23°48′E) ist das Ostende von Skopelos. 3 sm südwestlich davon liegt Akra Stafilos, rötlich und aus der Ferne wie ein abgesetzter Felsen; das Kap fällt auf. Westlich davon liegt die Bucht Agnontas mit einem kleinen Hafen, dessen Molen Fl R 2s und Fl G 2s, 3 sm, zeigen (Stand 2025); Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026). Akra Miti, das Südwestende der Insel, liegt 4,5 sm westlich von Akra Stafilos.
+Akra Kiourto (39°07′N 23°48′E) ist das Ostende von Skopelos. Akra Stafilos, 3 sm südwestlich davon, ist rötlich und wirkt aus der Ferne wie ein abgesetzter Felsen; das Kap fällt auf. Akra Miti, das Südwestende der Insel, liegt 4,5 sm westlich von Akra Stafilos.
+
+### Agnontas
+
+Westlich von Akra Stafilos liegt die Bucht Agnontas mit einem kleinen Hafen, dessen Molen Fl.R 2 s und Fl.G 2 s, 3 sm, zeigen (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Dhasia
 
 Dhasia (Nisis Dasa) liegt 2 sm nordnordwestlich von Akra Miti, ist 107 m hoch, bewaldet und hat einen auffälligen kegelförmigen Gipfel. Strongylo (Nisis Strongilo), 38 m hoch, liegt 0,4 sm westsüdwestlich davon; an seiner Südseite liegen Felsen. Der Felsen Kasidha (Vrakhos Kasidha) liegt 1,1 sm nordwestlich von Dhasia über Wasser, an seiner Nordseite ein flacher Felsen.
 
-Zwischen Dhasia und Strongylo sowie zwischen Dhasia und der Westküste von Skopelos fahren kleine Fahrzeuge und Segler nicht hindurch. Die Winde sind dort sehr böig, die Ströme stark und wechselnd.
+Kleine Fahrzeuge und Segler meiden die Durchfahrten zwischen Dhasia und Strongylo sowie zwischen Dhasia und der Westküste von Skopelos. Die Winde sind dort sehr böig, die Ströme stark und wechselnd.
 
 ### Paximada
 
-Paximada (Nisis Paximadha) liegt 2,5 sm nordwestlich von Dhasia, ist kahl und fällt steil ab; etwa 0,6 sm nordwestlich davon liegt ein gefährlicher Unterwasserfelsen. Diese Inselchen und Felsen bilden die äußeren Gefahren vor der Westküste.
+Paximada (Nisis Paximadha) liegt 2,5 sm nordwestlich von Dhasia, ist kahl und fällt steil ab; etwa 0,6 sm nordwestlich davon liegt ein gefährlicher Unterwasserfelsen.
 
 ### Skopelos-Straße
 
