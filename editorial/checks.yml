@@ -74,3 +74,39 @@ checks:
     sec-03-02-reede-und-verkehrsraeume: sha256:74dfcd3949659eac
   report: editorial/lektorat-korsika-cap-corse-2026-12-24.md
   notes: 1
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-02-02-schutzinseln-am-kap
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 375149cf0aae0931427e7887adcca621e7fc3fcb
+  digests:
+    sec-02-02-schutzinseln-am-kap: sha256:a69edfeeb04ff6b5
+  report: editorial/lektorat-korsika-cap-corse-q2-4-2026-12-24.md
+  notes: 1
+- id: pr-006
+  kind: language
+  scope:
+  - sec-02-02-schutzinseln-am-kap
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 375149cf0aae0931427e7887adcca621e7fc3fcb
+  digests:
+    sec-02-02-schutzinseln-am-kap: sha256:a69edfeeb04ff6b5
+  report: editorial/lektorat-korsika-cap-corse-q2-4-2026-12-24.md
+  notes: 1
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-02-02-schutzinseln-am-kap
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 375149cf0aae0931427e7887adcca621e7fc3fcb
+  digests:
+    sec-02-02-schutzinseln-am-kap: sha256:a69edfeeb04ff6b5
+  report: editorial/lektorat-korsika-cap-corse-q2-4-2026-12-24.md
+  notes: 1

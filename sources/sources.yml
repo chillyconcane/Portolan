@@ -353,6 +353,36 @@ references:
       - 12
       - 4
   note: Amtliche Schutzgebietsinformation zum Dekret vom 28.03.2017; abgerufen 04.12.2026.
+- id: src-decret-rn-iles-cap-corse-2017
+  type: legislation
+  title: Décret du 28 mars 2017 portant création de la réserve naturelle des îles du Cap Corse (Haute-Corse)
+  author:
+  - literal: Premier ministre (République française)
+  container-title: Journal officiel de la République française, 30.03.2017, Texte 6
+  URL: https://www.corse.developpement-durable.gouv.fr/IMG/pdf/joe_20170330_0076_0006_decret_creation_rn_iles_du_cap_corse.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Amtlicher Dekretstext (Art. 1 Umfang, Art. 10 Fischerei, Art. 14 Landen und Annäherung, Art. 15 Ankern, Art. 16 Überflug, Art. 17 Biwak); abgerufen 24.12.2026.
+  gw:
+    kind: norm
+    version_date: '2017-03-28'
+    license: amtlicher Normtext (Journal officiel), frei weiterverwendbar
+    attribution: Journal officiel de la République française, 30.03.2017
+- id: src-seaseek-capense
+  type: webpage
+  title: Ilot de Capense
+  author:
+  - literal: sea-seek
+  URL: https://www.sea-seek.com/en/Ilot-de-Capense
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Nautische Gemeinschaftsseite; nur für die Lage von Capense vor dem Hafen von Centuri, Abruf 24.12.2026 über Suchergebnis.
 - id: src-nga-pub140-2025
   type: book
   title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
