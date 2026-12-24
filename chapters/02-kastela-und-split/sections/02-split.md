@@ -35,7 +35,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Hafen Split
 
-
 Der große Hafen von Split (43°30'N, 16°26'E) liegt am Westende des Brački kanal und besteht aus drei Teilen:
 
 - **Gradska luka**, der Südhafen an der Südseite der Stadt, ist vom Brački kanal aus zu erreichen und durch Wellenbrecher geschützt. Er dient vor allem Fahrgastschiffen und Fähren; an der Außenseite der Ostmole liegen zwei Kais mit 9,5 bis 11 m.

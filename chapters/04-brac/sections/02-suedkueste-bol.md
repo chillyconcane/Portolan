@@ -35,4 +35,4 @@ Bol, der Hauptort der Südküste, liegt am Südostfuß der Vidova Gora und hat e
 
 Der Hafen ist nach Süden offen. Er hat Plätze für etwa 50 Yachten bis 40 m Länge und eine Tankstelle.
 
-An der Südküste von Brač ist nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) ein 300 m breiter Küstenstreifen von Rt Zastup bis zur Uvala Farska gesperrt. Er liegt im Westteil der Südküste, deutlich westlich von Bol. Das Handbuch richtet sich an die Berufsschifffahrt; ob die Sperre heute gilt, ist mit berichtigter Karte und Hafenbehörde zu klären.
+An der Südküste von Brač ist nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) ein 300 m breiter Küstenstreifen von Rt Zastup bis zur Uvala Farska gesperrt. Er liegt im Westteil der Südküste, deutlich westlich von Bol. Ob die Sperre heute gilt, ist mit berichtigter Karte und Hafenbehörde zu klären.
