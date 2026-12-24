@@ -2,11 +2,11 @@
 id: sec-01-02-punta-alice-und-die-westliche-golfkueste
 number: '1.2'
 title: Punta Alice und die westliche Golfküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.2 Punta Alice und die westliche Golfküste
