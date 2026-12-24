@@ -42,6 +42,7 @@ befunde:
   befund: Elektronisches Verfahren, Gebühren und Gültigkeitsdauer des Transitlogs sind nicht belegt.
   richtung: Aktuelle Seiten des zuständigen Ministeriums prüfen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis: Transit Log (Seyir İzin Belgesi) wird elektronisch ausgestellt; Gebühr 2026 für Fremdflagge 70 €, Türkflagge 900 TL (Rundschreiben IMEAK Deniz Ticaret Odası, über ataolyat.com, 21.09.2026). Gültigkeitsdauer und amtlicher Verordnungstext nicht gelesen; Gebühr nicht amtlich bestätigt."
 - id: b-007
   abschnitt: sec-05-02-abwasser
   art: fakt
@@ -64,6 +65,7 @@ befunde:
   befund: Ob eine Yacht direkt aus der Türkei in die Republik Zypern einreisen darf, ist nicht eindeutig belegt; die genaue Rechtsgrundlage der genannten Strafen fehlt.
   richtung: Amtliche zyprische Stelle und belastbare Rechtsquelle prüfen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis: Einreisehäfen der Republik Zypern für Yachten nach Fremdseiten Larnaka, Limassol, St Raphael, Paphos, Latchi; Einreise über Nordzypern wird von der Republik nicht anerkannt, Türkei verweigert Einreise mit letztem Hafen Südzypern (noonsite.com). Zur Einreise direkt aus der Türkei in die Republik Zypern keine amtliche Aussage und keine Rechtsgrundlage der Strafen gefunden; nicht ermittelt."
 - id: b-010
   abschnitt: sec-05-05-britische-hoheitsgebiete
   art: fakt
@@ -71,6 +73,7 @@ befunde:
   befund: Besondere Regeln für Yachten in den britischen Hoheitsgebieten sind nicht ermittelt.
   richtung: Bekanntmachungen der britischen Verwaltung prüfen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: wie b-004; keine amtliche Bekanntmachung der SBA-Verwaltung zu Yachten gefunden (Suche 24.12.2026)."
 - id: b-011
   abschnitt: sec-06-01-militaerische-sperr-und-uebungsgebiete
   art: fakt
