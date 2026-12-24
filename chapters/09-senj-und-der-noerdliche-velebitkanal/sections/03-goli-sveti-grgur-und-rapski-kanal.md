@@ -38,6 +38,7 @@ Um Goli besteht nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) e
 ### Sveti Grgur
 
 Sveti Grgur (44°52'N, 14°46'E), 225 m hoch, liegt 1 sm NW von Goli, meist steil und kahl, mit etwas Buschwerk an der Südseite.
+
 ### Rapski kanal
 
 Der Rapski kanal zwischen Sveti Grgur und Rab ist tief, wird aber selten benutzt, weil das Fahrwasser stellenweise nur 0,3 sm breit ist und an seiner Südseite mehrere Felsflecken liegen.
