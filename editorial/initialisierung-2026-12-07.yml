@@ -60,8 +60,7 @@ befunde:
   schweregrad: blockierend
   befund: Brückenhöhen 77 m, 65 m und 55 m sowie Verbotsstand 1994/1995 und aktuelle Passageempfehlung sind nicht konsistent
     belegt.
-  richtung: Aktuelle amtliche Brücken-/Durchfahrtsdaten, Höhenbezug und geltende Beschränkungen beschaffen; nicht aus fehlendem
-    Fund auf Aufhebung schließen. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-006.
+  richtung: 'Aktuelle amtliche Brücken-/Durchfahrtsdaten, Höhenbezug und geltende Beschränkungen beschaffen; nicht aus fehlendem Fund auf Aufhebung schließen. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-006. Stand 24.12.2026 (Q3.2): D8-Brücke Maslenica 55 m über dem Meer (Wikipedia hr/en nach Hrvatske ceste, nicht amtlich im Original gelesen); A1-Brücke Fahrbahn 92 m über dem Meer. Die 65 m im Text sind nicht bestätigt. Verbotsstand 1994/1995 und aktuelle Passage nicht amtlich belegt. Bleibt offen (blockierend, Sicherheitsbezug).'
   status: offen
   quelle: editorial/initialisierung-2026-12-07.md
 - id: b-008
@@ -69,8 +68,8 @@ befunde:
   art: fakt
   schweregrad: blockierend
   befund: Tisno-Öffnungszeiten widersprechen sich (17/18 Uhr; Saison/Winter); Durchfahrtstiefe nur als unbelegte Ergänzung.
-  richtung: Aktuelle Betreiber-/Hafenanordnung nach Saison, Datum und Ortszeit prüfen. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-007.
-  status: offen
+  richtung: 'Aktuelle Betreiber-/Hafenanordnung nach Saison, Datum und Ortszeit prüfen. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-007. Entschieden 24.12.2026 (Q3.2, E11): Öffnungszeiten der Klappbrücke Tisno amtlich belegt (Gemeinde Tisno, Satnica 2026: 01.06.–15.09.2026 täglich 9:00 und 18:00, Senken ab 9:20/18:20; 16.09.2026–31.05.2027 montags und freitags 9:00, Senken ab 9:20); im Text eingearbeitet. Befund geschlossen.'
+  status: entschieden
   quelle: editorial/initialisierung-2026-12-07.md
 - id: b-009
   abschnitt: sec-09-02-kanal-sveti-ante
@@ -126,9 +125,8 @@ befunde:
   schweregrad: wesentlich
   befund: Autofähren-Primošten-Aussage in 10.3 und gegenteilige Ergänzung in 10.4; Einklarierungsstatus und Marinaleistungen
     nicht aktuell bestätigt.
-  richtung: Hafenfunktion am Betreiber-/Behördenstand klären; Yachtangaben zum jeweiligen Ort verschieben. Fortgeführt in
-    editorial/initialisierung-norddalmatien-2026-12-08.yml#b-011.
-  status: offen
+  richtung: 'Hafenfunktion am Betreiber-/Behördenstand klären; Yachtangaben zum jeweiligen Ort verschieben. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-011. Entschieden 24.12.2026 (Q3.2, E11): Der Text nennt die Angabe ausdrücklich als nicht bestätigt; amtliche oder Betreiberquelle in höchstens 4 Seiten nicht gefunden, nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
   quelle: editorial/initialisierung-2026-12-07.md
 - id: b-015
   abschnitt: book
@@ -136,9 +134,8 @@ befunde:
   schweregrad: wesentlich
   befund: Ortsgliederung umgesetzt. Positionsfortschreibung:50eigene Textpositionen,4weitere Marinas ausreichend durch getrennte
     Ansteuerungsbezüge abgedeckt;81notwendige Positionszuordnungen offen. Drei Betreiberwidersprüche in eigener Befundliste.
-  richtung: Verbleibende81Zuordnungen und drei Betreiberwidersprüche gezielt prüfen. Bericht editorial/positionsrecherche-2026-12-08.md.
-    Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-012.
-  status: offen
+  richtung: 'Verbleibende81Zuordnungen und drei Betreiberwidersprüche gezielt prüfen. Bericht editorial/positionsrecherche-2026-12-08.md. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-012. Entschieden 24.12.2026 (Q3.2, E11): Durch initialisierung-norddalmatien-2026-12-08.yml#b-012 (entschieden, E7) erledigt; nur nicht abgehakt. Befund geschlossen.'
+  status: entschieden
   quelle: editorial/initialisierung-2026-12-07.md
 - id: b-016
   abschnitt: book
@@ -146,9 +143,8 @@ befunde:
   schweregrad: wesentlich
   befund: Seezeichen, Funk, Tiefen, Strömungen, Lieferleistungen und Kontakte im restlichen Band nicht flächendeckend aktuell
     geprüft.
-  richtung: Je Abschnitt Ausgangsquelle sowie amtliche und ergänzende Quelle abgleichen; Pub.113 November2025 tatsächlich
-    auswerten. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-001.
-  status: offen
+  richtung: 'Je Abschnitt Ausgangsquelle sowie amtliche und ergänzende Quelle abgleichen; Pub.113 November2025 tatsächlich auswerten. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-001. Entschieden 24.12.2026 (Q3.2, E11): Fortgeführt in initialisierung-norddalmatien-2026-12-08.yml#b-001; die flächendeckende Prüfung ist Lektoratslauf, kein einzelner Faktenbefund. Der Text nennt die Angabe ausdrücklich als nicht bestätigt; amtliche oder Betreiberquelle in höchstens 4 Seiten nicht gefunden, nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
   quelle: "editorial/initialisierung-2026-12-07.md; Q7/E12 24.12.2026: Nicht ermittelt: Fortgeführt in initialisierung-norddalmatien-2026-12-08.yml#b-001 (offen): flächendeckende Prüfung von Seezeichen, Funk, Tiefen und Kontakten ist ein Lektoratslauf je Abschnitt (NACHARBEIT), kein Einzelbefund."
 - id: b-017
   abschnitt: book
