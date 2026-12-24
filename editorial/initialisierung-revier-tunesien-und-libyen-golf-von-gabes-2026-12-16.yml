@@ -12,9 +12,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Yachtliegeplätze in Sfax (Gastplätze, Einklarierung) fehlen.
-  richtung: OMMP Sfax und Revierquellen prüfen.
+  richtung: 'OMMP Sfax und Revierquellen prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) S. 152-154 nennt für Sfax keine Yachtliegeplätze, Gastplätze oder Einklarierung; keine weitere vorhandene Quelle, OMMP-Seite nicht geprüft.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-02-kleine-haefen-und-offshore-anlagen
   art: fakt
@@ -42,6 +42,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Zarzis: Yachthafen bzw. Gastplätze und Einklarierung für Yachten fehlen.'
-  richtung: OMMP Zarzis und Revierquellen prüfen.
+  richtung: 'OMMP Zarzis und Revierquellen prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 8.37, S. 156, beschreibt Zarzis nur als Handels-, Tanker- und Fischereihafen (Lotsenpflicht, UKW 16); Yachthafen, Gastplätze oder Einklarierung für Yachten belegt keine vorhandene Quelle. OMMP-Seite nicht geprüft.'
-  status: offen
+  status: entschieden
