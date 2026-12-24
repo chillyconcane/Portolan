@@ -1,0 +1,136 @@
+bericht: editorial/lektorat-q53-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-06-06-schutzgebiete
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit strecken: Nationalpark El Kala nur in der Liste „nicht belegt“; Lage, Schutzstatus und Fläche der
+    vier Gebiete fehlen.'
+  richtung: Je Gebiet Lage und Status belegen oder „knapp, Quellen ausgeschöpft“ vermerken (Q5.4).
+  status: offen
+- id: b-002
+  abschnitt: sec-02-04-algerische-kueste
+  art: aufbau
+  schweregrad: gering
+  befund: Absatz zu ONM und DGM im Windabschnitt, doppelt zu 4.4.
+  richtung: Nach 4.4 verschieben (Q5.4).
+  status: offen
+- id: b-003
+  abschnitt: sec-02-04-algerische-kueste
+  art: fakt
+  schweregrad: gering
+  befund: „im April und Mai im Mittel ein- bis dreimal“ ohne Zeitbezug.
+  richtung: Pub. 140 Mittelmeer prüfen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-strasse-von-gibraltar
+  art: fakt
+  schweregrad: gering
+  befund: Oktober bis Mai (West) und Mai bis Oktober (Ost) überschneiden sich.
+  richtung: Quelle nachsehen, Zeiträume trennen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-strasse-von-gibraltar
+  art: sprache
+  schweregrad: gering
+  befund: Poniente wird nicht erklärt.
+  richtung: Satz zu Poniente einfügen.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-01-betonnung-und-leuchtfeuer
+  art: fakt
+  schweregrad: gering
+  befund: Ausgabe und Stand von Pub. 113 fehlen.
+  richtung: Nach Quellenprüfung ergänzen.
+  status: offen
+- id: b-007
+  abschnitt: sec-04-03-verkehrsueberwachung-und-ukw-in-der-meerenge
+  art: aufbau
+  schweregrad: gering
+  befund: Rufzeichen, MMSI, Telefon der Zentralen fehlen.
+  richtung: Falls belegbar ergänzen.
+  status: offen
+- id: b-008
+  abschnitt: sec-04-04-wetterberichte-und-kuestenfunk
+  art: sprache
+  schweregrad: gering
+  befund: „aktuelles Verzeichnis der Sender“ ohne Titel; „in Betrieb“ ohne Stand.
+  richtung: Verzeichnis und Stand nennen.
+  status: offen
+- id: b-009
+  abschnitt: sec-04-05-seenotrettung
+  art: aufbau
+  schweregrad: mittel
+  befund: Notruf Kanal 16 und DSC 70 steht erst im letzten Satz.
+  richtung: An den Anfang (Q5.4).
+  status: offen
+- id: b-010
+  abschnitt: sec-04-05-seenotrettung
+  art: fakt
+  schweregrad: gering
+  befund: 'MRCC Algier und CNOSS: Verhältnis nicht erklärt.'
+  richtung: Klären und benennen.
+  status: offen
+- id: b-011
+  abschnitt: sec-04-02-seekarten-und-vermessung
+  art: sprache
+  schweregrad: gering
+  befund: Erster Satz ohne Bezug, DNC und ENC nicht erklärt, Katalogabsatz rund 190 Wörter.
+  richtung: Einbetten, erklären, gliedern.
+  status: offen
+- id: b-012
+  abschnitt: sec-05-02-drei-staaten-auf-einer-kueste
+  art: buchweit
+  schweregrad: gering
+  befund: Abfertigungshäfen (5.2) neben Einklarierungshafen (5.3, 5.5).
+  richtung: Eine Form festlegen.
+  status: offen
+- id: b-013
+  abschnitt: sec-05-03-marokko
+  art: satzbau
+  schweregrad: gering
+  befund: '„dort dauert die Abfertigung“: Bezug unklar.'
+  richtung: Ort nennen.
+  status: offen
+- id: b-014
+  abschnitt: sec-05-04-ceuta-melilla-und-die-spanischen-inseln
+  art: fakt
+  schweregrad: gering
+  befund: „Yachten halten Abstand“ ohne Beleg.
+  richtung: Quelle nennen oder als Empfehlung kennzeichnen.
+  status: offen
+- id: b-015
+  abschnitt: sec-05-05-algerien
+  art: fakt
+  schweregrad: gering
+  befund: Visumfrist und Ausrüstungsverbote mit „(AA)“ ohne Stand.
+  richtung: AA Algerien mit Stand nennen.
+  status: offen
+- id: b-016
+  abschnitt: sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar
+  art: aufbau
+  schweregrad: gering
+  befund: Absatz 3 ist ein Revisionsvermerk.
+  richtung: In die Quellenzeile verschieben.
+  status: offen
+- id: b-017
+  abschnitt: sec-06-02-thunfischnetze
+  art: fakt
+  schweregrad: gering
+  befund: Kennzeichnung ohne Quelle und Stand.
+  richtung: Quelle nennen.
+  status: offen
+- id: b-018
+  abschnitt: sec-06-05-sicherheit
+  art: fakt
+  schweregrad: gering
+  befund: Sicherheitshinweis 1999 ohne Quelle im Text.
+  richtung: Pub. 131, Abschn. 6.1 ergänzen.
+  status: offen
+- id: b-019
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: BRZ und Windstärke/Beaufort in Kapitel 1 nicht erklärt.
+  richtung: Zeile in 1.3 beim Wiederöffnen.
+  status: offen
