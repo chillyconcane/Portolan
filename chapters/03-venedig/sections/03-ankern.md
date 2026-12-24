@@ -33,6 +33,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Östlich der Einfahrt von Lido liegen zwei Ankergebiete für die Berufsschifffahrt, deren Grenzen die Seekarte zeigt: LSC, etwa 2 sm östlich des Nordwellenbrecherkopfs, für Frachter unter 5.000 BRZ, und dicht östlich davon LBC für größere Frachter. Ankernde Schiffe halten Hörwache auf UKW-Kanal 13 und 16 und lassen das AIS eingeschaltet (Stand 2025). Im Hafen selbst reicht der Raum nicht zum Schwojen großer Schiffe.
 
-Ankerplätze und Liegeplätze für Yachten in Venedig (Sant'Elena, Lido, Certosa) sowie die örtlichen Ankerverbote liegen für diesen Stand nicht belegt vor.
+Für Ankerplätze und Liegeplätze für Yachten in Venedig (Sant'Elena, Lido, Certosa) sowie die örtlichen Ankerverbote liegen für diesen Stand keine belegten Angaben vor.
 
-Im offenen Golf, auf dem Weg von Venedig nach Istrien, führt das amerikanische Planungshandbuch Pub. 140 (Stand 2026) ein Sprengstoffversenkungsgebiet auf: Es reicht 5 sm um 45°15,0′N 13°00,0′E. Wer dort ankert, fischt oder taucht, riskiert Kontakt mit Altmunition. Das Gebiet ist in der Seekarte zu prüfen und weiträumig zu umfahren; ob es heute noch gilt, steht im Handbuch nicht.
+Im offenen Golf, auf dem Weg von Venedig nach Istrien, liegt ein Sprengstoffversenkungsgebiet (Stand 2026): Es reicht 5 sm um 45°15'N, 13°00'E. Wer dort ankert, fischt oder taucht, riskiert Kontakt mit Altmunition. Das Gebiet ist in der Seekarte zu prüfen und weiträumig zu umfahren; ob es heute noch gilt, ist nicht belegt.

@@ -35,7 +35,7 @@ Porto di Lido (45°25'N, 12°26'E), auch Porto di Venezia genannt, ist die nörd
 
 Die Stadt, 3,5 sm westlich der Einfahrt, ist von See meist verdeckt. Über sie ragt der große Glockenturm von San Marco mit grünlicher Spitze, eine gute Landmarke. Auffällig ist auch das Hotel Excelsior mit zwei Kuppeln am Strand, 2 sm südsüdwestlich der Einfahrt. Auf der Nordspitze von San Nicolò di Lido steht eine stillgelegte Signalstation.
 
-Auf dem Kopf des Nordwellenbrechers steht eine schwarz-weiß karierte Pagode mit zwei Balkonen, 25 m hoch, mit Racon. Ihr Feuer zeigt L Fl(2) W 12s, Feuerhöhe 26 m, Tragweite 15 sm; der Kopf des Südwellenbrechers Fl(2) R 8s (Stand 2025). Rund 2,3 sm südöstlich des Nordwellenbrechers liegt eine Ansteuerungstonne; Leuchttonnen bezeichnen das Fahrwasser. Eine Richtfeuerlinie führt in den Kanal: das Oberfeuer auf einem 35 m hohen Turm auf Murano, 3,8 sm nordwestlich der Einfahrt, zeigt Oc W 6s, Feuerhöhe 37 m, Tragweite 17 sm; das Unterfeuer steht an der inneren Kanalbiegung (Stand 2025).
+Auf dem Kopf des Nordwellenbrechers steht eine schwarz-weiß karierte Pagode mit zwei Balkonen, 25 m hoch, mit Racon. Ihr Feuer zeigt L.Fl(2)W 12 s, Feuerhöhe 26 m, Tragweite 15 sm; der Kopf des Südwellenbrechers Fl(2)R 8 s (Stand 2025). Rund 2,3 sm südöstlich des Nordwellenbrechers liegt eine Ansteuerungstonne; Leuchttonnen bezeichnen das Fahrwasser. Eine Richtfeuerlinie führt in den Kanal: das Oberfeuer auf einem 35 m hohen Turm auf Murano, 3,8 sm nordwestlich der Einfahrt, zeigt Oc.W 6 s, Feuerhöhe 37 m, Tragweite 17 sm; das Unterfeuer steht an der inneren Kanalbiegung (Stand 2025).
 
 #### Strom und Wasserstand
 

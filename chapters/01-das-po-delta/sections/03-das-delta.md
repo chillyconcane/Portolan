@@ -39,7 +39,7 @@ Die Flussablagerungen haben das Delta rund 15 sm über die ursprüngliche Küste
 
 Punta della Maestra (44°58'N, 12°32'E) ist der östlichste Teil des Deltas: eine flache, unscharf begrenzte Sumpfspitze aus vielen kleinen Inseln. Bäume nahe der Spitze sind aus etwa 5 sm zu sehen. Auf der Nordseite mündet der Po della Pila, der östliche Arm des Po Grande. Rund 2 sm westsüdwestlich steht neben einem weißen Gebäude ein 250 m hoher Schornstein, der weithin auffällt.
 
-Am Nordufer der mittleren Mündung steht ein weißer runder Turm von 45 m mit Racon. Das Feuer zeigt Fl(3) W 20s, Feuerhöhe 47 m, Tragweite 25 sm (Stand 2025). Rund 2,5 sm östlich bezeichnet eine befeuerte Bake die Küstenbank, Q(3) W 10s (Stand 2025).
+Am Nordufer der mittleren Mündung steht ein weißer runder Turm von 45 m mit Racon. Das Feuer zeigt Fl(3)W 20 s, Feuerhöhe 47 m, Tragweite 25 sm (Stand 2025). Rund 2,5 sm östlich bezeichnet eine befeuerte Bake die Küstenbank, Q(3)W 10 s (Stand 2025).
 
 ![Leuchtfeuer Punta della Maestra, schematische Zeichnung](images/sec-01-03-das-delta/zeichnung-punta-della-maestra-light.png)
 

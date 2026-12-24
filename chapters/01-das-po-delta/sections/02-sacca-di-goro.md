@@ -35,4 +35,4 @@ Der Ort Goro liegt 1 sm landeinwärts vom Kopf der Bucht, Gorino 1 sm landeinwä
 
 Dicht östlich der Bucht mündet der Po di Goro. Auf der Südwestseite seiner Mündung steht ein Feuer auf einem 24 m hohen Bauwerk. Unmittelbar nordöstlich davon mündet der Po della Gnocca, auch Donzella genannt, mit zwei Armen.
 
-Die Rada di Goro südlich der Sacca schützt bei allen Winden außer aus Süd bis Ost; bei diesen Winden wird die Reede gefährlich. Der beste Ankerplatz liegt auf 8 m etwa 3,5 sm südwestlich des Feuers am Po di Goro, auf Schlick und Ton mit überall gutem Halt. Das Fahren im Hafen von Goro und in den vorgelagerten Flachs gilt allgemein auch für kleine Fahrzeuge als unsicher.
+Die Rada di Goro südlich der Sacca schützt bei allen Winden außer aus Süd bis Ost; bei diesen Winden wird die Reede gefährlich. Der beste Ankerplatz liegt auf 8 m etwa 3,5 sm südwestlich des Feuers am Po di Goro, auf Schlick und Ton mit überall gutem Halt. Das Fahren im Hafen von Goro und in den vorgelagerten Untiefen gilt allgemein auch für kleine Fahrzeuge als unsicher.

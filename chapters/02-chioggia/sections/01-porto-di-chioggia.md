@@ -35,7 +35,7 @@ Porto di Chioggia (45°14'N, 12°18'E) ist die südliche der drei Einfahrten in 
 
 #### Ansteuerung
 
-Von See sieht man meist zuerst den Campanile von Pellestrina, 2 sm nördlich der Einfahrt, und den hohen rötlichen Campanile der Kathedrale am Südende von Chioggia. Näher heran werden die beiden Forts an den inneren Enden der Wellenbrecher deutlich. Das südliche, Forte San Felice, trägt das Hauptfeuer: L Fl(2) W 10s, Feuerhöhe 20 m, Tragweite 15 sm (Stand 2025). Die Köpfe der Wellenbrecher zeigen Fl G 3s (Nord) und Fl(2) R 10s (Süd), jeweils 11 m (Stand 2025). Befeuerte Baken und Leuchttonnen bezeichnen das Fahrwasser; in der Einfahrt sind 8,4 m. Vor den Wellenbrecherköpfen liegen Unterwasserfelsen.
+Von See sieht man meist zuerst den Campanile von Pellestrina, 2 sm nördlich der Einfahrt, und den hohen rötlichen Campanile der Kathedrale am Südende von Chioggia. Näher heran werden die beiden Forts an den inneren Enden der Wellenbrecher deutlich. Das südliche, Forte San Felice, trägt das Hauptfeuer: L.Fl(2)W 10 s, Feuerhöhe 20 m, Tragweite 15 sm (Stand 2025). Die Köpfe der Wellenbrecher zeigen Fl.G 3 s (Nord) und Fl(2)R 10 s (Süd), jeweils 11 m (Stand 2025). Befeuerte Baken und Leuchttonnen bezeichnen das Fahrwasser; in der Einfahrt sind 8,4 m. Vor den Wellenbrecherköpfen liegen Unterwasserfelsen.
 
 Bei 45°11,1'N, 12°27,6'E liegt ein Wrack mit 17 m Wassertiefe darüber.
 

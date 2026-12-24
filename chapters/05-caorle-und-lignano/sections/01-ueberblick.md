@@ -33,4 +33,4 @@ Vom Porto di Lido bis Punta del Tagliamento verläuft die Küste flach und sandi
 
 Die Häfen dieses Kapitels liegen an Fluss- und Lagunenmündungen: Piave Vecchia am Sile, Cortellazzo am Piave, Santa Margherita di Caorle an der Livenza, Falconera und Baseleghe an den Ausgängen der Laguna di Caorle und Lignano an der Laguna di Marano. Barren und Untiefen schränken die meisten Einfahrten auf kleine Fahrzeuge mit wenig Tiefgang ein. Entlang der Küste liegen mehrere gestrandete Wracks.
 
-Die Feuer von Piave Vecchia, Caorle und Punta del Tagliamento gliedern die Küste bei Nacht. Ansteuerung, Tiefen und Gefahren stehen bei den einzelnen Orten.
+Die Feuer von Piave Vecchia, Caorle und Punta del Tagliamento gliedern die Küste bei Nacht.

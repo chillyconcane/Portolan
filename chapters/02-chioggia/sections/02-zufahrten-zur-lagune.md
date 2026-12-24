@@ -33,7 +33,7 @@ Die Lagune von Venedig hat drei Einfahrten: Porto di Chioggia im Süden (Abschni
 
 #### Verkehrstrennungsgebiet
 
-Etwa 9 sm nordöstlich der Brentamündung liegt ein Verkehrstrennungsgebiet mit Ein- und Ausfahrwegen zu allen drei Einfahrten und einem Kreisverkehr; seine Lage zeigt die Seekarte. Für Schiffe von und nach den Häfen Venedigs ist es vorgeschrieben. Vor den Einfahrten von Malamocco und Lido steht je eine Ansteuerungsbake mit Fl W 10s, Feuerhöhe 7 m (Stand 2025).
+Etwa 9 sm nordöstlich der Brentamündung liegt ein Verkehrstrennungsgebiet mit Ein- und Ausfahrwegen zu allen drei Einfahrten und einem Kreisverkehr; seine Lage zeigt die Seekarte. Für Schiffe von und nach den Häfen Venedigs ist es vorgeschrieben. Vor den Einfahrten von Malamocco und Lido steht je eine Ansteuerungsbake mit Fl.W 10 s, Feuerhöhe 7 m (Stand 2025).
 
 #### Sperr- und Verbotsgebiete
 

@@ -41,7 +41,7 @@ Der Canale San Leonardo ist auf 14 m gebaggert und führt von der Einfahrt 3 sm 
 
 Landmarken sind der schlanke, spitze Campanile von Sant'Antonio 3,4 sm südsüdwestlich der Einfahrt, eine Kirche in Volta 1,2 sm südsüdwestlich und der Campanile von Malamocco 2,4 sm nordnordöstlich. Über allen Türmen der Lagune steht der Glockenturm von San Marco. Die Abfackelflamme der Raffinerie Marghera, 9 sm nordwestlich, ist von See sichtbar; näher heran erkennt man den Glockenturm auf der Isola Poveglia, 0,6 sm nordwestlich von Malamocco.
 
-An der Nordseite der Einfahrt, 1,4 sm westnordwestlich des Nordmolenkopfs, steht das Feuer Forte Rocchetta auf einem 23 m hohen Bauwerk: Fl(3) W 12s, Feuerhöhe 25 m, Tragweite 16 sm (Stand 2025). Dicht nördlich davon steht ein pilzförmiger Lotsenturm mit Leitfeuer. Ein Turm 0,7 sm westnordwestlich bildet mit dem Feuer eine Richtlinie für den Einfahrtskanal. Die Molenköpfe zeigen Fl G 5s (Nord) und Fl R 3s (Süd), befeuerte Gelenkbaken bezeichnen das Fahrwasser (Stand 2025). Vor der Einfahrt steht eine Ansteuerungsbake mit Fl W 10s.
+An der Nordseite der Einfahrt, 1,4 sm westnordwestlich des Nordmolenkopfs, steht das Feuer Forte Rocchetta auf einem 23 m hohen Bauwerk: Fl(3)W 12 s, Feuerhöhe 25 m, Tragweite 16 sm (Stand 2025). Dicht nördlich davon steht ein pilzförmiger Lotsenturm mit Leitfeuer. Ein Turm 0,7 sm westnordwestlich bildet mit dem Feuer eine Richtlinie für den Einfahrtskanal. Die Molenköpfe zeigen Fl.G 5 s (Nord) und Fl.R 3 s (Süd), befeuerte Gelenkbaken bezeichnen das Fahrwasser (Stand 2025). Vor der Einfahrt steht eine Ansteuerungsbake mit Fl.W 10 s.
 
 #### Strom
 
