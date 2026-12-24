@@ -35,3 +35,7 @@ Die Île de Gargalo (Île de Gargalu, 42°22′N 8°33′E) liegt 0,5 sm südsü
 ### Elbo
 
 Die Baie d'Elbo schneidet zwischen der Pointe Palazzo und der Pointe Nera, 1 sm östlich, in die Küste. Am Ende einer kleinen Einbuchtung an ihrem Südufer liegt der Sandstrand Marine d'Elbo mit einigen Gebäuden, ein wichtiger Ort der Langustenfischerei. Das 31 m hohe Îlot Pori liegt 0,5 sm ostnordöstlich der Pointe Nera; dicht östlich davon öffnet sich die Baie de Focolara mit hohen Kliffs. 3,7 sm nordöstlich der Pointe Palazzo steht der 407 m hohe Sommet Mufrareccia; vor einer Spitze 0,8 sm nordwestlich davon liegen Les Scoglietti, Felsen bis 4,3 m hoch, umgeben von unreinem Grund und überspülten Felsen.
+
+### Ankerverbote und Zeitregeln
+
+Maßgeblich ist die Verordnung des Seepräfekten für das Mittelmeer Nr. 017/2000, die die Verordnung 15/99 ersetzt. Danach ist das Ankern im gesamten Meeresteil der Reserve zwischen Sonnenuntergang und Sonnenaufgang verboten. In der Vollreserve und im Goulet de Gargalu gilt das Verbot Tag und Nacht. Das Anlanden ist in der ganzen Reserve untersagt. Um die Nistplätze des Fischadlers ist die Fahrt vom 1. Mai bis 31. Juli in einem Umkreis von 250 m verboten. Die Koordinaten der Sperrfläche stehen in der Anlage der Verordnung; das Buch gibt sie nicht wieder.
