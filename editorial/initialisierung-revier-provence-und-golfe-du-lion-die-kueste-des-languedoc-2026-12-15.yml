@@ -8,6 +8,7 @@ befunde:
     Einfahrtstiefen, Gastplätze, Versorgung und Kontakt; die Quelle nennt nur Lage und Schutz.
   richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -15,6 +16,7 @@ befunde:
   befund: 'Windpark EOLMED: Betriebsstand und Kennzeichnung nach Inbetriebnahme nicht bestätigt.'
   richtung: Im Nachlauf Préfecture maritime (Avurnav) prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -22,6 +24,7 @@ befunde:
   befund: 'Sète: Yachthafen und Gastliegeplätze im Text nicht beschrieben; Brückenöffnungen im Canal Maritime fehlen.'
   richtung: Im Nachlauf Hafenseite Sète und Brückenzeiten prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-04-02-la-grande-motte
   art: fakt
