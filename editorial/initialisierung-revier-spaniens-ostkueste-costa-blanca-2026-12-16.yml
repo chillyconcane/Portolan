@@ -15,6 +15,7 @@ befunde:
   befund: Auflagen im Meeresschutzgebiet Serra Gelada und im Schutzgebiet Cap de Sant Antoni nicht im Einzelnen beschrieben.
   richtung: Aktuelle Regeln der Generalitat Valenciana (Parque Natural Serra Gelada, Reserva marina Cabo de San Antonio) einarbeiten.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -38,3 +39,4 @@ befunde:
   befund: Lotsenposition Dénia in Pub. 131 mit 8°53′ E offensichtlich verdruckt.
   richtung: Richtige Position bei Puertos del Estado oder in der Seekarte nachsehen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
