@@ -5,9 +5,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Häufigkeit von Scirocco und Mistral-Ausläufern in der Straße von Sizilien nicht belegt.
-  richtung: Klimadaten (z. B. Aeronautica Militare) nachschlagen und einen Satz ergänzen.
+  richtung: 'Klimadaten (z. B. Aeronautica Militare) nachschlagen und einen Satz ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 und Pub. 140 enthalten keine Klimawerte für die Straße von Sizilien; Wetterdienstdaten (Aeronautica Militare, Malta Met Office) sind nicht ausgewertet. Für Luqa (Malta) steht eine Statistik im Text.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-03-04-strasse-von-messina
   art: fakt
@@ -43,9 +43,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Hafengebühren in Malta, vorübergehende Verwendung für Yachten aus Drittstaaten und Regeln für Crew ohne Visum fehlen.
-  richtung: Bei Transport Malta und dem maltesischen Zoll nachschlagen.
+  richtung: 'Bei Transport Malta und dem maltesischen Zoll nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Zoll und vorübergehende Verwendung sind im Text belegt, Hafengebühren stehen nach 5.5; zu Crew ohne Visum liegt keine amtliche Quelle im Projekt vor (Transport Malta und Zoll nicht ausgewertet).'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-06-01-meeresschutzgebiete
   art: fakt
@@ -61,9 +61,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Liste der Sperrgebiete für die Badesaison 2026 in Malta fehlt.
-  richtung: Bekanntmachungen von Transport Malta für 2026 durchsehen.
+  richtung: 'Bekanntmachungen von Transport Malta für 2026 durchsehen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Fundstelle ist im Text benannt (Transport Malta, Local Notices to Mariners Nr. 76/2026 mit Änderungen 86, 130, 187/2026), aber das PDF mit den Koordinaten der Schwimmbereiche war nicht lesbar (Download blockiert, Browser-Nachlauf 23.12.2026); die Liste fehlt weiter.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-03-03-strom-an-den-kuesten
   art: fakt
