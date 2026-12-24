@@ -1,0 +1,65 @@
+bericht: editorial/lektorat-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: '1.1 Mytilini: Ausführlichkeit „strecken“: Wichtigster Hafen des Bandes, aber ohne Angaben zu Wetterschutz im Südhafen, Versorgung (Wasser, Strom, Treibstoff) und Gastliegeplätzen der Marina; Ansteuerung, Regeln und Formalitäten sind vorhanden.'
+  richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenamts- und Marinaverzeichnisquellen ergänzen, nie Fülltext; fehlt die Quelle, „nicht belegt (Stand 12/2026)“ setzen und als „knapp, Quellen ausgeschöpft“ vermerken. Danach nur 1.1 erneut Struktur.'
+  status: offen
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Sedousa: ein Satz (unter 25 Wörter). Ausführlichkeit „knapp, Quellen ausgeschöpft“: Pub. 132 und List of Lights nennen nur Höhe, Lage und Umgebung.'
+  richtung: Kein Strecken ohne neue Quelle; hindert das Bestehen nicht.
+  status: entschieden
+- id: b-003
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  art: aufbau
+  schweregrad: gering
+  befund: 'Kap Fournia: ein Satz (unter 25 Wörter). Ausführlichkeit „knapp, Quellen ausgeschöpft“: Pub. 132 beschreibt das Kap nur als Nordwestende der klippigen Küste.'
+  richtung: Kein Strecken ohne neue Quelle; hindert das Bestehen nicht.
+  status: entschieden
+- id: b-004
+  abschnitt: sec-05-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: 'Mithymna: „Bei Ostwind ankert man“ und „Im Sommer weht der Wind meist aus Nord und Ost und setzt Schwell“ stehen ohne Verbindung nebeneinander und wirken widersprüchlich.'
+  richtung: 'Entschieden 24.12.2026: gegen Pub. 132, Abschn. 20.13, S. 296, geprüft; der Text gibt die Quelle sinngemäß wieder, keine Änderung ohne neue Quelle.'
+  status: entschieden
+- id: b-005
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Feuerkennungen (#1102): 22 Stellen in 9 Abschnitten in alter Schreibweise („Fl W 3s“, „Fl(2) W 12s“, „F R“, „Q G“).'
+  richtung: Auf die bandweite Zielform gebracht (`Fl.W 3 s`, `Fl(2)W 12 s`, `F.R`, `Q.G`); Werte unverändert.
+  status: erledigt
+- id: b-006
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Perama: Anleger ohne Hinweis zu Tiefen und Liegeplätzen; in den übrigen Abschnitten steht die Kennzeichnung nach E11.'
+  richtung: 'Erledigt 24.12.2026: „Tiefen und Liegeplätze am Anleger sind nicht belegt (Stand 12/2026)“ ergänzt (gleich für Sigri 4.1 und Mithymna 5.1).'
+  status: erledigt
+- id: b-007
+  abschnitt: sec-05-02-petra-und-nordwestkueste
+  art: sprache
+  schweregrad: gering
+  befund: 'Makris Gialos: „5 sm südlich der Insel Panagia“ nennt die Insel vor ihrer Einführung unter Tokmakia.'
+  richtung: 'Erledigt: Verweis „(siehe Tokmakia)“ ergänzt.'
+  status: erledigt
+- id: b-008
+  abschnitt: sec-03-02-strom-und-ankerraum
+  art: sprache
+  schweregrad: gering
+  befund: '„läuft der Gezeitenstrom meist mit bis 1,5 kn“ ist holprig.'
+  richtung: 'Erledigt: „mit bis zu 1,5 kn“.'
+  status: erledigt
+- id: b-009
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 'Bandbeschreibung nennt die Westküste „karg“; im Buch steht davon nichts (steil, klippig).'
+  richtung: 'Erledigt: „an der steilen Westküste“.'
+  status: erledigt

@@ -30,6 +30,6 @@ Der Golf von Kalloni (39°05′N 26°05′E) greift als landumschlossener Golf i
 
 ### Einfahrt von Kalloni
 
-Die Einfahrt liegt zwischen Kap Vromousa (Kalloni) und dem 0,5 sm nordwestlich gelegenen Kap Makara. Eine große flache Bank und das Inselchen Garbia (Vrachonisis Kalloni) engen sie ein; die Insel ist von Felsen umgeben, und an ihrem Nordende zeigt ein Feuer Fl W 3s, 23 m, 6 sm (Stand 2025). 1 sm ostnordöstlich von Kap Vromousa steht der runde, auffällige Lowestoft Hill.
+Die Einfahrt liegt zwischen Kap Vromousa (Kalloni) und dem 0,5 sm nordwestlich gelegenen Kap Makara. Eine große flache Bank und das Inselchen Garbia (Vrachonisis Kalloni) engen sie ein; die Insel ist von Felsen umgeben, und an ihrem Nordende zeigt ein Feuer Fl.W 3 s, 23 m, 6 sm (Stand 2025). 1 sm ostnordöstlich von Kap Vromousa steht der runde, auffällige Lowestoft Hill.
 
 Nördlich der Insel führt ein 200 m breiter Weg mit mindestens 6,7 m im Fahrwasser. Die Hauptzufahrt verläuft östlich der Insel; ihr Fahrwasser ist an der engsten Stelle nur 64 m breit, aber mindestens 17 m tief und durch Tonnen und Baken bezeichnet. Nach Voranmeldung stehen örtliche Lotsen bereit; sie steigen rund 0,3 sm südwestlich der Einfahrt zu.

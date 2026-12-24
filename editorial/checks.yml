@@ -1,0 +1,72 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:48'
+  commit: 838cc80c2e62f58af04cef95e7fe9e912ab6a85a
+  digests:
+    sec-01-01-ueberblick: sha256:91d6785f64f32658
+    sec-01-02-landmarken-und-kuestenfortsetzung: sha256:cecb2bf44b0d7965
+    sec-02-01-ueberblick: sha256:f0112f895de8d3cd
+    sec-02-02-inneres-becken-und-suedliches-vorfeld: sha256:702b09bfd0c33bc6
+    sec-03-01-ueberblick: sha256:f78becfcf482aa1f
+    sec-03-02-strom-und-ankerraum: sha256:c9c4734989df31c6
+    sec-04-01-ueberblick: sha256:1542477b1f1af704
+    sec-04-02-skala-eresou-und-offene-suedkueste: sha256:c13b9da144c65d46
+    sec-05-01-ueberblick: sha256:b7ec02f056683ec0
+    sec-05-02-petra-und-nordwestkueste: sha256:999a5a15c9b2e5ad
+    sec-06-01-ueberblick: sha256:def7350b3c6cc829
+    mat-vorwort: sha256:317a6589e4827ea5
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-002
+  kind: language
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:48'
+  commit: 838cc80c2e62f58af04cef95e7fe9e912ab6a85a
+  digests:
+    sec-01-01-ueberblick: sha256:91d6785f64f32658
+    sec-01-02-landmarken-und-kuestenfortsetzung: sha256:cecb2bf44b0d7965
+    sec-02-01-ueberblick: sha256:f0112f895de8d3cd
+    sec-02-02-inneres-becken-und-suedliches-vorfeld: sha256:702b09bfd0c33bc6
+    sec-03-01-ueberblick: sha256:f78becfcf482aa1f
+    sec-03-02-strom-und-ankerraum: sha256:c9c4734989df31c6
+    sec-04-01-ueberblick: sha256:1542477b1f1af704
+    sec-04-02-skala-eresou-und-offene-suedkueste: sha256:c13b9da144c65d46
+    sec-05-01-ueberblick: sha256:b7ec02f056683ec0
+    sec-05-02-petra-und-nordwestkueste: sha256:999a5a15c9b2e5ad
+    sec-06-01-ueberblick: sha256:def7350b3c6cc829
+    mat-vorwort: sha256:317a6589e4827ea5
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-003
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:48'
+  commit: 838cc80c2e62f58af04cef95e7fe9e912ab6a85a
+  digests:
+    sec-01-01-ueberblick: sha256:91d6785f64f32658
+    sec-01-02-landmarken-und-kuestenfortsetzung: sha256:cecb2bf44b0d7965
+    sec-02-01-ueberblick: sha256:f0112f895de8d3cd
+    sec-02-02-inneres-becken-und-suedliches-vorfeld: sha256:702b09bfd0c33bc6
+    sec-03-01-ueberblick: sha256:f78becfcf482aa1f
+    sec-03-02-strom-und-ankerraum: sha256:c9c4734989df31c6
+    sec-04-01-ueberblick: sha256:1542477b1f1af704
+    sec-04-02-skala-eresou-und-offene-suedkueste: sha256:c13b9da144c65d46
+    sec-05-01-ueberblick: sha256:b7ec02f056683ec0
+    sec-05-02-petra-und-nordwestkueste: sha256:999a5a15c9b2e5ad
+    sec-06-01-ueberblick: sha256:def7350b3c6cc829
+    mat-vorwort: sha256:317a6589e4827ea5
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 1

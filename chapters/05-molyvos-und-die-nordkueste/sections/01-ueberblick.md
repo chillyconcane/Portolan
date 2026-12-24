@@ -26,8 +26,8 @@ Klippiges Kap mit Sektorenfeuer; Bootshafen hinter gebogenem Wellenbrecher; Reed
 
 ### Kap Molyvos
 
-Kap Molyvos ist ein klippiges, unregelmäßiges Kap. Sein Feuer steht auf einer Landspitze 1 sm nordöstlich des Westendes des Kaps und zeigt LFl WG 10s, 27 m, 12/8 sm: weiß von 068° bis 219°, grün bis 239°, weiß bis 263° (Stand 2025). Eine Abwasserleitung beginnt 0,6 sm südwestlich des Kaps am Ufer und reicht 330 m nach Westen unter Wasser.
+Kap Molyvos ist ein klippiges, unregelmäßiges Kap. Sein Feuer steht auf einer Landspitze 1 sm nordöstlich des Westendes des Kaps und zeigt LFl.WG 10 s, 27 m, 12/8 sm: weiß von 068° bis 219°, grün bis 239°, weiß bis 263° (Stand 2025). Eine Abwasserleitung beginnt 0,6 sm südwestlich des Kaps am Ufer und reicht 330 m nach Westen unter Wasser.
 
 ### Mithymna
 
-An der Südostseite des Kaps liegt ein kleiner Bootshafen hinter einem gebogenen Wellenbrecher; am Kopf zeigt ein Feuer Fl R 3s, 7 m, 3 sm (Stand 2025). Bei Ostwind ankert man auf der Reede vor Mithymna, das am Kopf einer kleinen Bucht an der Südseite des Kaps liegt, auf 18 bis 37 m. Die Tiefe nimmt seewärts rasch zu. Im Sommer weht der Wind meist aus Nord und Ost und setzt Schwell auf die Reede. Zuständig ist die Hafenstation Mithymna. Mithymna ist keine Grenzübergangsstelle der EU; einklarieren kann man im Sommer im nahen Petra, sonst in Mytilini.
+An der Südostseite des Kaps liegt ein kleiner Bootshafen hinter einem gebogenen Wellenbrecher; am Kopf zeigt ein Feuer Fl.R 3 s, 7 m, 3 sm (Stand 2025). Bei Ostwind ankert man auf der Reede vor Mithymna, das am Kopf einer kleinen Bucht an der Südseite des Kaps liegt, auf 18 bis 37 m. Die Tiefe nimmt seewärts rasch zu. Im Sommer weht der Wind meist aus Nord und Ost und setzt Schwell auf die Reede. Tiefen und Liegeplätze im Bootshafen sind nicht belegt (Stand 12/2026). Zuständig ist die Hafenstation Mithymna. Mithymna ist keine Grenzübergangsstelle der EU; einklarieren kann man im Sommer im nahen Petra, sonst in Mytilini.

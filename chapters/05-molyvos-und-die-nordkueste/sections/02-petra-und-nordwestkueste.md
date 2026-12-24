@@ -30,7 +30,7 @@ Das Inselchen Petra liegt etwa 0,5 sm vor der Küste, 2,5 sm südwestlich von Ka
 
 ### Gavathas
 
-Das felsige Inselchen Gavathas liegt etwa 0,8 sm vor der Küste, 6 sm westsüdwestlich von Petra. Es zeigt Fl W 2s, 15 m, 4 sm (Stand 2025). Bis 0,3 sm um die Insel herum ist es weniger als 10 m tief.
+Das felsige Inselchen Gavathas liegt etwa 0,8 sm vor der Küste, 6 sm westsüdwestlich von Petra. Es zeigt Fl.W 2 s, 15 m, 4 sm (Stand 2025). Bis 0,3 sm um die Insel herum ist es weniger als 10 m tief.
 
 ### Kap Fournia
 
@@ -38,11 +38,11 @@ Kap Fournia (Ordymnos), 5 sm westlich von Gavathas, ist das Nordwestende der kli
 
 ### Makris Gialos
 
-Auf der östlichen Nordküste öffnet sich 7,5 sm südöstlich von Kap Skamnia die große Bucht Makris Gialos; vor ihrem Kopf ankert man. Im Südteil der Bucht liegt 0,6 sm vor dem Ufer Prassologos, zwei kleine Inselchen mit einem Riff. Rund 0,8 sm landeinwärts vom Südufer, 5 sm südlich der Insel Panagia, steht ein Funkfeuer.
+Auf der östlichen Nordküste öffnet sich 7,5 sm südöstlich von Kap Skamnia die große Bucht Makris Gialos; vor ihrem Kopf ankert man. Im Südteil der Bucht liegt 0,6 sm vor dem Ufer Prassologos, zwei kleine Inselchen mit einem Riff. Rund 0,8 sm landeinwärts vom Südufer, 5 sm südlich der Insel Panagia (siehe Tokmakia), steht ein Funkfeuer.
 
 ### Tokmakia
 
-Den Nordteil der Bucht Makris Gialos belegen die Inseln und Felsen der Gruppe Tokmakia. Ihr äußerstes, nordöstliches Inselchen Panagia trägt am Ostende einen Gittermast mit Fl W 10s, 22 m, 7 sm (Stand 2025).
+Den Nordteil der Bucht Makris Gialos belegen die Inseln und Felsen der Gruppe Tokmakia. Ihr äußerstes, nordöstliches Inselchen Panagia trägt am Ostende einen Gittermast mit Fl.W 10 s, 22 m, 7 sm (Stand 2025).
 
 ### Muselim-Kanal
 

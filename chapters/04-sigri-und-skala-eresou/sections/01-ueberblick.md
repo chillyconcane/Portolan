@@ -26,11 +26,11 @@ Kap Saratsina steil mit Feuer, von Westen schwer auszumachen; Megalonisi mit wei
 
 ### Kap Saratsina
 
-Kap Saratsina, das Westende von Lesbos, ist ein steiler, 53 m hoher Klippenvorsprung. Von Süden fällt das Kap durch seinen jähen Abbruch auf; von Westen verschmilzt es mit dem hohen Land dahinter und ist schwer auszumachen. Die See hat es stellenweise unterspült, vor seinem Nordwestende liegt Geröll abgestürzter Klippen. Das Feuer zeigt Fl WR 3s, 23 m, 5/3 sm (Stand 2025).
+Kap Saratsina, das Westende von Lesbos, ist ein steiler, 53 m hoher Klippenvorsprung. Von Süden fällt das Kap durch seinen jähen Abbruch auf; von Westen verschmilzt es mit dem hohen Land dahinter und ist schwer auszumachen. Die See hat es stellenweise unterspült, vor seinem Nordwestende liegt Geröll abgestürzter Klippen. Das Feuer zeigt Fl.WR 3 s, 23 m, 5/3 sm (Stand 2025).
 
 ### Megalonisi
 
-Megalonisi (Nisiopi, 39°13′N 25°50′E) ist 62 m hoch, ihre Westseite bilden auffällige weiße Klippen. Dort steht ein auffälliger runder Turm mit Wohnhaus und dem Feuer Fl(2) W 15s, 53 m, 21 sm (Stand 2025). Die Insel bildet mit dem umgebenden Seegebiet das Westende des Versteinerten Waldes; das Naturkundemuseum in Sigri betreibt hier den Meerespark Nisiopi, den ersten marinen Fossilpark Griechenlands.
+Megalonisi (Nisiopi, 39°13′N 25°50′E) ist 62 m hoch, ihre Westseite bilden auffällige weiße Klippen. Dort steht ein auffälliger runder Turm mit Wohnhaus und dem Feuer Fl(2)W 15 s, 53 m, 21 sm (Stand 2025). Die Insel bildet mit dem umgebenden Seegebiet das Westende des Versteinerten Waldes; das Naturkundemuseum in Sigri betreibt hier den Meerespark Nisiopi, den ersten marinen Fossilpark Griechenlands.
 
 ### Sedousa
 
@@ -38,6 +38,6 @@ Sedousa, 43 m hoch, liegt 0,9 sm südwestlich von Megalonisi und ist von einer f
 
 ### Sigri
 
-Die Bucht von Sigri greift zwischen Kap Saratsina und einer Landspitze 2,5 sm nördlich in die Küste; Megalonisi und Sedousa schützen sie nach Westen. Ein schmaler Weg führt nördlich um Megalonisi herum hinein. Die Hauptzufahrt verläuft südlich der Insel und lässt sich beiderseits von Sedousa ansteuern. Das Dorf Sigri steht an der Ostseite der Bucht hinter einem kleinen Fischerhafen. Mit Ortskenntnis ankert man in der Bucht auf 20 m, etwa 0,3 sm westnordwestlich einer Festungsruine am Westende des Orts. Zuständig ist die Hafenstation Sigri.
+Die Bucht von Sigri greift zwischen Kap Saratsina und einer Landspitze 2,5 sm nördlich in die Küste; Megalonisi und Sedousa schützen sie nach Westen. Ein schmaler Weg führt nördlich um Megalonisi herum hinein. Die Hauptzufahrt verläuft südlich der Insel und lässt sich beiderseits von Sedousa ansteuern. Das Dorf Sigri steht an der Ostseite der Bucht hinter einem kleinen Fischerhafen; Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026). Mit Ortskenntnis ankert man in der Bucht auf 20 m, etwa 0,3 sm westnordwestlich einer Festungsruine am Westende des Orts. Zuständig ist die Hafenstation Sigri.
 
 Die Westhalbinsel mit Sigri, Eresos und Antissa bildet das Natura-2000-Gebiet GR4110003 von rund 20.800 ha. Es umfasst den Versteinerten Wald; die Fossilfundstelle am Kap von Sigri ist als Naturdenkmal geschützt, und vor der Küste kommt die Mittelmeer-Mönchsrobbe vor.

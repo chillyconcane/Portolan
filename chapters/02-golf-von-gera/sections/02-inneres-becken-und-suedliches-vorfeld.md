@@ -30,8 +30,8 @@ Ortskundige Fahrzeuge ankern überall im Golf von Gera auf 13 bis 18 m Schlick. 
 
 ### Profilaki
 
-Die Insel Profilaki liegt 0,6 sm vor dem Ufer und ist die äußerste Gefahr vor der Südostküste von Lesbos. Ihr Feuer zeigt Fl W 3s, 27 m, 6 sm (Stand 2025).
+Die Insel Profilaki liegt 0,6 sm vor dem Ufer und ist die äußerste Gefahr vor der Südostküste von Lesbos. Ihr Feuer zeigt Fl.W 3 s, 27 m, 6 sm (Stand 2025).
 
 ### Kap Malea
 
-Kap Malea (Agrilia), das Südostende der Insel, ist von einer Landzunge mit einem Überwasserfelsen gesäumt. Das Feuer zeigt Fl(2) W 12s, 52 m, 9 sm, sichtbar von 210° bis 102° (Stand 2025).
+Kap Malea (Agrilia), das Südostende der Insel, ist von einer Landzunge mit einem Überwasserfelsen gesäumt. Das Feuer zeigt Fl(2)W 12 s, 52 m, 9 sm, sichtbar von 210° bis 102° (Stand 2025).

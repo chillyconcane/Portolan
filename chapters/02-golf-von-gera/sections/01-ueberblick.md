@@ -34,4 +34,4 @@ Lotsen gibt es nicht. Bei gutem Wetter und Tageslicht sind die Fahrwasserzeichen
 
 ### Perama
 
-Der kleine Ort Perama steht 3 sm nordwestlich von Kap Kavourolimni am Westufer des Kanals. Am Kopf seines Anlegers stehen zwei feste rote Feuer übereinander, 5 m, 2 sm (Stand 2025). Zuständig ist die Hafenstation Perama Kolpou Geras.
+Der kleine Ort Perama steht 3 sm nordwestlich von Kap Kavourolimni am Westufer des Kanals. Am Kopf seines Anlegers stehen zwei feste rote Feuer übereinander, 5 m, 2 sm (Stand 2025). Tiefen und Liegeplätze am Anleger sind nicht belegt (Stand 12/2026). Zuständig ist die Hafenstation Perama Kolpou Geras.

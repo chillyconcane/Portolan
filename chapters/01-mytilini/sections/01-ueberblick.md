@@ -32,7 +32,7 @@ Lesbos (39°15′N 26°15′E) liegt dicht vor der türkischen Küste und ist du
 
 ### Mytilini
 
-Kap Kastro, das Ostende der kleinen Halbinsel vor der Stadt Mytilini (39°06′N 26°34′E), trägt ein Feuer auf einem auffälligen Bauwerk, Fl(3) W 14s, 21 m, 6 sm, sichtbar von 122° bis 027° (Stand 2025); dicht westlich davon steht die auffällige Festung. Rund 3,5 sm südsüdöstlich des Feuers stehen nahe dem Ufer mehrere Funkmasten beim Flughafen.
+Kap Kastro, das Ostende der kleinen Halbinsel vor der Stadt Mytilini (39°06′N 26°34′E), trägt ein Feuer auf einem auffälligen Bauwerk, Fl(3)W 14 s, 21 m, 6 sm, sichtbar von 122° bis 027° (Stand 2025); dicht westlich davon steht die auffällige Festung. Rund 3,5 sm südsüdöstlich des Feuers stehen nahe dem Ufer mehrere Funkmasten beim Flughafen.
 
 Mytilini hat zwei durch Wellenbrecher geschützte Häfen nördlich und südlich dieser Halbinsel. Der Nordhafen (Vorio Limin) ist nach Nordosten durch einen Wellenbrecher aus teils überspülten Felsblöcken geschützt; er ist flach und dient vor allem Fischern. Der Südhafen (Notio Limin) besteht aus Außen- und Innenbecken. Das Innenbecken hat allgemein 5 bis 8 m und an den Kais bis 5,9 m und wird überwiegend von örtlichen Kleinfahrzeugen genutzt. Das Außenbecken bietet 600 m Kailänge, darunter einen 270 m langen Hauptkai mit 8 m; dort machen Massengut- und Stückgutschiffe bis 160 m Länge und 7,5 m Tiefgang fest.
 
