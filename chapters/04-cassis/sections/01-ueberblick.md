@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.29, S. 178; Feuer Pub. 113 (Nov. 2025) Nr. 6696, 6700, 6704. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafen Cassis nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Parc national; Telefonnummern weichen ab. Keine Freigabe.
+
 ## Manuskript
 
 ### Cassis
@@ -45,3 +47,9 @@ Etwa 4 sm südsüdöstlich von Port-Miou liegt ein Riff, dessen Nordende trocken
 #### Feuer
 
 Banc de la Cassidaigne Fl(2) W 6s, Feuerhöhe 18 m, Tragweite 7 sm, Einzelgefahrzeichen (Stand 2025).
+
+#### Hafen Cassis (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
+
+Der Hafen hat 396 Liegeplätze, davon 20 für Gäste. Die Wassertiefe beträgt im Vorhafen 4 m, in den Becken 3,5 m und am Quai Carnot 1,7 m. Die Capitainerie ist unter Tel. +33 4 42 18 35 90 (Hafenführer) bzw. +33 4 42 32 91 65 (Parc national) erreichbar; die Nummern weichen ab. Tankstelle an Steuerbord bei der Einfahrt. Auf der Reede darf man vor Anker liegen, in der 300-m-Zone vor dem Hafen ist Ankern verboten.

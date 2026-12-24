@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.25 und 9.27, S. 169–171, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 6656, 6674, 6676 geprüft: Pointe d’Endoume mit Îles d’Endoume (Bank unter 10 m, Fort), Felsflecken mit 8,5 m, Banc du Sourdaras mit 1,6 m und Leuchtbake, Notre-Dame de la Garde, Reede nicht empfohlen bei Westwind, Ankergebiete Marseille-Nord, Sainte-Marie und Rade d’Endoume (21 bis 26 m und 11 bis 13 m), Port du Prado, Pointe Rouge sowie die drei Feuer stimmen überein. Der Satz zur Ankerbeschränkung ab 24 m Länge war nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Pointe Rouge nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Parc national; Prado, Madrague, Goudes nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Pointe d'Endoume
@@ -63,6 +65,15 @@ Der große Yachthafen 2 sm nordnordöstlich von Cap Croisette ist durch einen We
 #### Feuer
 
 Wellenbrecher, Kopf Fl(2) G 6s, Feuerhöhe 10 m, Tragweite 6 sm, weißer Turm mit grünem Kopf (Stand 2025).
+
+
+#### Südhäfen (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
+
+**Pointe Rouge:** Der Hafen im Süden der Stadt hat rund 1 200 Liegeplätze und 650 Trockenplätze, eine 30 m breite Einfahrt und 3 bis 7 m Wassertiefe; Capitainerie Tel. +33 4 91 99 75 67. Ein Molenkopf im Norden und ein Wellenbrecher im Westen schützen ihn; nur starker Mistral macht das Einlaufen schwierig, man hält mit Kurs Süd auf die Einfahrt zu.
+
+**Prado, Madrague und Goudes:** Gastplätze, Tiefen und Kontakt sind nicht belegt (Stand 12/2026).
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

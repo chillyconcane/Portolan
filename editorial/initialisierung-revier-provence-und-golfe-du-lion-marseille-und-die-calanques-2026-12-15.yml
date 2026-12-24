@@ -6,18 +6,26 @@ befunde:
   schweregrad: wesentlich
   befund: Yachthäfen (Vieux Port, Prado, Pointe Rouge, Frioul, Madrague, Goudes, Cassis) ohne Gastplätze, Tiefen und Kontakt;
     die Quelle nennt nur Lage und Schutz.
-  richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  richtung: 'Im Nachlauf Hafenseiten der Betreiber lesen. Entschieden 24.12.2026 (Q4.2, E11): Hafendaten Vieux-Port, Pointe
+    Rouge, Frioul und Cassis ergänzt (nicht amtlich); Prado, Madrague und Goudes als „nicht belegt (Stand 12/2026)“ gekennzeichnet;
+    Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-02-calanques-nutzungszonen
   art: fakt
   schweregrad: mittel
   befund: Ankerzonen und Grenzen des Nationalparks (Riou, Sormiou, Morgiou) ohne Koordinaten; Anordnung 2021-099 für Fahrzeuge
     ab 24 m nicht ausgewertet.
-  richtung: Im Nachlauf Nationalparkseite und Anordnung lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Ergänzt nach Parkseite calanques-parcnational.fr/navigation-et-mouillage (Abruf 24.12.2026): Pflichtzonen für Fahrzeuge unter 24 m bei Riou und in der Bucht von Cassis, Pflichtzonen auch in La Ciotat und Saint-Cyr mit Voranmeldung beim Sémaphore du Bec de l''Aigle; Festmachen an gelben Bojen verboten. Nicht ermittelt: Koordinaten der Zonen und der Wortlaut der Anordnung 2021-099 für Fahrzeuge ab 24 m (Seite lieferte nur die Zusammenfassung).'
+  richtung: 'Im Nachlauf Nationalparkseite und Anordnung lesen. Entschieden 24.12.2026 (Q4.2): Regeln für Fahrzeuge ab 24
+    m (Anordnung 099/2021) und Verweise auf 100/2021, 101/2021, 245/2020 im Text; Zonenkoordinaten „nicht belegt (Stand 12/2026)“;
+    Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Ergänzt nach Parkseite calanques-parcnational.fr/navigation-et-mouillage (Abruf 24.12.2026):
+    Pflichtzonen für Fahrzeuge unter 24 m bei Riou und in der Bucht von Cassis, Pflichtzonen auch in La Ciotat und Saint-Cyr
+    mit Voranmeldung beim Sémaphore du Bec de l''Aigle; Festmachen an gelben Bojen verboten. Nicht ermittelt: Koordinaten
+    der Zonen und der Wortlaut der Anordnung 2021-099 für Fahrzeuge ab 24 m (Seite lieferte nur die Zusammenfassung).'
 - id: b-003
   abschnitt: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
   art: fakt
@@ -25,7 +33,8 @@ befunde:
   befund: Lage der Liegezonen Cambara und Sanlafond im Text nicht erklärt.
   richtung: Im Nachlauf Nationalparkseite prüfen.
   status: erledigt
-  quelle: 'Q7/E12 24.12.2026: Lage der Liegezonen: Parkseite calanques-parcnational.fr/navigation-et-mouillage nennt die Calanques de Cambara und Sanlafond im Archipel Frioul (Zone für Fahrzeuge unter 10 m). Text ergänzt.'
+  quelle: 'Q7/E12 24.12.2026: Lage der Liegezonen: Parkseite calanques-parcnational.fr/navigation-et-mouillage nennt die Calanques
+    de Cambara und Sanlafond im Archipel Frioul (Zone für Fahrzeuge unter 10 m). Text ergänzt.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt

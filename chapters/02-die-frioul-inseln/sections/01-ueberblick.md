@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.25, 9.26, S. 170; Feuer Pub. 113 (Nov. 2025) Nr. 6660, 6662, 6664, 6668, 6672. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafen Frioul nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Parc national. Keine Freigabe.
+
 ## Manuskript
 
 ### Île d'If
@@ -57,3 +59,9 @@ Der Hafen wird von der Nordseite der Île Pomègues, der Südseite der Île Rato
 #### Feuer
 
 Feuer (alle Stand 2025): Mole, Kopf Iso G 4s, Feuerhöhe 7 m, Tragweite 4 sm; Basse Saint-Estève Q(6)+LFl W 15s, Feuerhöhe 3 m, Tragweite 4 sm, Süd-Kardinalbake.
+
+#### Hafen Frioul (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
+
+Der Hafen liegt im Südosten zwischen Pomègues und Ratonneau. Die Einfahrt ist 85 m breit und zeigt nach rund 300°. Der Hafen hat 600 Liegeplätze, davon 100 für Gäste, bei 5 bis 6 m Wassertiefe. Er ist gegen Mistral und Westwind geschützt, bei Ostwind steht starker Schwell. Capitainerie am Quai Berry (Tel. +33 4 91 99 76 01, UKW 9): Juli und August 8 bis 18 Uhr, sonst 9 bis 17.30 Uhr. In den Calanques von Cambara und Sanlafond gibt es eine Ankerzone für Boote unter 10 m.
