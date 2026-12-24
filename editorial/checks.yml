@@ -677,104 +677,99 @@ checks:
 - id: pr-031
   kind: structure
   scope:
-  - sec-03-03-rt-zaglav-und-uvala-sapan
-  - sec-03-04-tihi-kanal
-  - sec-04-02-puntarska-draga
-  - sec-04-04-srednja-vrata-und-plavnik
-  - sec-04-05-senjska-vrata
-  - sec-05-01-vinodolski-kanal
-  - sec-05-02-novi-vinodolski
+  - sec-05-03-tihi-kanal
+  - sec-06-01-ueberblick
+  - sec-06-02-cres-stadt
+  - sec-06-03-westkueste-im-kvarner
+  - sec-06-04-ostkueste-im-kvarneric
+  - sec-07-01-losinj
+  - sec-07-02-luka-mali-losinj
+  - sec-07-03-losinjski-kanal-und-osor
+  - sec-07-04-unije-und-srakane
+  - sec-07-05-unijski-kanal
+  - sec-07-06-susak-und-galiola
   date: '2026-12-24'
-  result: passed
-  time: '22:09'
-  commit: a5c5d645eae8a6a0f28920574c84828a705058de
+  result: passed_with_notes
+  time: '22:08'
+  commit: 7cc97f0f5433a038160eb2e5a8704dc60fa5ed7a
   digests:
-    sec-03-03-rt-zaglav-und-uvala-sapan: sha256:e83d7d15e32393f6
-    sec-03-04-tihi-kanal: sha256:631d797b80ac2ab2
-    sec-04-02-puntarska-draga: sha256:869e80781b5d1da1
-    sec-04-04-srednja-vrata-und-plavnik: sha256:ac388d8344e93152
-    sec-04-05-senjska-vrata: sha256:fa4828739d62f83d
-    sec-05-01-vinodolski-kanal: sha256:b1581825add6dce6
-    sec-05-02-novi-vinodolski: sha256:cf49531785e62126
-  report: editorial/lektorat-kvarner-teil2-2026-12-24.md
-  note: 'Q3.3 Teil 2: 7 Abschnitte, Struktur mit Ausführlichkeit bestanden.'
-  notes: 1
+    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
+    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
+    sec-06-02-cres-stadt: sha256:f005601fc5432138
+    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
+    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
+    sec-07-01-losinj: sha256:0af259926a22af7a
+    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
+    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
+    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
+    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
+    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
+  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
+  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
+  notes: 17
 - id: pr-032
-  kind: structure
-  scope:
-  - sec-03-05-malinska-njivice-und-omisalj
-  - sec-04-01-krk-stadt-und-krcki-zaljev
-  - sec-04-03-baska
-  date: '2026-12-24'
-  result: failed
-  time: '22:09'
-  commit: a5c5d645eae8a6a0f28920574c84828a705058de
-  digests:
-    sec-03-05-malinska-njivice-und-omisalj: sha256:312e3d72650e411b
-    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:02406d6e0076770a
-    sec-04-03-baska: sha256:6cce73c666d1963f
-  report: editorial/lektorat-kvarner-teil2-2026-12-24.md
-  note: 'Q3.3 Teil 2: Ausführlichkeit strecken (3.5, 4.1, 4.3).'
-  notes: 4
-- id: pr-033
   kind: language
   scope:
-  - sec-03-03-rt-zaglav-und-uvala-sapan
-  - sec-03-04-tihi-kanal
-  - sec-04-02-puntarska-draga
-  - sec-04-04-srednja-vrata-und-plavnik
-  - sec-04-05-senjska-vrata
-  - sec-05-01-vinodolski-kanal
-  - sec-05-02-novi-vinodolski
-  - sec-03-05-malinska-njivice-und-omisalj
-  - sec-04-01-krk-stadt-und-krcki-zaljev
-  - sec-04-03-baska
+  - sec-05-03-tihi-kanal
+  - sec-06-01-ueberblick
+  - sec-06-02-cres-stadt
+  - sec-06-03-westkueste-im-kvarner
+  - sec-06-04-ostkueste-im-kvarneric
+  - sec-07-01-losinj
+  - sec-07-02-luka-mali-losinj
+  - sec-07-03-losinjski-kanal-und-osor
+  - sec-07-04-unije-und-srakane
+  - sec-07-05-unijski-kanal
+  - sec-07-06-susak-und-galiola
   date: '2026-12-24'
-  result: passed
-  time: '22:09'
-  commit: a5c5d645eae8a6a0f28920574c84828a705058de
+  result: passed_with_notes
+  time: '22:08'
+  commit: 7cc97f0f5433a038160eb2e5a8704dc60fa5ed7a
   digests:
-    sec-03-03-rt-zaglav-und-uvala-sapan: sha256:e83d7d15e32393f6
-    sec-03-04-tihi-kanal: sha256:631d797b80ac2ab2
-    sec-03-05-malinska-njivice-und-omisalj: sha256:312e3d72650e411b
-    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:02406d6e0076770a
-    sec-04-02-puntarska-draga: sha256:869e80781b5d1da1
-    sec-04-03-baska: sha256:6cce73c666d1963f
-    sec-04-04-srednja-vrata-und-plavnik: sha256:ac388d8344e93152
-    sec-04-05-senjska-vrata: sha256:fa4828739d62f83d
-    sec-05-01-vinodolski-kanal: sha256:b1581825add6dce6
-    sec-05-02-novi-vinodolski: sha256:cf49531785e62126
-  report: editorial/lektorat-kvarner-teil2-2026-12-24.md
-  note: Q3.3 Teil 2.
-  notes: 4
-- id: pr-034
+    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
+    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
+    sec-06-02-cres-stadt: sha256:f005601fc5432138
+    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
+    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
+    sec-07-01-losinj: sha256:0af259926a22af7a
+    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
+    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
+    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
+    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
+    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
+  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
+  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
+  notes: 17
+- id: pr-033
   kind: proofreading
   scope:
-  - sec-03-03-rt-zaglav-und-uvala-sapan
-  - sec-03-04-tihi-kanal
-  - sec-04-02-puntarska-draga
-  - sec-04-04-srednja-vrata-und-plavnik
-  - sec-04-05-senjska-vrata
-  - sec-05-01-vinodolski-kanal
-  - sec-05-02-novi-vinodolski
-  - sec-03-05-malinska-njivice-und-omisalj
-  - sec-04-01-krk-stadt-und-krcki-zaljev
-  - sec-04-03-baska
+  - sec-05-03-tihi-kanal
+  - sec-06-01-ueberblick
+  - sec-06-02-cres-stadt
+  - sec-06-03-westkueste-im-kvarner
+  - sec-06-04-ostkueste-im-kvarneric
+  - sec-07-01-losinj
+  - sec-07-02-luka-mali-losinj
+  - sec-07-03-losinjski-kanal-und-osor
+  - sec-07-04-unije-und-srakane
+  - sec-07-05-unijski-kanal
+  - sec-07-06-susak-und-galiola
   date: '2026-12-24'
-  result: passed
-  time: '22:09'
-  commit: a5c5d645eae8a6a0f28920574c84828a705058de
+  result: passed_with_notes
+  time: '22:08'
+  commit: 7cc97f0f5433a038160eb2e5a8704dc60fa5ed7a
   digests:
-    sec-03-03-rt-zaglav-und-uvala-sapan: sha256:e83d7d15e32393f6
-    sec-03-04-tihi-kanal: sha256:631d797b80ac2ab2
-    sec-03-05-malinska-njivice-und-omisalj: sha256:312e3d72650e411b
-    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:02406d6e0076770a
-    sec-04-02-puntarska-draga: sha256:869e80781b5d1da1
-    sec-04-03-baska: sha256:6cce73c666d1963f
-    sec-04-04-srednja-vrata-und-plavnik: sha256:ac388d8344e93152
-    sec-04-05-senjska-vrata: sha256:fa4828739d62f83d
-    sec-05-01-vinodolski-kanal: sha256:b1581825add6dce6
-    sec-05-02-novi-vinodolski: sha256:cf49531785e62126
-  report: editorial/lektorat-kvarner-teil2-2026-12-24.md
-  note: Q3.3 Teil 2.
-  notes: 4
+    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
+    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
+    sec-06-02-cres-stadt: sha256:f005601fc5432138
+    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
+    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
+    sec-07-01-losinj: sha256:0af259926a22af7a
+    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
+    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
+    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
+    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
+    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
+  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
+  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
+  notes: 17

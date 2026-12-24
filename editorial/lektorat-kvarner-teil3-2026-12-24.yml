@@ -1,0 +1,180 @@
+bericht: editorial/lektorat-kvarner-teil3-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-03-tihi-kanal
+  schweregrad: mittel
+  art: aufbau
+  befund: Der Abschnitt „Tihi kanal“ enthält den Block „Marina Novi Vinodolski“, der thematisch zu 5.2 (Novi Vinodolski) gehört;
+    der Schlussblock „Tihi kanal – Stand und örtliche Bestätigungen“ wiederholt die Aussage zu den Höhen 50/60 m und den Bestätigungsvorbehalt
+    aus der Aufzählung und dem Abschnitt Crikvenica/Selce.
+  richtung: In .4 Marina Novi nach 5.2 verlegen oder dort verweisen, den Schlussblock auf eine Aussage straffen. Keine neuen
+    Fakten.
+  status: offen
+- id: b-002
+  abschnitt: sec-05-03-tihi-kanal
+  schweregrad: gering
+  art: fakt
+  befund: 'Crikvenica: „in der Einfahrt 5 m, an den Kais 3 m“ nennt keine Größe (vermutlich Wassertiefe); die Zuordnung steht
+    im Text nicht.'
+  richtung: Größe vor der Änderung an der Quelle klären, nicht raten.
+  status: offen
+  frage: Sind 5 m und 3 m Wassertiefen (NGA Pub. 132)?
+- id: b-003
+  abschnitt: sec-05-03-tihi-kanal
+  schweregrad: gering
+  art: satzbau
+  befund: Überschriften „Crikvenica“ und „Selce“ folgten ohne Leerzeile auf den vorigen Absatz.
+  richtung: Leerzeilen eingefügt.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-05-03-tihi-kanal
+  schweregrad: gering
+  art: aufbau
+  befund: 'Ausführlichkeit: Kraljevica besteht aus zwei Sätzen ohne Lage, Hafen- oder Ankerangabe; Vorprüfung: Ort unter 25
+    Wörtern.'
+  richtung: In .4 nur mit belegten Angaben strecken, sonst „knapp, Quellen ausgeschöpft“ vermerken.
+  status: offen
+- id: b-005
+  abschnitt: sec-06-01-ueberblick
+  schweregrad: wesentlich
+  art: fakt
+  befund: '„Rt Jablanac, der Nordspitze“ von Cres: Jablanac liegt laut Buch (9.2) am Festland; die Nordspitze von Cres trägt
+    vermutlich einen anderen Namen. Bezugspunkt der 604 m unklar.'
+  richtung: Quelle (Pub. 132) für Namen und Entfernung prüfen.
+  status: offen
+  frage: Welcher Ort ist mit „Rt Jablanac“ gemeint, und liegt der Gipfel 6 sm südlich der Nordspitze von Cres?
+- id: b-006
+  abschnitt: sec-06-01-ueberblick
+  schweregrad: gering
+  art: aufbau
+  befund: 'Ausführlichkeit: ein Absatz; der Binnensee bleibt unbenannt, die Abschnittsübersicht steht ohne erläuternden Text
+    (Vorprüfung: Ort unter 25 Wörtern).'
+  richtung: In .4 nur mit belegten Angaben ergänzen (Name des Sees, Ortsverweise auf 6.2 bis 6.4).
+  status: offen
+- id: b-007
+  abschnitt: sec-06-02-cres-stadt
+  schweregrad: gering
+  art: kontinuitaet
+  befund: Der Hafen hört laut erstem Absatz UKW 9, 10 und 16 ab, die Hafenbehörde im ACI-Absatz nur UKW 10 und 16; der ACI-Absatz
+    bündelt Betrieb, Gefahrenstelle, Ersatzplätze und Behörde in einem Block.
+  richtung: Funkangaben abgleichen (Stand April 2024 gegen Behörde); ACI-Absatz in .4 in Marina, Gefahren und Behörde gliedern.
+  status: offen
+  frage: Gelten für Hafen und Hafenbehörde unterschiedliche UKW-Kanäle?
+- id: b-008
+  abschnitt: sec-06-03-westkueste-im-kvarner
+  schweregrad: mittel
+  art: aufbau
+  befund: 'Ausführlichkeit: Pernat, Hrid Zaglav und Zeča mit je ein bis zwei Sätzen; Vorprüfung: Ort unter 25 Wörtern (Hrid
+    Zaglav, Martinšćica). Hrid Zaglav ohne Feuerkennung und Verwechslungsgefahr mit Rt Zaglav (3.3).'
+  richtung: In .4 Feuerkennung aus Pub. 113 ergänzen, Namensabgrenzung zu Rt Zaglav (Krk) einfügen, Valun und Martinšćica
+    nur mit Belegen strecken.
+  status: offen
+- id: b-009
+  abschnitt: sec-06-03-westkueste-im-kvarner
+  schweregrad: gering
+  art: sprache
+  befund: 'Valun: „auf der Westseite der Bucht“, die Bucht ist nicht benannt.'
+  richtung: Buchtname aus der Quelle einsetzen.
+  status: offen
+  alt: Valun auf der Westseite der Bucht
+  frage: Wie heißt die Bucht?
+- id: b-010
+  abschnitt: sec-06-04-ostkueste-im-kvarneric
+  schweregrad: mittel
+  art: aufbau
+  befund: Titel „Ostküste im Kvarnerić“, der Text beschreibt nur zwei Inselgruppen (Trstenik, Oruda/Bik) mit 83 Wörtern (46
+    % des Serienmedians); die Ostküste von Cres selbst fehlt.
+  richtung: In .4 Küstenverlauf und Landmarken nur mit Quellen ergänzen oder Titel auf „Inselchen vor der Ostküste“ eingrenzen
+    (Autorenentscheidung).
+  status: offen
+  frage: Titel anpassen oder Text strecken?
+- id: b-011
+  abschnitt: sec-07-01-losinj
+  schweregrad: mittel
+  art: aufbau
+  befund: 'Ausführlichkeit: 47 Wörter Manuskript (26 % des Serienmedians); Beschreibung nur Gestalt und Gipfel, ohne Küstenlage,
+    Orte und Verweise auf 7.2 bis 7.6.'
+  richtung: In .4 nur belegte Angaben ergänzen und Verweise einfügen.
+  status: offen
+- id: b-012
+  abschnitt: sec-07-02-luka-mali-losinj
+  schweregrad: gering
+  art: kontinuitaet
+  befund: Ziel und Kurzbeschreibung sprachen von „drei Marinas“, der Text warnt, die historischen Zahlen nicht als drei getrennte
+    Anlagen zu addieren.
+  richtung: „drei“ gestrichen.
+  status: erledigt
+  alt: drei Marinas
+  neu: Marinas
+- id: b-013
+  abschnitt: sec-07-02-luka-mali-losinj
+  schweregrad: gering
+  art: aufbau
+  befund: Der Unterabschnitt „Marinas und Stadtliegeplätze“ beginnt mit der Grenzabfertigung; Marina Lošinj folgt erst im
+    nächsten Unterabschnitt.
+  richtung: 'Reihenfolge in .4: Marinas und Stadtkais zuerst, Grenzabfertigung danach.'
+  status: offen
+- id: b-014
+  abschnitt: sec-07-03-losinjski-kanal-und-osor
+  schweregrad: gering
+  art: wiederholung
+  befund: „das Ende des Lošinjski kanal“ folgte direkt auf „Sein Nordende“.
+  richtung: Verbindung ohne Wiederholung formuliert.
+  status: erledigt
+  alt: die das Ende des Lošinjski kanal mit dem Kvarner verbindet
+  neu: die den Lošinjski kanal mit dem Kvarner verbindet
+- id: b-015
+  abschnitt: sec-07-03-losinjski-kanal-und-osor
+  schweregrad: gering
+  art: wiederholung
+  befund: Der Osor-Absatz ist ein Block; die Aussage „kein zulässiger Tiefgang ableitbar“ steht zweimal (Einleitung, Brückenabsatz),
+    ebenso der starke Strom.
+  richtung: In .4 in Brückenbetrieb, Tiefen und ältere Hafenordnung gliedern und die Doppelung streichen.
+  status: offen
+- id: b-016
+  abschnitt: sec-07-04-unije-und-srakane
+  schweregrad: gering
+  art: satzbau
+  befund: „dicht SO des südöstlichen“ ohne Bezugswort.
+  richtung: Bezugswort ergänzt.
+  status: erledigt
+  alt: dicht SO des südöstlichen steht
+  neu: dicht SO des südöstlichen Inselchens steht
+- id: b-017
+  abschnitt: sec-07-04-unije-und-srakane
+  schweregrad: gering
+  art: fakt
+  befund: Leuchtfeuer Rt Lokunji und Hrid Silo ohne Kennung; Zuordnung in Pub. 113 nicht im Text.
+  richtung: In .4 nach Pub. 113 ergänzen (Form Fl.W 4 s, 9 m, 5 sm).
+  status: offen
+- id: b-018
+  abschnitt: sec-07-05-unijski-kanal
+  schweregrad: gering
+  art: aufbau
+  befund: 'Ausführlichkeit: 73 Wörter (40 % des Serienmedians); Ankerlagen und Ströme nur allgemein.'
+  richtung: In .4 nur belegte Angaben ergänzen oder „knapp, Quellen ausgeschöpft“.
+  status: offen
+- id: b-019
+  abschnitt: sec-07-06-susak-und-galiola
+  schweregrad: wesentlich
+  art: fakt
+  befund: Susak „hoch aufragend und überwiegend flach“ widerspricht sich innerhalb eines Satzes.
+  richtung: Quelle (Pub. 132) prüfen und eine Aussage wählen.
+  status: offen
+  frage: Ist Susak hoch oder flach (mit Höhenangabe)?
+  alt: hoch aufragend und überwiegend flach
+- id: b-020
+  abschnitt: sec-07-06-susak-und-galiola
+  schweregrad: gering
+  art: fakt
+  befund: Leuchtfeuer Susak ohne Kennung; Galiola entspricht der Zielform.
+  richtung: In .4 Kennung aus Pub. 113 ergänzen.
+  status: offen
+- id: b-021
+  abschnitt: sec-07-06-susak-und-galiola
+  schweregrad: gering
+  art: aufbau
+  befund: 'Susak mit drei Sätzen, kein Hafen- oder Ankerhinweis; Lageplan-Unterabschnitt enthält nur das Bild (Vorprüfung:
+    Ort unter 25 Wörtern).'
+  richtung: In .4 nur belegte Angaben ergänzen.
+  status: offen

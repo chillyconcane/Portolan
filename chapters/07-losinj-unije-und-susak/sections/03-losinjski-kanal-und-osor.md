@@ -27,7 +27,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die Otočići Orjule, zwei helle Inselchen auf einer Bank 0,8 sm östlich der Südostspitze von Lošinj, das nördliche 30 m hoch, markieren den Beginn des Lošinjski kanal (44°30'N, 14°34'E). Er zieht 13 sm nach NW an der Ostseite von Lošinj entlang. Sein Nordende ist flach und läuft im **Osorski tjesnac** zusammen, einer Enge zwischen Lošinj und der Südostseite von Cres, die das Ende des Lošinjski kanal mit dem Kvarner verbindet. Die Durchfahrt ist 150 m lang und nur 12 m breit; eine Drehbrücke überspannt sie. Ein zulässiger Tiefgang ist aus den widersprüchlichen veröffentlichten Tiefen nicht abzuleiten. Wegen des Wasserstandsunterschieds zwischen Lošinjski kanal und Kvarner laufen im Nordteil starke, unregelmäßige Ströme.
+Die Otočići Orjule, zwei helle Inselchen auf einer Bank 0,8 sm östlich der Südostspitze von Lošinj, das nördliche 30 m hoch, markieren den Beginn des Lošinjski kanal (44°30'N, 14°34'E). Er zieht 13 sm nach NW an der Ostseite von Lošinj entlang. Sein Nordende ist flach und läuft im **Osorski tjesnac** zusammen, einer Enge zwischen Lošinj und der Südostseite von Cres, die den Lošinjski kanal mit dem Kvarner verbindet. Die Durchfahrt ist 150 m lang und nur 12 m breit; eine Drehbrücke überspannt sie. Ein zulässiger Tiefgang ist aus den widersprüchlichen veröffentlichten Tiefen nicht abzuleiten. Wegen des Wasserstandsunterschieds zwischen Lošinjski kanal und Kvarner laufen im Nordteil starke, unregelmäßige Ströme.
 
 ### Osor – Brücke und Liegeplätze
 

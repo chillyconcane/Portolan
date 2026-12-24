@@ -40,9 +40,11 @@ Der Tihi kanal (45°13'N, 14°37'E) verbindet auf 3 sm das Nordwestende des Vino
 ### Kraljevica
 
 Kraljevica bietet keinen hier bestätigten allgemeinen Yacht-Ausweichplatz. Bakar ist ein Industriehafen; eine dort beschriebene Ankerlage darf nicht ohne Erlaubnis als Ersatz empfohlen werden.
+
 ### Crikvenica
 
 Crikvenica: Ein grüner Feuerturm steht am Ende des Wellenbrechers, in der Einfahrt 5 m, an den Kais 3 m. Ältere Revierangaben beschreiben Gästeplätze im Haupthafen hinter den Fähr- und Ausflugsbooten; eine heutige Zuweisung ist damit nicht bestätigt. Der kleine Hafen im SO dient überwiegend einheimischen Booten. Geschützt außer bei Wind aus NW bis SW.
+
 ### Selce
 
 Selce hat getrennte nautische, kommunale und operative Hafenbereiche. Die ältere Gastplatzangabe von 3 bis 4 m ist nicht als heutige nutzbare Tiefe bestätigt; Gastplatznutzung ist bei der Hafenverwaltung zu klären.
