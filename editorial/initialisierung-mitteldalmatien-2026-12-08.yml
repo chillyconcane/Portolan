@@ -7,7 +7,8 @@ befunde:
   befund: 'Trogir: Öffnungszeiten der neuen Čiovo-Brücke nach Hrvatske ceste nur über den Suchindex gelesen;
     amtliche Seite direkt lesen. Höhe der alten Brücke nur aus Revierportalen (2,4–2,8 m).'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Hrvatske ceste, Seite „Obavijest za korisnike plovnog puta … Most kopno - otok Čiovo“ am 24.12.2026 gelesen: 15.5. bis 15.9. mittwochs und sonntags 6 bis 7 Uhr, sonst am 15. jedes Monats 9 bis 10 Uhr, Antrag 48 h vorher bei der Lučka kapetanija Split (split.pomorskipromet@pomorstvo.hr, Bestätigung +385 21 362 436). Entspricht dem Text 1.4 wörtlich. Höhe der alten Brücke: amtlich nicht ermittelt, im Text als Revierportal-Angabe gekennzeichnet (nur Beiboote)."
 - id: b-002
   abschnitt: sec-02-02-split
   art: fakt
@@ -26,6 +27,7 @@ befunde:
     bestätigen; Betreiberseiten aus dieser Umgebung nicht erreichbar.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiberbestätigung der Marinadaten (ACI, Baotić, Kaštela, Zenta, Milna, Makarska, Palmižana, Vrboska, Komiža) steht aus; Browser-Nachlauf je Betreiber nötig."
 - id: b-004
   abschnitt: sec-02-03-kastelanski-zaljev
   art: fakt
@@ -51,6 +53,7 @@ befunde:
   befund: 'Brač Nordküste: Gastliegeplätze und Tiefen in Supetar und Pučišća aktuell bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: aktuelle Gastliegeplätze und Tiefen Supetar und Pučišća: nicht in Pub. 131 (2026), Betreiberseiten nicht ausgewertet."
 - id: b-007
   abschnitt: sec-05-01-dugi-rat-und-omis
   art: fakt
@@ -67,6 +70,7 @@ befunde:
   befund: 'Makarska-Riviera: Liegemöglichkeiten in Tučepi, Podgora, Igrane und Drvenik aktuell bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Liegemöglichkeiten Tučepi, Podgora, Igrane, Drvenik: weder in Pub. 131 (2026) noch bei Betreibern belegt."
 - id: b-009
   abschnitt: sec-06-02-pakleni-otoci
   art: fakt
@@ -74,6 +78,7 @@ befunde:
   befund: 'Pakleni otoci: Bojenfelder, Ankerzonen und Gebühren der Saison 2026/27 bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Bojenfelder, Ankerzonen und Gebühren der Saison 2026/27 der Pakleni otoci: keine amtliche Quelle gefunden; Saisonangaben liegen erst im Frühjahr vor."
 - id: b-010
   abschnitt: sec-07-03-sucuraj
   art: fakt
@@ -82,6 +87,7 @@ befunde:
     Text als nicht beschrieben ausgewiesen, Ortsangaben fehlen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Pub. 131 (2026) enthält weiterhin keinen Eintrag zu Sućuraj-Hafen und Ankerbuchten der Hvar-Südküste; Betreiber- oder Hafenkapitanat-Angaben nicht gefunden, Text weist die Lücke aus."
 - id: b-011
   abschnitt: sec-08-04-verbote
   art: fakt
@@ -126,6 +132,7 @@ befunde:
     gesperrt.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Abschnittsbilder gehören zu E6 (Bildthread, Queue #265)."
 - id: b-016
   abschnitt: book
   art: buchweit
@@ -133,3 +140,4 @@ befunde:
   befund: Endgültiger Satz und Drucklayout nicht geprüft.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Satz und Drucklayout gehören zu E5 (Probedruck je Serie)."
