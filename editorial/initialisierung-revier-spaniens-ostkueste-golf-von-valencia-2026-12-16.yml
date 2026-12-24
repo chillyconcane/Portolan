@@ -16,6 +16,7 @@ befunde:
     Zufahrt, Plätzen und Funk beschrieben; Zuordnung der Feuer an der Nordeinfahrt unsicher.
   richtung: Mit Valenciaport und Betreiberseiten klären und ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Marina Real Juan Carlos I rund 890 Liegeplätze (818 außen, 80 innen), bis 150 m, UKW 9 (bluestarmarina.org, windregatta.com, Turisme CV über costamap.com). Nicht ermittelt: Real Club Náutico, Hafen für kleine Fahrzeuge im Norden, Zuordnung der Feuer an der Nordeinfahrt.'
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -23,13 +24,15 @@ befunde:
   befund: Lotsenposition Sagunt in Pub. 131 mit 0°11,0′ E offensichtlich verdruckt.
   richtung: Richtige Position bei Valenciaport oder in der Seekarte nachsehen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-06-02-schwere-see-und-schutzstatus
   art: fakt
   schweregrad: wesentlich
   befund: Besuchs-, Bojen- und Genehmigungsregeln der Reserva Natural Illes Columbretes nicht beschrieben.
   richtung: Aktuelle Regeln der Generalitat Valenciana und des Ministeriums einarbeiten.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Besuchs- und Bojenregeln der Reserva Natural Illes Columbretes ergänzt nach Seite der Generalitat Valenciana (parquesnaturales.gva.es, Abruf 24.12.2026: nur Illa Grossa besuchbar, zwei Stunden nach Sonnenaufgang bis zwei Stunden vor Sonnenuntergang, mit Reservepersonal; Reserva Marina 5.543 ha beim Landwirtschaftsministerium) und BOE (Orden ARM/3841/2008: freie Navigation, Zulassung für Tauchen und Sportfischerei, Boyas). Bojenzahl (10 Nachtbojen bei Illa Grossa, 3 äußere, 2 bei La Ferrera, 1 bei La Foradada, nur tagsüber) nach Angabe eines Veranstalters (oceanicanautica.es), das Faltblatt der Verwaltung zu den Bojen wurde nicht gelesen. Sperrung der Insel im Dezember bis Februar nach Verwaltungsseite.'
 - id: b-005
   abschnitt: sec-02-01-ueberblick
   art: fakt

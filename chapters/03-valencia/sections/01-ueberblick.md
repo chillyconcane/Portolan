@@ -43,3 +43,7 @@ Für Fahrzeuge über 500 BRZ ist das Lotsen Pflicht. Die Lotsen sind über UKW-K
 #### Vorsicht
 
 Hafen und Zufahrtskanal versanden. Wind aus NE setzt meist schwere Dünung nach WSW quer über die Einfahrt. Von einem Punkt dicht nördlich des Hafens reicht wegen Seekabeln ein Gebiet mit Anker- und Schleppnetzverbot bis 13 sm seewärts; seine Grenzen stehen in der Seekarte. Von der Mündung des Turia führen Abwasserleitungen bis 2 sm nach OSO.
+
+### Marina Real Juan Carlos I
+
+Die Marina Real Juan Carlos I hat nach Betreiberangaben rund 890 Liegeplätze, davon 818 am Außensteg und 80 im Innenhafen, für Fahrzeuge bis 150 m. Sie meldet sich auf UKW-Kanal 9. Zum Real Club Náutico und zum Hafen für kleine Fahrzeuge im Norden hat das Buch keine Angaben ermittelt.
