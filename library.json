@@ -12910,7 +12910,7 @@
       "chapters_total": 7,
       "chapters_approved": 0,
       "sections_total": 27,
-      "sections_approved": 0,
+      "sections_approved": 15,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12920,12 +12920,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 8234,
+        "words": 8233,
         "sections": {
           "total": 27,
           "open": 0,
           "written": 27,
-          "approved": 0
+          "approved": 15
         },
         "history": [
           {
@@ -12980,20 +12980,20 @@
           },
           {
             "date": "2026-12-24",
-            "words": 8234,
+            "words": 8233,
             "sections": {
               "total": 27,
               "open": 0,
               "written": 27,
-              "approved": 0
+              "approved": 15
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T20:02:48+01:00",
-      "last_commit": "Merge pull request #3466 from chillyconcane/claude/project-thread-ml7b17",
+      "updated_at": "2026-12-24T21:10:02Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13433,7 +13433,7 @@
       "work_branch": "ghostwriter/buch/test-golf-von-venedig",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 17,
       "sections_approved": 17,
       "cost": {
@@ -13517,8 +13517,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T20:33:52Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-24T22:14:23+01:00",
+      "last_commit": "Merge pull request #3472 from chillyconcane/claude/project-thread-d2x87c",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13748,8 +13748,8 @@
         "claude": 1,
         "other": 0
       },
-      "updated_at": "2026-12-24T21:35:04+01:00",
-      "last_commit": "Merge pull request #3467 from chillyconcane/claude/project-thread-l7bzks",
+      "updated_at": "2026-12-24T22:07:45+01:00",
+      "last_commit": "Merge pull request #3469 from chillyconcane/claude/project-thread-wudv6c",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
