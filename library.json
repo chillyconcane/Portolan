@@ -1712,7 +1712,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 900,
+        "words": 3626,
         "sections": {
           "total": 12,
           "open": 0,
@@ -1769,13 +1769,23 @@
               "written": 12,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 3626,
+            "sections": {
+              "total": 12,
+              "open": 0,
+              "written": 12,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:47:42Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T23:12:02+01:00",
+      "last_commit": "Merge pull request #3512 from chillyconcane/claude/project-thread-tbsg9j",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -1804,7 +1814,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 662,
+        "words": 2726,
         "sections": {
           "total": 8,
           "open": 0,
@@ -1851,13 +1861,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 2726,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:47:51Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T23:13:46+01:00",
+      "last_commit": "Merge pull request #3519 from chillyconcane/claude/project-thread-wuka6c",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -1886,7 +1906,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 568,
+        "words": 3133,
         "sections": {
           "total": 6,
           "open": 0,
@@ -1933,13 +1953,23 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 3133,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:48:00Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T23:14:56+01:00",
+      "last_commit": "Merge pull request #3523 from chillyconcane/claude/project-thread-x3ovgn",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -1968,7 +1998,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5816,
+        "words": 5950,
         "sections": {
           "total": 28,
           "open": 0,
@@ -2015,13 +2045,23 @@
               "written": 28,
               "approved": 25
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 5950,
+            "sections": {
+              "total": 28,
+              "open": 0,
+              "written": 28,
+              "approved": 25
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:20:45+01:00",
-      "last_commit": "Merge pull request #3387 from chillyconcane/claude/q7-e12-cote-d-azur-grundlagen",
+      "updated_at": "2026-12-24T23:09:24+01:00",
+      "last_commit": "Merge pull request #3510 from chillyconcane/claude/project-thread-jbb42c",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2050,7 +2090,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1003,
+        "words": 4004,
         "sections": {
           "total": 10,
           "open": 0,
@@ -2117,13 +2157,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 4004,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:48:18Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T23:14:37+01:00",
+      "last_commit": "Merge pull request #3525 from chillyconcane/claude/project-thread-3cc0fl",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -3027,7 +3077,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2151,
+        "words": 2862,
         "sections": {
           "total": 8,
           "open": 0,
@@ -3077,7 +3127,7 @@
           },
           {
             "date": "2026-12-24",
-            "words": 2151,
+            "words": 2862,
             "sections": {
               "total": 8,
               "open": 0,
@@ -3089,8 +3139,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:20:49+01:00",
-      "last_commit": "Merge pull request #3388 from chillyconcane/claude/q7-e12-korsika-bonifacio-und-die-strasse-von-bonifacio",
+      "updated_at": "2026-12-24T23:26:14+01:00",
+      "last_commit": "Merge pull request #3537 from chillyconcane/claude/project-thread-uq7933",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3119,7 +3169,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1291,
+        "words": 1847,
         "sections": {
           "total": 6,
           "open": 0,
@@ -3156,13 +3206,23 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 1847,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:20:53+01:00",
-      "last_commit": "Merge pull request #3389 from chillyconcane/claude/q7-e12-korsika-cap-corse-und-bastia",
+      "updated_at": "2026-12-24T23:24:57+01:00",
+      "last_commit": "Merge pull request #3533 from chillyconcane/claude/project-thread-7j6e0g",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3191,7 +3251,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2893,
+        "words": 3551,
         "sections": {
           "total": 8,
           "open": 0,
@@ -3241,7 +3301,7 @@
           },
           {
             "date": "2026-12-24",
-            "words": 2893,
+            "words": 3551,
             "sections": {
               "total": 8,
               "open": 0,
@@ -3253,8 +3313,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:20:56+01:00",
-      "last_commit": "Merge pull request #3390 from chillyconcane/claude/q7-e12-korsika-die-nordwestkueste-und-die-balagne",
+      "updated_at": "2026-12-24T23:23:03+01:00",
+      "last_commit": "Merge pull request #3531 from chillyconcane/claude/project-thread-wya8ld",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3283,7 +3343,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1805,
+        "words": 2206,
         "sections": {
           "total": 8,
           "open": 0,
@@ -3330,13 +3390,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 2206,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:20:59+01:00",
-      "last_commit": "Merge pull request #3391 from chillyconcane/claude/q7-e12-korsika-die-ostkueste",
+      "updated_at": "2026-12-24T23:27:23+01:00",
+      "last_commit": "Merge pull request #3536 from chillyconcane/claude/project-thread-sc9q8v",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3365,7 +3435,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2674,
+        "words": 3403,
         "sections": {
           "total": 7,
           "open": 0,
@@ -3412,13 +3482,23 @@
               "written": 7,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 3403,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:21:03+01:00",
-      "last_commit": "Merge pull request #3392 from chillyconcane/claude/q7-e12-korsika-die-suedwestkueste",
+      "updated_at": "2026-12-24T23:25:11+01:00",
+      "last_commit": "Merge pull request #3535 from chillyconcane/claude/project-thread-clxwpr",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3435,9 +3515,9 @@
       "work_branch": "ghostwriter/buch/revier-korsika-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 5,
+      "chapters_approved": 4,
       "sections_total": 33,
-      "sections_approved": 32,
+      "sections_approved": 31,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -3447,12 +3527,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5358,
+        "words": 5317,
         "sections": {
           "total": 33,
           "open": 0,
           "written": 33,
-          "approved": 32
+          "approved": 31
         },
         "history": [
           {
@@ -3497,20 +3577,20 @@
           },
           {
             "date": "2026-12-24",
-            "words": 5358,
+            "words": 5317,
             "sections": {
               "total": 33,
               "open": 0,
               "written": 33,
-              "approved": 32
+              "approved": 31
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T15:25:48Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-24T23:20:45+01:00",
+      "last_commit": "Merge pull request #3527 from chillyconcane/claude/project-thread-dw2pkj",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -6633,7 +6713,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2922,
+        "words": 4290,
         "sections": {
           "total": 8,
           "open": 0,
@@ -6680,13 +6760,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 4290,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:22:13+01:00",
-      "last_commit": "Merge pull request #3412 from chillyconcane/claude/q7-e12-provence-und-golfe-du-lion-camargue-golfe-de-fos-und-cote-bleue",
+      "updated_at": "2026-12-24T23:26:37+01:00",
+      "last_commit": "Merge pull request #3532 from chillyconcane/claude/project-thread-wg0mz0",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6715,7 +6805,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2146,
+        "words": 3737,
         "sections": {
           "total": 8,
           "open": 0,
@@ -6762,13 +6852,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 3737,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:22:16+01:00",
-      "last_commit": "Merge pull request #3413 from chillyconcane/claude/q7-e12-provence-und-golfe-du-lion-cote-vermeille-und-roussillon",
+      "updated_at": "2026-12-24T23:21:34+01:00",
+      "last_commit": "Merge pull request #3528 from chillyconcane/claude/project-thread-a4tmqp",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6797,7 +6897,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2933,
+        "words": 4917,
         "sections": {
           "total": 10,
           "open": 0,
@@ -6844,13 +6944,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 4917,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:22:19+01:00",
-      "last_commit": "Merge pull request #3414 from chillyconcane/claude/q7-e12-provence-und-golfe-du-lion-die-kueste-des-languedoc",
+      "updated_at": "2026-12-24T23:25:13+01:00",
+      "last_commit": "Merge pull request #3534 from chillyconcane/claude/q4-4-provence-languedoc",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6879,7 +6989,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5660,
+        "words": 5971,
         "sections": {
           "total": 31,
           "open": 0,
@@ -6926,13 +7036,23 @@
               "written": 31,
               "approved": 17
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 5971,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 17
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:22:23+01:00",
-      "last_commit": "Merge pull request #3415 from chillyconcane/claude/q7-e12-provence-und-golfe-du-lion-grundlagen",
+      "updated_at": "2026-12-24T23:17:14+01:00",
+      "last_commit": "Merge pull request #3526 from chillyconcane/claude/project-thread-rgdys7",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6961,7 +7081,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2552,
+        "words": 3777,
         "sections": {
           "total": 8,
           "open": 0,
@@ -7011,7 +7131,7 @@
           },
           {
             "date": "2026-12-24",
-            "words": 2552,
+            "words": 3777,
             "sections": {
               "total": 8,
               "open": 0,
@@ -7023,8 +7143,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:22:26+01:00",
-      "last_commit": "Merge pull request #3416 from chillyconcane/claude/q7-e12-provence-und-golfe-du-lion-marseille-und-die-calanques",
+      "updated_at": "2026-12-24T23:22:33+01:00",
+      "last_commit": "Merge pull request #3529 from chillyconcane/claude/project-thread-4ate8o",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7053,7 +7173,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1797,
+        "words": 2948,
         "sections": {
           "total": 6,
           "open": 0,
@@ -7100,13 +7220,23 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 2948,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:22:30+01:00",
-      "last_commit": "Merge pull request #3417 from chillyconcane/claude/q7-e12-provence-und-golfe-du-lion-von-la-ciotat-bis-cap-sicie",
+      "updated_at": "2026-12-24T23:22:39+01:00",
+      "last_commit": "Merge pull request #3530 from chillyconcane/claude/project-thread-ek8ucp",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -13547,7 +13677,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 7116,
+        "words": 7248,
         "sections": {
           "total": 42,
           "open": 0,
@@ -13617,7 +13747,7 @@
           },
           {
             "date": "2026-12-24",
-            "words": 7116,
+            "words": 7248,
             "sections": {
               "total": 42,
               "open": 0,
@@ -13629,8 +13759,15 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T13:23:00Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
+      "updated_at": "2026-12-24T23:15:45+01:00",
+      "last_commit": "Merge pull request #3508 from chillyconcane/claude/project-thread-duoau4",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13771,7 +13908,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 13002,
+        "words": 13053,
         "sections": {
           "total": 43,
           "open": 0,
@@ -13881,7 +14018,7 @@
           },
           {
             "date": "2026-12-24",
-            "words": 13002,
+            "words": 13053,
             "sections": {
               "total": 43,
               "open": 0,
@@ -13893,8 +14030,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T16:05:38+01:00",
-      "last_commit": "Merge pull request #3372 from chillyconcane/claude/project-thread-sor305",
+      "updated_at": "2026-12-24T22:57:04+01:00",
+      "last_commit": "Merge pull request #3488 from chillyconcane/claude/project-thread-0p16oy-norddalm",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
