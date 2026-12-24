@@ -27,7 +27,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-- **Kefalonia, Golf von Argostoli:** Im Winter herrschen Nordost und Südost, im Sommer Nordwest; im Winter fallen häufig schwere Böen von den Bergen.
+- **Kefalonia, Golf von Argostoli:** Im Winter herrschen Nordost und Südost, im Sommer Nordwest; dazu kommen im Winter häufig schwere Böen.
 - **Ithaka, Bucht von Vathi:** Im Winter treten oft heftige Böen aus West und Nordwest auf.
 
 Unter den hohen Inseln Kefalonia, Ithaka und Lefkas und vor der Mani gilt im Sommer wie im Winter: früh reffen, Abstand vom Ufer halten und damit rechnen, dass der Wind hinter dem nächsten Kap aus einer ganz anderen Richtung kommt.

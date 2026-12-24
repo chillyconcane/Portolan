@@ -31,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Wer aus der Adria kommt, erreicht Griechenland meist in Korfu. Griechenland gehört zur EU und zum Schengen-Raum, Albanien nicht. Wer von Sarandë oder einem anderen albanischen Hafen kommt, reist also aus einem Drittstaat ein und klariert in einem Hafen mit Grenzübergangsstelle ein. Wer aus Italien kommt, reist innerhalb des Schengen-Raums.
+Wer aus der Adria kommt, erreicht Griechenland meist in Korfu. Griechenland gehört zur EU und zum Schengen-Raum, Albanien nicht. Wer von Sarandë oder einem anderen albanischen Hafen kommt, kommt also aus einem Drittstaat und klariert in einem Hafen mit Grenzübergangsstelle ein. Wer aus Italien kommt, reist innerhalb des Schengen-Raums.
 
 Für die beiden üblichen Anfahrten stellen sich zwei Fragen: Muss die Yacht vor der Ausreise einen Hafen zum Ausklarieren anlaufen, und muss sie in Griechenland zuerst einen Hafen mit Grenzübergangsstelle anlaufen?
 

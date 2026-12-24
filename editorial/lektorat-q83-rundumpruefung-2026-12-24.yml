@@ -1,0 +1,58 @@
+bericht: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-08-gebuehren-in-diesem-revier
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kanalpreise (Preisliste 2026) nicht gegen den seit 04.07.2026 geltenden neuen Tarif des Betreibers geprüft (Hinweis im Band Kanal von Korinth, 4.2).
+  richtung: Gebührenrechner des Betreibers (corinthcanal.com) abrufen und Beträge abgleichen oder als nicht belegt kennzeichnen.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-05-fallboeen-an-inseln-und-kaps
+  art: fakt
+  schweregrad: gering
+  befund: Ausführlichkeit knapp, aber Quellen nicht ausgeschöpft. Pub. 132 (2026) Abschn. 12.4 nennt Ormos Vathi bei Kap Tenaro (Mani) mit Böen aus allen Richtungen; der Text sagt, für Kap Tenaro lägen keine Angaben vor.
+  richtung: Bullet zu Ormos Vathi ergänzen, Satz zu Tenaro anpassen (Q8.4).
+  status: offen
+- id: b-003
+  abschnitt: sec-05-07-einreise-der-besatzung
+  art: fakt
+  schweregrad: gering
+  befund: „Wer einen Pass aus einem Drittstaat hat, wird … erfasst“ ist zu weit; das EES betrifft Drittstaatsangehörige bei Kurzaufenthalt, Inhaber von Aufenthaltstitel oder Langzeitvisum sind ausgenommen.
+  richtung: Mit zentraler EU-Grundlage (E1) abgleichen und einschränken (Q8.4).
+  status: offen
+- id: b-004
+  abschnitt: sec-06-02-militaerische-sperr-und-uebungsgebiete
+  art: aufbau
+  schweregrad: gering
+  befund: Abschnitt ist freigegeben. Die Nord-Süd-Folge stimmt nicht ganz (Südküste Kefalonias steht vor Kap Araxos und Golf von Patras, liegt aber südlicher).
+  richtung: Nur bei einer ausdrücklichen Wiederöffnung durch Peter umstellen.
+  status: offen
+- id: b-005
+  abschnitt: sec-04-05-funk-und-verkehrsdienste
+  art: aufbau
+  schweregrad: gering
+  befund: Der Punkt Brücke Rio-Antirrio ist rund 300 Wörter lang und sprengt die Aufzählung.
+  richtung: Optional als eigener Absatz mit Zwischenüberschrift (Q8.4); kein Fehler.
+  status: offen
+- id: b-006
+  abschnitt: sec-04-03-seekarten
+  art: zeichensetzung
+  schweregrad: gering
+  befund: Kartennummern uneinheitlich (030 neben 40); Schreibweise Aigio gegenüber Quelle Aigiou.
+  richtung: Nummern im HNHS-Katalog prüfen.
+  status: offen
+- id: b-007
+  abschnitt: book
+  art: sprache
+  schweregrad: gering
+  befund: Prüfvermerke im Lesetext uneinheitlich („wurde nicht ermittelt“ in 10 Abschnitten, „nicht belegt (Stand 12/2026)“ in 6.1).
+  richtung: Einheitliche Form beim Umsetzen (Q8.4) festlegen.
+  status: offen
+- id: b-008
+  abschnitt: sec-02-04-winterhalbjahr-sued-nordost-und-scirocco
+  art: fakt
+  schweregrad: gering
+  befund: Scirocco-Angaben (Frühjahr und Herbst, Anstieg von Temperatur und Feuchte) in Pub. 132 nicht gefunden; Abschnitt freigegeben.
+  richtung: Beleg suchen oder bei Wiederöffnung kennzeichnen.
+  status: offen
