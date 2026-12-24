@@ -57,8 +57,8 @@ befunde:
   schweregrad: gering
   befund: Hekim Adası ohne Position (nur Lage zu Kireç Burnu bekannt).
   richtung: Position aus der Seekarte setzen.
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 nennt nur 1,2 sm SE von Kireç Burnu; Kireç Burnu hat in den Quellen keine Koordinate. Seekarte oder OSM nötig.'
-  status: offen
+  frage: 'Browser-Nachlauf 23.12.2026: Hekim Adası mit Position ergänzt (OpenStreetMap, Nominatim, ODbL, Abruf 23.12.2026; Insel, 500 m, nicht gegen Seekarte geprüft).'
+  status: erledigt
 - id: b-009
   abschnitt: sec-01-04-izmir
   art: fakt

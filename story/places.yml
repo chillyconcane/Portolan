@@ -198,6 +198,13 @@ places:
   kind: Insel
   sections:
   - sec-01-03-urla-iskelesi-und-guelbahce
+  position:
+    lat: 38.4454
+    lon: 26.7667
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 23.12.2026 (Nominatim), Ortsmitte; nicht gegen Seekarte geprüft
 - id: pl-guelbahce-koerfezi
   name: Gülbahçe Körfezi
   kind: Bucht
