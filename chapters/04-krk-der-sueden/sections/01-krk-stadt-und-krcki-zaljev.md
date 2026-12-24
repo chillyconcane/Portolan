@@ -29,4 +29,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die kleine Stadt Krk (45°01'N, 14°34'E) liegt am Ende des Krčki zaljev an der Südwestseite der Insel. Ein Wellenbrecher schützt den kleinen Hafen mit 2,4 bis 4 m Tiefe, den kleine Fahrzeuge, Küstenschiffe und Fähren nutzen. Die Kathedrale ist von See aus auffällig. Größere Schiffe ankern etwa 0,6 sm SO des Hafens auf 35 bis 40 m, Sand und Schlick. Der Hafen hört UKW-Kanal 10 und 16 ab (Beschreibungsstand April 2024).
 
+### Hafenumbau
+
+Die Hafenverwaltung Krk baut den Hafen um (Ausschreibung der Bauarbeiten 2025). Der Hauptwellenbrecher wird in zwei Abschnitten um 75,7 m und 120 m verlängert und verbreitert, dazu kommen ein zweiter Wellenbrecher und neue kommunale Liegeplätze in der Bucht Portapižana. Nach der Meldung der Hafenverwaltung vom 16.09.2026 laufen die Arbeiten an allen drei Bauabschnitten. Während der Bauzeit sind Liegeplätze, Wassertiefen und Zufahrt im Hafen nicht verlässlich wie beschrieben; Absperrungen und Arbeitsfahrzeuge sind zu erwarten.
+
+### Liegeplätze und Zuständigkeit
+
+Touristische Liegeplätze im Hafen vergibt die Županijska lučka uprava Krk mit Sitz in der Stadt (Trg bana Josipa Jelačića 5, Tel. +385 51 220 165); die Hafenmeisterei Krk ist unter +385 51 221 380 verzeichnet (Tourismusverband Krk, Abruf Dezember 2026). Eine Marina mit veröffentlichten Betreiberangaben ist für die Stadt nicht belegt; „Obala Marina“ in den Bauunterlagen ist der Name eines Kais. Zahl, Länge und Tiefe der Gastplätze sind nicht belegt (Stand 12/2026). Die nächste Marina mit Betreiberangaben liegt in Punat am Ende des Krčki zaljev (4.2).
+
 ![](bild:img-03-04-krk-stadt-abschnittsuebersicht)

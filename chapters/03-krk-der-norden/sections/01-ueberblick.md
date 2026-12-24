@@ -27,4 +27,12 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Krk (45°05'N, 14°35'E) ist eine große Insel am Nordostende des Kvarnerić. Ihr höchster Punkt, 569 m, liegt im Südosten. Mehrere große Buchten schneiden in die Küsten. Der Schutz der Buchten hängt von der jeweiligen Windrichtung ab. Eine Straßenbrücke verbindet die Nordspitze mit dem Festland; 1,7 sm SSO der Nordspitze liegt auf einer Hochfläche der Flughafen.
+Krk (45°05'N, 14°35'E) ist eine große Insel am Nordostende des Kvarnerić. Ihr höchster Punkt, 569 m, liegt im Südosten. Mehrere große Buchten schneiden in die Küsten; Pub. 132 beschreibt sie als gut geschützt, der Schutz der einzelnen Bucht hängt aber von der Windrichtung ab. Eine Straßenbrücke verbindet die Nordspitze mit dem Festland; 1,7 sm SSO der Nordspitze liegt auf einer Hochfläche der Flughafen.
+
+### Gliederung der Insel im Buch
+
+Den Omišaljski zaljev mit dem Ölterminal an der Nordwestküste beschreibt 3.2, Rt Zaglav und die Uvala Sapan mit dem Petrochemie- und Gasterminal 3.3. Unter der Krk-Brücke verläuft der Tihi kanal zwischen Insel und Festland (3.4). An der Nordwestküste folgen die Häfen Malinska, Njivice und Omišalj (3.5). Der Süden der Insel mit Krk-Stadt und dem Krčki zaljev, der Puntarska draga, Baška und den Durchfahrten Srednja vrata und Senjska vrata steht in Kapitel 4.
+
+### Wind und Zuständigkeit
+
+Die Bora weht aus Nordost über den Vinodolski und den Velebitski kanal auf die Insel; welche Bucht schützt, hängt von Windrichtung und Lage der Bucht ab (Wetter in 1.2 bis 1.3 des Überblicksbands). Der Omišaljski zaljev und die Reede Malinska gehören zum Manövriersektor Rijeka (2.3). Die öffentlichen Häfen der Insel, nach eigener Angabe neun von regionaler und 14 von örtlicher Bedeutung, verwaltet die Županijska lučka uprava Krk (Krk, Trg bana Josipa Jelačića 5, Tel. +385 51 220 165).

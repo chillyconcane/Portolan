@@ -877,3 +877,106 @@ checks:
   report: editorial/lektorat-kvarner-teil2-2026-12-24.md
   note: Q3.3 Teil 2.
   notes: 4
+- id: pr-038
+  kind: structure
+  scope:
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
+  - sec-03-05-malinska-njivice-und-omisalj
+  - sec-04-01-krk-stadt-und-krcki-zaljev
+  - sec-04-03-baska
+  - sec-04-04-srednja-vrata-und-plavnik
+  - sec-06-01-ueberblick
+  - sec-07-06-susak-und-galiola
+  - sec-08-05-lopar-und-suedostspitze
+  - sec-09-02-jablanac
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:25'
+  commit: 0a41bb2499fe1b43a26fbe1073a2bb0884b06bf1
+  digests:
+    sec-02-04-martinscica-bis-bakar: sha256:5404f5902d28744e
+    sec-02-05-riviera-von-opatija: sha256:b3dda4730edab438
+    sec-03-01-ueberblick: sha256:95d491d83e75e740
+    sec-03-05-malinska-njivice-und-omisalj: sha256:b55ed8ae3528144c
+    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:7a74d2bfcb51a927
+    sec-04-03-baska: sha256:db922209370739ae
+    sec-04-04-srednja-vrata-und-plavnik: sha256:2542d5aac4f60c35
+    sec-06-01-ueberblick: sha256:5a654464d4668f66
+    sec-07-06-susak-und-galiola: sha256:da68bcddca1745b5
+    sec-08-05-lopar-und-suedostspitze: sha256:497194e17f89e98d
+    sec-09-02-jablanac: sha256:5aceb6a7f78106a7
+  report: editorial/lektorat-kvarner-q34-2026-12-24.md
+  note: 'Q3.4 Nachprüfung nach Umsetzen; knapp, Quellen ausgeschöpft: 3.5, 8.5, 9.2'
+  notes: 4
+- id: pr-039
+  kind: language
+  scope:
+  - sec-02-03-rijeka
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
+  - sec-03-05-malinska-njivice-und-omisalj
+  - sec-04-01-krk-stadt-und-krcki-zaljev
+  - sec-04-03-baska
+  - sec-04-04-srednja-vrata-und-plavnik
+  - sec-06-01-ueberblick
+  - sec-07-06-susak-und-galiola
+  - sec-08-05-lopar-und-suedostspitze
+  - sec-09-02-jablanac
+  date: '2026-12-24'
+  result: passed
+  time: '22:25'
+  commit: 0a41bb2499fe1b43a26fbe1073a2bb0884b06bf1
+  digests:
+    sec-02-03-rijeka: sha256:a7f33efbdfa2ddab
+    sec-02-04-martinscica-bis-bakar: sha256:5404f5902d28744e
+    sec-02-05-riviera-von-opatija: sha256:b3dda4730edab438
+    sec-03-01-ueberblick: sha256:95d491d83e75e740
+    sec-03-05-malinska-njivice-und-omisalj: sha256:b55ed8ae3528144c
+    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:7a74d2bfcb51a927
+    sec-04-03-baska: sha256:db922209370739ae
+    sec-04-04-srednja-vrata-und-plavnik: sha256:2542d5aac4f60c35
+    sec-06-01-ueberblick: sha256:5a654464d4668f66
+    sec-07-06-susak-und-galiola: sha256:da68bcddca1745b5
+    sec-08-05-lopar-und-suedostspitze: sha256:497194e17f89e98d
+    sec-09-02-jablanac: sha256:5aceb6a7f78106a7
+  report: editorial/lektorat-kvarner-q34-2026-12-24.md
+  note: Q3.4 Nachprüfung
+  notes: 4
+- id: pr-040
+  kind: proofreading
+  scope:
+  - sec-02-03-rijeka
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
+  - sec-03-05-malinska-njivice-und-omisalj
+  - sec-04-01-krk-stadt-und-krcki-zaljev
+  - sec-04-03-baska
+  - sec-04-04-srednja-vrata-und-plavnik
+  - sec-06-01-ueberblick
+  - sec-07-06-susak-und-galiola
+  - sec-08-05-lopar-und-suedostspitze
+  - sec-09-02-jablanac
+  date: '2026-12-24'
+  result: passed
+  time: '22:25'
+  commit: 0a41bb2499fe1b43a26fbe1073a2bb0884b06bf1
+  digests:
+    sec-02-03-rijeka: sha256:a7f33efbdfa2ddab
+    sec-02-04-martinscica-bis-bakar: sha256:5404f5902d28744e
+    sec-02-05-riviera-von-opatija: sha256:b3dda4730edab438
+    sec-03-01-ueberblick: sha256:95d491d83e75e740
+    sec-03-05-malinska-njivice-und-omisalj: sha256:b55ed8ae3528144c
+    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:7a74d2bfcb51a927
+    sec-04-03-baska: sha256:db922209370739ae
+    sec-04-04-srednja-vrata-und-plavnik: sha256:2542d5aac4f60c35
+    sec-06-01-ueberblick: sha256:5a654464d4668f66
+    sec-07-06-susak-und-galiola: sha256:da68bcddca1745b5
+    sec-08-05-lopar-und-suedostspitze: sha256:497194e17f89e98d
+    sec-09-02-jablanac: sha256:5aceb6a7f78106a7
+  report: editorial/lektorat-kvarner-q34-2026-12-24.md
+  note: Q3.4 Nachprüfung
+  notes: 4

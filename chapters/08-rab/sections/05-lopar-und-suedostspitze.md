@@ -29,6 +29,16 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Das Nordostende von Rab ist eine stark gegliederte, felsige, von Riffen gesäumte Halbinsel. Am Ende einer Bucht an ihrer Nordseite liegt der Badeort Lopar mit einem kleinen Bootshafen.
 
-Rt Glavina, die Südostspitze, liegt an der Westseite des Velebitski kanal, 1 sm vom Festland. Dicht südlich davon liegt eine flache Untiefe mit befeuerter Bake.
+### Lopar
 
-Zwischen Rab und Sveti Grgur führt der Rapski kanal (9.3). Auf Rab ist die Bora an der Nordostseite stark, Flauten sind selten, örtliche umlaufende Winde häufig (Wetterkapitel im Überblicksband).
+Den Hafen Lopar mit dem Fähranleger und die örtlichen Häfen Melak und San Marino verwaltet die Županijska lučka uprava Rab (lukarab.hr). Lopar ist Fährhafen für die Linie nach Valbiska auf Krk; im Sommer fahren außerdem Linienschiffe nach Baška (4.3) und Rab-Stadt (Fahrplanangaben 2026). Am Fähranleger hat der Linienverkehr Vorrang. Für den Hafen Lopar ist eine Rekonstruktion mit staatlicher Kofinanzierung vorgesehen; im Hafen Melak läuft ein Ausbau mit rund 80 neuen Liegeplätzen, der bis zur Saison 2028 fertig sein soll. Bis dahin ist mit Bauarbeiten zu rechnen.
+
+Tiefen, Gastplätze, Längenbegrenzung und Versorgung für Yachten sind für keinen der Loparer Häfen belegt (Stand 12/2026); Pub. 132 nennt nur den kleinen Bootshafen. Die Hafenordnung der Hafenverwaltung Rab von 2015 trennt kommunale und nautische Bereiche und weist Ankerplätze nur an benannten Stellen aus; eine allgemeine Ankerfreigabe für die Buchten um Lopar ist daraus nicht abzuleiten. Platz und Bedingungen vor dem Einlaufen bei der Hafenverwaltung Rab erfragen. Die nächsten Marinas mit Betreiberangaben sind ACI Rab (8.2) und ACI Supetarska Draga (8.4).
+
+### Rt Glavina
+
+Rt Glavina, die Südostspitze, liegt an der Westseite des Velebitski kanal, 1 sm vom Festland. Dicht südlich davon liegt eine flache Untiefe mit befeuerter Bake. Zwischen Rab und Sveti Grgur führt der Rapski kanal (9.3).
+
+### Wind
+
+Auf Rab ist die Bora an der Nordostseite stark, Flauten sind selten, örtliche umlaufende Winde häufig (Wetterkapitel im Überblicksband). Die Bucht von Lopar schneidet von Norden in die Halbinsel ein; die Nordostseite der Halbinsel liegt der Bora aus dem Velebitski kanal offen gegenüber.

@@ -47,6 +47,10 @@ Im Winter weht die Bora im Nordteil des Golfs oft mit äußerster Gewalt; die La
 
 Vier bezeichnete Ankergebiete A bis D liegen etwa 1,5 sm vor dem Hafen. A und B sind auch für Yachten beschrieben, C und D für Schiffe mit gefährlicher oder umweltgefährdender Ladung. Zwischen den bezeichneten Gebieten besteht ein Ankerverbot (Beschreibungsstand April 2024). Die heutige Zuweisung ist mit der Hafenbehörde zu klären; bei starkem Südwind kann die Reede unhaltbar werden. In den Zufahrten liegen mehrere Wracks.
 
+### Yachtliegeplätze
+
+Heutige Gastliegeplätze für Yachten in Rijeka sind nicht abschließend bestätigt (Stand 12/2026). Die nächsten Marinas mit Betreiberangaben liegen an der Riviera von Opatija (2.5). Seegrenzübergang und Formalitäten: 1.1.
+
 ### Verkehrsüberwachung und Lotsen
 
 Für den VTS-Verkehrssektor Rijeka nennt die kroatische Verordnung UKW 14; Kanal 62 ist ein sekundärer Kanal auf Anforderung des VTS. Der Manövriersektor Rijeka arbeitet auf Kanal 9. Diese Zuordnung ist mit der Verordnung von 2025 und ihrer Änderung von April 2026 abgeglichen. Der früher genannte Lotsenkanal 12 ist damit nicht neu bestätigt. Die Ausgabe 2026 der amerikanischen Küstenbeschreibung führt für die Lotsen in ihrer Kontakttabelle UKW 8, im Text dagegen weiter Kanal 12. Den Lotsenkanal und die für die konkrete Yacht geltenden Meldepflichten deshalb vor der Ankunft gesondert klären. Der Manövriersektor umfasst nach Anlage 4 von 2026 den Riječki, Bakarski und Omišaljski zaljev sowie die Reede Malinska; er ist also wesentlich größer als das Hafenbecken. Hier verlangt die Hafenordnung Hörwache auf UKW 9 auch für kleine Boote, Rufname RIJEKA TRAFFIC. Im Hafengebiet gilt höchstens 5 kn, bei drohendem Wellenschaden weniger; diese Hafengrenze ist von der Sektorgrenze zu unterscheiden. Hörwache und meldepflichtige VTS-Teilnahme sind getrennte Pflichten: Die konkrete Teilnahme richtet sich nach Fahrzeugkategorie und den Tatbeständen der Verordnung.

@@ -41,7 +41,8 @@ befunde:
   befund: '„Rt Jablanac, der Nordspitze“ von Cres: Jablanac liegt laut Buch (9.2) am Festland; die Nordspitze von Cres trägt
     vermutlich einen anderen Namen. Bezugspunkt der 604 m unklar.'
   richtung: Quelle (Pub. 132) für Namen und Entfernung prüfen.
-  status: offen
+  status: erledigt
+  neu: 'Q3.4: Rt Jablanac ist die Nordspitze von Cres (Istrapedia); Hinweis auf Festlandsort 9.2 und abweichende Gipfelhöhen (Gorice 648 m, Sis 638 m) ergänzt.'
   frage: Welcher Ort ist mit „Rt Jablanac“ gemeint, und liegt der Gipfel 6 sm südlich der Nordspitze von Cres?
 - id: b-006
   abschnitt: sec-06-01-ueberblick
@@ -160,7 +161,8 @@ befunde:
   art: fakt
   befund: Susak „hoch aufragend und überwiegend flach“ widerspricht sich innerhalb eines Satzes.
   richtung: Quelle (Pub. 132) prüfen und eine Aussage wählen.
-  status: offen
+  status: erledigt
+  neu: 'Q3.4: Pub. 132 „bold and mostly flat“ = steilufrig, überwiegend flach; Text auf Plateau aus Sand und Löss, höchster Punkt Garba 98 m (Wikipedia, dinarskogorje.com) geändert.'
   frage: Ist Susak hoch oder flach (mit Höhenangabe)?
   alt: hoch aufragend und überwiegend flach
 - id: b-020
