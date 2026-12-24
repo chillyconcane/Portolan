@@ -40,4 +40,4 @@ Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete 
 
 Die Zeiten sind vor der Reise an der aktuellen Fassung der Liste zu prüfen.
 
-Die Küstenfunkstelle Olympia Radio bei Athen hört ständig auf Kanal 16 und sendet Wetterberichte in Griechisch und Englisch; Ankündigungen laufen über Kanal 16. Für die UKW-Relaisstationen im Revier, darunter Parnitha bei Athen und Kythira, sind unter Seglern die Arbeitskanäle 25 und 85 verbreitet. Amtlich bestätigt sind weder diese Kanäle noch Sendezeiten über UKW; amtlich verzeichnet ist für die Relaisstationen nur der DSC-Kanal 70.
+Die Küstenfunkstelle Olympia Radio bei Athen hört ständig auf Kanal 16; sie sendet Wetterberichte in Griechisch und Englisch und kündigt sie auf Kanal 16 an. Für die UKW-Relaisstationen im Revier, darunter Parnitha bei Athen und Kythira, sind unter Seglern die Arbeitskanäle 25 und 85 verbreitet. Amtlich bestätigt sind weder diese Kanäle noch Sendezeiten über UKW; amtlich verzeichnet ist für die Relaisstationen nur der DSC-Kanal 70.

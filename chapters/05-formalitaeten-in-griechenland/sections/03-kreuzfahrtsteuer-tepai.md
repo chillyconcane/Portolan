@@ -36,8 +36,8 @@ Für private und gewerbliche Sportboote mit einer Gesamtlänge über 7 m wird in
 | über 7 bis 8 m | 16 € |
 | über 8 bis 10 m | 25 € |
 | über 10 bis 12 m | 33 € |
-| über 12 m | 8 € je Meter Gesamtlänge |
+| über 12 m | 8 € je Meter Gesamtlänge, ab dem ersten Meter |
 
 Berechnet wird mindestens ein voller Monat, auch bei kurzem Aufenthalt. Bezahlt wird spätestens am Tag der Einfahrt in griechische Gewässer, bei längerem Aufenthalt jeweils vor Beginn des nächsten Monats. Wer die Gewässer innerhalb von drei Tagen nach Ablauf eines bezahlten Monats verlässt, zahlt für den neuen Monat nichts. Bei Zahlung für das ganze Jahr im Dezember oder Januar gibt es 10 Prozent Nachlass; Boote über 12 m mit ganzjährigem Liegeplatz in Griechenland erhalten mit Bescheinigung der Hafenbehörde weitere 20 Prozent. Für die Zeit an Land ist ein Boot befreit. Eine Erstattung bei vorzeitiger Abreise gibt es nicht.
 
-Seit 2025 regelt Artikel 52 des Gesetzes 5177/2025 die Steuer. Die Steuerverwaltung nennt in ihren Fragen und Antworten (Stand Februar 2026) für 2026 weiterhin 33 € im Monat für Boote über 10 bis 12 m und 8 € je Meter ab dem ersten Meter für Boote über 12 m. Die Frist von drei Tagen nach Ablauf eines bezahlten Monats und den Nachlass von 10 Prozent bei Zahlung für das ganze Jahr im Dezember oder Januar bestätigt sie ebenfalls, ebenso dass es keine Erstattung bei früherer Abreise gibt. Die Anwendung eTEPAI zeigt den Betrag vor der Zahlung.
+Seit 2025 regelt Artikel 52 des Gesetzes 5177/2025 die Steuer. Nach den Fragen und Antworten der Steuerverwaltung (Stand Februar 2026) gelten für 2026 weiterhin die Beträge für Boote über 10 m, die Frist von drei Tagen und der Nachlass von 10 Prozent; eine Erstattung bei früherer Abreise gibt es nicht. Die Anwendung eTEPAI zeigt den Betrag vor der Zahlung.

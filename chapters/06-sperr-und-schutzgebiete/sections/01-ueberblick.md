@@ -31,4 +31,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Rund um Athen liegen viele militärische Anlagen, Häfen der Marine und Industrieanlagen dicht an beliebten Segelrevieren. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Die folgende Übersicht nennt die wichtigsten Gebiete; maßgeblich sind die aktuelle Seekarte und die Nachrichten für Seefahrer. Ob alle Gebiete in dieser Form fortbestehen, ist nicht belegt (Stand 12/2026).
+Rund um Athen liegen viele militärische Anlagen, Häfen der Marine und Industrieanlagen dicht an beliebten Segelrevieren. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Die folgenden Abschnitte nennen die wichtigsten Gebiete; maßgeblich sind die aktuelle Seekarte und die Nachrichten für Seefahrer. Ob alle Gebiete in dieser Form fortbestehen, ist nicht belegt (Stand 12/2026).
