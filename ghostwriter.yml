@@ -81,19 +81,19 @@ structure:
     status: approved
     sections:
     - id: sec-01-01-porto-di-volano
-      public: false
+      public: true
       title: Porto di Volano
       path: chapters/01-das-po-delta/sections/01-porto-di-volano.md
     - id: sec-01-02-sacca-di-goro
-      public: false
+      public: true
       title: Sacca di Goro
       path: chapters/01-das-po-delta/sections/02-sacca-di-goro.md
     - id: sec-01-03-das-delta
-      public: false
+      public: true
       title: Das Delta
       path: chapters/01-das-po-delta/sections/03-das-delta.md
     - id: sec-01-04-po-di-levante-bis-brenta
-      public: false
+      public: true
       title: Po di Levante bis Brenta
       path: chapters/01-das-po-delta/sections/04-po-di-levante-bis-brenta.md
   - id: ch-02-chioggia
@@ -103,11 +103,11 @@ structure:
     status: approved
     sections:
     - id: sec-02-01-porto-di-chioggia
-      public: false
+      public: true
       title: Porto di Chioggia
       path: chapters/02-chioggia/sections/01-porto-di-chioggia.md
     - id: sec-02-02-zufahrten-zur-lagune
-      public: false
+      public: true
       title: Zufahrten zur Lagune
       path: chapters/02-chioggia/sections/02-zufahrten-zur-lagune.md
   - id: ch-03-venedig
@@ -117,15 +117,15 @@ structure:
     status: approved
     sections:
     - id: sec-03-01-porto-di-lido
-      public: false
+      public: true
       title: Porto di Lido
       path: chapters/03-venedig/sections/01-porto-di-lido.md
     - id: sec-03-02-kanaele-zur-stadt
-      public: false
+      public: true
       title: Kanäle zur Stadt
       path: chapters/03-venedig/sections/02-kanaele-zur-stadt.md
     - id: sec-03-03-ankern
-      public: false
+      public: true
       title: Ankern
       path: chapters/03-venedig/sections/03-ankern.md
   - id: ch-04-die-lagune-von-venedig
@@ -135,15 +135,15 @@ structure:
     status: approved
     sections:
     - id: sec-04-01-laguna-veneta
-      public: false
+      public: true
       title: Laguna Veneta
       path: chapters/04-die-lagune-von-venedig/sections/01-laguna-veneta.md
     - id: sec-04-02-porto-di-malamocco
-      public: false
+      public: true
       title: Porto di Malamocco
       path: chapters/04-die-lagune-von-venedig/sections/02-porto-di-malamocco.md
     - id: sec-04-03-fahren-in-der-lagune
-      public: false
+      public: true
       title: Fahren in der Lagune
       path: chapters/04-die-lagune-von-venedig/sections/03-fahren-in-der-lagune.md
   - id: ch-05-caorle-und-lignano
@@ -153,23 +153,23 @@ structure:
     status: approved
     sections:
     - id: sec-05-01-ueberblick
-      public: false
+      public: true
       title: Überblick
       path: chapters/05-caorle-und-lignano/sections/01-ueberblick.md
     - id: sec-05-02-piave-vecchia-und-cortellazzo
-      public: false
+      public: true
       title: Piave Vecchia und Cortellazzo
       path: chapters/05-caorle-und-lignano/sections/02-piave-vecchia-und-cortellazzo.md
     - id: sec-05-03-caorle
-      public: false
+      public: true
       title: Caorle
       path: chapters/05-caorle-und-lignano/sections/03-caorle.md
     - id: sec-05-04-falconera-und-baseleghe
-      public: false
+      public: true
       title: Falconera und Baseleghe
       path: chapters/05-caorle-und-lignano/sections/04-falconera-und-baseleghe.md
     - id: sec-05-05-lignano
-      public: false
+      public: true
       title: Lignano
       path: chapters/05-caorle-und-lignano/sections/05-lignano.md
 style:
@@ -188,7 +188,7 @@ style:
   - keine touristischen Werbeformeln, keine Anekdoten
   source: übernommen aus Band 1 „Ostadria“ am 3.12.2026
 public:
-  show: false
+  show: true
 sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
