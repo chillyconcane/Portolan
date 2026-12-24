@@ -26,8 +26,8 @@ Gezeitenstrom bis 1,5 kn, auslaufend zeitweise bis 4 kn; Skala Polichnitou mit S
 
 ### Inneres Becken von Kalloni
 
-In der engen Einfahrt läuft der Gezeitenstrom meist mit bis 1,5 kn; für den auslaufenden Strom sind zeitweise bis 4 kn gemeldet. Große Fahrzeuge finden überall im Golf guten Ankergrund auf 7 bis 18 m Schlick; Ortskenntnis ist ratsam. Der Golf misst rund 110 km² und ist bis etwa 19 m, im Mittel 10 m tief. An seinem Nord- und Ostufer liegen große Feuchtgebiete, und er gehört zu den wichtigen Fischereigebieten Griechenlands. Mit seinem Küstenstreifen ist er das Natura-2000-Gebiet GR4110004, rund 18.300 ha groß und zu etwa 80 % Meer.
+In der engen Einfahrt läuft der Gezeitenstrom meist mit bis zu 1,5 kn; für den auslaufenden Strom sind zeitweise bis 4 kn gemeldet. Große Fahrzeuge finden überall im Golf guten Ankergrund auf 7 bis 18 m Schlick; Ortskenntnis ist ratsam. Der Golf misst rund 110 km² und ist bis etwa 19 m, im Mittel 10 m tief. An seinem Nord- und Ostufer liegen große Feuchtgebiete, und er gehört zu den wichtigen Fischereigebieten Griechenlands. Mit seinem Küstenstreifen ist er das Natura-2000-Gebiet GR4110004, rund 18.300 ha groß und zu etwa 80 % Meer.
 
 ### Skala Polichnitou
 
-Skala Polichnitou an der Südostseite ist der wichtigste der kleinen Orte rund um den Golf; nahe dem Ort stehen zwei auffällige Schornsteine. Am Hafen zeigt ein Feuer F R, am Kopf der Südmole ein Feuer F G, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Skala Polichnitou an der Südostseite ist der wichtigste der kleinen Orte rund um den Golf; nahe dem Ort stehen zwei auffällige Schornsteine. Am Hafen zeigt ein Feuer F.R, am Kopf der Südmole ein Feuer F.G, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
