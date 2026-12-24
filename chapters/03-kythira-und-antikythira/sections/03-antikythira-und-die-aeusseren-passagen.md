@@ -22,6 +22,8 @@ Mittlere Passage in die Ägäis mit Inselchen und Gefahren an beiden Seiten; Str
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.12 bis 12.14, S. 197 bis 198. Feuer Pub. 113 (Nov. 2025) Nr. 15076, 15080, 15082. Hafen Potamos: Tiefen und Liegeplätze offen (Befund). Keine Freigabe.
 
+**Fakten Q6.2 24.12.2026:** Potamos: keine Hafenangaben in frei zugänglichen Quellen gefunden; nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet.
+
 ## Manuskript
 
 ### Kythira-Passage
@@ -52,7 +54,7 @@ Rund um Antikythira, Pori und Poreti fallen in genau gleicher Höhe, etwa 2 m ü
 
 ### Potamos
 
-Die Bucht Ormos Potamou an der Nordküste ist der einzige Schutz der Insel. Ihre Seiten sind hoch und felsig, auf einem Hügel an der Südostseite steht ein Fort, am Buchtkopf das kleine Dorf Potamos, der Hauptort. Kap Kastro, die östliche Einfahrtsspitze, zeigt Fl W 5s, 31 m, 6 sm, die Westgrenze der Einfahrt Fl G 3s, 18 m, 3 sm (Stand 2025). Kleine Fahrzeuge ankern nahe dem Buchtkopf auf 11 bis 18 m; bei starkem Nordwind rollt allerdings schwerer, gefährlicher Schwell hinein. Ein kleiner Hafen mit Betonkai dient vor allem den Fischern und den Fähren. Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Die Bucht Ormos Potamou an der Nordküste ist der einzige Schutz der Insel. Ihre Seiten sind hoch und felsig, auf einem Hügel an der Südostseite steht ein Fort, am Buchtkopf das kleine Dorf Potamos, der Hauptort. Kap Kastro, die östliche Einfahrtsspitze, zeigt Fl W 5s, 31 m, 6 sm, die Westgrenze der Einfahrt Fl G 3s, 18 m, 3 sm (Stand 2025). Kleine Fahrzeuge ankern nahe dem Buchtkopf auf 11 bis 18 m; bei starkem Nordwind rollt allerdings schwerer, gefährlicher Schwell hinein. Ein kleiner Hafen mit Betonkai dient vor allem den Fischern und den Fähren. Tiefen und Liegeplätze des Hafens sind nicht belegt (Stand 12/2026).
 
 ### Antikythira-Straße
 
