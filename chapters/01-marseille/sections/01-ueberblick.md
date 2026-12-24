@@ -20,7 +20,7 @@ Hafen hinter der Digue du Large, Mistral vor allem Oktober bis April, Morgennebe
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280 (Sonderregeln für Segler in der Hafenzufahrt). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
@@ -32,7 +32,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Marseille
 
-Der größte Hafen Frankreichs liegt hinter einem langen System abgesetzter Wellenbrecher, der Digue du Large. Er zieht sich 3,7 sm an der Küste entlang, besteht aus einer Reihe verbundener Becken und hat eine Nord- und eine Südeinfahrt; die Südeinfahrt hat 11 m, die Nordeinfahrt 20 m Wassertiefe. Die auffälligste Landmarke der Stadt ist die Kirche Notre-Dame de la Garde auf einem 143 m hohen Hügel.
+Der größte Hafen Frankreichs liegt hinter einem langen System abgesetzter Wellenbrecher, der Digue du Large. Der Hafen zieht sich 3,7 sm an der Küste entlang, besteht aus einer Reihe verbundener Becken und hat eine Nord- und eine Südeinfahrt; die Digue du Large ist 3,5 sm lang; die Südeinfahrt hat 11 m, die Nordeinfahrt 20 m Wassertiefe. Die auffälligste Landmarke der Stadt ist die Kirche Notre-Dame de la Garde auf einem 143 m hohen Hügel.
 
 #### Wind, Sicht und Wasserstand
 
@@ -44,7 +44,7 @@ Von Südwesten führt eine tiefe, freie Ansteuerung nördlich an der Île Ratonn
 
 #### Verkehrsüberwachung und Lotsen
 
-In der Ansteuerung hört jedes Fahrzeug UKW-Kanal 12 der Verkehrsüberwachung Marseille Port Control mit. Wer den Zufahrtsweg queren will, ohne den Hafen anzulaufen, meldet sich bei der Zentrale. Lotsenpflicht gilt für Fahrzeuge über 70 m Länge und für Gefahrgut ab 50 m.
+In der Ansteuerung hört jedes Fahrzeug UKW-Kanal 12 der Verkehrsüberwachung Marseille Port Control mit. Wer den Zufahrtsweg queren will, ohne den Hafen anzulaufen, meldet sich bei der Zentrale. Lotsenpflicht gilt in der Ansteuerung für Fahrzeuge über 70 m Länge und für Fahrzeuge über 50 m mit Öl oder Gefahrgut an Bord.
 
 #### Vieux Port
 
@@ -60,15 +60,15 @@ In den Zufahrten und den Ankerflächen gelten Sonderregeln der Préfecture marit
 
 #### Feuer
 
-Feuer (alle Stand 2025): Digue Sainte-Marie, Südwestkopf VQ(2) R, Feuerhöhe 20 m, Tragweite 12 sm; Pointe de la Désirade (Le Pharo) Fl G 4s, Feuerhöhe 13 m, Tragweite 7 sm, sichtbar 003°–271°; Digue du Fort Saint-Jean, Kopf Oc(3) G 12s, Feuerhöhe 7 m, Tragweite 6 sm; Vieux Port, Fort Saint-Nicolas Iso G 4s, Feuerhöhe 8 m, Tragweite 1 sm; Digue extérieure, Nordkopf Fl G 5s, Feuerhöhe 15 m, Tragweite 17 sm.
+Feuer (alle Stand 2025): Digue Sainte-Marie, Südwestkopf VQ(2)R, Feuerhöhe 20 m, Tragweite 12 sm; Pointe de la Désirade (Le Pharo) Fl.G 4 s, Feuerhöhe 13 m, Tragweite 7 sm, sichtbar 003°–271°; Digue du Fort Saint-Jean, Kopf Oc(3)G 12 s, Feuerhöhe 7 m, Tragweite 6 sm; Vieux Port, Fort Saint-Nicolas Iso.G 4 s, Feuerhöhe 8 m, Tragweite 1 sm; Digue extérieure, Nordkopf Fl.G 5 s, Feuerhöhe 15 m, Tragweite 17 sm.
 
 ### Häfen von L'Estaque
 
-Im Nordteil des Golfs liegen Port de la Corbière, Port de la Lave, Port Abri und Port Saumaty. Sie dienen vor allem Schuten und Kleinfahrzeugen. Im Nordteil des Golfs kann auf 15 bis 20 m mit gutem Halt geankert werden; das Gebiet zeigt die Seekarte.
+Im Nordteil des Golfs liegen Port de la Corbière, Port de la Lave, Port Abri und Port Saumaty. Sie dienen vor allem Schuten und Kleinfahrzeugen. Dort kann auf 15 bis 20 m mit gutem Halt geankert werden; das Gebiet zeigt die Seekarte.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Port de la Lave, Außenmole, Kopf Fl R 4s, Feuerhöhe 11 m, Tragweite 4 sm; Passe de l'Estaque Q R, Feuerhöhe 11 m, Tragweite 3 sm; Digue de Saumaty, Kopf Fl(2) R 6s, Feuerhöhe 12 m, Tragweite 8 sm.
+Feuer (alle Stand 2025): Port de la Lave, Außenmole, Kopf Fl.R 4 s, Feuerhöhe 11 m, Tragweite 4 sm; Passe de l'Estaque Q.R, Feuerhöhe 11 m, Tragweite 3 sm; Digue de Saumaty, Kopf Fl(2)R 6 s, Feuerhöhe 12 m, Tragweite 8 sm.
 
 #### Vieux-Port: Capitainerie und Liegeplätze (Stand 12/2026)
 

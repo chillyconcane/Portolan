@@ -20,7 +20,7 @@ Ankerverbote wegen Kabeln und Leitungen zwischen den Inseln und Endoume sowie zw
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Liegezonen des Nationalparks (src-calanques-west, Abrufstand 04.12.2026) beibehalten. Belege: Pub. 131 (2025) Abschn. 9.25, 9.26, S. 170; 9.27, S. 177. Keine Freigabe.
 
@@ -42,4 +42,4 @@ Der Nationalpark der Calanques beschränkt in den Buchten Cambara und Sanlafond 
 
 ### Lage von Cambara und Sanlafond
 
-Die beiden Buchten Cambara und Sanlafond liegen im Archipel Frioul vor Marseille. Die dortige Liegezone gilt nur für Fahrzeuge unter 10 m.
+Die beiden Buchten Cambara und Sanlafond liegen im Archipel Frioul vor Marseille.

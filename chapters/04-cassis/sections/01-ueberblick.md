@@ -20,7 +20,7 @@ Kleiner Hafen am Ende der Baie de Cassis hinter einer Mole, Yacht- und Kleinfahr
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.29, S. 178; Feuer Pub. 113 (Nov. 2025) Nr. 6696, 6700, 6704. Keine Freigabe.
 
@@ -38,7 +38,7 @@ In der Bucht kann auf 10 bis 12 m über Sand und Seegras mit gutem Halt geankert
 
 #### Feuer
 
-Feuer (alle Stand 2025): Einfahrt West, südlich Fort des Lèques Fl R 4s, Feuerhöhe 11 m, Tragweite 6 sm, sichtbar 248°–068°; Mole, Kopf Oc(2) G 6s, Feuerhöhe 17 m, Tragweite 6 sm, weißer Turm mit grünem Kopf.
+Feuer (alle Stand 2025): Einfahrt West, südlich Fort des Lèques Fl.R 4 s, Feuerhöhe 11 m, Tragweite 6 sm, sichtbar 248°–068°; Mole, Kopf Oc(2)G 6 s, Feuerhöhe 17 m, Tragweite 6 sm, weißer Turm mit grünem Kopf.
 
 ### Banc de la Cassidaigne
 
@@ -46,7 +46,7 @@ Etwa 4 sm südsüdöstlich von Port-Miou liegt ein Riff, dessen Nordende trocken
 
 #### Feuer
 
-Banc de la Cassidaigne Fl(2) W 6s, Feuerhöhe 18 m, Tragweite 7 sm, Einzelgefahrzeichen (Stand 2025).
+Banc de la Cassidaigne Fl(2)W 6 s, Feuerhöhe 18 m, Tragweite 7 sm, Einzelgefahrzeichen (Stand 2025).
 
 #### Hafen Cassis (Stand 12/2026)
 

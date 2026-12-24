@@ -20,7 +20,7 @@ Pointe d'Endoume mit Îles d'Endoume und Fort, Banc du Sourdaras mit 1,6 m und W
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.25, S. 170; 9.27, S. 177; Feuer Pub. 113 (Nov. 2025) Nr. 6656, 6674, 6676. Keine Freigabe.
 
@@ -32,7 +32,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Pointe d'Endoume
 
-Die Spitze liegt 4 sm nördlich von Cap Croisette. Die beiden kleinen Îles d'Endoume liegen auf einer Bank mit weniger als 10 m, die bis 0,4 sm südsüdwestlich reicht; auf der südlichen Insel steht ein Fort. Felsflecken mit mindestens 8,5 m liegen bis 0,5 sm westsüdwestlich der Spitze. Auf einer Bank bis etwa 300 m nördlich der Spitze liegen mehrere Felsen; der größte, nördliche ist durch eine Bake bezeichnet. 0,3 sm nordöstlich der Spitze steht nahe dem Ufer ein auffälliges Denkmal, 1 sm östlich auf dem Hügel Notre-Dame de la Garde, nachts zuweilen angestrahlt.
+Die Spitze liegt 4 sm nördlich von Cap Croisette. Die beiden kleinen Îles d'Endoume liegen auf einer Bank mit weniger als 10 m, die bis 0,4 sm südsüdwestlich reicht; auf der südlichen Insel steht ein Fort. Felsflecken mit mindestens 8,5 m liegen bis 0,5 sm westsüdwestlich der Spitze. Auf einer Bank bis etwa 300 m nördlich der Spitze liegen mehrere Felsen; der größte, nördliche ist durch eine Bake bezeichnet. 0,3 sm nordöstlich der Spitze steht nahe dem Ufer ein auffälliges Denkmal. 1 sm östlich steht auf einem Hügel die Kirche Notre-Dame de la Garde, nachts zuweilen angestrahlt.
 
 #### Banc du Sourdaras
 
@@ -40,13 +40,13 @@ Die kleine Felsuntiefe etwa 0,3 sm westnordwestlich der Pointe d'Endoume hat 1,6
 
 #### Feuer
 
-Banc du Sourdaras Q(9) W 15s, Feuerhöhe 14 m, Tragweite 7 sm, West-Kardinalbake (Stand 2025).
+Banc du Sourdaras Q(9)W 15 s, Feuerhöhe 14 m, Tragweite 7 sm, West-Kardinalbake (Stand 2025).
 
 ### Rade de Marseille
 
 Die Reede westlich der Mitte der Digue du Large ist zum Ankern nicht zu empfehlen: Sie liegt offen gegen Westwind und ist im Winter bei Ostwind mit starken, häufigen Böen unsicher. Im Nordteil liegt das Ankergebiet Marseille-Nord, westlich der Digue du Large dicht nördlich der Südeinfahrt das Ankergebiet Sainte-Marie. Westlich der Digue du Large vor dem Bassin de la Pinède liegt ein kreisförmiges Ankerverbotsgebiet.
 
-Das Ankergebiet Rade d'Endoume liegt mit Mitte 0,5 sm südlich der Pointe d'Endoume zwischen zwei Ankerverbotsgebieten und bietet bei gutem Wetter guten Ankerplatz: für große Fahrzeuge auf 21 bis 26 m, für kleine auf 11 bis 13 m. Der Grund ist meist Sand und Seegras mit einzelnen Felsflecken.
+Das Ankergebiet Rade d'Endoume liegt mit Mitte 0,5 sm südlich der Pointe d'Endoume zwischen zwei Ankerverbotsgebieten und bietet bei gutem Wetter einen guten Ankerplatz: für große Fahrzeuge auf 21 bis 26 m, für kleine auf 11 bis 13 m. Der Grund ist meist Sand und Seegras mit einzelnen Felsflecken.
 
 Fahrzeuge ab 24 m Länge dürfen an weiten Teilen der französischen Südküste nur eingeschränkt ankern; Auskunft geben die örtlichen Behörden.
 
@@ -56,7 +56,7 @@ Der private Hafen (Port du Roucas-Blanc) 1,2 sm nördlich von Pointe Rouge ist S
 
 #### Feuer
 
-Port du Prado Fl(2) R 6s, Feuerhöhe 7 m, Tragweite 4 sm (Stand 2025).
+Port du Prado Fl(2)R 6 s, Feuerhöhe 7 m, Tragweite 4 sm (Stand 2025).
 
 ### Pointe Rouge
 
@@ -64,7 +64,7 @@ Der große Yachthafen 2 sm nordnordöstlich von Cap Croisette ist durch einen We
 
 #### Feuer
 
-Wellenbrecher, Kopf Fl(2) G 6s, Feuerhöhe 10 m, Tragweite 6 sm, weißer Turm mit grünem Kopf (Stand 2025).
+Wellenbrecher, Kopf Fl(2)G 6 s, Feuerhöhe 10 m, Tragweite 6 sm, weißer Turm mit grünem Kopf (Stand 2025).
 
 
 #### Südhäfen (Stand 12/2026)
