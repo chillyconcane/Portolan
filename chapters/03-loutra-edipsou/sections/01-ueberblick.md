@@ -22,6 +22,8 @@ Golf von Atalanti zwischen Kap Kerata und Kap Livanates; Insel Atalanti 125 m mi
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.19, S. 238–239. Feuer Pub. 113 (Nov. 2025) Nr. 16352–16374. Keine Freigabe.
 
+**Fakten Q6.2 24.12.2026:** Loutra Edipsou, Limni, Kammena Vourla, Oreoi: keine Betreiber- oder Behördenangaben zu Yachtliegeplätzen und Tiefen auffindbar; nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet.
+
 ## Manuskript
 
 ### Golf von Atalanti
@@ -52,4 +54,4 @@ Der Golf von Edipsos (Kolpos Aidhipsou, 38°52′N 23°01′E) liegt an der Nord
 
 ### Loutra Edipsou
 
-Das Dorf Loutra Edipsou liegt dicht innerhalb der östlichen Einfahrtsspitze der Bucht. Vor ihm liegt ein Kleinfahrzeughafen, den Fähren nutzen. Auf der Mitte der Rampe stehen drei Feuer F Or als Dreieck mit der Spitze nach unten, 6 m, 3 sm (Stand 2025).
+Das Dorf Loutra Edipsou liegt dicht innerhalb der östlichen Einfahrtsspitze der Bucht. Vor ihm liegt ein Kleinfahrzeughafen, den Fähren nutzen; Liegeplätze und Tiefen für Yachten sind nicht belegt (Stand 12/2026). Auf der Mitte der Rampe stehen drei Feuer F Or als Dreieck mit der Spitze nach unten, 6 m, 3 sm (Stand 2025).

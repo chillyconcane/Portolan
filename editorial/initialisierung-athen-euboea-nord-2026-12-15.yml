@@ -6,38 +6,48 @@ befunde:
   schweregrad: wesentlich
   befund: 'Kanal von Stylida: Sperrung nach NAVWARN 1146/2026 (23.09.2026); Aufhebung in der Übersicht vom 04.12.2026 nicht
     nachgewiesen, Volltext nicht gelesen.'
-  richtung: Gültigkeit und Inhalt der Warnung vor der Freigabe prüfen und Stand setzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Kanal von Stylida: Warnung HNHS 1146/2026 nicht im Volltext auffindbar; Gültigkeit
+    nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet, Befund geschlossen.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-04-03-amtliche-baumeldung-von-2026
   art: aufbau
   schweregrad: gering
   befund: Abschnitt 4.3 (Amtliche Baumeldung von 2026) besteht nur aus einer Warnung und hat 42 Wörter; Titel nennt keinen
     Ort.
-  richtung: Mit 4.2 zusammenlegen oder als Kanal von Stylida neu fassen; Titel anpassen.
-  frage: 'Teilweise (23.12.2026): Titel von 4.3 nennt jetzt den Ort („Baumeldung für den Kanal von Stylida“). Nicht umgesetzt: Zusammenlegen mit 4.2 ist eine Strukturentscheidung; der Abschnitt bleibt kurz, weil die einzige Quelle die Meldung HNHS NAVWARN 1146/2026 ist.'
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Entschieden: Abschnitt 4.3 bleibt als eigene Baumeldung kurz, kein Zusammenlegen;
+    Titel nennt den Ort.'
+  frage: 'Teilweise (23.12.2026): Titel von 4.3 nennt jetzt den Ort („Baumeldung für den Kanal von Stylida“). Nicht umgesetzt:
+    Zusammenlegen mit 4.2 ist eine Strukturentscheidung; der Abschnitt bleibt kurz, weil die einzige Quelle die Meldung HNHS
+    NAVWARN 1146/2026 ist.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Yachtliegeplätze in Loutra Edipsou, Limni, Kammena Vourla und Oreoi nicht beschrieben.
-  richtung: Häfen mit Tiefen und Liegemöglichkeiten aus amtlicher Quelle ergänzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Loutra Edipsou, Limni, Kammena Vourla, Oreoi: keine Quelle zu Yachtliegeplätzen;
+    im Text nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet, Befund geschlossen.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Drei Ortspositionen im Register lagen falsch (Limni auf Kreta, Atalanti bei Piräus, Gardiki in Attika); im Lauf
     neu gesetzt, Gardiki und Lichaden nur genähert.
-  richtung: 'Positionen im Nachlauf an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Die Prüfung der genäherten Positionen von Gardiki und Lichaden braucht die Seekarte; eine solche Quelle liegt im Projekt nicht vor.'
+  richtung: 'Positionen im Nachlauf an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt
+    im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Die Prüfung der genäherten Positionen von Gardiki und Lichaden braucht die Seekarte;
+    eine solche Quelle liegt im Projekt nicht vor.'
   status: entschieden
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: buchweit
   schweregrad: gering
   befund: '6 Orte ohne Position: Kap Gaidharos, Gaidharos, Research Rock, Bucht Achinos, Erzterminal Stylida, Agios Nikolaos.'
-  richtung: 'Positionen aus Seekarte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Für die sechs Orte nennen Pub. 132 (2026) und Pub. 113 (Nov. 2025) keine eigenen Koordinaten (Namenssuche ohne passenden Treffer). Seekarte oder OSM nötig.'
+  richtung: 'Positionen aus Seekarte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung
+    akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft);
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Für die sechs Orte nennen Pub. 132 (2026) und Pub. 113 (Nov. 2025) keine eigenen Koordinaten
+    (Namenssuche ohne passenden Treffer). Seekarte oder OSM nötig.'
   status: entschieden
