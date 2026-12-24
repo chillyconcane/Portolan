@@ -43,16 +43,16 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'B4-06: Kartal ohne Feuer und Liegeplatzangaben.'
-  richtung: Seekarte, Betreiber (Nachlauf).
+  richtung: 'Seekarte, Betreiber (Nachlauf). Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Feuerteil geprüft: Pub. 113 (Nov. 2025) führt zwischen Büyükada (40°52,5′ N 29°07,5′ E) und Pendik Burnu (40°52,1′ N 29°14,4′ E) kein Feuer bei Kartal, der Text „weder Feuer noch Liegeplätze“ stimmt damit für Feuer. Liegeplätze: keine Quelle im Projekt; Seekarte oder Betreiber nötig.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: book
   art: fakt
   schweregrad: mittel
   befund: 'B4-07: Positionen geschätzt (Feuerlagen aus Pub. 113 bzw. OSM, source: estimate); 18 von 54 Orten ohne Position.'
-  richtung: Positionsprüfung im Nachlauf (research/positionsluecken.yml).
-  status: offen
+  richtung: 'Positionsprüfung im Nachlauf (research/positionsluecken.yml). Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  status: entschieden
 - id: b-008
   abschnitt: book
   art: fakt
