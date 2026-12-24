@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 22.12.2026 (INITIAL #1305, Q3b, K-03):** Feuer Rt Madona nach Pub. 113 Nr. 11848 bei 45°31,8'N, 13°33,8'E, die Molen von Piran bei 45°31,5'N, 13°34,0'E: das Feuer steht rund 0,3 sm NNW davon, an der West- bis Nordwestspitze, nicht an der Nordspitze. Molenfeuer nach Nr. 11852 (Fl.G 3s, 7 m, 4 sm, grüne Säule, Quermole, Südseite) und Nr. 11856 (Fl.R 3s, 7 m, 4 sm, rotes viereckiges Mauerwerk, Nordseite); die frühere Beschreibung „roter runder Turm“ und „Ziegelturm“ entfiel. Leitung 2 sm NW von Piran mit Leuchttonne und Naturschutzgebiet bei Rt Madona mit drei Tonnen nach Pub. 131 Abschn. 20.18 bestätigt.
 
+**Lektoratsänderung 24.12.2026 (Q8a, K-09):** Verweis auf die Küste Izola bis Rt Madona (3.3) in der Ansteuerung.
+
 ## Manuskript
 
 ### Piran – Überblick
@@ -35,7 +37,7 @@ Piran (italienisch Pirano, 45°32'N, 13°34'E) liegt auf der Halbinsel, die in R
 
 ### Piran – Ansteuerung
 
-Das Feuer auf Rt Madona (45°31,8'N, 13°33,8'E, 4.1) steht an der West- bis Nordwestspitze der Halbinsel. Die Hafeneinfahrt liegt rund 0,3 sm südsüdöstlich davon in 45°31,5'N, 13°34,0'E. Den Kopf der Nordmole bezeichnet Fl R 3s, 7 m, 4 sm von einem roten viereckigen gemauerten Turm, den Kopf der Quermole an der Südseite der Einfahrt Fl G 3s, 7 m, 4 sm von einer grünen Säule (Stand November 2025). Wer von Norden oder Westen kommt, rundet Rt Madona außerhalb des Naturschutzgebiets (siehe unten).
+Das Feuer auf Rt Madona (45°31,8'N, 13°33,8'E, 4.1) steht an der West- bis Nordwestspitze der Halbinsel. Die Hafeneinfahrt liegt rund 0,3 sm südsüdöstlich davon in 45°31,5'N, 13°34,0'E. Den Kopf der Nordmole bezeichnet Fl R 3s, 7 m, 4 sm von einem roten viereckigen gemauerten Turm, den Kopf der Quermole an der Südseite der Einfahrt Fl G 3s, 7 m, 4 sm von einer grünen Säule (Stand November 2025). Wer von Norden oder Westen kommt, rundet Rt Madona außerhalb des Naturschutzgebiets (siehe unten). Die Küste von Izola bis hierher mit dem Landschaftspark Strunjan beschreibt 3.3.
 
 ### Piran – Gefahren und Naturschutzgebiet
 

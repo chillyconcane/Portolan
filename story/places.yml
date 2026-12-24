@@ -561,7 +561,7 @@ places:
     accuracy: 0.1
     accuracy_unit: sm
     source: estimate
-    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Izola im betonnten Zufahrtsweg. Herleitung: OSM-Marina way/536531514; Feuer und Tonnen am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
+    note: 'Geschätzt aus OpenSeaMap/OpenStreetMap, Abruf und Kartenablesung 08.12.2026. Punktzweck: vor der Einfahrt der Marina Izola im Zufahrtsweg (Betonnung nicht belegt). Herleitung: OSM-Marina way/536531514; Feuer und Tonnen am Kartenbild. Sicherheit: mittel. Keine Navigationsposition, Genauigkeit geschätzt. © OpenStreetMap-Mitwirkende, ODbL 1.0; Lizenz: https://www.openstreetmap.org/copyright'
 - id: pl-piranski-zaliv
   name: Piranski zaliv
   kind: Bucht
