@@ -117,96 +117,84 @@ befunde:
   art: aufbau
   schweregrad: mittel
   befund: 'Der Block „Vieux-Port: Capitainerie und Liegeplätze“ steht als Unterabschnitt hinter den Häfen von L''Estaque.'
-  richtung: 'Unter den Ort Marseille / „Vieux Port“ verschieben (Q4.4).'
+  richtung: 'Unter den Ort Marseille / „Vieux Port“ verschieben (Q4.4). Umgesetzt: Block unter „Vieux Port“ im Ort Marseille (Q4.4).'
   status: erledigt
-  ergebnis: 'Block unter „Vieux Port“ im Ort Marseille (Q4.4).'
 - id: b-014
   abschnitt: sec-01-01-ueberblick
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit 1.1: strecken. Es fehlen belegbare Angaben: Lotsenstationen Marseille und Endoume mit UKW 8 (Pub. 131 9.27), Digue des Catalans, Telefon und Funk der Verkehrszentrale und des Hafenmeisters, Verhalten bei Löschflugzeugen (0,25 sm, eine Stunde; Pub. 140 PDF-S. 280).'
-  richtung: 'Belegbare Angaben ergänzen, nie Fülltext (Q4.4).'
+  richtung: 'Belegbare Angaben ergänzen, nie Fülltext (Q4.4). Umgesetzt: Digue des Catalans, Höhe der Digue du Large, Lotsenübernahme mit Positionen und UKW 8, Ablegeerlaubnis, Radarberatung, Telefon Port Control und Hafenbehörde (Pub. 131 9.27), Löschflugzeuge (Pub. 140 PDF-S. 280) ergänzt (Q4.4).'
   status: erledigt
-  ergebnis: 'Digue des Catalans, Höhe der Digue du Large, Lotsenübernahme mit Positionen und UKW 8, Ablegeerlaubnis, Radarberatung, Telefon Port Control und Hafenbehörde (Pub. 131 9.27), Löschflugzeuge (Pub. 140 PDF-S. 280) ergänzt (Q4.4).'
 - id: b-015
   abschnitt: sec-01-02-endoume-und-aeussere-reeden
   art: aufbau
   schweregrad: gering
   befund: 'Pointe Rouge steht zweimal (Ortsabschnitt und „Südhäfen“); Prado, Madrague und Goudes in einem Sammelabsatz „nicht belegt“.'
-  richtung: 'Hafendaten in die Ortsabschnitte, „nicht belegt“ dort vermerken (Madrague und Goudes in 3.1).'
+  richtung: 'Hafendaten in die Ortsabschnitte, „nicht belegt“ dort vermerken (Madrague und Goudes in 3.1). Umgesetzt: Pointe-Rouge-Daten im Ortsabschnitt, Prado-Vermerk dort, Madrague und Goudes in 3.1 (Q4.4).'
   status: erledigt
-  ergebnis: 'Pointe-Rouge-Daten im Ortsabschnitt, Prado-Vermerk dort, Madrague und Goudes in 3.1 (Q4.4).'
 - id: b-016
   abschnitt: book
   art: aufbau
   schweregrad: gering
   befund: '„Redaktionsstand“ und „Positionsangaben“ sind bandweite Hinweise, stehen nur in Abschnitt 1.2.'
-  richtung: 'Im Bandvorspann bzw. Grundlagenband bündeln.'
+  richtung: 'Im Bandvorspann bzw. Grundlagenband bündeln. Umgesetzt: Beide Hinweise stehen bandweit im Grundlagenband (Kapitel 1, Abschnitte 1.3 und 1.5); in 1.2 gestrichen (Q4.4).'
   status: erledigt
-  ergebnis: 'Beide Hinweise stehen bandweit im Grundlagenband (Kapitel 1, Abschnitte 1.3 und 1.5); in 1.2 gestrichen (Q4.4).'
 - id: b-017
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Port du Frioul „Die Einfahrt ist 85 m breit und zeigt nach rund 300°“; unklar, ob Einfahrtsrichtung oder Anlaufkurs, der Hafen liegt „im Südosten“ ohne Bezug.'
-  richtung: 'Frage: Hafenführer prüfen und Bezug klarstellen.'
+  richtung: 'Frage: Hafenführer prüfen und Bezug klarstellen. Umgesetzt: Hafenführer Figaro Nautisme 9357: „passe large de 85 m, orientée à 300° environ“, Bezug nicht angegeben; im Text als nicht belegt vermerkt, Lage nach Pub. 131 9.26 (Öffnung nach Osten) klargestellt (E11, Q4.4).'
   frage: 'Ist 300° der Anlaufkurs oder die Richtung der Einfahrt?'
   status: entschieden
-  ergebnis: 'Hafenführer Figaro Nautisme 9357: „passe large de 85 m, orientée à 300° environ“, Bezug nicht angegeben; im Text als nicht belegt vermerkt, Lage nach Pub. 131 9.26 (Öffnung nach Osten) klargestellt (E11, Q4.4).'
 - id: b-019
   abschnitt: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
   art: aufbau
   schweregrad: gering
   befund: 'Abschnitt beginnt mit einer Überschrift der Ebene 4 ohne Ebene 3; „Lage von Cambara und Sanlafond“ steht hinter den Liegezonen.'
-  richtung: 'Überschriften ordnen, Lage und Liegezonen in einem Absatz (Q4.4).'
+  richtung: 'Überschriften ordnen, Lage und Liegezonen in einem Absatz (Q4.4). Umgesetzt: Überschriften auf Ebene 3, Ortsabschnitt „Cambara und Sanlafond“ mit Lage und Liegezone (Q4.4).'
   status: erledigt
-  ergebnis: 'Überschriften auf Ebene 3, Ortsabschnitt „Cambara und Sanlafond“ mit Lage und Liegezone (Q4.4).'
 - id: b-021
   abschnitt: sec-03-02-calanques-nutzungszonen
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit 3.2: strecken. Titel „Die Calanques“, beschrieben sind aber nur Landmarken und Regeln; Sormiou, Morgiou, Sugiton, Port-Pin, En-Vau fehlen als Ankerbuchten (Quelle: Parkseite, Pub. 131 gibt nur Landmarken).'
-  richtung: 'Belegbare Angaben der Parkseite ergänzen, nie Fülltext (Q4.4).'
+  richtung: 'Belegbare Angaben der Parkseite ergänzen, nie Fülltext (Q4.4). Umgesetzt: Ortsabschnitt „Die Buchten von Sormiou bis Port-Pin“ nach Parkseite (Abruf 24.12.2026); Tiefen, Grund, Schutz von Sormiou, Morgiou, Sugiton nicht belegt (Q4.4).'
   status: erledigt
-  ergebnis: 'Ortsabschnitt „Die Buchten von Sormiou bis Port-Pin“ nach Parkseite (Abruf 24.12.2026); Tiefen, Grund, Schutz von Sormiou, Morgiou, Sugiton nicht belegt (Q4.4).'
 - id: b-022
   abschnitt: sec-03-02-calanques-nutzungszonen
   art: aufbau
   schweregrad: gering
   befund: 'Regeln für Fahrzeuge unter 24 m in zwei Absätzen („Nationalpark“, „Pflichtzonen“) mit Überschneidung.'
-  richtung: 'Zu einem Absatz zusammenführen (Q4.4).'
+  richtung: 'Zu einem Absatz zusammenführen (Q4.4). Umgesetzt: Zusammengeführt zu „Fahrt und Ankern im Nationalpark“ (Q4.4).'
   status: erledigt
-  ergebnis: 'Zusammengeführt zu „Fahrt und Ankern im Nationalpark“ (Q4.4).'
 - id: b-023
   abschnitt: sec-04-01-ueberblick
   art: kontinuitaet
   schweregrad: mittel
   befund: '„Auf der Reede darf man vor Anker liegen“ gegen die Pflichtzonen für Fahrzeuge unter 24 m in der Bucht von Cassis (Abschnitt 3.2) und im Absatz „Ankern“ derselben Seite.'
-  richtung: 'Einschränkung klarstellen: Ankern außerhalb der 300-m-Zone, Fahrzeuge unter 24 m nur in der ausgewiesenen Zone.'
+  richtung: 'Einschränkung klarstellen: Ankern außerhalb der 300-m-Zone, Fahrzeuge unter 24 m nur in der ausgewiesenen Zone. Umgesetzt: Parkseite: Fahrzeuge unter 24 m ankern in der Bucht von Cassis nur in der Zone mit blauen Ankerbojen; Text in 4.1 an beiden Stellen angepasst (Q4.4).'
   frage: 'Gilt die Pflichtzone für alle Fahrzeuge unter 24 m auch auf der Reede?'
   status: erledigt
-  ergebnis: 'Parkseite: Fahrzeuge unter 24 m ankern in der Bucht von Cassis nur in der Zone mit blauen Ankerbojen; Text in 4.1 an beiden Stellen angepasst (Q4.4).'
 - id: b-024
   abschnitt: sec-04-02-port-miou-und-heutige-liegenutzung
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit 4.2: strecken. Es fehlen Liegeplatzzahl und Reservierungsweg der Festmachertonnen (Betreiberquelle im Recherche-Block, nicht im Text) und der Hinweis auf die 20-m-Grenze aus 3.2.'
-  richtung: 'Belegbare Angaben ergänzen, nie Fülltext (Q4.4).'
+  richtung: 'Belegbare Angaben ergänzen, nie Fülltext (Q4.4). Umgesetzt: Reservierung über UKW 9, Telefon, E-Mail, Gebührenpflicht, Pontons, Fischereiverbot, 20-m-Grenze ergänzt; Zahl der Tonnen nicht belegt (Q4.4).'
   status: erledigt
-  ergebnis: 'Reservierung über UKW 9, Telefon, E-Mail, Gebührenpflicht, Pontons, Fischereiverbot, 20-m-Grenze ergänzt; Zahl der Tonnen nicht belegt (Q4.4).'
 - id: b-025
   abschnitt: book
   art: aufbau
   schweregrad: gering
   befund: 'Bandbeschreibung nennt die Hafendaten aus Q4.2 (Capitainerien, Liegeplätze) nicht.'
-  richtung: 'Beschreibung abschlussfertig machen (Q4.4).'
+  richtung: 'Beschreibung abschlussfertig machen (Q4.4). Umgesetzt: Beschreibung um Hafendaten, Lotsen, Löschflugzeuge und Calanques-Buchten ergänzt (Q4.4).'
   status: erledigt
-  ergebnis: 'Beschreibung um Hafendaten, Lotsen, Löschflugzeuge und Calanques-Buchten ergänzt (Q4.4).'
 - id: b-026
   abschnitt: sec-03-02-calanques-nutzungszonen
   art: fakt
   schweregrad: mittel
   befund: 'Voranmeldung beim Sémaphore du Bec de l''Aigle stand bei den Pflichtzonen für Fahrzeuge unter 24 m; die Parkseite (Abruf 24.12.2026) nennt sie für Fahrzeuge über 45 m.'
-  richtung: 'Auf Fahrzeuge über 45 m beziehen.'
+  richtung: 'Auf Fahrzeuge über 45 m beziehen. Umgesetzt: Korrigiert in 3.2, ergänzt in 4.1 (Q4.4).'
   status: erledigt
-  ergebnis: 'Korrigiert in 3.2, ergänzt in 4.1 (Q4.4).'
