@@ -12,14 +12,14 @@ Die Insel Šolta beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Splitska vrata | `revision` |
-| 3.3 | Šoltanski kanal | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Splitska vrata | `approved` |
+| 3.3 | Šoltanski kanal | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
+Nach dem regionalen Revierregelwerk überarbeitet. Am 24.12.2026 nach dem Lektorat auf Peters Entscheidung geschlossen (editorial/lektorat-mitteldalmatien-2026-12-24.md, Nachtrag editorial/lektorat-mitteldalmatien-nachtrag-2026-12-24.md).

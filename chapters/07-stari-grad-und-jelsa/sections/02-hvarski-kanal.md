@@ -2,11 +2,11 @@
 id: sec-07-02-hvarski-kanal
 number: '7.2'
 title: Hvarski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Hvarski kanal

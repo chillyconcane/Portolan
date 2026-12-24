@@ -12,14 +12,14 @@ Die abgelegenen Inseln Mitteldalmatiens beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Biševo | `revision` |
-| 9.2 | Sveti Andrija und Brusnik | `revision` |
-| 9.3 | Jabuka | `revision` |
+| 9.1 | Biševo | `approved` |
+| 9.2 | Sveti Andrija und Brusnik | `approved` |
+| 9.3 | Jabuka | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
+Nach dem regionalen Revierregelwerk überarbeitet. Am 24.12.2026 nach dem Lektorat auf Peters Entscheidung geschlossen (editorial/lektorat-mitteldalmatien-2026-12-24.md, Nachtrag editorial/lektorat-mitteldalmatien-nachtrag-2026-12-24.md).
