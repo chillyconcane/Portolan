@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 5.1, S. 95; 5.3, S. 96; Feuer Pub. 113 (Nov. 2025) Nr. 22838. Liegeplätze und Einklarierung in Smir und Kabila nicht in Pub. 131; Nachlauf. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Marina Smir und Kabila: Plätze, Längen und Tiefgang nach Hafenführern (blueoceanclub.com, andalucia.com, predictwind.com; nicht amtlich, teils widersprüchlich); Einklarierungsablauf und Marineverfahren in keiner Quelle belegt, nach E11 gekennzeichnet.
+
 ## Manuskript
 
 ### Marokkanische Mittelmeerküste
@@ -44,10 +46,10 @@ Die kleine Ensenada de la Almadraba, 2 sm westsüdwestlich von Punta Almina, bie
 
 ### Marina Smir
 
-Die Anlage auf 35°45' N, 5°20' W ist teils Ferienort, teils Einklarierungshafen. Wellenbrecher schützen sie, in der Einfahrt wurden 3 m gemeldet. Ein- und Auslaufen überwacht die Königliche Marine.
+Die Anlage auf 35°45' N, 5°20' W ist teils Ferienort, teils Einklarierungshafen. Wellenbrecher schützen sie, in der Einfahrt wurden 3 m gemeldet. Ein- und Auslaufen überwacht die Königliche Marine. Nach Hafenführern (nicht amtlich) hat die Marina etwa 450 Liegeplätze für Yachten bis 60 m; die Tiefgangsangaben reichen von 2,5 bis 4,5 m und widersprechen der gemeldeten Einfahrtstiefe, maßgeblich bleiben die 3 m. Der Ort gilt als Einklarierungshafen; Ablauf, Gebühren und Gastliegeplatzpreise sind nicht belegt (Stand 12/2026).
 
 Feuer (Stand 2025): Wellenbrecherkopf Fl G 3s, Feuerhöhe 10 m, Tragweite 6 sm.
 
 ### Marina Kabila
 
-Die Marina auf 35°43,3' N, 5°20,2' W liegt nahe der Mündung des Oued Smir hinter Wellenbrechern. An der Ostseite des Kanals wurden mindestens 2,5 m gemeldet. Auch hier überwacht die Königliche Marine Ein- und Auslaufen.
+Die Marina auf 35°43,3' N, 5°20,2' W liegt nahe der Mündung des Oued Smir hinter Wellenbrechern. An der Ostseite des Kanals wurden mindestens 2,5 m gemeldet. Auch hier überwacht die Königliche Marine Ein- und Auslaufen. Nach einem Hafenverzeichnis (PredictWind, nicht amtlich) hat die kleine Marina etwa 100 Liegeplätze für Boote bis 16 m und 3 m Tiefgang, Wasser, Strom und Müllentsorgung, Funkkanal 16. Einklarierung und Verfahren mit der Marine sind nicht belegt (Stand 12/2026).
