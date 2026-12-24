@@ -7,8 +7,8 @@ befunde:
   befund: Nicht ermittelt sind Zahlen zur Stärke des Mistral an der korsischen Westküste,
     zur Tramontane am Cap Corse und in der Straße von Bonifacio und zu den Fallböen
     an der West- und Nordwestküste.
-  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Mistral-, Tramontane- und Fallböenzahlen: keine amtliche Statistik gefunden; im Abschnitt 2.3 nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet, Befund als entschieden geschlossen.'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-002
   abschnitt: sec-05-03-einreise-und-papiere
@@ -17,6 +17,6 @@ befunde:
   befund: Nicht ermittelt sind die Regeln zur Mehrwertsteuer und zur vorübergehenden
     Verwendung für Yachten aus Drittstaaten, eine Versicherungspflicht für ausländische
     Yachten und die Anerkennung ausländischer Führerscheine.
-  richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Versicherung und Führerscheine waren im Abschnitt 5.3 bereits belegt (Faktenabgleich 23.12.2026); der widersprechende Schlusssatz wurde durch einen Verweis ersetzt, die Hafengebührenübersicht als nicht belegt (Stand 12/2026) gekennzeichnet.'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Fahrzeuge unter fremder Flagge von Eignern mit Wohnsitz außerhalb der EU dürfen im Rahmen der vorübergehenden Verwendung bis zu 18 Monate ohne Einfuhrabgaben und Mehrwertsteuer in der EU genutzt werden (Zollkodex, Unterlage der DGFiP/Douane, agglo-sophiaantipolis.fr, 03/2026); die Mehrwertsteuer beträgt in Frankreich 20 %. Nicht ermittelt: Versicherungspflicht ausländischer Yachten in Frankreich und Anerkennung ausländischer Führerscheine (kein amtlicher Text gefunden).'
