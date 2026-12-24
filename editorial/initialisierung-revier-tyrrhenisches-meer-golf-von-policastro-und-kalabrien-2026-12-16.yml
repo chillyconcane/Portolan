@@ -24,6 +24,7 @@ befunde:
     und Ankerplätze.
   richtung: Häfen und Marinas aus aktueller Quelle ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -49,3 +50,4 @@ befunde:
     Namen und Tiefen.'
   richtung: Richtfeuer-Sektoren und Fischerhafen aus aktueller Quelle ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
