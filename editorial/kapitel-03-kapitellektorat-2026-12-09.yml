@@ -43,7 +43,8 @@ befunde:
   art: fakt
   befund: „Rt Ronco“ (Mischform, slowenisch vermutlich Rt Ronek), „Rt Debeli“ (slowenisch Debeli rtič); Kaps ohne italienischen Namen beim ersten Auftreten.
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 Abschn. 20.18 führt „Rt Ronco“ und „Rt Debeli“, Abschn. 20.19 „Debeli Rtic“; „Debeli rtič“ ist in 3.1 als slowenische Form ergänzt. Die amtliche slowenische Form von Rt Ronco (vermutlich Rt Ronek) belegt keine vorhandene Quelle; die slowenische Seekarte 01 liegt nicht vor. Bisherige Frage: Welche Namensformen nennt die amtliche slowenische Karte 01?'
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  status: entschieden
 - id: b-007
   abschnitt: sec-03-03-izola
   schweregrad: gering
