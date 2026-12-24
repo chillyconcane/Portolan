@@ -39,3 +39,7 @@ Die Bucht westlich des Damms zwischen Ratonneau und Pomègues bietet bei Nordwin
 #### Liegezonen des Nationalparks
 
 Der Nationalpark der Calanques beschränkt in den Buchten Cambara und Sanlafond bestimmte Liegezonen auf Fahrzeuge unter 10 m (Abrufstand 04.12.2026).
+
+### Lage von Cambara und Sanlafond
+
+Die beiden Buchten Cambara und Sanlafond liegen im Archipel Frioul vor Marseille. Die dortige Liegezone gilt nur für Fahrzeuge unter 10 m.
