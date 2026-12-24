@@ -26,7 +26,7 @@ Golfe de Peru und Chioni mit den Buchten Arone und Palu; Cap Rosso mit rotem Gra
 
 ## Manuskript
 
-Nordwestlich von Cargèse öffnet sich der Golfe de Peru zwischen der Punta di u Puntiglione und der Punta d'Omignia, 1,5 sm nordwestlich, einer langen, schmalen Halbinsel mit Turm und einem Felsen über Wasser davor. Der Golfo de Chioni folgt zwischen der Punta d'Omignia und der Pointe d'Orchino, 1,7 sm nördlich; diese hat Felsen vor sich und einen Turm 0,7 sm ostnordöstlich. Etwa 1 sm nordnordöstlich der Pointe d'Orchino wurde eine Stelle mit 9 m gemeldet (1986). Zwischen der Pointe d'Orchino und der Punta alli Tuselli, 1,8 sm nördlich, liegen innen die Buchten Port d'Arone (Anse d'Arone) und Cala di Palu. Außer am Sandstrand am Buchtende bestehen die Ufer aus schwärzlichen Kliffs. Kleine Fahrzeuge finden in beiden Buchten Schutz vor Nordwestwind; Ortskenntnis ist nötig.
+Nordwestlich von Cargèse öffnet sich der Golfe de Peru zwischen der Punta di u Puntiglione und der Punta d'Omignia, 1,5 sm nordwestlich, einer langen, schmalen Halbinsel mit Turm und einem Felsen über Wasser davor. Der Golfe de Chioni folgt zwischen der Punta d'Omignia und der Pointe d'Orchino, 1,7 sm nördlich; diese hat Felsen vor sich und einen Turm 0,7 sm ostnordöstlich. Etwa 1 sm nordnordöstlich der Pointe d'Orchino wurde eine Stelle mit 9 m gemeldet (1986). Zwischen der Pointe d'Orchino und der Punta alli Tuselli, 1,8 sm nördlich, liegen innen die Buchten Port d'Arone (Anse d'Arone) und Cala di Palu. Außer am Sandstrand am Buchtende bestehen die Ufer aus schwärzlichen Kliffs. Kleine Fahrzeuge finden in beiden Buchten Schutz vor Nordwestwind; Ortskenntnis ist nötig.
 
 ### Cap Rosso
 
