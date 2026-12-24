@@ -13,7 +13,8 @@ befunde:
   schweregrad: gering
   befund: In 5.2 steht der Satz zur Haftpflichtpflicht in Italien ohne Beleg im Frankreich-Abschnitt.
   richtung: Streichen oder mit Quelle in einen Italien-Band verlagern.
-  status: offen
+  status: erledigt
+  quelle: 'Q1.4 24.12.2026: Satz gestrichen (gehört nicht in den Frankreich-Abschnitt, im Band nicht belegt).'
 - id: b-003
   abschnitt: sec-05-03-monaco
   art: aufbau
@@ -27,7 +28,8 @@ befunde:
   schweregrad: gering
   befund: Die Sperrzone vor dem Larvotto gilt nur bis 31.03.2027.
   richtung: Nach Ablauf prüfen und streichen oder Nachfolgeerlass nennen.
-  status: offen
+  status: erledigt
+  quelle: 'Q1.4 24.12.2026: Text nennt den Geltungszeitraum 28.09.2026 bis 31.03.2027; Frist noch nicht abgelaufen, kein Änderungsbedarf zum Stand 12/2026. Nachprüfung nach dem 31.03.2027 beim nächsten Faktenabgleich.'
 - id: b-005
   abschnitt: sec-06-05-ankern-ueber-seegraswiesen
   art: aufbau
@@ -35,18 +37,21 @@ befunde:
   befund: Der erste Absatz in 6.5 (ca. 270 Wörter, elf Erlassnummern) ist als Fließtext schwer lesbar.
   richtung: Als Liste oder Tabelle (Küstenabschnitt, Erlass, ab Länge, Änderung) gliedern, ohne neuen
     Inhalt; dabei die Regel für kleine Yachten (72 Stunden, Sand) nach vorn ziehen.
-  status: offen
+  status: erledigt
+  quelle: 'Q1.4 24.12.2026: Erlasse als Tabelle (Küstenabschnitt, Erlass, gilt für, Änderung) von Ost nach West, 72-Stunden-Regel und Sand an den Anfang; kein neuer Inhalt außer Klarstellung der Erlaubnisgrenze aus Pub. 140 S. 281.'
 - id: b-006
   abschnitt: sec-05-02-frankreich
   art: sprache
   schweregrad: gering
   befund: In 5.2 häufen sich Quellenverweise im Fließtext.
   richtung: Je Absatz höchstens ein Verweis.
-  status: offen
+  status: erledigt
+  quelle: 'Q1.4 24.12.2026: „nach derselben Quelle“ und doppelter Revierportal-Verweis zusammengefasst; je Quelle ein Verweis (Zoll, Revierportale), die Belege bleiben.'
 - id: b-007
   abschnitt: sec-06-05-ankern-ueber-seegraswiesen
   art: sprache
   schweregrad: gering
   befund: In 6.5 stehen die Zonenkürzel ZOM, ZIEM, ZIM, ZMA, ZMEL, ZMFR ohne Langform.
   richtung: Langform nur mit Quelle ergänzen.
-  status: offen
+  status: erledigt
+  quelle: 'Q1.4 24.12.2026: Langformen nach Pub. 140 (Sept. 2026) S. 281 ergänzt, französische Schreibung berichtigt; Zonenarten als Liste.'
