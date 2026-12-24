@@ -26,6 +26,7 @@ befunde:
     hier nicht beschrieben.
   richtung: Aktuelle Ordinanze der Capitaneria Sant'Antioco für den Golf einarbeiten.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -33,3 +34,4 @@ befunde:
   befund: Ankergebiete Portovesme (P1 bis P8) in der Quelle als zerstörte Tabelle; nur zusammengefasst.
   richtung: Tabelle aus aktueller Ausgabe oder Ordinanza übernehmen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
