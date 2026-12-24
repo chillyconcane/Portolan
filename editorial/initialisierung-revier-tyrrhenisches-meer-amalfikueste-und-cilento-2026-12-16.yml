@@ -6,16 +6,16 @@ befunde:
   schweregrad: mittel
   befund: 'Li Galli: Pub. 131 nennt 40°38'' N, das Leuchtfeuerverzeichnis 40°35,0'' N; Breite im Text weggelassen, Position
     aus Pub. 113.'
-  richtung: Lage an Seekarte prüfen.
-  status: offen
+  richtung: 'Lage an Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Amalfi, Positano, Maiori: Liegeplätze, Tiefen und Gastplätze für Sportboote fehlen.'
-  richtung: Hafen- und Bojenfeldangaben aus aktueller Quelle ergänzen.
+  richtung: 'Hafen- und Bojenfeldangaben aus aktueller Quelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -29,26 +29,26 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Agropoli und San Marco di Castellabate: Hafenangaben für Sportboote (Tiefen, Liegeplätze) fehlen.'
-  richtung: Hafenangaben ergänzen.
+  richtung: 'Hafenangaben ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Häfen Acciaroli und Marina di Casal Velino nur mit Feuern; Tiefen und Liegeplätze fehlen. Meldung der Schleppnetzsperrflächen
     stammt von 2007.
-  richtung: Hafenangaben und aktuellen Stand der Sperrflächen ergänzen.
+  richtung: 'Hafenangaben und aktuellen Stand der Sperrflächen ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 nennt für Acciaroli und Marina di Casal Velino keine Tiefen oder Liegeplätze; die Schleppnetzsperrflächen stammen aus einer Meldung von 2007, ein aktueller Stand liegt nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Porto Palinuro und Marina di Camerota: Hafenangaben (Tiefen, Liegeplätze) fehlen; Pub. 131 beschreibt nur Ankerplätze.'
-  richtung: Hafenangaben ergänzen.
+  richtung: 'Hafenangaben ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-05-02-meeresschutzgebiet-infreschi-und-masseta
   art: fakt
