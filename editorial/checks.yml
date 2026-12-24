@@ -1,0 +1,91 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-calvi-golfreede-und-hafen
+  - sec-03-01-ueberblick
+  - sec-03-02-vorgelagerte-untiefen
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-florent-und-innere-liegeflaechen
+  date: '2026-12-24'
+  result: passed
+  time: '22:12'
+  commit: 82ff16780a2480e8ae1baf1001524161798c74fc
+  digests:
+    sec-02-01-ueberblick: sha256:efe5c4439c31b9fb
+    sec-02-02-calvi-golfreede-und-hafen: sha256:30dd3194282fe5de
+    sec-03-01-ueberblick: sha256:de96ae1f261e848c
+    sec-03-02-vorgelagerte-untiefen: sha256:3853bdd74d1c99ba
+    sec-04-01-ueberblick: sha256:b5a82067980201bf
+    sec-04-02-saint-florent-und-innere-liegeflaechen: sha256:1a8490cbe77705a4
+  report: editorial/lektorat-korsika-nordwest-2026-12-24.md
+  notes: 2
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:12'
+  commit: 82ff16780a2480e8ae1baf1001524161798c74fc
+  digests:
+    sec-01-01-ueberblick: sha256:943f01c344e0af32
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:8dfff406d67a2539
+  report: editorial/lektorat-korsika-nordwest-2026-12-24.md
+  notes: 2
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  - sec-02-01-ueberblick
+  - sec-02-02-calvi-golfreede-und-hafen
+  - sec-03-01-ueberblick
+  - sec-03-02-vorgelagerte-untiefen
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-florent-und-innere-liegeflaechen
+  date: '2026-12-24'
+  result: passed
+  time: '22:12'
+  commit: 82ff16780a2480e8ae1baf1001524161798c74fc
+  digests:
+    sec-01-01-ueberblick: sha256:943f01c344e0af32
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:8dfff406d67a2539
+    sec-02-01-ueberblick: sha256:efe5c4439c31b9fb
+    sec-02-02-calvi-golfreede-und-hafen: sha256:30dd3194282fe5de
+    sec-03-01-ueberblick: sha256:de96ae1f261e848c
+    sec-03-02-vorgelagerte-untiefen: sha256:3853bdd74d1c99ba
+    sec-04-01-ueberblick: sha256:b5a82067980201bf
+    sec-04-02-saint-florent-und-innere-liegeflaechen: sha256:1a8490cbe77705a4
+  report: editorial/lektorat-korsika-nordwest-2026-12-24.md
+  notes: 2
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  - sec-02-01-ueberblick
+  - sec-02-02-calvi-golfreede-und-hafen
+  - sec-03-01-ueberblick
+  - sec-03-02-vorgelagerte-untiefen
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-florent-und-innere-liegeflaechen
+  date: '2026-12-24'
+  result: passed
+  time: '22:12'
+  commit: 82ff16780a2480e8ae1baf1001524161798c74fc
+  digests:
+    sec-01-01-ueberblick: sha256:943f01c344e0af32
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:8dfff406d67a2539
+    sec-02-01-ueberblick: sha256:efe5c4439c31b9fb
+    sec-02-02-calvi-golfreede-und-hafen: sha256:30dd3194282fe5de
+    sec-03-01-ueberblick: sha256:de96ae1f261e848c
+    sec-03-02-vorgelagerte-untiefen: sha256:3853bdd74d1c99ba
+    sec-04-01-ueberblick: sha256:b5a82067980201bf
+    sec-04-02-saint-florent-und-innere-liegeflaechen: sha256:1a8490cbe77705a4
+  report: editorial/lektorat-korsika-nordwest-2026-12-24.md
+  notes: 2
