@@ -26,17 +26,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Feuer Garbia: Feuerverzeichnis nennt Nisos Garbia; Gleichsetzung mit Vrachonisis Kalloni nur nach der Position.'
-  richtung: Name an Seekarte prüfen.
+  richtung: 'Name an Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025, Nr. 19720) führt „Nisos Garbia, N. end of island“, 39°04,6′N 26°04,8′E, Fl W 3s, am Eingang des Golfs von Kalloni; die Namensgleichheit mit Vrachonisis Kalloni ist ohne Seekarte nicht zu bestätigen.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Marina Mytilini: Liegeplätze, Länge, Tiefe und Kanal nur nach Betreiberangabe.'
-  richtung: Mit Hafenhandbuch oder Hafenamt abgleichen.
+  richtung: 'Mit Hafenhandbuch oder Hafenamt abgleichen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 und Pub. 132 (2026) enthalten keine Angaben zur Marina Mytilini; Plätze, Länge, Tiefe und Kanal sind nur nach Betreiberangabe, eine amtliche Quelle liegt nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-06-01-ueberblick
   art: fakt
