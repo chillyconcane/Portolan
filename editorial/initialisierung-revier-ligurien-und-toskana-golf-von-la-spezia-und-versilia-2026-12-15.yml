@@ -14,23 +14,23 @@ befunde:
   schweregrad: gering
   befund: 'Meeresschutzgebiet Portovenere (Tino, Palmaria): Zonen und Regeln nicht ausgewertet; Meldepflicht bei der Signalstation
     Palmaria ohne Kanalangabe.'
-  richtung: 'Nachlauf: Parco Naturale Regionale di Porto Venere, Capitaneria.'
+  richtung: 'Nachlauf: Parco Naturale Regionale di Porto Venere, Capitaneria. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.22) verlangt Meldung per UKW bei der Signalstation auf Palmaria, nennt aber keinen Kanal; Zonen und Regeln des Parks Porto Venere stehen in den vorhandenen Quellen nicht.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Viareggio: Reedekoordinaten in Pub. 131 widersprüchlich; Marina-Liegeplätze und Einfahrtstiefe (Versandung) ohne
     Beleg.'
-  richtung: 'Nachlauf: Capitaneria Viareggio, Marina.'
+  richtung: 'Nachlauf: Capitaneria Viareggio, Marina. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.27) nennt Viareggio bei 43°52′ N 10°15′ E mit kleinem Hafen und Marina hinter Molen; Reedekoordinate, Marina-Liegeplätze und Einfahrtstiefe sind nicht belegt (Capitaneria, Marina nicht ausgewertet).'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: Amtliche Zweitquelle je Abschnitt fehlt; 2 Orte ohne Position (Golf von La Spezia, Magra-Mündung).
-  richtung: 'Nachlauf: amtliche Zweitquellen.'
+  richtung: 'Nachlauf: amtliche Zweitquellen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Golf von La Spezia mit der Position der Rada di La Spezia (Pub. 131, 2025, Abschn. 10.23) im Ortsregister ergänzt. Magra-Mündung: Pub. 131 (Abschn. 10.25) nennt sie nur relativ (1 sm NE von Capo Corvo), in OSM kein Punkt auffindbar. Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
-  status: offen
+  status: entschieden
