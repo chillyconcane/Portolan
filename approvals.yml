@@ -3397,3 +3397,17 @@ entries:
   by: ploeffler
   commit: 7bc7a4c759434612adc143b21aadd58c4bcb578a
   note: content_sha256=d5ee8ecde11a8c4b08756102ca3278554621e16919afa4afdcc148929252c252
+- kind: section
+  id: sec-04-03-portoroz
+  action: revoked
+  at: '2026-12-24T14:19:44+00:00'
+  by: chat
+  commit: 588dab10d6b06f2fb55b473e0b728ca285834049
+  note: 'Text nach dem Abschluss geändert (Q8a: Teilbucht eingeordnet, Polizei ergänzt); neu abschließen. Peter 24.12.2026: Auf- und Abschließen gestattet.'
+- kind: section
+  id: sec-04-03-portoroz
+  action: granted
+  at: '2026-12-24T14:19:44+00:00'
+  by: chat
+  commit: 588dab10d6b06f2fb55b473e0b728ca285834049
+  note: content_sha256=b5b66d22490604471e33a679d1111e64ab2bd8888f7b8f9585059614c4efb2fd
