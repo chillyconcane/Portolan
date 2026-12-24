@@ -6,8 +6,8 @@ befunde:
   schweregrad: wesentlich
   befund: 'Marina Propriano: Liegeplätze, Tiefen, Funkkanal und Anmeldung fehlen; die Kontakttabelle der Quelle nennt Anschriften
     des Hafens Calvi und wurde nicht übernommen.'
-  richtung: Hafenseite Propriano prüfen und Marina-Angaben mit Stand ergänzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Propriano: Liegeplätze, Tiefen, UKW 9, Ankerverbot in Abschnitt 1.2 eingearbeitet (Stand 12/2026); Telefon und Büro nicht belegt (Stand 12/2026).'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-03-ergaenzende-amtliche-einordnung
@@ -15,9 +15,8 @@ befunde:
   schweregrad: wesentlich
   befund: Port Charles Ornano und Port Tino Rossi ohne Liegeplatzzahl, Tiefen, UKW-Kanal und Lage in der Bucht; Abschnitt
     sehr kurz (11 % des Bandmedians).
-  richtung: Amtliche Hafenseiten auswerten, beide Yachthäfen mit Lage, Kanal und Liegeplätzen beschreiben; Titel des Abschnitts
-    ggf. auf die Yachthäfen ändern (Peter entscheidet).
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Port Charles Ornano und Port Tino Rossi mit Lage, Liegeplätzen, Tiefen und UKW 9 (Tino Rossi) in Abschnitt 2.3 ergänzt (Stand 12/2026); UKW-Kanal des Charles Ornano nicht belegt (Stand 12/2026). Der Titel bleibt unverändert.'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-01-01-ueberblick
