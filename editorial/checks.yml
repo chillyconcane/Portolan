@@ -1,0 +1,89 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-02-wetter-strom-und-reede
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:43'
+  commit: c8691d39d71d870ad992236b3f96a2942219c20f
+  digests:
+    sec-01-01-ueberblick: sha256:4dfadf2d318daa70
+    sec-02-02-wetter-strom-und-reede: sha256:b6dd76fb818a6ae6
+    sec-03-01-ueberblick: sha256:3d24383fbc286790
+  report: editorial/lektorat-revier-ionisches-meer-golf-von-patras-2026-12-24.md
+  notes: 5
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-02-tourlis-und-aeussere-warteflaechen
+  - sec-02-01-ueberblick
+  - sec-03-02-verkehrsregelung-und-faehren
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:43'
+  commit: c8691d39d71d870ad992236b3f96a2942219c20f
+  digests:
+    sec-01-02-tourlis-und-aeussere-warteflaechen: sha256:3ab9acbc38bcc7d7
+    sec-02-01-ueberblick: sha256:57e8150a04dccece
+    sec-03-02-verkehrsregelung-und-faehren: sha256:7bd2d721034b57d0
+  report: editorial/lektorat-revier-ionisches-meer-golf-von-patras-2026-12-24.md
+  notes: 5
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-tourlis-und-aeussere-warteflaechen
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:43'
+  commit: c8691d39d71d870ad992236b3f96a2942219c20f
+  digests:
+    sec-01-01-ueberblick: sha256:4dfadf2d318daa70
+    sec-01-02-tourlis-und-aeussere-warteflaechen: sha256:3ab9acbc38bcc7d7
+    sec-02-01-ueberblick: sha256:57e8150a04dccece
+    sec-03-01-ueberblick: sha256:3d24383fbc286790
+  report: editorial/lektorat-revier-ionisches-meer-golf-von-patras-2026-12-24.md
+  notes: 5
+- id: pr-004
+  kind: language
+  scope:
+  - sec-02-02-wetter-strom-und-reede
+  - sec-03-02-verkehrsregelung-und-faehren
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:43'
+  commit: c8691d39d71d870ad992236b3f96a2942219c20f
+  digests:
+    sec-02-02-wetter-strom-und-reede: sha256:b6dd76fb818a6ae6
+    sec-03-02-verkehrsregelung-und-faehren: sha256:7bd2d721034b57d0
+  report: editorial/lektorat-revier-ionisches-meer-golf-von-patras-2026-12-24.md
+  notes: 5
+- id: pr-005
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-tourlis-und-aeussere-warteflaechen
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-strom-und-reede
+  - sec-03-01-ueberblick
+  - sec-03-02-verkehrsregelung-und-faehren
+  date: '2026-12-24'
+  result: passed
+  time: '22:43'
+  commit: c8691d39d71d870ad992236b3f96a2942219c20f
+  digests:
+    sec-01-01-ueberblick: sha256:4dfadf2d318daa70
+    sec-01-02-tourlis-und-aeussere-warteflaechen: sha256:3ab9acbc38bcc7d7
+    sec-02-01-ueberblick: sha256:57e8150a04dccece
+    sec-02-02-wetter-strom-und-reede: sha256:b6dd76fb818a6ae6
+    sec-03-01-ueberblick: sha256:3d24383fbc286790
+    sec-03-02-verkehrsregelung-und-faehren: sha256:7bd2d721034b57d0
+  report: editorial/lektorat-revier-ionisches-meer-golf-von-patras-2026-12-24.md
+  notes: 5

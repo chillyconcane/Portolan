@@ -20,7 +20,7 @@ Engstelle zwischen Golf von Patras und Golf von Korinth, Mindesttiefe, Gezeiten-
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.7.15–7.21; gedruckte S.124–127, PDF-S.127–130.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 2020; Nutzerfassung berichtigt bis 06.04.2024. Abschn.7.15–7.21; gedruckte S.124–127, PDF-S.127–130. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.21, S. 126: 0 von 5 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Offen: Korinth (nicht im zitierten Abschnitt); 27 m (Zahl im Abschnitt, Ortsbezug offen); 2 kn (Zahl im Abschnitt, Ortsbezug offen); 3,5 kn (Zahl im Abschnitt, Ortsbezug offen); 5 kn (Zahl im Abschnitt, Ortsbezug offen); 45 m (Zahl im Abschnitt, Ortsbezug offen). Nicht übernommene Hinweise der Quelle: 3 (Abschn. 7.21). Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
@@ -34,13 +34,13 @@ Die Meerenge von Rio–Antirrio verbindet den Golf von Patras mit dem Golf von K
 
 Bei Springzeit erreicht der Gezeitenstrom 2 kn; Stärke und Richtung hängen aber vom Wind ab. Meist setzt der Strom bei Flut nach Ost und bei Ebbe nach West. Bei starkem Wind kann der aus dem Golf von Korinth auslaufende Ebbstrom in der Mitte der Enge 3,5 kn, an den Seiten 5 kn erreichen; östlich der Enge lässt er nach.
 
-Eine Brücke überspannt die Enge zwischen Kap Rio und Kap Antirrio. In der Mitte beträgt die Durchfahrtshöhe 45 m; ein Feuer mit Racon kennzeichnet sie. Die Durchfahrt ist meldepflichtig (Abschnitt 3.2). Durchfahrtshöhen je Brückenfeld und Regeln für Sportboote sind amtlich nicht belegt (Stand 12/2026); das Feuer mit Racon ließ sich in der Feuerliste Pub. 113 (2025) nicht finden.
+Eine Brücke überspannt die Enge zwischen Kap Rio und Kap Antirrio. In der Mitte beträgt die Durchfahrtshöhe 45 m. Nach Pub. 132 kennzeichnet ein Feuer mit Racon die Brücke; in der Feuerliste Pub. 113 (2025) ist es nicht verzeichnet. Die Durchfahrt ist meldepflichtig (Abschnitt 3.2). Durchfahrtshöhen je Brückenfeld und Regeln für Sportboote sind amtlich nicht belegt (Stand 12/2026).
 
 ### Kap Rio
 
 Das Kap am Südostende des Golfs von Patras liegt 2,4 sm nordnordöstlich von Kap Agia; die Küste dazwischen ist niedrig und sandig. Auf dem Kap steht eine Burg. Dicht östlich liegt ein Ölterminal mit mehreren Tanks und einem kurzen Anleger, davor ein Liegeplatz aus Festmachertonnen.
 
-Feuer (Stand 2025): Kap Rio Fl W 6s, Feuerhöhe 16 m, Tragweite 6 sm; Pierkopf Rio 2 F G übereinander, Feuerhöhe 7 m, Tragweite 3 sm, Privatfeuer.
+Feuer (Stand 2025): Kap Rio Fl.W 6 s, Feuerhöhe 16 m, Tragweite 6 sm; Pierkopf Rio 2 F.G übereinander, Feuerhöhe 7 m, Tragweite 3 sm, Privatfeuer.
 
 ### Kap Antirrio
 
@@ -48,6 +48,6 @@ Das niedrige Kap am Nordostende des Golfs von Patras liegt 8 sm östlich von Kri
 
 ![](bild:img-akra-antirrio-schematischer-rundturm-mit)
 
-Feuer Kap Antirrio: Fl(2) W 10s, Feuerhöhe 16 m, Tragweite 10 sm, Rundturm mit Wohnhaus (Stand 2025).
+Feuer Kap Antirrio: Fl(2)W 10 s, Feuerhöhe 16 m, Tragweite 10 sm, Rundturm mit Wohnhaus (Stand 2025).
 
 Etwa 2,5 sm nordöstlich von Kap Antirrio liegt ein in der Seekarte eingetragenes Ankergebiet.
