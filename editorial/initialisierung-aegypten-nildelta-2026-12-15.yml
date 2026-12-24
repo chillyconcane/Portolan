@@ -21,9 +21,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Damietta: kein Verfahren und keine Liegeplätze für Yachten belegt.'
-  richtung: 'Nachlauf: Damietta Port Authority.'
+  richtung: 'Nachlauf: Damietta Port Authority. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) Abschn. 2.18/2.19 und Pub. 140 nennen für Damietta weder ein Yachtverfahren noch Liegeplätze; Seite der Hafenverwaltung wurde nicht gefunden. Text sagt das bereits (Anmeldung nur über Agenten).'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: book
   art: fakt
@@ -36,6 +36,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 8 Orte ohne Position (u. a. Abu Qir, Kawa Burun, Damietta Stadt, Yachtliegeplatz Port Said).
-  richtung: Positionen im Korrekturlauf ergänzen.
+  richtung: 'Positionen im Korrekturlauf ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Teilweise erledigt (23.12.2026): Position Abu Qir aus Pub. 132 (2026) Ortsindex ergänzt. Nicht ermittelt: Kawa Burun, Damietta Banks, Damietta (Stadt; Pub. 132 gibt 31°28''N 31°45''E nur für den Hafen), Burg Fort, Marina Port Said und die übrigen; keine Quelle nennt Koordinaten, Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
