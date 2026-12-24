@@ -26,7 +26,7 @@ Platanias mit Schutz bei Nordwind und Ankergrund auf 11 bis 18 m; Chondri Ammos 
 
 ### Bucht von Platanias
 
-Die Bucht von Platanias öffnet sich 1,5 sm westlich von Kap Arapis an der Südseite der Trikeri-Halbinsel. Sie gibt kleinen Fahrzeugen bei Nordwind Schutz; in der Buchtmitte liegt guter Ankergrund auf 11 bis 18 m. Das Feuer der Bucht zeigt Fl G 3s, 9 m, 3 sm auf einem Metallgerüst mit grünem Band (Stand 2025).
+Die Bucht von Platanias öffnet sich 1,5 sm westlich von Kap Arapis an der Südseite der Trikeri-Halbinsel. Sie gibt kleinen Fahrzeugen bei Nordwind Schutz; in der Buchtmitte liegt guter Ankergrund auf 11 bis 18 m. Das Feuer der Bucht zeigt Fl.G 3 s, 9 m, 3 sm auf einem Metallgerüst mit grünem Band (Stand 2025).
 
 ### Chondri Ammos
 

@@ -30,7 +30,7 @@ Die kleine Bucht Vathoudi liegt an der Südostseite des Golfs und schneidet in d
 
 ### Milina
 
-Das Dorf Milina mit einem Pier liegt am Nordostufer der Bucht Vathoudi. Weiter nördlich an der Westküste des Pilion hat Kato Gatzea einen Pier mit Fl R 3s, 7 m, 3 sm (Stand 2025). Tiefen und Liegeplätze an beiden Piers sind nicht belegt (Stand 12/2026).
+Das Dorf Milina mit einem Pier liegt am Nordostufer der Bucht Vathoudi. Weiter nördlich an der Westküste des Pilion hat Kato Gatzea einen Pier mit Fl.R 3 s, 7 m, 3 sm (Stand 2025). Tiefen und Liegeplätze an beiden Piers sind nicht belegt (Stand 12/2026).
 
 ### Bucht von Trikeri
 
