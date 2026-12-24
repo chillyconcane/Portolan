@@ -14,9 +14,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Häufigkeit und Monate von Gewittern nicht belegt.
-  richtung: Klimadaten des griechischen Wetterdienstes für Kykladen, Dodekanes und Kreta auswerten.
+  richtung: 'Klimadaten des griechischen Wetterdienstes für Kykladen, Dodekanes und Kreta auswerten. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) enthält keine Gewitterhäufigkeit nach Monaten für Kykladen, Dodekanes und Kreta. Die Klimadaten des griechischen Wetterdienstes (newportal.hnms.gr, Stationen wie Iraklio, Sitia, Chania) laden die Monatswerte erst per Skript und ließen sich ohne eigenen Browserlauf nicht lesen; Seiten Dritter nennen keine belastbaren Gewitterzahlen.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-05-03-seekarten
   art: fakt
@@ -29,17 +29,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Sprechkanäle der UKW-Relaisstationen von Olympia Radio nicht amtlich bestätigt.
-  richtung: Kanäle in einer amtlichen Liste prüfen.
+  richtung: 'Kanäle in einer amtlichen Liste prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Eine amtliche Liste der Relaiskanäle liegt nicht vor; amtlich ist weiter nur der DSC-Kanal 70 verzeichnet. Vier nichtamtliche Listen (sailingissues.com, nautilia-yachting.com, aegeansails.gr und die Olympia-Radio-Übersicht auf sailingissues.com) nennen dieselben Kanäle wie der Text: Syros 04, Astypalea 23, Rhodos 63, Moustakos 04, Knossos 83, Phaistos 27 und Sitia 85.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-05-05-funk
   art: fakt
   schweregrad: gering
   befund: Amtliche Liste der UKW-Kanäle der Hafenbehörden fehlt.
-  richtung: Kanäle der Hafenbehörden im Revier aus amtlicher Quelle zusammenstellen.
+  richtung: 'Kanäle der Hafenbehörden im Revier aus amtlicher Quelle zusammenstellen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Eine amtliche Liste der UKW-Kanäle der Hafenbehörden des Reviers steht in keiner vorhandenen Quelle (Pub. 132, 2026; Nachrecherche vom 08.12.2026). Der Text bleibt bei den belegten Angaben: Rhodos, Heraklion, Patmos und Chania Kanal 12, Syros 7 und 12, Souda 10, 12 und 16.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-06-04-bootsdokumente-dekpa-und-transit-log
   art: fakt
@@ -60,9 +60,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Amtlicher Wortlaut der Hafenvorschrift Mykonos zur 500-m-Zone um Delos nicht belegt.
-  richtung: Hafenvorschrift des Hafenamts Mykonos lesen und eintragen.
+  richtung: 'Hafenvorschrift des Hafenamts Mykonos lesen und eintragen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Der amtliche Wortlaut der Hafenvorschrift Mykonos zur 500-m-Zone um Delos liegt nicht vor. Die gelesenen Seiten des Hafenfonds Mykonos (mykonosports.gr, Yachten; abgerufen 23.12.2026) regeln den neuen Hafen Tourlos und den Alten Hafen, enthalten aber keine Delos-Vorschrift.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-07-06-meeresschutzgebiete
   art: fakt
