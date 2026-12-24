@@ -46,3 +46,7 @@ Sportboote unter dieser Größe betrifft das nicht; für sie gelten Zonenplan un
 #### Feuer
 
 Feuer (alle Stand 2025): Capo Caccia Fl W 5s, Feuerhöhe 186 m, Tragweite 24 sm; Porto Conte, Torre Nuova Fl W 3s, Feuerhöhe 17 m, Tragweite 10 sm.
+
+### Meeresschutzgebiet Capo Caccia – Isola Piana
+
+Das Schutzgebiet hat drei Zonen. Zone A, in der Zugang, Fahrt und Baden verboten sind, liegt zwischen Punta Sant'Antonio und Cala Porto Agre sowie am Westteil der Isola Piana. Zone B umfasst die Küste von Punta delle Gessiere bis Cala del Bollo und von Punta del Cerchio bis Capo Galera. Die Zone C deckt die ganze Bucht von Porto Conte ab. In Zone B gelten höchstens 5 kn, in Zone C 5 kn bis 300 m vor der Küste und 10 kn darüber hinaus. In den Zonen B und C darf auf Sand und, wo das Disciplinare es angibt, auf Fels geankert werden, nicht aber auf Posidonia und Korallengrund. Den Wortlaut des Disciplinare hat das Buch nicht ausgewertet.
