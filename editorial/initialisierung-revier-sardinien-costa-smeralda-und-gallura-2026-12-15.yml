@@ -25,6 +25,7 @@ befunde:
     beschädigt).
   richtung: Yachthäfen Olbia ergänzen, Geschwindigkeitsstaffel an aktueller Ordinanza prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-05-01-ueberblick
   art: fakt
@@ -33,6 +34,7 @@ befunde:
     liegen.
   richtung: Zonenkarte des AMP Tavolara Punta Coda Cavallo einarbeiten und Ankerplätze zuordnen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Regeln nach Parkseite amptavolara.com/territorio/zonizzazione (Regolamento DM 299 vom 03.12.2014): in den Zonen B und C Ankern nur auf Sand oder Kies und in eigens ausgewiesenen Bereichen, keine Wasserfahrzeuge mit Schleppgeräten; DM 12.12.1997 Art. 4: Ankern sonst verboten. Nicht ermittelt: Zuordnung der einzelnen Ankerplätze zu den Zonen (Zonenkarte).'
 - id: b-005
   abschnitt: book
   art: fakt
@@ -40,3 +42,4 @@ befunde:
   befund: Quelle src-adsp-sardegna-piani-2026 wird im Text nicht verwendet.
   richtung: Verwendung klären oder Quelle entfernen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Quellverzeichnis-Eintrag bleibt; die Piani und Disciplinari der Hafenbehörde ADSP Sardegna wurden hier nicht ausgewertet, der Text verwendet sie nicht.'
