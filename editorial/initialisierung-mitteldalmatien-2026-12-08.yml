@@ -131,8 +131,8 @@ befunde:
   befund: 'Abschnittsbilder: vier Entwürfe im alten technischen Kartenstil (Übersicht, Split, Luka Hvar,
     Komiža), Status draft. Umstellung auf den Ortsskizzen-Stil über Queue #265; OSM-Abruf aus dieser Umgebung
     gesperrt.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Erledigt 24.12.2026 (Bildlauf, Stufe gering): Die vier Entwürfe im alten Kartenstil sind seit PR #1297 durch Ortsskizzen im Ortsskizzen-Stil ersetzt (Übersicht 1.1, Split 2.2, Luka Hvar 6.4, Komiža 8.2), alle freigegeben (Peter, 08.12.2026) und im Text verlinkt; dazu das Split-Foto aus Pub. 132 (freigegeben). Weitere Bildaufträge für den Band liegen in Queue #265 nicht vor; keine neuen Bilder erzeugt.'
+  status: erledigt
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Abschnittsbilder gehören zu E6 (Bildthread, Queue #265)."
 - id: b-016
   abschnitt: book
