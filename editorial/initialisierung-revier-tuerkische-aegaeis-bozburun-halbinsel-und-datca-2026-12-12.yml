@@ -6,8 +6,8 @@ befunde:
   schweregrad: gering
   befund: "Tiefen und Ankergrund von Bozukkale stammen aus Pub. 132 (2020); keine Lotung, kein Betreiberbeleg."
   richtung: "Im Nachlauf gegen aktuelle Seekarte und Hafeninformation prüfen."
-  frage: 'Nicht ermittelt (23.12.2026): Der Text folgt bereits der 17. Auflage 2026 (Pub. 132, Abschn. 5.34, S. 100: 60 m im Eingang, 20 m am Kopf, 7 m Sand, 18 m etwa 300 m vor dem Strand); die Angaben sind damit gegen die neueste NGA-Ausgabe abgeglichen. Lotung, Seekarte und Hafeninformation liegen nicht vor.'
-  status: offen
+  frage: 'Nicht ermittelt (23.12.2026): Der Text folgt bereits der 17. Auflage 2026 (Pub. 132, Abschn. 5.34, S. 100: 60 m im Eingang, 20 m am Kopf, 7 m Sand, 18 m etwa 300 m vor dem Strand); die Angaben sind damit gegen die neueste NGA-Ausgabe abgeglichen. Lotung, Seekarte und Hafeninformation liegen nicht vor. Entschieden 24.12.2026 (Peter, Variante A): Text und Beleg folgen bereits Pub. 132 (17. Aufl. 2026); Quellenverzeichnis kennzeichnet die Ausgabe 2020 als Vorgängerausgabe. Lotung und Betreiberbeleg bleiben ohnehin offen.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-03-serce-limani
   art: fakt
@@ -56,8 +56,8 @@ befunde:
   schweregrad: gering
   befund: "Das Wasserflugzeug-Betriebsgebiet südlich Palamutbuku Adası ist nur aus Pub. 132 (2020) belegt."
   richtung: "Gültigkeit und Grenzen bei der zuständigen Stelle prüfen."
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt ein Wasserflugzeug-Landegebiet nur bei Marmaris (Abschn. 5.31, 1,2 sm SW von Kütük Burun), keine Gültigkeit und Grenzen für Palamutbükü; Anfrage bei der zuständigen Stelle nötig.'
-  status: offen
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) nennt ein Wasserflugzeug-Landegebiet nur bei Marmaris (Abschn. 5.31, 1,2 sm SW von Kütük Burun), keine Gültigkeit und Grenzen für Palamutbükü; Anfrage bei der zuständigen Stelle nötig. Entschieden 24.12.2026 (Peter, Variante A): Das Wasserflugzeug-Betriebsgebiet (0,5 sm Radius um 36°38′N 27°30′E) steht gleichlautend in Pub. 132, 17. Aufl. 2026, Abschn. 18.14, S. 267 (am Auszug geprüft); der Text nennt keine Ausgabe. Hinweis: Die Notiz vom 23.12. (nur Marmaris, 5.31) war unvollständig.'
+  status: erledigt
 - id: b-009
   abschnitt: sec-03-05-knidos
   art: fakt
