@@ -28,4 +28,4 @@ Antipsara mit Höhe, Lage zu Psara und Schutzgebiet beschreiben.
 
 Antipsara ist eine 150 m hohe Insel rund 1,5 sm westlich des Südwestendes von Psara. Ein Feuer trägt sie nicht.
 
-Antipsara bildet mit den Inselchen Daskalio, Mastrogiorgi, Prasonisi, Kato Nisi, Mesiako und Koutsoulia das Natura-2000-Gebiet GR4130002, rund 470 ha Land mit Macchie und Phrygana. Es ist vor allem für brütende Seevögel und Greifvögel wichtig, darunter Sturmtaucher, Krähenscharben und Eleonorenfalken. Gefährdet ist es vor allem durch illegale Jagd, daneben durch Überfischung, Störungen sowie eingeschleppte Katzen und Ratten.
+Antipsara bildet mit den Inselchen Daskalio, Mastrogiorgi, Prasonisi, Kato Nisi, Mesiako und Koutsoulia das Natura-2000-Gebiet GR4130002, rund 470 ha Land mit Macchie und Phrygana. Es ist vor allem für brütende Seevögel und Greifvögel wichtig, darunter Sturmtaucher, Krähenscharben und Eleonorenfalken. Gefährdet ist es hauptsächlich durch illegale Jagd, daneben durch Überfischung, Störungen sowie eingeschleppte Katzen und Ratten.

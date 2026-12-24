@@ -32,7 +32,7 @@ Nördlich von Psara kann der Strom sehr kräftig setzen; man rundet diese Seite 
 
 ### Kap Agios Georgios
 
-Kap Agios Georgios (38°32,2′N 25°36,6′E), die Südostspitze, ist von einer Flachbank gesäumt. Auf der Spitze steht ein runder Turm mit Wohnhaus, rund 14 m hoch, mit Fl W 10s, 78 m, 18 sm (Stand 2025).
+Kap Agios Georgios (38°32,2′N 25°36,6′E), die Südostspitze, ist von einer Flachbank gesäumt. Auf der Spitze steht ein runder Turm mit Wohnhaus, rund 14 m hoch, mit Fl.W 10 s, 78 m, 18 sm (Stand 2025).
 
 ### Kap Trifilli
 
@@ -40,6 +40,6 @@ Kap Trifilli, das Südende einer schmalen Halbinsel, liegt 2,2 sm westlich von K
 
 ### Hafen Psara
 
-Östlich der Halbinsel öffnet sich die Bucht Limin Psaran, an deren Kopf der Ort Psara steht. Vor dem Ort liegt ein Kleinfahrzeughafen, von zwei Molen geschützt. Dicht westlich der Hafeneinfahrt steht eine auffällige Kirche. Der Kopf der Ostmole zeigt Fl R 1,5s, 8 m, 3 sm, die Innenmole Fl R 3s, 7 m, 3 sm (Stand 2025).
+Östlich der Halbinsel öffnet sich die Bucht Limin Psaran, an deren Kopf der Ort Psara steht. Vor dem Ort liegt ein Kleinfahrzeughafen, von zwei Molen geschützt. Dicht westlich der Hafeneinfahrt steht eine auffällige Kirche. Der Kopf der Ostmole zeigt Fl.R 1,5 s, 8 m, 3 sm, die Innenmole Fl.R 3 s, 7 m, 3 sm (Stand 2025).
 
 Im Sommer gilt der Ankerplatz in Limin Psaran als sicher. Kleine Fahrzeuge mit Ortskenntnis ankern auf 14 m mit gutem Halt etwa 0,3 sm ostsüdöstlich des kleinen Hafens, größere auf 22 m etwa 0,5 sm südöstlich.

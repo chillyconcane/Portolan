@@ -32,8 +32,8 @@ Kap Mesta (38°15′N 25°52′E), das Westende des südlichen Inselteils, ist v
 
 ### Ormos Mesta
 
-Ormos Mesta (38°18,0′N 25°55,4′E) öffnet sich 4 sm nordöstlich von Kap Mesta und bietet kleinen Fahrzeugen mit Ortskenntnis Schutz. Die westliche Einfahrtsspitze, Kap Oura, trägt einen alten Wachturm und ein Feuer Fl W 3s, 12 m, 7 sm (Stand 2025). Von beiden Einfahrtsspitzen ziehen Bänke mit Unterwasserfelsen und weniger als 9 m bis etwa 100 m nach Norden.
+Ormos Mesta (38°18,0′N 25°55,4′E) öffnet sich 4 sm nordöstlich von Kap Mesta und bietet kleinen Fahrzeugen mit Ortskenntnis Schutz. Die westliche Einfahrtsspitze, Kap Oura, trägt einen alten Wachturm und ein Feuer Fl.W 3 s, 12 m, 7 sm (Stand 2025). Von beiden Einfahrtsspitzen ziehen Bänke mit Unterwasserfelsen und weniger als 9 m bis etwa 100 m nach Norden.
 
-Der äußere Teil der Bucht ist tief. Ein Fahrwasser mit 10 m führt zum Buchtkopf, wo zwei Kais am Ufer liegen: der Nordkai, 120 m lang, mit 6,8 bis 7,8 m und der Südkai, 150 m lang, mit 5,1 bis 6,6 m. Die Einfahrt in den Innenhafen markieren Q G an Steuerbord und Q R an Backbord, je 10 m, 3 sm (Stand 2025). Vor der Siedlung Limenas am Buchtkopf liegt ein T-förmiger Pier, dessen 15 m langer Kopf 3,3 m hat. Kleine Fahrzeuge mit Ortskenntnis ankern auf 10 bis 20 m, 200 bis 400 m vom Buchtkopf entfernt.
+Der äußere Teil der Bucht ist tief. Ein Fahrwasser mit 10 m führt zum Buchtkopf, wo zwei Kais am Ufer liegen: der Nordkai, 120 m lang, mit Tiefen von 6,8 bis 7,8 m, und der Südkai, 150 m lang, mit Tiefen von 5,1 bis 6,6 m. Die Einfahrt in den Innenhafen markieren Q.G an Steuerbord und Q.R an Backbord, je 10 m, 3 sm (Stand 2025). Vor der Siedlung Limenas am Buchtkopf liegt ein T-förmiger Pier, dessen 15 m langer Kopf 3,3 m hat. Kleine Fahrzeuge mit Ortskenntnis ankern auf 10 bis 20 m, 200 bis 400 m vom Buchtkopf entfernt.
 
 Die Hellenische Küstenwache unterhält in Mesta eine eigene Dienststelle.
