@@ -88,8 +88,8 @@ befunde:
     am Buchtext festgestellt.'
   richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit, Datum und
     Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
-  status: offen
-  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen
+  status: erledigt
+  quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen; Ergebnis E1 24.12.2026 siehe editorial/banduebergreifende-nachpruefungen.md#e1--eu-zoll--und-schengen-grundlagen-ergebnis-24122026
 - id: b-009
   abschnitt: sec-01-02-rt-marlera-bis-luka-krnica
   art: fakt
