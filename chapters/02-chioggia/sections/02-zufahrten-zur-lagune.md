@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Die Zufahrten aus See zur Lagune von Venedig im Zusammenhang zeigen.
 
 ## Kurzbeschreibung
 
-Porto di Chioggia, Marinas, Bocca di Chioggia, Fischerei.
+Drei Einfahrten der Lagune, Verkehrstrennungsgebiet, Sperr- und Verbotsgebiete vor der Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

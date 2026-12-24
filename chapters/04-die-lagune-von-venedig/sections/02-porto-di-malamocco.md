@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Porto di Malamocco als Einfahrt der Berufsschifffahrt beschreiben.
 
 ## Kurzbeschreibung
 
-Kanäle und Briccole, Geschwindigkeitsgrenzen, Tiefgang, Inseln der Lagune.
+Einfahrt Malamocco, Fahrwasser nach Marghera, Ansteuerung, Strom, Regeln und Funk, MOSE, Ankern und Gefahren.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

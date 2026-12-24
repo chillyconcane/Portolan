@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Caorle als Hafen und Liegeplatz für Yachten beschreiben.
 
 ## Kurzbeschreibung
 
-Piave Vecchia, Caorle, Porto Baseleghe, Lignano, Punta del Tagliamento.
+Livenza-Mündung und Einfahrtstiefe, Ort und Feuer, Wrackschutzgebiet, Marina 4 und Darsena dell'Orologio.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

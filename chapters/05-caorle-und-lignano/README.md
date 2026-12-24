@@ -2,21 +2,21 @@
 
 ## Kurzbeschreibung
 
-Piave Vecchia, Caorle, Porto Baseleghe, Lignano, Punta del Tagliamento.
+Küste vom Lido bis Punta del Tagliamento: Piave Vecchia, Cortellazzo, Caorle mit zwei Marinas, Falconera, Baseleghe, Lignano und Aprilia Marittima.
 
 ## Ziel des Kapitels
 
-Die Küste bis zum Golf von Triest beschreiben.
+Die Küste von Piave Vecchia bis Lignano mit ihren Häfen und Marinas bis zum Golf von Triest beschreiben.
 
 ## Abschnitte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Piave Vecchia und Cortellazzo | `revision` |
-| 5.3 | Caorle | `revision` |
-| 5.4 | Falconera und Baseleghe | `revision` |
-| 5.5 | Lignano | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Piave Vecchia und Cortellazzo | `approved` |
+| 5.3 | Caorle | `approved` |
+| 5.4 | Falconera und Baseleghe | `approved` |
+| 5.5 | Lignano | `approved` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Die Küste bis zum Golf von Triest beschreiben.
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Nach dem regionalen Revierregelwerk überarbeitet und zusammengeführt; alle Abschnitte am 24.12.2026 nach dem Lektorat geschlossen (editorial/lektorat-golf-von-venedig-2026-12-24.md, Nachtrag editorial/lektorat-golf-von-venedig-2026-12-24-nachtrag.md).

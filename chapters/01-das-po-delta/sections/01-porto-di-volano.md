@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Porto di Volano von See erkennen und die Liegemöglichkeiten im Fluss einordnen.
 
 ## Kurzbeschreibung
 
-Porto di Volano, Sacca di Goro, Punta della Maestra, Po di Levante, Porto Caleri.
+Mündung des Po di Volano, Landmarken, kleiner Sportboothafen mit Durchfahrtshöhe 4,50 m.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

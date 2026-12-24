@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Chioggia als südliche Einfahrt der Lagune und Liegeplatz für Yachten beschreiben.
 
 ## Kurzbeschreibung
 
-Porto di Chioggia, Marinas, Bocca di Chioggia, Fischerei.
+Einfahrt Chioggia, Ansteuerung und Feuer, Wind und Strom, Ankern, Marinas in Sottomarina und Chioggia, MOSE.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Das Delta als Ganzes und den nötigen Abstand beim Anlaufen beschreiben.
 
 ## Kurzbeschreibung
 
-Porto di Volano, Sacca di Goro, Punta della Maestra, Po di Levante, Porto Caleri.
+Po-Delta mit seinen Armen, wandernde Tiefen, Punta della Maestra mit Feuer und Racon, Abstände zur Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

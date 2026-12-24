@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Ankermöglichkeiten und Ankerverbote vor und in Venedig einordnen.
 
 ## Kurzbeschreibung
 
-Bocche di Lido und Malamocco, MOSE-Sperrwerke, Fahrwasser, Marinas, Liegeplätze und Regeln in der Stadt.
+Ankergebiete der Berufsschifffahrt vor dem Lido, Liegen und Ankern für Yachten, Sperren bei Großveranstaltungen, Munitionsversenkungsgebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
