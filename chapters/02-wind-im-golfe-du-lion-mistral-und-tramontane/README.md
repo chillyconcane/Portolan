@@ -13,7 +13,7 @@ Wind im Golfe du Lion: Mistral und Tramontane so beschreiben, dass der Skipper d
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 2.1 | Überblick | `approved` |
-| 2.2 | Mistral | `approved` |
+| 2.2 | Mistral | `revision` |
 | 2.3 | Tramontane | `revision` |
 | 2.4 | Ost- und Südostwind | `revision` |
 | 2.5 | Nebel und Sicht | `approved` |

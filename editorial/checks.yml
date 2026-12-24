@@ -249,3 +249,105 @@ checks:
     sec-06-07-militaerische-gebiete: sha256:8957a1d4de870729
   report: editorial/lektorat-q43-rundumpruefung-2026-12-24.md
   notes: 15
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-01-04-ortsnamen
+  - sec-01-05-zahlen-und-richtungen
+  - sec-02-02-mistral
+  - sec-03-02-strom-vor-haefen-und-kanaelen
+  - sec-04-01-betonnung
+  - sec-04-03-seekarten
+  - sec-05-01-was-die-vorlage-regelt
+  - sec-06-01-ueberblick
+  - sec-06-03-nationalpark-der-calanques
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-kuenstliche-riffe-und-fischgruende
+  - sec-06-07-militaerische-gebiete
+  date: '2026-12-24'
+  result: passed
+  time: '22:28'
+  commit: 10b8d17
+  digests:
+    sec-01-04-ortsnamen: sha256:073eb5732b284b05
+    sec-01-05-zahlen-und-richtungen: sha256:8b0e8621a3f94f6c
+    sec-02-02-mistral: sha256:74449c5dc037d487
+    sec-03-02-strom-vor-haefen-und-kanaelen: sha256:a24c091445830669
+    sec-04-01-betonnung: sha256:a9a39aab37502abd
+    sec-04-03-seekarten: sha256:05589a003f3de74e
+    sec-05-01-was-die-vorlage-regelt: sha256:c901010284c661ee
+    sec-06-01-ueberblick: sha256:5aa34c3fe6169716
+    sec-06-03-nationalpark-der-calanques: sha256:9262a543444945b3
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:6572c29187a4d80c
+    sec-06-06-kuenstliche-riffe-und-fischgruende: sha256:5f6a7974317a35cc
+    sec-06-07-militaerische-gebiete: sha256:74fc4a2620c42c73
+  report: editorial/lektorat-q44-nachpruefung-2026-12-24.md
+  note: Q4.4 Nachprüfung nach Umsetzung b-001 bis b-015
+- id: pr-011
+  kind: language
+  scope:
+  - sec-01-04-ortsnamen
+  - sec-01-05-zahlen-und-richtungen
+  - sec-02-02-mistral
+  - sec-03-02-strom-vor-haefen-und-kanaelen
+  - sec-04-01-betonnung
+  - sec-04-03-seekarten
+  - sec-05-01-was-die-vorlage-regelt
+  - sec-06-01-ueberblick
+  - sec-06-03-nationalpark-der-calanques
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-kuenstliche-riffe-und-fischgruende
+  - sec-06-07-militaerische-gebiete
+  date: '2026-12-24'
+  result: passed
+  time: '22:28'
+  commit: 10b8d17
+  digests:
+    sec-01-04-ortsnamen: sha256:073eb5732b284b05
+    sec-01-05-zahlen-und-richtungen: sha256:8b0e8621a3f94f6c
+    sec-02-02-mistral: sha256:74449c5dc037d487
+    sec-03-02-strom-vor-haefen-und-kanaelen: sha256:a24c091445830669
+    sec-04-01-betonnung: sha256:a9a39aab37502abd
+    sec-04-03-seekarten: sha256:05589a003f3de74e
+    sec-05-01-was-die-vorlage-regelt: sha256:c901010284c661ee
+    sec-06-01-ueberblick: sha256:5aa34c3fe6169716
+    sec-06-03-nationalpark-der-calanques: sha256:9262a543444945b3
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:6572c29187a4d80c
+    sec-06-06-kuenstliche-riffe-und-fischgruende: sha256:5f6a7974317a35cc
+    sec-06-07-militaerische-gebiete: sha256:74fc4a2620c42c73
+  report: editorial/lektorat-q44-nachpruefung-2026-12-24.md
+  note: Q4.4 Nachprüfung nach Umsetzung b-001 bis b-015
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-01-04-ortsnamen
+  - sec-01-05-zahlen-und-richtungen
+  - sec-02-02-mistral
+  - sec-03-02-strom-vor-haefen-und-kanaelen
+  - sec-04-01-betonnung
+  - sec-04-03-seekarten
+  - sec-05-01-was-die-vorlage-regelt
+  - sec-06-01-ueberblick
+  - sec-06-03-nationalpark-der-calanques
+  - sec-06-05-ankern-ueber-seegraswiesen
+  - sec-06-06-kuenstliche-riffe-und-fischgruende
+  - sec-06-07-militaerische-gebiete
+  date: '2026-12-24'
+  result: passed
+  time: '22:28'
+  commit: 10b8d17
+  digests:
+    sec-01-04-ortsnamen: sha256:073eb5732b284b05
+    sec-01-05-zahlen-und-richtungen: sha256:8b0e8621a3f94f6c
+    sec-02-02-mistral: sha256:74449c5dc037d487
+    sec-03-02-strom-vor-haefen-und-kanaelen: sha256:a24c091445830669
+    sec-04-01-betonnung: sha256:a9a39aab37502abd
+    sec-04-03-seekarten: sha256:05589a003f3de74e
+    sec-05-01-was-die-vorlage-regelt: sha256:c901010284c661ee
+    sec-06-01-ueberblick: sha256:5aa34c3fe6169716
+    sec-06-03-nationalpark-der-calanques: sha256:9262a543444945b3
+    sec-06-05-ankern-ueber-seegraswiesen: sha256:6572c29187a4d80c
+    sec-06-06-kuenstliche-riffe-und-fischgruende: sha256:5f6a7974317a35cc
+    sec-06-07-militaerische-gebiete: sha256:74fc4a2620c42c73
+  report: editorial/lektorat-q44-nachpruefung-2026-12-24.md
+  note: Q4.4 Nachprüfung nach Umsetzung b-001 bis b-015

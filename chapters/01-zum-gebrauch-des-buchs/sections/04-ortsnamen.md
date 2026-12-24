@@ -2,11 +2,11 @@
 id: sec-01-04-ortsnamen
 number: '1.4'
 title: Ortsnamen
-status: approved
+status: revision
 fact_check: requested
 approvals:
-  writing: true
-  section: true
+  writing: false
+  section: false
 ---
 
 # 1.4 Ortsnamen
@@ -25,6 +25,8 @@ Schreibweise der französischen Seekarten, deutsche Namen in Klammern, katalanis
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-provence-und-golfe-du-lion-grundlagen.yml.
 
+**Umsetzung Q4.4 24.12.2026 (Stufe gering):** Beispiel nach Befund b-007 an den Band angeglichen (deutsche Namen wie Korsika ohne Klammer). Keine Freigabe.
+
 ## Manuskript
 
-Ortsnamen erscheinen in der Schreibweise der französischen Seekarten, mit ihren Akzenten. Wo ein deutscher Name üblich ist, steht er beim ersten Auftreten in Klammern, etwa Golfe du Lion (Löwengolf). Katalanische und okzitanische Namen werden nur genannt, wenn sie in Seekarten oder vor Ort vorkommen.
+Ortsnamen erscheinen in der Schreibweise der französischen Seekarten, mit ihren Akzenten. Wo ein deutscher Name üblich ist, steht er statt des französischen, etwa Korsika. Katalanische und okzitanische Namen werden nur genannt, wenn sie in Seekarten oder vor Ort vorkommen.
