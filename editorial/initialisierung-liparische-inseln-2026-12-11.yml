@@ -24,7 +24,8 @@ befunde:
   befund: Quellenverzeichnis mit 3 Einträgen; NGA Pub. 131 (2025), Pub. 132 (2020/2011) und Pub. 113 ausgewertet.
     Die Abschnitte nennen Quellenstand und offene Punkte.
   richtung: Abweichende Prüfstände je Abschnitt in der Nacharbeit gegen aktuelle amtliche Quellen abgleichen.
-  status: offen
+  frage: 'Entschieden 24.12.2026 (Peter, Variante A): Die Ausgaben 2020/2011 der Pub. 132 sind mit der Ausgabe 2026 abgeglichen; im Text stehen keine Verweise auf 2020/2011 (geprüft), das Quellenverzeichnis führt Pub. 132 jetzt mit der Ausgabe 2026 und die 2020er Fassung als Vorgängerausgabe.'
+  status: erledigt
 - id: b-004
   abschnitt: book
   art: fakt
