@@ -56,7 +56,7 @@ befunde:
   befund: 'Ausführlichkeit: strecken. Martinšćica hat einen Satz; die Namensgleichheit mit Martinšćica auf Cres (6.3) ist nicht aufgelöst. Der einzelne Listenpunkt Urinj hängt ohne Überschrift unter Bakar.'
   richtung: 'Martinšćica belegbar ergänzen (Lage, Werft, Zufahrt) und gegen Cres abgrenzen; Urinj als eigenen Ort mit Überschrift führen.'
   status: erledigt
-  erledigt: 'Q3.4: Martinšćica (Werft Viktor Lenac, Abgrenzung zu Cres 6.3) und Urinj mit eigener Überschrift, Bakar mit Tiefen, Landmarken und Manövriersektor ergänzt (Pub. 132 Ausg. 2026, lenac.hr, hr.wikipedia).'
+  neu: 'Q3.4: Martinšćica (Werft Viktor Lenac, Abgrenzung zu Cres 6.3) und Urinj mit eigener Überschrift, Bakar mit Tiefen, Landmarken und Manövriersektor ergänzt (Pub. 132 Ausg. 2026, lenac.hr, hr.wikipedia).'
 - id: b-009
   abschnitt: sec-02-05-riviera-von-opatija
   art: aufbau
@@ -64,7 +64,7 @@ befunde:
   befund: 'Ausführlichkeit: strecken. Die Küste von Preluk bis Mošćenička Draga wird nur als Liste der Häfen genannt; Küstenbild, Wind und Ansteuerung fehlen. Die Listenpunkte zu Opatija stehen unter „Marina Admiral“. Der Satz „Ein angekündigtes Marina-Projekt …“ hat keinen Bezug im Text, der Satz zu Rijeka gehört nach 2.3.'
   richtung: 'Küsteneinleitung und je ein Absatz zu Opatija-Hafen, Volosko, Lovran, Medveja belegbar ergänzen; Listenpunkte unter eigene Überschrift; Projektbezug nennen oder streichen.'
   status: erledigt
-  erledigt: 'Q3.4: Küsteneinleitung, Volosko (Hafenverwaltung), Opatija/Ika, Lovran–Mošćenička Draga (nicht belegt) unter eigenen Überschriften; Rijeka-Satz nach 2.3, Projektsatz gestrichen.'
+  neu: 'Q3.4: Küsteneinleitung, Volosko (Hafenverwaltung), Opatija/Ika, Lovran–Mošćenička Draga (nicht belegt) unter eigenen Überschriften; Rijeka-Satz nach 2.3, Projektsatz gestrichen.'
 - id: b-010
   abschnitt: sec-03-01-ueberblick
   art: aufbau
@@ -72,7 +72,7 @@ befunde:
   befund: 'Ausführlichkeit: strecken. Der Überblick über Krk hat vier Sätze ohne Buchtnamen, ohne Verweise auf 3.2 bis 3.5 und Kapitel 4 und ohne Windbild; die Brücke zum Festland ist ohne Verweis auf den Tihi kanal (3.4).'
   richtung: 'Buchten und Abschnitte benennen, Windbild und Brückenverweis ergänzen, nur belegbare Angaben (Pub. 132, Bandauszug).'
   status: erledigt
-  erledigt: 'Q3.4: Gliederung mit Verweisen auf 3.2–3.5 und Kapitel 4, Brücke/Tihi kanal, Wind und Zuständigkeit (ŽLU Krk) ergänzt.'
+  neu: 'Q3.4: Gliederung mit Verweisen auf 3.2–3.5 und Kapitel 4, Brücke/Tihi kanal, Wind und Zuständigkeit (ŽLU Krk) ergänzt.'
 - id: b-011
   abschnitt: sec-03-02-omisaljski-zaljev
   art: aufbau
