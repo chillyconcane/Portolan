@@ -26,11 +26,11 @@ Kavkanas 54 m mit Feuer und Riff, Durchfahrt 0,6 sm breit mit 16 m; Stavros mit 
 
 ### Kavkanas
 
-Die Insel Kavkanas (Kavanas, 40°37′N 23°48′E) liegt 4,8 sm nordwestlich von Kap Marmari rund 1 sm vor dem Westufer des Golfs. Sie ist 54 m hoch und trägt an ihrem Ostende ein Feuer mit Fl(3) W 18s, 23 m, 7 sm (Stand 2025). Von ihrer Westseite reicht ein Riff mit mehreren Überwasserfelsen bis etwa 0,3 sm nach Westnordwest. Zwischen Insel und Festland bleibt ein befahrbares Fahrwasser von 0,6 sm Breite mit mindestens 16 m.
+Die Insel Kavkanas (Kavanas, 40°37′N 23°48′E) liegt 4,8 sm nordwestlich von Kap Marmari rund 1 sm vor dem Westufer des Golfs. Sie ist 54 m hoch und trägt an ihrem Ostende ein Feuer mit Fl(3)W 18 s, 23 m, 7 sm (Stand 2025). Von ihrer Westseite reicht ein Riff mit mehreren Überwasserfelsen bis etwa 0,3 sm nach Westnordwest. Zwischen Insel und Festland bleibt ein befahrbares Fahrwasser von 0,6 sm Breite mit mindestens 16 m.
 
 ### Stavros
 
-Die Bucht Stavros (40°40′N 23°42′E) liegt an der Südwestseite des Golfkopfs. Der kleine Ferienort Stavros hat einen Hafen für kleine Fahrzeuge und eine auffällige Kirche; der Molenkopf zeigt Fl R 3s, 7 m, 3 sm (Stand 2025). Guter Ankergrund liegt auf 25 m Schlick rund 0,4 sm nordnordöstlich des Hafens. Eine 130 m hohe graue Felsmasse steht am Nordrand einer Flussschlucht 2 sm westnordwestlich der Kirche; 1 sm nordnordwestlich der Kirche überspannt eine markante Brücke diesen Fluss.
+Die Bucht Stavros (40°40′N 23°42′E) liegt an der Südwestseite des Golfkopfs. Der kleine Ferienort Stavros hat einen Hafen für kleine Fahrzeuge und eine auffällige Kirche; der Molenkopf zeigt Fl.R 3 s, 7 m, 3 sm (Stand 2025). Guter Ankergrund liegt auf 25 m Schlick rund 0,4 sm nordnordöstlich des Hafens. Eine 130 m hohe graue Felsmasse steht am Nordrand einer Flussschlucht 2 sm westnordwestlich der Kirche; 1 sm nordnordwestlich der Kirche überspannt eine markante Brücke diesen Fluss.
 
 ### Asprovalta
 
@@ -38,7 +38,7 @@ Asprovalta liegt 3,2 sm nördlich von Stavros; eine auffällige Kirche steht nah
 
 ### Strymon
 
-Der Strymon (40°47′N 23°51′E) mündet in den Nordteil des Golfs. 1,5 sm landeinwärts überspannt ihn eine Brücke, am Westufer der Mündung liegt Nea Kerdylia. 1986 war der Fluss bis auf einen flachen Bootskanal versandet, und vor der Mündung lagen Austernkulturen. In der Bucht von Stomio nahe der Mündung zeigt ein Feuer Fl G 2s, 5 m, 3 sm (Stand 2025). Der heutige Zustand der Mündung ist nicht belegt (Stand 12/2026).
+Der Strymon (40°47′N 23°51′E) mündet in den Nordteil des Golfs. 1,5 sm landeinwärts überspannt ihn eine Brücke, am Westufer der Mündung liegt Nea Kerdylia. 1986 war der Fluss bis auf einen flachen Bootskanal versandet, und vor der Mündung lagen Austernkulturen. In der Bucht von Stomio nahe der Mündung zeigt ein Feuer Fl.G 2 s, 5 m, 3 sm (Stand 2025). Der heutige Zustand der Mündung ist nicht belegt (Stand 12/2026).
 
 ### Karyani
 
