@@ -1,0 +1,51 @@
+bericht: editorial/lektorat-revier-ionisches-meer-messenien-und-die-mani-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-hafen-und-ankerraum
+  art: aufbau
+  schweregrad: gering
+  befund: 'Am Ende von 1.2 (unter „Pylos“/„Ankerplätze in der Bucht“) stehen die buchweiten Absätze „Redaktionsstand“ und „Positionsangaben dienen der räumlichen Zuordnung“. Sie betreffen den ganzen Band, nicht den Hafen von Pylos.'
+  richtung: 'In Vorwort oder Quellenverzeichnis des Bandes verlegen (Stelle: 1.2, letzte zwei Absätze).'
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-nemi-und-suedliches-vorfeld
+  art: aufbau
+  schweregrad: gering
+  befund: 'Kapitel 3 heißt „Koroni“, enthält aber mit 3.2 die ganze Westküste des Golfs von Kap Akritas bis zur Pamisos-Mündung (Venetiko, Nemi, Petalidi, Pamisos).'
+  richtung: 'Kapiteltitel erweitern (z. B. „Koroni und die Westküste des Messenischen Golfs“) oder 3.2 anders zuordnen (Q8.4).'
+  status: offen
+- id: b-003
+  abschnitt: sec-03-02-nemi-und-suedliches-vorfeld
+  art: sprache
+  schweregrad: gering
+  befund: 'Der Titel nennt „Golf von Akritas“, Text, Kurzbeschreibung und alle übrigen Abschnitte „Messenischer Golf“. Die Dateikennung („nemi-und-suedliches-vorfeld“) passt nicht zum Titel.'
+  richtung: 'Einheitlich „Messenischer Golf“ im Titel (und Ziel des Abschnitts); Dateikennung nur mit Absprache ändern.'
+  status: offen
+- id: b-004
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Bei Südmole, Innenmole und Ostmole Kalamata fehlt die Tragweite; ebenso beim Feuer Chelonisi in 1.1 (sec-01-01-ueberblick). Alle übrigen Feuer des Bandes nennen Höhe und Tragweite.'
+  richtung: 'Tragweite aus Pub. 113 (Nov. 2025) nachtragen oder „Tragweite nicht belegt“ vermerken (Q8.4).'
+  status: offen
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: 'Im Absatz „Pylos-Felsen und Kap Varela“ steht „Kap Varela, 1 sm südsüdöstlich“: Bezugspunkt unklar (vom Inselchen Pylos oder von der Einfahrt).'
+  richtung: 'Bezug ergänzen („1 sm südsüdöstlich davon“), nachdem die Richtung gegen Pub. 132 Abschn. 7.8 geprüft ist (Q8.4).'
+  status: offen
+- id: b-006
+  abschnitt: sec-04-02-ankern-und-versandung
+  art: aufbau
+  schweregrad: gering
+  befund: 'Die Windbeschreibung des Golfs steht in 4.2 (Titel „Ankern und Versandung“) und noch einmal verkürzt in 5.2; der Satz „Nordost springt plötzlich zwischen Nordost und Südost“ kommt in beiden vor. Der Titel von 4.2 deckt die Winde nicht.'
+  richtung: 'Wind einmal zusammenfassen (Kapitel 4 oder Bandanfang), 5.2 auf Strom und Ortsbezug am Golfausgang kürzen und verweisen (Q8.4).'
+  status: offen
+- id: b-007
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Hafen Koroni (3.1) und Hafen Methoni (2.1) nennen nur Mole, Feuer und Ankerplatz; Liegeplätze, Versorgung und Hafenamt fehlen und sind nicht als „nicht belegt (Stand 12/2026)“ gekennzeichnet (anders als Pylos in 1.2 und die Marina Kalamata in 4.1).'
+  richtung: 'Entweder belegbare Angaben ergänzen (Pub. 132 Abschn. 7.4, 7.7; Hafenamt) oder nach E11 als „nicht belegt (Stand 12/2026)“ kennzeichnen (Q8.4). Betrifft auch sec-02-01-ueberblick.'
+  status: offen
