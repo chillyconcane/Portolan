@@ -27,6 +27,6 @@ Nachlauf am 13.12.2026: Die aktuelle Seite der Hafenverwaltung bestätigt UKW-Ka
 
 ## Manuskript
 
-Cannes umfasst den Vieux Port im Westen und Pierre Canto im Osten. Vor der südöstlichen Zufahrtsseite liegen Felsen und Untiefen; die NGA verlangt beim Einlaufen in den Vieux Port das Passieren südwestlich der dortigen Begrenzung. Für Pierre Canto nennt sie 3 bis 8 m. Die Reede südwestlich Cannes ist beschränkt; Kabel, Leitungen und mehrere Felsstellen begrenzen die Annäherung. Häufig dichter Yachtverkehr und örtliche Vorfahrts- und Geschwindigkeitsregeln sind Teil des Hafenbetriebs, keine bloßen Komfortfragen.
+Cannes umfasst den Vieux Port im Westen und Pierre Canto im Osten. Vor der südöstlichen Zufahrtsseite liegen Felsen und Untiefen; die NGA verlangt beim Einlaufen in den Vieux Port das Passieren südwestlich der dortigen Begrenzung. Für Pierre Canto nennt sie Tiefen von 3 bis 8 m. Die Reede südwestlich Cannes ist beschränkt; Kabel, Leitungen und mehrere Felsstellen begrenzen die Annäherung. Häufig dichter Yachtverkehr sowie örtliche Vorfahrts- und Geschwindigkeitsregeln gehören zum Hafenbetrieb.
 
-Im Port Pierre Canto ist die Capitainerie rund um die Uhr auf UKW-Kanal 9 erreichbar. Die Besatzung meldet das Einlaufen und kündigt Abwesenheiten vom Liegeplatz an. Im Hafen sind höchstens drei Knoten erlaubt. Gastliegeplätze lassen sich über das Onlineportal der Stadt Cannes anfragen.
+Im Port Pierre Canto ist die Capitainerie rund um die Uhr auf UKW-Kanal 9 erreichbar. Die Besatzung meldet das Einlaufen und kündigt Abwesenheiten vom Liegeplatz an. Im Hafen sind höchstens 3 kn erlaubt. Gastliegeplätze lassen sich über das Onlineportal der Stadt Cannes anfragen.

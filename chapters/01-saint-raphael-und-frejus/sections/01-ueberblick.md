@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf von Fréjus liegt zwischen Issambres und Dramont. Die sandige West- und Nordwestküste wird von der Argens-Mündung und einer niedrigen Ebene geprägt. Port Fréjus und Santa Lucia sind eigene Yachtanlagen. Die Reede von Saint-Raphaël ist nach Süden offen; die NGA beschreibt zähen, schlammigen Ton als guten Haltegrund und damalige Ankertiefen von 12 bis 20 m nach Fahrzeugart. Wracks, eine Hindernisfläche vor der Argens-Mündung und benachbarte Sperrflächen sind ausgespart.
+Der Golf von Fréjus liegt zwischen Issambres und Dramont. Die sandige West- und Nordwestküste wird von der Argens-Mündung und einer niedrigen Ebene geprägt. Port Fréjus und Santa Lucia sind eigene Yachtanlagen. Die Reede von Saint-Raphaël ist nach Süden offen; die NGA beschreibt zähen, schlammigen Ton als guten Haltegrund und Ankertiefen von 12 bis 20 m nach Fahrzeugart (Stand Juli 2025). Gefährliche Wracks, eine Hindernisfläche vor der Argens-Mündung und angrenzende Sperrflächen sind in der Seekarte eingetragen.

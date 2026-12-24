@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA nennt zwischen beiden Inseln Sand mit Schlamm und Seegras als guten Haltegrund sowie Schutz gegen Nord- und Südwind. Geankert werden soll östlich oder westlich der dazwischenliegenden Felsbank, nicht auf ihr. Weitere Plätze nennt die Quelle nördlich Sainte-Marguerites und östlich ihrer Zitadelle. Kabel liegen auf der Bank und zwischen den Inseln; die NGA-Unterlagen nennt für den Zwischenkanal 5 kn. Diese Angaben gehören zum Stand Juli 2025 und sind mit der heutigen Seegras- und Ankerzonierung abzugleichen.
+Die NGA nennt zwischen beiden Inseln Sand mit Schlamm und Seegras als guten Haltegrund sowie Schutz gegen Nord- und Südwind. Geankert werden soll östlich oder westlich der dazwischenliegenden Felsbank, nicht auf ihr. Weitere Plätze nennt die Quelle nördlich Sainte-Marguerites und östlich ihrer Zitadelle. Kabel liegen auf der Bank und zwischen den Inseln; die NGA nennt für den Zwischenkanal eine Geschwindigkeitsgrenze von 5 kn. Diese Angaben gehören zum Stand Juli 2025 und sind mit der heutigen Seegras- und Ankerzonierung abzugleichen.
