@@ -218,8 +218,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:36:59Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:33:48+01:00",
+      "last_commit": "Merge pull request #3155 from chillyconcane/claude/e1-eu-revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -248,7 +248,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6645,
+        "words": 6917,
         "sections": {
           "total": 32,
           "open": 0,
@@ -285,13 +285,23 @@
               "written": 32,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 6917,
+            "sections": {
+              "total": 32,
+              "open": 0,
+              "written": 32,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:37:07Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:55:03+01:00",
+      "last_commit": "Merge pull request #3156 from chillyconcane/claude/e1-eu-revier-aegypten-und-levante-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -372,8 +382,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:37:16Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:40:43+01:00",
+      "last_commit": "Merge pull request #3157 from chillyconcane/claude/e1-eu-revier-aegypten-und-levante-israel-und-die-kueste-vor-gaza",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -454,8 +464,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:37:25Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:33:54+01:00",
+      "last_commit": "Merge pull request #3159 from chillyconcane/claude/e1-eu-revier-aegypten-und-levante-libanon",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -536,8 +546,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:37:32Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:33:58+01:00",
+      "last_commit": "Merge pull request #3160 from chillyconcane/claude/e1-eu-revier-aegypten-und-levante-nildelta-und-port-said",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -618,8 +628,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:37:41Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:02+01:00",
+      "last_commit": "Merge pull request #3161 from chillyconcane/claude/e1-eu-revier-aegypten-und-levante-syrien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -700,8 +710,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:37:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:40:53+01:00",
+      "last_commit": "Merge pull request #3163 from chillyconcane/claude/e1-eu-revier-balearen-formentera",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -730,7 +740,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 7005,
+        "words": 7013,
         "sections": {
           "total": 28,
           "open": 0,
@@ -787,13 +797,23 @@
               "written": 28,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 7013,
+            "sections": {
+              "total": 28,
+              "open": 0,
+              "written": 28,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:37:57Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:10:51+01:00",
+      "last_commit": "Merge pull request #3050 from chillyconcane/claude/q2-gib-wf-balearen-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -884,8 +904,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:38:06Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:07+01:00",
+      "last_commit": "Merge pull request #3164 from chillyconcane/claude/e1-eu-revier-balearen-ibiza",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -966,8 +986,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:38:13Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:12+01:00",
+      "last_commit": "Merge pull request #3166 from chillyconcane/claude/e1-eu-revier-balearen-mallorca-bucht-von-palma-und-westkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1048,8 +1068,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:38:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:16+01:00",
+      "last_commit": "Merge pull request #3167 from chillyconcane/claude/e1-eu-revier-balearen-mallorca-nordkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1140,8 +1160,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:38:30Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:20+01:00",
+      "last_commit": "Merge pull request #3168 from chillyconcane/claude/e1-eu-revier-balearen-mallorca-ost-und-suedkueste-und-cabrera",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1222,8 +1242,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:38:38Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:25+01:00",
+      "last_commit": "Merge pull request #3170 from chillyconcane/claude/e1-eu-revier-balearen-menorca",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1304,8 +1324,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:38:45Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:40:57+01:00",
+      "last_commit": "Merge pull request #3171 from chillyconcane/claude/e1-eu-revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1386,8 +1406,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:38:53Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:44:40+01:00",
+      "last_commit": "Merge pull request #3173 from chillyconcane/claude/e1-eu-revier-costa-del-sol-costa-del-sol",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1468,8 +1488,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:39:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:30+01:00",
+      "last_commit": "Merge pull request #3174 from chillyconcane/claude/e1-eu-revier-costa-del-sol-costa-tropical-und-almeria",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1498,7 +1518,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 8012,
+        "words": 8080,
         "sections": {
           "total": 31,
           "open": 0,
@@ -1555,13 +1575,23 @@
               "written": 31,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 8080,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:39:10Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:16:21+01:00",
+      "last_commit": "Merge pull request #3061 from chillyconcane/claude/q2-gib-wf-costa-del-sol-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1652,8 +1682,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:39:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:35+01:00",
+      "last_commit": "Merge pull request #3175 from chillyconcane/claude/e1-eu-revier-costa-del-sol-strasse-von-gibraltar-nordseite",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1744,8 +1774,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:39:27Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:40+01:00",
+      "last_commit": "Merge pull request #3177 from chillyconcane/claude/e1-eu-revier-cote-d-azur-antibes-nizza-monaco-und-menton",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -1826,8 +1856,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:39:36Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:02+01:00",
+      "last_commit": "Merge pull request #3178 from chillyconcane/claude/e1-eu-revier-cote-d-azur-das-esterel-und-cannes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -1908,8 +1938,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:39:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:45+01:00",
+      "last_commit": "Merge pull request #3179 from chillyconcane/claude/e1-eu-revier-cote-d-azur-die-kueste-der-maures-und-der-golf-von-saint-tropez",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -1990,8 +2020,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:39:52Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:06+01:00",
+      "last_commit": "Merge pull request #3181 from chillyconcane/claude/e1-eu-revier-cote-d-azur-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2092,8 +2122,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:40:00Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:50+01:00",
+      "last_commit": "Merge pull request #3182 from chillyconcane/claude/e1-eu-revier-cote-d-azur-toulon-und-die-iles-dhyeres",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2174,8 +2204,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:40:08Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:34:54+01:00",
+      "last_commit": "Merge pull request #3183 from chillyconcane/claude/e1-eu-revier-ionisches-meer-golf-von-patras",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2296,8 +2326,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:40:16Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:10+01:00",
+      "last_commit": "Merge pull request #3185 from chillyconcane/claude/e1-eu-revier-ionisches-meer-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2398,8 +2428,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:40:25Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:14+01:00",
+      "last_commit": "Merge pull request #3186 from chillyconcane/claude/e1-eu-revier-ionisches-meer-kanal-von-korinth-und-golf-von-korinth",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2510,8 +2540,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:40:33Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:01+01:00",
+      "last_commit": "Merge pull request #3188 from chillyconcane/claude/e1-eu-revier-ionisches-meer-kefalonia-und-ithaka",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2602,8 +2632,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:40:41Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:05+01:00",
+      "last_commit": "Merge pull request #3189 from chillyconcane/claude/e1-eu-revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2694,8 +2724,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:40:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:10+01:00",
+      "last_commit": "Merge pull request #3190 from chillyconcane/claude/e1-eu-revier-ionisches-meer-lefkas-und-das-binnenmeer",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2776,8 +2806,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:40:57Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:14+01:00",
+      "last_commit": "Merge pull request #3192 from chillyconcane/claude/e1-eu-revier-ionisches-meer-messenien-und-die-mani",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2858,8 +2888,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:41:05Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:18+01:00",
+      "last_commit": "Merge pull request #3193 from chillyconcane/claude/e1-eu-revier-ionisches-meer-paxos-preveza-und-der-amvrakische-golf",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2957,8 +2987,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T07:41:13Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:22+01:00",
+      "last_commit": "Merge pull request #3194 from chillyconcane/claude/e1-eu-revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3039,8 +3069,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:41:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:18+01:00",
+      "last_commit": "Merge pull request #3196 from chillyconcane/claude/e1-eu-revier-korsika-bonifacio-und-die-strasse-von-bonifacio",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3111,8 +3141,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:41:30Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:27+01:00",
+      "last_commit": "Merge pull request #3197 from chillyconcane/claude/e1-eu-revier-korsika-cap-corse-und-bastia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3193,8 +3223,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:41:38Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:31+01:00",
+      "last_commit": "Merge pull request #3198 from chillyconcane/claude/e1-eu-revier-korsika-die-nordwestkueste-und-die-balagne",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3275,8 +3305,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:41:46Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:36+01:00",
+      "last_commit": "Merge pull request #3200 from chillyconcane/claude/e1-eu-revier-korsika-die-ostkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3357,8 +3387,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:41:54Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:41+01:00",
+      "last_commit": "Merge pull request #3201 from chillyconcane/claude/e1-eu-revier-korsika-die-suedwestkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3439,8 +3469,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:42:02Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:22+01:00",
+      "last_commit": "Merge pull request #3202 from chillyconcane/claude/e1-eu-revier-korsika-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3541,8 +3571,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:42:11Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:47+01:00",
+      "last_commit": "Merge pull request #3204 from chillyconcane/claude/e1-eu-revier-ligurien-und-toskana-elba",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -3640,8 +3670,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T07:42:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:51+01:00",
+      "last_commit": "Merge pull request #3205 from chillyconcane/claude/e1-eu-revier-ligurien-und-toskana-genua-und-riviera-di-levante",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -3729,8 +3759,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T07:42:29Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:55+01:00",
+      "last_commit": "Merge pull request #3206 from chillyconcane/claude/e1-eu-revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -3816,13 +3846,23 @@
               "written": 29,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 4303,
+            "sections": {
+              "total": 29,
+              "open": 0,
+              "written": 29,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:42:39Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:35:59+01:00",
+      "last_commit": "Merge pull request #3208 from chillyconcane/claude/e1-eu-revier-ligurien-und-toskana-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -3920,8 +3960,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T07:42:47Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:04+01:00",
+      "last_commit": "Merge pull request #3209 from chillyconcane/claude/e1-eu-revier-ligurien-und-toskana-maremma-und-monte-argentario",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4009,8 +4049,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T07:42:56Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:27+01:00",
+      "last_commit": "Merge pull request #3211 from chillyconcane/claude/e1-eu-revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-bis-savona",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4098,8 +4138,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T07:43:05Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:08+01:00",
+      "last_commit": "Merge pull request #3212 from chillyconcane/claude/e1-eu-revier-ligurien-und-toskana-toskanische-kueste-pisa-bis-piombino",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4197,8 +4237,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T07:43:15Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:13+01:00",
+      "last_commit": "Merge pull request #3213 from chillyconcane/claude/e1-eu-revier-ligurien-und-toskana-toskanischer-archipel",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4269,8 +4309,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:43:24Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:24:47+01:00",
+      "last_commit": "Merge pull request #3099 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-lykien-und-zypern-alanya-bis-iskenderun",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4331,8 +4371,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:43:31Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:24:51+01:00",
+      "last_commit": "Merge pull request #3100 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-lykien-und-zypern-finike-bis-antalya",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4423,8 +4463,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:43:39Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:17+01:00",
+      "last_commit": "Merge pull request #3215 from chillyconcane/claude/e1-eu-revier-lykien-und-zypern-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4485,8 +4525,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:43:46Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:24:58+01:00",
+      "last_commit": "Merge pull request #3102 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-lykien-und-zypern-marmaris-bis-fethiye",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4547,8 +4587,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:43:53Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:25:02+01:00",
+      "last_commit": "Merge pull request #3103 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-lykien-und-zypern-oeluedeniz-bis-kekova",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4609,8 +4649,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:44:00Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:25:07+01:00",
+      "last_commit": "Merge pull request #3104 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-lykien-und-zypern-zypern",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4691,8 +4731,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:44:07Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:25:10+01:00",
+      "last_commit": "Merge pull request #3105 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-marmarameer-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4743,8 +4783,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:44:14Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:25:14+01:00",
+      "last_commit": "Merge pull request #3106 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-marmarameer-istanbul-bosporus-und-prinzeninseln",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4825,8 +4865,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:44:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:25:18+01:00",
+      "last_commit": "Merge pull request #3107 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-marmarameer-oestliches-marmarameer",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4897,8 +4937,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:44:30Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:25:22+01:00",
+      "last_commit": "Merge pull request #3108 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-marmarameer-suedkueste-und-marmara-inseln",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -4959,8 +4999,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:44:37Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:25:26+01:00",
+      "last_commit": "Merge pull request #3109 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-marmarameer-thrakische-kueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -5041,8 +5081,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:44:46Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:21+01:00",
+      "last_commit": "Merge pull request #3216 from chillyconcane/claude/e1-eu-revier-marokko-und-algerien-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5123,8 +5163,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:44:55Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:31+01:00",
+      "last_commit": "Merge pull request #3217 from chillyconcane/claude/e1-eu-revier-marokko-und-algerien-marokkanische-mittelmeerkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5205,8 +5245,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:45:03Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:26+01:00",
+      "last_commit": "Merge pull request #3219 from chillyconcane/claude/e1-eu-revier-marokko-und-algerien-ostalgerien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5287,8 +5327,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:45:11Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:30+01:00",
+      "last_commit": "Merge pull request #3220 from chillyconcane/claude/e1-eu-revier-marokko-und-algerien-strasse-von-gibraltar-suedseite",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5369,8 +5409,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:45:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:35+01:00",
+      "last_commit": "Merge pull request #3221 from chillyconcane/claude/e1-eu-revier-marokko-und-algerien-von-tenes-bis-algier",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5451,8 +5491,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:45:27Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:44:44+01:00",
+      "last_commit": "Merge pull request #3223 from chillyconcane/claude/e1-eu-revier-marokko-und-algerien-westalgerien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5543,8 +5583,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:45:35Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:39+01:00",
+      "last_commit": "Merge pull request #3224 from chillyconcane/claude/e1-eu-revier-nordaegaeis-chalkidiki",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -5645,8 +5685,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:45:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:43+01:00",
+      "last_commit": "Merge pull request #3225 from chillyconcane/claude/e1-eu-revier-nordaegaeis-chios-oinousses-und-psara",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -5675,7 +5715,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6864,
+        "words": 6856,
         "sections": {
           "total": 40,
           "open": 0,
@@ -5742,13 +5782,23 @@
               "written": 40,
               "approved": 26
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 6856,
+            "sections": {
+              "total": 40,
+              "open": 0,
+              "written": 40,
+              "approved": 26
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:45:52Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:39:28+01:00",
+      "last_commit": "Merge pull request #3346 from chillyconcane/claude/e1-eu-revier-nordaegaeis-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -5839,8 +5889,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:46:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:44:48+01:00",
+      "last_commit": "Merge pull request #3227 from chillyconcane/claude/e1-eu-revier-nordaegaeis-lesbos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -5931,8 +5981,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:46:09Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:44:54+01:00",
+      "last_commit": "Merge pull request #3228 from chillyconcane/claude/e1-eu-revier-nordaegaeis-noerdliche-sporaden",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6023,8 +6073,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:46:17Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:38+01:00",
+      "last_commit": "Merge pull request #3229 from chillyconcane/claude/e1-eu-revier-nordaegaeis-ostkueste-euboeas-und-skyros",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6115,8 +6165,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:46:25Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:50+01:00",
+      "last_commit": "Merge pull request #3231 from chillyconcane/claude/e1-eu-revier-nordaegaeis-pagasitischer-golf",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6217,8 +6267,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:46:34Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:54+01:00",
+      "last_commit": "Merge pull request #3232 from chillyconcane/claude/e1-eu-revier-nordaegaeis-samos-ikaria-und-fourni",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6309,8 +6359,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:46:42Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:36:59+01:00",
+      "last_commit": "Merge pull request #3234 from chillyconcane/claude/e1-eu-revier-nordaegaeis-samothraki-limnos-und-agios-efstratios",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6401,8 +6451,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:46:50Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:44:58+01:00",
+      "last_commit": "Merge pull request #3235 from chillyconcane/claude/e1-eu-revier-nordaegaeis-thermaischer-golf-und-thessaloniki",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6493,8 +6543,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:46:59Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:04+01:00",
+      "last_commit": "Merge pull request #3236 from chillyconcane/claude/e1-eu-revier-nordaegaeis-thrakische-kueste-und-thasos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6575,8 +6625,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:47:08Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:43+01:00",
+      "last_commit": "Merge pull request #3238 from chillyconcane/claude/e1-eu-revier-provence-und-golfe-du-lion-camargue-golfe-de-fos-und-cote-bleue",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6657,8 +6707,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:47:16Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:09+01:00",
+      "last_commit": "Merge pull request #3239 from chillyconcane/claude/e1-eu-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6739,8 +6789,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:47:24Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:47+01:00",
+      "last_commit": "Merge pull request #3240 from chillyconcane/claude/e1-eu-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6821,8 +6871,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:47:32Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:49:42+01:00",
+      "last_commit": "Merge pull request #3241 from chillyconcane/claude/e1-eu-revier-provence-und-golfe-du-lion-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6903,8 +6953,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:47:41Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:49:46+01:00",
+      "last_commit": "Merge pull request #3243 from chillyconcane/claude/e1-eu-revier-provence-und-golfe-du-lion-marseille-und-die-calanques",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -6985,8 +7035,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:47:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:16+01:00",
+      "last_commit": "Merge pull request #3244 from chillyconcane/claude/e1-eu-revier-provence-und-golfe-du-lion-von-la-ciotat-bis-cap-sicie",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7087,8 +7137,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:47:57Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:20+01:00",
+      "last_commit": "Merge pull request #3246 from chillyconcane/claude/e1-eu-revier-rund-um-athen-argolischer-golf",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -7169,8 +7219,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:48:06Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:24+01:00",
+      "last_commit": "Merge pull request #3247 from chillyconcane/claude/e1-eu-revier-rund-um-athen-attika-und-der-petalische-golf",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -7261,8 +7311,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:48:14Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:28+01:00",
+      "last_commit": "Merge pull request #3248 from chillyconcane/claude/e1-eu-revier-rund-um-athen-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -7353,8 +7403,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:48:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:33+01:00",
+      "last_commit": "Merge pull request #3250 from chillyconcane/claude/e1-eu-revier-rund-um-athen-lakonien-kythira-und-monemvasia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -7435,8 +7485,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:48:31Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:53+01:00",
+      "last_commit": "Merge pull request #3251 from chillyconcane/claude/e1-eu-revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -7527,8 +7577,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:48:40Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:41:57+01:00",
+      "last_commit": "Merge pull request #3252 from chillyconcane/claude/e1-eu-revier-rund-um-athen-saronischer-golf",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -7609,8 +7659,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:48:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:46:27+01:00",
+      "last_commit": "Merge pull request #3253 from chillyconcane/claude/e1-eu-revier-rund-um-athen-suedlicher-euboeischer-golf-und-euripos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -7691,8 +7741,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:48:57Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:52:38+01:00",
+      "last_commit": "Merge pull request #3254 from chillyconcane/claude/e1-eu-revier-sardinien-asinara-und-nordkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -7773,8 +7823,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:49:05Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:03+01:00",
+      "last_commit": "Merge pull request #3255 from chillyconcane/claude/e1-eu-revier-sardinien-costa-smeralda-und-gallura",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -7855,8 +7905,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:49:13Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:41+01:00",
+      "last_commit": "Merge pull request #3256 from chillyconcane/claude/e1-eu-revier-sardinien-golf-von-cagliari-und-suedkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -7957,8 +8007,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:49:21Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:45:06+01:00",
+      "last_commit": "Merge pull request #3257 from chillyconcane/claude/e1-eu-revier-sardinien-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -8039,8 +8089,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:49:29Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:46+01:00",
+      "last_commit": "Merge pull request #3258 from chillyconcane/claude/e1-eu-revier-sardinien-ostkueste-golf-von-orosei-bis-capo-carbonara",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -8111,8 +8161,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:49:36Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:37:51+01:00",
+      "last_commit": "Merge pull request #3259 from chillyconcane/claude/e1-eu-revier-sardinien-sant-antioco-und-san-pietro",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -8203,8 +8253,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:49:45Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:08+01:00",
+      "last_commit": "Merge pull request #3260 from chillyconcane/claude/e1-eu-revier-sardinien-strasse-von-bonifacio-und-la-maddalena",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -8285,8 +8335,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:49:53Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:13+01:00",
+      "last_commit": "Merge pull request #3261 from chillyconcane/claude/e1-eu-revier-sardinien-westkueste-oristano-bis-capo-caccia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -8392,13 +8442,23 @@
               "written": 32,
               "approved": 16
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 7507,
+            "sections": {
+              "total": 32,
+              "open": 0,
+              "written": 32,
+              "approved": 16
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:50:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:49:50+01:00",
+      "last_commit": "Merge pull request #3262 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8469,8 +8529,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:50:10Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:45:10+01:00",
+      "last_commit": "Merge pull request #3264 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-liparische-inseln",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8551,8 +8611,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:50:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:52:43+01:00",
+      "last_commit": "Merge pull request #3265 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-malta",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8623,8 +8683,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:50:27Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:19+01:00",
+      "last_commit": "Merge pull request #3267 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-nordkueste-cefalu-bis-palermo",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8705,8 +8765,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:50:35Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:00+01:00",
+      "last_commit": "Merge pull request #3268 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-ostkueste-siracusa-bis-taormina",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8827,8 +8887,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:50:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:04+01:00",
+      "last_commit": "Merge pull request #3269 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8899,8 +8959,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:50:52Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:08+01:00",
+      "last_commit": "Merge pull request #3271 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-strasse-von-messina-und-nordostkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8971,8 +9031,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:51:00Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:24+01:00",
+      "last_commit": "Merge pull request #3272 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -9053,8 +9113,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:51:08Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:13+01:00",
+      "last_commit": "Merge pull request #3274 from chillyconcane/claude/e1-eu-revier-sizilien-und-malta-trapani-und-die-aegadischen-inseln",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -9135,8 +9195,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:51:16Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:18+01:00",
+      "last_commit": "Merge pull request #3275 from chillyconcane/claude/e1-eu-revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -9217,8 +9277,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:51:23Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:22+01:00",
+      "last_commit": "Merge pull request #3276 from chillyconcane/claude/e1-eu-revier-spaniens-ostkueste-costa-blanca",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -9299,8 +9359,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:51:32Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:26+01:00",
+      "last_commit": "Merge pull request #3278 from chillyconcane/claude/e1-eu-revier-spaniens-ostkueste-costa-brava",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -9391,8 +9451,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:51:40Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:30+01:00",
+      "last_commit": "Merge pull request #3279 from chillyconcane/claude/e1-eu-revier-spaniens-ostkueste-costa-daurada-und-barcelona",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -9473,8 +9533,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:51:48Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:34+01:00",
+      "last_commit": "Merge pull request #3280 from chillyconcane/claude/e1-eu-revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -9555,8 +9615,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:51:56Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:39+01:00",
+      "last_commit": "Merge pull request #3282 from chillyconcane/claude/e1-eu-revier-spaniens-ostkueste-golf-von-valencia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -9654,8 +9714,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T07:52:04Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:28+01:00",
+      "last_commit": "Merge pull request #3283 from chillyconcane/claude/e1-eu-revier-spaniens-ostkueste-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -9741,13 +9801,23 @@
               "written": 37,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 4483,
+            "sections": {
+              "total": 37,
+              "open": 0,
+              "written": 37,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:52:13Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:38:45+01:00",
+      "last_commit": "Merge pull request #3285 from chillyconcane/claude/e1-eu-revier-suedaegaeis-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -9838,8 +9908,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:52:21Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:49:55+01:00",
+      "last_commit": "Merge pull request #3286 from chillyconcane/claude/e1-eu-revier-suedaegaeis-karpathos-kasos-und-kastellorizo",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -9930,8 +10000,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:52:29Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:33+01:00",
+      "last_commit": "Merge pull request #3287 from chillyconcane/claude/e1-eu-revier-suedaegaeis-kreta-nordkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10022,8 +10092,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:52:37Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:45:16+01:00",
+      "last_commit": "Merge pull request #3289 from chillyconcane/claude/e1-eu-revier-suedaegaeis-kreta-west-und-suedkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10104,8 +10174,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:52:46Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:39+01:00",
+      "last_commit": "Merge pull request #3290 from chillyconcane/claude/e1-eu-revier-suedaegaeis-mittlere-kykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10196,8 +10266,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:52:54Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:43+01:00",
+      "last_commit": "Merge pull request #3291 from chillyconcane/claude/e1-eu-revier-suedaegaeis-noerdliche-kykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10288,8 +10358,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:53:02Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:47+01:00",
+      "last_commit": "Merge pull request #3293 from chillyconcane/claude/e1-eu-revier-suedaegaeis-noerdlicher-dodekanes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10380,8 +10450,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:53:11Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:52+01:00",
+      "last_commit": "Merge pull request #3294 from chillyconcane/claude/e1-eu-revier-suedaegaeis-rhodos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10462,8 +10532,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:53:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:42:56+01:00",
+      "last_commit": "Merge pull request #3296 from chillyconcane/claude/e1-eu-revier-suedaegaeis-suedkykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10554,8 +10624,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:53:28Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:50:11+01:00",
+      "last_commit": "Merge pull request #3297 from chillyconcane/claude/e1-eu-revier-suedaegaeis-suedlicher-dodekanes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10636,8 +10706,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:53:36Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:01+01:00",
+      "last_commit": "Merge pull request #3298 from chillyconcane/claude/e1-eu-revier-suedaegaeis-westkykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -10718,8 +10788,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:53:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:29:15+01:00",
+      "last_commit": "Merge pull request #3203 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-tuerkische-aegaeis-bodrum-halbinsel-und-golf-von-guelluek",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -10780,8 +10850,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:53:51Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:29:18+01:00",
+      "last_commit": "Merge pull request #3207 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-tuerkische-aegaeis-bozburun-halbinsel-und-datca",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -10862,8 +10932,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:53:58Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:29:26+01:00",
+      "last_commit": "Merge pull request #3210 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-tuerkische-aegaeis-golf-von-edremit-bis-zu-den-dardanellen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -10924,8 +10994,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:54:05Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:29:30+01:00",
+      "last_commit": "Merge pull request #3214 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-tuerkische-aegaeis-golf-von-goekova",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -11006,8 +11076,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:54:12Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:29:34+01:00",
+      "last_commit": "Merge pull request #3218 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-tuerkische-aegaeis-golf-von-izmir-bis-ayvalik",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -11098,8 +11168,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:54:20Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:06+01:00",
+      "last_commit": "Merge pull request #3300 from chillyconcane/claude/e1-eu-revier-tuerkische-aegaeis-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -11180,8 +11250,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:54:27Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:29:39+01:00",
+      "last_commit": "Merge pull request #3226 from chillyconcane/claude/project-thread-qkp7m6-q3-revier-tuerkische-aegaeis-kusadasi-bis-cesme",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -11262,8 +11332,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:54:35Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:10+01:00",
+      "last_commit": "Merge pull request #3301 from chillyconcane/claude/e1-eu-revier-tunesien-und-libyen-cap-bon-und-golf-von-hammamet",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -11344,8 +11414,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:54:42Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:50:16+01:00",
+      "last_commit": "Merge pull request #3302 from chillyconcane/claude/e1-eu-revier-tunesien-und-libyen-golf-von-gabes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -11421,13 +11491,23 @@
               "written": 9,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 2845,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:54:50Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:15+01:00",
+      "last_commit": "Merge pull request #3304 from chillyconcane/claude/e1-eu-revier-tunesien-und-libyen-grosse-syrte",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -11513,13 +11593,23 @@
               "written": 31,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 4137,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:54:59Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:20+01:00",
+      "last_commit": "Merge pull request #3305 from chillyconcane/claude/e1-eu-revier-tunesien-und-libyen-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -11605,13 +11695,23 @@
               "written": 11,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 3367,
+            "sections": {
+              "total": 11,
+              "open": 0,
+              "written": 11,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:55:07Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:24+01:00",
+      "last_commit": "Merge pull request #3306 from chillyconcane/claude/e1-eu-revier-tunesien-und-libyen-kyrenaika",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -11687,13 +11787,23 @@
               "written": 11,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 3159,
+            "sections": {
+              "total": 11,
+              "open": 0,
+              "written": 11,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:55:15Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:39:02+01:00",
+      "last_commit": "Merge pull request #3308 from chillyconcane/claude/e1-eu-revier-tunesien-und-libyen-tripolitanien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -11774,8 +11884,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:55:23Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:45:22+01:00",
+      "last_commit": "Merge pull request #3309 from chillyconcane/claude/e1-eu-revier-tunesien-und-libyen-tunesische-nordkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -11866,8 +11976,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:55:31Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:29+01:00",
+      "last_commit": "Merge pull request #3311 from chillyconcane/claude/e1-eu-revier-tyrrhenisches-meer-amalfikueste-und-cilento",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -11958,8 +12068,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:55:39Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:45:26+01:00",
+      "last_commit": "Merge pull request #3312 from chillyconcane/claude/e1-eu-revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -12050,8 +12160,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:55:47Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:50:20+01:00",
+      "last_commit": "Merge pull request #3313 from chillyconcane/claude/e1-eu-revier-tyrrhenisches-meer-golf-von-neapel",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -12142,8 +12252,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:55:55Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:34+01:00",
+      "last_commit": "Merge pull request #3315 from chillyconcane/claude/e1-eu-revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -12254,8 +12364,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:56:03Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:50:24+01:00",
+      "last_commit": "Merge pull request #3316 from chillyconcane/claude/e1-eu-revier-tyrrhenisches-meer-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -12336,8 +12446,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:56:11Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:39:11+01:00",
+      "last_commit": "Merge pull request #3317 from chillyconcane/claude/e1-eu-revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -12418,8 +12528,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:56:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:39:16+01:00",
+      "last_commit": "Merge pull request #3319 from chillyconcane/claude/e1-eu-revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -12520,8 +12630,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:56:35Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T11:46:37+01:00",
+      "last_commit": "Merge pull request #3320 from chillyconcane/claude/e1-eu-test-albanien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -12622,8 +12732,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:56:43Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:45:32+01:00",
+      "last_commit": "Merge pull request #3321 from chillyconcane/claude/e1-eu-test-apulien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -12724,8 +12834,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:56:58Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T11:45:36+01:00",
+      "last_commit": "Merge pull request #3322 from chillyconcane/claude/e1-eu-test-dubrovnik-und-montenegro",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -12846,8 +12956,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:57:06Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:42+01:00",
+      "last_commit": "Merge pull request #3323 from chillyconcane/claude/e1-eu-test-golf-von-tarent",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13015,8 +13125,8 @@
         "claude": 0,
         "other": 1
       },
-      "updated_at": "2026-12-24T07:57:23Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T11:43:46+01:00",
+      "last_commit": "Merge pull request #3324 from chillyconcane/claude/e1-eu-test-golf-von-triest-slowenien-und-westistrien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13107,8 +13217,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:57:31Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:50+01:00",
+      "last_commit": "Merge pull request #3325 from chillyconcane/claude/e1-eu-test-golf-von-venedig",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13137,7 +13247,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 7124,
+        "words": 7116,
         "sections": {
           "total": 42,
           "open": 0,
@@ -13204,13 +13314,23 @@
               "written": 42,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 7116,
+            "sections": {
+              "total": 42,
+              "open": 0,
+              "written": 42,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:57:47Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T11:52:47+01:00",
+      "last_commit": "Merge pull request #3326 from chillyconcane/claude/e1-eu-test-kvarner",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13311,8 +13431,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:58:02Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T11:46:42+01:00",
+      "last_commit": "Merge pull request #3327 from chillyconcane/claude/e1-eu-test-mitteldalmatien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13453,8 +13573,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:58:18Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T11:46:47+01:00",
+      "last_commit": "Merge pull request #3329 from chillyconcane/claude/e1-eu-test-norddalmatien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13555,8 +13675,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:58:35Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T11:52:51+01:00",
+      "last_commit": "Merge pull request #3330 from chillyconcane/claude/e1-eu-test-sueddalmatien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13637,8 +13757,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T07:58:43Z",
-      "last_commit": "GhostWriter aktualisiert auf 1.9.31 (6dbdf18)",
+      "updated_at": "2026-12-24T11:43:58+01:00",
+      "last_commit": "Merge pull request #3331 from chillyconcane/claude/e1-eu-test-vom-gargano-bis-zum-po-delta",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
