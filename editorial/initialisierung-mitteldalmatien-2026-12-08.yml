@@ -26,8 +26,8 @@ befunde:
     Baotić-, Kaštela-, Zenta-, Milna-, Makarska-, Palmižana-, Vrboska- und Komiža-Anlagen beim Betreiber
     bestätigen; Betreiberseiten aus dieser Umgebung nicht erreichbar.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiberbestätigung der Marinadaten (ACI, Baotić, Kaštela, Zenta, Milna, Makarska, Palmižana, Vrboska, Komiža) steht aus; Browser-Nachlauf je Betreiber nötig."
+  status: entschieden
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiberbestätigung der Marinadaten (ACI, Baotić, Kaštela, Zenta, Milna, Makarska, Palmižana, Vrboska, Komiža) steht aus; Browser-Nachlauf je Betreiber nötig. Entschieden 24.12.2026 (Peter, Entscheidung E11, übernommen über den Koordinator): Betreiberbestätigung nicht ermittelt; die Marinadaten bleiben im Text als Revierportal- und Betreiberangaben gekennzeichnet (1.1 Redaktionsstand: vor dem Anlaufen beim Betreiber bestätigen). Befund geschlossen."
 - id: b-004
   abschnitt: sec-02-03-kastelanski-zaljev
   art: fakt
@@ -52,8 +52,8 @@ befunde:
   schweregrad: wesentlich
   befund: 'Brač Nordküste: Gastliegeplätze und Tiefen in Supetar und Pučišća aktuell bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: aktuelle Gastliegeplätze und Tiefen Supetar und Pučišća: nicht in Pub. 131 (2026), Betreiberseiten nicht ausgewertet."
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: aktuelle Gastliegeplätze und Tiefen Supetar und Pučišća: nicht in Pub. 131 (2026), Betreiberseiten nicht ausgewertet. Erledigt 24.12.2026 (PR #3462): Gastplätze, Tiefen und Schutz für Pučišća, Supetar und Sutivan nach Revierführern und älterem Hafenführer ergänzt, Quellen in der Recherchenotiz von 4.4; Arbeitsstandsätze gestrichen."
 - id: b-007
   abschnitt: sec-05-01-dugi-rat-und-omis
   art: fakt
@@ -69,16 +69,16 @@ befunde:
   schweregrad: wesentlich
   befund: 'Makarska-Riviera: Liegemöglichkeiten in Tučepi, Podgora, Igrane und Drvenik aktuell bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Liegemöglichkeiten Tučepi, Podgora, Igrane, Drvenik: weder in Pub. 131 (2026) noch bei Betreibern belegt."
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Liegemöglichkeiten Tučepi, Podgora, Igrane, Drvenik: weder in Pub. 131 (2026) noch bei Betreibern belegt. Erledigt 24.12.2026 (PR #3462): Liegemöglichkeiten Tučepi, Podgora, Igrane, Drvenik nach älterem Hafenführer ergänzt; ältere Platzzahlen im Text als solche gekennzeichnet (vor dem Anlaufen erfragen)."
 - id: b-009
   abschnitt: sec-06-02-pakleni-otoci
   art: fakt
   schweregrad: wesentlich
   befund: 'Pakleni otoci: Bojenfelder, Ankerzonen und Gebühren der Saison 2026/27 bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Bojenfelder, Ankerzonen und Gebühren der Saison 2026/27 der Pakleni otoci: keine amtliche Quelle gefunden; Saisonangaben liegen erst im Frühjahr vor."
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Bojenfelder, Ankerzonen und Gebühren der Saison 2026/27 der Pakleni otoci: keine amtliche Quelle gefunden; Saisonangaben liegen erst im Frühjahr vor. Erledigt 24.12.2026 (PR #3462): Bojenfelder, Gebühren 2026 und Ankerbuchten der Pakleni otoci nach Revierführern ergänzt; Gebührenspanne als Angabe für 2026 gekennzeichnet."
 - id: b-010
   abschnitt: sec-07-03-sucuraj
   art: fakt
@@ -86,8 +86,8 @@ befunde:
   befund: 'Sućuraj und Hvar-Südküste: Hafen und Ankerbuchten sind im Seehandbuch nicht beschrieben; im
     Text als nicht beschrieben ausgewiesen, Ortsangaben fehlen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Pub. 131 (2026) enthält weiterhin keinen Eintrag zu Sućuraj-Hafen und Ankerbuchten der Hvar-Südküste; Betreiber- oder Hafenkapitanat-Angaben nicht gefunden, Text weist die Lücke aus."
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Pub. 131 (2026) enthält weiterhin keinen Eintrag zu Sućuraj-Hafen und Ankerbuchten der Hvar-Südküste; Betreiber- oder Hafenkapitanat-Angaben nicht gefunden, Text weist die Lücke aus. Erledigt 24.12.2026 (PR #3462): Hafen Sućuraj und Ankerbuchten der Südostküste nach älterem Hafenführer und Revierführer beschrieben."
 - id: b-011
   abschnitt: sec-08-04-verbote
   art: fakt
@@ -95,7 +95,8 @@ befunde:
   befund: 'Vis: heutige Sperr- und Verbotsgebiete (ehemaliges Militärgebiet) und Ankerbuchten der Südküste
     amtlich bestätigen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: entschieden
+  quelle: "Entschieden 24.12.2026 (Peter, Entscheidung E11, übernommen über den Koordinator): Fahrverbot innerhalb 300 m in NGA Pub. 132, 17. Aufl. 2026 (berichtigt bis 29.10.2026, Abschn. 10.11) bestätigt; eine kroatische Rechtsgrundlage nicht belegt (HHI-Zonen um Vis betreffen den Unterwasserschutz). Im Text als Angabe des amerikanischen Seehandbuchs mit Verweis auf die berichtigte kroatische Seekarte gekennzeichnet. Ankerbuchten der Südküste in 8.4 ergänzt (PR #3462). Befund geschlossen."
 - id: b-012
   abschnitt: sec-09-01-bisevo
   art: fakt
