@@ -29,7 +29,7 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Lotsen und H
 
 ## Manuskript
 
-Die Luka Senj (44°59'N, 14°54'E) liegt in einer Bucht am Ausgang einer tiefen Schlucht an der Festlandsküste. Die auffällige Stadt Senj umgibt die Bucht; über ihr steht auf einem Hügel die auffällige Festung Nehaj. Zwei kurze Wellenbrecher schützen den Hafen, an den Kais ist es 2,5 bis 6 m tief. Bei gutem Wetter ankern größere Schiffe westlich des südlichen Wellenbrechers auf 20 bis 30 m, Schlick. Lotsen kommen nach Voranmeldung aus Rijeka; der Hafenkapitän hört UKW 9, 10 und 16 (Beschreibungsstand 2026).
+Die Luka Senj (44°59'N, 14°54'E) liegt in einer Bucht am Ausgang einer tiefen Schlucht an der Festlandsküste. Die Stadt Senj umgibt die Bucht; über ihr steht auf einem Hügel die auffällige Festung Nehaj. Zwei kurze Wellenbrecher schützen den Hafen, an den Kais ist es 2,5 bis 6 m tief. Bei gutem Wetter ankern größere Schiffe westlich des südlichen Wellenbrechers auf 20 bis 30 m, Schlick. Lotsen kommen nach Voranmeldung aus Rijeka; der Hafenkapitän hört UKW 9, 10 und 16 (Beschreibungsstand 2026).
 
 ![](bild:img-03-09-senj-hafenplan)
 
