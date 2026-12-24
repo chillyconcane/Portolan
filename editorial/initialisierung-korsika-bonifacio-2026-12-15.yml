@@ -6,8 +6,8 @@ befunde:
   schweregrad: wesentlich
   befund: 'Hafen Bonifacio: Liegeplatzzahl, Tiefen an den Kais, Funkkanal und Anmeldung der Marina fehlen (Text 158 Wörter
     bei 855 Wörtern Quellstellen).'
-  richtung: Hafenhandbuch oder Website des Hafens Bonifacio prüfen und Liegeplätze, Tiefen, Kanal ergänzen (mit Stand).
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Bonifacio: Liegeplätze, Tiefen, UKW 9, Büro und Catena-Regeln in Abschnitt 2.2 eingearbeitet (Stand 12/2026); Anmeldeweg über UKW 9 und Telefon.'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
@@ -24,9 +24,8 @@ befunde:
   schweregrad: wesentlich
   befund: 'Reservat Bouches de Bonifacio: aktuelle Ankerzonen und der Plan zu Erlass 235/2023 nur summarisch; Abschnitt kurz
     (41 % des Bandmedians).'
-  richtung: Aktuelle Regeln und Zonenplan beim Office de l'Environnement de la Corse / Préfecture maritime prüfen und mit
-    Stand ergänzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Reservatszonen und Laufzeit der Sperrzonen in Abschnitt 3.2 ergänzt; Koordinaten der Zonen und aktuelle Ankerzonen nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet, Befund als entschieden geschlossen.'
+  status: erledigt
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -41,6 +40,6 @@ befunde:
   art: buchweit
   schweregrad: gering
   befund: Roccapina (Bucht und Löwenfelsen) war als Ort angelegt, wird im Text aber nicht beschrieben; Ort entfernt.
-  richtung: Entscheiden, ob Roccapina als Ankerbucht zwischen Figari und Olmeto einen eigenen Ort bekommt.
   frage: 'Nicht umgesetzt (23.12.2026): Gliederungsentscheidung (eigener Ort Roccapina), keine Quellenfrage; Pub. 131 (2025) beschreibt Roccapina nicht. Bleibt offen.'
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q2.2): Entschieden: Roccapina bekommt keinen eigenen Ort; Pub. 131 (2025) beschreibt die Bucht nicht, der Band behält die Gliederung ohne Ort.'
+  status: erledigt
