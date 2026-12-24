@@ -12,9 +12,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Wellenmessboje am Ende des Kabels vor Cabo de Palos wurde 1993 als fehlend gemeldet; heutiger Zustand offen.
-  richtung: Gegen aktuelle Seekarte und Avisos a los navegantes prüfen.
+  richtung: 'Gegen aktuelle Seekarte und Avisos a los navegantes prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Abgleichsfassung Stand 27.08.2026, Abschn. 3.3) enthält die Meldung von 1993 unverändert; ein neuerer Stand der Messboje steht in keiner vorhandenen Quelle. Seekarte und Avisos a los navegantes nötig.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-02-getrennte-schutzgebietsregelungen
   art: fakt
@@ -28,15 +28,15 @@ befunde:
   schweregrad: gering
   befund: Yachthäfen Torrevieja (Marina Internacional, Real Club Náutico, Marina Salinas) ohne Angaben zu Plätzen, Tiefen
     und Funk.
-  richtung: Nach Betreiberseiten ergänzen.
+  richtung: 'Nach Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Seiten von Marina Salinas und Real Club Náutico Torrevieja enthalten keine Angaben zu Plätzen, Tiefen und Funk, die Marina Internacional war nicht abrufbar; Drittquellen (Metarina, CruisersWiki, Portbooker) widersprechen sich (z. B. Tiefgang 3,5 m gegen 9 m) und taugen nicht als Beleg. Betreiberangaben nötig.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Marina Alicante und Albufereta ohne Angaben zu Plätzen, Tiefen und Funk; Orte Albufereta, Punta Prima, Torre de
     la Horadada ohne Position.
-  richtung: Nach Betreiberseiten und Seekarte ergänzen, Positionen im Nachlauf setzen.
+  richtung: 'Nach Betreiberseiten und Seekarte ergänzen, Positionen im Nachlauf setzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Seite der Marina Alicante nennt 290 m Einfahrtsbreite und 13 m Tiefe (B.M.V.E.), aber weder Liegeplätze noch Funkkanal; Albufereta ohne Betreiberangaben. Positionen von Albufereta, Punta Prima und Torre de la Horadada brauchen Seekarte oder OSM.'
-  status: offen
+  status: entschieden
