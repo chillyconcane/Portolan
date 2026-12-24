@@ -8,7 +8,7 @@ Umfang: 12 Abschnitte, zusammen etwa 8 900 Wörter im Manuskriptteil (rund 340 b
 
 - Der Band ist nach Q5.2 inhaltlich dicht und durchgehend gekennzeichnet („nicht belegt, Stand 12/2026“). Gegen Pub. 131 und List of Lights stimmen Lage, Höhen, Entfernungen, Ankerplätze und Feuer überein; kein Feuer des Auszugs fehlt, bis auf zwei tunesische Hafenfeuer bei Tabarka (6.2).
 - Ausführlichkeit: 10 ausreichend oder knapp bei ausgeschöpften Quellen, 1 strecken (6.2, klein), 1 ausreichend mit Vermerk (5.2).
-- 16 kleine Sprach- und Schlusskorrekturen im PR umgesetzt (Tabelle unten), kein neuer Sachinhalt über Pub. 131 und List of Lights hinaus.
+- Kleine Sprach- und Schlusskorrekturen im PR umgesetzt (Tabelle unten), kein neuer Sachinhalt über Pub. 131 und List of Lights hinaus.
 - 4 Hinweise offen (siehe `lektorat-rundumpruefung-2026-12-24.yml`), alle gering oder mittel, keine blockierend.
 - Ergebnis: Struktur **bestanden** für 2.1, 2.2, 3.1, 3.2, 4.1, 4.2, 5.1, 6.1 und **bestanden mit Hinweisen** für 1.1, 1.2, 5.2, 6.2 (offene Hinweise); Sprache **bestanden**; Schlusskorrektur **bestanden** (Fassung nach den Korrekturen). Bandbeschreibung geprüft und ergänzt. Keine Abschlüsse, keine Freigabe.
 
@@ -61,7 +61,7 @@ Rechtschreibung, Zeichensetzung, Zahlenformate (Komma, Leerzeichen vor Einheit, 
 
 ## Bandbeschreibung
 
-`description` (rund 900 Zeichen) und `description_short` sind ausformuliert, ohne Platzhalter und ohne interne Hinweise; Strecke, Orte und Inhalte stimmen mit den sechs Kapiteln überein. Ergänzt wurde der Hinweis auf die nicht belegten Sportbootangaben. Haken im NACHARBEIT-Issue gesetzt.
+`description` (701 Zeichen) und `description_short` sind ausformuliert, ohne Platzhalter und ohne interne Hinweise; Strecke, Orte und Inhalte stimmen mit den sechs Kapiteln überein. Ergänzt wurde der Hinweis auf die nicht belegten Sportbootangaben. Haken im NACHARBEIT-Issue gesetzt.
 
 ## Bearbeitungsreihenfolge (Q5.4)
 
