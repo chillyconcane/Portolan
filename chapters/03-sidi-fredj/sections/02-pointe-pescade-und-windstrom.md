@@ -20,7 +20,7 @@ Cap Caxine mit Feuerturm, Wellenmessboje, Wrack nördlich des Kaps, Pointe Pesca
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.24, S. 119–120; Feuer Pub. 113 (Nov. 2025) Nr. 22424. Keine Freigabe.
 
@@ -32,7 +32,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Cap Caxine liegt 2,7 sm östlich von Ras Acrata und trägt einen Feuerturm mit Wohnhaus. 0,5 sm nordnordwestlich des Kaps liegt eine Wellenmessboje, weiter nördlich auf 36°54'N, 2°54'E ein Wrack.
 
-Feuer (Stand 2025): Cap Caxine Fl W 5s, Feuerhöhe 64 m, Tragweite 29 sm, gelber quadratischer Turm mit dunkelgrüner Spitze und Wohnhaus, sichtbar 075°–300°.
+Feuer (Stand 2025): Cap Caxine Fl.W 5 s, Feuerhöhe 64 m, Tragweite 29 sm, gelber quadratischer Turm mit dunkelgrüner Spitze und Wohnhaus, sichtbar 075°–300°.
 
 ### Pointe Pescade
 

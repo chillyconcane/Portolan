@@ -20,7 +20,7 @@ Cap Ivi mit Feuer, Djebel Korima, Kef el Asfer als niedrige Gefahrenstelle, Oued
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.17, S. 116–117; 6.18, S. 117; Feuer Pub. 113 (Nov. 2025) Nr. 22492 bis 22520. Keine Freigabe.
 
@@ -32,7 +32,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Cap Ivi (Ras Ouillis) ist selbst keine auffällige Landmarke, hat aber Berge im Hintergrund. Von Südwest und Nordost erscheint es als 20 m hohes, steil ins Meer abfallendes Plateau. Dicht westlich steht auf einer großen weißen Sanddüne ein 31 m hoher Fleck dunkler Vegetation. Der 294 m hohe Djebel Korima, 1,5 sm südöstlich, trägt einen markanten rötlichen Wachturm; an seinem Nordosthang liegt ein Dorf.
 
-Feuer (Stand 2025): Cap Ivi Fl W 5s, Feuerhöhe 118 m, Tragweite 31 sm, gelber achteckiger Turm auf rotem Gebäude, sichtbar 064°–244°.
+Feuer (Stand 2025): Cap Ivi Fl.W 5 s, Feuerhöhe 118 m, Tragweite 31 sm, gelber achteckiger Turm auf rotem Gebäude, sichtbar 064°–244°.
 
 ### Kef el Asfer bis Cap Kramis
 
@@ -46,7 +46,7 @@ Cap Kramis, 1 sm nordöstlich des Oued Khamis, fällt mit steilen Kliffs ab, die
 
 Pointe Colombi liegt 15 sm nordöstlich von Cap Kramis. Die 29 m hohe Île Colombi (Îlot Nadji) liegt etwa 0,3 sm vor der Küste, 1 sm westsüdwestlich der Spitze, und ist mit einer Feuerbake bezeichnet.
 
-Feuer (alle Stand 2025): Pointe Colombi Fl(3) W 15s, Feuerhöhe 60 m, Tragweite 26 sm, gelber quadratischer Turm auf rotem Gebäude; Île Colombi Oc(2) G 6s, Feuerhöhe 29 m, Tragweite 5 sm.
+Feuer (alle Stand 2025): Pointe Colombi Fl(3)W 15 s, Feuerhöhe 60 m, Tragweite 26 sm, gelber quadratischer Turm auf rotem Gebäude; Île Colombi Oc(2)G 6 s, Feuerhöhe 29 m, Tragweite 5 sm.
 
 ### Pointe Rouge und Cap Kalah
 
@@ -58,7 +58,7 @@ Ténès, 6 sm ostnordöstlich von Cap Kalah, ist ein kleiner Handelshafen für C
 
 #### Einfahrten und Tiefen
 
-Der Hafen ist von beiden Enden des Wellenbrechers zugänglich. Die Westeinfahrt ist vorzuziehen, die Osteinfahrt eignet sich nur für kleine Fahrzeuge. An insgesamt 420 m Kai sind 6 bis 7 m Wassertiefe; Schiffe bis 120 m Länge und 6,4 m Tiefgang können einlaufen. Für große Schiffe ist das Manövrieren schwierig.
+Der Hafen ist von beiden Enden des Wellenbrechers zugänglich. Die Westeinfahrt ist vorzuziehen, die Osteinfahrt eignet sich nur für kleine Fahrzeuge. An insgesamt 420 m Kai sind 6 bis 7 m Wassertiefe; Schiffe bis 120 m Länge und 6,4 m Tiefgang können einlaufen. Für große Schiffe ist das Manövrieren schwierig. Gastliegeplätze, Versorgung und Formalitäten für Sportboote sind nicht belegt (Stand 12/2026).
 
 #### Landmarken
 
@@ -78,7 +78,7 @@ Ein Wrack liegt etwa auf 36°31'33"N, 1°18'51"E, ein gestrandetes Wrack etwa au
 
 #### Feuer
 
-Feuer (alle Stand 2025): Abgesetzter Wellenbrecher, Westkopf Q W, Feuerhöhe 10 m, Tragweite 10 sm; Ostkopf Iso G 4s, Feuerhöhe 10 m, Tragweite 6 sm; Mole, Nordostkopf Oc(2) R 6s, Feuerhöhe 10 m, Tragweite 8 sm; Mole, Nordwestkopf Oc(2) G 6s, Feuerhöhe 10 m, Tragweite 7 sm; Richtfeuer Dir F WG, Tragweite 8 sm, Steinhütte, weißer Sektor 1°.
+Feuer (alle Stand 2025): Abgesetzter Wellenbrecher, Westkopf Q.W, Feuerhöhe 10 m, Tragweite 10 sm; Ostkopf Iso.G 4 s, Feuerhöhe 10 m, Tragweite 6 sm; Mole, Nordostkopf Oc(2)R 6 s, Feuerhöhe 10 m, Tragweite 8 sm; Mole, Nordwestkopf Oc(2)G 6 s, Feuerhöhe 10 m, Tragweite 7 sm; Richtfeuer Dir.F.WG, Tragweite 8 sm, Steinhütte, weißer Sektor 1°.
 
 ### Sportboote und Gastliegeplätze im Band
 
