@@ -1,0 +1,9 @@
+bericht: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+befunde:
+- {id: b-001, abschnitt: sec-04-01-piranski-zaliv, schweregrad: mittel, art: kontinuitaet, befund: Kap Rt Savudrija gegen Rt Gornja Savudrija, status: erledigt}
+- {id: b-002, abschnitt: sec-04-02-piran, schweregrad: gering, art: sprache, befund: Feuerkennungen nach Stilregel 1, status: erledigt}
+- {id: b-003, abschnitt: sec-05-02-umag, schweregrad: gering, art: sprache, befund: UKW-Schreibweise und Richtungen, status: erledigt}
+- {id: b-004, abschnitt: sec-06-03-kueste-von-porec-bis-zum-limski-kanal, schweregrad: gering, art: sprache, befund: Richtungen ausschreiben, status: erledigt}
+- {id: b-005, abschnitt: sec-06-01-kueste-von-rt-zub-bis-porec, schweregrad: gering, art: sprache, befund: Richtungssatz Rt Zub und Poreč, status: erledigt}
+- {id: b-006, abschnitt: sec-04-01-piranski-zaliv, schweregrad: gering, art: satzbau, befund: Absatz geteilt und Stand ergänzt, status: erledigt}
+- {id: b-007, abschnitt: sec-04-01-piranski-zaliv, schweregrad: wesentlich, art: fakt, befund: Grenzen Ankerverbot und Schutzgebiet nicht ermittelt, status: offen}

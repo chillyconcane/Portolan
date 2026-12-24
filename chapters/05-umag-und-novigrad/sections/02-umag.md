@@ -33,6 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 22.12.2026 (INITIAL #1305, Q3b):** Pub. 131 Abschn. 20.17 bestätigt: von Norden Plićina Paklena meiden; Untersee-Kabel beginnt 0,4 sm südlich der Krümmung des Wellenbrechers; Lotsen mit 24 h Voranmeldung aus Pula, Lotse 1 sm SW des Wellenbrechers. Küste Umag bis Savudrija „low and fronted by dangers up to 1.3 miles offshore“ (schon in 5.1). Unbelegt bleibt die Strecke Rt Dajla bis Umag.
 
+**Lektorat 24.12.2026 (Adria Band 2):** Funkkanäle als „UKW 10/16/17“, Richtungen nach Entfernungen ausgeschrieben (Stilregeln bandweit 24.12.2026).
 
 ## Manuskript
 
@@ -40,14 +41,14 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Luka Umag
 
-Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht 5 sm NNW der Luka Dajla. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach NW und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang.
+Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht 5 sm nordnordwestlich der Luka Dajla. Die Stadt Umag, ein Badeort, liegt auf dem südlichen Einfahrtskap. Ein gebogener Wellenbrecher führt von der Stadt nach Nordwesten und bildet einen kleinen Hafen mit 4 m Tiefe. Die Bucht eignet sich für kleine Fahrzeuge mit wenig Tiefgang.
 
-- Funk: Der Hafen hört die UKW-Kanäle 10 und 16 ab (Stand 2025), die ACI Marina arbeitet auf Kanal 17.
-- Lotsen kommen nach Anmeldung 24 Stunden im Voraus aus Pula; sie steigen etwa 1 sm SW des Wellenbrechers über (Pub. 131, Abschn. 20.17).
+- Funk: Der Hafen hört UKW 10 und 16 ab (Stand 2025), die ACI Marina arbeitet auf UKW 17.
+- Lotsen kommen nach Anmeldung 24 Stunden im Voraus aus Pula; sie steigen etwa 1 sm südwestlich des Wellenbrechers über (Pub. 131, Abschn. 20.17).
 
 ### Luka Umag – Ansteuerung
 
-- Von Norden kommend ist die Untiefe Plićina Paklena nördlich der Hafeneinfahrt zu meiden (Pub. 131, Abschn. 20.17). Das Feuer an ihrem Westrand steht rund 0,5 sm NW des Molenkopfs.
+- Von Norden kommend ist die Untiefe Plićina Paklena nördlich der Hafeneinfahrt zu meiden (Pub. 131, Abschn. 20.17). Das Feuer an ihrem Westrand steht rund 0,5 sm nordwestlich des Molenkopfs.
 - Zur Marina führt ein bezeichnetes Fahrwasser mit 4 m Tiefe zwischen einer roten befeuerten und einer grünen unbefeuerten Tonne, Kurs etwa 060°.
 
 ### Luka Umag – Ankern
@@ -57,7 +58,7 @@ Die Luka Umag (45°26'N, 13°31'E) ist eine kleine Bucht 5 sm NNW der Luka Dajla
 
 ### ACI Marina Umag
 
-Die ACI Marina Umag liegt im Nordteil des Stadthafens und hat 515 Liegeplätze im Wasser und 40 an Land (Stand Dezember 2026). Ankommende Yachten melden sich spätestens eine halbe Stunde vor dem Einlaufen auf Kanal 17 oder telefonisch an und warten auf die Zuweisung eines Platzes. Die Angaben der Marina zur größten Bootslänge sind uneinheitlich: 119 m für Tagesgäste und 40 m für Jahresplätze, an anderer Stelle 60 m. Mit einer großen Yacht Länge und Tiefe des Platzes vor dem Einlaufen bestätigen lassen.
+Die ACI Marina Umag liegt im Nordteil des Stadthafens und hat 515 Liegeplätze im Wasser und 40 an Land (Stand Dezember 2026). Ankommende Yachten melden sich spätestens eine halbe Stunde vor dem Einlaufen auf UKW 17 oder telefonisch an und warten auf die Zuweisung eines Platzes. Die Angaben der Marina zur größten Bootslänge sind uneinheitlich: 119 m für Tagesgäste und 40 m für Jahresplätze, an anderer Stelle 60 m. Mit einer großen Yacht Länge und Tiefe des Platzes vor dem Einlaufen bestätigen lassen.
 
 ### Luka Umag – Feuer
 

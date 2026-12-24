@@ -31,17 +31,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Lektoratsänderung 24.12.2026 (Q8a, K-06):** Satz zum geschützten Ankerplatz aus „Wind und Seegang“ in „Ankern, Sperr- und Schutzgebiete“ verschoben, hinter den Satz zum Sportboot-Ankerplatz.
 
+**Lektorat 24.12.2026 (Adria Band 2):** b-001 umgesetzt (Kapname Rt Gornja Savudrija, Feuername Rt Savudrija); Feuerkennungen nach Stilregel; Park- und Muschelzucht-Absatz geteilt. Offen: Faktenpunkt b-005 (Q7: nicht ermittelt), Abschnitt bleibt offen.
+
 ## Manuskript
 
 ![](bild:img-piranski-zaliv-piran-portoroz-savudrija)
 
 ### Piranski zaliv – Überblick
 
-Der Piranski zaliv (italienisch Baia di Pirano, 45°30'N, 13°34'E) öffnet sich zwischen Rt Savudrija im Südwesten und Rt Madona, knapp 4 sm nordöstlich davon, nach Nordwesten zum Golf von Triest. Das Nordostufer mit Piran (4.2) und Portorož (4.3) ist hügelig und mit Oliven und Zypressen bestanden, das Südwestufer flach und spärlich bewachsen. Im Südosten mündet die Dragonja; an ihrer Mündung liegen die Salinen von Sečovlje, die als Landschaftspark geschützt sind. Die Südseite der Bucht mit Rt Savudrija beschreibt Kapitel 5.
+Der Piranski zaliv (italienisch Baia di Pirano, 45°30'N, 13°34'E) öffnet sich zwischen Rt Gornja Savudrija im Südwesten und Rt Madona, knapp 4 sm nordöstlich davon, nach Nordwesten zum Golf von Triest. Das Nordostufer mit Piran (4.2) und Portorož (4.3) ist hügelig und mit Oliven und Zypressen bestanden, das Südwestufer flach und spärlich bewachsen. Im Südosten mündet die Dragonja; an ihrer Mündung liegen die Salinen von Sečovlje, die als Landschaftspark geschützt sind. Die Südseite der Bucht mit Rt Gornja Savudrija beschreibt Kapitel 5.
 
 ### Piranski zaliv – Ansteuerung und Seezeichen
 
-Beide Einfahrtskaps sind befeuert. Rt Savudrija zeigt von einem weißen runden Steinturm Fl(3)W 15s, 36 m, 30 sm; Rt Madona von einem grauen achteckigen Turm Iso W 4s, 13 m, 15 sm, sichtbar von 351° bis 253° (Stand November 2025). Die Gefahren vor Rt Madona (Abwasserleitung, Wrack, Naturschutzgebiet) beschreibt 4.2.
+Beide Einfahrtskaps sind befeuert. Das Feuer Rt Savudrija zeigt von einem weißen runden Steinturm Fl(3)W 15 s, 36 m, 30 sm; Rt Madona von einem grauen achteckigen Turm Iso.W 4 s, 13 m, 15 sm, sichtbar von 351° bis 253° (Stand November 2025). Die Gefahren vor Rt Madona (Abwasserleitung, Wrack, Naturschutzgebiet) beschreibt 4.2.
 
 Maßgeblich ist die slowenische Seekarte Piranski zaliv 02 (3. Ausgabe 2018) mit den monatlichen Berichtigungen der slowenischen Seefahrtsbehörde; elektronisch deckt die ENC SI5PI002 (2. Ausgabe 2025) die Bucht ab.
 
@@ -59,4 +61,6 @@ Beide Staaten beanspruchen damit in einem Teil der Bucht die Hoheit, auch für P
 
 Große Schiffe ankern im äußeren Teil der Bucht etwa 1,3 sm südwestlich von Rt Madona auf 14 m Wassertiefe über Schlick und Ton. Im inneren Teil der Bucht ist Ankern verboten; die Grenzen des Verbotsgebiets sind in der Seekarte eingetragen, im Segelhandbuch (Pub. 131, Abschn. 20.18) steht der Hinweis ebenfalls. Ankern und Fischen sind auch an der Abwasserleitung vor Piran und im Naturschutzgebiet bei Rt Madona verboten (4.2). Ein ausgewiesener Ankerplatz für Sportboote ist nicht bekannt. Einen bei allen Windrichtungen geschützten Ankerplatz gibt es in der Bucht nicht. Eine ruhige Wasserfläche, etwa nördlich der Marina Portorož, ist keine Ankererlaubnis.
 
-Vor den Salinen liegt die Muschelzucht Sečovlje; ihre Grenze bezeichnen gelbe Tonnen mit Fl Y 4s. Im Mai 2026 war eine davon (45°29,6'N, 13°35,2'E) vorübergehend entfernt. Der Landschaftspark Sečoveljske soline ist nur über seine Rezeptionen Lera und Fontanigge zugänglich; vom Meer aus geht das nur organisiert am Anlegesteg Lera und am Steg Fontanigge, und ein Aufenthalt im Park ist nachts nicht erlaubt (Betreiberseite, Dezember 2026). Nach der Verordnung über den Landschaftspark (Uradni list RS 29/2001, zuletzt geändert 48/18, Art. 4) ist im ersten Schutzgebiet des Parks jedes Fahren, Anhalten und Ankern mit Fahrzeugen und Schiffen verboten; der Text nennt keine Ausnahme. Wo dieses Gebiet gegenüber dem Kanal und der Mündung der Dragonja verläuft, ist hier nicht geklärt, und für das zweite und dritte Schutzgebiet ist keine Schiffsregel belegt. Vor dem Einlaufen in diesen Bereich die Lage der Zonen in der Seekarte oder bei der Parkverwaltung klären. Fahr- oder Ankerverbote vor dem Park nennt die Betreiberseite nicht. Die Seekarte mit ihren Berichtigungen geht vor.
+Vor den Salinen liegt die Muschelzucht Sečovlje; ihre Grenze bezeichnen gelbe Tonnen mit Fl.Y 4 s. Im Mai 2026 war eine davon (45°29,6'N, 13°35,2'E) vorübergehend entfernt.
+
+Der Landschaftspark Sečoveljske soline ist nur über seine Rezeptionen Lera und Fontanigge zugänglich; vom Meer aus geht das nur organisiert am Anlegesteg Lera und am Steg Fontanigge, und ein Aufenthalt im Park ist nachts nicht erlaubt (Betreiberseite, Stand Dezember 2026). Nach der Verordnung über den Landschaftspark (Uradni list RS 29/2001, zuletzt geändert 48/18, Art. 4) ist im ersten Schutzgebiet des Parks jedes Fahren, Anhalten und Ankern mit Fahrzeugen und Schiffen verboten; der Text nennt keine Ausnahme. Wo dieses Gebiet gegenüber dem Kanal und der Mündung der Dragonja verläuft, ist hier nicht geklärt, und für das zweite und dritte Schutzgebiet ist keine Schiffsregel belegt. Vor dem Einlaufen in diesen Bereich die Lage der Zonen in der Seekarte oder bei der Parkverwaltung klären. Fahr- oder Ankerverbote vor dem Park nennt die Betreiberseite nicht. Die Seekarte mit ihren Berichtigungen geht vor.

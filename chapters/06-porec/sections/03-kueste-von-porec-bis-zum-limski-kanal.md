@@ -29,12 +29,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 22.12.2026 (INITIAL #1305, Q3b):** Crlenazemja, Molenkopf (Pub. 113 Nr. 11924, 45°10,6'N, 13°36,0'E, F.R, 5 m, 3 sm, „Shown on request“) liegt 3,0 sm S der Mole von Poreč und rund 0,3 sm OSO der Marina Funtana (Nr. 11925, 45°10,7'N, 13°35,6'E). Westkardinalbake Nr. 11926 (45°11,4'N, 13°34,4'E, Q(9)W 15s, 7 m, 5 sm) stimmt mit dem Buch überein. Unbelegt: Tiefe „bis 12 m“ Vrsar, Marinakapazitäten, Lage Uvala Busoja (nur Betreiberseiten oder HHI-Karte).
 
+**Lektorat 24.12.2026 (Adria Band 2):** Richtungen nach Entfernungen ausgeschrieben (Stilregel 3).
 
 ## Manuskript
 
 ### Küste zwischen Poreč und Limski kanal
 
-Der Limski kanal (7.1) liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Ohne Ortskenntnis hier gut Abstand halten, sofern kein Hafen dieser Küste das Ziel ist. Rund 2 sm SSW von Poreč trägt das Inselchen Otočić Visoki (Altijez) ein Feuer.
+Der Limski kanal (7.1) liegt 6 sm südlich von Poreč. Die Küste dazwischen ist niedriger als weiter südlich und von Inselchen, Felsen und Untiefen gesäumt, die bis 1,5 sm hinausreichen. Ohne Ortskenntnis hier gut Abstand halten, sofern kein Hafen dieser Küste das Ziel ist. Rund 2 sm südsüdwestlich von Poreč trägt das Inselchen Otočić Visoki (Altijez) ein Feuer.
 
 ### Zelena laguna
 
@@ -42,7 +43,7 @@ In der Zelena laguna, rund 1,5 sm südlich von Poreč, liegt die Marina Parentiu
 
 ### Funtana
 
-Die Marina Funtana liegt rund 3 sm südlich von Poreč und hat 180 bis 200 Plätze für Boote bis 20 m bei 1,5 bis 4,5 m Tiefe. Der Molenkopf Crlenazemja (Feuerliste unten) liegt rund 0,3 sm OSO der Marina; sein Feuer brennt nur auf Anfrage. In den Zufahrten von N und S liegen bis 0,5 sm vor der Küste viele Felsinselchen und Untiefen. Platz und Arbeitskanal vor Ankunft bei der Marina erfragen.
+Die Marina Funtana liegt rund 3 sm südlich von Poreč und hat 180 bis 200 Plätze für Boote bis 20 m bei 1,5 bis 4,5 m Tiefe. Der Molenkopf Crlenazemja (Feuerliste unten) liegt rund 0,3 sm ostsüdöstlich der Marina; sein Feuer brennt nur auf Anfrage. In den Zufahrten von Norden und von Süden liegen bis 0,5 sm vor der Küste viele Felsinselchen und Untiefen. Platz und Arbeitskanal vor Ankunft bei der Marina erfragen.
 
 ### Vrsar
 
