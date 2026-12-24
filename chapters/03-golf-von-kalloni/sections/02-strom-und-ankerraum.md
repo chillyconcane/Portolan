@@ -30,4 +30,4 @@ In der engen Einfahrt läuft der Gezeitenstrom meist mit bis 1,5 kn; für den au
 
 ### Skala Polichnitou
 
-Skala Polichnitou an der Südostseite ist der wichtigste der kleinen Orte rund um den Golf; nahe dem Ort stehen zwei auffällige Schornsteine. Am Hafen zeigt ein Feuer F R, am Kopf der Südmole ein Feuer F G, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Skala Polichnitou an der Südostseite ist der wichtigste der kleinen Orte rund um den Golf; nahe dem Ort stehen zwei auffällige Schornsteine. Am Hafen zeigt ein Feuer F R, am Kopf der Südmole ein Feuer F G, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).

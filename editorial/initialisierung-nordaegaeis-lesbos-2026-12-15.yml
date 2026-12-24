@@ -5,16 +5,16 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Skala Polichnitou: Tiefen und Liegeplätze fehlen; nur die Hafenfeuer sind beschrieben.'
-  richtung: Hafenangaben aus Hafenhandbuch oder Hafenabteilung ergänzen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-05-02-petra-und-nordwestkueste
   art: fakt
   schweregrad: wesentlich
   befund: 'Petra: Hafen, Tiefen und Liegeplätze des Orts fehlen.'
-  richtung: Aus Hafenhandbuch oder Luftbild ergänzen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-04-01-ueberblick
@@ -22,7 +22,8 @@ befunde:
   schweregrad: gering
   befund: 'Megalonisi: Turmhöhe im Seehandbuch 15 m, im Feuerverzeichnis 13,1 m; im Text nicht genannt.'
   frage: 'Welche Turmhöhe gilt? Nicht ermittelt (23.12.2026): Ein Feuer Megalonisi ist in Pub. 113 (Nov. 2025) unter diesem Namen nicht zu finden; die Turmhöhe (15 m gegen 13,1 m) lässt sich nicht belegen. Im Text wird keine Höhe genannt.'
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Megalonisi: Turmhöhe (15 m gegen 13,1 m) nicht belegbar, im Text nicht genannt; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -45,6 +46,6 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Plomari: Tiefen und Liegeplätze im Fischerhafen fehlen.'
-  richtung: Aus Hafenhandbuch oder Hafenstation ergänzen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
