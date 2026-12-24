@@ -38,7 +38,7 @@ Der große Yachthafen 3 sm nordöstlich der Hafeneinfahrt von Sète liegt hinter
 
 #### Feuer
 
-Feuer (alle Stand 2025): Westdeich, Kopf Fl R 4s, Feuerhöhe 9 m, Tragweite 6 sm; Ostdeich, Kopf Fl G 4s, Feuerhöhe 9 m, Tragweite 8 sm.
+Feuer (alle Stand 2025): Westdeich, Kopf Fl.R 4 s, Feuerhöhe 9 m, Tragweite 6 sm; Ostdeich, Kopf Fl.G 4 s, Feuerhöhe 9 m, Tragweite 8 sm.
 
 ### Maguelone
 
@@ -54,7 +54,7 @@ Der kleine Hafen (Grau de Palavas) 2,3 sm nordöstlich von Maguelone liegt hinte
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ostmole Fl(2) G 6s, Feuerhöhe 7 m, Tragweite 6 sm; Westmole Fl(2) R 6s, Feuerhöhe 13 m, Tragweite 6 sm, beide synchron; Le Lez Fl R 2.5s, Feuerhöhe 6 m, Tragweite 4 sm; Wellenbrecher, Kopf Fl G 2.5s, Feuerhöhe 8 m, Tragweite 4 sm; Flughafen Montpellier-Fréjorgues Mo(Y) W 12.5s, zeitweise.
+Feuer (alle Stand 2025): Ostmole Fl(2)G 6 s, Feuerhöhe 7 m, Tragweite 6 sm; Westmole Fl(2)R 6 s, Feuerhöhe 13 m, Tragweite 6 sm, beide synchron; Le Lez Fl.R 2,5 s, Feuerhöhe 6 m, Tragweite 4 sm; Wellenbrecher, Kopf Fl.G 2,5 s, Feuerhöhe 8 m, Tragweite 4 sm; Flughafen Montpellier-Fréjorgues Mo(Y)W 12,5 s, zeitweise.
 
 #### Häfen und Liegeplätze (Stand 12/2026)
 

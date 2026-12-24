@@ -1,4 +1,4 @@
-# Kapitel 1 – Port-La-Nouvelle und Gruissan
+# Kapitel 1 – Port-la-Nouvelle und Gruissan
 
 ## Abschnitte
 

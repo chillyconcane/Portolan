@@ -40,7 +40,7 @@ Der große Yachthafen Gruissan-Plage liegt 3,5 sm nordnordöstlich von Grau de l
 
 #### Feuer
 
-Feuer (alle Stand 2025): Gruissan Fl(2) R 6s, Feuerhöhe 12 m, Tragweite 6 sm, grauer Bau mit rotem Kopf; Nordmole, Kopf Fl G 4s, Feuerhöhe 12 m, Tragweite 6 sm; Canal du Grazel, Südmole Oc R 4s, Feuerhöhe 6 m, Tragweite 4 sm; Nordmole Oc(2) G 6s, Feuerhöhe 6 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Gruissan Fl(2)R 6 s, Feuerhöhe 12 m, Tragweite 6 sm, grauer Bau mit rotem Kopf; Nordmole, Kopf Fl.G 4 s, Feuerhöhe 12 m, Tragweite 6 sm; Canal du Grazel, Südmole Oc.R 4 s, Feuerhöhe 6 m, Tragweite 4 sm; Nordmole Oc(2)G 6 s, Feuerhöhe 6 m, Tragweite 3 sm.
 
 
 #### Häfen und Liegeplätze (Stand 12/2026)

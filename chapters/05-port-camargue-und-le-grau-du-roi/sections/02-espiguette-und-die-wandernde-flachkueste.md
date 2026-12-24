@@ -34,7 +34,7 @@ Der Leuchtturm steht auf der Spitze, ein viereckiger gemauerter Turm mit schwarz
 
 #### Feuer
 
-Feuer (alle Stand 2025): Pointe de l'Espiguette Fl(3) W 15s, Feuerhöhe 27 m, Tragweite 24 sm, weißer viereckiger Turm mit schwarzem Kopf; Südwest-Tonne VQ(2) W 10s, Feuerhöhe 4 m, Tragweite 8 sm, West-Kardinaltonne mit Radarreflektor und Heulboje.
+Feuer (alle Stand 2025): Pointe de l'Espiguette Fl(3)W 15 s, Feuerhöhe 27 m, Tragweite 24 sm, weißer viereckiger Turm mit schwarzem Kopf; Südwest-Tonne VQ(2) W 10 s, Feuerhöhe 4 m, Tragweite 8 sm, West-Kardinaltonne mit Radarreflektor und Heulboje.
 
 ### Küste bis zum Golfe de Fos
 

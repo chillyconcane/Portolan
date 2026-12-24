@@ -34,7 +34,7 @@ Der kleine Hafen liegt 2,5 sm südöstlich von La Grande-Motte dicht innerhalb d
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ostmole, Kopf Fl(3) G 15s, Feuerhöhe 10 m, Tragweite 10 sm; Westmole, Kopf Oc(2) R 6s, Feuerhöhe 9 m, Tragweite 7 sm.
+Feuer (alle Stand 2025): Ostmole, Kopf Fl(3)G 15 s, Feuerhöhe 10 m, Tragweite 10 sm; Westmole, Kopf Oc(2)R 6 s, Feuerhöhe 9 m, Tragweite 7 sm.
 
 ### Port-Camargue
 
@@ -42,7 +42,7 @@ Der große Yachthafen liegt 1 sm südsüdwestlich von Le Grau-du-Roi zwischen zw
 
 #### Feuer
 
-Feuer (alle Stand 2025): Westmole, Kopf Fl G 4s, Feuerhöhe 9 m, Tragweite 9 sm; Ostmole, Kopf Fl R 4s, Feuerhöhe 8 m, Tragweite 6 sm; Digue d'arrêt, Kopf VQ(9) W 10s, West-Kardinalbake; Kanaleinfahrt Westkopf Oc G 4s, Ostkopf Oc R 4s, je Feuerhöhe 7 m, Tragweite 4 sm.
+Feuer (alle Stand 2025): Westmole, Kopf Fl.G 4 s, Feuerhöhe 9 m, Tragweite 9 sm; Ostmole, Kopf Fl.R 4 s, Feuerhöhe 8 m, Tragweite 6 sm; Digue d'arrêt, Kopf VQ(9) W 10 s, West-Kardinalbake; Kanaleinfahrt Westkopf Oc.G 4 s, Ostkopf Oc.R 4 s, je Feuerhöhe 7 m, Tragweite 4 sm.
 
 #### Hafen Port-Camargue (Stand 12/2026)
 

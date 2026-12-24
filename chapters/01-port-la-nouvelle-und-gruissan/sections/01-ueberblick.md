@@ -54,15 +54,13 @@ Südlich am Zufahrtsfahrwasser liegt, mit Mitte 1,5 sm südsüdöstlich der Einf
 
 Rund 11 sm östlich der Einfahrt liegt auf 43°01,4′N 3°19,2′E der schwimmende Windpark EOLMED mit drei Windturbinen, die über Festmacherleinen miteinander verbunden sind. Die Einfahrt in einen Kreis von 2 sm um den Windpark ist verboten. Im Gebiet um das Seekabel vom Windpark zur Küste sind Ankern, Baggern und Einleiten verboten.
 
+Die drei schwimmenden Turbinen leisten je 10 MW; der Windpark liegt nach Angabe des Betreibers 15 km vor Gruissan. Er wurde im April 2026 an das Netz angeschlossen und ist seit Mai 2026 in Betrieb. Wie die Anlage nach der Inbetriebnahme gekennzeichnet ist und ob der Sperrkreis von 2 sm unverändert gilt, belegen die ausgewerteten Quellen nicht (nicht belegt, Stand 12/2026); maßgeblich sind die aktuellen Avurnav der Préfecture maritime de la Méditerranée.
+(BW Ideol, Projektseite EolMed, Abruf 24.12.2026.)
+
 #### Regeln für Sportboote
 
 In der Zufahrt und den Ankerflächen gelten Sonderregeln der Préfecture maritime. Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern diese nicht, und Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; die Grenzen zeigt die Seekarte.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Südmole, Kopf, Richtfeuer Unterfeuer Q W, Feuerhöhe 23 m, Tragweite 14 sm, weißer Turm mit rotem Kopf; Oberfeuer 3500 m dahinter in 292,4° Q W, Feuerhöhe 53 m, Tragweite 17 sm; Nordmole, Kopf Iso G 4s, Feuerhöhe 15 m, Tragweite 6 sm.
-
-#### EOLMED: Betriebsstand (Stand 12/2026)
-
-Der Windpark EOLMED, 15 km vor Gruissan, besteht aus drei schwimmenden Turbinen mit je 10 MW. Er wurde im April 2026 an das Netz angeschlossen und ist seit Mai 2026 in Betrieb. Wie die Anlage nach der Inbetriebnahme gekennzeichnet ist und ob der Sperrkreis von 2 sm unverändert gilt, belegen die ausgewerteten Quellen nicht (nicht belegt, Stand 12/2026); maßgeblich sind die aktuellen Avurnav der Préfecture maritime de la Méditerranée.
-(BW Ideol, Projektseite EolMed, Abruf 24.12.2026.)
+Feuer (alle Stand 2025): Südmole, Kopf, Richtfeuer Unterfeuer Q.W, Feuerhöhe 23 m, Tragweite 14 sm, weißer Turm mit rotem Kopf; Oberfeuer 3500 m dahinter in 292,4° Q.W, Feuerhöhe 53 m, Tragweite 17 sm; Nordmole, Kopf Iso.G 4 s, Feuerhöhe 15 m, Tragweite 6 sm.

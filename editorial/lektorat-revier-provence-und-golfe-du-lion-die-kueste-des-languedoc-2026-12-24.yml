@@ -1,0 +1,125 @@
+bericht: editorial/lektorat-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: "Windpark EOLMED stand in zwei getrennten Teilen (Windpark EOLMED und EOLMED: Betriebsstand), die dasselbe Objekt behandeln."
+  richtung: "Betriebsstand unter der Überschrift Windpark EOLMED zusammenführen, Doppelung der Turbinenzahl entfernen."
+  status: erledigt
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Lageangaben des Windparks weichen ab: 11 sm östlich der Einfahrt Port-la-Nouvelle (Pub. 131) gegenüber 15 km vor Gruissan (Betreiber, rund 8 sm); die Bezugspunkte sind verschieden, die Angaben nicht ohne Weiteres vereinbar.'
+  richtung: "Im Faktenabgleich (INITIAL #1412) gegen Seekarte oder Avurnav prüfen; im Text bleibt der Betreiber als Quelle genannt."
+  status: offen
+- id: b-003
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: "Redaktionsstand-Vermerk und Positionshinweis stehen am Ende von 1.2, gelten aber für das ganze Buch."
+  richtung: "Ins Vorwort oder an eine buchweite Stelle verlegen."
+  frage: "Soll der Hinweis ins Vorwort wandern?"
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Hafen Narbonne-Plage „an der Mündung der Aude“: Der Text selbst verortet die Aude-Mündung gut 2 sm nordöstlich des Hafens.'
+  alt: "Der Hafen an der Mündung der Aude hat 600 Liegeplätze"
+  neu: "Der Hafen hat 600 Liegeplätze"
+  richtung: "Widersprüchlichen Teilsatz entfernt; Hafenführerangaben (Liegeplätze, Tiefe) bleiben."
+  status: erledigt
+- id: b-005
+  abschnitt: sec-02-02-cap-dagde-und-brescou
+  art: sprache
+  schweregrad: gering
+  absatz: 3
+  befund: 'Unter „Gefahren“ ist „die Hafeneinfahrt“ nicht eindeutig (Port du Cap d’Agde oder Port Ambonne).'
+  richtung: "Bezug nennen, sobald er aus Seekarte oder Pub. 131 sicher ist."
+  frage: "Welcher Hafen ist gemeint?"
+  status: offen
+- id: b-006
+  abschnitt: sec-03-01-ueberblick
+  art: satzbau
+  schweregrad: gering
+  befund: 'Satz ohne Subjekt: „Ankunft auf der Reede wird … gemeldet.“'
+  alt: "Ankunft auf der Reede wird der Hafenmeisterei auf UKW-Kanal 12 gemeldet."
+  neu: "Die Ankunft auf der Reede meldet man der Hafenmeisterei auf UKW-Kanal 12."
+  status: erledigt
+- id: b-007
+  abschnitt: sec-03-02-etang-de-thau-und-hafennutzung
+  art: sprache
+  schweregrad: gering
+  befund: '„Dazwischen“ hat keinen klaren Bezug.'
+  alt: "Dazwischen trennt ein niedriger"
+  neu: "Auf dieser Strecke trennt ein niedriger"
+  status: erledigt
+- id: b-008
+  abschnitt: sec-03-02-etang-de-thau-und-hafennutzung
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. Der Titel verspricht Étang de Thau und Hafennutzung; der Text hat 194 Wörter gegen 819 Wörter Quellstellen im Bandauszug. Mèze steht nur im Feuerverzeichnis, ohne Ortsabschnitt; Hafen, Zufahrt und Nutzung der Lagune fehlen.'
+  richtung: "Belegbare Angaben aus Pub. 131 und Betreiberseiten ergänzen (Mèze, Marseillan, Zufahrt über Canal de Sète, Brücken, Tiefen), nie Fülltext. Aufgabe für Q4.4."
+  status: offen
+- id: b-009
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Frontignan-Le Peyrade hat unter 25 Wörter; Frontignan selbst ohne Liegeplätze und Kontakt (nicht belegt, Stand 12/2026); die Entfernung Frontignan–Sète steht mit 3 sm hier, mit 3,5 sm in 3.1.'
+  richtung: "Ort ergänzen, wenn Quellen vorliegen; Entfernung abgleichen. Aufgabe für Q4.4."
+  status: offen
+- id: b-010
+  abschnitt: sec-04-02-la-grande-motte
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. 164 Wörter gegen 628 Wörter Quellstellen; Grau de Pérols (Port de Carnon) und der Golfe d’Aigues-Mortes ohne Hafen-, Wetter- und Gefahrenangaben.'
+  richtung: "Belegbare Angaben ergänzen. Aufgabe für Q4.4."
+  status: offen
+- id: b-011
+  abschnitt: sec-04-02-la-grande-motte
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuerangaben unvollständig: Ostmole Grau de Pérols ohne Feuerhöhe und Tragweite, bei La Grande-Motte nur Digue Ouest, Ostmole fehlt (Einfahrt mit „grünem Feuer“ im Hafentext).'
+  richtung: "Gegen List of Lights (Pub. 113) ergänzen."
+  status: offen
+- id: b-012
+  abschnitt: sec-05-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: '„ausnahmsweise spürbar“ ist missverständlich (ungewöhnlich stark oder nur gelegentlich).'
+  alt: "Die Strömung an der Einfahrt ist ausnahmsweise spürbar"
+  richtung: "Aussage der Quelle klären und eindeutig formulieren."
+  frage: "Ist die Strömung selten spürbar oder ungewöhnlich stark?"
+  status: offen
+- id: b-013
+  abschnitt: sec-05-02-espiguette-und-die-wandernde-flachkueste
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. 188 Wörter gegen 983 Wörter Quellstellen; die 33 sm lange Küste bis zum Golfe de Fos nur in drei Sätzen, Wracks ohne Lage, Ansteuerung Espiguette ohne Ankern und Wetter.'
+  richtung: "Belegbare Angaben ergänzen. Aufgabe für Q4.4."
+  status: offen
+- id: b-014
+  abschnitt: sec-05-02-espiguette-und-die-wandernde-flachkueste
+  art: fakt
+  schweregrad: mittel
+  befund: 'Südwest-Tonne „VQ(2) W 10 s“ ist als West-Kardinaltonne bezeichnet; eine West-Kardinaltonne zeigt VQ(9) 10 s. List of Lights (Nr. 6312) nennt V.Q.(2) W. 10 s; Kennung oder Zeichenart bedürfen der Klärung.'
+  richtung: "Gegen Seekarte oder Avurnav klären; bis dahin die Bezeichnung „West-Kardinaltonne“ prüfen."
+  status: offen
+- id: b-015
+  abschnitt: book
+  art: rechtschreibung
+  schweregrad: gering
+  befund: 'Kapitelüberschrift „Port-La-Nouvelle und Gruissan“ weicht von der Schreibweise im Text („Port-la-Nouvelle“) ab.'
+  alt: "Port-La-Nouvelle und Gruissan"
+  neu: "Port-la-Nouvelle und Gruissan"
+  richtung: "In ghostwriter.yml, Kapitel-README und Index angeglichen."
+  status: erledigt
+- id: b-016
+  abschnitt: book
+  art: sprache
+  schweregrad: gering
+  befund: 'Feuerkennungen weichen von der Zielform (docs/LEKTORAT.md, #1102) ab: fehlender Punkt, fehlendes Leerzeichen vor „s“, Dezimalpunkt statt Komma (20 Absätze in allen fünf Kapiteln).'
+  richtung: "Bandweit auf Zielform gebracht (Fl.G 4 s, Fl(2)R 6 s, 2,5 s)."
+  status: erledigt

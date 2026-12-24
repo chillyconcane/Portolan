@@ -40,7 +40,7 @@ Der kleine Hafen (Port de Carnon) liegt 2 sm ostnordöstlich von Palavas-les-Flo
 
 #### Feuer
 
-Feuer (alle Stand 2025): Südwestmole Fl(4) R 15s, Feuerhöhe 9 m, Tragweite 7 sm; Ostmole Fl G 4s.
+Feuer (alle Stand 2025): Südwestmole Fl(4)R 15 s, Feuerhöhe 9 m, Tragweite 7 sm; Ostmole Fl.G 4 s.
 
 ### La Grande-Motte
 
@@ -48,7 +48,7 @@ Der Yachthafen liegt 5 sm ostnordöstlich von Grau de Pérols zwischen zwei Well
 
 #### Feuer
 
-Digue Ouest Fl(2) R 6s, Feuerhöhe 12 m, Tragweite 7 sm (Stand 2025).
+Digue Ouest Fl(2)R 6 s, Feuerhöhe 12 m, Tragweite 7 sm (Stand 2025).
 
 #### Hafen La Grande-Motte (Stand 12/2026)
 

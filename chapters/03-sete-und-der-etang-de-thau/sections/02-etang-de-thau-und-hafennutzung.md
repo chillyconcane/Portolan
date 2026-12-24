@@ -32,15 +32,15 @@ Der kleine Hafen liegt 2 sm nordnordöstlich von Port Ambonne zwischen zwei Mole
 
 #### Feuer
 
-Westmole, Kopf Fl R 4s, Feuerhöhe 7 m, Tragweite 8 sm (Stand 2025).
+Westmole, Kopf Fl.R 4 s, Feuerhöhe 7 m, Tragweite 8 sm (Stand 2025).
 
 ### Les Quilles
 
-Der kleine Yachthafen liegt 6,5 sm nordöstlich von Marseillan-Plage an der Südwestseite des Mont Saint-Clair, geschützt durch Wellenbrecher. Dazwischen trennt ein niedriger, schmaler Strand den Étang de Thau vom Meer; nördlich der Lagune steht eine Hügelkette.
+Der kleine Yachthafen liegt 6,5 sm nordöstlich von Marseillan-Plage an der Südwestseite des Mont Saint-Clair, geschützt durch Wellenbrecher. Auf dieser Strecke trennt ein niedriger, schmaler Strand den Étang de Thau vom Meer; nördlich der Lagune steht eine Hügelkette.
 
 #### Feuer
 
-Port des Quilles Fl(3) G 12s, Feuerhöhe 7 m, Tragweite 5 sm, grauer Metallbau mit grünem Kopf (Stand 2025).
+Port des Quilles Fl(3)G 12 s, Feuerhöhe 7 m, Tragweite 5 sm, grauer Metallbau mit grünem Kopf (Stand 2025).
 
 ### Étang de Thau
 
@@ -48,4 +48,4 @@ Ein Fahrwasser führt vom Hafen Sète nach Norden zum Industriegebiet am Ostufer
 
 #### Feuer
 
-Feuer (alle Stand 2025): Canal de Sète, Nordeinfahrt, Ostseite Q G, Feuerhöhe 8 m, Tragweite 3 sm; Westseite Q R, Feuerhöhe 8 m, Tragweite 3 sm, beide synchron; Pointe du Barrou Q W, Nord-Kardinalbake; Rocher de Roquerols Q(6)+LFl W 15s, Süd-Kardinalbake; Mèze, Ostmole, Kopf Fl G 4s, Feuerhöhe 8 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Canal de Sète, Nordeinfahrt, Ostseite Q.G, Feuerhöhe 8 m, Tragweite 3 sm; Westseite Q.R, Feuerhöhe 8 m, Tragweite 3 sm, beide synchron; Pointe du Barrou Q.W, Nord-Kardinalbake; Rocher de Roquerols Q(6)+LFl W 15 s, Süd-Kardinalbake; Mèze, Ostmole, Kopf Fl.G 4 s, Feuerhöhe 8 m, Tragweite 6 sm.
