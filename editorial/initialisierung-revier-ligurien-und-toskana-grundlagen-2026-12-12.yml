@@ -9,6 +9,7 @@ befunde:
     zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-002
   abschnitt: sec-03-02-strom
   art: fakt
@@ -17,6 +18,7 @@ befunde:
     Stromstärken oder -richtungen; Angaben dazu waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-003
   abschnitt: sec-05-04-von-frankreich-nach-italien
   art: fakt
@@ -24,7 +26,8 @@ befunde:
   befund: Aufenthaltsdauer und Visumfragen richten sich nach den allgemeinen Schengen-Regeln;
     eine besondere Regel für Yachtcrews war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Ergebnis: keine besondere Regel für Yachtcrews; allgemeine Regeln des Schengener Grenzkodex (VO (EU) 2016/399, Anhang VI Nr. 3.2.4 bis 3.2.6 für Sportboote; 90 Tage in 180 Tagen), nach Formular der französischen Zollverwaltung douane.gouv.fr und ialacolreg.com. Text ergänzt.'
 - id: b-004
   abschnitt: sec-06-01-toskanischer-archipel
   art: fakt
@@ -33,6 +36,7 @@ befunde:
     war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-005
   abschnitt: sec-06-03-militaerische-gebiete
   art: fakt
@@ -41,3 +45,4 @@ befunde:
     sie sind bei der Capitaneria La Spezia zu erfragen.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
