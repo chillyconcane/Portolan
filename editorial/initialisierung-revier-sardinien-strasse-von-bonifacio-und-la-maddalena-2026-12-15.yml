@@ -22,9 +22,9 @@ befunde:
   schweregrad: gering
   befund: Yachthäfen und Liegeplätze in La Maddalena (u. a. Cala Gavetta) und die Marina Palau sind ohne Daten zu Plätzen,
     Tiefen und Kontakt.
-  richtung: Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen.
+  richtung: 'Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.8) beschreibt in La Maddalena nur die beiden Handelskais; Yachthäfen, Plätze, Tiefen und Kontakte liegen in keiner vorhandenen amtlichen Quelle vor.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-05-01-ueberblick
   art: fakt
