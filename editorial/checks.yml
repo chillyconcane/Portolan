@@ -89,3 +89,45 @@ checks:
     sec-04-02-saint-florent-und-innere-liegeflaechen: sha256:1a8490cbe77705a4
   report: editorial/lektorat-korsika-nordwest-2026-12-24.md
   notes: 2
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 80b312af6dee71d6498b9b65df89af8f0adfd994
+  digests:
+    sec-01-01-ueberblick: sha256:65ab6c3b5ec93231
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:35e649d546a05874
+  report: editorial/lektorat-korsika-nordwest-2026-12-24.md
+  note: Q2.4 Nachlektorat nach b-001/b-002
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 80b312af6dee71d6498b9b65df89af8f0adfd994
+  digests:
+    sec-01-01-ueberblick: sha256:65ab6c3b5ec93231
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:35e649d546a05874
+  report: editorial/lektorat-korsika-nordwest-2026-12-24.md
+  note: Q2.4 Nachlektorat nach b-001/b-002
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 80b312af6dee71d6498b9b65df89af8f0adfd994
+  digests:
+    sec-01-01-ueberblick: sha256:65ab6c3b5ec93231
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:35e649d546a05874
+  report: editorial/lektorat-korsika-nordwest-2026-12-24.md
+  note: Q2.4 Nachlektorat nach b-001/b-002
