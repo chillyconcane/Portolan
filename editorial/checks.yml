@@ -106,3 +106,106 @@ checks:
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   note: Q1.3 Vollbehandlung 24.12.2026
   notes: 14
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankern-und-cap-dantibes
+  - sec-02-01-ueberblick
+  - sec-02-02-baie-des-anges-und-var-muendung
+  - sec-03-01-ueberblick
+  - sec-03-02-becken-und-geregelte-einfahrt
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  - sec-05-01-ueberblick
+  - sec-05-02-aussenliegen-und-beschraenkungen
+  - sec-06-01-ueberblick
+  - sec-06-02-haefen-und-wetterabhaengige-reede
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:07'
+  commit: c96017e6e88dc0520411df90ab4099caf424eaf3
+  digests:
+    sec-01-01-ueberblick: sha256:f77825ae16951981
+    sec-01-02-ankern-und-cap-dantibes: sha256:2b579e775d21da59
+    sec-02-01-ueberblick: sha256:de6b402d2ce34129
+    sec-02-02-baie-des-anges-und-var-muendung: sha256:6f959e2907c6b75a
+    sec-03-01-ueberblick: sha256:bc2653d4624dfa14
+    sec-03-02-becken-und-geregelte-einfahrt: sha256:29924ee959f2ebcd
+    sec-04-01-ueberblick: sha256:04767dacb2058a9e
+    sec-04-02-saint-jean-cap-ferrat-und-beaulieu: sha256:78212047a10029e3
+    sec-05-01-ueberblick: sha256:e39a9141165c080b
+    sec-05-02-aussenliegen-und-beschraenkungen: sha256:6357e1430706a49b
+    sec-06-01-ueberblick: sha256:cb5cc0122e00cb6e
+    sec-06-02-haefen-und-wetterabhaengige-reede: sha256:c352c9851b9725e8
+  report: editorial/lektorat-q14-ausbau-2026-12-24.md
+  note: Q1.4 Vollbehandlung 24.12.2026, Nachprüfung nach Ausbau
+  notes: 1
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankern-und-cap-dantibes
+  - sec-02-01-ueberblick
+  - sec-02-02-baie-des-anges-und-var-muendung
+  - sec-03-01-ueberblick
+  - sec-03-02-becken-und-geregelte-einfahrt
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  - sec-05-01-ueberblick
+  - sec-05-02-aussenliegen-und-beschraenkungen
+  - sec-06-01-ueberblick
+  - sec-06-02-haefen-und-wetterabhaengige-reede
+  date: '2026-12-24'
+  result: passed
+  time: '22:07'
+  commit: c96017e6e88dc0520411df90ab4099caf424eaf3
+  digests:
+    sec-01-01-ueberblick: sha256:f77825ae16951981
+    sec-01-02-ankern-und-cap-dantibes: sha256:2b579e775d21da59
+    sec-02-01-ueberblick: sha256:de6b402d2ce34129
+    sec-02-02-baie-des-anges-und-var-muendung: sha256:6f959e2907c6b75a
+    sec-03-01-ueberblick: sha256:bc2653d4624dfa14
+    sec-03-02-becken-und-geregelte-einfahrt: sha256:29924ee959f2ebcd
+    sec-04-01-ueberblick: sha256:04767dacb2058a9e
+    sec-04-02-saint-jean-cap-ferrat-und-beaulieu: sha256:78212047a10029e3
+    sec-05-01-ueberblick: sha256:e39a9141165c080b
+    sec-05-02-aussenliegen-und-beschraenkungen: sha256:6357e1430706a49b
+    sec-06-01-ueberblick: sha256:cb5cc0122e00cb6e
+    sec-06-02-haefen-und-wetterabhaengige-reede: sha256:c352c9851b9725e8
+  report: editorial/lektorat-q14-ausbau-2026-12-24.md
+  note: Q1.4 Vollbehandlung 24.12.2026, Nachprüfung nach Ausbau
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankern-und-cap-dantibes
+  - sec-02-01-ueberblick
+  - sec-02-02-baie-des-anges-und-var-muendung
+  - sec-03-01-ueberblick
+  - sec-03-02-becken-und-geregelte-einfahrt
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  - sec-05-01-ueberblick
+  - sec-05-02-aussenliegen-und-beschraenkungen
+  - sec-06-01-ueberblick
+  - sec-06-02-haefen-und-wetterabhaengige-reede
+  date: '2026-12-24'
+  result: passed
+  time: '22:07'
+  commit: c96017e6e88dc0520411df90ab4099caf424eaf3
+  digests:
+    sec-01-01-ueberblick: sha256:f77825ae16951981
+    sec-01-02-ankern-und-cap-dantibes: sha256:2b579e775d21da59
+    sec-02-01-ueberblick: sha256:de6b402d2ce34129
+    sec-02-02-baie-des-anges-und-var-muendung: sha256:6f959e2907c6b75a
+    sec-03-01-ueberblick: sha256:bc2653d4624dfa14
+    sec-03-02-becken-und-geregelte-einfahrt: sha256:29924ee959f2ebcd
+    sec-04-01-ueberblick: sha256:04767dacb2058a9e
+    sec-04-02-saint-jean-cap-ferrat-und-beaulieu: sha256:78212047a10029e3
+    sec-05-01-ueberblick: sha256:e39a9141165c080b
+    sec-05-02-aussenliegen-und-beschraenkungen: sha256:6357e1430706a49b
+    sec-06-01-ueberblick: sha256:cb5cc0122e00cb6e
+    sec-06-02-haefen-und-wetterabhaengige-reede: sha256:c352c9851b9725e8
+  report: editorial/lektorat-q14-ausbau-2026-12-24.md
+  note: Q1.4 Vollbehandlung 24.12.2026, Nachprüfung nach Ausbau
