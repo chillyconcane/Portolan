@@ -20,7 +20,7 @@ Der Abschnitt beschreibt die Île d'If mit Château d'If, die Frioul-Inseln Pom�
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.25, 9.26, S. 170; Feuer Pub. 113 (Nov. 2025) Nr. 6660, 6662, 6664, 6668, 6672. Keine Freigabe.
 
@@ -34,7 +34,7 @@ Der hohe, steile Felsen 1 sm westlich der Pointe d'Endoume trägt die ummauerte 
 
 #### Feuer
 
-Château d'If Fl(2) W 6s, Feuerhöhe 27 m, Tragweite 11 sm, weißer Turm mit rotem Kopf, sichtbar 152°–054° (Stand 2025).
+Château d'If Fl(2)W 6 s, Feuerhöhe 27 m, Tragweite 11 sm, weißer Turm mit rotem Kopf, sichtbar 152°–054° (Stand 2025).
 
 ### Île Pomègues
 
@@ -42,7 +42,7 @@ Die hohe, kahle und steile Insel liegt mit ihrer Mitte 2,3 sm westsüdwestlich d
 
 #### Feuer
 
-Cap Caveaux Iso W 4s, Feuerhöhe 28 m, Tragweite 7 sm, sichtbar 228°–144° (Stand 2025).
+Cap Caveaux Iso.W 4 s, Feuerhöhe 28 m, Tragweite 7 sm, sichtbar 228°–144° (Stand 2025).
 
 ### Île Ratonneau
 
@@ -50,7 +50,7 @@ Die Insel liegt dicht nördlich von Pomègues. Ihre steilen Ufer sind von Buchte
 
 #### Feuer
 
-Tiboulen de Ratonneau Fl(3) G 12s, Feuerhöhe 34 m, Tragweite 7 sm, sichtbar 002°–242° (Stand 2025).
+Tiboulen de Ratonneau Fl(3)G 12 s, Feuerhöhe 34 m, Tragweite 7 sm, sichtbar 002°–242° (Stand 2025).
 
 ### Port du Frioul
 
@@ -58,7 +58,7 @@ Der Hafen wird von der Nordseite der Île Pomègues, der Südseite der Île Rato
 
 #### Feuer
 
-Feuer (alle Stand 2025): Mole, Kopf Iso G 4s, Feuerhöhe 7 m, Tragweite 4 sm; Basse Saint-Estève Q(6)+LFl W 15s, Feuerhöhe 3 m, Tragweite 4 sm, Süd-Kardinalbake.
+Feuer (alle Stand 2025): Mole, Kopf Iso.G 4 s, Feuerhöhe 7 m, Tragweite 4 sm; Basse Saint-Estève Q(6)+LFl.W 15 s, Feuerhöhe 3 m, Tragweite 4 sm, Süd-Kardinal-Leuchttonne.
 
 #### Hafen Frioul (Stand 12/2026)
 

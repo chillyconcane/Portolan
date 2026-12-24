@@ -20,7 +20,7 @@ Plateau des Chèvres mit 6,7 m, Ankerplatz Four-à-Chaux bei Nord und Nordwest, 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.25–9.29, gedruckte S. 169–178, PDF-S. 178–187. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Regeln des Nationalparks (src-calanques-west, Abrufstand 04.12.2026) beibehalten. Belege: Pub. 131 (2025) Abschn. 9.29, S. 178. Keine Freigabe.
 
@@ -34,11 +34,11 @@ Das Plateau des Chèvres, eine flache Fläche aus Seegras und Fels, liegt 1,5 sm
 
 ### Sormiou und Morgiou
 
-Der Bec de Sormiou, 4 sm östlich von Cap Croisette, ist eine niedrige, kahle, helle Spitze. Cap Morgiou 1 sm weiter östlich ist eine Klippe mit zwei alten Batterien. 0,7 sm nordöstlich davon ragt La Grande Chandelle auf, ein bemerkenswerter viereckiger Felsblock von 420 m Höhe, von Ost und West sehr auffällig. Der 556 m hohe Mont Puget, 5 sm östlich von Cap Croisette, hat auffällige senkrechte Steilwände.
+Der Bec de Sormiou, 4 sm östlich von Cap Croisette, ist eine niedrige, kahle, helle Spitze. Cap Morgiou 1 sm weiter östlich ist eine Felswand, auf der zwei alte Batterien stehen. 0,7 sm nordöstlich davon ragt La Grande Chandelle auf, ein bemerkenswerter viereckiger Felsblock von 420 m Höhe, von Ost und West sehr auffällig. Der 556 m hohe Mont Puget, 5 sm östlich von Cap Croisette, hat auffällige senkrechte Steilwände.
 
 ### Nationalpark der Calanques
 
-Im 300-m-Streifen vor der Küste gilt höchstens 5 kn. Ankern auf Posidonia-Wiesen und auf Korallenriffen ist verboten. In Port-Pin und En-Vau sind Ankern und Treibenlassen verboten; Fahrzeuge über 20 m dürfen Port-Miou, Port-Pin und En-Vau nicht befahren. Vor Riou benutzen Fahrzeuge unter 24 m die für sie ausgewiesene Ankerzone. Die gelben Tonnen bezeichnen Zonen und sind keine Festmachertonnen (Abrufstand 04.12.2026).
+Im 300-m-Streifen vor der Küste gilt höchstens 5 kn. Ankern auf Posidonia-Wiesen und auf Korallenriffen ist verboten. In Port-Pin und En-Vau sind Ankern und Treibenlassen verboten; Fahrzeuge über 20 m dürfen Port-Miou, Port-Pin und En-Vau nicht befahren. Die gelben Bojen bezeichnen Zonen und sind keine Festmacherbojen (Abrufstand 04.12.2026).
 
 ### Pflichtzonen für Fahrzeuge unter 24 m
 
