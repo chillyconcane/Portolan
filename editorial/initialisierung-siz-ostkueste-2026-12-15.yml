@@ -15,6 +15,7 @@ befunde:
   befund: 'Siracusa: Betreiber, Gastplätze und Preise der Yachtliegeplätze in Porto Grande und Porto Piccolo nicht belegt.'
   richtung: Yachthäfen und Stege in Porto Grande und Porto Piccolo mit Tiefen und Datum ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-02-02-plemmirio
   art: fakt
@@ -22,6 +23,7 @@ befunde:
   befund: 'Plemmirio: Zonengrenzen, Bojenfelder, Gebühren und Buchung nicht beschrieben.'
   richtung: Aus dem Reglement 2025 Zonen A bis C, Bojenfelder und Buchungsweg mit Datum übernehmen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Plemmirio (Faltblatt plemmirio.eu 2025, bolinablu.it): Ankern verboten, Festmachen an den Bojen der Verwaltung nur mit vorheriger Genehmigung gegen Entgelt nach Länge; Zone A nur Zutritt für Tauchzentren. Nicht ermittelt: Zonengrenzen in Koordinaten, Höhe der Gebühren, Buchungsweg. Ankern in Zone C nach einer anderen Quelle über 300 m erlaubt, widerspricht dem Faltblatt; Faltblatt maßgeblich.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -37,6 +39,7 @@ befunde:
   befund: 'Catania: Yachtliegeplätze und Schutzgebiet Isole Ciclopi (Zonen, Regeln für Sportboote) nicht belegt.'
   richtung: Yachtliegeplätze im Hafen und Zonen des Schutzgebiets Ciclopi mit Datum ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-006
   abschnitt: sec-05-01-ueberblick
   art: fakt
@@ -45,6 +48,7 @@ befunde:
     belegt.'
   richtung: Yachthafen Riposto (Liegeplätze, Tiefen, Funk) und Liegeplätze Giardini Naxos mit Datum ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-007
   abschnitt: sec-01-01-ueberblick
   art: fakt
