@@ -26,9 +26,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Ankerregeln (Seegras, Reservate) für Pinarellu, San Ciprianu und den Golf von Porto-Vecchio nicht einzeln geprüft.
-  richtung: Erlasse der Préfecture maritime und Donia prüfen.
+  richtung: 'Erlasse der Préfecture maritime und Donia prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Erlasse der Préfecture maritime und von Donia zu Ankerregeln (Seegras, Reservate) liegen in keiner vorhandenen Quelle vor; nicht ermittelt.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-02-terminal-und-kabelbereiche
   art: fakt
