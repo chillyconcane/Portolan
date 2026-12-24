@@ -2136,3 +2136,183 @@ checks:
     sec-04-03-portoroz: sha256:b5b66d2249060447
   note: 'Q8a: Kleinänderung (Teilbucht, Polizei) gelesen; Fassung nach Neuabschluss.'
   notes: 0
+- id: pr-189
+  kind: structure
+  scope:
+  - sec-04-01-piranski-zaliv
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-04-01-piranski-zaliv: sha256:02cb1b2dba6c1fee
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 1
+- id: pr-190
+  kind: language
+  scope:
+  - sec-04-01-piranski-zaliv
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-04-01-piranski-zaliv: sha256:02cb1b2dba6c1fee
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 1
+- id: pr-191
+  kind: proofreading
+  scope:
+  - sec-04-01-piranski-zaliv
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-04-01-piranski-zaliv: sha256:02cb1b2dba6c1fee
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 1
+- id: pr-192
+  kind: structure
+  scope:
+  - sec-04-02-piran
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-04-02-piran: sha256:8f05d7569d0f83bf
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-193
+  kind: language
+  scope:
+  - sec-04-02-piran
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-04-02-piran: sha256:8f05d7569d0f83bf
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-194
+  kind: proofreading
+  scope:
+  - sec-04-02-piran
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-04-02-piran: sha256:8f05d7569d0f83bf
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-195
+  kind: structure
+  scope:
+  - sec-05-02-umag
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-05-02-umag: sha256:3e54e95dbe62b466
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-196
+  kind: language
+  scope:
+  - sec-05-02-umag
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-05-02-umag: sha256:3e54e95dbe62b466
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-197
+  kind: proofreading
+  scope:
+  - sec-05-02-umag
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-05-02-umag: sha256:3e54e95dbe62b466
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-198
+  kind: structure
+  scope:
+  - sec-06-01-kueste-von-rt-zub-bis-porec
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:78cb005b74bbe457
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-199
+  kind: language
+  scope:
+  - sec-06-01-kueste-von-rt-zub-bis-porec
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:78cb005b74bbe457
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-200
+  kind: proofreading
+  scope:
+  - sec-06-01-kueste-von-rt-zub-bis-porec
+  date: '2026-12-24'
+  result: passed
+  time: '16:45'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-06-01-kueste-von-rt-zub-bis-porec: sha256:78cb005b74bbe457
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-201
+  kind: structure
+  scope:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  date: '2026-12-24'
+  result: passed
+  time: '16:45'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:b9dfe70152f1d48f
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-202
+  kind: language
+  scope:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  date: '2026-12-24'
+  result: passed
+  time: '16:45'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:b9dfe70152f1d48f
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
+- id: pr-203
+  kind: proofreading
+  scope:
+  - sec-06-03-kueste-von-porec-bis-zum-limski-kanal
+  date: '2026-12-24'
+  result: passed
+  time: '16:45'
+  commit: fbf196ce13b496319697d8dc5aab0e2fa136fd27
+  digests:
+    sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:b9dfe70152f1d48f
+  report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
+  notes: 0
