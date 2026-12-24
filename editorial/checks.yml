@@ -1,0 +1,81 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-endoume-und-aeussere-reeden
+  - sec-02-01-ueberblick
+  - sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  - sec-03-01-ueberblick
+  - sec-03-02-calanques-nutzungszonen
+  - sec-04-01-ueberblick
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:08'
+  commit: dc49847c60156fcb56e49ea83bb0f0db4e82d842
+  digests:
+    sec-01-01-ueberblick: sha256:05e09efa37ca4d2d
+    sec-01-02-endoume-und-aeussere-reeden: sha256:3f105cc62e58875e
+    sec-02-01-ueberblick: sha256:ab14a0740f8c626f
+    sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen: sha256:f58a84a87338e6c1
+    sec-03-01-ueberblick: sha256:5f00da38a619bd9f
+    sec-03-02-calanques-nutzungszonen: sha256:cba2aefd7b0a4d60
+    sec-04-01-ueberblick: sha256:2f363c587d2a634c
+    sec-04-02-port-miou-und-heutige-liegenutzung: sha256:a6f89e6534972353
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 11
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-endoume-und-aeussere-reeden
+  - sec-02-01-ueberblick
+  - sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  - sec-03-01-ueberblick
+  - sec-03-02-calanques-nutzungszonen
+  - sec-04-01-ueberblick
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+  date: '2026-12-24'
+  result: passed
+  time: '22:08'
+  commit: dc49847c60156fcb56e49ea83bb0f0db4e82d842
+  digests:
+    sec-01-01-ueberblick: sha256:05e09efa37ca4d2d
+    sec-01-02-endoume-und-aeussere-reeden: sha256:3f105cc62e58875e
+    sec-02-01-ueberblick: sha256:ab14a0740f8c626f
+    sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen: sha256:f58a84a87338e6c1
+    sec-03-01-ueberblick: sha256:5f00da38a619bd9f
+    sec-03-02-calanques-nutzungszonen: sha256:cba2aefd7b0a4d60
+    sec-04-01-ueberblick: sha256:2f363c587d2a634c
+    sec-04-02-port-miou-und-heutige-liegenutzung: sha256:a6f89e6534972353
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 11
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-endoume-und-aeussere-reeden
+  - sec-02-01-ueberblick
+  - sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  - sec-03-01-ueberblick
+  - sec-03-02-calanques-nutzungszonen
+  - sec-04-01-ueberblick
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+  date: '2026-12-24'
+  result: passed
+  time: '22:08'
+  commit: dc49847c60156fcb56e49ea83bb0f0db4e82d842
+  digests:
+    sec-01-01-ueberblick: sha256:05e09efa37ca4d2d
+    sec-01-02-endoume-und-aeussere-reeden: sha256:3f105cc62e58875e
+    sec-02-01-ueberblick: sha256:ab14a0740f8c626f
+    sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen: sha256:f58a84a87338e6c1
+    sec-03-01-ueberblick: sha256:5f00da38a619bd9f
+    sec-03-02-calanques-nutzungszonen: sha256:cba2aefd7b0a4d60
+    sec-04-01-ueberblick: sha256:2f363c587d2a634c
+    sec-04-02-port-miou-und-heutige-liegenutzung: sha256:a6f89e6534972353
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 11

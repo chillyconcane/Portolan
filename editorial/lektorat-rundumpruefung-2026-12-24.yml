@@ -1,0 +1,193 @@
+bericht: editorial/lektorat-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Doppelter Punkt „Hafenregeln.. Ergänzende“ im Recherche-Block aller 8 Abschnitte.'
+  richtung: 'Ein Punkt.'
+  status: erledigt
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: '„Er zieht sich 3,7 sm an der Küste entlang“ bezieht sich auf die Digue du Large; 3,7 sm gilt für den Hafen, die Digue ist 3,5 sm lang (Pub. 131 9.27).'
+  richtung: 'Bezug auf den Hafen, Länge der Digue ergänzt.'
+  alt: 'Er zieht sich 3,7 sm an der Küste entlang'
+  neu: 'Der Hafen zieht sich 3,7 sm an der Küste entlang'
+  status: erledigt
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: '„für Gefahrgut ab 50 m“; Pub. 131 9.27 nennt over 50 m für Fahrzeuge mit Kohlenwasserstoffen oder Gefahrgut.'
+  richtung: 'Wortlaut an die Quelle angepasst.'
+  alt: 'für Gefahrgut ab 50 m'
+  neu: 'für Fahrzeuge über 50 m mit Öl oder Gefahrgut an Bord'
+  status: erledigt
+- id: b-005
+  abschnitt: sec-01-01-ueberblick
+  art: wiederholung
+  schweregrad: gering
+  befund: '„Im Nordteil des Golfs“ in zwei aufeinanderfolgenden Sätzen.'
+  richtung: 'Zweiten Satz mit „Dort“ beginnen.'
+  alt: 'Im Nordteil des Golfs kann auf 15 bis 20 m'
+  neu: 'Dort kann auf 15 bis 20 m'
+  status: erledigt
+- id: b-006
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  art: satzbau
+  schweregrad: gering
+  befund: 'Bezug unklar: „ein auffälliges Denkmal, 1 sm östlich auf dem Hügel Notre-Dame de la Garde“.'
+  richtung: 'Zwei Sätze.'
+  alt: 'ein auffälliges Denkmal, 1 sm östlich auf dem Hügel Notre-Dame de la Garde'
+  neu: 'ein auffälliges Denkmal. 1 sm östlich steht auf einem Hügel die Kirche Notre-Dame de la Garde'
+  status: erledigt
+- id: b-007
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  art: grammatik
+  schweregrad: gering
+  befund: 'Fehlender Artikel „bietet … guten Ankerplatz“.'
+  richtung: '„einen guten Ankerplatz“.'
+  alt: 'bietet bei gutem Wetter guten Ankerplatz'
+  neu: 'bietet bei gutem Wetter einen guten Ankerplatz'
+  status: erledigt
+- id: b-008
+  abschnitt: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  art: wiederholung
+  schweregrad: gering
+  befund: 'Die Beschränkung auf Fahrzeuge unter 10 m steht im Absatz „Liegezonen“ und noch einmal im Absatz „Lage“.'
+  richtung: 'Wiederholung gestrichen.'
+  status: erledigt
+- id: b-009
+  abschnitt: sec-03-01-ueberblick
+  art: wiederholung
+  schweregrad: gering
+  befund: 'Sainte-Baume zweimal beschrieben (Golf-Absatz und Riou-Absatz).'
+  richtung: 'Im Golf-Absatz zusammengeführt (bis 1147 m, beherrscht den Küstenabschnitt), Riou-Absatz bereinigt.'
+  status: erledigt
+- id: b-010
+  abschnitt: sec-03-02-calanques-nutzungszonen
+  art: sprache
+  schweregrad: gering
+  befund: '„Klippe“ für cliff (Pub. 131 9.29) meint hier eine Felswand, keine Untiefe.'
+  richtung: 'Felswand mit Batterien.'
+  alt: 'ist eine Klippe mit zwei alten Batterien'
+  neu: 'ist eine Felswand, auf der zwei alte Batterien stehen'
+  status: erledigt
+- id: b-011
+  abschnitt: sec-03-02-calanques-nutzungszonen
+  art: wiederholung
+  schweregrad: gering
+  befund: '„gelbe Tonnen“ neben „gelben Bojen“ im selben Abschnitt; Riou-Ankerzone für Fahrzeuge unter 24 m zweimal.'
+  richtung: 'Einheitlich „Bojen“, Doppelung gestrichen.'
+  status: erledigt
+- id: b-012
+  abschnitt: sec-04-02-port-miou-und-heutige-liegenutzung
+  art: sprache
+  schweregrad: gering
+  befund: '„Schutz auf 6 bis 7 m“ (Wassertiefe unklar), „Rohrleitung“ (Unterwasserleitung laut Pub. 131 9.29).'
+  richtung: 'Wassertiefe ausgeschrieben, Unterwasser-Rohrleitung.'
+  status: erledigt
+- id: b-018
+  abschnitt: sec-02-01-ueberblick
+  art: kontinuitaet
+  schweregrad: gering
+  befund: 'Basse Saint-Estève heißt im Text „Leuchttonne“ und „Süd-Kardinalbake“; Pub. 113 Nr. 6662 nennt eine buoyant beacon (schwimmend).'
+  richtung: 'Einheitlich Leuchttonne.'
+  alt: 'Süd-Kardinalbake'
+  neu: 'Süd-Kardinal-Leuchttonne'
+  status: erledigt
+- id: b-020
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuer Port de la Madrague ohne Feuerhöhe und Tragweite.'
+  richtung: 'Pub. 113 Nr. 6678 nennt beides nicht; keine Ergänzung.'
+  status: entschieden
+- id: b-002
+  abschnitt: book
+  art: sprache
+  schweregrad: gering
+  befund: 'Feuerkennungen in der Schreibweise „Fl G 4s“, „Fl(2) R 6s“ (24 Stellen).'
+  richtung: 'Zielform nach templates/qa/feuerkennungen.yml (Fl.G 4 s, Fl(2)R 6 s).'
+  status: erledigt
+- id: b-013
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Der Block „Vieux-Port: Capitainerie und Liegeplätze“ steht als Unterabschnitt hinter den Häfen von L''Estaque.'
+  richtung: 'Unter den Ort Marseille / „Vieux Port“ verschieben (Q4.4).'
+  status: offen
+- id: b-014
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 1.1: strecken. Es fehlen belegbare Angaben: Lotsenstationen Marseille und Endoume mit UKW 8 (Pub. 131 9.27), Digue des Catalans, Telefon und Funk der Verkehrszentrale und des Hafenmeisters, Verhalten bei Löschflugzeugen (0,25 sm, eine Stunde; Pub. 140 PDF-S. 280).'
+  richtung: 'Belegbare Angaben ergänzen, nie Fülltext (Q4.4).'
+  status: offen
+- id: b-015
+  abschnitt: sec-01-02-endoume-und-aeussere-reeden
+  art: aufbau
+  schweregrad: gering
+  befund: 'Pointe Rouge steht zweimal (Ortsabschnitt und „Südhäfen“); Prado, Madrague und Goudes in einem Sammelabsatz „nicht belegt“.'
+  richtung: 'Hafendaten in die Ortsabschnitte, „nicht belegt“ dort vermerken (Madrague und Goudes in 3.1).'
+  status: offen
+- id: b-016
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: '„Redaktionsstand“ und „Positionsangaben“ sind bandweite Hinweise, stehen nur in Abschnitt 1.2.'
+  richtung: 'Im Bandvorspann bzw. Grundlagenband bündeln.'
+  status: offen
+- id: b-017
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Port du Frioul „Die Einfahrt ist 85 m breit und zeigt nach rund 300°“; unklar, ob Einfahrtsrichtung oder Anlaufkurs, der Hafen liegt „im Südosten“ ohne Bezug.'
+  richtung: 'Frage: Hafenführer prüfen und Bezug klarstellen.'
+  frage: 'Ist 300° der Anlaufkurs oder die Richtung der Einfahrt?'
+  status: offen
+- id: b-019
+  abschnitt: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  art: aufbau
+  schweregrad: gering
+  befund: 'Abschnitt beginnt mit einer Überschrift der Ebene 4 ohne Ebene 3; „Lage von Cambara und Sanlafond“ steht hinter den Liegezonen.'
+  richtung: 'Überschriften ordnen, Lage und Liegezonen in einem Absatz (Q4.4).'
+  status: offen
+- id: b-021
+  abschnitt: sec-03-02-calanques-nutzungszonen
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 3.2: strecken. Titel „Die Calanques“, beschrieben sind aber nur Landmarken und Regeln; Sormiou, Morgiou, Sugiton, Port-Pin, En-Vau fehlen als Ankerbuchten (Quelle: Parkseite, Pub. 131 gibt nur Landmarken).'
+  richtung: 'Belegbare Angaben der Parkseite ergänzen, nie Fülltext (Q4.4).'
+  status: offen
+- id: b-022
+  abschnitt: sec-03-02-calanques-nutzungszonen
+  art: aufbau
+  schweregrad: gering
+  befund: 'Regeln für Fahrzeuge unter 24 m in zwei Absätzen („Nationalpark“, „Pflichtzonen“) mit Überschneidung.'
+  richtung: 'Zu einem Absatz zusammenführen (Q4.4).'
+  status: offen
+- id: b-023
+  abschnitt: sec-04-01-ueberblick
+  art: kontinuitaet
+  schweregrad: mittel
+  befund: '„Auf der Reede darf man vor Anker liegen“ gegen die Pflichtzonen für Fahrzeuge unter 24 m in der Bucht von Cassis (Abschnitt 3.2) und im Absatz „Ankern“ derselben Seite.'
+  richtung: 'Einschränkung klarstellen: Ankern außerhalb der 300-m-Zone, Fahrzeuge unter 24 m nur in der ausgewiesenen Zone.'
+  frage: 'Gilt die Pflichtzone für alle Fahrzeuge unter 24 m auch auf der Reede?'
+  status: offen
+- id: b-024
+  abschnitt: sec-04-02-port-miou-und-heutige-liegenutzung
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 4.2: strecken. Es fehlen Liegeplatzzahl und Reservierungsweg der Festmachertonnen (Betreiberquelle im Recherche-Block, nicht im Text) und der Hinweis auf die 20-m-Grenze aus 3.2.'
+  richtung: 'Belegbare Angaben ergänzen, nie Fülltext (Q4.4).'
+  status: offen
+- id: b-025
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: 'Bandbeschreibung nennt die Hafendaten aus Q4.2 (Capitainerien, Liegeplätze) nicht.'
+  richtung: 'Beschreibung abschlussfertig machen (Q4.4).'
+  status: offen
