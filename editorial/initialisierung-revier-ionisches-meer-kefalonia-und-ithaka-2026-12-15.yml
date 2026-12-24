@@ -39,7 +39,8 @@ befunde:
   befund: 'Argostoli: Hafenamt-Kontakt Stand 2024 (UKW 12, kefalonia@hcg.gr); Yachtliegeplätze/Marina ohne Beleg.'
   richtung: 'Nachlauf: hcg.gr, Marina-Betreiber.'
   frage: 'Teilweise (23.12.2026): Kontakt des Hafenamts bestätigt, Pub. 132 (2026), Abschn. 8.3: UKW-Kanal 12, E-Mail kefalonia@hcg.gr. Nicht ermittelt: Yachtliegeplätze und Marina; Pub. 132 nennt nur den Handelskai (210 m, 5,5 bis 7 m).'
-  status: offen
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine Betreiber- oder Behördenquelle erreichbar; Text 4.2 kennzeichnet nicht belegt (Stand 12/2026) (E11)."
 - id: b-006
   abschnitt: book
   art: fakt
@@ -54,4 +55,5 @@ befunde:
   schweregrad: wesentlich
   befund: Höhenbeschränkung 10 m beim Flughafen Kefalonia nur nach Pub. 132; Gebiet und Wortlaut fehlen.
   richtung: 'Nachlauf: amtliche Bekanntmachung (HCG, HNHS), Gebiet in Karte.'
-  status: offen
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine amtliche Bekanntmachung erreichbar; Text 4.1 kennzeichnet Gebiet und Wortlaut als nicht belegt (Stand 12/2026) (E11)."

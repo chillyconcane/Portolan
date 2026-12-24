@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.2, S. 133; Feuer Pub. 113 (Nov. 2025) Nr. 14716, 14708. Höhenbeschränkung Flughafen nach Pub. 132 „vessels with a height greater than 10m“; Wortlaut und Gebiet amtlich prüfen, Nachlauf. Keine Freigabe.
 
+**Q8.2 24.12.2026:** Keine amtliche Bekanntmachung (HCG, HNHS) zur Höhenbeschränkung erreichbar; Angabe stammt nur aus Pub. 132 und ist als nicht belegt (Stand 12/2026) gekennzeichnet. Befund b-007 entschieden.
+
 ## Manuskript
 
 ### Golf von Argostoli
@@ -34,7 +36,7 @@ Der lange, schmale Golf schneidet in den westlichen Teil der Südküste von Kefa
 
 Im Winter herrschen im Golf Nordost- und Südostwinde, im Sommer Nordwest. Schwere Böen sind im Winter häufig.
 
-In der Nähe des Flughafens Kefalonia ist Fahrzeugen mit mehr als 10 m Höhe die Durchfahrt verboten; für Segelyachten zählt die Masthöhe über Wasser.
+In der Nähe des Flughafens Kefalonia ist Fahrzeugen mit mehr als 10 m Höhe die Durchfahrt verboten; für Segelyachten zählt die Masthöhe über Wasser. Gebiet und Wortlaut der Beschränkung sind amtlich nicht belegt (Stand 12/2026).
 
 ### Lixouri
 

@@ -28,11 +28,13 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Geringe Befunde 23.12.2026:** Kontakt des Hafenamts (UKW 12, kefalonia@hcg.gr) steht auch in Pub. 132, 17. Aufl. 2026, Abschn. 8.3 (Tabelle „Argostolion—Contact Information“): Stand 2026 bestätigt. Yachtliegeplätze weiter nicht belegt (Befund b-005). Keine Freigabe.
 
+**Q8.2 24.12.2026:** hcg.gr verweigert den Abruf, kein Marina-Betreiber gefunden; Kontakt Stand 2024, Liegeplätze als nicht belegt (Stand 12/2026) gekennzeichnet. Befund b-005 entschieden.
+
 ## Manuskript
 
 ### Argostoli
 
-Argostoli, die größte Stadt von Kefalonia, liegt an der Westseite einer geschützten inneren Bucht zwischen einer Halbinsel, die von Kap Lardhigos nach Norden zieht, und dem Festland der Insel im Osten. Vor der Stadt liegt der 210 m lange Handelskai mit 5,5 bis 7 m; eine Anfahrt mit 6,1 bis 7 m führt dorthin. Für ausländische Handelsschiffe besteht Lotsenpflicht, die Lotsen steigen am Nordende der Bucht zu. Das Hafenamt ist auf UKW-Kanal 12 und unter kefalonia@hcg.gr erreichbar (Stand 2024). Große Fahrzeuge ankern meist in der Mitte der Bucht auf 18 m weichem Schlick. Liegeplätze für Yachten sind noch nicht belegt.
+Argostoli, die größte Stadt von Kefalonia, liegt an der Westseite einer geschützten inneren Bucht zwischen einer Halbinsel, die von Kap Lardhigos nach Norden zieht, und dem Festland der Insel im Osten. Vor der Stadt liegt der 210 m lange Handelskai mit 5,5 bis 7 m; eine Anfahrt mit 6,1 bis 7 m führt dorthin. Für ausländische Handelsschiffe besteht Lotsenpflicht, die Lotsen steigen am Nordende der Bucht zu. Das Hafenamt ist auf UKW-Kanal 12 und unter kefalonia@hcg.gr erreichbar (Stand 2024). Große Fahrzeuge ankern meist in der Mitte der Bucht auf 18 m weichem Schlick. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026); der Kontakt stammt von 2024 und ist nicht neu bestätigt.
 
 Gut zu erkennen sind ein Gefängnisbau am Nordende der Stadt, eine Gruppe Windmühlen und eine Friedhofskapelle an der Südostseite der Bucht sowie ein Obelisk mitten auf dem Damm am Südende. Am Ostkopf einer Untiefe steht ein Feuer Fl G 3s, Feuerhöhe 4 m, Tragweite 3 sm (Stand 2025).
 
