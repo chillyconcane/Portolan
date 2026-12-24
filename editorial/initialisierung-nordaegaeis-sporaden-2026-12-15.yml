@@ -7,6 +7,7 @@ befunde:
   befund: Patitiri ohne Tiefen, Kaimaße und Yachtliegeplätze.
   richtung: Im Nachlauf Hafen Patitiri für Yachten beschreiben (Tiefen, Heckanker, Wasser, Strom).
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: Yachtliegeplätze in Skiathos, Skopelos, Loutraki, Agnontas und Neo Klima nicht beschrieben.
   richtung: Im Nachlauf Liegeplätze und Versorgung der Häfen auf Skiathos und Skopelos ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-05-03-schutzgebiet-und-damaliges-meidegebiet
   art: fakt
@@ -22,6 +24,7 @@ befunde:
     Petros nur im Grundlagenband.
   richtung: Mit NECCA abgleichen und Regeln für Planitis und Bucht Kyra Panagia hier einheitlich nennen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: einheitliche Regeln für Planitis und die Bucht von Kyra Panagia (Übernachtungsverbot). Zone B1 an der Nordostküste von Alonissos (Kap Kalamos bis Kap Amoni: Baden, Tauchen, Ankern verboten) und Zone-A-Radien (Piperi 3 sm, Kyra Panagia 1/3 sm, Gioura 0,5 sm, Riff Gioura 1 sm um 39°26,717''N 24°12,600''E) nach sailgreeceguide.com und Parkflyer (alonissos-park.gr), amtliche Karte nicht gelesen.'
 - id: b-004
   abschnitt: sec-06-01-ueberblick
   art: fakt
