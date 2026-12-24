@@ -12,15 +12,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Küste zwischen Ghazaouet und Beni Saf: Cap Tarsa, Honaïne, Île de Mokrane, Ile Nigria, Anse Sidi Medani, Dzira es Srhira, Cap d'Acra und die Insel Rachgoun mit Kanal, Ankerplatz und Feuer.
+Der Abschnitt beschreibt die Küste zwischen Ghazaouet und Beni Saf: Cap Tarsa, Honaïne, Île de Mokrane, Île Nigria, Anse Sidi Medani, Dzira es Srhira, Cap d'Acra und die Insel Rachgoun mit Kanal, Ankerplatz und Feuer.
 
 ## Kurzbeschreibung
 
-Cap Tarsa und Baie Erkene, Kliffküste bis Cap Noé, Mersa Honaïne mit Ankerplatz für Ortskundige, Île de Mokrane, Loubar Damah, Ile Nigria, Djebel Bou Keltoum, Anse Sidi Medani, Dzira es Srhira, Cap d'Acra, Pain de Sucre, Île Leila (Rachgoun) mit Kanal, Ankerplatz und Feuer.
+Cap Tarsa und Baie Erkene, Kliffküste bis Cap Noé, Mersa Honaïne mit Ankerplatz für Ortskundige, Île de Mokrane, Loubar Damah, Île Nigria, Djebel Bou Keltoum, Anse Sidi Medani, Dzira es Srhira, Cap d'Acra, Pain de Sucre, Île Leila (Rachgoun) mit Kanal, Ankerplatz und Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.2, S. 105; 6.5, S. 107–108; Feuer Pub. 113 (Nov. 2025) Nr. 22696. Keine Freigabe.
 
@@ -38,13 +38,13 @@ Mersa Honaïne (Baie de Honain) öffnet sich an der Ostseite von Cap Noé und bi
 
 Die auffällige Île de Mokrane liegt 3,5 sm nordöstlich von Cap Noé; an ihrem Westende stehen zwei 40 m hohe spitze Felsen. Die Passage landwärts der Insel ist durch Felsen versperrt.
 
-Die kleine Halbinsel Loubar Damah (Khizrane), 2,5 sm weiter nordöstlich, ist an drei vorgelagerten Felsen zu erkennen; beiderseits liegen Buchten für kleine Boote. Ile Nigria (Ile Ronde), 28 m hoch und senkrecht abfallend, liegt etwa 0,3 sm vor der Küste, 8,5 sm nordöstlich von Cap Noé. Auf dem 364 m hohen Djebel Bou Keltoum, 1,5 sm ostsüdöstlich, steht ein markanter Wachturm.
+Die kleine Halbinsel Loubar Damah (Khizrane), 2,5 sm weiter nordöstlich, ist an drei vorgelagerten Felsen zu erkennen; beiderseits liegen Buchten für kleine Boote. Île Nigria (Île Ronde), 28 m hoch und senkrecht abfallend, liegt etwa 0,3 sm vor der Küste, 8,5 sm nordöstlich von Cap Noé. Auf dem 364 m hohen Djebel Bou Keltoum, 1,5 sm ostsüdöstlich, steht ein markanter Wachturm.
 
-Die kleine Bucht Anse Sidi Medani, 2,3 sm östlich von Ile Nigria, wird von auffälligen roten und gelben Kliffs gesäumt; auf einem Hügel dicht südlich steht ein weißes Heiligengrab.
+Die kleine Bucht Anse Sidi Medani, 2,3 sm östlich von Île Nigria, wird von auffälligen roten und gelben Kliffs gesäumt; auf einem Hügel dicht südlich steht ein weißes Heiligengrab.
 
 ### Dzira es Srhira und Cap d'Acra
 
-Das 18 m hohe Inselchen Dzira es Srhira (Ilot Siga) liegt 0,2 sm vor der Küste, 1,8 sm nordöstlich der Anse Sidi Medani; zwischen ihm und dem Festland liegen mehrere Felsen. Cap d'Acra folgt 1 sm ostnordöstlich. 1 sm östlich des Kaps liegt dicht unter Land das Inselchen Le Pain de Sucre.
+Das 18 m hohe Inselchen Dzira es Srhira (Îlot Siga) liegt 0,2 sm vor der Küste, 1,8 sm nordöstlich der Anse Sidi Medani; zwischen ihm und dem Festland liegen mehrere Felsen. Cap d'Acra folgt 1 sm ostnordöstlich. 1 sm östlich des Kaps liegt dicht unter Land das Inselchen Le Pain de Sucre.
 
 ### Rachgoun
 
@@ -60,4 +60,4 @@ Im Kanal südlich der Insel liegt ein Ankerplatz mit Schutz gegen Nord- und Nord
 
 #### Feuer
 
-Feuer (Stand 2025): Île Rachgoun Fl(2) R 6s, Feuerhöhe 81 m, Tragweite 23 sm, gelber quadratischer Turm auf einer Hütte nahe dem Nordende der Insel.
+Feuer (Stand 2025): Île Rachgoun Fl(2)R 6 s, Feuerhöhe 81 m, Tragweite 23 sm, gelber quadratischer Turm auf einer Hütte nahe dem Nordende der Insel.

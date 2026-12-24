@@ -1,0 +1,56 @@
+bericht: editorial/lektorat-sprache-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: grammatik
+  schweregrad: gering
+  befund: 'Maßangabe unvollständig: „mit 12 bis 20 m und ein innerer Kanal … mit 10 m Wassertiefe“.'
+  richtung: „mit 12 bis 20 m Wassertiefe“.
+  status: erledigt
+  alt: Ein äußerer Kanal von 225 m Breite mit 12 bis 20 m und
+  neu: Ein äußerer Kanal von 225 m Breite mit 12 bis 20 m Wassertiefe und
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: satzbau
+  schweregrad: gering
+  befund: Bezug von „das reicht“ unklar (Komma-Anschluss).
+  richtung: Relativsatz „die … reicht“.
+  status: erledigt
+  alt: ab, das reicht bis an die Küste bei Marsa Ben M’hidi und Ghazaouet (
+  neu: ab, die bis an die Küste bei Marsa Ben M’hidi und Ghazaouet reicht (
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: Einheit km in einem sm-Abschnitt.
+  richtung: sm-Angabe ergänzen.
+  status: erledigt
+  alt: Sporn 0,4 km ostsüdöstlich
+  neu: Sporn 0,4 km (etwa 0,2 sm) ostsüdöstlich
+- id: b-004
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  art: satzbau
+  schweregrad: gering
+  befund: Nachgestellte Verneinung „belegt … ist keine“.
+  richtung: Satz umstellen.
+  status: erledigt
+  alt: belegt (Stand 12/2026) ist keine der drei Angaben.
+  neu: Belegt ist keine der drei Angaben (Stand 12/2026).
+- id: b-005
+  abschnitt: sec-02-02-rachgoun-und-die-westliche-kueste
+  art: rechtschreibung
+  schweregrad: gering
+  befund: „Ile Nigria“, „Ile Ronde“, „Ilot Siga“ ohne Î, im übrigen Band „Île“.
+  richtung: Einheitlich mit Î.
+  status: erledigt
+  alt: Ile Nigria (Ile Ronde)
+  neu: Île Nigria (Île Ronde)
+- id: b-006
+  abschnitt: sec-03-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: „Richtlinie“ für das Richtfeuerpaar.
+  richtung: Fachbegriff „Richtfeuer“.
+  status: erledigt
+  alt: Richtlinie, Unterfeuer
+  neu: Richtfeuer, Unterfeuer

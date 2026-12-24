@@ -20,7 +20,7 @@ Kleiner Handels- und Fischereihafen, Jetée du Large, weiße Stadt vor grauen H�
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.13, S. 112; 6.16, S. 115–116; Feuer Pub. 113 (Nov. 2025) Nr. 22524, 22528, 22532, 22536. Keine Freigabe.
 
@@ -44,7 +44,7 @@ Geankert wird zwischen 35°58,0'N und 35°55,4'N östlich von 0°03,5'E. Die Ree
 
 #### Feuer
 
-Feuer (alle Stand 2025): Nordmole, Kopf Fl(4) WR 12s, Feuerhöhe 17 m, Tragweite weiß 13 sm, rot 10 sm, weiß 234°–197°, rot 197°–234°; Môle de la Libération Fl G 4s, Feuerhöhe 11 m, Tragweite 6 sm; Traverse Südwest, Kopf Oc(2) G 6s, Feuerhöhe 13 m, Tragweite 5 sm; Jetée Nord, Sporn, Kopf Oc(2) R 6s, Feuerhöhe 11 m, Tragweite 7 sm, sichtbar 248°–073°.
+Feuer (alle Stand 2025): Nordmole, Kopf Fl(4)WR 12 s, Feuerhöhe 17 m, Tragweite weiß 13 sm, rot 10 sm, weiß 234°–197°, rot 197°–234°; Môle de la Libération Fl.G 4 s, Feuerhöhe 11 m, Tragweite 6 sm; Traverse Südwest, Kopf Oc(2)G 6 s, Feuerhöhe 13 m, Tragweite 5 sm; Jetée Nord, Sporn, Kopf Oc(2)R 6 s, Feuerhöhe 11 m, Tragweite 7 sm, sichtbar 248°–073°.
 
 ### Oued Cheliff
 

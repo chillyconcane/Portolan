@@ -20,7 +20,7 @@ Golf zwischen Cap Falcon und Cap de l'Aiguille, Cap Gros, Ain-el-Turk mit Glocke
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.1–6.16, gedruckte S. 105–116, PDF-S. 114–125. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.9, S. 108; 6.10, S. 108–109; Feuer Pub. 113 (Nov. 2025) Nr. 22648, 22652, 22656, 22660, 22664, 22668. Keine Freigabe.
 
@@ -62,4 +62,4 @@ Nordwind kann mehrere Liegeplätze an den Kais unhaltbar machen. Wind aus Wests�
 
 #### Feuer
 
-Feuer (alle Stand 2025): Richtlinie, Unterfeuer Oc(2+1) R 12s, Feuerhöhe 53 m, Tragweite 9 sm, sichtbar 244°–274°; Oberfeuer 330 m in 259° Oc(2+1) R 12s, Feuerhöhe 67 m, Tragweite 16 sm; Nordmole, Kopf Fl(3) W 6s, Feuerhöhe 13 m, Tragweite 9 sm; Sporn, Kopf Fl G 4s, Feuerhöhe 5 m, Tragweite 5 sm; Ostmole, Kopf Fl R 4s, Feuerhöhe 14 m, Tragweite 9 sm; Ostecke Mole Triangulaire Q W, Feuerhöhe 14 m, Tragweite 13 sm.
+Feuer (alle Stand 2025): Richtfeuer, Unterfeuer Oc(2+1)R 12 s, Feuerhöhe 53 m, Tragweite 9 sm, sichtbar 244°–274°; Oberfeuer 330 m in 259° Oc(2+1)R 12 s, Feuerhöhe 67 m, Tragweite 16 sm; Nordmole, Kopf Fl(3)W 6 s, Feuerhöhe 13 m, Tragweite 9 sm; Sporn, Kopf Fl.G 4 s, Feuerhöhe 5 m, Tragweite 5 sm; Ostmole, Kopf Fl.R 4 s, Feuerhöhe 14 m, Tragweite 9 sm; Ostecke Mole Triangulaire Q.W, Feuerhöhe 14 m, Tragweite 13 sm.

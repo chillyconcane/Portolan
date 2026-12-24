@@ -1,0 +1,116 @@
+bericht: editorial/lektorat-struktur-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Küstenfolge springt: 1.2 (Cap Figalo bis Cap Falcon) liegt östlich von Beni Saf, 2.1 führt zurück nach Beni Saf,
+    2.2 (Cap Tarsa bis Rachgoun) liegt wieder westlich davon, Kapitel 3 geht ostwärts weiter.'
+  richtung: Küstenfolge West nach Ost herstellen (Tarsa bis Rachgoun, Beni Saf, dann Figalo bis Falcon) oder jedem Abschnitt
+    einen Einordnungssatz geben; Entscheidung in Q5.4.
+  status: offen
+  frage: Soll die Abschnittsfolge der Fahrtrichtung angepasst werden, oder genügt ein Einordnungssatz je Abschnitt?
+  quelle: Kapitel 1.2, 2.1, 2.2
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Block „Sportboote und Gastliegeplätze im Band“ gilt für alle Häfen, steht nur am Ende von 1.1; 2.1, 3.2, 4.1, 4.2
+    ohne Hinweis.
+  richtung: Bandhinweis in den Vorspann verlegen oder je Hafenabschnitt ein Satz „Gastliegeplätze nicht belegt (Stand 12/2026)“.
+  status: offen
+  quelle: Abschnitt 1.1, letzter Block
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: „Gäste melden sich vor dem Einlaufen bei Hafenmeister und Küstenwache an und lassen sich den Liegeplatz zuweisen“
+    ohne Beleg im Abschnitt; Q5.2 fand keine Betreiber- oder Behördenseite.
+  richtung: Beleg nennen oder als „nicht belegt (Stand 12/2026)“ kennzeichnen.
+  status: offen
+  frage: Woher stammt die Angabe zur Anmeldung bei Hafenmeister und Küstenwache?
+  quelle: Abschnitt 1.1, letzter Absatz
+- id: b-004
+  abschnitt: sec-01-02-habibas-und-die-inselgefahren
+  art: aufbau
+  schweregrad: gering
+  befund: Die Schlussabsätze „Redaktionsstand“ und „Positionsangaben“ sind Bandhinweise, stehen aber am Ende von 1.2.
+  richtung: In Vor- oder Nachspann verlegen oder streichen.
+  status: offen
+  quelle: Abschnitt 1.2, letzte zwei Absätze
+- id: b-005
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Küste bis Cap Oulassa“, aber das Kap wird nicht beschrieben; nur zwei Berge „7 und 11 sm nordöstlich von
+    Cap Oulassa“.
+  richtung: Cap Oulassa kurz beschreiben, wenn Pub. 131 es hergibt, oder Titel und Bezugspunkt der Entfernungen angleichen.
+  status: offen
+  frage: Ist Cap Oulassa Bezugspunkt der Entfernungen, und soll das Kap eigens beschrieben werden?
+  quelle: Abschnitt 2.1, „Küste bis Cap Oulassa“
+- id: b-006
+  abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
+  art: fakt
+  schweregrad: gering
+  befund: '„außerhalb des Sperrgebiets“ in der Reede: Das Sperrgebiet wird im Abschnitt nicht eingeführt (vermutlich Mers
+    el-Kébir, 3.1).'
+  richtung: Sperrgebiet benennen und auf 3.1 verweisen.
+  status: offen
+  frage: Welches Sperrgebiet ist gemeint?
+  quelle: Abschnitt 3.2, „Reede“
+- id: b-007
+  abschnitt: sec-04-01-ueberblick
+  art: kontinuitaet
+  schweregrad: mittel
+  befund: 'Bethioua, Feuer: „Westwellenbrecher“ zweimal mit verschiedener Kennung (Fl.G 2 s, Fl(2)G 6 s); „Feuerhöhe und Tragweite
+    nicht angegeben“ ohne Zuordnung.'
+  richtung: Gegen Pub. 113 (Belegzeile Nr. 22572 bis 22578) prüfen, Feuer eindeutig benennen und Angaben zuordnen.
+  status: offen
+  frage: Welche zwei Feuer stehen am West- und am Ostwellenbrecher, und welche haben Höhe und Tragweite?
+  quelle: Abschnitt 4.1, „Bethioua“, Feuer
+- id: b-008
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: „Ein zeitweise kräftiger Strom setzt meist westwärts entlang dem Ufer und verlässt den Golf bei Arzew nach Osten“
+    wirkt widersprüchlich.
+  richtung: Gegen Pub. 131 Abschn. 6.13 prüfen und Richtung eindeutig fassen.
+  status: offen
+  frage: Setzt der Strom westwärts und verlässt den Golf nach Norden oder Nordosten?
+  quelle: Abschnitt 4.1, „Seegang und Strom“
+- id: b-009
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Ausführlichkeit: Reede Arzew mit einem Satz, ohne Tiefe und Grund.'
+  richtung: Ergänzen, wenn Pub. 131 Abschn. 6.14 es hergibt, sonst „knapp, Quellen ausgeschöpft“.
+  status: offen
+  quelle: Abschnitt 4.1, „Reede“
+- id: b-010
+  abschnitt: sec-04-02-mostaganem
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Keine Angaben zu Becken, Kais und Tiefen; „Becken Nr. 2“ ohne Einführung; Feuerblock
+    nennt Nordmole, Môle de la Libération, Traverse Südwest, Jetée Nord, im Text nicht eingeführt.'
+  richtung: Hafenanlagen in einem Absatz aus Pub. 131 Abschn. 6.16 und Pub. 113 (Nr. 22524 bis 22536) einführen; Feuer den
+    Anlagen zuordnen.
+  status: offen
+  quelle: Abschnitt 4.2, „Mostaganem“
+- id: b-011
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 'Quellenstand uneinheitlich: Recherchezeile „Pub. 131, 19. Auflage 2025“, Befundnotizen in 1.1 und 3.2 „Pub. 131
+    (2026)“.'
+  richtung: Klären, ob eine neuere Ausgabe vorliegt; Recherchezeile und „Stand 2025“ angleichen.
+  status: offen
+  frage: Liegt Pub. 131 in einer Ausgabe 2026 vor?
+  quelle: Recherche-Blöcke 1.1, 3.2
+- id: b-012
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Bandbeschreibung endet bei Mostaganem; der Band reicht bis zur Mündung des Oued Cheliff (4.2).
+  richtung: „bis zur Mündung des Oued Cheliff hinter Mostaganem“ ergänzen (description und description_short).
+  status: offen
+  quelle: ghostwriter.yml
