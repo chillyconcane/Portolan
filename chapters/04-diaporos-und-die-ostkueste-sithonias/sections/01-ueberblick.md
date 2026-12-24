@@ -38,7 +38,7 @@ Die kleine Bucht Dimitri nordwestlich von Diaporos wird zwischen zwei Inselchen 
 
 ### Panagia
 
-Der kleine Hafen von Panagia an der Festlandküste gegenüber Diaporos hat ein Molenfeuer mit Fl G 3s, 6 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Der kleine Hafen von Panagia an der Festlandküste gegenüber Diaporos hat ein Molenfeuer mit Fl G 3s, 6 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Pyrgadikia
 

@@ -606,3 +606,20 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-allovergreece-porto-carras
+  type: webpage
+  title: 'Porto Carras Marina'
+  author:
+  - literal: Marinas in Greece (allovergreece.com)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.allovergreece.com/Marina/Descr/29/en
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'

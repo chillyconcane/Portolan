@@ -38,4 +38,4 @@ Nea Moudania, 3,2 sm nordnordwestlich der westlichen Kanaleinfahrt, hat einen kl
 
 ### Sani
 
-An der Westküste Kassandras liegt die Sani Marina (40°05,8′N 23°18,4′E); ihr Molenkopf zeigt Q G, 7 m, 3 sm (Stand 2025). Tiefen und Liegeplätze der Marina sind hier noch nicht beschrieben.
+An der Westküste Kassandras liegt die Sani Marina (40°05,8′N 23°18,4′E); ihr Molenkopf zeigt Q G, 7 m, 3 sm (Stand 2025). Tiefen und Liegeplätze der Marina sind nicht belegt (Stand 12/2026).

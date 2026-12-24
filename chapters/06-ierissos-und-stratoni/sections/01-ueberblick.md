@@ -42,4 +42,4 @@ Nea Rodha im Südteil des Golfs hat einen Bootshafen; sein Feuer zeigt Fl R 2s, 
 
 ### Ierissos
 
-Der Ferienort Ierissos im Südwestteil des Golfs hat einen kleinen Hafen; die Molenköpfe zeigen Fl R 3s im Osten und Fl G 3s im Westen, je 7 m und 3 sm (Stand 2025). Rund 0,4 sm vor dem Ort ankert man auf 27 m Sand mit gutem Halt. Zuständig ist das Hafenamt der Küstenwache in Ierissos. Tiefen und Liegeplätze im Hafen sind hier noch nicht beschrieben.
+Der Ferienort Ierissos im Südwestteil des Golfs hat einen kleinen Hafen; die Molenköpfe zeigen Fl R 3s im Osten und Fl G 3s im Westen, je 7 m und 3 sm (Stand 2025). Rund 0,4 sm vor dem Ort ankert man auf 27 m Sand mit gutem Halt. Zuständig ist das Hafenamt der Küstenwache in Ierissos. Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
