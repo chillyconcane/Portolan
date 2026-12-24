@@ -20,7 +20,7 @@ Golfe des Saintes-Maries (Golfe de Beauduc) mit Dünen, Feuer La Gacholle, Anker
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.15, 9.16, S. 163; Feuer Pub. 113 (Nov. 2025) Nr. 6344, 6348, 6352, 6356, 6393. Keine Freigabe.
 
@@ -38,7 +38,7 @@ Nördlich der Pointe de Beauduc liegt eine gegen Ostwind geschützte Reede auf 1
 
 #### Feuer
 
-La Gacholle Fl WRG 4s, Feuerhöhe 17 m, Tragweite weiß 12 sm, rot und grün 9 sm, weißer viereckiger Turm mit schwarzem Kopf (Stand 2025).
+La Gacholle Fl.WRG 4 s, Feuerhöhe 17 m, Tragweite weiß 12 sm, rot und grün 9 sm, weißer viereckiger Turm mit schwarzem Kopf (Stand 2025).
 
 ### Pointe de Beauduc
 
@@ -46,7 +46,7 @@ Die Spitze (Pointe du Sablon) wächst Berichten zufolge um etwa 15 m im Jahr nac
 
 #### Feuer
 
-Feuer (alle Stand 2025): Pointe du Sablon Fl(2) R 10s, Feuerhöhe 26 m, Tragweite 18 sm, weißer Kegelstumpfturm mit schwarzer Kuppel; Beauduc VQ(9) W 10s, Feuerhöhe 7 m, Tragweite 4 sm, West-Kardinalbake.
+Feuer (alle Stand 2025): Pointe du Sablon Fl(2)R 10 s, Feuerhöhe 26 m, Tragweite 18 sm, weißer Kegelstumpfturm mit schwarzer Kuppel; Beauduc VQ(9)W 10 s, Feuerhöhe 7 m, Tragweite 4 sm, West-Kardinalbake.
 
 ### Faraman
 
@@ -54,7 +54,7 @@ Faraman liegt 5,5 sm östlich der Pointe de Beauduc; die Küste dazwischen weich
 
 #### Feuer
 
-Faraman Fl(2) W 10s, Feuerhöhe 41 m, Tragweite 23 sm, weißer Kegelstumpfturm mit schwarzem Band (Stand 2025).
+Faraman Fl(2)W 10 s, Feuerhöhe 41 m, Tragweite 23 sm, weißer Kegelstumpfturm mit schwarzem Band (Stand 2025).
 
 ### Grand-Rhône-Mündung
 
@@ -62,7 +62,7 @@ Durch den Grau de Roustan, 7 sm östlich von Faraman, mündet der Hauptarm der R
 
 #### Feuer
 
-Roustan Est Q(3) W 10s, Feuerhöhe 8 m, Ost-Kardinalbake (Stand 2025).
+Roustan Est Q(3)W 10 s, Feuerhöhe 8 m, Ost-Kardinalbake (Stand 2025).
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

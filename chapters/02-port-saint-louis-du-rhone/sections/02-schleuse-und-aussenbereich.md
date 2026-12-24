@@ -20,7 +20,7 @@ Schleuse mit 135 m Länge, 19 m Breite und 5,5 bis 6,9 m Tiefe, Verkehrsüberwac
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 164, 166; 9.18, S. 166; Feuer Pub. 113 (Nov. 2025) Nr. 6394, 6395. Keine Freigabe.
 
@@ -40,7 +40,7 @@ Leuchttonnen etwa 0,5 sm nördlich, 1,2 sm südsüdöstlich und 2,5 sm südlich 
 
 #### Feuer
 
-Feuer (alle Stand 2025): Balancelle VQ(3) W 5s, Feuerhöhe 4 m, Tragweite 4 sm, Ost-Kardinalbake; Annibal Est Q(2) W 10s, Feuerhöhe 7 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Balancelle VQ(3)W 5 s, Feuerhöhe 4 m, Tragweite 4 sm, Ost-Kardinalbake; Annibal Est Q(2)W 10 s, Feuerhöhe 7 m, Tragweite 3 sm.
 
 #### Betrieb der Schleuse (Stand 12/2026)
 

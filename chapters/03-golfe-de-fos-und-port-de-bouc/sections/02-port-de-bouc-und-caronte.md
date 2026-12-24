@@ -20,7 +20,7 @@ Port-de-Bouc mit Fischereihafen und Marina, Strom im Kanal bis 4 kn, Begegnungsv
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.14–9.24, gedruckte S. 163–169, PDF-S. 172–178. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 164; 9.20, S. 167–168; 9.21, 9.22, S. 168–169; Feuer Pub. 113 (Nov. 2025) Nr. 6465, 6468, 6472, 6480, 6486, 6488, 6492, 6518.1, 6518.2. Keine Freigabe.
 
@@ -38,11 +38,11 @@ Im Kanal ist der Strom meist gezeitenbedingt und setzt mit 2 bis 3 kn nach Ost o
 
 #### Regeln, Ankern und Gefahren
 
-Im Einfahrtskanal ist Überholen und Begegnen verboten; das auslaufende Fahrzeug hat Vorrang. Vor der Hafeneinfahrt kann geankert werden, gut etwa 0,7 sm westlich der nördlichen Einfahrtsspitze auf 14 m. Etwa 0,6 sm südöstlich der Einfahrt reicht eine Rohrleitung 0,5 sm nach Südwest; um sie liegt ein Anker- und Fischereiverbotsgebiet. Ein weiteres Ankerverbotsgebiet reicht etwa 1,3 sm von der Einfahrt nach Südwest. Südwestwind bringt meist schwere See in der Einfahrt und kann das Einlaufen erschweren.
+Im Einfahrtskanal ist Überholen und Begegnen verboten; das auslaufende Fahrzeug hat Vorrang. Vor der Hafeneinfahrt kann geankert werden; ein guter Platz liegt etwa 0,7 sm westlich der nördlichen Einfahrtsspitze auf 14 m. Etwa 0,6 sm südöstlich der Einfahrt reicht eine Rohrleitung 0,5 sm nach Südwest; um sie liegt ein Anker- und Fischereiverbotsgebiet. Ein weiteres Ankerverbotsgebiet reicht etwa 1,3 sm von der Einfahrt nach Südwest. Südwestwind bringt meist schwere See in der Einfahrt und kann das Einlaufen erschweren.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Turm des Fort de Bouc Oc(2) WRG 6s, Feuerhöhe 30 m, Tragweite weiß 12 sm, rot und grün 9 sm, weißer viereckiger Turm; Saint-Antoine VQ(2) G 1s, Feuerhöhe 8 m, Tragweite 8 sm; Nordmole, Kopf Fl(2) R 6s, Feuerhöhe 14 m, Tragweite 6 sm, beide synchron; Marina, Ostmole, Kopf Iso G 4s, Feuerhöhe 5 m, Tragweite 5 sm; Richtfeuer Q R, Feuerhöhe 11 und 16 m, Richtlinie 036,7°; Lavéra VQ(9) W 10s, West-Kardinalbake.
+Feuer (alle Stand 2025): Turm des Fort de Bouc Oc(2)WRG 6 s, Feuerhöhe 30 m, Tragweite weiß 12 sm, rot und grün 9 sm, weißer viereckiger Turm; Saint-Antoine VQ(2)G 1 s, Feuerhöhe 8 m, Tragweite 8 sm; Nordmole, Kopf Fl(2)R 6 s, Feuerhöhe 14 m, Tragweite 6 sm, beide synchron; Marina, Ostmole, Kopf Iso.G 4 s, Feuerhöhe 5 m, Tragweite 5 sm; Richtfeuer Q.R, Feuerhöhe 11 und 16 m, Richtlinie 036,7°; Lavéra VQ(9)W 10 s, West-Kardinalbake.
 
 ### Canal de Caronte und Martigues
 
@@ -56,11 +56,11 @@ Die Brückenwärter sind über UKW erreichbar. Wer die Öffnung braucht, setzt b
 
 #### Feuer
 
-Feuer (alle Stand 2025): Martigues, Nordseite Q R, Feuerhöhe 6 m, Tragweite 3 sm; Südseite Q G, Feuerhöhe 7 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Martigues, Nordseite Q.R, Feuerhöhe 6 m, Tragweite 3 sm; Südseite Q.G, Feuerhöhe 7 m, Tragweite 3 sm.
 
 ### Étang de Berre
 
-Die Lagune zwischen Fos und Marseille ist ein Zentrum der Erdölverarbeitung mit Raffinerien in Berre und La Mède. Von Martigues führt ein 2 sm langes, auf 9 m gebaggertes Fahrwasser hinein. Die Lagune hat 5,5 bis 9 m Wassertiefe; unter 8 m droht Kraut in den Propeller zu geraten.
+Die Lagune zwischen Fos und Marseille ist ein Zentrum der Erdölverarbeitung mit Raffinerien in Berre und La Mède. Von Martigues führt ein 2 sm langes, auf 9 m gebaggertes Fahrwasser hinein. Die Lagune hat 5,5 bis 9 m Wassertiefe; wo es weniger als 8 m tief ist, droht Kraut in den Propeller zu geraten.
 
 Im Sommer weht meist Süd oder Südwest, Südwest mit Regen. Im Winter dreht Nordweststurm der benachbarten Küsten über der Lagune auf Nord oder Nordost und baut eine kurze, steile See auf; im Frühjahr herrschen West und Nordwest mit Böen. Von Oktober bis Dezember steht das Wasser 0,2 bis 0,4 m über dem Mittel, im Februar etwa ebenso viel darunter.
 
@@ -72,7 +72,9 @@ Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen V
 
 **Port-de-Bouc:** Das Hafenbecken hat 500 bis 530 Liegeplätze für Boote von 5 bis 22 m (die Betreiberseite nennt bis 35 m), Capitainerie täglich besetzt, Wache auf UKW 9, Gastponton vorhanden.
 
-**Martigues:** Die Stadt hat mehrere Häfen. Ferrières im Zentrum hat etwa zehn Gastplätze für Boote bis 15 m, in Jonquières am Étang de Berre liegt der Gastponton am Rathaus; die zentrale Capitainerie ist unter Tel. +33 4 42 07 00 00 erreichbar. Im Kanal gilt nach Revierberichten UKW 12 (Fos Port-Contrôle) für Bewegungen und Anfragen; die Angaben dazu sind nicht amtlich bestätigt. Der Pont Levant in der Stadt (Quai Kléber) öffnet ganzjährig um 9.05, 14.05 und 19.05 Uhr, vom 15. Juni bis 15. September zusätzlich um 6.05, 10.55 und 21.00 Uhr; für große Schiffe kann er auch ohne Ankündigung außerhalb dieser Zeiten öffnen. Bei Bauarbeiten am Pont Levant gibt die Capitainerie des Grand Port Maritime de Marseille wöchentlich einen Hinweis zur Durchfahrt heraus. Die Drehbrücke des Eisenbahnviadukts von Caronte gibt beim Öffnen eine 43 m breite Durchfahrt frei. Die Durchfahrtshöhe der Freileitung im Kanal und die Öffnungszeiten der Drehbrücke und der Klappbrücke an der Osteinfahrt sind nicht belegt (Stand 12/2026).
+**Martigues:** Die Stadt hat mehrere Häfen. Ferrières im Zentrum hat etwa zehn Gastplätze für Boote bis 15 m, in Jonquières am Étang de Berre liegt der Gastponton am Rathaus; die zentrale Capitainerie ist unter Tel. +33 4 42 07 00 00 erreichbar. Im Kanal gilt nach Revierberichten UKW 12 (Fos Port-Contrôle) für Bewegungen und Anfragen; die Angaben dazu sind nicht amtlich bestätigt.
+
+Der Pont Levant in der Stadt (Quai Kléber) öffnet ganzjährig um 9.05, 14.05 und 19.05 Uhr, vom 15. Juni bis 15. September zusätzlich um 6.05, 10.55 und 21.00 Uhr; für große Schiffe kann er auch ohne Ankündigung außerhalb dieser Zeiten öffnen. Bei Bauarbeiten am Pont Levant gibt die Capitainerie des Grand Port Maritime de Marseille wöchentlich einen Hinweis zur Durchfahrt heraus. Die Drehbrücke des Eisenbahnviadukts von Caronte gibt beim Öffnen eine 43 m breite Durchfahrt frei. Die Durchfahrtshöhe der Freileitung im Kanal und die Öffnungszeiten der Drehbrücke und der Klappbrücke an der Osteinfahrt sind nicht belegt (Stand 12/2026).
 
 **Carro:** Capitainerie Tel. +33 4 42 80 71 28, UKW 9. Die Angaben zur Wassertiefe an den Pontons schwanken zwischen 1,8 und 2,5 m; die Tiefe vor dem Anlaufen erfragen.
 (Hafenführer Figaro Nautisme, Sodeports Port-de-Bouc, Stadt Port-de-Bouc, Tourismusamt Martigues, Marseille-Fos Port, Seanaut, Abruf 24.12.2026.)
