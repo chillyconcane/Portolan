@@ -65,3 +65,7 @@ Das Ostkap der Golfeinfahrt ist das Südende eines felsigen Sporns; vorgelagerte
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+
+### Yachthäfen von La Spezia
+
+In La Spezia liegen Porto Mirabello an der Uferpromenade und Porto Lotti weiter östlich. Porto Mirabello hat 407 Liegeplätze für Fahrzeuge bis 135 m und meldet sich auf UKW-Kanal 73; die Tiefen werden mit 8 bis 10 m angegeben. Porto Lotti hat rund 500 Liegeplätze und antwortet auf UKW-Kanal 9. Die Angaben stammen von Betreiber- und Revierseiten. Zu Lerici sowie zu Pflichtrouten und Schießgebieten für Sportboote hat das Buch nichts ermittelt.
