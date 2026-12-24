@@ -1,0 +1,399 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-01-ueberblick: sha256:8376cf6e62652ef7
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-01-ueberblick: sha256:8376cf6e62652ef7
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-01-ueberblick: sha256:8376cf6e62652ef7
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-02-wind-strom-und-bruecke
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-02-wind-strom-und-bruecke: sha256:749ca320c32110d3
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-02-wind-strom-und-bruecke
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-02-wind-strom-und-bruecke: sha256:749ca320c32110d3
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-02-wind-strom-und-bruecke
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-02-wind-strom-und-bruecke: sha256:749ca320c32110d3
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-01-03-warten-vor-den-einfahrten
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-03-warten-vor-den-einfahrten: sha256:135bc092d66fcf59
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - sec-01-03-warten-vor-den-einfahrten
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-03-warten-vor-den-einfahrten: sha256:135bc092d66fcf59
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-01-03-warten-vor-den-einfahrten
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-01-03-warten-vor-den-einfahrten: sha256:135bc092d66fcf59
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-02-01-ueberblick: sha256:9ed5fd4b8635348c
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-011
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-02-01-ueberblick: sha256:9ed5fd4b8635348c
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-02-01-ueberblick: sha256:9ed5fd4b8635348c
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-013
+  kind: structure
+  scope:
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-02-02-nidri-und-syvota-grenzen-der-quelle: sha256:432ee0eefb2a640b
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-014
+  kind: language
+  scope:
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-02-02-nidri-und-syvota-grenzen-der-quelle: sha256:432ee0eefb2a640b
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-015
+  kind: proofreading
+  scope:
+  - sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-02-02-nidri-und-syvota-grenzen-der-quelle: sha256:432ee0eefb2a640b
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-016
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-03-01-ueberblick: sha256:b66b2589be9d18bc
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-017
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:44'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-03-01-ueberblick: sha256:b66b2589be9d18bc
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-018
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-03-01-ueberblick: sha256:b66b2589be9d18bc
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-019
+  kind: structure
+  scope:
+  - sec-03-02-thilia-und-quellenwiderspruch
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-03-02-thilia-und-quellenwiderspruch: sha256:c501d15a3ff5c04b
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-020
+  kind: language
+  scope:
+  - sec-03-02-thilia-und-quellenwiderspruch
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-03-02-thilia-und-quellenwiderspruch: sha256:c501d15a3ff5c04b
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-021
+  kind: proofreading
+  scope:
+  - sec-03-02-thilia-und-quellenwiderspruch
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-03-02-thilia-und-quellenwiderspruch: sha256:c501d15a3ff5c04b
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-022
+  kind: structure
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-04-01-ueberblick: sha256:1125a97b33b822fa
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-023
+  kind: language
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-04-01-ueberblick: sha256:1125a97b33b822fa
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-024
+  kind: proofreading
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-04-01-ueberblick: sha256:1125a97b33b822fa
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-025
+  kind: structure
+  scope:
+  - sec-04-02-formikoula-und-kabel
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-04-02-formikoula-und-kabel: sha256:ed9c6958311367aa
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-026
+  kind: language
+  scope:
+  - sec-04-02-formikoula-und-kabel
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-04-02-formikoula-und-kabel: sha256:ed9c6958311367aa
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-027
+  kind: proofreading
+  scope:
+  - sec-04-02-formikoula-und-kabel
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-04-02-formikoula-und-kabel: sha256:ed9c6958311367aa
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-028
+  kind: structure
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-05-01-ueberblick: sha256:30b6e07acc477f2e
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-029
+  kind: language
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-05-01-ueberblick: sha256:30b6e07acc477f2e
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-030
+  kind: proofreading
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-05-01-ueberblick: sha256:30b6e07acc477f2e
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-031
+  kind: structure
+  scope:
+  - sec-05-02-astakos-mytikas-und-palairos
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-05-02-astakos-mytikas-und-palairos: sha256:3aa83ea9b14de02f
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-032
+  kind: language
+  scope:
+  - sec-05-02-astakos-mytikas-und-palairos
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-05-02-astakos-mytikas-und-palairos: sha256:3aa83ea9b14de02f
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
+- id: pr-033
+  kind: proofreading
+  scope:
+  - sec-05-02-astakos-mytikas-und-palairos
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 7fd3249bb9935f3089781a2c7b7bde23af576048
+  digests:
+    sec-05-02-astakos-mytikas-und-palairos: sha256:3aa83ea9b14de02f
+  report: editorial/lektorat-rundum-2026-12-24.md
+  notes: 0
