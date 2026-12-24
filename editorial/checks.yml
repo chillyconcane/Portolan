@@ -1,0 +1,81 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+  - sec-02-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
+  - sec-03-01-ueberblick
+  - sec-03-02-reservat-und-ruhebereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:11'
+  commit: 3a2e1ef
+  digests:
+    sec-01-01-ueberblick: sha256:aa311d4ffa6de201
+    sec-01-02-windstrom-und-verkehrsfuehrung: sha256:2d01ee4c90222a4e
+    sec-02-01-ueberblick: sha256:c6c06272065c3cfd
+    sec-02-02-hafenraeume-und-ankerflaechen: sha256:421dd472c7c0a15c
+    sec-03-01-ueberblick: sha256:5d5b30c089859c0a
+    sec-03-02-reservat-und-ruhebereiche: sha256:2da1269d9f84708f
+    sec-04-01-ueberblick: sha256:2efbcbbf13e5b1c0
+    sec-04-02-les-moines-und-die-kueste-nach-nordwesten: sha256:76b218d0b69cedf6
+  report: editorial/lektorat-strukturlektorat-2026-12-24.md
+  notes: 10
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+  - sec-02-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
+  - sec-03-01-ueberblick
+  - sec-03-02-reservat-und-ruhebereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:11'
+  commit: 3a2e1ef
+  digests:
+    sec-01-01-ueberblick: sha256:aa311d4ffa6de201
+    sec-01-02-windstrom-und-verkehrsfuehrung: sha256:2d01ee4c90222a4e
+    sec-02-01-ueberblick: sha256:c6c06272065c3cfd
+    sec-02-02-hafenraeume-und-ankerflaechen: sha256:421dd472c7c0a15c
+    sec-03-01-ueberblick: sha256:5d5b30c089859c0a
+    sec-03-02-reservat-und-ruhebereiche: sha256:2da1269d9f84708f
+    sec-04-01-ueberblick: sha256:2efbcbbf13e5b1c0
+    sec-04-02-les-moines-und-die-kueste-nach-nordwesten: sha256:76b218d0b69cedf6
+  report: editorial/lektorat-sprachlektorat-2026-12-24.md
+  notes: 5
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+  - sec-02-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
+  - sec-03-01-ueberblick
+  - sec-03-02-reservat-und-ruhebereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:12'
+  commit: 3a2e1ef
+  digests:
+    sec-01-01-ueberblick: sha256:aa311d4ffa6de201
+    sec-01-02-windstrom-und-verkehrsfuehrung: sha256:2d01ee4c90222a4e
+    sec-02-01-ueberblick: sha256:c6c06272065c3cfd
+    sec-02-02-hafenraeume-und-ankerflaechen: sha256:421dd472c7c0a15c
+    sec-03-01-ueberblick: sha256:5d5b30c089859c0a
+    sec-03-02-reservat-und-ruhebereiche: sha256:2da1269d9f84708f
+    sec-04-01-ueberblick: sha256:2efbcbbf13e5b1c0
+    sec-04-02-les-moines-und-die-kueste-nach-nordwesten: sha256:76b218d0b69cedf6
+  report: editorial/lektorat-schlusskorrektur-2026-12-24.md
+  notes: 2
