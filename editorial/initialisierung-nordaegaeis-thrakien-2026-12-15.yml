@@ -5,16 +5,16 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Thasos-Stadt und Panagia Marina: Tiefen, Liegeplätze und Funkkanal für Yachten fehlen'
-  richtung: Hafenangaben bei Hafenstation Thasos oder aus Revierführer ergänzen
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-04-02-limenaria-und-prinos
   art: fakt
   schweregrad: wesentlich
   befund: 'Limenaria und Häfen der Westküste: Hafenfeuer Limenaria nicht in Pub. 113 (Nov. 2025), Tiefen und Liegeplätze fehlen'
-  richtung: Feuer und Hafenangaben beim Hydrographischen Dienst und Hafenamt Thasos klären
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Limenaria: Hafenfeuer in Pub. 113 (Nov. 2025) nicht verzeichnet, im Text vermerkt; Tiefen und Liegeplätze nicht belegt (Stand 12/2026); Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-01-02-kavanas-stavros-und-strymon

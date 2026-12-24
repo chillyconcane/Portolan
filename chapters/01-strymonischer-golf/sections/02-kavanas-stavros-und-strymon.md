@@ -38,7 +38,7 @@ Asprovalta liegt 3,2 sm nördlich von Stavros; eine auffällige Kirche steht nah
 
 ### Strymon
 
-Der Strymon (40°47′N 23°51′E) mündet in den Nordteil des Golfs. 1,5 sm landeinwärts überspannt ihn eine Brücke, am Westufer der Mündung liegt Nea Kerdylia. 1986 war der Fluss bis auf einen flachen Bootskanal versandet, und vor der Mündung lagen Austernkulturen. In der Bucht von Stomio nahe der Mündung zeigt ein Feuer Fl G 2s, 5 m, 3 sm (Stand 2025). Der heutige Zustand der Mündung ist hier noch nicht beschrieben.
+Der Strymon (40°47′N 23°51′E) mündet in den Nordteil des Golfs. 1,5 sm landeinwärts überspannt ihn eine Brücke, am Westufer der Mündung liegt Nea Kerdylia. 1986 war der Fluss bis auf einen flachen Bootskanal versandet, und vor der Mündung lagen Austernkulturen. In der Bucht von Stomio nahe der Mündung zeigt ein Feuer Fl G 2s, 5 m, 3 sm (Stand 2025). Der heutige Zustand der Mündung ist nicht belegt (Stand 12/2026).
 
 ### Karyani
 
