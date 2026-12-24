@@ -12550,7 +12550,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6194,
+        "words": 6520,
         "sections": {
           "total": 27,
           "open": 0,
@@ -12607,20 +12607,23 @@
               "written": 27,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 6520,
+            "sections": {
+              "total": 27,
+              "open": 0,
+              "written": 27,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:53:22+01:00",
-      "last_commit": "Merge pull request #2918 from chillyconcane/claude/project-thread-y1jkfh-test-apulien",
+      "updated_at": "2026-12-24T06:20:48+01:00",
+      "last_commit": "Merge pull request #3045 from chillyconcane/claude/haefen-b-001-apulien-2026-12-24",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
