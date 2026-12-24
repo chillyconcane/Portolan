@@ -115,7 +115,7 @@ structure:
     public: true
     title: 'Wind um Korsika: Mistral, Libeccio und Tramontane'
     path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane
-    status: approved
+    status: in_progress
     sections:
     - id: sec-02-01-ueberblick
       public: true

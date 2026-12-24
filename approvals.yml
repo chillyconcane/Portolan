@@ -523,3 +523,17 @@ entries:
   by: claude
   commit: a0ea48cf216c93826ef1f090812eaddfce5448fb
   note: 'Q7 E12: Text ergänzt, Kapitelfreigabe zurückgenommen'
+- kind: section
+  id: sec-02-03-mistral-und-tramontane
+  action: revoked
+  at: '2026-12-24T22:30:00Z'
+  by: claude
+  commit: b035465245d76ab5825f82a557a02b1289526612
+  note: 'Q2.2 Korsika: Text ergänzt (Vermerk nicht belegt), Abschnittsfreigabe zurückgenommen'
+- kind: chapter
+  id: ch-02-wind-um-korsika-mistral-libeccio-und-tramontane
+  action: revoked
+  at: '2026-12-24T22:30:00Z'
+  by: claude
+  commit: b035465245d76ab5825f82a557a02b1289526612
+  note: 'Q2.2 Korsika: Text ergänzt, Kapitelfreigabe zurückgenommen'

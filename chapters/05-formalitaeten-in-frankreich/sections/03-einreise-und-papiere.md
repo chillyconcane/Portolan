@@ -25,6 +25,8 @@ Innerhalb von Schengen keine Grenzkontrolle; aus Drittstaaten Grenzübergangsste
 
 **Faktenabgleich 23.12.2026 (b-005):** Vorübergehende Verwendung nach den FAQ der EU-Kommission (`src-web-ec-faq-private-boats`), Art. 217 Buchst. e UCC-DA, Art. 251 Abs. 3 UZK; Versicherung nach Figaro Nautisme mit MAIF, 12.12.2022 (`src-web-figaronautisme-assurance-2022`); Führerscheine nach dem Meeresministerium (`src-web-mer-permis-plaisance`). Yachten unter fremder Flagge nach Art. L5241-1-1 Code des transports, in Kraft seit 22.06.2016 (`src-legal-code-transports-l5241-1-1`); Flaggenstaatsregel für Nichtansässige im Umkehrschluss.
 
+**Fakten Q2.2 24.12.2026 (b-002):** Versicherung und Führerscheine standen schon im oberen Teil des Abschnitts (Faktenabgleich 23.12.2026, `src-web-figaronautisme-assurance-2022`, `src-web-mer-permis-plaisance`); der Schlusssatz widersprach dem und verweist jetzt dorthin.
+
 ## Manuskript
 
 Wer aus einem anderen Schengen-Staat kommt, etwa aus Spanien oder Italien, wird an der Grenze nicht kontrolliert. Yachten unter der Flagge eines EU-Staats mit EU-Bürgern an Bord melden sich bei keiner Behörde an. Crews aus Drittstaaten suchen Grenzpolizei (Police aux frontières, PAF) und Zoll auf, werden dort aber meist nicht nach Papieren gefragt (Stand Mai 2025).
@@ -39,8 +41,8 @@ Eine Versicherungspflicht für Sportboote besteht in Frankreich nicht. Für Sege
 
 Da auch Italien zum Schengen-Raum gehört, verlangt die Fahrt nach Sardinien keine besonderen Formalitäten. Wer in den Gewässern des Nationalparks La Maddalena fahren, festmachen oder ankern will, braucht ein Ticket des Parks (Abschnitt 6.4).
 
-Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die korsischen Häfen ist nicht ermittelt.
+Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die korsischen Häfen ist nicht belegt (Stand 12/2026).
 
 ### Vorübergehende Verwendung ausländischer Yachten
 
-Eine Yacht unter der Flagge eines Drittstaats, deren Eigner außerhalb der EU wohnt, darf bis zu 18 Monate lang zu privaten Zwecken in der EU genutzt werden, ohne dass Einfuhrabgaben und Mehrwertsteuer anfallen. Das Fahrzeug bleibt dabei im Zollverfahren der vorübergehenden Verwendung; vermieten darf man es in dieser Zeit nicht. Wird die Frist überschritten oder wohnt ein Nutzer in der EU, wird die Mehrwertsteuer fällig, in Frankreich 20 % des Werts. Ob eine Versicherungspflicht für ausländische Yachten besteht und ob ausländische Führerscheine anerkannt werden, hat das Buch nicht ermittelt.
+Eine Yacht unter der Flagge eines Drittstaats, deren Eigner außerhalb der EU wohnt, darf bis zu 18 Monate lang zu privaten Zwecken in der EU genutzt werden, ohne dass Einfuhrabgaben und Mehrwertsteuer anfallen. Das Fahrzeug bleibt dabei im Zollverfahren der vorübergehenden Verwendung; vermieten darf man es in dieser Zeit nicht. Wird die Frist überschritten oder wohnt ein Nutzer in der EU, wird die Mehrwertsteuer fällig, in Frankreich 20 % des Werts. Zur Versicherung und zu ausländischen Führerscheinen siehe oben in diesem Abschnitt.
