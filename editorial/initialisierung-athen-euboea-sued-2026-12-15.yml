@@ -36,6 +36,6 @@ befunde:
   art: buchweit
   schweregrad: gering
   befund: '4 Orte ohne Position: Kavaliani, Kap Bourtzi, Festung Evripou, Vourkari.'
-  richtung: Positionen aus Seekarte ergänzen.
+  richtung: 'Positionen aus Seekarte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 15.9 und 15.15 nennen für Kavaliani, Kap Bourtzi, Festung Evripou und Vourkari keine eigenen Koordinaten. Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
