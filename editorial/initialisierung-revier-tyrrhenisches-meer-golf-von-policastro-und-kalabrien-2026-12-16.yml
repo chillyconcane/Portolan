@@ -5,17 +5,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Häfen Scario, Policastro, Sapri und Maratea: Tiefen, Liegeplätze und Funkkanal für Sportboote fehlen.'
-  richtung: Hafenangaben aus aktueller Quelle ergänzen.
+  richtung: 'Hafenangaben aus aktueller Quelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Ortsnamen nach heutiger Schreibung gesetzt (Cipollina, Acquappesa); Pub. 131 schreibt Cipolina, Aquapessa.
-  richtung: Schreibung an Seekarte prüfen.
+  richtung: 'Schreibung an Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Acquappesa ist der amtliche Gemeindename (ISTAT 078002; Pub. 131 schreibt Aquapessa), im Text richtig. Für Cipollina (Pub. 131: Cipolina) liegt keine amtliche Schreibung vor, die Seekarte fehlt.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -29,18 +29,18 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Vibo Valentia Marina: Sportbootliegeplätze und Marinas fehlen; Ankerplätze A bis N nur für Berufsschifffahrt.'
-  richtung: Marinas und Liegeplätze ergänzen.
+  richtung: 'Marinas und Liegeplätze ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Hafen Tropea nur mit Molenfeuer; Tiefen, Liegeplätze und Zufahrt über die Bank mit 2 bis 3 m fehlen. Ortsname Briatico
     nach heutiger Schreibung (Pub. 131: Briatco).'
-  richtung: Hafenangaben ergänzen, Zufahrt prüfen.
+  richtung: 'Hafenangaben ergänzen, Zufahrt prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Briatico ist der amtliche Gemeindename (ISTAT 102003; Pub. 131 schreibt Briatco), im Text richtig. Hafen Tropea: Pub. 131 nennt keine Tiefen oder Liegeplätze, die Zufahrt über die Bank mit 2 bis 3 m ist nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-05-01-ueberblick
   art: fakt
