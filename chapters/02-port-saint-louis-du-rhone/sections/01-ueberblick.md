@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 163–164; 9.18, S. 166; Feuer Pub. 113 (Nov. 2025) Nr. 6404, 6408. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Port-Saint-Louis nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026). Keine Freigabe.
+
 ## Manuskript
 
 ### Port-Saint-Louis-du-Rhône
@@ -49,3 +51,9 @@ Feuer (alle Stand 2025): Canal Saint-Louis, Südmole Q WR, Feuerhöhe 14 m, Trag
 ### Port de Carteau
 
 Der kleine Hafen an der Südwestseite des Golfs, 0,5 sm südlich der Einfahrt in den Canal Saint-Louis, dient vor allem der Fischerei. Ein Richtfeuer zeigt die Einfahrt an.
+
+#### Hafenbüro und Liegeplätze (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Das Hafenbüro liegt am Quai des Commandants Favier (Tel. +33 4 42 86 39 11, UKW 9, Bürozeiten saisonabhängig). Der Hafen ist geschützt gegen Wind und Seegang; die Wassertiefe beträgt 6 bis 7 m, die Gastplätze liegen am Ponton A. Betreiber ist die Société publique locale Nautisme Mer et Développement Port Saint-Louis Provence. Wer vom Rhône einfährt, meldet sich zuerst bei der Schleuse (siehe Abschnitt 2.2).
