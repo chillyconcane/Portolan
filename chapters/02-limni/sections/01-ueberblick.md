@@ -30,4 +30,4 @@ Das Terminal Psachna (38°34′N 23°36′E) liegt 3,5 sm ostsüdöstlich von Ka
 
 ### Limni
 
-Die kleine Bucht von Limni (Ormos Limnis, 38°46′N 23°19′E) an der Ostseite des Golfs ist ausgesetzt. Hinter dem Ort Limni am Buchtkopf steigen steile Hügel an. Eine Fabrik mit auffälligem Schornstein steht 2 sm südöstlich des Orts; Fahrzeuge ankern dicht vor ihr und machen das Heck am Ufer fest. Die Westspitze der Bucht zeigt Fl W 1,5s, 26 m, 5 sm (Stand 2025).
+Die kleine Bucht von Limni (Ormos Limnis, 38°46′N 23°19′E) an der Ostseite des Golfs ist ausgesetzt. Hinter dem Ort Limni am Buchtkopf steigen steile Hügel an. Eine Fabrik mit auffälligem Schornstein steht 2 sm südöstlich des Orts; Fahrzeuge ankern dicht vor ihr und machen das Heck am Ufer fest; Liegeplätze und Tiefen im Ort sind nicht belegt (Stand 12/2026). Die Westspitze der Bucht zeigt Fl W 1,5s, 26 m, 5 sm (Stand 2025).

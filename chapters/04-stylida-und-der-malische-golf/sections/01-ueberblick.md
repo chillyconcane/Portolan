@@ -50,7 +50,7 @@ Kap Knimis, eine niedrige, vorspringende Spitze, liegt 1 sm südlich von Strongy
 
 ### Kammena Vourla
 
-Im Dorf Kammena Vourla, 2 sm westsüdwestlich des Feuers Kap Knimis, steht ein auffälliges Hotel. Die Marina zeigt am Kopf der Nordostmole Fl R 4s, 7 m, 6 sm, am Kopf der Südwestmole Fl G 4s, 8 m, 6 sm (Stand 2025).
+Im Dorf Kammena Vourla, 2 sm westsüdwestlich des Feuers Kap Knimis, steht ein auffälliges Hotel. Die Marina (Liegeplätze und Tiefen nicht belegt, Stand 12/2026) zeigt am Kopf der Nordostmole Fl R 4s, 7 m, 6 sm, am Kopf der Südwestmole Fl G 4s, 8 m, 6 sm (Stand 2025).
 
 ### Malischer Golf
 

@@ -421,3 +421,20 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-hnhs-navwarns
+  type: webpage
+  title: 'Navwarns'
+  author:
+  - literal: Hellenic Navy Hydrographic Service (HNHS)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://hnhs.gr/en/services/navwarns
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
