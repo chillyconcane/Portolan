@@ -45,6 +45,6 @@ Erledigt im Lektorat: Alle Zahlen-, Feuer- und Ortsangaben der Abschnitte 1.1 bi
 - Strukturlektorat mit Ausführlichkeit: Kapitel 1 und 2 bestanden mit Hinweisen (b-002, b-001), Kapitel 3, 4, 5 bestanden.
 - Sprachlektorat: alle fünf Kapitel bestanden (Stimme einheitlich, keine KI-Muster, keine Dreierreihen, keine Moral am Absatzende).
 - Schlusskorrektur: alle fünf Kapitel bestanden nach den Korrekturen oben.
-- Bandbeschreibung (`project.description`, `description_short`): 677 Zeichen, ohne interne Hinweise und Platzhalter, Orte stimmen mit dem Buch überein; geprüft ohne Befund.
+- Bandbeschreibung (`project.description`, `description_short`): 561 Zeichen, ohne interne Hinweise und Platzhalter, Orte stimmen mit dem Buch überein; geprüft ohne Befund.
 
 Nicht getan: Abschlüsse (Q8.5). Alle Abschnitte bleiben offen (Status revision), weil die Faktenpunkte noch nicht abgeschlossen sind und die Hinweise offen sind.
