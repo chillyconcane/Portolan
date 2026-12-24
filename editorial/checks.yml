@@ -1,0 +1,109 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-02-aeusserer-golf-und-kaps
+  - sec-02-01-ueberblick
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  - sec-04-01-ueberblick
+  - sec-04-02-sykia-und-adolo
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  - sec-06-02-stratoni-und-erzverladung
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 550348146f7e309e85d7c15a35018704de83d64c
+  digests:
+    sec-01-02-aeusserer-golf-und-kaps: sha256:bd2bf8e288d89a38
+    sec-02-01-ueberblick: sha256:60b2fd7194617fa6
+    sec-02-02-toroni-und-die-westlichen-aussengefahren: sha256:08be2b9af88d5cce
+    sec-04-01-ueberblick: sha256:18dbeea508e27817
+    sec-04-02-sykia-und-adolo: sha256:e834ea9719a4123d
+    sec-05-01-ueberblick: sha256:ec3c8478f3c0052b
+    sec-06-01-ueberblick: sha256:16f3d5b73b4c42e4
+    sec-06-02-stratoni-und-erzverladung: sha256:0605491a9a25211f
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 7
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-05-02-ammouliani-und-provlakas
+  date: '2026-12-24'
+  result: failed
+  time: '22:49'
+  commit: 550348146f7e309e85d7c15a35018704de83d64c
+  digests:
+    sec-01-01-ueberblick: sha256:98cf3d9b85cb23d4
+    sec-03-01-ueberblick: sha256:3092bfaa5ed05ad6
+    sec-05-02-ammouliani-und-provlakas: sha256:6efa0303957e08f0
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 7
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-02-aeusserer-golf-und-kaps
+  - sec-02-01-ueberblick
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  - sec-04-01-ueberblick
+  - sec-04-02-sykia-und-adolo
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  - sec-06-02-stratoni-und-erzverladung
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-05-02-ammouliani-und-provlakas
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 550348146f7e309e85d7c15a35018704de83d64c
+  digests:
+    sec-01-01-ueberblick: sha256:98cf3d9b85cb23d4
+    sec-01-02-aeusserer-golf-und-kaps: sha256:bd2bf8e288d89a38
+    sec-02-01-ueberblick: sha256:60b2fd7194617fa6
+    sec-02-02-toroni-und-die-westlichen-aussengefahren: sha256:08be2b9af88d5cce
+    sec-03-01-ueberblick: sha256:3092bfaa5ed05ad6
+    sec-04-01-ueberblick: sha256:18dbeea508e27817
+    sec-04-02-sykia-und-adolo: sha256:e834ea9719a4123d
+    sec-05-01-ueberblick: sha256:ec3c8478f3c0052b
+    sec-05-02-ammouliani-und-provlakas: sha256:6efa0303957e08f0
+    sec-06-01-ueberblick: sha256:16f3d5b73b4c42e4
+    sec-06-02-stratoni-und-erzverladung: sha256:0605491a9a25211f
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 7
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-01-02-aeusserer-golf-und-kaps
+  - sec-02-01-ueberblick
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  - sec-04-01-ueberblick
+  - sec-04-02-sykia-und-adolo
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  - sec-06-02-stratoni-und-erzverladung
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-05-02-ammouliani-und-provlakas
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 550348146f7e309e85d7c15a35018704de83d64c
+  digests:
+    sec-01-01-ueberblick: sha256:98cf3d9b85cb23d4
+    sec-01-02-aeusserer-golf-und-kaps: sha256:bd2bf8e288d89a38
+    sec-02-01-ueberblick: sha256:60b2fd7194617fa6
+    sec-02-02-toroni-und-die-westlichen-aussengefahren: sha256:08be2b9af88d5cce
+    sec-03-01-ueberblick: sha256:3092bfaa5ed05ad6
+    sec-04-01-ueberblick: sha256:18dbeea508e27817
+    sec-04-02-sykia-und-adolo: sha256:e834ea9719a4123d
+    sec-05-01-ueberblick: sha256:ec3c8478f3c0052b
+    sec-05-02-ammouliani-und-provlakas: sha256:6efa0303957e08f0
+    sec-06-01-ueberblick: sha256:16f3d5b73b4c42e4
+    sec-06-02-stratoni-und-erzverladung: sha256:0605491a9a25211f
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 7

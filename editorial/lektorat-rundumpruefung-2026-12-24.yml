@@ -98,6 +98,8 @@ befunde:
   richtung: Kein Strecken ohne neue Quelle; hindert das Bestehen nicht.
   status: entschieden
 - id: b-014
+  abschnitt: book
+  art: buchweit
   schweregrad: gering
   befund: 'Bandbeschreibung (401 Zeichen): ohne Platzhalter und interne Hinweise, Fakten stimmen mit den Abschnitten.'
   richtung: Bestanden, keine Änderung.
