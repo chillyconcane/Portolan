@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Wrack nördlich Le Barcarès: Das auf dem Strand liegende Schiff Lydia ist belegt (seit 1967 gestrandet, Gemeinde Le Barcarès, Besichtigung als Ausstellungsschiff, regionale Tourismusseiten, Abruf 23.12.2026), jedoch ohne Angabe einer Beleuchtung; Gleichsetzung mit dem Wrack aus Pub. 131 nicht belegt. Befund b-004 bleibt offen. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Sainte-Marie-la-Mer und Port Leucate ergänzt nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026); Barcarès nicht belegt (Stand 12/2026). Keine Freigabe.
+
 ## Manuskript
 
 ### Port-Barcarès
@@ -59,3 +61,13 @@ Cap Leucate ist ein auffälliges, weißliches Kap mit flacher Oberseite, das ste
 #### Feuer
 
 Cap Leucate Fl(2) W 10s, Feuerhöhe 66 m, Tragweite 20 sm, weißer pyramidenförmiger Turm mit rotem Kopf und grauen Kanten (Stand 2025).
+
+#### Häfen und Liegeplätze (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, nicht aus amtlichen Veröffentlichungen; Tiefen und Gastplätze meldet bei der Ankunft die Capitainerie auf UKW-Kanal 9.
+
+**Sainte-Marie-la-Mer:** Der Hafen hat 479 Liegeplätze, davon 10 für Gäste. Die Einfahrt zwischen zwei Molen ist 28 m breit; die Wassertiefe beträgt 1,5 bis 2 m. Die Zufahrt versandet im Winter, der zulässige Tiefgang liegt dann unter 1,5 m, in der Saison bei 2 m. Bei Ost-, Nordost- und Südostwind ist die Einfahrt ungeschützt. Reservierung: Tel. +33 4 68 80 51 02.
+
+**Port Barcarès:** Einfahrtstiefe, Gastplätze, Versorgung und Kontakt sind nicht belegt (Stand 12/2026).
+
+**Port Leucate:** Der Hafen hat etwa 1 400 Liegeplätze, die Einfahrt ist 75 m breit, die Wassertiefe beträgt 1,5 bis 2,5 m. Man ruft die Marina vor der Ankunft auf UKW 9 und legt an den Empfangspontons an. Bei Südostschwell ist die Einfahrt schwierig; die Tramontane kann innerhalb weniger Stunden Stärke 8 erreichen.

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.6, S. 156; Feuer Pub. 113 (Nov. 2025) Nr. 6060, 6064, 6068, 6072, 6076, 6077, 6078, 6078.5, 6080. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Argelès, Saint-Cyprien, Canet ergänzt nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026) und Hafenleitung Canet (Figaro Nautisme, 18.06.2025). Nicht amtlich; offene Einzelwerte als „nicht belegt (Stand 12/2026)“ gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Küste bis Cap Leucate
@@ -63,3 +65,13 @@ Gut 1 sm nördlich von Canet sind die Köpfe der beiden Wellenbrecher befeuert.
 #### Feuer
 
 Feuer (alle Stand 2025): Nordwellenbrecher, Kopf Fl G 4s, Feuerhöhe 5 m, Tragweite 4 sm; Südwellenbrecher, Kopf Fl R 4s, Feuerhöhe 6 m, Tragweite 6 sm, beide synchron.
+
+#### Häfen und Liegeplätze (Stand 12/2026)
+
+Die folgenden Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen. Gastplätze und Tiefen ändern sich; die Capitainerie meldet sich auf UKW-Kanal 9.
+
+**Argelès-sur-Mer:** Zwei Molen schützen den Hafen, die Einfahrt ist 35 m breit und öffnet nach Süden. Bei starkem Nordostwind ist sie schwierig, im Vorhafen liegt eine Sandbank; der größte zulässige Tiefgang beträgt 2,5 m. Der Hafen hat 891 Liegeplätze, davon 30 für Gäste, und 138 Gastbojen. In der Saison lässt sich kein Platz für denselben Tag reservieren; vor der Ankunft ruft man die Capitainerie auf UKW an und nennt Länge und Aufenthaltsdauer.
+
+**Saint-Cyprien:** Die Einfahrt ist bei Sturm aus Ost und Südost schwierig. Die Capitainerie (UKW 9, Tel. +33 4 68 21 07 98) ist in der Saison von 7 bis 20 Uhr besetzt, sonst von 7.30 bis 18 Uhr, vom 1. Oktober bis 31. Mai sonntags geschlossen. Gäste legen am Empfangsponton gegenüber der Capitainerie an; reserviert wird online oder telefonisch.
+
+**Canet-en-Roussillon:** Der Hafen hat rund 1 300 Liegeplätze und ein Trockenlager für Yachten bis 100 Fuß und 200 t (Angabe der Hafenleitung, 2025). Einfahrtstiefe, Gastplätze und Kontaktdaten sind nicht belegt (Stand 12/2026).

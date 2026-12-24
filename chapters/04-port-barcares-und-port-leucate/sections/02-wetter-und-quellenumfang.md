@@ -24,11 +24,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Quellenreferat entfernt. Belege: Pub. 131 (2025) Abschn. 9.1, S. 154; 9.5, S. 155. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Sendezeiten, Kanäle und Sonderberichte nach DIRM Méditerranée; Namen Tramontane nach Revierportal. Keine Freigabe.
+
 ## Manuskript
 
 #### Wind und Wetter im Roussillon
 
-Vorherrschend weht der Wind aus Nord und Nordwest, besonders in der stürmischen Jahreszeit im Winter. Im Sommer sind Stürme selten. Der Golfe du Lion ist für schlechtes Wetter und plötzliche Wetterwechsel bekannt. Der starke Nordwest, der Mistral, hält oft eine Woche an, im Winter bisweilen einen Monat.
+Vorherrschend weht der Wind aus Nord und Nordwest, besonders in der stürmischen Jahreszeit im Winter. Im Sommer sind Stürme selten. Der Golfe du Lion ist für schlechtes Wetter und plötzliche Wetterwechsel bekannt. Der starke Nordwest, im Roussillon Tramontane genannt, hält oft eine Woche an, im Winter bisweilen einen Monat.
 
 Zwischen Port-Vendres und Cap Leucate ist Nebel häufig, vor allem bei Ostwind.
 
@@ -39,3 +41,8 @@ Die Küstenströme setzen nach West und Südwest. Sie sind meist schwach und wer
 #### Schutzgebiete und Übungen
 
 Meeresschutzgebiete reichen von der Küste seewärts, im Roussillon vor Banyuls-sur-Mer. Im Küstenstreifen des Golfe du Lion liegen zahlreiche künstliche Fischereiriffe. Die französische Marine hält vor diesen Küsten Übungen mit Flugzeugen und Schiffen ab.
+
+#### Wetterberichte (Stand 12/2026)
+
+Das CROSS Méditerranée (La Garde) sendet dreimal täglich die Küstenwetterberichte von Météo-France auf UKW, um 7.30, 13.30 und 19.30 Uhr Ortszeit. Für die Küste von Cerbère bis Port-Camargue sendet der Sender Pic de Néoulos auf Kanal 64, der Sender Agde auf Kanal 79. Bei Wind über Stärke 7 folgt ein Sonderbericht (BMS côte), den das CROSS nach Ankündigung auf Kanal 16 auf französisch und englisch sendet, zunächst sofort und dann stündlich ab Minute 03. Für das offene Meer dient NAVTEX auf 518 kHz (international) und 490 kHz (national).
+(Direction interrégionale de la mer Méditerranée, „Diffusion de la météo et des avis urgents aux navigateurs“, Abruf 24.12.2026.)
