@@ -22,6 +22,8 @@ Koilada hinter der Insel Koiladi, zwei Fahrwasser je 0,2 sm breit, das nordöstl
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Kontaktdaten und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.22 und 12.23, S. 200 bis 201. Feuer Pub. 113 (Nov. 2025) Nr. 15160, 15161, 15164, 15172, 15174, 15210 (Aimilianos neu W 8, R 6 sm). Navwarns 352/2023 (Steg Ververoudha), 1649/2019 (Feuer Porto Cheli außer Betrieb), 259/2024 (Bau Chinitsa), alle gültig (Stand 05.12.2026). Hafenamt Porto Cheli nach Verzeichnis der Küstenwache. Keine Freigabe.
 
+**Fakten Q6.2 24.12.2026:** Porto Cheli: Revierführer (sailnboat.com) bestätigen Ankertiefen; Liegeplätze und Kaitiefen nicht belegt (Stand 12/2026). Dapia in Abschnitt 4.1 ebenso.
+
 ## Manuskript
 
 ### Koilada
@@ -40,7 +42,7 @@ Zwischen Kap Korakas und Kap Ververoudha, 2,5 sm ostsüdöstlich, liegt die Buch
 
 ### Porto Cheli
 
-Porto Cheli (37°19′N 23°09′E) öffnet sich 1,6 sm südöstlich von Kap Ververoudha als Naturhafen. Ein 0,2 sm breiter Zugang führt nach Nordosten in die Bucht mit 6 bis 10 m. Der Ort steht auf einer Landzunge an der Westseite, vor ihm ein Kleinfahrzeughafen, den vor allem örtliche Fähren und Yachten nutzen. Kleine Fahrzeuge ankern im mittleren Teil der Bucht auf 6 bis 10 m Schlick mit gutem Halt. Rundum stehen Villen und Hotels.
+Porto Cheli (37°19′N 23°09′E) öffnet sich 1,6 sm südöstlich von Kap Ververoudha als Naturhafen. Ein 0,2 sm breiter Zugang führt nach Nordosten in die Bucht mit 6 bis 10 m. Der Ort steht auf einer Landzunge an der Westseite, vor ihm ein Kleinfahrzeughafen, den vor allem örtliche Fähren und Yachten nutzen; Liegeplätze und Tiefen am Kai sind nicht belegt (Stand 12/2026). Die Ankertiefen von 6 bis 10 m bestätigen Revierführer. Kleine Fahrzeuge ankern im mittleren Teil der Bucht auf 6 bis 10 m Schlick mit gutem Halt. Rundum stehen Villen und Hotels.
 
 Die Nordseite der Einfahrt zeigt Fl W 1,5s, 22 m, 5 sm; 0,4 sm nordnordöstlich davon steht ein auffälliges Gebäude. Das Feuer an der Südostseite, Fl G 3s, 8 m, 3 sm, ist außer Betrieb (Stand Dezember 2026). Zuständig ist das Hafenamt Porto Cheli.
 

@@ -34,7 +34,7 @@ Die 22 m hohe Felsinsel Petrokaravo liegt auf einer felsigen Bank 0,7 sm nordwes
 
 ### Dapia
 
-Der Ort Spetses zieht sich rund 1 sm am Nordostufer entlang, meist kleine Häuser und enge Gassen, an der Uferfront einige größere Bauten; am Westende steht ein großes gelbes Hotel mit auffälliger Kuppel zwischen zwei Türmen. Vor dem Ort liegt der von Wellenbrechern geschützte kleine Hafen Dapia mit bis 6 m, überwiegend für kleine Fahrzeuge und Yachten. Der Kopf der Ostpier zeigt F R, 6 m, 3 sm, ist aber seit dem 16.10.2026 außer Betrieb (Stand Dezember 2026). Vor dem Ort ankert man auf 22 bis 27 m in Schlick, Sand und kleinen Korallenresten.
+Der Ort Spetses zieht sich rund 1 sm am Nordostufer entlang, meist kleine Häuser und enge Gassen, an der Uferfront einige größere Bauten; am Westende steht ein großes gelbes Hotel mit auffälliger Kuppel zwischen zwei Türmen. Vor dem Ort liegt der von Wellenbrechern geschützte kleine Hafen Dapia mit bis 6 m, überwiegend für kleine Fahrzeuge und Yachten; Liegeplätze und Hafenmeister-Angaben sind nicht belegt (Stand 12/2026). Der Kopf der Ostpier zeigt F R, 6 m, 3 sm, ist aber seit dem 16.10.2026 außer Betrieb (Stand Dezember 2026). Vor dem Ort ankert man auf 22 bis 27 m in Schlick, Sand und kleinen Korallenresten.
 
 ### Kap Fanari
 
