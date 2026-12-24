@@ -48,13 +48,13 @@ Poreti, ein kleines, steiles Inselchen von 40 m, liegt 2 sm südwestlich von Por
 
 ### Antikythira
 
-Antikythira (35°52′N 23°18′E) ist eine felsige, hügelige und kahle Insel mit einem 378 m hohen Gipfel; ihre Küsten sind steil und kaum zugänglich. Kap Kefali, die Nordspitze, bilden 220 m hohe rote Klippen. Kap Apolitares, die Südspitze, ist eine ebene, 24 m hohe Spitze mit einem auffälligen runden Turm mit Wohnhaus und Fl(2) W 15s, 40 m, 17 sm (Stand 2025).
+Antikythira (35°52′N 23°18′E) ist eine felsige, hügelige und kahle Insel mit einem 378 m hohen Gipfel; ihre Küsten sind steil und kaum zugänglich. Kap Kefali, die Nordspitze, bilden 220 m hohe rote Klippen. Kap Apolitares, die Südspitze, ist eine ebene, 24 m hohe Spitze mit einem auffälligen runden Turm mit Wohnhaus und Fl(2)W 15 s, 40 m, 17 sm (Stand 2025).
 
 Rund um Antikythira, Pori und Poreti fallen in genau gleicher Höhe, etwa 2 m über dem Wasser, waagerechte Marken ins Auge. Das Gestein ist dort 5 cm tief ausgewaschen, sodass sie wie die Hochwasserlinie an Gezeitenküsten aussehen. Im Winter steht das Wasser deutlich höher als sonst, erreicht die Marke aber nie.
 
 ### Potamos
 
-Die Bucht Ormos Potamou an der Nordküste ist der einzige Schutz der Insel. Ihre Seiten sind hoch und felsig, auf einem Hügel an der Südostseite steht ein Fort, am Buchtkopf das kleine Dorf Potamos, der Hauptort. Kap Kastro, die östliche Einfahrtsspitze, zeigt Fl W 5s, 31 m, 6 sm, die Westgrenze der Einfahrt Fl G 3s, 18 m, 3 sm (Stand 2025). Kleine Fahrzeuge ankern nahe dem Buchtkopf auf 11 bis 18 m; bei starkem Nordwind rollt allerdings schwerer, gefährlicher Schwell hinein. Ein kleiner Hafen mit Betonkai dient vor allem den Fischern und den Fähren. Tiefen und Liegeplätze des Hafens sind nicht belegt (Stand 12/2026).
+Die Bucht Ormos Potamou an der Nordküste ist der einzige Schutz der Insel. Ihre Seiten sind hoch und felsig, auf einem Hügel an der Südostseite steht ein Fort, am Buchtkopf das kleine Dorf Potamos, der Hauptort. Kap Kastro, die östliche Einfahrtsspitze, zeigt Fl.W 5 s, 31 m, 6 sm, die Westgrenze der Einfahrt Fl.G 3 s, 18 m, 3 sm (Stand 2025). Kleine Fahrzeuge ankern nahe dem Buchtkopf auf 11 bis 18 m; bei starkem Nordwind rollt allerdings schwerer, gefährlicher Schwell hinein. Ein kleiner Hafen mit Betonkai dient vor allem den Fischern und den Fähren. Tiefen und Liegeplätze des Hafens sind nicht belegt (Stand 12/2026).
 
 ### Antikythira-Straße
 

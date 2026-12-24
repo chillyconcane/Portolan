@@ -32,7 +32,7 @@ Kythira (36°15′N 23°00′E) ist eine gebirgige Vulkaninsel. Ihr Gipfel, der 
 
 ### Kap Spathi
 
-Kap Spathi, die Nordspitze, liegt 5 sm südlich von Kap Agia Maria. Bis 100 m hohe Steilwände bilden es, ein Riff liegt davor; man bleibt mindestens 0,5 sm ab. Dicht südlich der Spitze steht ein auffälliger, 25 m hoher runder Turm mit Wohnhaus und Fl(3) W 30s, 114 m, 20 sm (Stand 2025).
+Kap Spathi, die Nordspitze, liegt 5 sm südlich von Kap Agia Maria auf Elafonisos. Es besteht aus bis zu 100 m hohen Steilwänden, ein Riff liegt davor; man bleibt mindestens 0,5 sm ab. Dicht südlich der Spitze steht ein auffälliger, 25 m hoher runder Turm mit Wohnhaus und Fl(3)W 30 s, 114 m, 20 sm (Stand 2025).
 
 ### Kap Armenopetra
 
@@ -50,9 +50,9 @@ Die Lindo-Inseln (36°12′N 22°54′E), zwei von Felsen gesäumte Inselchen, l
 
 Kap Trachilos (36°08′N 23°00′E), die Südspitze von Kythira, ist das Ende einer schmalen Landzunge. Dicht östlich davon öffnet sich die kleine, nach Süden offene Bucht von Kapsali, ein natürlicher Hafen. Bei starkem Wind zwischen Südost und Südwest ist sie unsicher.
 
-Der flache Gipfel des Kapsali, 477 m hoch, steht 1,7 sm nordwestlich der Bucht; an seiner Nordwestschulter liegt ein auffälliges Kloster. Dicht nördlich der Bucht trägt ein 322 m hoher Hügel ein weißes Haus. Auf Kap Grosso, der östlichen Einfahrtsspitze, steht eine auffällige weiße Mühle. Die Stadt Kythira mit ihrer großen Festung steht an der Nordwestseite der Bucht und fällt weithin auf; davor liegt ein Kleinfahrzeughafen, der nach der Tourismusseite der Insel bis zu 30 Fahrzeuge aufnimmt (`src-web-visitkythera-travel`); Yachten liegen mit dem Heck am Kai, Wasser und Strom gibt es (Revierführer, `src-web-barbaros-kythira`). Tiefen am Kai und die Plätze in Diakofti und Agia Pelagia sind nicht belegt (Stand 12/2026); vor dem Anlaufen fragt man bei der Hafenbehörde Kythira an.
+Der flache Gipfel des Kapsali, 477 m hoch, steht 1,7 sm nordwestlich der Bucht; an seiner Nordwestschulter liegt ein auffälliges Kloster. Dicht nördlich der Bucht trägt ein 322 m hoher Hügel ein weißes Haus. Auf Kap Grosso, der östlichen Einfahrtsspitze, steht eine auffällige weiße Mühle. Die Stadt Kythira mit ihrer großen Festung steht an der Nordwestseite der Bucht und fällt weithin auf; davor liegt ein Kleinfahrzeughafen, der nach Angaben der Tourismusseite der Insel bis zu 30 Fahrzeuge aufnimmt (`src-web-visitkythera-travel`); Yachten liegen mit dem Heck am Kai, Wasser und Strom gibt es (Revierführer, `src-web-barbaros-kythira`). Tiefen am Kai und die Plätze in Diakofti und Agia Pelagia sind nicht belegt (Stand 12/2026); vor dem Anlaufen fragt man bei der Hafenbehörde Kythira an.
 
-An der Ostseite der Bucht steht ein Turm mit Wohnhaus und Fl W 3s, 24 m, 10 sm, am Kopf des Piers ein Feuer F G, 10 m, 3 sm (Stand 2025). Der beste Ankerplatz liegt auf 29 m, Schlick und Sand, etwa 0,3 sm südsüdwestlich des Hafens.
+An der Ostseite der Bucht steht ein Turm mit Wohnhaus und Fl.W 3 s, 24 m, 10 sm, am Kopf des Piers ein Feuer F.G, 10 m, 3 sm (Stand 2025). Der beste Ankerplatz liegt auf 29 m, Schlick und Sand, etwa 0,3 sm südsüdwestlich des Hafens.
 
 ### Kap Kapello
 
