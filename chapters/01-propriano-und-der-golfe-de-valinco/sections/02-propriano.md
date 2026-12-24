@@ -30,7 +30,7 @@ Kleiner Hafen am Golfende mit Fähr- und Freizeitbetrieb, Fischereibecken und gr
 
 Propriano (41°41′N 8°54′E) liegt am inneren Ende des Golfe de Valinco. Die Stadt erkennt man an einer auffälligen Kirche mit viereckigem Glockenturm, die allein auf einer Anhöhe steht. Eine Mole läuft 0,2 sm nach Norden und bildet den Haupthafen, den vor allem Freizeitboote und Fähren nutzen. Im inneren Teil liegt ein Becken für Fischereifahrzeuge, dicht östlich davon eine große Marina. Das Handelsbecken hat einen 200 m langen RoRo-Liegeplatz mit 8 m Wassertiefe und einen Dalbenliegeplatz für RoRo-Schiffe bis 135 m Länge und 7 m Tiefgang.
 
-Auf dem Rocher Longo am seewärtigen Ende der Mole steht ein 17 m hoher, weißer Turm mit grünem Kopf und dem Sektorenfeuer Oc(3) WG 12s, 16 m, 15/12 sm (Stand 2025). Die Jetée Est zeigt Iso G 4s, 11 m, 10 sm, die Köpfe der inneren Wellenbrecher Fl(3) R 12s und Fl(2) G 6s (Stand 2025).
+Auf dem Rocher Longo am seewärtigen Ende der Mole steht ein 17 m hoher, weißer Turm mit grünem Kopf und dem Sektorenfeuer Oc(3)WG 12 s, 16 m, 15/12 sm (Stand 2025). Die Jetée Est zeigt Iso.G 4 s, 11 m, 10 sm, die Köpfe der inneren Wellenbrecher Fl(3)R 12 s und Fl(2)G 6 s (Stand 2025).
 
 Für Schiffe über 60 m Länge besteht Lotsenpflicht; die Lotsen kommen aus Ajaccio, sind rund um die Uhr verfügbar und steigen 2 sm westlich der Hafeneinfahrt über. Ohne Ortskenntnis ist ein Lotse für alle Schiffe ratsam; die Ankunftszeit ist mindestens 24 Stunden vorher zu melden.
 

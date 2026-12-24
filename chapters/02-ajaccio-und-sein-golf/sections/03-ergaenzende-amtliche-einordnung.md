@@ -28,9 +28,9 @@ Erneuerung der schwimmenden Anlagen mit Stegen und Verankerungen; Liegeplatzverg
 
 ### Port Charles Ornano
 
-Der Port Charles Ornano erneuert seine schwimmenden Anlagen einschließlich der Stege und Verankerungsleinen (Stand Dezember 2026). Welcher Yachtliegeplatz zugewiesen wird, richtet sich daher nach dem aktuellen Hafenplan der Hafenverwaltung. Die Angaben für Großschiffe und Reede im vorigen Abschnitt erfassen diese Änderungen im Inneren des Hafens nicht.
+Der Port Charles Ornano erneuert seine schwimmenden Anlagen einschließlich der Stege und Verankerungsleinen (Stand Dezember 2026). Welcher Yachtliegeplatz zugewiesen wird, richtet sich daher nach dem aktuellen Hafenplan der Hafenverwaltung. Die Angaben für Großschiffe und Reede in den Abschnitten 2.1 und 2.2 erfassen diese Änderungen im Inneren des Hafens nicht.
 
-Der Port Charles Ornano liegt in der Bucht rund 0,8 sm nördlich der Zitadelle; sein Hafenfeuer zeigt Fl(2) R 6s, 5 m, 4 sm (Stand 12/2026). Er hat 1.007 Liegeplätze, davon 200 für Gäste, eine 150 m breite Einfahrt und 2 bis 15 m Wassertiefe; die Einfahrt ist bei Tag und Nacht befahrbar. Bei starkem Süd- und Südwestwind ist Vorsicht geboten, bei Ost- und Südwestwind läuft Schwell in den Hafen. Das Hafenbüro erreicht man unter 04 95 22 31 98.
+Der Port Charles Ornano liegt in der Bucht rund 0,8 sm nördlich der Zitadelle; sein Hafenfeuer zeigt Fl(2)R 6 s, 5 m, 4 sm (Stand 12/2026). Er hat 1.007 Liegeplätze, davon 200 für Gäste, eine 150 m breite Einfahrt und 2 bis 15 m Wassertiefe; die Einfahrt ist bei Tag und Nacht befahrbar. Bei starkem Süd- und Südwestwind ist Vorsicht geboten, bei Ost- und Südwestwind läuft Schwell in den Hafen. Das Hafenbüro erreicht man unter 04 95 22 31 98.
 
 ### Port Tino Rossi
 

@@ -44,4 +44,4 @@ Die Baie de Cupabia öffnet sich zwischen der Pointe di Porto Pollo und dem Cap 
 
 ### Capo di Muro
 
-Das Capo di Muro (41°44′N 8°40′E), die nördliche Eingangsspitze des Golfs, liegt 2,3 sm nordnordwestlich des Cap Nero. Ein 7 m hoher, weißer, viereckiger Turm mit schwarzem Kopf zeigt Oc W 4s, 57 m, 9 sm (Stand 2025). Vor dem Kap reicht eine Bank mit weniger als 18 m Wassertiefe bis 0,5 sm nach Süd und Südwest; etwa 1 sm südlich liegt eine einzelne Felsstelle mit 11 m.
+Das Capo di Muro (41°44′N 8°40′E), die nördliche Eingangsspitze des Golfs, liegt 2,3 sm nordnordwestlich des Cap Nero. Ein 7 m hoher, weißer, viereckiger Turm mit schwarzem Kopf zeigt Oc.W 4 s, 57 m, 9 sm (Stand 2025). Vor dem Kap reicht eine Bank mit weniger als 18 m Wassertiefe bis 0,5 sm nach Süd und Südwest; etwa 1 sm südlich liegt eine einzelne Felsstelle mit 11 m.
