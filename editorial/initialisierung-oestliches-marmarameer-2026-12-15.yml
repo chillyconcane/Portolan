@@ -28,17 +28,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'B5-04: Zuordnung der Molenfeuer Yalova (Samanlı) zur Setur Yalova Marina nicht geklärt.'
-  richtung: Seekarte (Nachlauf).
+  richtung: 'Seekarte (Nachlauf). Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt Nr. 17240 „Yalova (Samanli), W. mole“ und 17244 „E. mole“ ohne Bezug zur Setur Yalova Marina; die Zuordnung zur Marina ist ohne Seekarte nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-06-03-trilye-und-zeytinbagi
   art: fakt
   schweregrad: gering
   befund: 'B5-05: Verhältnis Zeytinbağı – Trilye im Ortsregister nicht geklärt.'
-  richtung: OSM bzw. Seekarte (Nachlauf).
+  richtung: 'OSM bzw. Seekarte (Nachlauf). Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Weder Pub. 113 noch die vorhandenen Revierquellen klären das Verhältnis von Zeytinbağı und Trilye; Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-02-armutlu-und-fistikli
   art: fakt
@@ -52,8 +52,8 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: 'B5-07: Positionen geschätzt (Feuerlagen aus Pub. 113 bzw. OSM, source: estimate); 14 von 35 Orten ohne Position.'
-  richtung: Positionsprüfung im Nachlauf (research/positionsluecken.yml).
-  status: offen
+  richtung: 'Positionsprüfung im Nachlauf (research/positionsluecken.yml). Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  status: entschieden
 - id: b-008
   abschnitt: sec-05-02-gemlik-und-kursunlu
   art: fakt
