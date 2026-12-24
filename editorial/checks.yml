@@ -131,3 +131,43 @@ checks:
   commit: 945469b
   report: editorial/lektorat-struktur-nachpruefung-2026-12-23.md
   note: 'Beleg für Karte K2 (23.12.2026): Bericht aus Projektordner lektorat/korsika-1/struktur-nachpruefung-2026-12-23.md nachgetragen; Fingerabdruck der geprüften Fassung nicht gespeichert.'
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-02-03-mistral-und-tramontane
+  - sec-05-03-einreise-und-papiere
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: f4c90067073986d210b8712efe9905f5460806a7
+  digests:
+    sec-02-03-mistral-und-tramontane: sha256:df0e4a86faa165fa
+    sec-05-03-einreise-und-papiere: sha256:02f470befb094005
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: 'Q2.3: Nachprüfung der in Q2.2 geänderten Abschnitte mit Ausführlichkeit (beide ausreichend); Hinweis: 5.3 vorübergehende Verwendung doppelt.'
+  notes: 1
+- id: pr-006
+  kind: language
+  scope:
+  - sec-02-03-mistral-und-tramontane
+  - sec-05-03-einreise-und-papiere
+  date: '2026-12-24'
+  result: passed
+  commit: f4c90067073986d210b8712efe9905f5460806a7
+  digests:
+    sec-02-03-mistral-und-tramontane: sha256:df0e4a86faa165fa
+    sec-05-03-einreise-und-papiere: sha256:02f470befb094005
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: 'Q2.3: Nachprüfung der in Q2.2 geänderten Abschnitte.'
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-02-03-mistral-und-tramontane
+  - sec-05-03-einreise-und-papiere
+  date: '2026-12-24'
+  result: passed
+  commit: f4c90067073986d210b8712efe9905f5460806a7
+  digests:
+    sec-02-03-mistral-und-tramontane: sha256:df0e4a86faa165fa
+    sec-05-03-einreise-und-papiere: sha256:02f470befb094005
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: 'Q2.3: Nachprüfung der in Q2.2 geänderten Abschnitte.'
