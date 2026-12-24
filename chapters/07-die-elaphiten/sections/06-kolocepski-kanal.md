@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Koločepski kanal (42°42'N, 17°58'E) zieht von Rt Bat bei Dubrovnik nach NW zwischen dem Festland und der Inselkette. Er ist zu jeder Jahreszeit leicht zugänglich und bietet fast auf ganzer Länge guten Ankergrund, weil er gegen NO und SW geschützt ist. Zugänge sind die Velika vrata im Süden, die Lopudska vrata in der Mitte und der Veliki Vratnik im Norden.
 
-Fahrzeugen über 500 BRT, Fahrzeugen mit gefährlichen Stoffen und nicht als gasfrei erklärten Fahrzeugen ist die Fahrt durch den Kanal verboten. Öltanker dürfen ihn ausnahmsweise vom 1. Oktober bis 31. März mit Lotse und vorheriger Genehmigung befahren (Seehandbuch, Berichtigungsstand 2024).
+Nach Art. 55 des Pravilnik o sigurnosti pomorske plovidbe (bereinigte Fassung, Stand NN 52/2025) ist die Fahrt durch den Koločepski kanal nördlich der Linie Rt Vratnik – Rt Biskup (Jakljan) – Rt Kuk (Lopud) – Feuer Rt Bat (Luka Zaton) für Frachtschiffe ab 500 BRZ, für alle Tanker und für Schiffe mit gefährlichen, schädlichen oder umweltbelastenden Stoffen verboten, ausgenommen Schiffe im öffentlichen Küstenlinienverkehr. Eine Ausnahme mit Lotsen und VTS-Genehmigung sieht die Verordnung nur für den Pelješki kanal vor. Die ältere Angabe des Seehandbuchs (Berichtigungsstand 2024) mit einer Ausnahme für Öltanker vom 1. Oktober bis 31. März gilt damit nicht mehr. Für Sportboote und Yachten gilt das Verbot nicht.
 
 ### Luka Slano
 
