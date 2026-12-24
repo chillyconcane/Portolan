@@ -34,4 +34,4 @@ Durch die Straße laufen mehrere Seekabel, auch Stromkabel; in ihrer Nähe sind 
 
 ### Capo Pertusato
 
-Capo Pertusato, die Südspitze Korsikas, liegt 1,7 sm westlich der Punta di u Sperone. Dicht südlich liegt die Île Saint-Antoine mit einer Kapelle. 0,2 sm ostnordöstlich des Kaps steht ein 17 m hoher Turm mit dem großen Feuer Fl(2) W 10s, 100 m, 25 sm (Stand 2025), 0,5 sm nordwestlich davon eine Signalstation. Etwa 0,4 sm westsüdwestlich der Punta di u Sperone liegt die Untiefe Le Prêtre mit 4,6 m, durch eine Bake bezeichnet.
+Capo Pertusato, die Südspitze Korsikas, liegt 1,7 sm westlich der Punta di u Sperone. Dicht südlich liegt die Île Saint-Antoine mit einer Kapelle. 0,2 sm ostnordöstlich des Kaps steht ein 17 m hoher Turm mit dem großen Feuer Fl(2)W 10 s, 100 m, 25 sm (Stand 2025), 0,5 sm nordwestlich davon eine Signalstation. Etwa 0,4 sm westsüdwestlich der Punta di u Sperone liegt die Untiefe Le Prêtre mit 4,6 m, durch eine Bake bezeichnet.

@@ -26,11 +26,11 @@ Cap de Feno mit Richtfeuer, Tonnara-Inselchen, Ventilegne mit Felsbank, Baie de 
 
 ### Cap de Feno
 
-Das Cap de Feno, der nordwestliche Eingangspunkt der Straße von Bonifacio, liegt unter einem Grat, der 1,5 sm nach Ostnordost läuft und drei auffällige Gipfel trägt; auf dem östlichen, 219 m hoch, steht die Croix de la Trinité. Ein 12 m hoher, weißer, viereckiger Turm mit schwarzem Kopf trägt das Richtfeuer Dir Fl(4) WR 15s, 23 m, 10/7 sm (Stand 2025). 2 sm nördlich liegen dicht vor der Küste die Îles de la Tonnara, die größte mit einer Steinpyramide. Der kleine Golfo de Ventilegne öffnet sich zwischen den Tonnara-Inseln und der Punta de Ventilegne; vor seinem Nord- und Ostufer liegt eine Felsbank.
+Das Cap de Feno, der nordwestliche Eingangspunkt der Straße von Bonifacio, liegt unter einem Grat, der 1,5 sm nach Ostnordost läuft und drei auffällige Gipfel trägt; auf dem östlichen, 219 m hoch, steht die Croix de la Trinité. Ein 12 m hoher, weißer, viereckiger Turm mit schwarzem Kopf trägt das Richtfeuer Dir.Fl(4)WR 15 s, 23 m, 10/7 sm (Stand 2025). 2 sm nördlich liegen dicht vor der Küste die Îles de la Tonnara, die größte mit einer Steinpyramide. Der kleine Golfo de Ventilegne öffnet sich zwischen den Tonnara-Inseln und der Punta de Ventilegne; vor seinem Nord- und Ostufer liegt eine Felsbank.
 
 ### Figari
 
-Die Baie de Figari öffnet sich zwischen der Punta de Ventilegne und der Pointe de Figari, 2 sm westnordwestlich. Die Tour de Figari steht auf einem Felshaufen am Westufer, 1 sm nordöstlich der Pointe de Figari, und ist vor dem Hintergrund schwer auszumachen. Die Bucht bietet mit Ortskenntnis guten Ankergrund außer bei Südwestwind, Sand und Schlick mit mäßig gutem Halt. Der beste Platz liegt geschützt vor Nordwest etwa 0,1 sm ostsüdöstlich der Tour de Figari auf 16 m Kraut. Ein Sektorenfeuer am Steg von Caldarello zeigt Q WRG, 7/6/6 sm (Stand 2025), und führt in die Bucht. Dicht vor der Bucht liegt ein Übungsgebiet für Wasserflugzeuge.
+Die Baie de Figari öffnet sich zwischen der Punta de Ventilegne und der Pointe de Figari, 2 sm westnordwestlich. Die Tour de Figari steht auf einem Felshaufen am Westufer, 1 sm nordöstlich der Pointe de Figari, und ist vor dem Hintergrund schwer auszumachen. Die Bucht bietet mit Ortskenntnis einen guten Ankerplatz außer bei Südwestwind; Sand und Schlick halten mäßig gut. Der beste Platz liegt geschützt vor Nordwest etwa 0,1 sm ostsüdöstlich der Tour de Figari auf 16 m Kraut. Ein Sektorenfeuer am Steg von Caldarello zeigt Q.WRG, 7/6/6 sm (Stand 2025), und führt in die Bucht. Dicht vor der Bucht liegt ein Übungsgebiet für Wasserflugzeuge.
 
 ### Olmeto
 
