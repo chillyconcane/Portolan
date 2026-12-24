@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-001 bleibt offen: Pub. 113 führt Nr. 22722 mit der fehlerhaften Breite „0°00,0′N“ (Länge 2°25,2′W wie Nr. 22721, Ras Kebdana); Martil und Cala Iris fehlen im Verzeichnis. Eine amtliche Liste liegt nicht vor. Text unverändert. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Chafarinas: MITECO (Merkblatt zur ZEC Chafarinas, Refugio-Nacional-de-Caza-Seite des OAPN); Beschränkungen laut ProtectedSeas Navigator (nicht amtlich). Yachtspezifische Regel nicht gefunden, nach E11 gekennzeichnet; Auslegung „genehmigungspflichtig behandeln“ ist die vorsichtige Lesart, keine belegte Vorschrift.
+
 ## Manuskript
 
 ### Restinga de Tofino und Punta Quiviana
@@ -39,6 +41,8 @@ Das 40 m hohe Kap (Ras el Ma), 26 sm ostsüdöstlich von Melilla, ist eine flach
 Feuer (alle Stand 2025): Ras Kebdana, Nordwellenbrecher Fl G; Ras Kebdana, Ostwellenbrecher Fl R.
 
 ### Islas Chafarinas
+
+Die Inseln sind spanisches Hoheitsgebiet, Nationales Jagdschutzgebiet (Refugio Nacional de Caza, Real Decreto 1115/1982) und Natura-2000-Gebiet; betreten darf sie nur, wer eine Genehmigung des spanischen Verteidigungsministeriums und der Nationalparkverwaltung hat (MITECO). Eine ausdrückliche Regel für Annäherung und Ankern von Yachten ist nicht belegt (Stand 12/2026); ein Schutzgebietsverzeichnis (ProtectedSeas, nicht amtlich) führt Ankern und Festmachen als eingeschränkt, Tauchen und Speerfischen als verboten. Yachten behandeln Ankern und Anlanden deshalb als genehmigungspflichtig und klären Annäherung vorher mit den spanischen Stellen.
 
 Die drei Inseln liegen 2 sm nördlich von Cap de l'Eau. Sie sind vulkanisch und bestehen aus weißem, verwittertem Gestein. Von Ost oder West sind sie gut zu sehen, von Nord vor dem Hinterland schwer zu unterscheiden. Isla del Congreso, die größte und westlichste, ist an der Westseite 137 m hoch, steil und zerklüftet, nach Osten sanfter; auf Punta del Faro, ihrer Südspitze, steht ein Feuer auf einem 3 m hohen Turm, 0,4 sm nördlich davon liegt ein gestrandetes Wrack. Die mittlere Isla de Isabel II, dicht östlich, ist 40 m hoch; nahe der Mitte ihrer Nordseite steht der Torre de la Conquista mit einer auffälligen Uhr, dazu viele große Gebäude mit einem Krankenhaus. Das Hauptfeuer steht nahe der Nordwestspitze auf einem 18 m hohen Bauwerk. Isla del Rey, die östliche Insel, ist 31 m hoch und über einen teils zerstörten Wellenbrecher mit Isabel II verbunden.
 
