@@ -39,3 +39,7 @@ Das Castillo de Montjuïc steht 2,7 sm nordnordöstlich der Llobregat-Mündung a
 #### Feuer und Ansteuerung
 
 Das hohe Land hinter dem Montjuïc gibt ein gutes Radarecho. Die Feuer der Wellenbrecher gehen nachts in den Lichtern der Stadt unter und sind tagsüber zwischen den Hafenbauten schwer auszumachen. An der Südeinfahrt zeigt der Kopf des Ostwellenbrechers Fl G 5s, Feuerhöhe 16 m, Tragweite 10 sm, der Knick des Südwellenbrechers Fl R 5s, 14 m, 7 sm. Die Ansteuerungstonne vor der Südeinfahrt zeigt Mo(A) W 10s (Stand 2025).
+
+### Yachthäfen von Barcelona
+
+Die Marina Port Vell hat 151 Liegeplätze für Fahrzeuge bis 190 m und 8 m Tiefe; sie meldet sich auf UKW-Kanal 68. Der Port Olímpic nimmt Fahrzeuge bis 30 m auf und antwortet auf UKW-Kanal 9. Fahrzeuge unter 20 m dürfen größere Schiffe in den engen Fahrwassern nicht behindern. Nach einem Revierführer melden sich einlaufende Schiffe eine Stunde vor der Fahrwassertonne bei Barcelona Traffic auf UKW 10 und bei Port Control auf UKW 14; den amtlichen Wortlaut hat das Buch nicht ausgewertet. Port Fòrum und Badalona sind nicht beschrieben.
