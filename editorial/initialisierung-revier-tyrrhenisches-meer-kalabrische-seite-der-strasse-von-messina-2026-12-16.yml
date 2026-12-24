@@ -14,9 +14,9 @@ befunde:
   schweregrad: gering
   befund: 'Häfen Bagnara Calabra und Scilla: Tiefen und Liegeplätze für Sportboote fehlen; Verbotsgebiet zwischen den Baken
     Condoleo und Farazzina ohne Zweck.'
-  richtung: Hafenangaben und Zweck des Verbotsgebiets ergänzen.
+  richtung: 'Hafenangaben und Zweck des Verbotsgebiets ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 nennt für Bagnara Calabra und Scilla keine Tiefen oder Liegeplätze für Sportboote; zum Zweck des Verbotsgebiets zwischen den Baken Condoleo und Farazzina nennt keine vorhandene Quelle etwas (Stichwortsuche in Pub. 131, Stand 27.8.2026, ohne Treffer).'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-02-reggio-calabria-und-pentimele
   art: fakt
