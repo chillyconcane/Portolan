@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die tiefe Bucht zwischen Mont Boron und Cap Ferrat zieht nordwärts ein. Die NGA beschreibt guten natürlichen Schutz und bei l’Espalmador besonderen Schutz gegen Ostwind. Zugleich enthält die Ausgabe gegensätzliche Angaben: Einerseits nennt sie die Westseite als Ankerraum, andererseits verbietet sie freies Ankern und erlaubt nur Festmachen an Mooringbojen. Diese Aussagen werden nicht als freie Ankerempfehlung vereinheitlicht. Hafen- und aktuelle Zonenweisung müssen den nutzbaren Liegeplatz bestimmen.
+Die tiefe Bucht zwischen Mont Boron und Cap Ferrat zieht nordwärts ein. Die NGA beschreibt guten natürlichen Schutz und bei l’Espalmador besonderen Schutz gegen Ostwind. Zugleich enthält die Ausgabe gegensätzliche Angaben: Einerseits nennt sie die Westseite als Ankerraum, andererseits verbietet sie freies Ankern und erlaubt nur Festmachen an Mooringbojen. Eine freie Ankerempfehlung lässt sich daraus nicht ableiten. Welcher Liegeplatz nutzbar ist, bestimmen Hafenordnung und aktuelle Zonenregelung.

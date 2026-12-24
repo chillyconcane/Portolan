@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Halbinsel Saint-Hospice trägt Kapelle und Turm. Die NGA nennt vor Scaletta 6 bis 13 m über Sand mit Schlamm und Seegras, für den Hafen Saint-Jean damalige Tiefgänge bis 4 m. Beaulieu besitzt den sehr kleinen, flachen Port des Fourmis und den größeren, durch einen abgesetzten Wellenbrecher geschützten Hafen. Sperrflächen, Seegrasschutz und möglicher Löschflugzeugbetrieb begrenzen die praktische Nutzung der umliegenden Reeden.
+Die Halbinsel Saint-Hospice trägt Kapelle und Turm. Die NGA nennt vor Scaletta 6 bis 13 m über Sand mit Schlamm und Seegras, für den Hafen Saint-Jean Tiefgänge bis 4 m. Beaulieu besitzt den sehr kleinen, flachen Port des Fourmis und den größeren, durch einen abgesetzten Wellenbrecher geschützten Hafen. Sperrflächen, Seegrasschutz und möglicher Löschflugzeugbetrieb begrenzen die praktische Nutzung der umliegenden Reeden.

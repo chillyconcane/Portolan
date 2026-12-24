@@ -28,7 +28,7 @@ Amtlicher Nachlauf am 13.12.2026: Nizza: Funkanmeldung und Einfahrtsignale beleg
 
 ## Manuskript
 
-Die NGA beschreibt vier Becken mit getrennten Yacht-, Kleinfahrzeug-, Fähr- und Handelsschifffunktionen. Ihre Tiefenangaben liegen im allgemeinen Beschreibungstext teils unter den Werten der beigesetzten Kaitabelle und werden nicht zu einer eigenen garantierten Tiefe verdichtet. Südlich der Einfahrt liegen beschränkte Flächen; die Flughafenzonen wirken zusätzlich auf die westlichen Zufahrten. Die Lotsenregelung der Ausgabe gilt als datierter Stand Juli 2025.
+Die NGA beschreibt vier Becken mit getrennten Aufgaben für Yachten, Kleinfahrzeuge, Fähren und Handelsschiffe. Ihre Tiefenangaben im Beschreibungstext liegen teils unter den Werten der beigefügten Kaitabelle; das Buch fasst sie nicht zu einer garantierten Tiefe zusammen. Südlich der Einfahrt liegen beschränkte Flächen; die Flughafenzonen wirken zusätzlich auf die westlichen Zufahrten. Die Lotsenregelung entspricht dem Stand der NGA-Ausgabe vom Juli 2025.
 
 Für die Zufahrt und die Ankerflächen von Nizza gelten nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) die besonderen Regeln der Préfecture maritime für Segler und kleine Fahrzeuge: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern sie nicht, und Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; die Grenzen zeigt die Seekarte.
 
