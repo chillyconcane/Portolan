@@ -15,7 +15,7 @@ befunde:
   befund: Ortsregister mit 8 Orten angelegt; 5 mit geschätztem Übersichtspunkt, 3 ohne Position. Die Schätzungen
     sind aus der Kartenlage abgeleitet und nicht aus der Vorlage bestätigt.
   richtung: OSM-Korrekturlauf für die offenen und geschätzten Positionen; Bestätigung nur durch Peter.
-  frage: 'Nicht ermittelt (23.12.2026): Stand laut story/places.yml: 16 Orte, davon 11 mit Position aus dem Text, 5 als Schätzung aus der Kartenlage, 0 ohne Position. Die Schätzungen bleiben bis zum OSM-Korrekturlauf; Bestätigung nur durch Peter.'
+  frage: 'Browser-Nachlauf 23.12.2026: 4 geschätzte Positionen durch OpenStreetMap-Ortsmitten ersetzt (Messina, Milazzo, Patti, Capo d’Orlando; Nominatim, ODbL, Abruf 23.12.2026, Genauigkeit 500 bis 1000 m). Nicht ersetzt: Straße von Messina (Inseln, Meerengen, Berge oder in OSM nicht eindeutig; bleiben Übersichtspunkte als Schätzung). Abgleich gegen die Seekarte steht aus; Bestätigung nur durch Peter.'
   status: offen
 - id: b-003
   abschnitt: book
