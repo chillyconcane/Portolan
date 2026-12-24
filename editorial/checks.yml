@@ -129,3 +129,97 @@ checks:
   result: unknown
   report: editorial/lektorat-strukturlektorat-2026-12-23.md
   note: 'Häkchen im NACHARBEIT-Issue ohne Beleg (K2, 23.12.2026): Bericht bewertet 5.7 mit „strecken“; eine Strukturnachprüfung nach dem Strecken liegt nicht vor. Ungeprüft.'
+- id: pr-009
+  kind: structure
+  scope:
+  - sec-02-02-sommer-nordwind
+  - sec-02-03-winterhalbjahr-sued-und-suedwestwind
+  - sec-03-06-seegang
+  - sec-04-03-seekarten
+  - sec-04-04-wetterberichte
+  - sec-05-03-kreuzfahrtsteuer-tepai
+  - sec-05-04-bootsdokumente-dekpa-und-transit-log
+  - sec-05-05-versicherung-und-fuehrerschein
+  - sec-05-06-einreise-der-besatzung
+  - sec-06-01-ueberblick
+  - sec-06-06-schutzgebiete
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: ae1c6a4
+  digests:
+    sec-02-02-sommer-nordwind: sha256:57df0016100e07d6
+    sec-02-03-winterhalbjahr-sued-und-suedwestwind: sha256:3807a942ef6a8520
+    sec-03-06-seegang: sha256:cd7282fe86d9a5aa
+    sec-04-03-seekarten: sha256:179873cbd6f7237f
+    sec-04-04-wetterberichte: sha256:9f79aeb5cb7ea752
+    sec-05-03-kreuzfahrtsteuer-tepai: sha256:4b9d9bb0d9c67f67
+    sec-05-04-bootsdokumente-dekpa-und-transit-log: sha256:49a8347bfa7a60e5
+    sec-05-05-versicherung-und-fuehrerschein: sha256:9a7e1d43c1fe86bf
+    sec-05-06-einreise-der-besatzung: sha256:1aba694a6af5e203
+    sec-06-01-ueberblick: sha256:0efe99b631ec786d
+    sec-06-06-schutzgebiete: sha256:597e4de34345f545
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: 'Q6.3: Struktur mit Ausführlichkeit; strecken offen in 2.2, 2.3, 3.6, 6.6 (Q6.4)'
+  notes: 4
+- id: pr-010
+  kind: language
+  scope:
+  - sec-02-02-sommer-nordwind
+  - sec-02-03-winterhalbjahr-sued-und-suedwestwind
+  - sec-03-06-seegang
+  - sec-04-03-seekarten
+  - sec-04-04-wetterberichte
+  - sec-05-03-kreuzfahrtsteuer-tepai
+  - sec-05-04-bootsdokumente-dekpa-und-transit-log
+  - sec-05-05-versicherung-und-fuehrerschein
+  - sec-05-06-einreise-der-besatzung
+  - sec-06-01-ueberblick
+  - sec-06-06-schutzgebiete
+  date: '2026-12-24'
+  result: passed
+  commit: ae1c6a4
+  digests:
+    sec-02-02-sommer-nordwind: sha256:57df0016100e07d6
+    sec-02-03-winterhalbjahr-sued-und-suedwestwind: sha256:3807a942ef6a8520
+    sec-03-06-seegang: sha256:cd7282fe86d9a5aa
+    sec-04-03-seekarten: sha256:179873cbd6f7237f
+    sec-04-04-wetterberichte: sha256:9f79aeb5cb7ea752
+    sec-05-03-kreuzfahrtsteuer-tepai: sha256:4b9d9bb0d9c67f67
+    sec-05-04-bootsdokumente-dekpa-und-transit-log: sha256:49a8347bfa7a60e5
+    sec-05-05-versicherung-und-fuehrerschein: sha256:9a7e1d43c1fe86bf
+    sec-05-06-einreise-der-besatzung: sha256:1aba694a6af5e203
+    sec-06-01-ueberblick: sha256:0efe99b631ec786d
+    sec-06-06-schutzgebiete: sha256:597e4de34345f545
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: 'Q6.3: 6 Wortlautkorrekturen behoben'
+- id: pr-011
+  kind: proofreading
+  scope:
+  - sec-02-02-sommer-nordwind
+  - sec-02-03-winterhalbjahr-sued-und-suedwestwind
+  - sec-03-06-seegang
+  - sec-04-03-seekarten
+  - sec-04-04-wetterberichte
+  - sec-05-03-kreuzfahrtsteuer-tepai
+  - sec-05-04-bootsdokumente-dekpa-und-transit-log
+  - sec-05-05-versicherung-und-fuehrerschein
+  - sec-05-06-einreise-der-besatzung
+  - sec-06-01-ueberblick
+  - sec-06-06-schutzgebiete
+  date: '2026-12-24'
+  result: passed
+  commit: ae1c6a4
+  digests:
+    sec-02-02-sommer-nordwind: sha256:57df0016100e07d6
+    sec-02-03-winterhalbjahr-sued-und-suedwestwind: sha256:3807a942ef6a8520
+    sec-03-06-seegang: sha256:cd7282fe86d9a5aa
+    sec-04-03-seekarten: sha256:179873cbd6f7237f
+    sec-04-04-wetterberichte: sha256:9f79aeb5cb7ea752
+    sec-05-03-kreuzfahrtsteuer-tepai: sha256:4b9d9bb0d9c67f67
+    sec-05-04-bootsdokumente-dekpa-und-transit-log: sha256:49a8347bfa7a60e5
+    sec-05-05-versicherung-und-fuehrerschein: sha256:9a7e1d43c1fe86bf
+    sec-05-06-einreise-der-besatzung: sha256:1aba694a6af5e203
+    sec-06-01-ueberblick: sha256:0efe99b631ec786d
+    sec-06-06-schutzgebiete: sha256:597e4de34345f545
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  note: 'Q6.3: 1 Befund behoben'
