@@ -6,41 +6,41 @@ befunde:
   schweregrad: gering
   befund: 'Sanremo: Meldepflicht 36 h für Sportboote ab 24 m und Kontakt Küstenwache nur nach Pub. 131 (2025); Wellenbrecherbau
     (Stand 1996) und Marina Arma di Taggia ohne aktuellen Beleg.'
-  richtung: 'Nachlauf: Küstenwache Sanremo, Hafenverordnung.'
+  richtung: 'Nachlauf: Küstenwache Sanremo, Hafenverordnung. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Meldepflicht, Küstenwachekontakt, Wellenbrecherbau und Marina Arma di Taggia sind in den vorhandenen Quellen nur nach Pub. 131 (2025) belegt; Küstenwache Sanremo und Hafenverordnung nicht ausgewertet.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Hafenfeuer Alassio (Luca Ferrari), Loano und Finale in Pub. 113 teils unter „Imperia“ gruppiert; nur eindeutige
     Einträge übernommen. Feuerabgleich meldet 3 Abweichungen durch Namensähnlichkeit („Ligure“), keine im Text.
-  richtung: 'Nachlauf: amtliche Feuerliste (Marina Militare).'
+  richtung: 'Nachlauf: amtliche Feuerliste (Marina Militare). Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt in der Umgebung Laigueglia (Nr. 7360) und Loano (Nr. 7380, 7384, nach Position bei Loano) mit Position; für Alassio (Porto Luca Ferrari) und Finale Ligure sind keine eindeutigen Einträge zuordenbar. Amtliche Feuerliste (Marina Militare) nicht ausgewertet.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Marinas Alassio, Loano, Finale Ligure: Liegeplätze, Tiefen, Versorgung ohne Beleg; Versandung Porto Luca Ferrari
     ohne aktuelle Tiefe.'
-  richtung: 'Nachlauf: Marina-Betreiber.'
+  richtung: 'Nachlauf: Marina-Betreiber. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Liegeplätze, Tiefen, Versorgung und die Tiefe der Versandung Porto Luca Ferrari sind in den vorhandenen Quellen nicht belegt; Betreiberseiten nicht ausgewertet.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-05-02-ergaenzende-amtliche-einordnung
   art: fakt
   schweregrad: gering
   befund: Yachtliegeplätze Savona und Varazze ohne Beleg.
-  richtung: 'Nachlauf: Hafenbehörde, Marina Varazze.'
+  richtung: 'Nachlauf: Hafenbehörde, Marina Varazze. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Yachtliegeplätze Savona und Varazze sind in den vorhandenen Quellen nicht belegt; Hafenbehörde und Marina Varazze nicht ausgewertet.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: Amtliche Zweitquelle je Abschnitt fehlt; 10 Orte ohne Position (Ospedaletti, Arma di Taggia, Capo Cervo, Marina
     di Andora, Isola Gallinara, Albenga, Ceriale, Spotorno, Isola di Bergeggi, Celle Ligure).
-  richtung: 'Nachlauf: amtliche Zweitquellen, Positionen.'
+  richtung: 'Nachlauf: amtliche Zweitquellen, Positionen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Alle zehn Orte ohne Position mit OSM-Position im Ortsregister ergänzt (Seekartenabgleich offen). Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
-  status: offen
+  status: entschieden
