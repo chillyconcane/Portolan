@@ -1,0 +1,67 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+  date: '2026-12-24'
+  result: passed
+  time: '22:40'
+  commit: c781e2ab144824786610f4dc73f0b41a0494a589
+  digests:
+    sec-03-01-ueberblick: sha256:10bc85f2562eff99
+    sec-03-02-chalkis-stromsystem-und-engste-stelle: sha256:ebc74d2e8548f670
+  report: editorial/lektorat-athen-euboea-sued-2026-12-24.md
+  notes: 6
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-03-bruecke-wartebecken-und-quellenstand
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:40'
+  commit: c781e2ab144824786610f4dc73f0b41a0494a589
+  digests:
+    sec-01-01-ueberblick: sha256:a197fcca20634f55
+    sec-02-01-ueberblick: sha256:7f308d830476e54b
+    sec-03-03-bruecke-wartebecken-und-quellenstand: sha256:f357dd6206d84792
+  report: editorial/lektorat-athen-euboea-sued-2026-12-24.md
+  notes: 6
+- id: pr-003
+  kind: language
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:40'
+  commit: c781e2ab144824786610f4dc73f0b41a0494a589
+  digests:
+    sec-01-01-ueberblick: sha256:a197fcca20634f55
+    sec-02-01-ueberblick: sha256:7f308d830476e54b
+    sec-03-01-ueberblick: sha256:10bc85f2562eff99
+    sec-03-02-chalkis-stromsystem-und-engste-stelle: sha256:ebc74d2e8548f670
+    sec-03-03-bruecke-wartebecken-und-quellenstand: sha256:f357dd6206d84792
+    mat-vorwort: sha256:2af30298198d83fb
+  report: editorial/lektorat-athen-euboea-sued-2026-12-24.md
+  notes: 6
+- id: pr-004
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:41'
+  commit: c781e2ab144824786610f4dc73f0b41a0494a589
+  digests:
+    sec-01-01-ueberblick: sha256:a197fcca20634f55
+    sec-02-01-ueberblick: sha256:7f308d830476e54b
+    sec-03-01-ueberblick: sha256:10bc85f2562eff99
+    sec-03-02-chalkis-stromsystem-und-engste-stelle: sha256:ebc74d2e8548f670
+    sec-03-03-bruecke-wartebecken-und-quellenstand: sha256:f357dd6206d84792
+    mat-vorwort: sha256:2af30298198d83fb
+  report: editorial/lektorat-athen-euboea-sued-2026-12-24.md
+  notes: 6

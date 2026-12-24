@@ -36,7 +36,7 @@ Die Avlida-Straße (Stenon Avlidhos, 38°26′N 23°37′E), der Südteil des Eu
 
 ### Kap Avlis
 
-Kap Avlis (38°25′N 23°38′E) ist eine sehr niedrige Spitze. Das Feuer auf einem auffälligen Bauwerk zeigt Fl(2) W 12s, 9 m, 6 sm (Stand 2025).
+Kap Avlis (38°25′N 23°38′E) ist eine sehr niedrige Spitze. Das Feuer auf einem auffälligen Bauwerk zeigt Fl(2)W 12 s, 9 m, 6 sm (Stand 2025).
 
 ### Kap Bourtzi
 
@@ -44,7 +44,7 @@ Kap Bourtzi ist eine sandige Nehrung, dicht dahinter steht eine auffällige Burg
 
 ### Ifalos Passandassi
 
-**Ifalos Passandassi, ein steil aufragender Fels, liegt an der Nordostseite des Fahrwassers, 1,7 sm nordwestlich von Kap Bourtzi.** Sein auffälliges Feuerbauwerk ist aus der südöstlichen Ansteuerung über das niedrige Land hinweg zu sehen; es zeigt Fl W 3s, 9 m, 5 sm, sichtbar von 313° bis 168° (Stand 2025).
+**Ifalos Passandassi, ein steil aufragender Fels, liegt an der Nordostseite des Fahrwassers, 1,7 sm nordwestlich von Kap Bourtzi.** Sein auffälliges Feuerbauwerk ist aus der südöstlichen Ansteuerung über das niedrige Land hinweg zu sehen; es zeigt Fl.W 3 s, 9 m, 5 sm, sichtbar von 313° bis 168° (Stand 2025).
 
 ### Megalo Vathi
 
@@ -52,8 +52,8 @@ Die Bucht Megalo Vathi (Ormos Megalo Vathi, 38°25′N 23°36′E) schneidet 1,5
 
 ### Kap Perama
 
-Kap Perama (Akra Peram, 38°27′N 23°36′E) liegt am Nordwestende der Straße, 1,2 sm nordwestlich von Passandassi, und zeigt Fl R 3s, 11 m, 5 sm (Stand 2025). In seiner Nähe stehen mehrere Tanks und Schornsteine; 0,3 sm südlich liegt die 350 m lange Kaje eines auffälligen Zementwerks. **Bei Kap Perama quert eine Unterwasserleitung die Straße nach Nordost; sie steht in der Seekarte.**
+Kap Perama (Akra Peram, 38°27′N 23°36′E) liegt am Nordwestende der Straße, 1,2 sm nordwestlich von Passandassi, und zeigt Fl.R 3 s, 11 m, 5 sm (Stand 2025). In seiner Nähe stehen mehrere Tanks und Schornsteine; 0,3 sm südlich liegt die 350 m lange Kaje eines auffälligen Zementwerks. **Bei Kap Perama quert eine Unterwasserleitung die Straße nach Nordost; sie steht in der Seekarte.**
 
 ### Steno-Kanal
 
-Der enge Steno-Kanal (Dhiavlos Steno, 38°27′N 23°35′E) führt nach Nordwest in das Becken Notios Limin. Er öffnet sich zwischen Kap Perama und dem Inselchen Passashas 0,3 sm nordöstlich. Der Kanal ist mindestens 160 m breit, das mit befeuerten Tonnen bezeichnete Fahrwasser aber durch flache Bänke auf beiden Seiten auf nur rund 60 m eingeengt. Zugelassen sind Fahrzeuge bis 180 m Länge und 6,1 m Tiefgang. Eine Brücke mit 36 m und eine Freileitung mit 37 m lichter Höhe überspannen den Kanal. Der Kopf der Pier im Kanal zeigt 2 F G senkrecht, 6 m, 3 sm (Stand 2025). **Wegen Seekabeln sind Ankern und Fischen im ganzen Steno-Kanal verboten.**
+Der enge Steno-Kanal (Dhiavlos Steno, 38°27′N 23°35′E) führt nach Nordwest in das Becken Notios Limin. Er öffnet sich zwischen Kap Perama und dem Inselchen Passashas 0,3 sm nordöstlich. Der Kanal ist mindestens 160 m breit, das mit befeuerten Tonnen bezeichnete Fahrwasser aber durch flache Bänke auf beiden Seiten auf nur rund 60 m eingeengt. Zugelassen sind Fahrzeuge bis 180 m Länge und 6,1 m Tiefgang. Eine Brücke mit 36 m und eine Freileitung mit 37 m lichter Höhe überspannen den Kanal. Der Kopf der Pier im Kanal zeigt 2 F.G senkrecht, 6 m, 3 sm (Stand 2025). **Wegen Seekabeln sind Ankern und Fischen im ganzen Steno-Kanal verboten.**

@@ -34,11 +34,11 @@ Kavaliani (Nisis Kavaliani) ist ein großes, 173 m hohes Inselchen, von einer fl
 
 ### Oropos
 
-Die kleine Bucht Oropos (Ormos Oropou, 38°20′N 23°48′E) liegt an der Südseite des Golfs und ist Nordwind ausgesetzt. Sie öffnet sich zwischen Kap Oropos und einer befeuerten Spitze 2 sm ostsüdöstlich. Am Buchtkopf liegt ein Dorf mit zwei Fährpiers. In der Bucht ankert man auf 15 bis 25 m Sand und hält das Fahrwasser frei. Vier auffällige, 91 m hohe Funkmasten stehen 1,3 sm westsüdwestlich von Kap Oropos. Skala Oropou zeigt Fl W 4s, 5 m, 7 sm, der Kopf der Pier von Oropos drei Feuer F Or als Dreieck mit der Spitze nach unten, 7 m, 1 sm (Stand 2025).
+Die kleine Bucht Oropos (Ormos Oropou, 38°20′N 23°48′E) liegt an der Südseite des Golfs und ist Nordwind ausgesetzt. Sie öffnet sich zwischen Kap Oropos und einer befeuerten Spitze 2 sm ostsüdöstlich. Am Buchtkopf liegt ein Dorf mit zwei Fährpiers. In der Bucht ankert man auf 15 bis 25 m Sand und hält das Fahrwasser frei. Vier auffällige, 91 m hohe Funkmasten stehen 1,3 sm westsüdwestlich von Kap Oropos. Skala Oropou zeigt Fl.W 4 s, 5 m, 7 sm, der Kopf der Pier von Oropos drei Feuer F.Or als Dreieck mit der Spitze nach unten, 7 m, 1 sm (Stand 2025).
 
 ### Eretria
 
-Eretria (Nea Psara, 38°23′N 23°48′E) ist ein kleiner Ferienort an der Nordseite des Golfs. Vor dem Ort liegt ein Kleinfahrzeughafen, den auch Fähren nutzen; im Westen schützt ihn eine Mole, im Osten ein Inselchen, das über einen Damm mit der Küste verbunden ist. Auf einem 130 m hohen Hügel dicht nördlich der Stadt stehen die auffälligen Ruinen einer Akropolis. Kleine Fahrzeuge mit Ortskenntnis ankern vor dem Hafen auf 15 m. Ein Feuer auf einem Fels nahe dem Molenkopf an der Nordwestseite der Einfahrt zeigt Fl WR 1,5s, 7 m, 5/3 sm (Stand 2025).
+Eretria (Nea Psara, 38°23′N 23°48′E) ist ein kleiner Ferienort an der Nordseite des Golfs. Vor dem Ort liegt ein Kleinfahrzeughafen, den auch Fähren nutzen; im Westen schützt ihn eine Mole, im Osten ein Inselchen, das über einen Damm mit der Küste verbunden ist. Auf einem 130 m hohen Hügel dicht nördlich der Stadt stehen die auffälligen Ruinen einer Akropolis. Kleine Fahrzeuge mit Ortskenntnis ankern vor dem Hafen auf 15 m. Ein Feuer auf einem Fels nahe dem Molenkopf an der Nordwestseite der Einfahrt zeigt Fl.WR 1,5 s, 7 m, 5/3 sm (Stand 2025).
 
 **Den Hafen steuert man aus Südsüdwest an: Zahlreiche Inselchen und Unterwasserhindernisse liegen neben dem Zufahrtskanal und reichen bis rund 1,4 sm südöstlich und südwestlich des Hafens.**
 

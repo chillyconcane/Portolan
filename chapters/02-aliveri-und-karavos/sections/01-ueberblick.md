@@ -30,7 +30,7 @@ Die große Bucht von Aliveri (Ormos Aliveriou, 38°23′N 24°02′E) schneidet 
 
 ### Karavos
 
-Das Dorf Karavos steht an der Nordseite des Buchtkopfs; vor ihm liegt ein kleiner Hafen mit Kais, geschützt durch einen Wellenbrecher. Kleine Fahrzeuge bis 4 m Tiefgang können am Hauptkai festmachen. Der Kopf des Wellenbrechers zeigt Fl R 1,5s, 7 m, 3 sm (Stand 2025).
+Das Dorf Karavos steht an der Nordseite des Buchtkopfs; vor ihm liegt ein kleiner Hafen mit Kais, geschützt durch einen Wellenbrecher. Kleine Fahrzeuge bis 4 m Tiefgang können am Hauptkai festmachen. Der Kopf des Wellenbrechers zeigt Fl.R 1,5 s, 7 m, 3 sm (Stand 2025).
 
 ### Aliveri
 
@@ -38,8 +38,8 @@ Die Stadt Aliveri liegt 1 sm nördlich von Karavos.
 
 ### Milaki
 
-Das Zementwerk Milaki steht in der Südostecke der Bucht. Seine 350 m lange Pier ragt nach Westen hinaus; der Liegeplatz an der Nordseite hat 14,9 bis 18 m, der an der Südseite 13 bis 23 m. Der Pierkopf zeigt 2 F R senkrecht, 9 m, 5 sm (Stand 2025).
+Das Zementwerk Milaki steht in der Südostecke der Bucht. Seine 350 m lange Pier ragt nach Westen hinaus; der Liegeplatz an der Nordseite hat 14,9 bis 18 m, der an der Südseite 13 bis 23 m. Der Pierkopf zeigt 2 F.R senkrecht, 9 m, 5 sm (Stand 2025).
 
 ### Kraftwerk Aliveri
 
-Das Kraftwerk Aliveri mit zwei auffälligen Schornsteinen steht an der Ostseite des Buchtkopfs. Davor liegt ein Liegeplatz aus zwei Festmachertonnen, im Süden durch einen Wellenbrecher geschützt, mit 9 m an dessen Nordseite; eine Unterwasserleitung verbindet ihn mit dem Ufer. Der Molenkopf zeigt Fl G 4s, 10 m, 7 sm (Stand 2025). Für Berufsschiffe besteht Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 oder 14 erreichbar.
+Das Kraftwerk Aliveri mit zwei auffälligen Schornsteinen steht an der Ostseite des Buchtkopfs. Davor liegt ein Liegeplatz aus zwei Festmachertonnen, im Süden durch einen Wellenbrecher geschützt, mit 9 m an dessen Nordseite; eine Unterwasserleitung verbindet ihn mit dem Ufer. Der Molenkopf zeigt Fl.G 4 s, 10 m, 7 sm (Stand 2025). Für Berufsschiffe besteht Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 oder 14 erreichbar.
