@@ -26,11 +26,13 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.8, S. 122–123; Feuer Pub. 113 (Nov. 2025) Nr. 14916, 14917. Keine Freigabe.
 
+**Q8.2 24.12.2026:** Kein Hafenamt-Pylos-Auftritt oder Betreiber erreichbar; als nicht belegt (Stand 12/2026) gekennzeichnet. Befund b-001 (12-15) entschieden.
+
 ## Manuskript
 
 ### Pylos
 
-Pylos ist ein offener Hafen. Vor dem Ort liegt ein 215 m langer Pier mit 9,8 m Wassertiefe; dazu kommen rund 600 m Liegeplatz für kleine Fahrzeuge. Pierkopf und Molenkopf zeigen jeweils F G, Feuerhöhe 7 bzw. 6 m, Tragweite 3 sm (Stand 2025). Lotsen und Hafenamt sind auf UKW-Kanal 12, 16, 18 oder 68 erreichbar; für die Berufsschifffahrt besteht Lotsenpflicht.
+Pylos ist ein offener Hafen. Vor dem Ort liegt ein 215 m langer Pier mit 9,8 m Wassertiefe; dazu kommen rund 600 m Liegeplatz für kleine Fahrzeuge. Yachtliegeplätze, Versorgung und Hafenamt sind ohne aktuellen Beleg (Stand 12/2026). Pierkopf und Molenkopf zeigen jeweils F G, Feuerhöhe 7 bzw. 6 m, Tragweite 3 sm (Stand 2025). Lotsen und Hafenamt sind auf UKW-Kanal 12, 16, 18 oder 68 erreichbar; für die Berufsschifffahrt besteht Lotsenpflicht.
 
 Etwa 0,5 sm nordnordwestlich der Hafeneinfahrt liegt eine Betriebsfläche für Wasserflugzeuge.
 
