@@ -11,6 +11,7 @@ befunde:
   richtung: 'Nachlauf mit Browser: Betreiberseiten und Capitanerie (Gallipoli, Otranto, Brindisi, Monopoli, Bari, Molfetta,
     Barletta, Manfredonia); guardiacostiera.gov.it aus der Cloud gesperrt.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Capitaneria-Seiten für die 19 Häfen nicht auswertbar (guardiacostiera.gov.it und Betreiberseiten liefern per Suche nur Verordnungen, keine Liegeplatzdaten); Lückensätze im Text bleiben. Nur im Browser-Nachlauf je Hafen lösbar."
 - id: b-002
   abschnitt: sec-03-03-porto-di-brindisi
   art: fakt
@@ -20,6 +21,7 @@ befunde:
     und Albanien) nicht belegt.
   richtung: 'Nachlauf: Capitaneria di porto Brindisi, Autorità di Sistema Portuale (adspmam.it); EU-Grundlagen np-20261207-eu-grundlagen.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Ordinanze für Sportboote im Marinehafen und Arbeitskanal des Hafenamts Brindisi in diesem Lauf nicht gefunden; Einklarieren an der Schengen-Außengrenze bleibt über die EU-Grundlage np-20261207-eu-grundlagen (E1) abgedeckt."
 - id: b-003
   abschnitt: sec-05-04-verkehrsregeln-stand-2011
   art: fakt
@@ -27,7 +29,8 @@ befunde:
   befund: 'Bari VTS: früher UKW 14 und 16 im Text, Pub. 131 (2025) nennt nur Kanal 16 für die Meldungen; Arbeitskanal und
     Grenzen des VTS-Gebiets nicht im Wortlaut der Verordnung geprüft.'
   richtung: 'Nachlauf: Ordinanza der Capitaneria di porto Bari zum VTS.'
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Benutzerhandbuch VTS Bari (Guardia Costiera, guardiacostiera.gov.it, Ausgabe 001): Anrufkanal 16, Arbeitskanal 14, Zentrale hört H24 auf 16 und 14. Text 05-04 nachgeführt (Pub. 131 nennt nur 16). Wortlaut der Verordnung nicht gelesen; Gebietsgrenzen weiter nach Seekarte."
 - id: b-004
   abschnitt: sec-02-02-porto-di-otranto
   art: fakt
@@ -35,6 +38,7 @@ befunde:
   befund: Arbeitskanal des Hafenamts Otranto (früher UKW 11 oder 16, Stand 2011) in Pub. 131 (2025) nicht mehr genannt; gestrichen.
   richtung: 'Nachlauf: Ufficio circondariale marittimo Otranto.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Arbeitskanal des Hafenamts Otranto weder in Pub. 131 (2025) noch in einer frei zugänglichen Quelle bestätigt; Streichung im Text bleibt richtig."
 - id: b-005
   abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
   art: fakt
@@ -42,7 +46,8 @@ befunde:
   befund: Schießgebiet dicht nördlich der Punta San Cataldo di Lecce bis 5 sm vor der Küste steht in Pub. 131 (2025) nicht
     mehr; im Lesetext gestrichen.
   richtung: Seekarte und aktuelle Avvisi ai naviganti prüfen; bei Bestätigung wieder aufnehmen.
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Schießgebiet Torre Veneri durch COSTAVURNAV 402/26 (Okt. 2026, guardiacostiera.gov.it) belegt; Absatz in 02-03 wieder aufgenommen, Gebiet etwa 40°23,9'-40°30,3'N, 18°15,5'-18°23,3'E, nur bei Übungen gesperrt."
 - id: b-006
   abschnitt: sec-04-02-monopoli
   art: fakt
@@ -50,7 +55,8 @@ befunde:
   befund: Mittelpunkt des Anker- und Fischereiverbotsgebiets (2 sm Radius) laut Pub. 131 (2025) 40°55,2'N, 18°19,7'E, rund
     47 sm östlich von Monopoli; vermutlich Druckfehler. Im Lesetext als ungeklärt ausgewiesen.
   richtung: An der Seekarte (IIM) oder der Ordinanza Monopoli prüfen und Lesetext berichtigen.
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: IIM Avviso ai naviganti 22.30/2022 (marina.difesa.it): Annäherungszone dauernd für Fischerei und Verweilen gesperrt, Ankergebiete 0,4 sm um 40°58,438'N 17°18,501'E und 40°56,930'N 17°20,372'E. Länge 18°19,7' in Pub. 131 vermutlich Druckfehler für 17°19,7' (Annahme, im Text so gekennzeichnet). Text 04-02 nachgeführt."
 - id: b-007
   abschnitt: sec-03-02-capo-cavallo
   art: fakt
@@ -69,6 +75,7 @@ befunde:
     zu runden, verwies auf den Quellband und ist gestrichen.'
   richtung: 'Nachlauf: Ministero dell''Ambiente (mase.gov.it, aus der Cloud gesperrt), Betreiber der Schutzgebiete.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Torre Guaceto: Zonenordnung belegt (Zone A: Fahren, Zugang, Anlanden und Verweilen verboten; Zone C: Fahren erlaubt; Quelle Giornale dei Marinai, torre-guaceto.com); Ankerregeln in Zone B/C, Küste Otranto-Leuca und Gargano nicht ermittelt, Ministerium (mase.gov.it) aus der Cloud gesperrt. Text unverändert."
 - id: b-009
   abschnitt: sec-06-02-molfetta
   art: fakt

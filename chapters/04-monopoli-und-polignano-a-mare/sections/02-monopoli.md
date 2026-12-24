@@ -51,6 +51,6 @@ Vor dem Hafen liegen zwei Ankergebiete mit je 0,4 sm Radius, ihre Mitten 1,25 sm
 
 #### Gefahren
 
-Die Molenköpfe weiträumig runden. Zwischen den Wellenbrechern quert ein Seekabel die Einfahrt. Für ein Anker- und Fischereiverbotsgebiet mit 2 sm Radius nennt das Seehandbuch den Mittelpunkt 40°55,2'N, 18°19,7'E; diese Position liegt rund 47 sm östlich des Hafens auf offener See. Lage und Geltung sind ungeklärt und an der aktuellen Seekarte zu prüfen.
+Die Molenköpfe weiträumig runden. Zwischen den Wellenbrechern quert ein Seekabel die Einfahrt. Für ein Anker- und Fischereiverbotsgebiet mit 2 sm Radius nennt das Seehandbuch den Mittelpunkt 40°55,2'N, 18°19,7'E; diese Position liegt rund 47 sm östlich des Hafens auf offener See und ist vermutlich ein Druckfehler für 17°19,7'E (rund 2 sm südsüdöstlich des Hafens). Gesichert ist die Regel des Italienischen Hydrographischen Instituts (Avviso ai naviganti 22.30/2022): Die Annäherungszone zum Hafen (Karte Nr. 196) ist dauernd für jede Fischerei und jedes Stoppen oder Verweilen gesperrt, nur Durchfahrt ist erlaubt; geankert wird ausschließlich in den beiden Ankergebieten mit 0,4 sm Radius um 40°58,4'N, 17°18,5'E und 40°56,9'N, 17°20,4'E. Die genaue Grenze der Zone ist der Seekarte zu entnehmen.
 
 Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
