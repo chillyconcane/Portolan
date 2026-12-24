@@ -78,9 +78,9 @@ befunde:
   schweregrad: gering
   befund: 'Naturpark Lastovsko otočje: Eintritt, Liegegebühren 2026; laut Suchauszug später um Sušac mit 500-m-Meeresstreifen
     erweitert – Gesetz (zakon.hr) lesen und ggf. in 5.5 nachtragen.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Das Gesetz zur Erweiterung des Naturparks Lastovsko otočje um Sušac wurde nicht gelesen; zakon.hr lag in diesem Lauf nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-07-02-kolocep-und-kolocepska-vrata
   art: aufbau
@@ -94,9 +94,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Glavat: Bauwerkshöhe widersprüchlich (Pub. 132: 5 m; Pub. 113, 2025: 62 ft); im Text keine Höhe.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 13944 Otočić Glavat: Feuerhöhe 148 ft = 45 m, Bauwerkshöhe 62 (Einheit der Liste); die „5 m“ aus Pub. 132 ließen sich dort nicht auffinden. Der Text nennt keine Höhe, das bleibt so.'
-  status: offen
+  status: entschieden
 - id: b-011
   abschnitt: sec-01-01-ueberblick
   art: fakt
