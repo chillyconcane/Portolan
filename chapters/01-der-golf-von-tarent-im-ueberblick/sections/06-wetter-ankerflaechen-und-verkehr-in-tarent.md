@@ -2,11 +2,11 @@
 id: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
 number: '1.6'
 title: Wetter, Ankerflächen und Verkehr in Tarent
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.6 Wetter, Ankerflächen und Verkehr in Tarent

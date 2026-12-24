@@ -146,3 +146,31 @@ entries:
   by: chillyconcane
   commit: 2613bcf3d3e0166c4164945d92e4410e3e99e214
   note: content_sha256=9959d978516e5278ca8f03597f0fc870c8ab6d56608d1cb2522af33837668bf2
+- kind: section
+  id: sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  action: granted
+  at: '2026-12-24T18:47:17+00:00'
+  by: chillyconcane
+  commit: 0912afc3c8a1633cd6859034538a8209402321cf
+  note: content_sha256=8a42e81a88500e70515121ff5473255220e12a1b0a811fdddd8020b5f76c95c7
+- kind: section
+  id: sec-01-05-tarent-mar-grande-und-mar-piccolo
+  action: granted
+  at: '2026-12-24T18:47:17+00:00'
+  by: chillyconcane
+  commit: 0912afc3c8a1633cd6859034538a8209402321cf
+  note: content_sha256=12876adf1fdb219c56ae8305502a47c7149205b5850120556e5d425167ab18fc
+- kind: section
+  id: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  action: granted
+  at: '2026-12-24T18:47:17+00:00'
+  by: chillyconcane
+  commit: 0912afc3c8a1633cd6859034538a8209402321cf
+  note: content_sha256=2e53cfae350481c7f7007caf1bb485cced1f55e32abb3a5b5a15e2f9c6ddef63
+- kind: section
+  id: sec-01-08-ugento-und-leuca
+  action: granted
+  at: '2026-12-24T18:47:17+00:00'
+  by: chillyconcane
+  commit: 0912afc3c8a1633cd6859034538a8209402321cf
+  note: content_sha256=252745b2e6d5a9de05e830a67b8bfdc81703b206bb9498fae8ffb43f34d61199

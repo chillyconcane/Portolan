@@ -2,11 +2,11 @@
 id: sec-01-08-ugento-und-leuca
 number: '1.8'
 title: Ugento und Leuca
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.8 Ugento und Leuca
