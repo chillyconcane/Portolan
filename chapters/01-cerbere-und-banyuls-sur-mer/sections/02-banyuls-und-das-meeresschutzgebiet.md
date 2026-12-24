@@ -30,6 +30,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Inhalt der Anordnung 005/2022 (Art. 2 und 3, Volltext des Département 66) ergänzt; Zonenlage der Anse de la Ville und Koordinaten nicht belegt. Keine Freigabe.
 
+**Umsetzung Q4.4 24.12.2026 (Stufe gering):** Hafenangaben der Marina ergänzt (Gemeinde Banyuls-sur-Mer, maplaceauport.com, boatmap.app, Abruf 24.12.2026; nicht amtlich), Seegras-Hinweis in den Absatz „Ankern“ gezogen, die beiden bandweiten Absätze (Redaktionsstand, Positionsangaben) nach 4.2 verlegt. Cap Dosne: Pub. 131 gibt nur die Lage und das gelbe Gebäude; knapp, Quellen ausgeschöpft. Befunde b-001 bis b-003. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Dosne
@@ -42,7 +44,13 @@ Die Baie de Banyuls reicht von Cap Dosne bis zum 7 m hohen Felsen Île Grosse, 0
 
 #### Ankern
 
-Bei Nord- und Nordwestwind kann in der Anse de la Ville östlich des Ortes auf 5 bis 6 m über Seegras geankert werden; die Grenzen des Schutzgebiets gehen dabei vor. Starker Ostwind baut schwere See auf. Bei ablandigem Wind liegen mittelgroße Fahrzeuge gut auf 12 m etwa 0,3 sm nordöstlich von Cap Dosne.
+Bei Nord- und Nordwestwind nennt Pub. 131 einen Ankerplatz in der Anse de la Ville östlich des Ortes auf 5 bis 6 m über Seegras. Diese Angabe ist keine Empfehlung: Der Grund dort sind Posidonia-Seegraswiesen, und die Anordnung 005/2022 erlaubt Ankern im Schutzgebiet nur außerhalb dieser Wiesen (siehe unten). Wer hier ankert, prüft vorher den Zonenplan. Starker Ostwind baut schwere See auf. Bei ablandigem Wind liegen mittelgroße Fahrzeuge gut auf 12 m etwa 0,3 sm nordöstlich von Cap Dosne.
+
+#### Hafen (Stand 12/2026)
+
+Die Marina in der Anse de Fontaulé hat 389 Liegeplätze, davon 10 für Gäste, für Boote bis 18 m Länge und 3 m Tiefgang. Bei starkem Nordostwind ist die Einfahrt schwierig. Gäste legen zuerst am Empfangsponton an und melden sich dann in der Capitainerie (Tel. +33 4 68 88 30 32, UKW 9, Hörwache während der Öffnungszeiten). Sie ist im Juli und August täglich von 7 bis 20 Uhr besetzt, von April bis Juni und im September von 8 bis 18 Uhr, von Oktober bis März von 8 bis 12 und 14 bis 17.30 Uhr. Telefonisch reservieren lässt sich höchstens drei Tage vor der Ankunft. Wasser gibt es an der Hafenmole. Versorgung mit Kraftstoff, Hafenkran und Tiefe in der Einfahrt: nicht belegt (Stand 12/2026).
+
+(Gemeinde Banyuls-sur-Mer, Seiten zum Hafen, und Hafenführer maplaceauport.com und boatmap.app, Abruf 24.12.2026; nicht amtlich.)
 
 #### Feuer
 
@@ -58,10 +66,6 @@ Die Einzelheiten regelt die Anordnung n° 005/2022 des Präfekten für die Seefa
 
 Außerhalb der Bojenfelder gelten höchstens 5 kn in der 300-m-Küstenzone und 8 kn im übrigen Schutzgebiet; in den beiden Bojenfeldern (Zonen für Mouillages et Équipements Légers, ZMEL) sind es 3 kn. Das Ankern ist verboten in der Zone verstärkten Schutzes, in der Schutzzone um die Abwasserleitung von Banyuls, in der ZMEL am Cap l'Abeille und in der gesamten Anse de Peyrefite. In den beiden Bojenfeldern darf man nur an den ausgelegten Bojen festmachen. Für Fahrzeuge ab 24 m Länge gilt zusätzlich die Ankergrenze der Anordnung 221/2020; ihre Lage steht nicht in den ausgewerteten Quellen (nicht belegt, Stand 12/2026). Sonst ist Ankern nur außerhalb der Posidonia-Seegraswiesen erlaubt. Das Bojenfeld am Cap l'Abeille hat 24 Bojen, davon 14 vorrangig für Tauchschiffe und 10 für durchreisende Yachten.
 
-Ob die Anse de la Ville innerhalb des Schutzgebiets liegt, belegen die Quellen nicht; nach dem Antrag der Reservenverwaltung beginnt die Schutzzone am Hafenausgang von Banyuls. Wegen der Seegraswiesen ist die Angabe „5 bis 6 m über Seegras“ in diesem Abschnitt für das Ankern nicht als Empfehlung zu lesen; die Lage der Zonengrenzen ist dem Zonenplan zu entnehmen. Koordinaten der Zonen: nicht belegt (Stand 12/2026).
+Ob die Anse de la Ville innerhalb des Schutzgebiets liegt, belegen die Quellen nicht; nach dem Antrag der Reservenverwaltung beginnt die Schutzzone am Hafenausgang von Banyuls. Die Lage der Zonengrenzen ist dem Zonenplan zu entnehmen. Koordinaten der Zonen: nicht belegt (Stand 12/2026).
 
 (Anordnung 005/2022, Préfecture maritime de la Méditerranée, Art. 2 und 3; Antrag Zone de protection forte der Réserve, DIRM Méditerranée.)
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

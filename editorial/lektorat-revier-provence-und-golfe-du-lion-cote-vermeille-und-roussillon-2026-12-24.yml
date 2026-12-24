@@ -6,7 +6,7 @@ befunde:
   schweregrad: mittel
   befund: 'Ausführlichkeit: strecken. Die Marina in der Anse de Fontaulé hat keine Hafenangaben (Ansteuerung, Liegeplätze, Gastplätze, Kontakt, Versorgung); Cap Dosne steht mit einem Satz. Der Abschnitt besteht zu etwa zwei Dritteln aus der Schutzgebietsregelung.'
   richtung: 'Belegbare Hafenangaben Banyuls (Hafenführer, Betreiber) ergänzen, sonst als „nicht belegt (Stand 12/2026)“ kennzeichnen; kein Fülltext (Q4.4).'
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-02-banyuls-und-das-meeresschutzgebiet
   absatz: 5
@@ -14,21 +14,21 @@ befunde:
   schweregrad: mittel
   befund: 'Im Unterabschnitt „Ankern“ steht die Ankerempfehlung „5 bis 6 m über Seegras“ in der Anse de la Ville; erst vier Absätze später heißt es, sie sei wegen der Posidonia-Wiesen nicht als Empfehlung zu lesen. Die Warnung kommt zu spät und ist vom Hinweis getrennt.'
   richtung: 'Hinweis auf Seegraswiesen und Anordnung 005/2022 direkt in den Absatz „Ankern“ ziehen; Absatz zur Anse de la Ville im Unterabschnitt zur Anordnung entschlacken.'
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: book
   art: buchweit
   schweregrad: gering
   befund: 'Am Ende von 1.2 stehen die buchweiten Absätze „Redaktionsstand“ und „Positionsangaben dienen der räumlichen Zuordnung“. Sie betreffen den ganzen Band, nicht das Meeresschutzgebiet.'
   richtung: 'In Vorwort oder Quellenverzeichnis des Bandes verlegen (Stelle: 1.2, letzte zwei Absätze).'
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-02-02-collioure-und-paulilles
   art: aufbau
   schweregrad: wesentlich
   befund: 'Ausführlichkeit: strecken. 116 Wörter (48 % des Bandmedians 244). Collioure ist ein bedeutender Ort der Küste, hat aber nur Lage, Ankerplatz und ein Feuer; Hafen, Ansteuerung, Liegeplätze, Versorgung und Gefahren fehlen. Cap Gros hat einen Satz.'
   richtung: 'Hafen Collioure und belegbare Angaben ergänzen (Hafenführer, Pub. 131); wo nichts belegbar ist, „nicht belegt (Stand 12/2026)“ (Q4.4).'
-  status: offen
+  status: erledigt
 - id: b-005
   abschnitt: sec-02-02-collioure-und-paulilles
   absatz: 3
@@ -37,35 +37,35 @@ befunde:
   befund: 'Die Presqu’île Saint-Vincent heißt hier „kleine Insel“, ein Wellenbrecher verbindet ihr Südostende mit dem Land; 3.1 nennt sie ohne Zusatz. „Presqu’île“ bedeutet Halbinsel.'
   richtung: 'Fachlich klären (Insel oder Halbinsel laut Seekarte und Pub. 131, Abschn. 9.6) und in 2.2 und 3.1 gleich benennen.'
   frage: 'Ist die Presqu’île Saint-Vincent eine Insel mit Molenverbindung oder eine Halbinsel?'
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-03-01-ueberblick
   art: aufbau
   schweregrad: mittel
   befund: 'Der Block „Häfen und Liegeplätze (Stand 12/2026)“ steht als Unterabschnitt unter Sainte-Marie-la-Mer, behandelt aber Argelès, Saint-Cyprien und Canet. Die Hafendaten von Sainte-Marie-la-Mer stehen nicht hier, sondern in 4.1.'
   richtung: 'Hafenangaben je Ort in dessen Abschnitt stellen; Sainte-Marie-la-Mer von 4.1 nach 3.1 verlegen; Titel „Argelès, Saint-Cyprien und Canet“ um Sainte-Marie ergänzen oder Ort einordnen.'
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-03-02-canet-hindernis-und-wrackflaechen
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit: strecken oder „knapp, Quellen ausgeschöpft“. 66 Wörter im Manuskript (27 % des Bandmedians), dazu 700 Wörter Quellstellen im Bandauszug. Lage der beiden Flächen nur als Entfernung, keine Tiefen, Kennung der Leuchttonnen oder Verweis auf 3.1 (Canet).'
   richtung: 'Quellstelle Pub. 131, Abschn. 9.6 und Karten auf weitere Angaben prüfen (Kennung der Tonnen, Verbotsgebiet, Größe der Fläche); sonst als „knapp, Quellen ausgeschöpft“ vermerken (Q4.4).'
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-04-01-ueberblick
   art: aufbau
   schweregrad: mittel
   befund: 'Der Block „Häfen und Liegeplätze (Stand 12/2026)“ steht unter Cap Leucate, gehört aber zu Sainte-Marie-la-Mer, Port Barcarès und Port Leucate. Sainte-Marie-la-Mer liegt in 3.1.'
   richtung: 'Hafenangaben in die Ortsabschnitte Port-Barcarès und Port Leucate stellen; Sainte-Marie-la-Mer nach 3.1 (vgl. b-006).'
-  status: offen
+  status: erledigt
 - id: b-009
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: 'INITIAL-Punkt b-004: Das beleuchtete weiße gestrandete Schiff 2,5 sm nördlich von Barcarès aus Pub. 131 ist nicht mit dem Ausstellungsschiff Lydia gleichgesetzt; ob es noch beleuchtet ist, ist offen. Dieser Befund ist nicht neu, sondern aus dem INITIAL-Issue übernommen.'
   richtung: 'Fachlich klären (Betreiber, Seekarte); bis dahin Aussage mit „Stand 2025“ einschränken.'
-  status: offen
+  status: erledigt
 - id: b-010
   abschnitt: book
   art: fakt

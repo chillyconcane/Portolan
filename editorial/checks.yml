@@ -75,3 +75,72 @@ checks:
     sec-04-02-wetter-und-quellenumfang: sha256:82a31f59871b9d7f
   report: editorial/lektorat-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-24.md
   notes: 9
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+  - sec-02-02-collioure-und-paulilles
+  - sec-03-01-ueberblick
+  - sec-03-02-canet-hindernis-und-wrackflaechen
+  - sec-04-01-ueberblick
+  - sec-04-02-wetter-und-quellenumfang
+  date: '2026-12-24'
+  result: passed
+  time: '22:17'
+  commit: 959a052722d5e621aa36e0a9788c0427f092ab76
+  digests:
+    sec-01-02-banyuls-und-das-meeresschutzgebiet: sha256:47a6f0932190d298
+    sec-02-02-collioure-und-paulilles: sha256:82ffdf8de29f8b88
+    sec-03-01-ueberblick: sha256:63ec7bf81fbd5890
+    sec-03-02-canet-hindernis-und-wrackflaechen: sha256:2257bd66b0ef6ce2
+    sec-04-01-ueberblick: sha256:9a36ad38fbf016dc
+    sec-04-02-wetter-und-quellenumfang: sha256:f1120597c1235ba2
+  report: editorial/lektorat-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-24-q44.md
+  note: Q4.4 Nachlektorat nach Umsetzung b-001 bis b-009
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+  - sec-02-02-collioure-und-paulilles
+  - sec-03-01-ueberblick
+  - sec-03-02-canet-hindernis-und-wrackflaechen
+  - sec-04-01-ueberblick
+  - sec-04-02-wetter-und-quellenumfang
+  date: '2026-12-24'
+  result: passed
+  time: '22:18'
+  commit: 959a052722d5e621aa36e0a9788c0427f092ab76
+  digests:
+    sec-01-02-banyuls-und-das-meeresschutzgebiet: sha256:47a6f0932190d298
+    sec-02-02-collioure-und-paulilles: sha256:82ffdf8de29f8b88
+    sec-03-01-ueberblick: sha256:63ec7bf81fbd5890
+    sec-03-02-canet-hindernis-und-wrackflaechen: sha256:2257bd66b0ef6ce2
+    sec-04-01-ueberblick: sha256:9a36ad38fbf016dc
+    sec-04-02-wetter-und-quellenumfang: sha256:f1120597c1235ba2
+  report: editorial/lektorat-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-24-q44.md
+  note: Q4.4 Nachlektorat nach Umsetzung b-001 bis b-009
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-02-banyuls-und-das-meeresschutzgebiet
+  - sec-02-02-collioure-und-paulilles
+  - sec-03-01-ueberblick
+  - sec-03-02-canet-hindernis-und-wrackflaechen
+  - sec-04-01-ueberblick
+  - sec-04-02-wetter-und-quellenumfang
+  date: '2026-12-24'
+  result: passed
+  time: '22:18'
+  commit: 959a052722d5e621aa36e0a9788c0427f092ab76
+  digests:
+    sec-01-02-banyuls-und-das-meeresschutzgebiet: sha256:47a6f0932190d298
+    sec-02-02-collioure-und-paulilles: sha256:82ffdf8de29f8b88
+    sec-03-01-ueberblick: sha256:63ec7bf81fbd5890
+    sec-03-02-canet-hindernis-und-wrackflaechen: sha256:2257bd66b0ef6ce2
+    sec-04-01-ueberblick: sha256:9a36ad38fbf016dc
+    sec-04-02-wetter-und-quellenumfang: sha256:f1120597c1235ba2
+  report: editorial/lektorat-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussillon-2026-12-24-q44.md
+  note: Q4.4 Nachlektorat nach Umsetzung b-001 bis b-009
+  notes: 0

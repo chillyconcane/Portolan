@@ -63,14 +63,14 @@ belege:
   - sec-02-02-collioure-und-paulilles
 - id: bel-0010
   src: src-nga-pub131-2025
-  claim: 'Argelès, Saint-Cyprien und Canet: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  claim: 'Argelès, Saint-Cyprien, Canet und Sainte-Marie: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
   locator: Abschn. 9.6, S. 156
   certainty: likely
   sections:
   - sec-03-01-ueberblick
 - id: bel-0011
   src: src-nga-pub113-2025-11
-  claim: 'Argelès, Saint-Cyprien und Canet: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Argelès, Saint-Cyprien, Canet und Sainte-Marie: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 6060, 6064, 6068, 6072, 6076, 6077, 6078, 6078.5, 6080
   certainty: confirmed
   sections:

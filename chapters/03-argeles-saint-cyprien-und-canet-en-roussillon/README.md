@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Übergang zur niedrigen Sandküste | `revision` |
+| 3.1 | Argelès, Saint-Cyprien, Canet und Sainte-Marie | `revision` |
 | 3.2 | Canet: Hindernis- und Wrackflächen | `revision` |
 
 ## Kapitelstatus
