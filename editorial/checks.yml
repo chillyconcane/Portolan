@@ -1,0 +1,135 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-noerdliche-enge-und-verkehr
+  - sec-01-03-verkehrsdienst-amtlicher-abrufstand
+  - sec-02-02-hindernisse-im-hafenbereich
+  - sec-02-03-gouvia-und-ipsos
+  - sec-03-01-ueberblick
+  - sec-03-02-mathraki-othonoi-und-erikousa
+  - sec-04-01-ueberblick
+  - sec-04-02-kuestenbogen-nach-garitsa
+  - sec-05-01-ueberblick
+  - sec-06-02-aussenreede-und-benachbarte-kueste
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:48'
+  commit: b4f2429f6adf8ed257b317ee6972729c50ade4d9
+  digests:
+    sec-01-01-ueberblick: sha256:c394864aa17e3905
+    sec-01-02-noerdliche-enge-und-verkehr: sha256:1544ff2caee4e090
+    sec-01-03-verkehrsdienst-amtlicher-abrufstand: sha256:daf842a6622581bc
+    sec-02-02-hindernisse-im-hafenbereich: sha256:bfcc0e93e5d2fe27
+    sec-02-03-gouvia-und-ipsos: sha256:cbd6756a2b4027ca
+    sec-03-01-ueberblick: sha256:3d998e6bc74ba710
+    sec-03-02-mathraki-othonoi-und-erikousa: sha256:0ef6d9f71c779f64
+    sec-04-01-ueberblick: sha256:4ce341c5fa0df62c
+    sec-04-02-kuestenbogen-nach-garitsa: sha256:adcac2e832d35d7e
+    sec-05-01-ueberblick: sha256:6f5ec2c0523554fb
+    sec-06-02-aussenreede-und-benachbarte-kueste: sha256:5c15f58f8554c474
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: Q8.3 mit Ausführlichkeit
+  notes: 9
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-03-nord-und-nordostkueste
+  - sec-05-02-hafenbecken-und-syvota
+  - sec-06-01-ueberblick
+  date: '2026-12-24'
+  result: incomplete
+  time: '22:48'
+  commit: b4f2429f6adf8ed257b317ee6972729c50ade4d9
+  digests:
+    sec-02-01-ueberblick: sha256:1a651d597bd09c51
+    sec-03-03-nord-und-nordostkueste: sha256:2f4cbf66f607bb18
+    sec-05-02-hafenbecken-und-syvota: sha256:855d50d474c7d626
+    sec-06-01-ueberblick: sha256:9c34f534f3cb1383
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: 'Q8.3 Ausführlichkeit: strecken, Umsetzung Q8.4'
+  notes: 9
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-noerdliche-enge-und-verkehr
+  - sec-01-03-verkehrsdienst-amtlicher-abrufstand
+  - sec-02-01-ueberblick
+  - sec-02-02-hindernisse-im-hafenbereich
+  - sec-02-03-gouvia-und-ipsos
+  - sec-03-01-ueberblick
+  - sec-03-02-mathraki-othonoi-und-erikousa
+  - sec-03-03-nord-und-nordostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-kuestenbogen-nach-garitsa
+  - sec-05-01-ueberblick
+  - sec-05-02-hafenbecken-und-syvota
+  - sec-06-01-ueberblick
+  - sec-06-02-aussenreede-und-benachbarte-kueste
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:48'
+  commit: b4f2429f6adf8ed257b317ee6972729c50ade4d9
+  digests:
+    sec-01-01-ueberblick: sha256:c394864aa17e3905
+    sec-01-02-noerdliche-enge-und-verkehr: sha256:1544ff2caee4e090
+    sec-01-03-verkehrsdienst-amtlicher-abrufstand: sha256:daf842a6622581bc
+    sec-02-01-ueberblick: sha256:1a651d597bd09c51
+    sec-02-02-hindernisse-im-hafenbereich: sha256:bfcc0e93e5d2fe27
+    sec-02-03-gouvia-und-ipsos: sha256:cbd6756a2b4027ca
+    sec-03-01-ueberblick: sha256:3d998e6bc74ba710
+    sec-03-02-mathraki-othonoi-und-erikousa: sha256:0ef6d9f71c779f64
+    sec-03-03-nord-und-nordostkueste: sha256:2f4cbf66f607bb18
+    sec-04-01-ueberblick: sha256:4ce341c5fa0df62c
+    sec-04-02-kuestenbogen-nach-garitsa: sha256:adcac2e832d35d7e
+    sec-05-01-ueberblick: sha256:6f5ec2c0523554fb
+    sec-05-02-hafenbecken-und-syvota: sha256:855d50d474c7d626
+    sec-06-01-ueberblick: sha256:9c34f534f3cb1383
+    sec-06-02-aussenreede-und-benachbarte-kueste: sha256:5c15f58f8554c474
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  notes: 9
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-noerdliche-enge-und-verkehr
+  - sec-01-03-verkehrsdienst-amtlicher-abrufstand
+  - sec-02-01-ueberblick
+  - sec-02-02-hindernisse-im-hafenbereich
+  - sec-02-03-gouvia-und-ipsos
+  - sec-03-01-ueberblick
+  - sec-03-02-mathraki-othonoi-und-erikousa
+  - sec-03-03-nord-und-nordostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-kuestenbogen-nach-garitsa
+  - sec-05-01-ueberblick
+  - sec-05-02-hafenbecken-und-syvota
+  - sec-06-01-ueberblick
+  - sec-06-02-aussenreede-und-benachbarte-kueste
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:48'
+  commit: b4f2429f6adf8ed257b317ee6972729c50ade4d9
+  digests:
+    sec-01-01-ueberblick: sha256:c394864aa17e3905
+    sec-01-02-noerdliche-enge-und-verkehr: sha256:1544ff2caee4e090
+    sec-01-03-verkehrsdienst-amtlicher-abrufstand: sha256:daf842a6622581bc
+    sec-02-01-ueberblick: sha256:1a651d597bd09c51
+    sec-02-02-hindernisse-im-hafenbereich: sha256:bfcc0e93e5d2fe27
+    sec-02-03-gouvia-und-ipsos: sha256:cbd6756a2b4027ca
+    sec-03-01-ueberblick: sha256:3d998e6bc74ba710
+    sec-03-02-mathraki-othonoi-und-erikousa: sha256:0ef6d9f71c779f64
+    sec-03-03-nord-und-nordostkueste: sha256:2f4cbf66f607bb18
+    sec-04-01-ueberblick: sha256:4ce341c5fa0df62c
+    sec-04-02-kuestenbogen-nach-garitsa: sha256:adcac2e832d35d7e
+    sec-05-01-ueberblick: sha256:6f5ec2c0523554fb
+    sec-05-02-hafenbecken-und-syvota: sha256:855d50d474c7d626
+    sec-06-01-ueberblick: sha256:9c34f534f3cb1383
+    sec-06-02-aussenreede-und-benachbarte-kueste: sha256:5c15f58f8554c474
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  notes: 9
