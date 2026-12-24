@@ -7,6 +7,7 @@ befunde:
   befund: 'Feuerkennungen, Feuerhöhen und Tragweiten stammen aus einem Auszug der List of Lights mit ungeklärtem Ausgabestand (04-pub113/ausgabestand-ungeklaert). Der aktuelle Stand der List of Lights (Pub. 113) und die Bekanntmachungen für Seefahrer wurden nicht geprüft.'
   richtung: Aktuelle List of Lights und NtM für die Feuer Formentera, Cabo Berberia, Punta Cala Sabina, La Sabina, Es Porcs und s’Espardell prüfen; Abweichungen in den Text und den Feuerabgleich nachziehen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-03-02-punta-prima-es-pujols-und-tramuntana
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: Es Pujols und die Ensenada de Tramontana sind nur nach Pub. 131 beschrieben. Amtliche Regeln zu Ankern, Baden, Fischerei und Schutzgebieten in diesen Buchten wurden nicht eingesehen.
   richtung: Zuständige Hafenbehörde, Consell Insular de Formentera und Schutzgebietsverwaltung prüfen; Verbote und Zonen im Text ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -21,6 +23,7 @@ befunde:
   befund: Liegeplätze, Gebühren, Öffnungszeiten, Funkkanal und Versorgung der Marina La Savina sind nicht belegt. Die Hafeninformation nennt den Hafenplan, aber keine belastbaren Betreiberdaten für Sportboote.
   richtung: Betreiber und Hafenbehörde prüfen; nur belegte Angaben mit Stand aufnehmen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: book
   art: fakt
@@ -36,6 +39,7 @@ befunde:
   befund: Quellbilder und Kartenausschnitte wurden für diesen Lauf nicht geprüft. Es wurden keine Bilder freigegeben oder in Queue #265 neu eingetragen.
   richtung: Bildthread nach den Regeln der Queue #265; Fund und Freigabe getrennt behandeln.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-006
   abschnitt: book
   art: fakt
@@ -50,6 +54,7 @@ befunde:
   befund: Die Grenzen der Reserva Marina des Freus und der Kernzone an s’Espardell sind nur aus der amtlichen Inselinformation und dem dort verlinkten Plan bekannt. Der Plan wurde nicht im Einzelnen ausgewertet; die Grenzen stehen nicht im Text.
   richtung: Amtlichen Plan laden und die Grenzen für Ankern, Tauchen und Fischerei prüfen; bei Bedarf in den Text aufnehmen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-008
   abschnitt: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
   art: fakt
