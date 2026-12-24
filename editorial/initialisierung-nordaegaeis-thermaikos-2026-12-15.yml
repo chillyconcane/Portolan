@@ -23,6 +23,7 @@ befunde:
     Hafentiefen und aktuelle Kanaltiefe fehlen'
   richtung: Hafenfeuer, Hafentiefen und Kanaltiefe beim Hydrographischen Dienst oder Hafenamt klären
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-02-02-vardaris-wasserstand-und-reede
   art: fakt
