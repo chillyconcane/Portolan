@@ -30,4 +30,4 @@ Der Potidea-Kanal durchschneidet die Landenge am Nordende der Halbinsel Kassandr
 
 ### Nea Moudania
 
-Nea Moudania, 3,2 sm nordnordwestlich der Westeinfahrt des Kanals, hat einen kleinen, durch eine Mole geschützten Hafen, der UKW-Kanal 12 und 19 abhört. Der Ort ist Außenstelle des Zentralen Hafenamts Thessaloniki (Stand 2022). Tiefen, Liegeplätze und Hafenfeuer sind hier noch nicht beschrieben.
+Nea Moudania, 3,2 sm nordnordwestlich der Westeinfahrt des Kanals, hat einen kleinen, durch eine Mole geschützten Hafen, der UKW-Kanal 12 und 19 abhört. Der Ort ist Außenstelle des Zentralen Hafenamts Thessaloniki (Stand 2022). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026). Die Liste der Feuer (Pub. 113, Nov. 2025) führt für Nea Moudania kein Hafenfeuer; nach der Nachricht für Seefahrer 1491/2026 steht ein grünes Feuer an der östlichen Innenmole.

@@ -26,7 +26,7 @@ Ankerplätze vor Stomio auf 12 und 18 m bei gutem Wetter; Ankerstellen vor der P
 
 ### Stomio
 
-Stomio liegt 6,8 sm nordwestlich von Kap Dermatas. Bei gutem Wetter ankern kleinere Fahrzeuge auf 12 m etwa 0,5 sm vor dem Dorf, größere auf 18 m über Sand und Schlick etwa 0,8 sm nordöstlich davon. Ein Feuer auf dem Riff Tsayezi zeigt Fl W 3s, 8 m, 5 sm (Stand 2025). Der kleine Hafen hat Molenfeuer: Südmole Fl G 2s, Nordmole Fl R 2s, je 3 sm (Stand 2025). Tiefen und Liegeplätze im Hafen sind hier noch nicht beschrieben.
+Stomio liegt 6,8 sm nordwestlich von Kap Dermatas. Bei gutem Wetter ankern kleinere Fahrzeuge auf 12 m etwa 0,5 sm vor dem Dorf, größere auf 18 m über Sand und Schlick etwa 0,8 sm nordöstlich davon. Ein Feuer auf dem Riff Tsayezi zeigt Fl W 3s, 8 m, 5 sm (Stand 2025). Der kleine Hafen hat Molenfeuer: Südmole Fl G 2s, Nordmole Fl R 2s, je 3 sm (Stand 2025). Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
 
 ### Pinios
 

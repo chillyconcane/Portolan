@@ -34,4 +34,4 @@ Lotsenpflicht besteht für Schiffe über 500 BRZ (Bruttoraumzahl); die Lotsen ko
 
 ### Kalochori
 
-Vor Kalochori am Nordwestufer der Bucht ist ein umweltempfindliches Seegebiet (ESSA) eingerichtet. Seine Grenzen und Auflagen sind hier noch nicht beschrieben.
+Vor Kalochori am Nordwestufer der Bucht ist ein umweltempfindliches Seegebiet (ESSA) eingerichtet. Seine Grenzen und Auflagen sind nicht belegt (Stand 12/2026).
