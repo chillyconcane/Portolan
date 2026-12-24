@@ -71,9 +71,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Baggertiefe der Zufahrt Alsancak mit Stand 1980 angegeben.
-  richtung: Aktuelle Tiefe prüfen.
+  richtung: 'Aktuelle Tiefe prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132, 17. Aufl. 2026, Abschn. 19.27 nennt weiter 12 m (1980); eine neuere Tiefenangabe liegt nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-011
   abschnitt: sec-02-02-eski-foca-und-yeni-foca
   art: fakt
@@ -100,17 +100,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Aliağa und Nemrut: kein Liegeplatz für Yachten belegt.'
-  richtung: Prüfen, ob Yachten hier anlegen können, sonst so belassen.
+  richtung: 'Prüfen, ob Yachten hier anlegen können, sonst so belassen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Keine vorhandene Quelle belegt einen Yachtliegeplatz oder ein Anlegeverbot für Yachten; der Aliağa Limanı ist besonderes Sicherheitsgebiet (Pub. 132, 2026).'
-  status: offen
+  status: entschieden
 - id: b-015
   abschnitt: sec-02-04-candarli
   art: fakt
   schweregrad: gering
   befund: Feuerhöhen Tavşan Adası 61 m und Pırasa Adası 44 m höher als die Inselhöhen 41 und 37 m.
-  richtung: Feuerhöhen oder Inselhöhen prüfen.
+  richtung: 'Feuerhöhen oder Inselhöhen prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pırasa Adası ist stimmig (37 m + Turm 6,1 m ≈ 44 m, Pub. 113 Nr. 19812). Tavşan Adası bleibt widersprüchlich: 41 m + 6 m gegen 61 m (Pub. 113 Nr. 19816, 2011 und 2025 gleich).'
-  status: offen
+  status: entschieden
 - id: b-016
   abschnitt: sec-02-04-candarli
   art: fakt
@@ -151,22 +151,22 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Feuerhöhe Güneş Adası 66 m höher als die Inselhöhe 45 m.
-  richtung: Feuerhöhe oder Inselhöhe prüfen.
+  richtung: 'Feuerhöhe oder Inselhöhe prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 19780 nennt 66 m bei 4,9 m Turm an der Südseite, Pub. 132 (2026, Abschn. 20.14) 45 m Inselhöhe; beide Ausgaben des Feuerverzeichnisses gleich. Seekarte nötig.'
-  status: offen
+  status: entschieden
 - id: b-022
   abschnitt: sec-02-06-ayvalik-und-cunda
   art: fakt
   schweregrad: gering
   befund: Tatlısu Körfezi ohne Position.
-  richtung: Position aus der Seekarte setzen.
+  richtung: 'Position aus der Seekarte setzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 20.13) nennt nur „SE of the cape“; keine Position ableitbar. Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
 - id: b-023
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 26 Ortspositionen genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen die Seekarte geprüft.
-  richtung: Positionen gegen Seekarte prüfen.
+  richtung: 'Positionen gegen Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
