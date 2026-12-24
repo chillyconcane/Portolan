@@ -1,0 +1,76 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankergrund-und-vorgelagerte-baenke
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-reede-und-verkehrsraeume
+  date: '2026-12-24'
+  result: passed
+  commit: 1b32f3617e1165c4878a3ce240b0e76988ccbb5b
+  digests:
+    sec-01-01-ueberblick: sha256:f1b5b03ed58d3e26
+    sec-01-02-ankergrund-und-vorgelagerte-baenke: sha256:6d05ecda5b692c56
+    sec-02-01-ueberblick: sha256:b53f1d99e0b07546
+    sec-03-01-ueberblick: sha256:8fbd48adf017a297
+    sec-03-02-reede-und-verkehrsraeume: sha256:74dfcd3949659eac
+  report: editorial/lektorat-korsika-cap-corse-2026-12-24.md
+  notes: 1
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-02-02-schutzinseln-am-kap
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 1b32f3617e1165c4878a3ce240b0e76988ccbb5b
+  digests:
+    sec-02-02-schutzinseln-am-kap: sha256:f38644c2092b33ec
+  report: editorial/lektorat-korsika-cap-corse-2026-12-24.md
+  note: 'Ausführlichkeit: strecken (b-001), Q2.4'
+  notes: 1
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankergrund-und-vorgelagerte-baenke
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-reede-und-verkehrsraeume
+  - sec-02-02-schutzinseln-am-kap
+  date: '2026-12-24'
+  result: passed
+  commit: 1b32f3617e1165c4878a3ce240b0e76988ccbb5b
+  digests:
+    sec-01-01-ueberblick: sha256:f1b5b03ed58d3e26
+    sec-01-02-ankergrund-und-vorgelagerte-baenke: sha256:6d05ecda5b692c56
+    sec-02-01-ueberblick: sha256:b53f1d99e0b07546
+    sec-02-02-schutzinseln-am-kap: sha256:f38644c2092b33ec
+    sec-03-01-ueberblick: sha256:8fbd48adf017a297
+    sec-03-02-reede-und-verkehrsraeume: sha256:74dfcd3949659eac
+  report: editorial/lektorat-korsika-cap-corse-2026-12-24.md
+  notes: 1
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankergrund-und-vorgelagerte-baenke
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-reede-und-verkehrsraeume
+  - sec-02-02-schutzinseln-am-kap
+  date: '2026-12-24'
+  result: passed
+  commit: 1b32f3617e1165c4878a3ce240b0e76988ccbb5b
+  digests:
+    sec-01-01-ueberblick: sha256:f1b5b03ed58d3e26
+    sec-01-02-ankergrund-und-vorgelagerte-baenke: sha256:6d05ecda5b692c56
+    sec-02-01-ueberblick: sha256:b53f1d99e0b07546
+    sec-02-02-schutzinseln-am-kap: sha256:f38644c2092b33ec
+    sec-03-01-ueberblick: sha256:8fbd48adf017a297
+    sec-03-02-reede-und-verkehrsraeume: sha256:74dfcd3949659eac
+  report: editorial/lektorat-korsika-cap-corse-2026-12-24.md
+  notes: 1

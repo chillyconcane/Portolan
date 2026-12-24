@@ -30,7 +30,7 @@ Capo Bianco, die Nordwestspitze des Cap Corse, wirkt weißlich, die Küste nörd
 
 ### Giraglia
 
-Die kleine, steile Insel Giraglia liegt am Nordende der Küstenbank, 1 sm nordnordwestlich der Punta d'Angelo. Sie trägt einen alten viereckigen Turm und im Norden einen 26 m hohen Leuchtturm mit dem Feuer Fl W 5s, 80 m, 15 sm (Stand 2025). Etwa 0,2 sm westlich ihrer Nordspitze liegt ein überspülter Fels, 0,2 sm südlich der Südspitze eine Stelle mit 5,3 m.
+Die kleine, steile Insel Giraglia liegt am Nordende der Küstenbank, 1 sm nordnordwestlich der Punta d'Angelo. Sie trägt einen alten viereckigen Turm und im Norden einen 26 m hohen Leuchtturm mit dem Feuer Fl.W 5 s, 80 m, 15 sm (Stand 2025). Innerhalb von 10 m um die Insel ist Ankern verboten (Abschnitt 2.2). Etwa 0,2 sm westlich ihrer Nordspitze liegt ein überspülter Fels, 0,2 sm südlich der Südspitze eine Stelle mit 5,3 m.
 
 ### Sainte-Marie
 
@@ -38,6 +38,6 @@ Die kleine, steile Insel Giraglia liegt am Nordende der Küstenbank, 1 sm nordno
 
 ### Macinaggio
 
-Macinaggio liegt in einer Bucht südlich der Pointe de la Coscia. Zwei Molen schützen den kleinen Hafen, der gut für Yachten und Kleinfahrzeuge eingerichtet ist; sein Feuer zeigt Fl(2) WR 6s (Stand 2025). Nördlich davon gibt die 0,7 sm breite Baie de Tamarone zwischen dem 112 m hohen Sommet Tamarone mit Pyramide und der Pointe de la Coscia Schutz vor Westwind. 1,5 sm südsüdöstlich von Macinaggio liegt die kleine Bucht Marine de Meria, an einer alten Mühle auf einem Felsvorsprung an ihrer Nordseite zu erkennen.
+Macinaggio liegt in einer Bucht südlich der Pointe de la Coscia. Zwei Molen schützen den Hafen, der gut für Yachten und Kleinfahrzeuge eingerichtet ist; sein Feuer zeigt Fl(2)WR 6 s (Stand 2025). Nördlich davon gibt die 0,7 sm breite Baie de Tamarone zwischen dem 112 m hohen Sommet Tamarone mit Pyramide und der Pointe de la Coscia Schutz vor Westwind. 1,5 sm südsüdöstlich von Macinaggio liegt die kleine Bucht Marine de Meria, an einer alten Mühle auf einem Felsvorsprung an ihrer Nordseite zu erkennen.
 
 Der Hafen hat nach Figaro Nautisme (Bloc Marine) 577 Liegeplätze, davon 220 für Gäste bis 45 m; die Hafeneinfahrt ist 45 m breit. Der Vorhafen ist 4,5 m tief, die Becken 1,5 bis 3,1 m. Gäste melden sich auf UKW 9 an und finden am Gästesteg an Backbord beim Einlaufen einen Platz; das Personal weist ein. Man liegt mit dem Heck zum Kai an Pendelleinen. Die Gemeinde Rogliano betreibt den Hafen selbst; das Büro ist im Juli und August von 8 bis 20.30 Uhr besetzt (Stand 12/2026). Auf der Reede liegt man auf Sand, bei Ost-, Südost- und Südwestwind ist das gefährlich.
