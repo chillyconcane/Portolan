@@ -6,7 +6,8 @@ befunde:
   schweregrad: wesentlich
   befund: Grundlage für Libyen ist Pub. 132 (2020, Stand 2024); neuere amtliche Seehandbuchausgabe nicht ausgewertet.
   richtung: Pub. 132 in neuerer Ausgabe oder britisches Admiralty-Handbuch für den Abschnitt heranziehen.
-  status: offen
+  frage: 'Entschieden 24.12.2026 (Peter, Variante A): Die Ausgabe 2026 von Pub. 132 ist ausgewertet (siehe Sperrzonen aus Abschn. 1.1, 23.12.); Verweise auf die Ausgabe 2020 auf Stand 2026 umgestellt.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt

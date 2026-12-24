@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Geringe Befunde 23.12.2026:** b-002: Eckpunkte der Sperrzonen A bis D aus NGA Pub. 132, 17. Aufl. 2026, Abschn. 1.1, S. 2 (Reihenfolge wie in der Quelle) in den Text übernommen. Die Punkte von Zone C stehen in der Quelle nicht in Umlaufreihenfolge; ob Tippfehler, ist nicht geklärt, daher ohne Umdeutung übernommen. Keine Freigabe.
 
+**Pub.-Verweise 24.12.2026:** Verweise auf Pub. 132 (2020, Stand 2024) im Recherchevermerk gelten für die 17. Aufl. 2026 (Peters Entscheidung, Befund b-001); der Text nennt keine Ausgabe 2020. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Ajdir
