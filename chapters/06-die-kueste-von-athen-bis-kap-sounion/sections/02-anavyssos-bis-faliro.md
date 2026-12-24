@@ -22,6 +22,8 @@ Anavyssos Sommerankerplatz von 20 auf 8 m, im Winter unsicher; Küste bis Kap Zo
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.12 und 13.13, S. 207. Feuer Pub. 113 (Nov. 2025) Nr. 15584, 15588, 15592, 15596, 15598; Anavyssos jetzt 9 statt 8 m, Molenfeuer seit 2023 vorübergehend außer Betrieb; Vouliagmeni jetzt Fl R 4s, 11 m, 9 sm statt Fl(3) R 12s. Keine Freigabe.
 
+**Lektoratsänderung 24.12.2026 (Q8a, b-003):** Faliro bis Voula: Häfen und Marinen mit den Einfahrtsfeuern nach Pub. 113 (Nov. 2025) Nr. 15536 bis 15586 ergänzt; Pub. 132 (2026) Abschn. 13.13 nennt die Marinen nur zusammen. Liegeplätze und Tiefen nicht belegt.
+
 ## Manuskript
 
 ### Anavyssos
@@ -60,4 +62,19 @@ Kap Kolias mit kleiner Kapelle liegt 5,2 sm nordwestlich von Kap Kavouri. **Eine
 
 ### Faliro
 
-Erst der Küstenbogen von Kap Kolias bis zur Piräus-Halbinsel besitzt mehrere durch Wellenbrecher geschützte Bootshäfen und Marinas. Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Halbinsel. Die Häfen und Marinas an diesem Küstenbogen sind hier noch nicht beschrieben.
+Erst der Küstenbogen von Kap Kolias bis zur Piräus-Halbinsel besitzt mehrere durch Wellenbrecher geschützte Bootshäfen und Marinas. Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Halbinsel.
+
+### Faliro bis Voula – Häfen und Feuer
+
+Am Küstenbogen zwischen Piräus und Kap Kolias liegen mehrere kleine Bootshäfen und Yachtmarinen (Pub. 132, 2026, Abschn. 13.13); die Seehandbücher nennen sie nur zusammen. Die Feuer der Einfahrten führt das Verzeichnis einzeln (Pub. 113, November 2025, Nr. 15536 bis 15586):
+
+- Limin Zeas: Südmole Fl(2)R 6 s, 9 m, 7 sm; Nordmole Fl(2)G 6 s, 8 m, 4 sm.
+- Limin Mounikhias (Mikrolimano): Nordmole Fl.G 3 s, 9 m, 6 sm; Südmole Iso.R 2 s, 10 m, 8 sm.
+- Neo Faliro, Marina: äußere Nordmole Fl.R 3 s, 8 m, 3 sm; äußere Südmole Fl.G 3 s, 10 m, 6 sm; innere Molen Q.R und Q.G, je 3 sm.
+- Flisvos, Marina: Nordmole Q.R, 3 sm; Südmole Fl.G 4 s, 11 m, 9 sm.
+- Alimos, Marina: Südwestmole Fl.G 3 s, 10 m, 9 sm; Nordostmole Fl.R 3 s, 10 m, 9 sm.
+- Akra Agios Kosmas: Westkardinal Q(9) 15 s, 7 m, 5 sm.
+- Olympisches Segelzentrum: Einfahrt Fl.G 4 s, 11 m, 3 sm.
+- Voula: Molenkopf F.R, 8 m, 3 sm.
+
+Liegeplätze, Tiefen und Gebühren der einzelnen Marinen stehen in diesen Quellen nicht; sie sind beim Betreiber zu erfragen.
