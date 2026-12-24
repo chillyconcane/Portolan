@@ -44,7 +44,7 @@ Eine Gruppe von Inselchen versperrt die Osteinfahrt teilweise. Die Otočići Ses
 #### Verkehrsregeln
 
 - Wegen der vielen kleinen Fahrzeuge gilt im größten Teil des Kanals eine Höchstgeschwindigkeit von 12 kn.
-- Fahrzeugen über 500 BRT (Bruttoregistertonnen), Fahrzeugen mit gefährlichen Stoffen und nicht als gasfrei bescheinigten Fahrzeugen ist die Durchfahrt verboten. Ausnahmsweise dürfen solche Fahrzeuge unter 5.000 BRT vom 1. Oktober bis 31. März mit Lotse durchfahren; der Lotse kommt etwa 0,5 sm SW von Rt Sveti Liberan oder dicht NO der Sestrice an Bord (Seehandbuch, Berichtigungsstand 2024).
+- Für den Pelješki kanal gilt Art. 55 des Pravilnik o sigurnosti pomorske plovidbe (bereinigte Fassung, Stand NN 52/2025): Verboten ist die Durchfahrt für Frachtschiffe ab 500 BRZ, für alle Tanker und für alle Schiffe mit gefährlichen, schädlichen oder umweltbelastenden Stoffen nach IMDG-Code oder MARPOL-Anlage 2 und 3, ausgenommen Schiffe im öffentlichen Küstenlinienverkehr. Ausnahmsweise dürfen diese Schiffe fahren, wenn ihr Zielhafen im Kanalgebiet liegt, mit Küstenlotsen und mit Genehmigung des VTS. Der Lotse kommt auf der Westseite bei 42°59,4'N, 17°00,8'E und auf der Ostseite bei 42°58,0'N, 17°13,4'E an Bord. Die ältere Angabe des Seehandbuchs (Berichtigungsstand 2024: über 500 BRT, Ausnahme unter 5.000 BRT vom 1. Oktober bis 31. März) gilt nach dieser Verordnung nicht mehr. Für Sportboote und Yachten gilt das Verbot nicht.
 - Für die Berufsschifffahrt gehört der Kanal zum Routing-Sektor des Verkehrsdienstes VTS Ploče.
 
 #### Ankern und Leitungen

@@ -29,7 +29,7 @@ Text aus den bisherigen Abschnitten 1.3 (Korčula-Stadt, Lumbarda) und 2.2 (Hafe
 
 ### Korčula-Stadt
 
-Die Stadt Korčula liegt an der Nordostspitze der Insel am Westende des Pelješki kanal, gegenüber von Orebić. Sie ist ganzjährig Einklarierungshafen. Der Kopf der Hafenmole trägt ein rotes Feuer.
+Die Stadt Korčula liegt an der Nordostspitze der Insel am Westende des Pelješki kanal, gegenüber von Orebić. Revierportale führen sie als ganzjährigen Einklarierungshafen. Die kroatische Verordnung über die Grenzübergänge (Uredba o graničnim prijelazima, bereinigter Text mit Änderung NN 1/23) nennt Korčula unter den Seegrenzübergängen nicht mehr, Ploče dagegen als ständigen Grenzübergang; ob in Korčula noch einklariert werden kann, vorher bei der Lučka kapetanija Korčula oder der Grenzpolizei klären. Der Kopf der Hafenmole trägt ein rotes Feuer.
 
 #### ACI Marina Korčula
 

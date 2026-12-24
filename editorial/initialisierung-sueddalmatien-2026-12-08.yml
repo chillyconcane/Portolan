@@ -10,6 +10,7 @@ befunde:
     2–7 m nur Portal. Betroffen auch 1.2, 2.1, 2.2, 5.2, 6.2, 7.3, 7.4.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiberbestätigung der Marinadaten (Lumbarda, Vela Luka, Orebić, Lovište, Trpanj, Lastovo, Mljet, Šipan) steht aus; Browser-Nachlauf je Betreiber nötig."
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -34,6 +35,7 @@ befunde:
     Seekarte/Hafenbehörde.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Durchfahrtshöhe der Brücke Broce–Ston weder in Pub. 131 (2026) noch in einer amtlichen Quelle gefunden."
 - id: b-004
   abschnitt: sec-07-04-sipan
   art: fakt
@@ -42,6 +44,7 @@ befunde:
     ist; Feuer Pub. 113 Nr. 14020 „Luka, mole, head“ der Šipanska Luka zuordnen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Feuer Nr. 14020 (Fl R 5s, 7 m, 3 sm, 42°43,7'N 17°51,6'E) in 7.4 ergänzt; ob die Freileitung Jakljan–Šipan (46 m) die Einfahrt von Šipanska Luka kreuzt, ist ohne Seekarte nicht zu klären, Text rät zur Prüfung."
 - id: b-005
   abschnitt: sec-04-02-neum
   art: fakt
@@ -55,6 +58,7 @@ befunde:
     Tiefen und Liegeplätze nur Revierkenntnis.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: heutiger Abfertigungsweg für Yachten in Neum: Die Uredba o graničnim prijelazima (Kroatien) betrifft Neum nicht; die bosnische Seite (Grenzpolizei BiH) in diesem Lauf nicht belegt."
 - id: b-006
   abschnitt: sec-03-03-neretva
   art: fakt
@@ -71,7 +75,8 @@ befunde:
   befund: 'Nationalpark Mljet: Fahr- und Ankerregeln (nur Pomena und Polače, Seen und Kanal Soline gesperrt) und
     Preisliste 2026 für Boote am Original np-mljet.hr lesen; aus der Cloud nicht erreichbar, Browser nicht verfügbar.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: np-mljet.hr am 24.12.2026 gelesen („Information for yachtmen“, „Price list“): Befahren nur mit Genehmigung und Bootsgebühr nach Länge und Tagen; Ankern/Festmachen nur in Pomena (Lokva-Bucht) und Polače, Zone IIc Ankerverbot; Malo jezero und Soline-Kanal nur Ruderboote und Anwohner, Veliko jezero nur Parkboote; 5 kn innerhalb 150 m der Küste. Preisliste 2026 (Beschluss 30.10.2025) und 2027 als PDF veröffentlicht. Text 6.1 stimmt überein, keine Änderung."
 - id: b-008
   abschnitt: sec-05-01-ueberblick
   art: fakt
@@ -113,6 +118,7 @@ befunde:
     Ortsskizzen über Queue #265. Dubrovnik-Foto (research/graphics/sueddalmatien) gehört zu Band 7.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Neuzeichnung der Hafenpläne gehört zu E6 (Bildthread, Queue #265)."
 - id: b-013
   abschnitt: sec-01-01-ueberblick
   art: buchweit
@@ -120,13 +126,15 @@ befunde:
   befund: Satz und Drucklayout nicht geprüft.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Satz und Drucklayout gehören zu E5 (Probedruck je Serie)."
 - id: b-014
   abschnitt: sec-01-04-korcula-stadt-und-lumbarda
   art: fakt
   schweregrad: wesentlich
   befund: Einklarierungshäfen Korčula (ganzjährig) und Ploče nach amtlicher Liste (MMPI) bestätigen.
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Uredba o graničnim prijelazima (bereinigter Text zakon.hr, NN 1/23): Ploče ständiger Grenzübergang (Art. 24); Korčula nicht mehr aufgeführt. Text 1.4 entsprechend vorsichtig gefasst, Klärung bei Lučka kapetanija Korčula empfohlen; Befund damit am Text abgeschlossen, Frage zur Praxis in Korčula bleibt beim Leser."
 - id: b-015
   abschnitt: sec-01-04-korcula-stadt-und-lumbarda
   art: buchweit
@@ -147,7 +155,8 @@ befunde:
     und Zustimmung der VTS, ohne Zeitfenster und ohne 5.000-BRZ-Grenze (Stand nach Oglas za pomorce 11/2026).'
   richtung: Beide Abschnitte am Wortlaut der Verordnung neu fassen und die Seehandbuch-Angabe nur als abweichende ältere
     Fassung nennen.
-  status: offen
+  status: erledigt
+  quelle: "Q7/E12 24.12.2026: Art. 55 Pravilnik o sigurnosti pomorske plovidbe (bereinigter Text, zakon.hr) gelesen: Verbot für Frachtschiffe ab 500 BRZ, alle Tanker, Gefahrgutschiffe außer Küstenlinienverkehr; Ausnahme nur Pelješki kanal mit Zielhafen im Gebiet, Küstenlotse, VTS-Genehmigung. Texte 2.2 und 7.6 neu gefasst, Seehandbuch-Angabe als überholt vermerkt; 7.6 dafür wieder geöffnet (Freigabe widerrufen, nicht neu abgeschlossen)."
 - id: b-017
   abschnitt: sec-03-03-neretva
   art: fakt

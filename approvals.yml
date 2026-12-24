@@ -1336,3 +1336,10 @@ entries:
   by: chat
   commit: 30554ec1fd10b4d691082cf9b49c95baec6d80d7
   note: 'Quellenabgleich Q6 (#2308): Textvorschläge auf Anweisung Peter 15.12.2026 eingepflegt; Abschnitt bleibt offen, Abschluss durch Peter'
+- kind: section
+  action: revoked
+  id: sec-07-06-kolocepski-kanal
+  at: '2026-12-24T11:06:26+00:00'
+  by: chat
+  commit: d5eca2f88e347894bfab368d0536766e2c73ee72
+  note: 'Für die Korrektur des Fahrverbots nach Art. 55 Pravilnik (NN 52/2025) wieder geöffnet (Q7/E12, Befund b-016 Süddalmatien); keine neue Abschlussfreigabe.'
