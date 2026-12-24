@@ -29,6 +29,8 @@ Nachprüfung 07.12.2026: `research/restpunkte-umgebung-2026-12-07.md`; aktueller
 
 Siehe EXTRAKTION.json und die Quellmaterialien.
 
+**Pub.-Verweise 24.12.2026:** Satz zum Redaktionsstand im Text auf Pub. 132 (Ausgabe 2026) umgestellt (Peters Entscheidung, Befund b-011); Seitenzahlen der früheren Abgleiche gelten für die Ausgabe 2020 und bleiben als Verlauf stehen. Keine Freigabe.
+
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.38, S. 188–189. Keine Freigabe.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Schießgebiete Kroatien PDF-S. 184–185, Sperrgebiete PDF-S. 187. Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-adr-3.md`.
@@ -43,7 +45,7 @@ Die Ostküste Istriens begleitet von Rt Marlera nach Norden die Westseite des Kv
 
 Dieser Band behandelt ausgewählte Häfen, Buchten, Inseln und Durchfahrten im Kvarner: Ostistrien, Riječki zaljev, Krk, Cres, Lošinj, Rab und den nördlichen Velebitski kanal. Er ist kein vollständiges Hafenverzeichnis. Die allgemeinen Grundlagen zu Wetter, Wasserstand und Formalitäten stehen im Überblicksband der Serie Adria.
 
-Redaktioneller Abgleich: Dezember 2026. Die Küstenbeschreibungen wurden mit einer Ausgabe von 2020 abgeglichen, die bis zum 6. April 2024 berichtigt ist. Ein Abgleich mit der Ausgabe 2026 im Dezember 2026 ergab für diesen Band nur Änderungen bei Lotsen- und Kontaktangaben. Neuere Betreiber- oder Behördenangaben sind beim betreffenden Inhalt ausgewiesen. Daraus folgt kein durchgehend bis Dezember 2026 berichtigter nautischer Datenstand.
+Redaktioneller Abgleich: Dezember 2026. Die Küstenbeschreibungen sind mit dem Seehandbuch Pub. 132 in der Ausgabe 2026 abgeglichen. Gegenüber der früheren Ausgabe ergaben sich für diesen Band nur Änderungen bei Lotsen- und Kontaktangaben. Neuere Betreiber- oder Behördenangaben sind beim betreffenden Inhalt ausgewiesen. Daraus folgt kein durchgehend bis Dezember 2026 berichtigter nautischer Datenstand.
 
 Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort. Herkunft, Punktzweck und geodätischer Bezug sind bei jeder Angabe gesondert zu prüfen. Tiefen, lichte Höhen und Bauwerkshöhen haben unterschiedliche Bezüge; ältere Beschreibungswerte sichern weder heutige Tiefe noch freie Durchfahrt zu. Die konkreten Kartenbezüge, Wasserstände und Berichtigungen sind vor der Fahrt zu prüfen. Skizzen dienen der Orientierung und sind nicht zur Navigation bestimmt.
 
