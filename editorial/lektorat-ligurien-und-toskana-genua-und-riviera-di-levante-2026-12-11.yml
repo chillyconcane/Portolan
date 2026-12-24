@@ -29,7 +29,8 @@ befunde:
     können mit weiteren belegbaren Angaben gestreckt werden.'
   richtung: Belegbare Angaben ergänzen, keinen Fülltext.
   frage: 'Nicht ermittelt (23.12.2026): Zusätzliche belegbare Angaben liegen in den vorhandenen Quellen nur vereinzelt vor (ergänzt: Hafenfeuer Chiavari, Abschnitt 4.1); der Rest ist gezielte Quellenarbeit je Ort.'
-  status: offen
+  quelle: 'Q8a 24.12.2026: Der einzige Hinweis (2.2 mit 47 Wörtern) ist überholt; 2.2 umfasst nach der Initialisierung vom 15.12. rund 300 Wörter (Zonen, Fahren, Festmachen, Ankern, Pub. 131 10.19), Hafenfeuer Chiavari in 4.1 ergänzt.'
+  status: erledigt
 - id: b-005
   abschnitt: book
   art: buchweit
