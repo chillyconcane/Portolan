@@ -15,7 +15,8 @@ befunde:
   befund: Ansteuerung Bonifacio aus der Quelle (2149 Wörter) nur knapp wiedergegeben; Einfahrtsfeuer und Leitmarken prüfen.
   richtung: Ansteuerung und Einfahrtsfeuer im Abschnitt ausbauen.
   frage: 'Nicht ermittelt (23.12.2026): Die Einfahrtsfeuer stimmen mit Pub. 113 (Nov. 2025) überein (Nr. 7964 Madonetta Fl(3) R 12s, 28 m, 6 sm; Nr. 7968 Arenella Oc(2) R 6s, 3 sm; Nr. 7976 Cacavento Fl G 4s, 5 sm). Leitmarken oder Richtfeuer der Einfahrt nennt Pub. 131 (2025, Abschn. 11.19) nicht; Seekarte oder Hafenhandbuch nötig.'
-  status: offen
+  quelle: 'Q8a 24.12.2026: Ansteuerung, Funk, Ankerbereiche, Marinegebiet ergänzt (Pub. 131 11.17 und 11.19); Leitmarken in der Quelle nicht belegt, im Text so gesagt.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-03-02-reservat-und-ruhebereiche
   art: fakt
