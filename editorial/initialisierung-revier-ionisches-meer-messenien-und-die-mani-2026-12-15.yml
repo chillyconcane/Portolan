@@ -13,30 +13,30 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Marina Kalamata nur über Feuer belegt; Liegeplätze, Tiefen, Versorgung fehlen.
-  richtung: 'Nachlauf: Betreiber Marina Kalamata.'
+  richtung: 'Nachlauf: Betreiber Marina Kalamata. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.5 beschreibt nur den Handelshafen (1.200 m Kaie, 7 bis 10 m); eine Marina erwähnt die Quelle nicht.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-04-02-ankern-und-versandung
   art: fakt
   schweregrad: gering
   befund: 'Versandung Kalamata: aktuelle Tiefen nur beim Hafenamt.'
-  richtung: 'Nachlauf: Hafenamt Kalamata, Stand der Tiefen.'
+  richtung: 'Nachlauf: Hafenamt Kalamata, Stand der Tiefen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.5 nennt 7,0 bis 10 m an den Handelskaien ohne Datum; aktuelle Tiefen der Einfahrt gibt nur das Hafenamt.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-05-02-suedliche-mani-bis-tenaro
   art: fakt
   schweregrad: gering
   befund: Kleine Buchten der südlichen Mani (Mezapos, Gerolimenas u. a.) nur über Feuer; keine Hafenbeschreibung.
-  richtung: 'Nachlauf: amtliche bzw. Hafenquellen, falls ausreichend.'
+  richtung: 'Nachlauf: amtliche bzw. Hafenquellen, falls ausreichend. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Mezapos und Gerolimenas kommen in Pub. 132 (2026) nicht vor; es bleiben die Feuer in Pub. 113.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) nicht abgeglichen.
-  richtung: Nachlauf und Abgleich Pub. 132 (2026).
+  richtung: 'Nachlauf und Abgleich Pub. 132 (2026). Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) für Abschn. 7.5 bis 7.10 gelesen; amtliche Zweitquellen (Hafenämter, HNHS) liegen im Projekt nicht vor.'
-  status: offen
+  status: entschieden
