@@ -20,13 +20,13 @@ Steiles Inselchen Prasouda mit großem Feuer; unbefeuertes Lithari östlich pass
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen; Tragweite Prasouda nach Pub. 113 berichtigt (16 sm). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.3, S. 252; Abschn. 16.4, S. 253. Feuer Pub. 113 (Nov. 2025) Nr. 16432, 16508, 16512, 16516. Grundberührung eines Frachters in Kymassi im September 2025 nach Presseberichten. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen; Tragweite Prasouda nach Pub. 113 berichtigt (13 sm). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.3, S. 252; Abschn. 16.4, S. 253. Feuer Pub. 113 (Nov. 2025) Nr. 16432, 16508, 16512, 16516. Grundberührung eines Frachters in Kymassi im September 2025 nach Presseberichten. Keine Freigabe.
 
 ## Manuskript
 
 ### Prasouda
 
-Prasouda (Nisis Prasoudha, 38°40′N 24°15′E) liegt 4,5 sm östlich von Akra Kymi. Das Inselchen ist steil und steigt von hohen Kliffs zur Mitte allmählich an. Auf dem Gipfel steht ein auffälliges, 18 m hohes Feuerbauwerk mit Fl W 5s, 42 m, 13 sm (Stand 2025). Nordwestlich davon lief im September bei starkem Nord ein Oststrom von 1 kn, etwa 15 sm ostsüdöstlich bei schwacher Nordwestbrise ein Südoststrom von 1,5 kn.
+Prasouda (Nisis Prasoudha, 38°40′N 24°15′E) liegt 4,5 sm östlich von Akra Kymi. Das Inselchen ist steil und steigt von hohen Kliffs zur Mitte allmählich an. Auf dem Gipfel steht ein auffälliges, 18 m hohes Feuerbauwerk mit Fl.W 5 s, 42 m, 13 sm (Stand 2025). Nordwestlich davon lief im September bei starkem Nord ein Oststrom von 1 kn, etwa 15 sm ostsüdöstlich bei schwacher Nordwestbrise ein Südoststrom von 1,5 kn.
 
 ### Lithari (Euböa)
 
@@ -34,7 +34,7 @@ Lithari (Nisis Glaros), 24 m hoch, steht auf einer abgesetzten Bank 3,5 sm süds
 
 ### Bucht von Mandoudi
 
-Weiter nordwestlich öffnet sich die Bucht von Mandoudi zwischen Akra Yero und einer Spitze 1 sm südöstlich; ein Dorf liegt 2 sm westlich des Buchtkopfs. Fahrzeuge ankern auf 27 bis 33 m rund 0,7 sm südöstlich von Akra Yero. In der äußeren Ansteuerung ist es tief und der Grund hält schlecht; verzögert sich das Einlaufen, bleibt man in Fahrt. Bei Nord- und Südostwind läuft Schwell in die Bucht, und der Liegeplatz wird unhaltbar.
+Weiter nordwestlich öffnet sich die Bucht von Mandoudi zwischen Akra Yero und einer Spitze 1 sm südöstlich; ein Dorf liegt 2 sm westlich des Buchtkopfs. Fahrzeuge ankern auf 27 bis 33 m rund 0,7 sm südöstlich von Akra Yero. In der äußeren Ansteuerung ist es tief und der Grund hält schlecht; kann man nicht sofort einlaufen, bleibt man in Fahrt. Bei Nord- und Südostwind läuft Schwell in die Bucht, und der Liegeplatz wird unhaltbar.
 
 ### Kymassi
 
@@ -46,7 +46,7 @@ Akra Agios Vasilios (38°53′N 23°27′E) ist ein steiles Kap, das über einen
 
 ### Levkonisia
 
-Levkonisia, 4,5 sm nördlich von Agios Vasilios, ist eine Gruppe von Inselchen und Felsen auf einer Bank, die bis 1,5 sm vor die Küste reicht. Das nordöstliche Inselchen ist 21 m hoch und trägt ein Feuer mit Fl(3) W 15s, 21 m, 10 sm (Stand 2025). Zwischen der Gruppe und der Küste führt eine schmale Durchfahrt mit mindestens 14,6 m, nur für kleine Fahrzeuge mit Ortskenntnis.
+Levkonisia, 4,5 sm nördlich von Agios Vasilios, ist eine Gruppe von Inselchen und Felsen auf einer Bank, die bis 1,5 sm vor die Küste reicht. Das nordöstliche Inselchen ist 21 m hoch und trägt ein Feuer mit Fl(3)W 15 s, 21 m, 10 sm (Stand 2025). Zwischen der Gruppe und der Küste führt eine schmale Durchfahrt mit mindestens 14,6 m, nur für kleine Fahrzeuge mit Ortskenntnis.
 
 ### Mirmingonisia
 
@@ -54,4 +54,4 @@ Mirmingonisia, eine Felsgruppe mit nur einem Felsen über Wasser, liegt etwa 0,8
 
 ### Akra Artemision
 
-Akra Artemision (39°02′N 23°19′E), 4 sm nordwestlich von Mirmingonisia, ist die Nordostspitze Euböas. 1 sm nordöstlich liegt das 72 m hohe Pondikonisi; an seiner Nordseite steht ein auffälliger, 17 m hoher Turm mit Fl(2) WR 15s, 62 m, 15/12 sm (Stand 2025). Auf einer Bank 0,5 sm südöstlich seines Ostendes liegt ein kleines Inselchen.
+Akra Artemision (39°02′N 23°19′E), 4 sm nordwestlich von Mirmingonisia, ist die Nordostspitze Euböas. 1 sm nordöstlich liegt das 72 m hohe Pondikonisi; an seiner Nordseite steht ein auffälliger, 17 m hoher Turm mit Fl(2)WR 15 s, 62 m, 15/12 sm (Stand 2025). Auf einer Bank 0,5 sm südöstlich seines Ostendes liegt ein kleines Inselchen.

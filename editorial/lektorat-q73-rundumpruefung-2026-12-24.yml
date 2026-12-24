@@ -1,0 +1,25 @@
+bericht: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-petries-und-das-noerdliche-vorfeld
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Petries und das nördliche Vorfeld“ verspricht mehr als der Text; behandelt wird nur die Bucht Petries.
+  richtung: Titel auf „Petries“ kürzen oder das Vorfeld beschreiben, sobald Quellen vorliegen.
+  frage: Titel kürzen oder Vorfeld ergänzen?
+  status: offen
+- id: b-002
+  abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
+  art: fakt
+  schweregrad: gering
+  befund: Absatz zu Rupert Brooke (Lazarettschiff April 1915, Grab nahe der Bucht) steht nicht in Pub. 132 und hat keinen Beleg im Abschnitt.
+  richtung: Quelle ergänzen oder den Satz streichen.
+  frage: Welche Quelle belegt den Brooke-Absatz?
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Kapitel heißt „Skyros: Linaria und Kalamitsa“, Abschnitt 3.1 „Kalamitsa und Linaria“.
+  richtung: Reihenfolge der Namen angleichen.
+  status: offen

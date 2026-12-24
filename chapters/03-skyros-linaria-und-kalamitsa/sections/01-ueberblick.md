@@ -38,7 +38,7 @@ Die große Bucht Kalamitsa (Ormos Kalamitsas, 38°49′N 24°32′E) schneidet d
 
 ### Akra Valaxa
 
-Akra Valaxa ist das Südende der 219 m hohen Insel Valaxa vor der Westseite von Skyros. Ihr Feuer zeigt Fl W 3,3s, 18 m, 5 sm (Stand 2025).
+Akra Valaxa ist das Südende der 219 m hohen Insel Valaxa vor der Westseite von Skyros. Ihr Feuer zeigt Fl.W 3,3 s, 18 m, 5 sm (Stand 2025).
 
 ### Bucht Aragma
 
@@ -46,4 +46,4 @@ An der Nordseite der Bucht Kalamitsa liegen zwei geschützte Einschnitte, Aragma
 
 ### Linaria
 
-Der kleine Ort Linaria liegt an der Ostseite der gleichnamigen Bucht, vor ihm ein Hafen für kleine Fahrzeuge und Fähren. Die Bucht ist besser geschützt als Aragma, aber sehr tief, und im Westteil liegen Unterseekabel. Geankert wird auf 46 m rund 0,3 sm westlich des Hafens. Das Sektorenfeuer der Bucht zeigt Fl WRG 2,5s, 7 m, 6/4 sm (Stand 2025). Nach dem Hafenverzeichnis hat der Hafen 17 Liegeplätze für Yachten bis 25 m Länge und 3,5 m Tiefgang und hört auf UKW 9 (Stand 2026).
+Der kleine Ort Linaria liegt an der Ostseite der gleichnamigen Bucht, vor ihm ein Hafen für kleine Fahrzeuge und Fähren. Die Bucht ist besser geschützt als Aragma, aber sehr tief, und im Westteil liegen Unterseekabel. Geankert wird auf 46 m rund 0,3 sm westlich des Hafens. Das Sektorenfeuer der Bucht zeigt Fl.WRG 2,5 s, 7 m, 6/4 sm (Stand 2025). Nach dem Hafenverzeichnis hat der Hafen 17 Liegeplätze für Yachten bis 25 m Länge und 3,5 m Tiefgang und hört auf UKW 9 (Stand 2026).

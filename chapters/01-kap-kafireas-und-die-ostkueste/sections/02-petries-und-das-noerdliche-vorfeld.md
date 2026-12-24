@@ -28,4 +28,4 @@ Ankerbucht für kleine Fahrzeuge, gegen Nordost geschützt, 7,6 sm südsüdwestl
 
 Die Bucht Petries (Ormos Petrion) öffnet sich 7,6 sm südsüdwestlich von Akra Ochthonia. Sie bietet kleinen Fahrzeugen einen Ankerplatz, der gegen Nordost geschützt ist. Dicht vor dem Südwestufer liegt das kleine Inselchen Gamila, von Untiefen gesäumt. Ein 200 m langer Wellenbrecher reicht vom Ostufer nach Westen; dicht nordwestlich seines Kopfes liegt ein gefährliches Wrack. Geankert wird nach Bedarf rund 0,2 sm vom Ufer auf 18 bis 20 m über Sand.
 
-An der Nordseite der Einfahrt steht ein Feuer mit Fl W 5s, 40 m, 4 sm (Stand 2025). Liegeplätze am Wellenbrecher sind nicht belegt (Stand 12/2026).
+An der Nordseite der Einfahrt steht ein Feuer mit Fl.W 5 s, 40 m, 4 sm (Stand 2025). Liegeplätze am Wellenbrecher sind nicht belegt (Stand 12/2026).
