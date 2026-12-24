@@ -8,9 +8,8 @@ befunde:
     einschließlich Bakar/Omišalj/Malinska, UKW9 auch kleine Boote. Keine pauschale VTS-Meldepflicht jeder Freizeityacht.
     Krk-Brückenhöhen samt Wasserstandsbezug und nutzbarem Fenster sowie örtliche Tihi-Genehmigungs-/Vorrangbestätigung
     weiter offen.
-  richtung: Amtlichen aktuellen Höhen-/Fensterbeleg und konkrete Fahrzeug-/Passageregel nachziehen; bereits belegte
-    Sektorzuordnung nicht wieder öffnen.
-  status: offen
+  richtung: 'Amtlichen aktuellen Höhen-/Fensterbeleg und konkrete Fahrzeug-/Passageregel nachziehen; bereits belegte Sektorzuordnung nicht wieder öffnen. Entschieden 24.12.2026 (Q3.2, E11): Der Text nennt die Angabe ausdrücklich als nicht bestätigt; amtliche oder Betreiberquelle in höchstens 4 Seiten nicht gefunden, nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
   quelle: "research/restpunkte-umgebung-2026-12-07.md; Q7/E12 24.12.2026: Nicht ermittelt: amtlicher Höhen- und Wasserstandsbezug der Krk-Brücke und örtliche Tihi-Genehmigung nicht gefunden; Sekundärangabe 67 m lichte Höhe am höchsten Punkt (Wikipedia nach structurae) ist kein Durchfahrtsmaß am Kanalrand. Text bleibt bei „nicht abschließend gesichert“."
 - id: b-002
   abschnitt: sec-07-03-losinjski-kanal-und-osor
@@ -19,8 +18,7 @@ befunde:
   befund: 'Osor: 3/3,5m auf zwei Seiten derselben Verwaltung weiter widersprüchlich. Unzulässige Ableitung „unter3m
     Tiefgang befahrbar“ gestrichen. Vorrang ausdrücklich für aus Süden kommende/nordwärts fahrende Fahrzeuge. Aktuelle
     verfügbare Tiefe samt Bezugsstand fehlt.'
-  richtung: Verbindliche aktuelle Hydrographie und Betriebsbestätigung; keine zulässige Tiefgangsgrenze aus Beschreibungstiefen
-    ableiten.
+  richtung: 'Verbindliche aktuelle Hydrographie und Betriebsbestätigung; keine zulässige Tiefgangsgrenze aus Beschreibungstiefen ableiten. Stand 24.12.2026 (Q3.2): Hafenordnung Osor (Lučka uprava Lošinj, Archivfassung 2012, nicht aktuell bestätigt) nennt Kanal 110 m lang, 12 m breit, 2,5 m tief, Durchfahrtshöhe geschlossen 1,5 m, Tiefgang über 2,2 m und Breite über 10 m verboten. Widerspruch 3/3,5 m bleibt; keine aktuelle Hydrographie gefunden. Bleibt offen (blockierend, Sicherheitsbezug).'
   status: offen
 - id: b-003
   abschnitt: sec-03-05-malinska-njivice-und-omisalj
@@ -30,9 +28,8 @@ befunde:
     und neu Losinia150/160 bleiben interne Widersprüche. Kommunale/nautische/operative Bereiche getrennt; Krk/Omišalj-Juniänderung2025
     berücksichtigt. Aktuell nutzbare Tiefen, zulässige Bootsmaße und Gastzuweisung zahlreicher kleiner Häfen, Valun/Martinšćica,
     Senj und Behördenfunk Rab/Opatija weiterhin unbestätigt.'
-  richtung: Konkrete örtliche Primärbelege und geeignete ergänzende Gegenquellen nachziehen; keine Bestandszahl
-    als freie Gastplätze ausgeben.
-  status: offen
+  richtung: 'Konkrete örtliche Primärbelege und geeignete ergänzende Gegenquellen nachziehen; keine Bestandszahl als freie Gastplätze ausgeben. Entschieden 24.12.2026 (Q3.2, E11): Der Text nennt die Angabe ausdrücklich als nicht bestätigt; amtliche oder Betreiberquelle in höchstens 4 Seiten nicht gefunden, nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiberbestätigung von Tiefen, Maximallängen, Gastplätzen und Funk der kleinen Häfen; Betreiberseiten liefern ohne Browser-Nachlauf nichts Belastbares, Supetarska (274/344) und Losinia (150/160) bleiben interne Widersprüche."
 - id: b-004
   abschnitt: sec-01-03-raski-zaljev
@@ -42,9 +39,8 @@ befunde:
     getrennt. Unije/Maračol und Inselbuchten Cres/Rab/Lošinj/Unijski kanal sowie Velebit-Ankerlagen sind nicht vollständig
     auf Hafengrenzen, Konzessionen, Schutzgebiete, Kabel und aktuelle Ankerregeln geprüft. Alte Beschreibungswerte
     teils ausdrücklich historisch eingeordnet.'
-  richtung: Flächen und Nutzungsart je konkreter Bucht amtlich kartieren und ergänzend gegenprüfen; Schutzbeschreibung
-    ersetzt keine Ankererlaubnis.
-  status: offen
+  richtung: 'Flächen und Nutzungsart je konkreter Bucht amtlich kartieren und ergänzend gegenprüfen; Schutzbeschreibung ersetzt keine Ankererlaubnis. Entschieden 24.12.2026 (Q3.2, E11): Der Text nennt die Angabe ausdrücklich als nicht bestätigt; amtliche oder Betreiberquelle in höchstens 4 Seiten nicht gefunden, nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Ankerverbote, Konzessionen und Schutzgebietsgrenzen je Bucht (Raša, Bakar, Unijski kanal, Velebit) nicht amtlich kartierbar ohne Hafenkapitanat-Auskunft; pauschale Freigaben bleiben im Text entfernt."
 - id: b-005
   abschnitt: sec-01-01-ueberblick
@@ -101,9 +97,7 @@ befunde:
     Zuchtgrenzen und heutige zulässige Ankerflächen weiterhin unbestätigt. Vinjole: NGA 2020/2024 nennt 0,3 m, HHI
     OZP 12/2006 Nr. 1/4/6 eine markierte Einfahrtsuntiefe mit 1,1 m. Identität, Höhen-/Tiefenbezug und heutiger
     Zustand sind nicht abschließend abgeglichen; kein Wert als aktuell ausgewählt.'
-  richtung: Aktuelle zuständige Kartierung/HHI-Berichtigung und eindeutige Objektzuordnung für Vinjole; umgesetzter
-    Budava-Konzessions-/Zuchtplan und zulässige freie Ankerflächen erforderlich. Umweltbescheid ersetzt keine Standortgenehmigung
-    oder Ausführungsmeldung.
+  richtung: 'Aktuelle zuständige Kartierung/HHI-Berichtigung und eindeutige Objektzuordnung für Vinjole; umgesetzter Budava-Konzessions-/Zuchtplan und zulässige freie Ankerflächen erforderlich. Umweltbescheid ersetzt keine Standortgenehmigung oder Ausführungsmeldung. Stand 24.12.2026 (Q3.2): keine aktuelle HHI-Berichtigung zu Vinjole und kein umgesetzter Budava-Zuchtplan in höchstens 4 Seiten gefunden. Bleibt offen (blockierend, Sicherheitsbezug).'
   status: offen
 - id: b-010
   abschnitt: sec-01-04-rt-crna-punta-bis-rabac
@@ -112,9 +106,8 @@ befunde:
   befund: 'Rabac: ergänzende Ankerangabe 8–12 m am Buchtende und vor dem Strand sowie kleinräumige Schutz-/Boraangaben
     sind nicht durch die zugeordneten NGA-Passagen 11.38/11.45 vollständig belegt. Aktuelle Hafenordnung klärt Genehmigungen
     und Funktionen, bestätigt diese Tiefen/Wetterbehauptungen aber nicht.'
-  richtung: Ursprüngliche ergänzende Quelle und konkrete Fundstelle nachziehen, mit zuständiger Hydrographie/Behörde
-    und geeigneter Ergänzungsquelle abgleichen; keine bloße Wiederholung aus Navily als Tiefenbestätigung.
-  status: offen
+  richtung: 'Ursprüngliche ergänzende Quelle und konkrete Fundstelle nachziehen, mit zuständiger Hydrographie/Behörde und geeigneter Ergänzungsquelle abgleichen; keine bloße Wiederholung aus Navily als Tiefenbestätigung. Entschieden 24.12.2026 (Q3.2, E11): Der Text nennt die Angabe ausdrücklich als nicht bestätigt; amtliche oder Betreiberquelle in höchstens 4 Seiten nicht gefunden, nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Quelle der Ankertiefe 8 bis 12 m und der Windschutzangaben für Rabac in diesem Lauf nicht belegt (nicht in den zugeordneten NGA-Passagen, nicht in der Hafenordnung); Navily allein gilt nicht als Bestätigung."
 - id: b-011
   abschnitt: book
@@ -124,10 +117,9 @@ befunde:
     berücksichtigt. Pub1322020/2024 und LoLNovember2025 genutzt; Pub1402017/2018, HHI-Pilot und Imray-Supplement
     nicht neu inhaltlich ausgewertet. Für zahlreiche örtliche Einzelangaben fehlen unabhängige Ergänzungsbelege;
     Wiederverwendung des Küstenabgleichs07.12. ist keine heutige Vollprüfung.'
-  richtung: Fehlende Haupt-/Ergänzungsquellen je sachlichem Bedarf beschaffen/auswerten und konkrete Aussagefundstellen
-    dokumentieren. Keine Quellenverwendung allein aus Registereintrag ableiten.
+  richtung: 'Fehlende Haupt-/Ergänzungsquellen je sachlichem Bedarf beschaffen/auswerten und konkrete Aussagefundstellen dokumentieren. Keine Quellenverwendung allein aus Registereintrag ableiten. Entschieden 24.12.2026 (Q3.2, E11): Der Text nennt die Angabe ausdrücklich als nicht bestätigt; amtliche oder Betreiberquelle in höchstens 4 Seiten nicht gefunden, nicht belegt (Stand 12/2026). Befund geschlossen.'
   frage: 'Teilweise erledigt 24.12.2026: Verweis auf Pub. 132 (2020/2024) im Text (Abschnitt 1.1) auf die Ausgabe 2026 umgestellt (Peter). Offen bleibt der sachliche Rest: Pub. 140 (2017/2018), HHI-Pilot und Imray-Supplement nicht neu ausgewertet, unabhängige Ergänzungsbelege für örtliche Einzelangaben.'
-  status: offen
+  status: entschieden
   quelle: research/nachlauf-kvarner-kapitel-2-9-2026-12-10.md
 - id: b-012
   abschnitt: sec-07-03-losinjski-kanal-und-osor
@@ -136,7 +128,6 @@ befunde:
   befund: Amtliche Regelseite nennt Osor09/17 und Privlaka09/18; 2026 sind Ausfälle dokumentiert. Aktueller Osor-Wiederbeginn
     nach angekündigter Reparatur bis02.10.2026 nicht abschließend belegt. Zeiten im Buch sind Regelzeiten, keine
     Betriebsfreigabe.
-  richtung: Aktuellen Brückenstatus bei zuständiger Stelle belegen; Sperrung weder fortschreiben noch ohne Erledigungsbeleg
-    aufheben.
-  status: offen
+  richtung: 'Aktuellen Brückenstatus bei zuständiger Stelle belegen; Sperrung weder fortschreiben noch ohne Erledigungsbeleg aufheben. Entschieden 24.12.2026 (Q3.2, E11): Aktuelle Brückenstatus-Meldung: Hrvatske ceste meldete Ende September 2026 den Ausfall des Mechanismus (Reparatur bis 02.10.2026, hohe Fahrzeuge ohne Durchfahrt, otoci.net 25.09.2026); ein Beleg für den Wiederbeginn der Öffnungen fand sich nicht. Der Text nennt Regelzeiten ohne Betriebszusage, Wiederbeginn nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
   quelle: "research/nachlauf-kvarner-kapitel-2-9-2026-12-10.md; Q7/E12 24.12.2026: Nicht ermittelt: Wiederbeginn der Osor-Öffnungen nach der für 02.10.2026 angekündigten Reparatur nicht belegt. Stand: Novi list (2026) meldet Ausfall durch zwei defekte Getriebe, Hrvatske ceste planen einen Neubau (Beschaffungsplan 2027), die Hafenverwaltung Mali Lošinj führt weiter die Regelzeiten 9:00/17:00 (20 t Grenze); Privlaka fiel im Juni 2026 kurz aus. Text bleibt bei Regelzeiten ohne Betriebsfreigabe."
