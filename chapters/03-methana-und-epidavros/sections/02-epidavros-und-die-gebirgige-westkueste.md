@@ -32,7 +32,7 @@ Der kleine Golf von Epidavros (Kolpos Epidhavrou) öffnet sich zwischen der Nord
 
 ### Palaia Epidavros
 
-Palaia Epidavros (Limin Palaias Epidhavrou) liegt in einer kleinen Bucht zwischen Kap Kleftis und Kap Kalamaki 0,4 sm nördlich. Der Ort mit auffälliger Kirche steht am Kopf der Bucht unter steilen, bewaldeten Hängen und hat einen flachen Kleinfahrzeughafen. Ortskundige kleine Fahrzeuge ankern im Südwestteil auf 3 bis 6 m. Kap Yiannouzaina zeigt Fl W 2s, 10 m, 6 sm, die Hafeneinfahrt Q G und Q R, je 5 m, 3 sm, der Kopf der Pier Fl R 3s, 8 m, 3 sm (Stand 2025).
+Palaia Epidavros (Limin Palaias Epidhavrou) liegt in einer kleinen Bucht zwischen Kap Kleftis und Kap Kalamaki 0,4 sm nördlich. Der Ort mit auffälliger Kirche steht am Kopf der Bucht unter steilen, bewaldeten Hängen und hat einen flachen Kleinfahrzeughafen. Ortskundige kleine Fahrzeuge ankern im Südwestteil auf 3 bis 6 m. Kap Yiannouzaina zeigt Fl.W 2 s, 10 m, 6 sm, die Hafeneinfahrt Q.G und Q.R, je 5 m, 3 sm, der Kopf der Pier Fl.R 3 s, 8 m, 3 sm (Stand 2025).
 
 ### Agios Vlasi
 
@@ -40,11 +40,11 @@ Dicht südlich von Kap Kleftis bietet die Bucht Agios Vlasi bei gutem Wetter, vo
 
 ### Sofiko-Bucht
 
-Zwischen Kap Kalamaki und Kap Trakhili, 4,5 sm nördlich, bieten mehrere kleine Buchten ortskundigen kleinen Fahrzeugen begrenzten Schutz. Die Sofiko-Bucht (Ormos Sofikou) im Nordwestteil der Bucht zwischen Kap Trakhili und Kap Trelli bietet ihnen Ankergrund auf 7 bis 9 m festem, feinem Sand; wegen des hohen Ufers sind die Winde dort stets verworren. Das Feuer der Bucht zeigt Fl W 4s, 11 m, 5 sm (Stand 2025).
+Zwischen Kap Kalamaki und Kap Trakhili, 4,5 sm nördlich, bieten mehrere kleine Buchten ortskundigen kleinen Fahrzeugen begrenzten Schutz. Die Sofiko-Bucht (Ormos Sofikou) im Nordwestteil der Bucht zwischen Kap Trakhili und Kap Trelli bietet ihnen Ankergrund auf 7 bis 9 m festem, feinem Sand; wegen des hohen Ufers sind die Winde dort stets verworren. Das Feuer der Bucht zeigt Fl.W 4 s, 11 m, 5 sm (Stand 2025).
 
 ### Nea Epidavros
 
-Nea Epidavros (Ormos Neas Epidhavrou, 37°40,7′N 23°09,1′E) hat ein Molenfeuer Fl R (Nr. 15296, Pub. 113, Nov. 2025). Es gehört zum Golf von Epidavros; der Zugang zum Kanal von Korinth (Pub. 132, Abschn. 13.10) wird im Band „Kanal von Korinth und Golf von Korinth“ der Serie Ionisches Meer beschrieben.
+Nea Epidavros (Ormos Neas Epidhavrou, 37°40,7′N 23°09,1′E) gehört zum Golf von Epidavros; das Molenfeuer zeigt Fl.R 3 s, 7 m, 3 sm (Stand 2025). Der Zugang zum Kanal von Korinth wird im Band „Kanal von Korinth und Golf von Korinth“ der Serie Ionisches Meer beschrieben.
 
 ### Petronisi
 
@@ -56,8 +56,8 @@ Von Kap Spiri (37°48′N 23°10′E), 2,6 sm nördlich von Petronisi, reicht ei
 
 ### Diaporia-Inseln
 
-**Der Gruppe der Diaporia-Inseln (Nisoi Dhiaporioi) am Westende der Kette sollen Fahrzeuge nicht nahe kommen.** Molathi, die östliche Insel der Gruppe, ist von Felsen und Untiefen gesäumt. Weiter östlich folgen Ipsili, mit 140 m die höchste Insel der Kette, Stakhtorroi mit einer Untiefe an der Südseite und Platia.
+**Fahrzeuge sollen der Gruppe der Diaporia-Inseln (Nisoi Dhiaporioi) am Westende der Kette nicht nahe kommen.** Molathi, die östliche Insel der Gruppe, ist von Felsen und Untiefen gesäumt. Weiter östlich folgen Ipsili, mit 140 m die höchste Insel der Kette, Stakhtorroi mit einer Untiefe an der Südseite und Platia.
 
 ### Lagouses
 
-Am Ostende der Kette liegen die Lagouses (Nisidhes Eleousai), vier von Riffen gesäumte Inseln. Die größte, Lagousa, zeigt an ihrem Ostende LFl W 7,5s, 8 m, 3 sm (Stand 2025).
+Am Ostende der Kette liegen die Lagouses (Nisidhes Eleousai), vier von Riffen gesäumte Inseln. Die größte, Lagousa, zeigt an ihrem Ostende LFl.W 7,5 s, 8 m, 3 sm (Stand 2025).

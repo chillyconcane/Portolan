@@ -34,7 +34,7 @@ Die Skindos-Bucht an der Nordküste von Dokos bietet sicheren Ankergrund auf 13 
 
 ### Petasi-Passage
 
-Zwischen Dokos und Hydra führt die Petasi-Passage (Stenon Petasi) nach Nordost in den Golf von Hydra. Sie ist tief und frei von Gefahren; nachts hält man die Nordseite. Die hohen, steilen Ufer erzeugen zeitweise schwere Böen aus wechselnder Richtung, und der Strom setzt in der Passage meist nach Osten, auch bei frischem Nordost. Das Feuer an der Nordseite der Passage auf Dokos zeigt Fl(2) WR 12s, 23 m, 6/4 sm (Stand 2025).
+Zwischen Dokos und Hydra führt die Petasi-Passage (Stenon Petasi) nach Nordost in den Golf von Hydra. Sie ist tief und frei von Gefahren; nachts hält man die Nordseite. Die hohen, steilen Ufer erzeugen zeitweise schwere Böen aus wechselnder Richtung, und der Strom setzt in der Passage meist nach Osten, auch bei frischem Nordost. Das Feuer an der Nordseite der Passage auf Dokos zeigt Fl(2)WR 12 s, 23 m, 6/4 sm (Stand 2025).
 
 ### Dokos-Passage
 

@@ -38,7 +38,7 @@ Kira (137 m), an der Südostseite von Felsen gesäumt, liegt 2,3 sm westnordwest
 
 ### Spalathronisi
 
-Das steile Spalathronisi liegt 0,7 sm westlich von Kira und zeigt an der Nordostseite Fl W 8s, 37 m, 6 sm (Stand 2025). Die Passage zwischen beiden Inseln ist tief und frei.
+Das steile Spalathronisi liegt 0,7 sm westlich von Kira und zeigt an der Nordostseite Fl.W 8 s, 37 m, 6 sm (Stand 2025). Die Passage zwischen beiden Inseln ist tief und frei.
 
 ### Metopi
 
@@ -46,8 +46,8 @@ Im Nordosten von Angistri liegt Metopi (18 m), umgeben von felsigem, unreinem Gr
 
 ### Moni
 
-Moni (Nisis Moni, 37°41′N 23°26′E) ist eine zerklüftete, steile Insel von 179 m, im Nordteil mit Kiefern bewachsen. Das Feuer an der Westspitze zeigt Fl(2) WRG 10s, 26 m, 11/8 sm (Stand 2025). Von der Südwestküste Äginas trennt sie die enge Straße Stenon Monis mit 27 bis 36 m, in der die Winde stets verworren sind.
+Moni (Nisis Moni, 37°41′N 23°26′E) ist eine zerklüftete, steile Insel von 179 m, im Nordteil mit Kiefern bewachsen. Das Feuer an der Westspitze zeigt Fl(2)WRG 10 s, 26 m, 11/8 sm (Stand 2025). Von der Südwestküste Äginas trennt sie die enge Straße Stenon Monis mit 27 bis 36 m, in der die Winde stets verworren sind.
 
 ### Stenon Vathi
 
-Die Passage Stenon Vathi führt zwischen Kap Kostis, der Südwestspitze von Moni, und Kap Skilomanga, der Südspitze Angistris 4 sm westsüdwestlich. Die Engen um Moni und Angistri unterscheiden sich in Tiefe, Breite und Wind deutlich und lassen sich nicht gegeneinander austauschen.
+Die Passage Stenon Vathi führt zwischen Kap Kostis, der Südwestspitze von Moni, und Kap Skilomanga, der Südspitze Angistris 4 sm westsüdwestlich.

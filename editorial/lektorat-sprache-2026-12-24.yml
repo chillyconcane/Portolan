@@ -1,0 +1,78 @@
+bericht: editorial/lektorat-sprache-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-04-02-angistri-moni-und-die-engen
+  art: sprache
+  schweregrad: gering
+  befund: Schlusssatz fasst nur zusammen („unterscheiden sich … nicht gegeneinander austauschen“); KI-typische Schlussformel,
+    ohne eigene Angabe.
+  richtung: Streichen.
+  alt: Die Engen um Moni und Angistri unterscheiden sich in Tiefe, Breite und Wind deutlich und lassen sich nicht gegeneinander
+    austauschen.
+  neu: (gestrichen)
+  status: erledigt
+  quelle: Abschnitt 4.2, Stenon Vathi, letzter Satz
+- id: b-002
+  abschnitt: sec-03-02-epidavros-und-die-gebirgige-westkueste
+  art: satzbau
+  schweregrad: gering
+  befund: Passiv mit „sollen“ und Dativ voran verdeckt, wer was meiden soll.
+  richtung: Satz umstellen, Inhalt unverändert.
+  alt: Der Gruppe der Diaporia-Inseln (Nisoi Dhiaporioi) am Westende der Kette sollen Fahrzeuge nicht nahe kommen.
+  neu: Fahrzeuge sollen der Gruppe der Diaporia-Inseln (Nisoi Dhiaporioi) am Westende der Kette nicht nahe kommen.
+  status: erledigt
+  quelle: Abschnitt 3.2, Diaporia-Inseln
+- id: b-003
+  abschnitt: sec-05-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: „aus rund 10 sm Süd“ ist unvollständig formuliert.
+  richtung: Entfernung und Richtung ausschreiben.
+  alt: aus rund 10 sm Süd wie eine Insel
+  neu: aus rund 10 sm Entfernung im Süden wie eine Insel
+  status: erledigt
+  quelle: Abschnitt 5.1, Piräus, zweiter Absatz
+- id: b-004
+  abschnitt: sec-06-02-anavyssos-bis-faliro
+  art: wiederholung
+  schweregrad: gering
+  befund: „Erst der Küstenbogen …“ wiederholt den ersten Satz des Abschnitts „Faliro bis Voula“ fast wörtlich; „Halbinsel“
+    im Folgesatz verliert dadurch den Bezug.
+  richtung: Wiederholung streichen, Bezug „Piräus-Halbinsel“ herstellen.
+  alt: Erst der Küstenbogen von Kap Kolias bis zur Piräus-Halbinsel besitzt mehrere durch Wellenbrecher geschützte Bootshäfen
+    und Marinas. Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Halbinsel.
+  neu: Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Piräus-Halbinsel.
+  status: erledigt
+  quelle: Abschnitt 6.2, Faliro
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: Interner Quellenschlüssel im Lesetext (3.1, 4.1, 7.1); die Initialisierung hat solche Nennungen aus den Texten genommen.
+  richtung: Durch lesbare Fremdangabe ersetzen, Schlüssel bleibt in `sources/sources.yml`.
+  alt: (Betreiberbeschreibung nach `src-web-predictwind-attica-marinas`)
+  neu: (Fremdangabe nach der PredictWind-Marinaliste)
+  status: erledigt
+  quelle: Abschnitte 3.1, 4.1, 7.1
+- id: b-006
+  abschnitt: sec-03-02-epidavros-und-die-gebirgige-westkueste
+  art: sprache
+  schweregrad: gering
+  befund: 'Nea Epidavros: Quellennummer und Abschnittsverweis (Nr. 15296, Pub. 113; Pub. 132, Abschn. 13.10) im Lesetext,
+    Molenfeuer ohne Takt, Höhe und Tragweite, obwohl im Kopfblock belegt.'
+  richtung: Feuer vollständig und in Zielform, Quellenverweise streichen.
+  alt: hat ein Molenfeuer Fl.R (Nr. 15296, Pub. 113, Nov. 2025). Es gehört zum Golf von Epidavros; der Zugang zum Kanal von
+    Korinth (Pub. 132, Abschn. 13.10) wird
+  neu: gehört zum Golf von Epidavros; das Molenfeuer zeigt Fl.R 3 s, 7 m, 3 sm (Stand 2025). Der Zugang zum Kanal von Korinth
+    wird
+  status: erledigt
+  quelle: Abschnitt 3.2, Nea Epidavros
+- id: b-007
+  abschnitt: book
+  art: wiederholung
+  schweregrad: gering
+  befund: Die Formel „nicht belegt (Stand 12/2026)“ steht in 1.1, 2.2, 3.1, 4.1 und 7.1 in fast gleichem Wortlaut. Das folgt
+    der Entscheidung E11 und bleibt als Kennzeichnung bewusst erhalten.
+  richtung: Keine Änderung.
+  status: entschieden
+  quelle: Abschnitte 1.1, 2.2, 3.1, 4.1, 7.1

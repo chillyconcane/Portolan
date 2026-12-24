@@ -38,11 +38,11 @@ Der südliche Kanal (Stenon Porou) zwischen dem Südende der Halbinsel und dem F
 
 ### Kap Dana
 
-Der nördliche Zugang zum großen Hafenraum Pogonos führt zwischen Kap Dana und Kap Formi, 0,3 sm westlich, durch freies Wasser mit 30 bis 40 m. Kap Dana zeigt Fl WR 5s, 31 m, 8/7 sm, Kap Nedha Fl R 2s, 6 m, 3 sm (Stand 2025). Pogonos gehört wegen Größe, günstiger Tiefen und Schutz zu den besten Naturhäfen Griechenlands. Seine Nordseite ist tief, die Südseite von einer Bank unter 5 m gesäumt.
+Der nördliche Zugang zum großen Hafenraum Pogonos führt zwischen Kap Dana und Kap Formi, 0,3 sm westlich, durch freies Wasser mit 30 bis 40 m. Kap Dana zeigt Fl.WR 5 s, 31 m, 8/7 sm, Kap Nedha Fl.R 2 s, 6 m, 3 sm (Stand 2025). Pogonos gehört wegen Größe, günstiger Tiefen und Schutz zu den besten Naturhäfen Griechenlands. Seine Nordseite ist tief, die Südseite von einer Bank unter 5 m gesäumt.
 
 ### Kap Stavros
 
-An der Südspitze des Inselchens bei Kap Stavros steht ein Feuer Fl RG 3s, 7 m, 4 sm (Stand 2025).
+An der Südspitze des Inselchens bei Kap Stavros steht ein Feuer Fl.RG 3 s, 7 m, 4 sm (Stand 2025).
 
 ### Ifalos Lonev
 

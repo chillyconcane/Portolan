@@ -26,13 +26,13 @@ Psittalia mit zwei Feuern und Wracks, Durchfahrten Poros Themistokleous und Poro
 
 ### Psittalia
 
-Psittalia (Nisis Psittalia, 37°56′N 23°35′E) liegt an der Nordwestseite der südwestlichen Ansteuerung von Piräus. Am Nordostende steht ein Feuer auf einem 14 m hohen Bauwerk, Fl(2) W 15s, 47 m, 21 sm (Stand 2025), daneben mehrere weiße, bakenähnliche Grabmäler. Der 45 m hohe Gipfel in der Inselmitte trägt ein Denkmal mit Mast; der Kopf an der Südwestspitze zeigt Fl G 1,5s, 14 m, 3 sm (Stand 2025). Rund 0,2 sm vor der Nordküste liegt ein Wrack mit 18 m, 1,8 sm südsüdöstlich des Ostendes ein gemeldetes gefährliches Wrack. Östlich führt die 0,3 sm breite Durchfahrt Poros Themistokleous zwischen Insel und Festland, nordwestlich die Durchfahrt Poros Aiyiniton.
+Psittalia (Nisis Psittalia, 37°56′N 23°35′E) liegt an der Nordwestseite der südwestlichen Ansteuerung von Piräus. Am Nordostende steht ein Feuer auf einem 14 m hohen Bauwerk, Fl(2)W 15 s, 47 m, 21 sm (Stand 2025), daneben mehrere weiße, bakenähnliche Grabmäler. Der 45 m hohe Gipfel in der Inselmitte trägt ein Denkmal mit Mast; der Kopf an der Südwestspitze zeigt Fl.G 1,5 s, 14 m, 3 sm (Stand 2025). Rund 0,2 sm vor der Nordküste liegt ein Wrack mit 18 m, 1,8 sm südsüdöstlich des Ostendes ein gemeldetes gefährliches Wrack. Östlich führt die 0,3 sm breite Durchfahrt Poros Themistokleous zwischen Insel und Festland, nordwestlich die Durchfahrt Poros Aiyiniton.
 
 **Unterwasserleitungen reichen bis 0,8 sm von der Südseite Psittalias seewärts; in ihrer Nähe sind Ankern und Fischen verboten. Wegen Seekabeln ist auch zwischen dem Ostende Psittalias und dem Festland Ankern verboten.** Ankerverbot gilt ebenso in der Ansteuerung der Bucht Baikhoutsi am Südwestende der Piräus-Halbinsel; die Bucht Kanellopoulou vor der Marineschule an der Westseite der Halbinsel darf man ohne Erlaubnis nicht befahren.
 
 ### Atalandi
 
-Atalandi liegt 0,4 sm westsüdwestlich der Südwestspitze von Psittalia, umgeben von einer flachen Bank, die 0,4 sm nach Westsüdwest reicht; darauf liegen mehrere gestrandete Wracks. Das Feuer zeigt Fl WR 1,5s, 8 m, 4/2 sm (Stand 2025). **Gefährliche Wracks sind rund 0,4 sm südsüdwestlich und 0,7 sm südlich von Atalandi gemeldet, ein weiteres dicht nordwestlich der Insel.**
+Atalandi liegt 0,4 sm westsüdwestlich der Südwestspitze von Psittalia, umgeben von einer flachen Bank, die 0,4 sm nach Westsüdwest reicht; darauf liegen mehrere gestrandete Wracks. Das Feuer zeigt Fl.WR 1,5 s, 8 m, 4/2 sm (Stand 2025). **Gefährliche Wracks sind rund 0,4 sm südsüdwestlich und 0,7 sm südlich von Atalandi gemeldet, ein weiteres dicht nordwestlich der Insel.**
 
 ### Skrofes-Felsen
 
