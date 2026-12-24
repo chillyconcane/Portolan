@@ -6,26 +6,32 @@ befunde:
   schweregrad: mittel
   befund: Überblick Strömung mit 36 Wörtern sehr knapp; Pub. 131 (2025) beschreibt Oberflächenstrom, Gegenstrom vor Cap des
     Trois Fourches und Ostströmung ausführlich (Abschn. 1.1, 5.1, 6.1, 7.1).
-  richtung: Überblick aus den Sektor-Einleitungen ergänzen.
-  status: offen
+  richtung: 'Überblick aus den Sektor-Einleitungen ergänzen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Überblick in
+    3.1 enthält inzwischen Einstrom (2 kn Straße, 1 kn Alborán-See), Algerischen Strom, Einfluss von Wind und Druck und den
+    Verweis auf 3.2 und 3.5; Einzelströme stehen in 3.2 bis 3.5. Befund geschlossen.'
+  status: entschieden
 - id: b-002
   abschnitt: sec-02-04-algerische-kueste
   art: fakt
   schweregrad: mittel
   befund: Monatliche Windstatistik für Algier und Oran sowie Seewetterverbreitung durch ONM und DGM nicht ermittelt.
-  richtung: Im Nachlauf amtliche Seiten von ONM und DGM prüfen.
-  status: offen
+  richtung: 'Im Nachlauf amtliche Seiten von ONM und DGM prüfen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): ONM und
+    DGM benannt; Windstatistik Algier und Oran nicht belegt (Stand 12/2026), im Text gekennzeichnet. Befund geschlossen.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-04-02-seekarten-und-vermessung
   art: fakt
   schweregrad: mittel
   befund: Aktuell erhältliche amtliche Seekarten (SHOM, Marokko, Algerien) für das Revier nicht ermittelt.
-  richtung: Im Nachlauf Kartenkataloge SHOM und UKHO abfragen.
-  status: offen
+  richtung: 'Im Nachlauf Kartenkataloge SHOM und UKHO abfragen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Shom-Katalog
+    ausgewertet und im Text; Neuvermessung vor Algerien nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-06-06-schutzgebiete
   art: fakt
   schweregrad: mittel
   befund: Regeln für Yachten in den Nationalparks Al Hoceïma und El Kala sowie bei den Îles Habibas nicht ermittelt.
-  richtung: Im Nachlauf amtliche Schutzgebietsseiten prüfen.
-  status: offen
+  richtung: 'Im Nachlauf amtliche Schutzgebietsseiten prüfen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Chafarinas
+    (Real Decreto 1115/1982, Betreten nur mit Genehmigung) ergänzt; Yachtregeln für Al Hoceïma, Habibas, Banc des Kabyles
+    und El Kala nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet. Befund geschlossen.'
+  status: entschieden
