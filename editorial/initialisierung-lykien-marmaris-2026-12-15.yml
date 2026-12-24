@@ -8,6 +8,7 @@ befunde:
     der Hafenanlagen in der Liste teils unter falschen Gruppennamen.'
   richtung: Betreiberseiten auswerten, Marinas mit Stand beschreiben, Feuerzuordnung prüfen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis Netsel Marmaris Marina: UKW 72 „Port Marmaris“, 701 Liegeplätze, Tiefen 3,5 bis 18 m, bis 90 m Länge (Setur laut dailynautica.com, marenauta.com); Albatros Marina 44 Plätze UKW 73. Marmaris Yacht Marina nicht ermittelt; Feuerzuordnung nicht geprüft."
 - id: b-002
   abschnitt: sec-01-03-buchten-suedlich-von-marmaris
   art: fakt
@@ -23,6 +24,7 @@ befunde:
     Tiefen und Bojenfelder.'
   richtung: Betreiberseiten und TÜÇA-Bojenplan auswerten.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis: Skopea Marina Göcek 80 bis 85 Liegeplätze, UKW 72 (Fremdseiten goceq.com, marinareservation.com). D-Marin Göcek, Club, Village Port und TÜÇA-Bojenplan nicht ermittelt."
 - id: b-004
   abschnitt: sec-02-02-ekincik-und-my-marina
   art: fakt
