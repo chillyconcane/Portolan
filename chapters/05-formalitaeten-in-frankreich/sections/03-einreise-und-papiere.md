@@ -27,6 +27,8 @@ Innerhalb von Schengen keine Grenzkontrolle; aus Drittstaaten Grenzübergangsste
 
 **Fakten Q2.2 24.12.2026 (b-002):** Versicherung und Führerscheine standen schon im oberen Teil des Abschnitts (Faktenabgleich 23.12.2026, `src-web-figaronautisme-assurance-2022`, `src-web-mer-permis-plaisance`); der Schlusssatz widersprach dem und verweist jetzt dorthin.
 
+**Umsetzung Q2.4 24.12.2026:** Der Unterabschnitt „Vorübergehende Verwendung ausländischer Yachten“ wiederholte den vierten Absatz; seine Angaben (Eigner außerhalb der EU, kein Vermieten, Mehrwertsteuer 20 % in Frankreich, Nutzer mit Wohnsitz in der EU) stehen jetzt dort, der Unterabschnitt ist entfallen. Keine neuen Fakten.
+
 ## Manuskript
 
 Wer aus einem anderen Schengen-Staat kommt, etwa aus Spanien oder Italien, wird an der Grenze nicht kontrolliert. Yachten unter der Flagge eines EU-Staats mit EU-Bürgern an Bord melden sich bei keiner Behörde an. Crews aus Drittstaaten suchen Grenzpolizei (Police aux frontières, PAF) und Zoll auf, werden dort aber meist nicht nach Papieren gefragt (Stand Mai 2025).
@@ -35,14 +37,10 @@ Kommt eine Yacht aus einem Staat außerhalb des Schengen-Raums oder fährt sie d
 
 An Bord gehören Schiffspapiere, Pässe und die Befähigungsnachweise der Schiffsführung; Kontrollen an Bord kommen vor.
 
-Eine Yacht aus einem Drittstaat, die die EU wieder verlassen soll, kommt beim Einlaufen in die vorübergehende Verwendung (admission temporaire) und bleibt damit frei von Zoll und Mehrwertsteuer. Sie gilt für die ganze EU, nicht für einzelne Staaten, und erlaubt die private Nutzung für höchstens 18 Monate; verlängert wird nur in Ausnahmefällen. Verlässt die Yacht die EU nicht rechtzeitig, werden Zoll und Mehrwertsteuer fällig. Nach einem Aufenthalt außerhalb der EU beginnt eine neue Frist; eine Mindestdauer draußen schreibt das Zollrecht nicht vor.
+Eine Yacht unter der Flagge eines Drittstaats, deren Eigner außerhalb der EU wohnt und die die EU wieder verlassen soll, kommt beim Einlaufen in die vorübergehende Verwendung (admission temporaire) und bleibt damit frei von Zoll und Mehrwertsteuer. Sie gilt für die ganze EU, nicht für einzelne Staaten, und erlaubt die private Nutzung für höchstens 18 Monate; vermieten darf man die Yacht in dieser Zeit nicht, verlängert wird nur in Ausnahmefällen. Wird die Frist überschritten oder nutzt jemand mit Wohnsitz in der EU die Yacht, werden Zoll und Mehrwertsteuer fällig; die Mehrwertsteuer beträgt in Frankreich 20 % des Werts. Nach einem Aufenthalt außerhalb der EU beginnt eine neue Frist; eine Mindestdauer draußen schreibt das Zollrecht nicht vor.
 
 Eine Versicherungspflicht für Sportboote besteht in Frankreich nicht. Für Segelyachten verlangt Frankreich auf See keinen Führerschein, für Motorboote den Permis plaisance; welche ausländischen Führerscheine auf Booten unter französischer Flagge gelten, etwa bei Charteryachten, regelt das Arrêté vom 6. Juli 2011. Einen internationalen Sportbootführerschein gibt es nicht. Gehört eine Yacht unter fremder Flagge jemandem mit Hauptwohnsitz in Frankreich oder nutzt eine solche Person sie, gelten in französischen Hoheitsgewässern die französischen Regeln für Führerschein und Sicherheitsausrüstung. Für Eigner und Nutzer ohne Wohnsitz in Frankreich gilt diese Pflicht nicht; für sie bleiben die Vorschriften des Flaggenstaats maßgeblich.
 
 Da auch Italien zum Schengen-Raum gehört, verlangt die Fahrt nach Sardinien keine besonderen Formalitäten. Wer in den Gewässern des Nationalparks La Maddalena fahren, festmachen oder ankern will, braucht ein Ticket des Parks (Abschnitt 6.4).
 
 Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die korsischen Häfen ist nicht belegt (Stand 12/2026).
-
-### Vorübergehende Verwendung ausländischer Yachten
-
-Eine Yacht unter der Flagge eines Drittstaats, deren Eigner außerhalb der EU wohnt, darf bis zu 18 Monate lang zu privaten Zwecken in der EU genutzt werden, ohne dass Einfuhrabgaben und Mehrwertsteuer anfallen. Das Fahrzeug bleibt dabei im Zollverfahren der vorübergehenden Verwendung; vermieten darf man es in dieser Zeit nicht. Wird die Frist überschritten oder wohnt ein Nutzer in der EU, wird die Mehrwertsteuer fällig, in Frankreich 20 % des Werts. Zur Versicherung und zu ausländischen Führerscheinen siehe oben in diesem Abschnitt.
