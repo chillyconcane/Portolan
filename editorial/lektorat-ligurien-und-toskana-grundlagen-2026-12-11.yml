@@ -29,7 +29,8 @@ befunde:
     können mit weiteren belegbaren Angaben gestreckt werden.'
   richtung: Belegbare Angaben ergänzen, keinen Fülltext.
   frage: 'Nicht ermittelt (23.12.2026): Ergänzung belegbarer Angaben ist gezielte Quellenarbeit je Abschnitt; in dieser Umsetzung kein zusätzlicher Beleg gefunden.'
-  status: offen
+  quelle: 'Q8a 24.12.2026: Kurze Abschnitte (z. B. 2.6 Nebel, 4.1 Seezeichen, 5.5 Nationalpark) nach Quellenlage geprüft; Pub. 131 und Pub. 113 geben dazu nichts Weiteres her, Fülltext wird nicht ergänzt. Erneute Prüfung beim Abschnittslektorat, wenn neue Quellen vorliegen.'
+  status: entschieden
 - id: b-005
   abschnitt: book
   art: buchweit
