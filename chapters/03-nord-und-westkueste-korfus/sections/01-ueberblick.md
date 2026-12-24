@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Westküste zwischen Asprokavos und Arilla besitzt wenige aus See deutlich erkennbare Landmarken. Felsen, Inselchen und Untiefen liegen nach der NGA innerhalb eines 1,5 sm breiten Küstenstreifens. Liapades bietet bei Nord- und Ostwind eine beschriebene Ankerstelle auf 18 m feinem Sand; im Nordteil von Agios Georgios nennt die NGA-Unterlagen 10–14 m Sand. Das 91 m hohe Kap Arilla bildet den Abschluss einer Halbinsel. Zwischen ihm und Drastis setzt sich ein unübersichtliches Feld aus Felsen und flachen Stellen fort.
+Die Westküste zwischen Asprokavos und Arilla besitzt wenige aus See deutlich erkennbare Landmarken. Felsen, Inselchen und Untiefen liegen nach der NGA innerhalb eines 1,5 sm breiten Küstenstreifens. Liapades bietet bei Nord- und Ostwind eine beschriebene Ankerstelle auf 18 m feinem Sand; im Nordteil von Agios Georgios nennen die NGA-Unterlagen 10–14 m Sand. Das 91 m hohe Kap Arilla bildet den Abschluss einer Halbinsel. Zwischen ihm und Drastis setzt sich ein unübersichtliches Feld aus Felsen und flachen Stellen fort.

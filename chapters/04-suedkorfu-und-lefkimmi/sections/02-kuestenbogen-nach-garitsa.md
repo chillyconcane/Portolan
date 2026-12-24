@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Nördlich der Lefkimmi-Bucht weicht die Küste nach Westen und Norden zurück. Mehrere Orte besitzen kleineren Fahrzeugen dienende Ankerstellen, die in der NGA jedoch nicht einzeln mit Liegeflächen und Tiefen ausarbeitet sind. Garitsa nördlich von Anemomilos ist flach und wird dort als Fischereibucht beschrieben. Die befestigte Halbinsel Sidhero begrenzt sie im Norden und unterscheidet den Küstenraum deutlich vom Handelshafen westlich davon.
+Nördlich der Lefkimmi-Bucht weicht die Küste nach Westen und Norden zurück. Mehrere Orte besitzen kleineren Fahrzeugen dienende Ankerstellen, die in der NGA jedoch nicht einzeln mit Liegeflächen und Tiefen ausgearbeitet sind. Garitsa nördlich von Anemomilos ist flach und wird dort als Fischereibucht beschrieben. Die befestigte Halbinsel Sidhero begrenzt sie im Norden und unterscheidet den Küstenraum deutlich vom Handelshafen westlich davon.
