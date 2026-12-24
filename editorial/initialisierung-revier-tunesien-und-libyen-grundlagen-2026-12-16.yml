@@ -43,17 +43,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: UKW-Arbeitskanäle der tunesischen Marinas fehlen; Meldeweg Tripolis stammt von 2010.
-  richtung: Marina-Seiten und OMMP auswerten.
+  richtung: 'Marina-Seiten und OMMP auswerten. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) nennt je Hafen nur UKW 16 (z. B. Zarzis, Abschn. 8.37) und Kontaktdaten der OMMP; Arbeitskanäle der Marinas stehen in keiner vorhandenen Quelle. Meldeweg Tripolis weiter nur nach der Ausgabe 2010; Marina-Seiten nicht geprüft.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-04-05-wetterberichte-und-kuestenfunk
   art: fakt
   schweregrad: gering
   befund: Küstenfunkstellen mit Wetterberichten auf UKW für Tunesien und Libyen fehlen.
-  richtung: ITU-Liste und Pub. 117 bzw. ALRS auswerten.
+  richtung: 'ITU-Liste und Pub. 117 bzw. ALRS auswerten. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 117 und die ITU-Liste liegen nicht vor; Pub. 131 und 132 (2026) nennen keine UKW-Küstenfunkstellen mit Wetterberichten für Tunesien und Libyen.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-04-06-seenotrettung
   art: fakt
