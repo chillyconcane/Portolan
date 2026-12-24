@@ -22,11 +22,13 @@ Seit 2023 Bauarbeiten im Hafen Ermioni in einem bezeichneten Bereich; Dardiza mi
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.30, S. 202 (Arbeiten im Hafen, Stand 2023). Navwarn 1346/2023, gültig (Stand 05.12.2026). Heutige Hafenanlage Ermioni offen (Befund). Abschnittstitel nennt Sachthema (Befund). Keine Freigabe.
 
+**Fakten Q6.2 24.12.2026:** Ermioni: Marinaplanung (256 Liegeplätze, 4,5 m, 2027) nach Beyond the Sea und Pressemitteilung Travelworks; Mandrakia-Kai nach sailgreeceguide.com (Fremdangabe). Heutige Kais, Tiefen und Hafenamt-Angaben nicht belegt (Stand 12/2026).
+
 ## Manuskript
 
 ### Hafen Ermioni
 
-Im Hafen Ermioni wird seit dem 29.09.2023 gebaut, bis auf Weiteres, innerhalb einer Linie durch 37°23′21″N 23°14′55″E, 37°23′14″N 23°15′08″E und 37°23′18″N 23°15′11″E; dort ist Vorsicht geboten (Stand Dezember 2026). Kais und Tiefen der Hafenbeschreibung können sich dadurch geändert haben; die heutige Anlage ist hier noch nicht beschrieben.
+Im Hafen Ermioni wird seit dem 29.09.2023 gebaut, bis auf Weiteres, innerhalb einer Linie durch 37°23′21″N 23°14′55″E, 37°23′14″N 23°15′08″E und 37°23′18″N 23°15′11″E; dort ist Vorsicht geboten (Stand Dezember 2026). Kais und Tiefen der Hafenbeschreibung können sich dadurch geändert haben; die heutige Anlage ist nicht belegt (Stand 12/2026). Geplant ist nach Presseberichten der Betreiber eine Marina mit 256 Liegeplätzen für Yachten bis 60 m und bis zu 4,5 m Wassertiefe im Becken, Eröffnung 2027 (`src-web-beyondthesea-ermioni-marina`). Bis dahin liegen Yachten nach einem Revierführer mit dem Heck am Mandrakia-Kai südlich der Stadt, mit Wasser und Strom, oder im Hafen nördlich davon, der unter Schwell und Fährwellen leidet (`src-web-sailgreeceguide-ermionida`).
 
 ### Dardiza
 

@@ -575,3 +575,37 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-beyondthesea-ermioni-marina
+  type: webpage
+  title: 'Ermioni Marina: A New 256-Berth Destination Shaping the Argolic Gulf by 2027'
+  author:
+  - literal: Beyond the Sea
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.beyondthesea.gr/ermioni-marina-a-new-256-berth-destination-shaping-the-argolic-gulf-by-2027
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-sailgreeceguide-ermionida
+  type: webpage
+  title: 'Ermionida Sailing Guide'
+  author:
+  - literal: Sail Greece Guide
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://sailgreeceguide.com/argosaronic/ermionida
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
