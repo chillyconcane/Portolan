@@ -36,8 +36,8 @@ Vom Westteil der Insel zieht eine lange, schmale Halbinsel nach Südosten und en
 
 ### Spilia und Vathi
 
-Zwischen Kap Langadha und Kap Makria Pounda, der Nordspitze der Insel, ist die Küste von mehreren Einschnitten gegliedert. Kleine Fahrzeuge mit Ortskenntnis finden darin Schutz. Die beiden Buchten Spilia und Vathi schneiden in die Nordküste ein und bieten Ankermöglichkeiten. Der Nordmolenkopf von Vathi zeigt Fl G 3s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). Liegeplätze und Versorgung in beiden Orten sind noch nicht belegt.
+Zwischen Kap Langadha und Kap Makria Pounda, der Nordspitze der Insel, ist die Küste von mehreren Einschnitten gegliedert. Kleine Fahrzeuge mit Ortskenntnis finden darin Schutz. Die beiden Buchten Spilia und Vathi schneiden in die Nordküste ein und bieten Ankermöglichkeiten. Der Nordmolenkopf von Vathi zeigt Fl.G 3 s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). Liegeplätze und Versorgung in beiden Orten sind noch nicht belegt.
 
 ### Kap Eliar
 
-Auf 38°40,0′N 20°48,5′E steht das Feuer Kap Eliar auf einer Säule auf weißem Rundhäuschen: Fl WR 8s, Feuerhöhe 12 m, Tragweite weiß 10 sm, rot 7 sm, roter Sektor 070° bis 165° (Stand 2025).
+Auf 38°40,0′N 20°48,5′E steht das Feuer Kap Eliar auf einer Säule auf weißem Rundhäuschen: Fl.WR 8 s, Feuerhöhe 12 m, Tragweite weiß 10 sm, rot 7 sm, roter Sektor 070° bis 165° (Stand 2025).

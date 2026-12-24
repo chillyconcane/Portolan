@@ -30,4 +30,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Thilia
 
-An der Ostseite der Meerenge, dicht westlich vor dem Nordwestteil von Meganisi, liegt das Inselchen Thilia. In der Passage zwischen Thilia und Meganisi können kleine Fahrzeuge auf 18 bis 22 m Sand ankern. Das ist tief für eine Yacht und verlangt reichlich Kette. Die Unterwasserkabel der Meerenge sind in der Seekarte eingetragen; in ihrer Nähe ist Ankern verboten. Ein Blick auf die Karte vor dem Fallenlassen erspart das Bergen fremder Leitungen.
+An der Ostseite der Meerenge, dicht westlich vor dem Nordwestteil von Meganisi, liegt das Inselchen Thilia. In der Passage zwischen Thilia und Meganisi können kleine Fahrzeuge auf 18 bis 22 m Sand ankern. Das ist tief für eine Yacht und verlangt reichlich Kette. Die Unterwasserkabel der Meerenge sind in der Seekarte eingetragen; in ihrer Nähe ist Ankern verboten. Vor dem Ankern ist die Lage der Kabel in der Karte zu prüfen.

@@ -32,18 +32,18 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Platygiali
 
-Die kleine, ringsum geschlossene Bucht südlich von Astakos ist vollständig geschützt. Sie ist ein Industriehafen mit langen Kais und Anlegern für große Schiffe; Handelsschiffe haben Lotsenpflicht. Ankergrund liegt auf 24 m Schlick. Die Einfahrt ist befeuert: Kap Karloglossa Q R, Feuerhöhe 8 m; Nordeinfahrt Fl R 2s, Feuerhöhe 8 m; Südeinfahrt Fl G 2s, Feuerhöhe 7 m (alle Stand 2025). Für Yachten ist Platygiali ein Notbehelf, kein Ziel.
+Die kleine, ringsum geschlossene Bucht südlich von Astakos ist vollständig geschützt. Sie ist ein Industriehafen mit langen Kais und Anlegern für große Schiffe; Handelsschiffe haben Lotsenpflicht. Ankergrund liegt auf 24 m Schlick. Die Einfahrt ist befeuert: Kap Karloglossa Q.R, Feuerhöhe 8 m; Nordeinfahrt Fl.R 2 s, Feuerhöhe 8 m; Südeinfahrt Fl.G 2 s, Feuerhöhe 7 m (alle Stand 2025). Für Yachten ist Platygiali ein Notbehelf, kein Ziel.
 
 ### Astakos
 
-Die Bucht von Astakos ist offen, bietet aber Schutz. Ihre Nordwestseite ist schroff und steigt rasch auf über 600 m. Die Stadt liegt am Nordwestende der Bucht vor einem 200 m langen Fähranleger mit 3,7 m Tiefe; der Pierkopf zeigt Fl R 4s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). In der Bucht liegt außerdem ein Tankerterminal. Etwa 0,3 sm südöstlich des Anlegers ankert man auf 22 bis 24 m Schlick. Ankern ist auf fünf Tage begrenzt, mit Genehmigung des Hafenamts um zwei Tage verlängerbar.
+Die Bucht von Astakos ist offen, bietet aber Schutz. Ihre Nordwestseite ist schroff und steigt rasch auf über 600 m. Die Stadt liegt am Nordwestende der Bucht vor einem 200 m langen Fähranleger mit 3,7 m Tiefe; der Pierkopf zeigt Fl.R 4 s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). In der Bucht liegt außerdem ein Tankerterminal. Etwa 0,3 sm südöstlich des Anlegers ankert man auf 22 bis 24 m Schlick. Ankern ist auf fünf Tage begrenzt, mit Genehmigung des Hafenamts um zwei Tage verlängerbar.
 
 ### Vourkos und Mytikas
 
-Die kleine Bucht Vourkos liegt 10 sm nordnordwestlich der Bucht von Astakos. Sie ist geschützt; etwa 0,7 sm östlich der westlichen Einfahrtsspitze ankert man auf 22 bis 28 m Sand. Dicht westlich davon öffnet sich die Bucht von Mytikas mit Ankergrund auf 15 bis 18 m Sand. Kap Mitika trägt Fl W 1,5s, Feuerhöhe 6 m, Tragweite 4 sm (Stand 2025).
+Die kleine Bucht Vourkos liegt 10 sm nordnordwestlich der Bucht von Astakos. Sie ist geschützt; etwa 0,7 sm östlich der westlichen Einfahrtsspitze ankert man auf 22 bis 28 m Sand. Dicht westlich davon öffnet sich die Bucht von Mytikas mit Ankergrund auf 15 bis 18 m Sand. Kap Mitika trägt Fl.W 1,5 s, Feuerhöhe 6 m, Tragweite 4 sm (Stand 2025).
 
-Kap Kamilafka, die westliche Einfahrtsspitze der Bucht von Mytikas, trägt Fl(3) W 10s, Feuerhöhe 24 m, Tragweite 7 sm (Stand 2025). Vor dem Kap ist die Tiefe unregelmäßig; man hält Abstand. Nordnordöstlich ragt der Kandili auf, der von See aus weithin zu erkennen ist.
+Kap Kamilafka, die westliche Einfahrtsspitze der Bucht von Mytikas, trägt Fl(3)W 10 s, Feuerhöhe 24 m, Tragweite 7 sm (Stand 2025). Vor dem Kap ist die Tiefe unregelmäßig; man hält Abstand. Nordnordöstlich ragt der Kandili auf, der von See aus weithin zu erkennen ist.
 
 ### Palairos
 
-Die kleine, offene Bucht von Palairos liegt 7,5 sm nordnordwestlich von Kap Kamilafka. Das Dorf Palairos (Zaverdha) liegt an ihrer Ostseite hinter einem Anleger; ein auffälliges weißes Haus steht 2 sm südöstlich auf einem Höhenrücken. Am Molenkopf steht Fl G 1,5s, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025). Am Kopf der Bucht ankert man auf 18 m Schlick.
+Die kleine, offene Bucht von Palairos liegt 7,5 sm nordnordwestlich von Kap Kamilafka. Das Dorf Palairos (Zaverdha) liegt an ihrer Ostseite hinter einem Anleger; ein auffälliges weißes Haus steht 2 sm südöstlich auf einem Höhenrücken. Am Molenkopf steht Fl.G 1,5 s, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025). Am Kopf der Bucht ankert man auf 18 m Schlick.

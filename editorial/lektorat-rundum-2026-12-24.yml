@@ -1,0 +1,54 @@
+bericht: editorial/lektorat-rundum-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Tiefgang- und Tageslichtregel des Kanals auf die Berufsschifffahrt beschränkt; Pub. 132 8.15 gilt für alle Fahrzeuge bis 4 m Tiefgang.
+  alt: Für die Berufsschifffahrt galt eine Grenze von 4 m Tiefgang und Durchfahrt nur bei Tag
+  neu: Fahrzeuge bis 4 m Tiefgang können den Kanal nur bei Tageslicht durchfahren (Pub. 132)
+  status: erledigt
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Bauwerke der Feuer Zitadelle, Volios und Kefali (1.3) nach Ausgabe 2011 beschrieben, Text nennt Stand 2025; angeglichen an Pub. 113 (Nov. 2025).
+  status: erledigt
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: „Stand der letzten Baggerung“ ohne Beleg; Halbsatz gestrichen.
+  status: erledigt
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Feuer Volios ohne roten Sektor; ergänzt nach Pub. 113 (293° bis 335°).
+  status: erledigt
+- id: b-005
+  abschnitt: sec-02-02-nidri-und-syvota-grenzen-der-quelle
+  art: fakt
+  schweregrad: gering
+  befund: Lage von Nidri („Südende der in 2.1 beschriebenen Gewässer“) und Verweis auf Anfahrt nicht belegt; neutral gefasst.
+  status: erledigt
+- id: b-006
+  abschnitt: sec-01-03-warten-vor-den-einfahrten
+  art: sprache
+  schweregrad: gering
+  befund: Pointen gegen den Stil „knapp und nüchtern, wie ein Hafenhandbuch“ in 1.2, 1.3, 3.2 und 4.2; sachlich umformuliert.
+  status: erledigt
+- id: b-007
+  abschnitt: sec-01-02-wind-strom-und-bruecke
+  art: sprache
+  schweregrad: gering
+  befund: „mit knappem Tiefgang … 30 cm weniger“ ungenau; umformuliert.
+  alt: Wer mit knappem Tiefgang bei frischem Nord in die versandete Nordeinfahrt läuft, hat damit 30 cm weniger, als die Karte verspricht.
+  neu: Wer bei frischem Nordwind in die versandete Nordeinfahrt läuft, hat etwa 0,3 m weniger Wasser, als die Karte angibt.
+  status: erledigt
+- id: b-008
+  abschnitt: book
+  art: sprache
+  schweregrad: gering
+  befund: Feuerkennungen auf die Zielform (#1102) angeglichen, 29 Stellen in 8 Abschnitten.
+  status: erledigt
