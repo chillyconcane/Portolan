@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Nationalpark und Nutzung.
+Der Abschnitt erklärt, was der Nationalpark Amvrakikos für Skipper bedeutet: Schutzzonen, Zustimmung der Parkverwaltung und das Vorgehen bei der Wahl eines Ankerplatzes.
 
 ## Kurzbeschreibung
 
-Nationalpark und Nutzung.
+Schutzzonen des Nationalparks und Regeln für die Nutzung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,4 +30,4 @@ Amtlicher Nachlauf am 13.12.2026: Amvrakikos: Schutzzonen und zuständige Parkve
 
 Der Nationalpark reicht vom Golf in die Lagunen und Flussmündungen an seinem Nordufer. Die Parkverwaltung unterscheidet vier Schutzstufen. Zur strengeren Zone A gehören neben Landflächen auch Teile des Meeres und der Lagunen. Für Tätigkeiten in Zone A und in den besonders geregelten Bereichen der Zone B verlangt die Verwaltung ihre Zustimmung.
 
-Wer im Golf einen Ankerplatz sucht, klärt dessen Lage zur Schutzgrenze vorab mit der zuständigen NECCA-Stelle in Salaora bei Arta. Die in älteren Revierangaben genannten Ankerstellen geben dafür eine Orientierung. Welche Nutzung am jeweiligen Ort zulässig ist, ergibt sich aus der geltenden Zonierung.
+Wer im Golf einen Ankerplatz sucht, klärt dessen Lage zur Schutzgrenze vorab mit der zuständigen Stelle der Parkverwaltung (NECCA) in Salaora bei Arta. Die in den Abschnitten 3.2 und 3.3 genannten Ankerstellen aus älteren Revierangaben geben dafür eine Orientierung. Welche Nutzung am jeweiligen Ort zulässig ist, ergibt sich aus der geltenden Zonierung.

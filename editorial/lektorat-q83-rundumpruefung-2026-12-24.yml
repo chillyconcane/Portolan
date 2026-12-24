@@ -1,0 +1,93 @@
+bericht: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Ausführlichkeit strecken: Nur Küstenbild und Riff; Gaios und Lakka (Ansteuerung, Liegeplätze, Wetterschutz, Versorgung), Winde und Ankerplätze fehlen.'
+  richtung: Aus Pub. 132 (8.22) und Hafenseiten Gaios/Lakka belegbar ergänzen; Feuer Akra Lakka mit Kennung aus List of Lights (Q8.4).
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-mongonisi-longos-und-antipaxos
+  art: fakt
+  schweregrad: mittel
+  befund: 'Ausführlichkeit strecken: Mongonisi, Longos und Antipaxos je ein Satz; Ankerbuchten und Liegeplätze von Antipaxos und das Feuer Akra Ovoros fehlen.'
+  richtung: Aus Pub. 132 (8.23) und Revierführern ergänzen oder „knapp, Quellen ausgeschöpft“ vermerken (Q8.4).
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-mongonisi-longos-und-antipaxos
+  art: aufbau
+  schweregrad: gering
+  befund: Die Absätze „Redaktionsstand“ und „Positionsangaben“ gelten für den ganzen Band, stehen aber nur in 1.2.
+  richtung: Entscheidung Bandvorspann oder Verweis auf den Grundlagenband; Wortlaut danach aus dem Abschnitt nehmen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Ausführlichkeit strecken: Fahrwasser ohne Ansteuerung, Feuerkennungen, Meldepflicht und Landmarken (Fort Pandokrator).'
+  richtung: Aus Pub. 132 (8.16, 8.17) ergänzen (Hafenanmeldung, Fähren, Wrack); Kennungen aus List of Lights (Q8.4).
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-strom-und-hafen
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit strecken: Die Kais sind Handelspiers; Liegeplätze für Yachten, Anmeldung (UKW 12/18) und Versorgung fehlen.'
+  richtung: Hafenseiten und Hafenamt Preveza nachsehen; Pub. 132 (8.17) für Lotsen, UKW und Anmeldung nutzen (Q8.4).
+  status: offen
+- id: b-006
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Überblick ausreichend, aber ohne Wind/Seegang und Feuer des Golfs.
+  richtung: Beim Strecken von 3.2 und 3.3 mitprüfen.
+  status: offen
+- id: b-007
+  abschnitt: sec-03-02-salaora-und-die-nordseite
+  art: fakt
+  schweregrad: mittel
+  befund: 'Ausführlichkeit strecken: Nur Untiefen und ein Ankerplatz; Feuer Akra Salaora, Zufahrten zu Aliki und Menidi, Koronisia und Lagunen fehlen.'
+  richtung: Pub. 132 (8.19) und Parkseite nutzen (Q8.4).
+  status: offen
+- id: b-008
+  abschnitt: sec-03-03-vonitsa-loutraki-und-amfilochia
+  art: fakt
+  schweregrad: mittel
+  befund: 'Ausführlichkeit strecken: Ankertiefen, aber keine Liegeplätze, Mole von Vonitsa nicht erwähnt, keine Versorgung; „Palaiomilos“ gegen Quelle „Palaiomilou“.'
+  richtung: Pub. 132 (8.20) und Hafenseiten; Schreibweise vereinheitlichen (Q8.4).
+  status: offen
+- id: b-009
+  abschnitt: sec-03-04-nationalpark-und-nutzung
+  art: fakt
+  schweregrad: mittel
+  befund: 'Ausführlichkeit strecken: Vier Schutzstufen werden genannt, aber nicht benannt; keine Karte, kein Verfahren für die Zustimmung.'
+  richtung: Rechtsrahmen der Parkverwaltung auswerten, Zonen kurz erklären (Q8.4).
+  status: offen
+- id: b-010
+  abschnitt: book
+  art: aufbau
+  schweregrad: mittel
+  befund: Orte (Gaios, Lakka, Preveza, Vonitsa, Loutraki, Amfilochia, Salaora) sind keine eigenen Unterabschnitte; Ortsgliederung laut INITIAL offen.
+  richtung: Ortsgliederung beim Strecken (Q8.4) mit umsetzen.
+  status: offen
+- id: b-011
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Feuer (Akra Lakka, Akra Ovoros, Akra Salaora, Richtfeuer Preveza) stehen ohne Kennung.
+  richtung: Kennungen aus List of Lights nachtragen, Form Fl.W 4 s.
+  status: offen
+- id: b-012
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Quellenstand NGA 2020 (berichtigt bis 04/2024); Fahrwasser- und Pierangaben von Preveza nicht gegen aktuelle Hafenamtsangaben geprüft.
+  richtung: Hafenamt Preveza nachsehen oder „nicht belegt (Stand 12/2026)“ kennzeichnen.
+  status: offen
+- id: b-013
+  abschnitt: sec-03-02-salaora-und-die-nordseite
+  art: sprache
+  schweregrad: gering
+  befund: Schlusssatz „Die weiten Lagunenflächen sind damit nicht als frei befahrbare Fortsetzung des Golfs zu verstehen“ ist eine erklärende Folgerung am Absatzende, von der Quelle nicht gedeckt.
+  richtung: Durch quellenbelegte Aussage ersetzen oder streichen (Q8.4).
+  status: offen

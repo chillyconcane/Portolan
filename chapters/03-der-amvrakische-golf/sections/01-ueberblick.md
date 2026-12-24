@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Küsten und innere Aufteilung.
+Der Abschnitt gibt einen Überblick über den Amvrakischen Golf: Form des Wasserraums, Ufer, Untiefen am Zugang und die Teilung des Westteils.
 
 ## Kurzbeschreibung
 
-Küsten und innere Aufteilung.
+Form, Ufer und innere Gliederung des Amvrakischen Golfs.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Amvrakische Golf bildet einen weitgehend abgeschlossenen Wasserraum mit stark gegliederten Ufern. Süd- und Ostseite fallen meist steiler ab; im Norden liegen sumpfige Niederungen und Lagunen. Bei Akra Akra reichen zahlreiche Untiefen und Flächen unter 5 m in den Übergang zum Hauptbecken. Eine vom Nordufer nach Südosten vorspringende Halbinsel teilt den Westteil; zwischen ihr und dem von Süden vorspringenden Kap Panagia öffnet sich das Hauptbecken.
+Der Amvrakische Golf bildet einen weitgehend abgeschlossenen Wasserraum mit stark gegliederten Ufern. Süd- und Ostseite fallen meist steiler ab; im Norden liegen sumpfige Niederungen und Lagunen. Die Einfahrt in den Golf liegt nördlich von Akra Akra am Nordostende der Straße von Preveza; dort liegen zahlreiche Untiefen und Flächen unter 5 m, eine Tonne markiert die Nordgrenze der Untiefen. Eine vom Nordufer nach Südosten vorspringende Halbinsel teilt den Westteil; zwischen ihr und dem von Süden vorspringenden Kap Panagia öffnet sich das Hauptbecken.

@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Mongonisi, Longos und Antipaxos.
+Der Abschnitt beschreibt den Südteil von Paxos und die Nachbarinsel: Ankerraum bei Mongonisi, Schutz bei Longos, die Durchfahrt nach Antipaxos, die Inselchen von Daskalia und die Unterseekabel.
 
 ## Kurzbeschreibung
 
-Mongonisi, Longos und Antipaxos.
+Mongonisi, Longos, Antipaxos und die Durchfahrt zwischen den Inseln.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,7 +26,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Mongonisi ist mit dem Südostende von Paxos verbunden. Der dadurch gebildete Einschnitt bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum auf 2–4 m. Longos an der Ostküste ist durch einen Wellenbrecher geschützt. Antipaxos liegt jenseits einer etwa 1 sm breiten Durchfahrt; die Insel steigt im Nordwesten auf 118 m. Rund 0,8 sm südlich ihres Südostkaps Ovoros liegen die Inselchen und Felsen von Daskalia. Von der Ostseite von Paxos laufen Unterseekabel seewärts. Für Gaios und Lakka gibt die gelesene Vorlage keine vollständigen inneren Hafenpläne.
+Mongonisi ist mit dem Südostende von Paxos verbunden. Der dadurch gebildete Einschnitt bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum auf 2–4 m. Longos an der Ostküste ist durch einen Wellenbrecher geschützt. Antipaxos liegt jenseits einer etwa 1 sm breiten Durchfahrt; die Insel steigt im Nordwesten auf 118 m. Rund 0,8 sm südlich ihres Südostkaps Ovoros liegen die Inselchen und Felsen von Daskalia. Von der Ostseite von Paxos laufen Unterseekabel seewärts. Für Gaios und Lakka enthält die benutzte NGA-Unterlage keine vollständigen Hafenpläne.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 
