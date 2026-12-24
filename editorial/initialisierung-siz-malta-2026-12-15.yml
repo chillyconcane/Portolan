@@ -9,6 +9,7 @@ befunde:
   richtung: Bekanntmachungen von Transport Malta zu Comino und Gozo lesen und Sperrflächen mit Datum eintragen; Gastplätze
     Mgarr ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -24,6 +25,7 @@ befunde:
   befund: 'Marsamxett und Msida: Betreiber, Liegeplätze, Tiefen und aktuelle Pontonlage nicht belegt.'
   richtung: Angaben der Marina Msida und Ta' Xbiex sowie die laufenden Bekanntmachungen zu Pontons mit Datum einarbeiten.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
