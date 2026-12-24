@@ -97,3 +97,139 @@ checks:
   result: unknown
   report: editorial/lektorat-strukturlektorat-2026-12-23.md
   note: 'Häkchen im NACHARBEIT-Issue ohne Beleg (K2, 23.12.2026): Bericht bewertet 6.4 mit „strecken“; eine Strukturnachprüfung nach dem Strecken liegt nicht vor. Ungeprüft.'
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-02-02-strasse-von-gibraltar
+  - sec-02-04-algerische-kueste
+  - sec-04-01-betonnung-und-leuchtfeuer
+  - sec-04-02-seekarten-und-vermessung
+  - sec-04-03-verkehrsueberwachung-und-ukw-in-der-meerenge
+  - sec-04-04-wetterberichte-und-kuestenfunk
+  - sec-04-05-seenotrettung
+  - sec-05-02-drei-staaten-auf-einer-kueste
+  - sec-05-03-marokko
+  - sec-05-04-ceuta-melilla-und-die-spanischen-inseln
+  - sec-05-05-algerien
+  - sec-05-06-grenzuebergaenge-auf-see
+  - sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar
+  - sec-06-02-thunfischnetze
+  - sec-06-05-sicherheit
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 2ad8414
+  digests:
+    sec-02-02-strasse-von-gibraltar: sha256:c3451dc763dbb765
+    sec-02-04-algerische-kueste: sha256:fd8f65fde641a449
+    sec-04-01-betonnung-und-leuchtfeuer: sha256:c168348d5cfad5a8
+    sec-04-02-seekarten-und-vermessung: sha256:9d4f9c115fe4b654
+    sec-04-03-verkehrsueberwachung-und-ukw-in-der-meerenge: sha256:1a47f333d5c39372
+    sec-04-04-wetterberichte-und-kuestenfunk: sha256:5a7bbdd7288d23a5
+    sec-04-05-seenotrettung: sha256:f7b03e8f4b170a7a
+    sec-05-02-drei-staaten-auf-einer-kueste: sha256:8f80442fc75b19df
+    sec-05-03-marokko: sha256:fd43102a637f708c
+    sec-05-04-ceuta-melilla-und-die-spanischen-inseln: sha256:2786cf6b24b0c0e1
+    sec-05-05-algerien: sha256:b64289012f226d69
+    sec-05-06-grenzuebergaenge-auf-see: sha256:0355d9775948db96
+    sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar: sha256:3f069cc18841615c
+    sec-06-02-thunfischnetze: sha256:721c5c90f73bcdec
+    sec-06-05-sicherheit: sha256:b741bbe53bcee9f5
+  report: editorial/lektorat-q53-rundumpruefung-2026-12-24.md
+  note: Q5.3, Stufe gering
+  notes: 19
+- id: pr-008
+  kind: structure
+  scope:
+  - sec-06-06-schutzgebiete
+  date: '2026-12-24'
+  result: failed
+  commit: 2ad8414
+  digests:
+    sec-06-06-schutzgebiete: sha256:e0ad0bbc44f3235a
+  report: editorial/lektorat-q53-rundumpruefung-2026-12-24.md
+  note: 'Q5.3: Ausführlichkeit strecken (b-001)'
+  notes: 19
+- id: pr-009
+  kind: language
+  scope:
+  - sec-02-02-strasse-von-gibraltar
+  - sec-02-04-algerische-kueste
+  - sec-04-01-betonnung-und-leuchtfeuer
+  - sec-04-02-seekarten-und-vermessung
+  - sec-04-03-verkehrsueberwachung-und-ukw-in-der-meerenge
+  - sec-04-04-wetterberichte-und-kuestenfunk
+  - sec-04-05-seenotrettung
+  - sec-05-02-drei-staaten-auf-einer-kueste
+  - sec-05-03-marokko
+  - sec-05-04-ceuta-melilla-und-die-spanischen-inseln
+  - sec-05-05-algerien
+  - sec-05-06-grenzuebergaenge-auf-see
+  - sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar
+  - sec-06-02-thunfischnetze
+  - sec-06-05-sicherheit
+  - sec-06-06-schutzgebiete
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 2ad8414
+  digests:
+    sec-02-02-strasse-von-gibraltar: sha256:c3451dc763dbb765
+    sec-02-04-algerische-kueste: sha256:fd8f65fde641a449
+    sec-04-01-betonnung-und-leuchtfeuer: sha256:c168348d5cfad5a8
+    sec-04-02-seekarten-und-vermessung: sha256:9d4f9c115fe4b654
+    sec-04-03-verkehrsueberwachung-und-ukw-in-der-meerenge: sha256:1a47f333d5c39372
+    sec-04-04-wetterberichte-und-kuestenfunk: sha256:5a7bbdd7288d23a5
+    sec-04-05-seenotrettung: sha256:f7b03e8f4b170a7a
+    sec-05-02-drei-staaten-auf-einer-kueste: sha256:8f80442fc75b19df
+    sec-05-03-marokko: sha256:fd43102a637f708c
+    sec-05-04-ceuta-melilla-und-die-spanischen-inseln: sha256:2786cf6b24b0c0e1
+    sec-05-05-algerien: sha256:b64289012f226d69
+    sec-05-06-grenzuebergaenge-auf-see: sha256:0355d9775948db96
+    sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar: sha256:3f069cc18841615c
+    sec-06-02-thunfischnetze: sha256:721c5c90f73bcdec
+    sec-06-05-sicherheit: sha256:b741bbe53bcee9f5
+    sec-06-06-schutzgebiete: sha256:e0ad0bbc44f3235a
+  report: editorial/lektorat-q53-rundumpruefung-2026-12-24.md
+  note: Q5.3, Stufe gering
+  notes: 19
+- id: pr-010
+  kind: proofreading
+  scope:
+  - sec-02-02-strasse-von-gibraltar
+  - sec-02-04-algerische-kueste
+  - sec-04-01-betonnung-und-leuchtfeuer
+  - sec-04-02-seekarten-und-vermessung
+  - sec-04-03-verkehrsueberwachung-und-ukw-in-der-meerenge
+  - sec-04-04-wetterberichte-und-kuestenfunk
+  - sec-04-05-seenotrettung
+  - sec-05-02-drei-staaten-auf-einer-kueste
+  - sec-05-03-marokko
+  - sec-05-04-ceuta-melilla-und-die-spanischen-inseln
+  - sec-05-05-algerien
+  - sec-05-06-grenzuebergaenge-auf-see
+  - sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar
+  - sec-06-02-thunfischnetze
+  - sec-06-05-sicherheit
+  - sec-06-06-schutzgebiete
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 2ad8414
+  digests:
+    sec-02-02-strasse-von-gibraltar: sha256:c3451dc763dbb765
+    sec-02-04-algerische-kueste: sha256:fd8f65fde641a449
+    sec-04-01-betonnung-und-leuchtfeuer: sha256:c168348d5cfad5a8
+    sec-04-02-seekarten-und-vermessung: sha256:9d4f9c115fe4b654
+    sec-04-03-verkehrsueberwachung-und-ukw-in-der-meerenge: sha256:1a47f333d5c39372
+    sec-04-04-wetterberichte-und-kuestenfunk: sha256:5a7bbdd7288d23a5
+    sec-04-05-seenotrettung: sha256:f7b03e8f4b170a7a
+    sec-05-02-drei-staaten-auf-einer-kueste: sha256:8f80442fc75b19df
+    sec-05-03-marokko: sha256:fd43102a637f708c
+    sec-05-04-ceuta-melilla-und-die-spanischen-inseln: sha256:2786cf6b24b0c0e1
+    sec-05-05-algerien: sha256:b64289012f226d69
+    sec-05-06-grenzuebergaenge-auf-see: sha256:0355d9775948db96
+    sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar: sha256:3f069cc18841615c
+    sec-06-02-thunfischnetze: sha256:721c5c90f73bcdec
+    sec-06-05-sicherheit: sha256:b741bbe53bcee9f5
+    sec-06-06-schutzgebiete: sha256:e0ad0bbc44f3235a
+  report: editorial/lektorat-q53-rundumpruefung-2026-12-24.md
+  note: Q5.3, Stufe gering
+  notes: 19
