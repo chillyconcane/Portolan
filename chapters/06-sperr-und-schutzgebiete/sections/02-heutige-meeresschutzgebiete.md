@@ -38,3 +38,7 @@ In den staatlichen Meeresschutzgebieten (Aree marine protette) gilt fast überal
 - **Kalabrien:** Eine Übersicht von 2025 nennt in Kalabrien als staatliches Meeresschutzgebiet nur Capo Rizzuto an der ionischen Küste (Mondo Balneare, 9.7.2025).
 
 Die jährlichen Bestimmungen und Bojenfelder ändern sich; vor dem Besuch gelten die aktuellen Bestimmungen der jeweiligen Verwaltung.
+
+### Parco sommerso di Gaiola
+
+Der Parco sommerso di Gaiola vor Capo Posillipo hat zwei Zonen. In Zone A rund um die Inselchen ist der Zutritt für jedes Fahrzeug verboten, falls die Verwaltung ihn nicht eigens genehmigt. In Zone B dürfen Ruder- und Segelboote auch ohne Genehmigung fahren. Ankern, Fischen und das Entsorgen von Abfall sind im Park verboten.

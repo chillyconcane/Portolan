@@ -17,6 +17,7 @@ befunde:
     im Text.
   richtung: Stromtafeln des IIM beschaffen und Kernangaben übernehmen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Stromwechsel etwa alle sechs Stunden, Bezeichnungen Montante und Scendente, Stromstärken bis 5 bis 6 kn nach Seglerquellen (marenauta.com, scirocco.app, oubliettemagazine.com); amtliche Kenterzeiten stehen in IIM I.3133 (Tavole di marea e correnti), diese Tafel wurde nicht eingesehen und nicht übernommen. Nicht ermittelt: Kenterzeiten.'
 - id: b-003
   abschnitt: sec-04-04-seekarten
   art: fakt
@@ -34,6 +35,7 @@ befunde:
     fehlen.
   richtung: Amtliche Angaben im IIM-Funkdienstverzeichnis (Radioservizi, Teil II) prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Meteomar durchgehend auf UKW-Kanal 68 mit Aktualisierung zu 00, 06, 12, 18 UTC und Ankündigung auf Kanal 16 (iz0kba.it, vhfmarino.com, nesw.it, arkanoe.net; amtlicher Sendeplan der Guardia Costiera nicht gefunden). Nicht ermittelt: feste Sendezeiten der einzelnen Küstenfunkstellen.'
 - id: b-005
   abschnitt: sec-04-06-funk
   art: fakt
@@ -58,6 +60,7 @@ befunde:
     ohne EU-Pass nicht belegt.
   richtung: Bei ADM bzw. Capitaneria klären.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-008
   abschnitt: sec-05-05-gebuehren-und-steuern
   art: fakt

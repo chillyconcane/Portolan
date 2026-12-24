@@ -36,3 +36,7 @@ Italien gehört zur EU und zum Schengen-Raum. Eine Yacht unter EU-Flagge mit EU-
 **Crew ohne EU-Pass.** Wer von außerhalb des Schengen-Raums kommt, setzt die gelbe Flagge Q und läuft den nächsten Einreisehafen an (ÖAMTC). Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln.
 
 **Ankunft von außerhalb der EU.** Wer aus einem Staat außerhalb der EU nach Italien kommt, etwa aus Tunesien, braucht außerdem die gesundheitsbehördliche Zulassung zum freien Verkehr, die libera pratica sanitaria. Sie wird von den Gesundheitsämtern für Häfen und Flughäfen (USMAF) erteilt. Für die Berufsschifffahrt ist sie zwölf bis vier Stunden vor der erwarteten Ankunft anzufragen (Stand 2025). Wie das Verfahren für ein Sportboot abläuft, klärt man vor der Überfahrt bei der Capitaneria di porto oder dem USMAF-Büro des Ankunftshafens.
+
+### Besatzung aus Drittstaaten
+
+Für Yachten gibt es keine eigene Aufenthaltsregel. Besatzungsmitglieder und Gäste aus Drittstaaten dürfen sich höchstens 90 Tage in einem Zeitraum von 180 Tagen im Schengen-Raum aufhalten. Auf Fahrten ausschließlich zwischen Schengen-Häfen gibt es keine Grenzkontrolle; Fahrzeuge aus oder in Drittstaaten werden nach Anhang VI des Schengener Grenzkodex kontrolliert und müssen dazu einen Grenzübergang anlaufen.
