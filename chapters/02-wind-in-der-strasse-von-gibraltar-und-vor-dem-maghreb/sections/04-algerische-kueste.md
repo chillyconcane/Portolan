@@ -27,6 +27,8 @@ Cap Bougaroun, Cap de Fer, Golfe d’Arzew, mittlere Windstärken, Seewind, Scir
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-marokko-und-algerien-grundlagen.yml.
 
+**Fakten Q5.2 24.12.2026:** ONM (Algerien) und DGM (Marokko) bestätigt; die DGM-Seite nennt Bulletin, Vigilance-Karte und Modelldaten für die Küste. Monatliche Windstatistik Algier und Oran: bei ONM nicht öffentlich auffindbar, nach E11 als nicht belegt gekennzeichnet. Quellen: marocmeteo.ma/fr/marine, algerische Presse zu ONM-Bulletins (BMS), Meteo-Marine Algier.
+
 ## Manuskript
 
 Für die algerische Küste gibt es nur einzelne Hinweise. An Cap Bougaroun im Osten herrscht von Oktober bis Mai den ganzen Tag über Westwind vor, von Juni bis September Ostwind. Bei Cap de Fer läuft bei Wind aus WNW schwerer Schwell. Im Golfe d’Arzew baut starker Nord- oder Nordwestwind hohe See auf, die von der Ostseite des Golfs nach SW auf die Reede von Arzew gelenkt wird.
@@ -37,4 +39,4 @@ Der Scirocco weht aus Süd bis Südost vor einem Tief, das über das südliche M
 
 Gewitter sind an der nordafrikanischen Küste seltener als im nördlichen Mittelmeer. Im westlichen Becken fällt die Gewitterzeit auf Herbst und Winter; Tunis, die nächste Vergleichsstation östlich des Reviers, zählt im Oktober im Mittel vier Gewittertage (alle Angaben Pub. 140, 18. Aufl. 2025, Stand 24.9.2026).
 
-Ob und wie oft ein Mistral aus dem Golfe du Lion bis an die algerische Küste durchgreift, ist nicht ermittelt, ebenso eine Windstatistik nach Monaten für Algier und Oran. Wetterberichte für das Revier stehen in Abschnitt 4.4.
+Ob und wie oft ein Mistral aus dem Golfe du Lion bis an die algerische Küste durchgreift, ist nicht belegt (Stand 12/2026), ebenso eine Windstatistik nach Monaten für Algier und Oran. Der algerische Wetterdienst ONM gibt für die Küste Sonderbulletins mit Windwarnungen heraus; sie gelten für Küstenstationen von Marsa Ben M’hidi im Westen bis El Kala im Osten (Presseberichte zu ONM-Warnungen 2021 und 2025, nicht amtlich). Der marokkanische Dienst DGM veröffentlicht Seewetterberichte, Warnkarten und Warnungen auch für die Mittelmeerküste von Al Hoceïma bis Saïdia und für die Straße von Gibraltar (marocmeteo.ma, Rubrik Marine, Abruf 24.12.2026). Wetterberichte für das Revier stehen in Abschnitt 4.4.
