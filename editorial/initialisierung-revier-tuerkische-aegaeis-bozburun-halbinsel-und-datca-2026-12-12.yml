@@ -70,6 +70,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: "Ortsregister: 12 Orte ohne Position; die Ortsplanung liefert keine geprüften Koordinaten."
-  richtung: "OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden."
+  richtung: 'OSM-Abgleich im Korrektur-/Nachlauf; keine Position erfinden. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Für die 12 Orte liefern Pub. 132 (2026) und Pub. 113 (Nov. 2025) keine Koordinaten; OSM-Abgleich oder Seekarte nötig, keine Position erfinden.'
-  status: offen
+  status: entschieden

@@ -6,17 +6,17 @@ befunde:
   schweregrad: gering
   befund: Das Feuer Nr. 20492 heißt im Verzeichnis Karaburun und liegt 2′ westlich der Position von Alobi Burnu; Turmhöhe
     6 m statt 10 m.
-  richtung: Zuordnung und Lage gegen aktuelle Seekarte prüfen.
+  richtung: 'Zuordnung und Lage gegen aktuelle Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 20492 „Karaburun“: 36°33,3′ N 27°58,7′ E, Turm 20 ft (6 m); Pub. 132 (2026, Abschn. 5.34) setzt Alobi Burnu auf 36°33′N 28°01′E und nennt einen 10 m hohen Gittermast. Beide Quellen weichen voneinander ab, ohne Seekarte nicht aufzulösen.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-02-bozukkale
   art: fakt
   schweregrad: gering
   befund: Liegeplätze für Yachten (Restaurantstege, Bojen) in Bozukkale und Tiefen in Serçe Limanı sind nicht belegt.
-  richtung: Aus aktueller Revierquelle ergänzen.
+  richtung: 'Aus aktueller Revierquelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 5.34) nennt Serçe Limanı nur als geschlossene Bucht für kleine Fahrzeuge mit Ortskenntnis, ohne Tiefen; Liegeplätze und Restaurantstege für Bozukkale sind in keiner vorhandenen Quelle belegt.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-04-soeguet
   art: fakt
@@ -57,9 +57,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Körmen und Palamutbükü werden von der Grundlage nicht beschrieben.
-  richtung: Aus aktueller Revierquelle ergänzen.
+  richtung: 'Aus aktueller Revierquelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) und Pub. 113 (Nov. 2025) enthalten keine Angaben zu Körmen und Palamutbükü; Revierquelle nötig, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-03-05-knidos
   art: fakt
@@ -73,6 +73,6 @@ befunde:
   schweregrad: gering
   befund: Sieben neue Ortspositionen (Kaps, Golfe, Keçi Bükü) sind genähert und nicht gegen die Seekarte geprüft; Keçi Bükü
     lag vorher bei Söğüt.
-  richtung: Positionen gegen aktuelle Seekarte prüfen.
+  richtung: 'Positionen gegen aktuelle Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
