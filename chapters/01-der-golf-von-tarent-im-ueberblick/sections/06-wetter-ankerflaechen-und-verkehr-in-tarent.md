@@ -31,11 +31,11 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-#### Wind und See
+### Wind und See
 
 Von September bis März wechselt der Wind meist zwischen Nordwest und Nordost. Nordost kann so stark wehen, dass im Mare Piccolo See steht. Südwestwind erzeugt im Mare Grande lebhafte See und erhöhten Wasserstand. Südostwind ist besonders im Winter kräftig, stört den Umschlag im Porto Mercantile und bringt oft Dunst und Regen. Im Frühjahr fallen über der Reede kurze, starke Böen aus West ein, die gegen Sonnenuntergang nachlassen. Wind aus Ost und Süd bringt häufig Nebel. Der Strom vor dem Hafen setzt nach West, ist aber meist schwach und nur bei starkem Ostwind zu spüren.
 
-#### Ankern
+### Ankern
 
 Das Mare Grande ist eine geräumige Reede. Handelsschiffe ankern nordöstlich von Isola San Paolo; dazu kommen zahlreiche Festmachetonnen. Verboten ist das Ankern in den Einfahrten zum Porto Mercantile und zum Porto Industriale sowie auf und nahe den Richtlinien des Passagio Piccolo. Ankern und Aufstoppen sind außerdem untersagt innerhalb von 0,1 sm um Isola San Paolo, Isola San Pietro und jede militärische Anlage sowie innerhalb von 90 m um die Wellenbrecher des Mare Grande. Im Einfahrtsfahrwasser darf niemand liegen bleiben oder andere behindern.
 
@@ -49,9 +49,9 @@ Ab 8. März 2027 sind in den neuen Trennungsgebieten vor dem Hafen Aufstoppen, A
 
 Ob das saisonale Verbot des Seehandbuchs örtlich fortbesteht, sagen die Verordnungen von 2026 nicht. Wer außerhalb der ausgewiesenen Ankerflächen ankern will, fragt beim Hafenamt Tarent.
 
-#### Funk und Verkehrsdienst
+### Funk und Verkehrsdienst
 
-Tarent hat einen Verkehrsdienst (Taranto VTS) auf UKW-Kanal 13 und 16. Pflichtteilnehmer sind unter anderem Sportfahrzeuge ab 45 m Länge über alles; kleinere Yachten nehmen freiwillig teil. Das Seehandbuch nennt auch für nicht teilnehmende Fahrzeuge Angaben, die an den Verkehrsdienst zu melden sind, ohne den Kreis dieser Fahrzeuge genauer abzugrenzen. Eine kurze Anmeldung auf Kanal 13 vor dem Einlaufen schadet daher nicht. Auskünfte zu Liegeplätzen, Ankerplätzen und Wetter gibt der Port Informer auf Kanal 11 (Notfälle Kanal 16). Auf der Reede ist Hörwache auf Kanal 12 und 16 zu halten, im Passagio Piccolo auf Kanal 67.
+Tarent hat einen Verkehrsdienst (Taranto VTS) auf UKW-Kanal 13 und 16. Pflichtteilnehmer sind unter anderem Sportfahrzeuge ab 45 m Länge über alles; kleinere Yachten nehmen freiwillig teil. Das Seehandbuch nennt auch für nicht teilnehmende Fahrzeuge Angaben, die an den Verkehrsdienst zu melden sind, ohne den Kreis dieser Fahrzeuge genauer abzugrenzen. Eine kurze Anmeldung auf Kanal 13 vor dem Einlaufen ist daher sinnvoll. Auskünfte zu Liegeplätzen, Ankerplätzen und Wetter gibt der Port Informer auf Kanal 11 (Notfälle Kanal 16). Auf der Reede ist Hörwache auf Kanal 12 und 16 zu halten, im Passagio Piccolo auf Kanal 67.
 
 Ab 8. März 2027 ändert sich der Verkehr nach der Verordnung Nr. 356/2026. Ein- und Ausfahrt in das Mare Grande laufen dann ausschließlich über ein Verkehrstrennungsgebiet: einlaufende Schiffe nutzen den Canale Est, auslaufende den Canale Ovest und halten sich möglichst auf der Mittellinie ihres Kanals. Beim Auslaufen haben Schiffe mit mehr als 16 m Tiefgang Vorrang, weil sie auch einen Teil des Canale Est brauchen. Wer in das VTS-Gebiet einläuft, meldet sich vorher auf Kanal 13 mit Kurs, Geschwindigkeit, Ankunftszeit, Reiseplan und Ladung und holt vor dem Einlaufen in die Trennungsgebiete die Auskünfte des Verkehrsdienstes ein. Ohne Lotsenpflicht lässt man sich in der Ansteuerung die Freigabe und den Weg zum zugewiesenen Anker- oder Liegeplatz geben, vor dem Auslaufen ebenso. Die Nebeneinfahrt bei Punta Rondinella bleibt Lotsen-, Hafen- und Bunkerdiensten, Fischerfahrzeugen und Sportbooten vorbehalten.
 

@@ -45,7 +45,6 @@ Torre Scanzano steht einzeln nahe dem Strand, ein dunkler pyramidenförmiger Bau
 
 ### Ginosa
 
-
 ![](bild:img-tarent-ginosa-bauwerkschema)
 Torre Mattoni, halb verfallen, steht 10,5 sm nordnordöstlich von Torre Scanzano am Strandrand. Landeinwärts sind der Bahnhof von Metaponto mit großem Wasserturm und der Bahnhof von Ginosa mit roten und gelben Häusern gute Marken. Dicht südöstlich des Bahnhofs Ginosa steht ein aufgegebenes Feuer, ein quadratischer Turm auf einem zweistöckigen Haus; es zeigt kein Licht. Ostsüdöstlich davon kann mit Ortskenntnis geankert werden. Zwischen Ginosa und Tarent stehen drei auffällige zylindrische Pfeiler an der Küste.
 
