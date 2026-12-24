@@ -1,0 +1,77 @@
+bericht: editorial/lektorat-revier-marokko-und-algerien-strasse-von-gibraltar-suedseite-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-03-stadthafen-und-quellenstand
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Pub. 131 Abschn. 1.17 belegt Gezeitenhöhen Tanger, Hafensignale (rot/gelb/blau), Kontaktdaten
+    und Liegeplatztabelle (Yachtkai 152 m, Closed); im Abschnitt fehlen sie.'
+  richtung: Belegbare Angaben mit Quelle ergänzen (Q5.4), danach Struktur erneut.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-03-stadthafen-und-quellenstand
+  art: fakt
+  schweregrad: gering
+  befund: 'Lotsenkanal: Text UKW 11 oder 16 (Lotsenpflicht), Kontakttabelle Pub. 131 „Pilotage Tanger“ UKW 12; Widerspruch
+    in der Quelle.'
+  richtung: Beim Ergänzen beide Angaben mit Quellenvermerk nennen.
+  status: offen
+  frage: 'Welcher Kanal gilt für Lotsen: 11/16 oder 12?'
+- id: b-003
+  abschnitt: sec-01-02-tanger-bucht-und-hafen
+  art: buchweit
+  schweregrad: gering
+  befund: Die zwei Schlussabsätze (Redaktionsstand, Positionsangaben) sind buchweite Vermerke, stehen aber nur in 1.2.
+  richtung: In Vorwort oder Bandende verschieben oder streichen.
+  status: offen
+  frage: Wohin gehören die Vermerke (Vorwort, Bandende, streichen)?
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Pub. 131 Abschn. 1.19 nennt für „A or Cala Grande“ die Position 35°51,1'N, 5°40,4'W (Radius 0,4 sm, bis 24 Stunden,
+    ein großes Containerschiff); Q5.2 vermerkte „Position nicht belegt“.
+  richtung: Position im Ortsregister (pl-cala-grande) und im Abschnitt mit Quelle aufnehmen.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-02-tanger-med-und-die-oestlichen-kaps
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Pub. 131 Abschn. 1.19 belegt Lotsenpflicht ab 50 m (UKW 73, zwei Lotsenpositionen),
+    ETA 24 h, VTS UKW 12/14 (2 h vorher), drei Ankerplätze und die Tiefenwarnung von 2019; im Abschnitt fehlen sie.'
+  richtung: Belegbare Angaben mit Quelle ergänzen; Yachtbedingungen bleiben „nicht belegt“.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-02-tanger-med-und-die-oestlichen-kaps
+  art: aufbau
+  schweregrad: gering
+  befund: 'Ras Leona hat keine eigene ###-Überschrift (am Ende von Isla Perejil); Namen Ras Cires, Punta Cires, Ras Ciress
+    wechseln (Feuerzeile angeglichen).'
+  richtung: Eigene Überschrift Ras Leona oder Umstellung nach 3.1.
+  status: offen
+  frage: Ras Leona als eigener Ort in 2.2 oder zu 3.1?
+- id: b-007
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Punta Almina ist in 3.1 kein Ort; das Feuer steht in 3.2 ohne Ortsbeschreibung (Quelle verweist auf Pub. 131 Abschn.
+    5.3).
+  richtung: Ort in 3.1 ergänzen, wenn Abschn. 5.3 belegt.
+  status: offen
+  frage: Punta Almina als Ort in 3.1 aufnehmen?
+- id: b-008
+  abschnitt: sec-03-02-hafen-und-reeden
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Pub. 131 Abschn. 1.23 belegt Gezeitenhöhen Ceuta, Liegeplatztabelle und Kontaktdaten
+    (Port Control UKW 10/11/12/16, Lotsen); im Abschnitt fehlen sie.'
+  richtung: Belegbare Angaben mit Quelle ergänzen (Q5.4).
+  status: offen
+- id: b-009
+  abschnitt: book
+  art: buchweit
+  schweregrad: mittel
+  befund: Strömung und Kabbelungen der Straße, Verkehrstrennungsgebiet und Pflicht-VTS (Pub. 131 Abschn. 1.1) fehlen im Band.
+  richtung: Verweis auf Grundlagen oder Ergänzung.
+  status: offen
+  frage: Verweis auf die Grundlagen oder Ergänzung im Band?

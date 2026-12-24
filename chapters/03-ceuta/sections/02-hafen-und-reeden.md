@@ -20,7 +20,7 @@ Spanischer Hafen hinter Dique de Poniente und Dique de Levante, 300 m Einfahrt, 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 1.23, S. 22–24; Feuer Pub. 113 (Nov. 2025) Nr. 22840, 22844, 22848, 22852, 22856, 22858, 22860, 22862. Liegeplätze für Yachten (Puerto Deportivo Ceuta) nicht in Pub. 131; Nachlauf. Keine Freigabe.
 
@@ -42,7 +42,7 @@ Zwei Wellenbrecher umschließen den Hafen: der 1.500 m lange Dique de Poniente r
 
 #### Lotsen und Meldungen
 
-Das Lotsen ist Pflicht. Die Lotsen sind über UKW erreichbar und kommen in der Regel 0,5 sm vor der Einfahrt auf 35°54,5' N, 5°18,6' W an Bord. Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden, für Schiffe über 180 m oder 9,1 m Tiefgang und für Schiffe mit gefährlicher Ladung 48 Stunden. Die Hafenbehörde hört UKW-Kanäle 10, 11, 12 und 16.
+Es besteht Lotsenpflicht. Die Lotsen sind über UKW erreichbar und kommen in der Regel 0,5 sm vor der Einfahrt auf 35°54,5' N, 5°18,6' W an Bord. Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden, für Schiffe über 180 m oder 9,1 m Tiefgang und für Schiffe mit gefährlicher Ladung 48 Stunden. Die Hafenbehörde hört UKW-Kanäle 10, 11, 12 und 16.
 
 #### Ankern
 
@@ -52,4 +52,4 @@ Nördlich des Dique de Levante reicht eine Ankerverbotsfläche bis 1,3 sm nördl
 
 #### Feuer
 
-Feuer (alle Stand 2025): Punta Almina Fl(2) W 10s, Feuerhöhe 148 m, Tragweite 22 sm; Dique de Poniente, Kopf Fl G 5s, Feuerhöhe 13 m, Tragweite 5 sm; Dique de Levante, Kopf Fl R 5s, Feuerhöhe 13 m, Tragweite 5 sm, sichtbar 245°–210°; Dique de Poniente, Sporn Fl(2) G 8s, Feuerhöhe 7 m, Tragweite 1 sm; Muelle de España Fl(2+1) R 12s, Feuerhöhe 7 m, Tragweite 3 sm; Wellenbrecher Fl(2) G 7s, Feuerhöhe 6 m, Tragweite 1 sm; Dársena de Pescadores Fl(4) R 11s, Feuerhöhe 8 m, Tragweite 1 sm; Muelle de Ribera Fl G 4s, Feuerhöhe 7 m, Tragweite 1 sm.
+Feuer (alle Stand 2025): Punta Almina Fl(2)W 10 s, Feuerhöhe 148 m, Tragweite 22 sm; Dique de Poniente, Kopf Fl.G 5 s, Feuerhöhe 13 m, Tragweite 5 sm; Dique de Levante, Kopf Fl.R 5 s, Feuerhöhe 13 m, Tragweite 5 sm, sichtbar 245°–210°; Dique de Poniente, Sporn Fl(2)G 8 s, Feuerhöhe 7 m, Tragweite 1 sm; Muelle de España Fl(2+1)R 12 s, Feuerhöhe 7 m, Tragweite 3 sm; Wellenbrecher Fl(2)G 7 s, Feuerhöhe 6 m, Tragweite 1 sm; Dársena de Pescadores Fl(4)R 11 s, Feuerhöhe 8 m, Tragweite 1 sm; Muelle de Ribera Fl.G 4 s, Feuerhöhe 7 m, Tragweite 1 sm.

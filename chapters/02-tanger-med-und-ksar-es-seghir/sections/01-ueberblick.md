@@ -20,7 +20,7 @@ Punta Altares mit Dreieckskliff, Punta Alboassa unter Monte Khandak Zrarah, Cala
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 1.18, S. 19; Feuer Pub. 113 (Nov. 2025) Nr. 22868. Ein Absatz der Quelle zu einer Spitze mit Gebäuden und Bucht (10 m, Schutz bei West) ohne eindeutigen Ortsbezug nicht übernommen (Befund). Keine Freigabe.
 
@@ -40,4 +40,4 @@ Die Bucht öffnet sich 1,7 sm östlich von Punta Alboassa. Kleine Fahrzeuge mit 
 
 Punta de Alcazar (Ksar es Sghir), 4,5 sm östlich von Cala Grande, ist eine hohe, vorspringende Spitze mit Felsen davor. Von ihr reicht ein 75 m langer Pier nach Ost, an seinem Kopf steht ein Feuer.
 
-Feuer (Stand 2025): Ksar es-Seghir, Molenkopf Fl(4) W 12s, Feuerhöhe 16 m, Tragweite 8 sm.
+Feuer (Stand 2025): Ksar es-Seghir, Molenkopf Fl(4)W 12 s, Feuerhöhe 16 m, Tragweite 8 sm.

@@ -20,7 +20,7 @@ Jebel Moussa als Ostmarke der Straße, Grenze Spanien–Marokko, Punta Benzú mi
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 1.21, S. 22; 1.22, S. 22. Keine Freigabe.
 
@@ -32,7 +32,7 @@ Der 850 m hohe Jebel Moussa steht 1,5 sm südlich von Ras Leona. Mit seinem mark
 
 ### Punta Blanca
 
-Die hohe, steile, dunkel rötliche Spitze liegt 0,8 sm östlich von Punta Benzú, trägt einen verfallenen Turm und hat Felsen über Wasser vor sich. Etwa 0,3 sm nordnordwestlich liegt Laja de Lana mit 5,8 m, etwa 0,2 sm östlich davon Bajo Susan mit 2,1 m und etwa 0,3 sm östlich der Spitze Laja de Maiz mit 1,5 m. 1986 wurde etwa 0,2 sm nordnordwestlich von Bajo Susan ein einzelner Felsen mit 9,7 m gemeldet. Punta Bermeja, eine rötliche Spitze 1 sm südöstlich, ist durch eine Küste mit Felsen und Untiefen, teils über Wasser, mit Punta Blanca verbunden.
+Die hohe, steile, dunkelrötliche Spitze liegt 0,8 sm östlich von Punta Benzú, trägt einen verfallenen Turm und hat Felsen über Wasser vor sich. Etwa 0,3 sm nordnordwestlich liegt Laja de Lana mit 5,8 m, etwa 0,2 sm östlich davon Bajo Susan mit 2,1 m und etwa 0,3 sm östlich der Spitze Laja de Maiz mit 1,5 m. 1986 wurde etwa 0,2 sm nordnordwestlich von Bajo Susan ein einzelner Felsen mit 9,7 m gemeldet. Punta Bermeja, eine rötliche Spitze 1 sm südöstlich, ist durch eine Küste mit Felsen und Untiefen, teils über Wasser, mit Punta Blanca verbunden.
 
 ### Bucht von Ceuta
 

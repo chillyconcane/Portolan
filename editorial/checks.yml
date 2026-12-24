@@ -1,0 +1,95 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:39'
+  commit: ec33598ad4c7f5a325001f54da717d212a502b76
+  digests:
+    sec-01-01-ueberblick: sha256:4a9ef5ec3d77c64f
+  report: editorial/lektorat-revier-marokko-und-algerien-strasse-von-gibraltar-suedseite-2026-12-24.md
+  notes: 9
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-02-tanger-bucht-und-hafen
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:40'
+  commit: ec33598ad4c7f5a325001f54da717d212a502b76
+  digests:
+    sec-01-02-tanger-bucht-und-hafen: sha256:ce64a2f70a1d9966
+    sec-02-01-ueberblick: sha256:e79c4c75d9b0e400
+    sec-03-01-ueberblick: sha256:52bcf62f8c587cbb
+  report: editorial/lektorat-revier-marokko-und-algerien-strasse-von-gibraltar-suedseite-2026-12-24.md
+  notes: 9
+- id: pr-003
+  kind: structure
+  scope:
+  - sec-01-03-stadthafen-und-quellenstand
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+  - sec-03-02-hafen-und-reeden
+  date: '2026-12-24'
+  result: failed
+  time: '22:40'
+  commit: ec33598ad4c7f5a325001f54da717d212a502b76
+  digests:
+    sec-01-03-stadthafen-und-quellenstand: sha256:9e8305f91e8e3437
+    sec-02-02-tanger-med-und-die-oestlichen-kaps: sha256:b811c51eb3b03693
+    sec-03-02-hafen-und-reeden: sha256:a78cb3b66849c7cf
+  report: editorial/lektorat-revier-marokko-und-algerien-strasse-von-gibraltar-suedseite-2026-12-24.md
+  notes: 9
+- id: pr-004
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-tanger-bucht-und-hafen
+  - sec-01-03-stadthafen-und-quellenstand
+  - sec-02-01-ueberblick
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+  - sec-03-01-ueberblick
+  - sec-03-02-hafen-und-reeden
+  date: '2026-12-24'
+  result: passed
+  time: '22:40'
+  commit: ec33598ad4c7f5a325001f54da717d212a502b76
+  digests:
+    sec-01-01-ueberblick: sha256:4a9ef5ec3d77c64f
+    sec-01-02-tanger-bucht-und-hafen: sha256:ce64a2f70a1d9966
+    sec-01-03-stadthafen-und-quellenstand: sha256:9e8305f91e8e3437
+    sec-02-01-ueberblick: sha256:e79c4c75d9b0e400
+    sec-02-02-tanger-med-und-die-oestlichen-kaps: sha256:b811c51eb3b03693
+    sec-03-01-ueberblick: sha256:52bcf62f8c587cbb
+    sec-03-02-hafen-und-reeden: sha256:a78cb3b66849c7cf
+  report: editorial/lektorat-revier-marokko-und-algerien-strasse-von-gibraltar-suedseite-2026-12-24.md
+  notes: 9
+- id: pr-005
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-tanger-bucht-und-hafen
+  - sec-01-03-stadthafen-und-quellenstand
+  - sec-02-01-ueberblick
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+  - sec-03-01-ueberblick
+  - sec-03-02-hafen-und-reeden
+  date: '2026-12-24'
+  result: passed
+  time: '22:40'
+  commit: ec33598ad4c7f5a325001f54da717d212a502b76
+  digests:
+    sec-01-01-ueberblick: sha256:4a9ef5ec3d77c64f
+    sec-01-02-tanger-bucht-und-hafen: sha256:ce64a2f70a1d9966
+    sec-01-03-stadthafen-und-quellenstand: sha256:9e8305f91e8e3437
+    sec-02-01-ueberblick: sha256:e79c4c75d9b0e400
+    sec-02-02-tanger-med-und-die-oestlichen-kaps: sha256:b811c51eb3b03693
+    sec-03-01-ueberblick: sha256:52bcf62f8c587cbb
+    sec-03-02-hafen-und-reeden: sha256:a78cb3b66849c7cf
+  report: editorial/lektorat-revier-marokko-und-algerien-strasse-von-gibraltar-suedseite-2026-12-24.md
+  notes: 9

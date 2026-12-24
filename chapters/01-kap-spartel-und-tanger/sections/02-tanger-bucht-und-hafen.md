@@ -20,7 +20,7 @@ Bucht zwischen Pointe Amaier und Pointe Malabata, Sandstrand, Sevil du Burj mit 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 1.14–1.23, gedruckte S. 16–23, PDF-S. 26–33. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 1.16, S. 16–17; 1.17, S. 18; Feuer Pub. 113 (Nov. 2025) Nr. 22872. Keine Freigabe.
 
@@ -40,7 +40,7 @@ Etwa 0,5 sm nördlich liegt Almirante Rock mit 6,3 m geringster Tiefe, meist an 
 
 Bei schwerem Ostwind (Levante) ankert man auf 11 bis 15 m über Sand dicht westlich eines kleinen Strands etwa 0,5 sm südsüdwestlich von Pointe Malabata. Der Grund ist stellenweise felsig und vorher zu prüfen.
 
-Feuer (Stand 2025): Pointe Malabata Fl W 5s, Feuerhöhe 76 m, Tragweite 22 sm.
+Feuer (Stand 2025): Pointe Malabata Fl.W 5 s, Feuerhöhe 76 m, Tragweite 22 sm.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 
