@@ -26,16 +26,16 @@ Direkter Weg von Westen in die Ägäis, starker Verkehr; kräftiger Wind und pl�
 
 ### Elafonisos-Straße
 
-Die Elafonisos-Straße (36°25′N 23°00′E) führt zwischen Elafonisos und dem Südostende der Peloponnes im Norden und Kythira im Süden hindurch. Sie ist der kürzeste Weg von Westen in die Ägäis, aber die engste der drei Passagen zwischen dem griechischen Festland und Kreta. In beiden Richtungen herrscht starker Verkehr.
+Die Elafonisos-Straße (36°25′N 23°00′E) führt zwischen dem Südostende der Peloponnes samt Elafonisos im Norden und Kythira im Süden hindurch. Sie ist der kürzeste Weg von Westen in die Ägäis, aber die engste der drei Passagen zwischen dem griechischen Festland und Kreta. In beiden Richtungen herrscht starker Verkehr.
 
 Kräftiger Wind und plötzliche Wetterwechsel sind hier häufig. Westlich von Kap Maleas kann Nordwest wehen, während östlich davon Nord oder Nordost steht. Mehrere Seekabel queren die Straße; ihre Lage zeigt die Seekarte.
 
 ### Kap Zovollo
 
-Kap Zovollo, die Südspitze der Halbinsel östlich der Bucht von Neapoli, zeigt Fl W 7s, 13 m, 12 sm (Stand 2025).
+Kap Zovollo, die Südspitze der Halbinsel östlich der Bucht von Neapoli, zeigt Fl.W 7 s, 13 m, 12 sm (Stand 2025).
 
 ### Kap Maleas
 
-Kap Maleas (36°26′N 23°12′E), die Südostspitze der Peloponnes, ist ein steiles, 553 m hohes Vorgebirge. 1 sm nördlich der Spitze steht ein auffälliger viereckiger Turm mit Wohnhaus, rund 15 m hoch, mit Fl W 10s, 40 m, 17 sm (Stand 2025). Von den hohen Bergen darüber fallen häufig heftige Böen. Nach Norden bis zum Kopf des Argolischen Golfs ist die Küste gebirgig, sehr zerklüftet und unwirtlich.
+Kap Maleas (36°26′N 23°12′E), die Südostspitze der Peloponnes, ist ein steiles, 553 m hohes Vorgebirge. 1 sm nördlich der Spitze steht ein auffälliger viereckiger Turm mit Wohnhaus, rund 15 m hoch, mit Fl.W 10 s, 40 m, 17 sm (Stand 2025). Von den hohen Bergen darüber fallen häufig heftige Böen. Nach Norden bis zum Kopf des Argolischen Golfs ist die Küste gebirgig, sehr zerklüftet und unwirtlich.
 
 Vor Kap Maleas setzt der Strom meist mit 1 kn nach Westen; Stärke und Richtung ändern sich aber mit dem Wind.

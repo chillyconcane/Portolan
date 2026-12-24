@@ -32,7 +32,7 @@ Kap Koulendi (36°34′N 22°56′E), 103 m hoch, liegt 5,3 sm südöstlich von 
 
 ### Elafonisos
 
-Elafonisos (36°29′N 22°58′E), 276 m hoch und größtenteils kahl, liegt dicht vor der Küste an der Ostseite der Einfahrt in den Lakonischen Golf. Die Bucht Sarakiniko greift in die Südseite und bietet Ankerplatz auf 15 bis 27 m. An der Nordostseite steht ein Dorf mit einer auffälligen weißen Kirche. Zwischen der Nordküste und dem Festland führt nur ein Bootskanal hindurch. Dicht vor der Nordostspitze liegt der Felsen Stavros mit einem Sektorenfeuer Fl RG 1,5s, 6 m, 3 sm, rot von 000° bis 180°, grün von 180° bis 000° (Stand 2025).
+Elafonisos (36°29′N 22°58′E), 276 m hoch und größtenteils kahl, liegt dicht vor der Küste an der Ostseite der Einfahrt in den Lakonischen Golf. Die Bucht Sarakiniko greift in die Südseite und bietet Ankerplatz auf 15 bis 27 m. An der Nordostseite steht ein Dorf mit einer auffälligen weißen Kirche. Zwischen der Nordküste und dem Festland führt nur ein Bootskanal hindurch. Dicht vor der Nordostspitze liegt der Felsen Stavros mit einem Sektorenfeuer Fl.RG 1,5 s, 6 m, 3 sm, rot von 000° bis 180°, grün von 180° bis 000° (Stand 2025).
 
 ### Kap Agia Maria
 
@@ -40,6 +40,6 @@ Kap Agia Maria (36°28′N 22°56′E), die Südwestspitze von Elafonisos, bilde
 
 ### Neapoli
 
-Die große Bucht Ormos Vatika (36°30′N 23°02′E) liegt an der Nordseite der Elafonisos-Straße; Fahrzeuge, die dort auf starken Gegenwind treffen, suchen sie gern auf. An ihrer Nordostseite steht der Ort Neapoli mit einer auffälligen Kirche. Vor dem Ort liegt ein Pier für kleine Fahrzeuge, der als beschädigt gemeldet ist; Liegeplätze und Tiefen für Yachten sind nicht belegt (Stand 12/2026). Der Nordwestkopf der Mole zeigt Fl G 3s, 8 m, 3 sm, das Feuer der Bucht Fl W 3s, 16 m, 7 sm (Stand 2025).
+Die große Bucht Ormos Vatika (36°30′N 23°02′E) liegt an der Nordseite der Elafonisos-Straße; Fahrzeuge, die in der Straße auf starken Gegenwind treffen, suchen sie gern auf. An ihrer Nordostseite steht der Ort Neapoli mit einer auffälligen Kirche. Vor dem Ort liegt ein Pier für kleine Fahrzeuge, der als beschädigt gemeldet ist; Liegeplätze und Tiefen für Yachten sind nicht belegt (Stand 12/2026). Der Nordwestkopf der Mole zeigt Fl.G 3 s, 8 m, 3 sm, das Feuer der Bucht Fl.W 3 s, 16 m, 7 sm (Stand 2025).
 
 Man ankert nach Belieben vor Neapoli auf 27 m oder etwa 0,5 sm vom Buchtkopf auf 18 bis 22 m. Auf der Ostseite der Bucht ist der Grund unsicher und stellenweise felsig. Südwind setzt schweren Schwell in die Bucht.

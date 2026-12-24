@@ -30,7 +30,7 @@ Die Bucht von Monemvasia öffnet sich zwischen dem Ostende der Insel und dem 3 s
 
 ### Palaia Monemvasia
 
-Kap Palaia Monemvasia liegt an der Nordseite der Bucht, 2 sm westnordwestlich von Kap Kremmidi, und zeigt Fl G 1,5s, 8 m, 3 sm (Stand 2025). Es teilt die Nordseite der Bucht in zwei Teile. Im nordwestlichen, Ormos Palaias Monemvasias, ankert man auf 9 bis 18 m, Sand.
+Kap Palaia Monemvasia liegt an der Nordseite der Bucht, 2 sm westnordwestlich von Kap Kremmidi, und zeigt Fl.G 1,5 s, 8 m, 3 sm (Stand 2025). Es teilt die Nordseite der Bucht in zwei Teile. Im nordwestlichen, Ormos Palaias Monemvasias, ankert man auf 9 bis 18 m, Sand.
 
 ### Kremmidi
 
@@ -38,4 +38,4 @@ Im nordöstlichen Teil der Bucht, Ormos Kremmidi, ankert man auf 11 bis 35 m. Qu
 
 ### Ierakos
 
-Ormos Ierakos (36°47′N 23°06′E) ist eine kleine Bucht 3,2 sm nördlich von Kap Kremmidi. Die Einfahrt liegt zwischen Kap Kari und dem 0,3 sm nordwestlich gelegenen Kap Koufanda vor hohem Land und ist von See schwer auszumachen. Wer von Norden kommt, kann sich an einer Kirche auf einem Hügel 2,5 sm nordwestlich der Einfahrt orientieren. Die Bucht ist außer bei Nordost geschützt und dient örtlichen kleinen Fahrzeugen. Kap Kastro zeigt Fl G 3s, 21 m, 5 sm (Stand 2025).
+Ormos Ierakos (36°47′N 23°06′E) ist eine kleine Bucht 3,2 sm nördlich von Kap Kremmidi. Die Einfahrt liegt zwischen Kap Kari und dem 0,3 sm nordwestlich gelegenen Kap Koufanda vor hohem Land und ist von See schwer auszumachen. Wer von Norden kommt, kann sich an einer Kirche auf einem Hügel 2,5 sm nordwestlich der Einfahrt orientieren. Die Bucht ist außer bei Nordost geschützt und dient örtlichen kleinen Fahrzeugen. Kap Kastro zeigt Fl.G 3 s, 21 m, 5 sm (Stand 2025).

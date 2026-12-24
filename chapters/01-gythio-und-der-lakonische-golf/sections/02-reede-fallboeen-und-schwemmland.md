@@ -38,15 +38,15 @@ Der Evrotas (36°48′N 22°40′E) fließt durch ein Ackertal und mündet mit m
 
 ### Elaia
 
-Das auffällige Dorf Elaia (36°45′N 22°48′E) steht an der Nordostseite des Golfs vor einem Kleinfahrzeughafen und einer offenen Reede. Der Molenkopf zeigt Fl G 1,5s, 10 m, 3 sm (Stand 2025). Dicht südlich des Dorfs trägt Kap Molaon einen auffälligen Turm; davor liegt ein 12 m hohes Inselchen. Die Tiefen auf der Reede sind unregelmäßig. Man ankert etwa 0,5 sm westlich des Dorfs auf nicht weniger als 22 m und meidet eine flache Sandzunge, die von einer niedrigen Spitze nördlich des Dorfs seewärts reicht.
+Das auffällige Dorf Elaia (36°45′N 22°48′E) steht an der Nordostseite des Golfs vor einem Kleinfahrzeughafen und einer offenen Reede. Der Molenkopf zeigt Fl.G 1,5 s, 10 m, 3 sm (Stand 2025). Dicht südlich des Dorfs trägt Kap Molaon einen auffälligen Turm; davor liegt ein 12 m hohes Inselchen. Die Tiefen auf der Reede sind unregelmäßig. Man ankert etwa 0,5 sm westlich des Dorfs auf nicht weniger als 22 m und meidet eine flache Sandzunge, die von einer niedrigen Spitze nördlich des Dorfs seewärts reicht.
 
 ### Kap Xili
 
-Kap Xili (36°39′N 22°49′E) ist die Südspitze einer kleinen Halbinsel am Südende des auffälligen Vorgebirges Xili und zeigt Fl W 3s, 11 m, 5 sm (Stand 2025).
+Kap Xili (36°39′N 22°49′E) ist die Südspitze einer kleinen Halbinsel am Südende des auffälligen Vorgebirges Xili und zeigt Fl.W 3 s, 11 m, 5 sm (Stand 2025).
 
 ### Plitra
 
-Die nach Süden offene Bucht von Xili öffnet sich zwischen Kap Xili und dem 2,5 sm östlich gelegenen Kap Koukourianiko. Am Buchtkopf steht das Dorf Plitra hinter einer Mole, deren Kopf Q G, 8 m, 3 sm zeigt (Stand 2025); in der Nähe liegen die überfluteten Ruinen einer antiken Stadt. Man ankert im Nordteil der Bucht auf 22 bis 33 m, Sand.
+Die nach Süden offene Bucht von Xili liegt zwischen Kap Xili und dem 2,5 sm östlich gelegenen Kap Koukourianiko. Am Buchtkopf steht das Dorf Plitra hinter einer Mole, deren Kopf Q.G, 8 m, 3 sm zeigt (Stand 2025); in der Nähe liegen die überfluteten Ruinen einer antiken Stadt. Man ankert im Nordteil der Bucht auf 22 bis 33 m, Sand.
 
 ### Kap Archangelos
 
