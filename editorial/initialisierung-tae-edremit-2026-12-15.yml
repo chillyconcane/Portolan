@@ -40,9 +40,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Kanal von Bozcaada ohne Position.
-  richtung: Position aus der Seekarte setzen.
+  richtung: 'Position aus der Seekarte setzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 20.20) beschreibt den Kanal nur als Durchfahrt zwischen Bozcaada und Festland; eine Position ist daraus nicht ableitbar. Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-02-02-bozcaada
   art: fakt
@@ -55,9 +55,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Feuer der Eşek Adaları im Feuerverzeichnis nicht gefunden; Feuer Ortafener Adası liegt nahe der beschriebenen Lage.
-  richtung: Zuordnung und Kennung prüfen.
+  richtung: 'Zuordnung und Kennung prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 20.20) nennt ein Feuer auf dem westlichen, kleineren Inselchen ohne Kennung. Pub. 113 (Nov. 2025) hat keinen Eintrag „Esek Adalari“ bei Bozcaada; Ortafener Adası (Nr. 16876, 39°50,5′ N 26°05,6′ E, Fl W 3s) liegt nahe, die Gleichsetzung ist ohne Seekarte nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-02-03-goekceada
   art: fakt
@@ -99,6 +99,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 25 Ortspositionen genähert aus Pub. 132 (2026) und Feuerverzeichnis, nicht gegen die Seekarte geprüft.
-  richtung: Positionen gegen Seekarte prüfen.
+  richtung: 'Positionen gegen Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
