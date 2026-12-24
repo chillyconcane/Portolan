@@ -6,14 +6,14 @@ befunde:
   schweregrad: gering
   befund: 'Ausführlichkeit 1.1: ausreichend. Das Capo Senetosa kommt ohne Verortung vor („Vom Capo Senetosa bis zur Pointe di Camo Moro“): Südwestspitze Korsikas, Turmfeuer 0,5 sm südöstlich, Scoglio Blanco (Pub. 131 11.21).'
   richtung: Einen Satz zur Verortung des Capo Senetosa als Südgrenze des Bandes ergänzen; Les Moines und Capu di Zivia bleiben bei Band 6.
-  status: offen
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: aufbau
   schweregrad: gering
   befund: Im Absatz Porto Pollo ist die Pointe d'Aglio Ortsbezug, eingeführt wird sie erst in 1.2 („Pointe d'Aglio“).
   richtung: Verweis „(siehe 1.2)“ oder Lage kurz nennen.
-  status: offen
+  status: erledigt
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: kontinuitaet
@@ -21,7 +21,7 @@ befunde:
   befund: 'Schreibung wechselt: „Pointe di Camo Moro“ (Kap), „Dorf Campo Moro“, Überschrift „Campomoro“. Pub. 131 11.21/11.22 schreibt Camo Moro und Campo Moro selbst uneinheitlich.'
   richtung: 'Eine Form für das Dorf festlegen (Überschrift und Fließtext gleich), das Kap bleibt „Pointe di Camo Moro“.'
   frage: Welche Schreibung soll für das Dorf gelten (Campomoro oder Campo Moro)?
-  status: offen
+  status: erledigt
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -29,28 +29,28 @@ befunde:
   befund: 'Capo di Muro: Turmhöhe 7 m nach Pub. 131 11.25; die List of Lights (Pub. 113, Nov. 2025, Nr. 8004) nennt 36 ft (rund 11 m), die Ausgabe 2011 noch 20 ft. Das Buch gibt 7 m an.'
   richtung: Höhe nach Seekarte oder Bekanntmachung klären; bis dahin Angabe als Pub.-131-Wert kennzeichnen oder weglassen.
   frage: Welche Turmhöhe gilt?
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-02-propriano
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit 1.2: ausreichend. Lotsenfunk fehlt: Pub. 131 11.23 nennt UKW 9 oder 16 für die Lotsen; im Text steht nur die Anmeldung der Marina auf UKW 9.'
   richtung: 'Satz zum Lotsenfunk (UKW 9 oder 16) im Absatz Lotsenpflicht ergänzen (Quelle belegt).'
-  status: offen
+  status: erledigt
 - id: b-006
   abschnitt: sec-01-02-propriano
   art: fakt
   schweregrad: gering
   befund: '„Köpfe der inneren Wellenbrecher“: Pub. 113 Nr. 8000 und 8001 nennen W. und E. breakwater head ohne „innere“; die Kennungen stimmen (Fl(3)R 12 s, Fl(2)G 6 s).'
   richtung: '„inneren“ streichen oder durch „West- und Ostwellenbrecher“ ersetzen.'
-  status: offen
+  status: erledigt
 - id: b-007
   abschnitt: sec-02-01-ueberblick
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit 2.1: ausreichend. Die drei Becken der Westseite sind nur mit zwei Namen genannt (Bassin de la Ville, Bassin de Cannes); das Bassin des Capucins und die Jetée des Capucins tauchen erst in 2.2 auf.'
   richtung: Das dritte Becken (Bassin des Capucins) in 2.1 benennen, sobald die Lage belegt ist (Seekarte, Hafenseite).
-  status: offen
+  status: erledigt
 - id: b-008
   abschnitt: sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
   art: kontinuitaet
@@ -58,14 +58,14 @@ befunde:
   befund: 'Widerspruch 2.1/2.2: 2.1 nennt das Appontement Jeanne d''Arc „verfallen und außer Betrieb“, 2.2 verbietet Einfahren und Ankern, wenn dort ein Gastanker liegt. Pub. 131 11.28 enthält beide Aussagen (Stand der Quelle teils 2008).'
   richtung: In 2.2 kennzeichnen, dass die Regel nach Pub. 131 steht und der Anleger laut 2.1 außer Betrieb ist, oder den Satz streichen, sobald der Betrieb geklärt ist.
   frage: Ist das Appontement Jeanne d'Arc noch in Betrieb?
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit 2.2: ausreichend. Pub. 131 11.28 enthält eine Kontakttabelle zum Hafenmeister Ajaccio (UKW 12/16, Telefon, E-Mail) und zu den Lotsen; im Text stehen nur die UKW-Kanäle.'
   richtung: Kontaktangaben aus Pub. 131 (Tabelle Ajaccio, Contact Information) als Stand 2025 ergänzen.
-  status: offen
+  status: erledigt
 - id: b-010
   abschnitt: sec-02-03-ergaenzende-amtliche-einordnung
   art: aufbau
@@ -73,28 +73,28 @@ befunde:
   befund: 'Der Titel „Ergänzende amtliche Einordnung“ nennt die Quellenart statt des Inhalts. Der Abschnitt beschreibt zwei Yachthäfen (Port Charles Ornano, Port Tino Rossi); der erste Absatz ist ein Redaktionshinweis zum Stand der Hafenanlagen. Die beiden Häfen gehören inhaltlich in die Hafenräume von 2.1.'
   richtung: 'Titel inhaltlich fassen („Yachthäfen Port Charles Ornano und Port Tino Rossi“) oder in 2.1 einarbeiten; Titeländerung nur mit Peters Entscheidung (Q2.2 hat den Titel bewusst unverändert gelassen).'
   frage: Titel ändern oder Abschnitt in 2.1 einarbeiten?
-  status: offen
+  status: erledigt
 - id: b-011
   abschnitt: sec-02-03-ergaenzende-amtliche-einordnung
   art: fakt
   schweregrad: gering
   befund: 'Dasselbe Feuer (Port des Cannes / Port Charles Ornano, Fl(2)R 6 s, 5 m, 4 sm) trägt in 2.1 „Stand 2025“, in 2.3 „Stand 12/2026“. Die List of Lights ist Ausgabe November 2025.'
   richtung: In 2.3 auf „Stand 2025“ angleichen, wenn kein neuerer Beleg vorliegt.
-  status: offen
+  status: erledigt
 - id: b-012
   abschnitt: sec-03-02-lava-und-sagone
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit 3.2: strecken. Der Hafen Cargèse erscheint nur über seine Feuer (Südmole, Nordmole); Liegeplätze, Tiefen, Versorgung und Funk fehlen. INITIAL-Befund b-005 steht als „entschieden“, im Text fehlt ein Vermerk „nicht belegt (Stand 12/2026)“.'
   richtung: 'Betreiber- oder Gemeindeseite des Port de Cargèse auswerten (Q2.4) und ergänzen; sonst Vermerk „nicht belegt (Stand 12/2026)“ setzen.'
-  status: offen
+  status: erledigt
 - id: b-013
   abschnitt: sec-03-02-lava-und-sagone
   art: kontinuitaet
   schweregrad: gering
   befund: '„La Botte“ bezeichnet zwei Felsen: 4 m hoch vor Ajaccio (3.1) und 22 m hoch vor dem Capo di Feno (3.2). Verwechslungsgefahr beim Navigieren nach Namen.'
   richtung: In 3.2 „(nicht zu verwechseln mit La Botte vor Ajaccio, 3.1)“ ergänzen.
-  status: offen
+  status: erledigt
 - id: b-014
   abschnitt: sec-01-01-ueberblick
   art: rechtschreibung

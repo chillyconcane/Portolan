@@ -50,7 +50,7 @@ belege:
   - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
 - id: bel-0008
   src: src-ajaccio-ornano-officiel
-  claim: 'Ergänzende amtliche Einordnung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Yachthäfen Port Charles Ornano und Port Tino Rossi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-02-03-ergaenzende-amtliche-einordnung
@@ -82,3 +82,15 @@ belege:
   certainty: confirmed
   sections:
   - sec-03-02-lava-und-sagone
+- id: bel-0013
+  src: src-web-figaronautisme-info-port-cargese
+  claim: 'Lava und Sagone: Hafen Cargèse mit Liegeplätzen, Tiefen, Festmachen, Versorgung, Funk, Ansteuerung und Ankerplatz (Mise à jour 2026)'
+  certainty: likely
+  sections:
+  - sec-03-02-lava-und-sagone
+- id: bel-0014
+  src: src-web-figaronautisme-info-port-ajaccio
+  claim: 'Golfküsten und Hafenräume von Ajaccio: drei Becken, Bassin des Capucins der Handelsschifffahrt vorbehalten'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick

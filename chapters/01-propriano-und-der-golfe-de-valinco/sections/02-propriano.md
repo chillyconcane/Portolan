@@ -24,15 +24,17 @@ Kleiner Hafen am Golfende mit Fähr- und Freizeitbetrieb, Fischereibecken und gr
 
 **Fakten Q2.2 24.12.2026:** Propriano nach Figaro Nautisme Bloc Marine (`src-web-figaronautisme-info-port-propriano`): Liegeplätze, Tiefen, UKW 9. Die im Quellauszug vermerkte Kontakttabelle mit Calvi-Anschriften bleibt unberücksichtigt; Telefon und Büro des Hafens Propriano nicht belegt (Stand 12/2026).
 
+**Umsetzung Q2.4 24.12.2026:** Lektoratsbefunde b-005 und b-006 umgesetzt: Lotsenfunk UKW 9 oder 16 nach Pub. 131 11.23; Wellenbrecherköpfe nach Pub. 113 Nr. 8000 und 8001 als West- und Ostwellenbrecher. Keine Freigabe.
+
 ## Manuskript
 
 ### Propriano
 
 Propriano (41°41′N 8°54′E) liegt am inneren Ende des Golfe de Valinco. Die Stadt erkennt man an einer auffälligen Kirche mit viereckigem Glockenturm, die allein auf einer Anhöhe steht. Eine Mole läuft 0,2 sm nach Norden und bildet den Haupthafen, den vor allem Freizeitboote und Fähren nutzen. Im inneren Teil liegt ein Becken für Fischereifahrzeuge, dicht östlich davon eine große Marina. Das Handelsbecken hat einen 200 m langen RoRo-Liegeplatz mit 8 m Wassertiefe und einen Dalbenliegeplatz für RoRo-Schiffe bis 135 m Länge und 7 m Tiefgang.
 
-Auf dem Rocher Longo am seewärtigen Ende der Mole steht ein 17 m hoher, weißer Turm mit grünem Kopf und dem Sektorenfeuer Oc(3)WG 12 s, 16 m, 15/12 sm (Stand 2025). Die Jetée Est zeigt Iso.G 4 s, 11 m, 10 sm, die Köpfe der inneren Wellenbrecher Fl(3)R 12 s und Fl(2)G 6 s (Stand 2025).
+Auf dem Rocher Longo am seewärtigen Ende der Mole steht ein 17 m hoher, weißer Turm mit grünem Kopf und dem Sektorenfeuer Oc(3)WG 12 s, 16 m, 15/12 sm (Stand 2025). Die Jetée Est zeigt Iso.G 4 s, 11 m, 10 sm, die Köpfe des West- und des Ostwellenbrechers Fl(3)R 12 s und Fl(2)G 6 s (Stand 2025).
 
-Für Schiffe über 60 m Länge besteht Lotsenpflicht; die Lotsen kommen aus Ajaccio, sind rund um die Uhr verfügbar und steigen 2 sm westlich der Hafeneinfahrt über. Ohne Ortskenntnis ist ein Lotse für alle Schiffe ratsam; die Ankunftszeit ist mindestens 24 Stunden vorher zu melden.
+Für Schiffe über 60 m Länge besteht Lotsenpflicht; die Lotsen kommen aus Ajaccio, sind rund um die Uhr verfügbar, über UKW 9 oder 16 erreichbar und steigen 2 sm westlich der Hafeneinfahrt über. Ohne Ortskenntnis ist ein Lotse für alle Schiffe ratsam; die Ankunftszeit ist mindestens 24 Stunden vorher zu melden.
 
 Dicht östlich des Kopfes der Nordmole ankert man auf 10 bis 12 m über Sand und Seegras, offen gegen West- bis Nordwind. Bei Nordwestwind läuft Schwell in den Hafen. An der Nordseite der Hauptmole liegen Hindernisse und Felsen; sie verlangen weiten Abstand.
 

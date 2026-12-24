@@ -16,11 +16,13 @@ Den Golfe d'Ajaccio mit Landmarken, den drei Buchten der Ostseite, Aspretto und 
 
 ## Kurzbeschreibung
 
-Weiter Golf zwischen Capo di Muro und La Parata mit Fernsehturm; Ostseite mit Castagna, Isolella und Porticcio; Aspretto mit Marinefliegerhorst und Scoglietti; Hafen Ajaccio mit Bassin de la Ville, Bassin de Cannes, Fähr- und RoRo-Liegeplätzen und Hafenfeuern.
+Weiter Golf zwischen Capo di Muro und La Parata mit Fernsehturm; Ostseite mit Castagna, Isolella und Porticcio; Aspretto mit Marinefliegerhorst und Scoglietti; Hafen Ajaccio mit Bassin de la Ville, Bassin des Capucins, Bassin de Cannes, Fähr- und RoRo-Liegeplätzen und Hafenfeuern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.26, S. 273; 11.27, S. 273; 11.28, S. 273–274. Feuer Pub. 113 (Nov. 2025) Nr. 8008, 8012, 8016, 8020, 8021, 8024, 8028, 8032. Keine Freigabe.
+
+**Umsetzung Q2.4 24.12.2026:** Lektoratsbefund b-007 umgesetzt: das mittlere Becken, Bassin des Capucins, für die Handelsschifffahrt nach Figaro Nautisme Bloc Marine (`src-web-figaronautisme-info-port-ajaccio`, Mise à jour 2026); Reihenfolge Süd–Mitte–Nord aus Pub. 131 11.28 (Bassin de la Ville im Süden, Bassin de Cannes im Norden). Keine Freigabe.
 
 ## Manuskript
 
@@ -42,4 +44,4 @@ Die Pointe d'Aspretto (41°55′N 8°46′E), 2,4 sm nordnordwestlich der Pointe
 
 Ajaccio, die Hauptstadt Korsikas, ist Handelshafen und Marinestützpunkt. Hinter der Stadt steigen die Olivenhänge des Mont Salario mit mehreren auffälligen Kapellen an. Die westliche Eingangsspitze der Bucht, 1 sm westsüdwestlich der Pointe d'Aspretto, trägt die auffällige Zitadelle. Ein 13 m hoher, weißer Rundturm mit rotem Kopf an ihrer Ostseite zeigt Fl(2)WR 10 s, 19 m, 20/16 sm (Stand 2025). 0,2 sm südlich der Zitadelle liegt die Untiefe La Citadelle mit 3,3 m, bezeichnet durch eine rote Bake mit Fl(4)R 15 s, 10 m, 6 sm (Stand 2025); 0,1 sm westlich davon eine Felsstelle mit 3,5 m.
 
-Die Zufahrten setzen der Schiffsgröße keine Grenzen, das Fahrwasser zu den Becken ist tief und frei. Drei Becken liegen an der Westseite der Bucht, Mitte und Ostseite bilden den Außenhafen. Das südliche Bassin de la Ville schützt die Jetée de la Citadelle mit Q.R, 13 m, 6 sm (Stand 2025); seinen Südteil nutzen Fischer und Freizeitboote. Das nördliche Bassin de Cannes nimmt eine große Marina auf; sein Feuer zeigt Fl(2)R 6 s, 5 m, 4 sm (Stand 2025). Für Kreuzfahrt-, Fähr- und RoRo-Schiffe gibt es sechs Liegeplätze von 100 bis 290 m Länge und 6,5 bis 9 m Wassertiefe, dazu die Liegeplätze Saint-Joseph und MBM mit 7 bis 7,5 m für Schiffe bis 130 m. Das Appontement Saint-Joseph in der Nordostecke der Bucht mit 7,5 m dient Tankern; das Appontement Jeanne d'Arc ist verfallen und außer Betrieb.
+Die Zufahrten setzen der Schiffsgröße keine Grenzen, das Fahrwasser zu den Becken ist tief und frei. Drei Becken liegen an der Westseite der Bucht, Mitte und Ostseite bilden den Außenhafen. Das südliche Bassin de la Ville schützt die Jetée de la Citadelle mit Q.R, 13 m, 6 sm (Stand 2025); seinen Südteil nutzen Fischer und Freizeitboote. Nördlich davon liegt das Bassin des Capucins, das den Handelsschiffen vorbehalten ist. Das nördliche Bassin de Cannes nimmt eine große Marina auf; sein Feuer zeigt Fl(2)R 6 s, 5 m, 4 sm (Stand 2025). Für Kreuzfahrt-, Fähr- und RoRo-Schiffe gibt es sechs Liegeplätze von 100 bis 290 m Länge und 6,5 bis 9 m Wassertiefe, dazu die Liegeplätze Saint-Joseph und MBM mit 7 bis 7,5 m für Schiffe bis 130 m. Das Appontement Saint-Joseph in der Nordostecke der Bucht mit 7,5 m dient Tankern; das Appontement Jeanne d'Arc ist verfallen und außer Betrieb.

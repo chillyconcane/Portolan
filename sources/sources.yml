@@ -420,6 +420,23 @@ references:
   gw:
     kind: web
     version_date: '2026-12-24'
+- id: src-web-figaronautisme-info-port-cargese
+  type: webpage
+  title: 'Port Cargèse: Toutes les informations sur le port'
+  author:
+  - literal: Figaro Nautisme (Bloc Marine)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/info-port/9-informations-port-cargese
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
 - id: src-web-figaronautisme-info-port-ajaccio
   type: webpage
   title: 'Port Ajaccio: Toutes les informations sur le port'
