@@ -19,17 +19,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Therma auf Samothraki steht nur in Pub. 113; Tiefen und Liegeplätze fehlen
-  richtung: Hafen im Nachlauf mit Revierführer oder Hafenamt beschreiben
+  richtung: 'Hafen im Nachlauf mit Revierführer oder Hafenamt beschreiben Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Therma steht in Pub. 132 (2026) nicht; Tiefen und Liegeplätze liegen in keiner vorhandenen Quelle vor.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Feuer Koumbi: Bauwerkshöhe 7 m in Pub. 132, 13 Fuß (rund 4 m) in Pub. 113'
-  richtung: Höhe klären, im Text bis dahin ohne Bauwerkshöhe
+  richtung: 'Höhe klären, im Text bis dahin ohne Bauwerkshöhe Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, 20.19, S. 291) nennt 7 m, Pub. 113 (Nov. 2025, Nr. 16888, wie 2011) 4,0 m (13 ft). Die amtlichen Quellen widersprechen sich; der Text nennt weiterhin keine Bauwerkshöhe.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-02-zourafa-und-entfernungstaeuschung
   art: buchweit
