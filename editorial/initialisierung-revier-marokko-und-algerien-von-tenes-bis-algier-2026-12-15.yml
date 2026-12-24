@@ -14,8 +14,8 @@ befunde:
   schweregrad: mittel
   befund: Pub. 131 (6.17) gibt für Cap Kalah dieselbe Position an wie für Cap Kramis (36°20'N, 0°40'E); die Lage 4 sm ostnordöstlich
     von Pointe Rouge passt nicht dazu. Cap Kalah bleibt ohne Position.
-  richtung: Position von Cap Kalah aus aktueller Karte ergänzen.
-  status: offen
+  richtung: 'Position von Cap Kalah aus aktueller Karte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  status: entschieden
 - id: b-003
   abschnitt: book
   art: fakt
@@ -39,9 +39,9 @@ befunde:
   schweregrad: gering
   befund: Bauarbeiten an den Wellenbrecherköpfen und in der Bucht (Stand 2021) sowie Grundangabe Ankergebiet Nr. 3 (2001)
     ohne neueren Beleg.
-  richtung: Hafenseite Algier und aktuelle Karte prüfen.
+  richtung: 'Hafenseite Algier und aktuelle Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.26, S. 127, nennt unverändert Arbeiten an den Wellenbrecherköpfen und in der Bucht (2021) und die Bodenangabe für Ankergebiet Nr. 3 (2001); neuere Angaben liegen nicht vor, Hafenseite Algier nicht geprüft.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
   art: fakt
