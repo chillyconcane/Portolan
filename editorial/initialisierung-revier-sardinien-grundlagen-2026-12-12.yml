@@ -50,18 +50,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Capo Sandalo nach Pub. 113 (Nov. 2025) auf Fl W 6s berichtigt; Tabelle nur vier Landfallfeuer.
-  richtung: Gegen das italienische Elenco fari (IIM) und die Seekarte prüfen, Tabelle ggf. um Capo Ferro, Capo Spartivento
-    und Capo Bellavista erweitern.
+  richtung: 'Gegen das italienische Elenco fari (IIM) und die Seekarte prüfen, Tabelle ggf. um Capo Ferro, Capo Spartivento und Capo Bellavista erweitern. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Tabelle bereits am 23.12.2026 um Capo Ferro, Capo Spartivento und Capo Bellavista nach Pub. 113 (Nov. 2025, Nr. 8724, 8448, 8564) ergänzt. Capo Sandalo bleibt offen: Pub. 113 nennt Fl W 6s, die italienischen Quellen Fl(4)W 20s; der Volltext des Elenco Fari 2026 liegt nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
   art: fakt
   schweregrad: gering
   befund: VTS Olbia ergänzt; Pub. 140 nennt nur Cagliari.
-  richtung: Bestand und Funkkanäle der VTS Olbia und Cagliari bei der Guardia Costiera prüfen.
+  richtung: 'Bestand und Funkkanäle der VTS Olbia und Cagliari bei der Guardia Costiera prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): VTS Olbia (Pflicht ab 50 BRZ) und Cagliari sind belegt (Pub. 131, 2025, 12.18 und 12.28); als Kanal nennt Pub. 131 für Cagliari UKW 14 oder 16 für das Melden an den Annäherungspunkten (jetzt im Text). Der Arbeitskanal der VTS Olbia steht in keiner vorhandenen Quelle (nur Hafenkapitanat Olbia UKW 11 und 16).'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-06-01-schutzgebiete
   art: fakt
