@@ -29,7 +29,8 @@ befunde:
   befund: Abschnitt 3.2 hat nur 128 Wörter; Styra, Nea Stira und Rozani (Feuer Nr. 16269, 16270) sind im Band noch nicht beschrieben.
   richtung: Im Nachlauf Orte an der Euböa-Seite des Nordteils ergänzen oder einem Abschnitt zuordnen.
   frage: 'Nicht umgesetzt (23.12.2026): Styra, Nea Stira und Rozani brauchen neuen Text; das ist kein minimaler Eingriff. Belegt sind die Molenfeuer Nea Stira Nr. 16269 und Rozani Nr. 16270 (Pub. 113, Nov. 2025, je Fl G, 38°10,8′N und 38°10,5′N 24°12′E).'
-  status: offen
+  quelle: 'Q8a 24.12.2026: Nea Stira und Rozani mit Molenfeuern (Pub. 113 Nr. 16269, 16270) in 3.2 ergänzt; Orte, Liegeplätze und Tiefen in Pub. 132 (2026) nicht beschrieben, Styra ohne Beleg nicht aufgenommen.'
+  status: erledigt
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: buchweit
