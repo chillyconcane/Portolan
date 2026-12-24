@@ -57,9 +57,9 @@ befunde:
   schweregrad: gering
   befund: Pub. 113 Nr. 10812 'Cape Cavallo' (40°39,7'N, 18°02,3'E, Q.(3)W. 10s, 5 m) als Ansteuerungstonne der Secche di Capo
     Cavallo zugeordnet (Kennung einer Ost-Kardinaltonne, Lage rund 2 sm NNE des Kaps).
-  richtung: An der Seekarte bestätigen.
+  richtung: 'An der Seekarte bestätigen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 10812 „Capo di Torre Cavallo“ (40°39,8′N, 18°02,2′E, Q(3)W 10s, 5 m) ist dort als Ost-Kardinalzeichen (IALA A) mit „black articulated beacon“ beschrieben; Kennung und Lage bleiben zur Tonne im Text stimmig. Bestätigung an der Seekarte steht aus.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: book
   art: fakt
@@ -74,9 +74,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Suche nach Sprengkörpern in den Hafenbecken nur mit Stand 2010 belegt; aktueller Stand offen.
-  richtung: 'Nachlauf: Capitaneria di porto Molfetta.'
+  richtung: 'Nachlauf: Capitaneria di porto Molfetta. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Eine Meldung der Capitaneria di porto Molfetta zum Stand der Sprengkörpersuche war über die Quellen nicht auffindbar.'
-  status: offen
+  status: entschieden
 - id: b-010
   abschnitt: book
   art: buchweit
@@ -92,9 +92,9 @@ befunde:
   schweregrad: gering
   befund: 11 Orte ohne Position im Ortsregister (Leuca, Porto Miggiano, Santa Cesarea Terme, Porto Badisco, Capo Gallo, Villanova,
     Torre Canne, Giovinazzo, Ofanto, Zapponeta, Mattinata); Pub. 131 nennt für sie keine Koordinaten.
-  richtung: Korrekturlauf mit Seekarte oder OSM; confirmed setzt Peter.
+  richtung: 'Korrekturlauf mit Seekarte oder OSM; confirmed setzt Peter. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Von 11 Orten sind 9 mit OSM-Nominatim (23.12.2026) als Schätzung eingetragen (Leuca, Porto Miggiano, Santa Cesarea Terme, Porto Badisco, Villanova, Torre Canne, Giovinazzo, Zapponeta, Mattinata). Capo Gallo und Ofanto (Flussmündung) fanden sich in OSM nicht eindeutig; bleiben ohne Position.'
-  status: offen
+  status: entschieden
 - id: b-012
   abschnitt: book
   art: buchweit
