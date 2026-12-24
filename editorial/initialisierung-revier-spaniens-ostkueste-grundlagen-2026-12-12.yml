@@ -35,10 +35,9 @@ befunde:
   schweregrad: gering
   befund: Geschwindigkeitsbegrenzung in Badezonen nur für die Capitanía Málaga belegt; Bekanntmachungen Cartagena bis Palamós
     offen.
-  richtung: Normas de balizamiento der Capitanías Cartagena, Alicante, Valencia, Castellón, Tarragona, Barcelona, Palamós
-    prüfen.
+  richtung: 'Normas de balizamiento der Capitanías Cartagena, Alicante, Valencia, Castellón, Tarragona, Barcelona, Palamós prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): In den durchsuchten Quellen fand sich keine Bekanntmachung der Capitanías Cartagena, Alicante, Valencia, Castellón, Tarragona, Barcelona und Palamós zur Geschwindigkeitsbegrenzung in Badezonen; die Bekanntmachungen müssten je Capitanía einzeln gesucht werden.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-05-funk-und-seenotrettung
   art: fakt
@@ -51,9 +50,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Amtliche Liste der Häfen mit Zoll und Grenzpolizei an der Ostküste fehlt.
-  richtung: Liste der Schengen-Grenzübergangsstellen (See) für Spanien heranziehen und Ostküstenhäfen nennen.
+  richtung: 'Liste der Schengen-Grenzübergangsstellen (See) für Spanien heranziehen und Ostküstenhäfen nennen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Eine amtliche Liste der Seegrenzübergangsstellen Spaniens wurde nicht gefunden; die Suche lieferte nur den Rechtsrahmen und einzelne Ordnungen im BOE. Die Liste der Kommission zu den Grenzübergangsstellen ist nötig.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-05-02-versicherung
   art: fakt
@@ -82,9 +81,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Ankerregeln zu Posidonia für Katalonien und Murcia fehlen.
-  richtung: Regionale Regelungen (Katalonien Decret, Murcia) prüfen und ergänzen.
+  richtung: 'Regionale Regelungen (Katalonien Decret, Murcia) prüfen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Für Katalonien und Murcia fand sich keine regionale Verordnung zum Ankern auf Posidonia (nur ein Faltblatt der Gemeinde Palafrugell; das Dekret 25/2018 gilt nur auf den Balearen). Als Hinweis meldet das Ministerium (MITECO, März 2026) einen Real Decreto zum Schutz der Posidonia- und Cymodocea-Wiesen mit Regelung des Ankerns; Text im BOE noch zu prüfen.'
-  status: offen
+  status: entschieden
 - id: b-012
   abschnitt: sec-06-03-sperrgebiete
   art: fakt
