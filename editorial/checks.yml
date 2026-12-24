@@ -171,3 +171,39 @@ checks:
     sec-05-03-einreise-und-papiere: sha256:02f470befb094005
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   note: 'Q2.3: Nachprüfung der in Q2.2 geänderten Abschnitte.'
+- id: pr-008
+  kind: structure
+  scope:
+  - sec-05-03-einreise-und-papiere
+  date: '2026-12-24'
+  result: passed
+  time: '22:16'
+  commit: e76ce598a9d26d0ca9223f2ff295116cf8df09c4
+  digests:
+    sec-05-03-einreise-und-papiere: sha256:173fe7f94d557f30
+  report: editorial/lektorat-umsetzung-q2-4-2026-12-24.md
+  note: 'Q2.4: Nachprüfung nach Zusammenführen der Doppelung (vorübergehende Verwendung).'
+- id: pr-009
+  kind: language
+  scope:
+  - sec-05-03-einreise-und-papiere
+  date: '2026-12-24'
+  result: passed
+  time: '22:16'
+  commit: e76ce598a9d26d0ca9223f2ff295116cf8df09c4
+  digests:
+    sec-05-03-einreise-und-papiere: sha256:173fe7f94d557f30
+  report: editorial/lektorat-umsetzung-q2-4-2026-12-24.md
+  note: 'Q2.4: Nachprüfung nach Zusammenführen der Doppelung (vorübergehende Verwendung).'
+- id: pr-010
+  kind: proofreading
+  scope:
+  - sec-05-03-einreise-und-papiere
+  date: '2026-12-24'
+  result: passed
+  time: '22:16'
+  commit: e76ce598a9d26d0ca9223f2ff295116cf8df09c4
+  digests:
+    sec-05-03-einreise-und-papiere: sha256:173fe7f94d557f30
+  report: editorial/lektorat-umsetzung-q2-4-2026-12-24.md
+  note: 'Q2.4: Nachprüfung nach Zusammenführen der Doppelung (vorübergehende Verwendung).'
