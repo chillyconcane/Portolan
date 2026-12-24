@@ -574,3 +574,102 @@ checks:
     sec-03-02-omisaljski-zaljev: sha256:ecd3392784223010
   report: editorial/lektorat-kvarner-teil1-2026-12-24.md
   notes: 20
+- id: pr-027
+  kind: structure
+  scope:
+  - sec-05-03-tihi-kanal
+  - sec-06-01-ueberblick
+  - sec-06-02-cres-stadt
+  - sec-06-03-westkueste-im-kvarner
+  - sec-06-04-ostkueste-im-kvarneric
+  - sec-07-01-losinj
+  - sec-07-02-luka-mali-losinj
+  - sec-07-03-losinjski-kanal-und-osor
+  - sec-07-04-unije-und-srakane
+  - sec-07-05-unijski-kanal
+  - sec-07-06-susak-und-galiola
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:04'
+  commit: 39e46a307874e380817d907e848ed50b1c90ceb0
+  digests:
+    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
+    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
+    sec-06-02-cres-stadt: sha256:f005601fc5432138
+    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
+    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
+    sec-07-01-losinj: sha256:0af259926a22af7a
+    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
+    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
+    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
+    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
+    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
+  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
+  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
+  notes: 17
+- id: pr-028
+  kind: language
+  scope:
+  - sec-05-03-tihi-kanal
+  - sec-06-01-ueberblick
+  - sec-06-02-cres-stadt
+  - sec-06-03-westkueste-im-kvarner
+  - sec-06-04-ostkueste-im-kvarneric
+  - sec-07-01-losinj
+  - sec-07-02-luka-mali-losinj
+  - sec-07-03-losinjski-kanal-und-osor
+  - sec-07-04-unije-und-srakane
+  - sec-07-05-unijski-kanal
+  - sec-07-06-susak-und-galiola
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:04'
+  commit: 39e46a307874e380817d907e848ed50b1c90ceb0
+  digests:
+    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
+    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
+    sec-06-02-cres-stadt: sha256:f005601fc5432138
+    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
+    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
+    sec-07-01-losinj: sha256:0af259926a22af7a
+    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
+    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
+    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
+    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
+    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
+  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
+  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
+  notes: 17
+- id: pr-029
+  kind: proofreading
+  scope:
+  - sec-05-03-tihi-kanal
+  - sec-06-01-ueberblick
+  - sec-06-02-cres-stadt
+  - sec-06-03-westkueste-im-kvarner
+  - sec-06-04-ostkueste-im-kvarneric
+  - sec-07-01-losinj
+  - sec-07-02-luka-mali-losinj
+  - sec-07-03-losinjski-kanal-und-osor
+  - sec-07-04-unije-und-srakane
+  - sec-07-05-unijski-kanal
+  - sec-07-06-susak-und-galiola
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:04'
+  commit: 39e46a307874e380817d907e848ed50b1c90ceb0
+  digests:
+    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
+    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
+    sec-06-02-cres-stadt: sha256:f005601fc5432138
+    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
+    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
+    sec-07-01-losinj: sha256:0af259926a22af7a
+    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
+    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
+    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
+    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
+    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
+  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
+  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
+  notes: 17
