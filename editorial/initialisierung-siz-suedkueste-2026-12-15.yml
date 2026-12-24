@@ -33,9 +33,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Gela und Scoglitti: Nutzbarkeit für Yachten nicht belegt.'
-  richtung: Prüfen, ob die Häfen Gela und Scoglitti Gastplätze bieten, und Tiefen in der Einfahrt ergänzen.
+  richtung: 'Prüfen, ob die Häfen Gela und Scoglitti Gastplätze bieten, und Tiefen in der Einfahrt ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Stand 27.8.2026), Abschn. 14.34, beschreibt Gela nur als kleinen Hafen hinter Wellenbrechern; Tiefen in der Einfahrt, Gastplätze und die Nutzbarkeit für Yachten sind nicht belegt, für Scoglitti ebenso.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-06-01-ueberblick
   art: fakt
@@ -55,6 +55,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Positionen von Capo Granitola, Marinella und Marzamemi sowie der vorhandenen Orte sind genähert.
-  richtung: Positionen im Nachlauf an der Karte prüfen und auf Hafeneinfahrt oder Kapspitze setzen.
+  richtung: 'Positionen im Nachlauf an der Karte prüfen und auf Hafeneinfahrt oder Kapspitze setzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
-  status: offen
+  status: entschieden

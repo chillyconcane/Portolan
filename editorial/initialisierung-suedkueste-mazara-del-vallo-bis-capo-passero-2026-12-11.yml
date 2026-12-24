@@ -14,9 +14,9 @@ befunde:
   schweregrad: gering
   befund: Ortsregister mit 10 Orten angelegt; 10 mit geschätztem Übersichtspunkt, 0 ohne Position. Die Schätzungen
     sind aus der Kartenlage abgeleitet und nicht aus der Vorlage bestätigt.
-  richtung: OSM-Korrekturlauf für die offenen und geschätzten Positionen; Bestätigung nur durch Peter.
+  richtung: 'OSM-Korrekturlauf für die offenen und geschätzten Positionen; Bestätigung nur durch Peter. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Browser-Nachlauf 23.12.2026: 10 geschätzte Positionen durch OpenStreetMap-Ortsmitten ersetzt (Mazara del Vallo, Sciacca, Porto Empedocle, Licata, Gela, Scoglitti, Marina di Ragusa, Pozzallo, Capo Passero, Portopalo; Nominatim, ODbL, Abruf 23.12.2026, Genauigkeit 500 bis 1000 m). Abgleich gegen die Seekarte steht aus; Bestätigung nur durch Peter.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: book
   art: fakt
