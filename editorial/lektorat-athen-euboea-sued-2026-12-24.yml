@@ -1,0 +1,46 @@
+bericht: editorial/lektorat-athen-euboea-sued-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  schweregrad: mittel
+  art: aufbau
+  befund: 'Ausführlichkeit „strecken“: Oropos und Eretria bestehen je aus einem Absatz mit den Angaben der Pub. 132; Hafen Eretria (Liegeplätze, Tiefen, Fährbetrieb, Wetterschutz), Versorgung und Formalitäten fehlen, Kavaliani hat nur zwei Sätze und keine Position.'
+  richtung: In Q6.4 belegbare Angaben von Hafenamt oder Betreiber ergänzen, sonst als „knapp, Quellen ausgeschöpft“ vermerken. Kein Fülltext.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  absatz: 7
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Schlussabsatz zu den Feuern von Amarynthos, Agioi Apostoloi, Almyropotamos und Boufalo steht unter der Überschrift „Lefkandi“, betrifft aber andere Küstenorte.'
+  richtung: Eigene Zwischenüberschrift (etwa „Weitere Feuer am Golf“) setzen; dazu die Ortszuordnung in research/ortsunterabschnitte.yml anpassen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  schweregrad: gering
+  art: aufbau
+  befund: 'Kapitel 1 heißt „Eretria und Oropos“, der Abschnitt 1.1 „Oropos und Eretria“; die Reihenfolge der Namen weicht ab.'
+  richtung: Kapiteltitel an die Reihenfolge im Abschnitt angleichen (Oropos und Eretria).
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-ueberblick
+  schweregrad: mittel
+  art: aufbau
+  befund: 'Ausführlichkeit „strecken“: Aliveri hat nur einen Satz, Karavos keine Angaben zu Liegeplätzen am Kai, Versorgung und Wetterschutz; der Abschnitt ist mit 362 Wörtern der kürzeste des Bandes.'
+  richtung: In Q6.4 belegbare Angaben ergänzen (Hafenamt, Betreiber, OSM) oder „knapp, Quellen ausgeschöpft“ vermerken.
+  status: offen
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  schweregrad: gering
+  art: fakt
+  befund: 'Die Feuer Nr. 16310 (Megalo Vathi, Pierkopf, 2 F.R senkrecht, 6 m) und Nr. 16311 (Werftpier Chalkis, 3 F.R senkrecht, 7 m, 3 sm) aus der List of Lights stehen nicht im Text.'
+  richtung: Zuordnung zu den Pierköpfen der Werft klären und bei Bestätigung in „Megalo Vathi“ aufnehmen.
+  status: offen
+- id: b-006
+  abschnitt: sec-03-03-bruecke-wartebecken-und-quellenstand
+  absatz: 1
+  schweregrad: mittel
+  art: fakt
+  befund: 'Die Sommerregel (1. Juni bis 30. September 2025 täglich außer mittwochs) steht ohne Uhrzeiten neben dem Fenster „22 bis 5 Uhr“; für den Leser bleibt offen, ob im Sommer andere Zeiten gelten.'
+  richtung: Uhrzeiten der Sommerregel beim Betreiber (OLNE) oder Hafenamt Chalkida belegen oder ausdrücklich „Uhrzeiten nicht belegt (Stand 12/2026)“ ergänzen.
+  status: offen
