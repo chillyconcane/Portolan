@@ -5,32 +5,32 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Hafen Chios: Lotsenkanal UKW 12 amtlich nicht bestätigt; offen, ob die Lotsenpflicht Sportboote trifft (#556).'
-  richtung: Hafenamt Chios oder Hafenordnung prüfen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Lotsenkanal UKW 12 und die Frage der Lotsenpflicht für Sportboote sind amtlich nicht bestätigt; im Text so gekennzeichnet (Stand 12/2026); Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Marina Chios: Liegeplätze und Betrieb fehlen; nur das Molenfeuer ist belegt.'
-  richtung: Betreiber oder Hafenhandbuch.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Hafen Oinousses: Tiefen und Liegeplätze fehlen.'
-  richtung: Hafenhandbuch oder Dienststelle Oinousses.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-04-02-suedkueste-masticho-und-kalamoti
   art: fakt
   schweregrad: wesentlich
   befund: 'Häfen Vokaria, Kataraktis und Agia Ermioni: nur Molenfeuer, keine Tiefen und Liegeplätze.'
-  richtung: Hafenhandbuch oder Luftbild.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick

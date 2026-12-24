@@ -36,7 +36,7 @@ Pasas, die östliche Insel, trägt an ihrem Südostende ein Feuer auf einem rund
 
 ### Hafen Oinousses
 
-Der Ort Oinousses steht am Südufer der Hauptinsel am Kopf der kleinen Bucht Limin Oinousson; davor liegt ein Kleinfahrzeughafen, den die örtlichen Fähren anlaufen. Drei Inselchen und zwei Wellenbrecher schützen die Bucht von Süden. Sie bietet guten Schutz, und kleine Fahrzeuge mit Ortskenntnis ankern dort gut. Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Oinousses steht am Südufer der Hauptinsel am Kopf der kleinen Bucht Limin Oinousson; davor liegt ein Kleinfahrzeughafen, den die örtlichen Fähren anlaufen. Drei Inselchen und zwei Wellenbrecher schützen die Bucht von Süden. Sie bietet guten Schutz, und kleine Fahrzeuge mit Ortskenntnis ankern dort gut. Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Bei Mandraki steht ein Feuer Fl W 2s, 19 m, 4 sm. Der Kopf des Wellenbrechers zeigt Q G, 7 m, 3 sm, die Südmole Q R, 8 m, 3 sm, die Innenmole F G, 5 m, 3 sm (alle Stand 2025).
 

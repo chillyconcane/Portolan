@@ -26,7 +26,7 @@ Kleiner flacher Hafen mit Wellenbrecher und drei Molenfeuern, Außenmolenfeuer v
 
 ### Volissos
 
-Ormos Volissos (38°28′N 25°55′E), ein kleiner, flacher Hafen, liegt 10 sm nördlich von Ormos Mesta. Ein Wellenbrecher schützt ihn; genutzt wird er von Kleinfahrzeugen und Fischern. Der Ort mit einer auffälligen Burg steht 1 sm nördlich des Hafens auf einem Hügel. Ankern kann man etwa 0,5 sm südlich der Burg; Tiefen und Grund sind hier noch nicht beschrieben.
+Ormos Volissos (38°28′N 25°55′E), ein kleiner, flacher Hafen, liegt 10 sm nördlich von Ormos Mesta. Ein Wellenbrecher schützt ihn; genutzt wird er von Kleinfahrzeugen und Fischern. Der Ort mit einer auffälligen Burg steht 1 sm nördlich des Hafens auf einem Hügel. Ankern kann man etwa 0,5 sm südlich der Burg; Tiefen und Grund sind nicht belegt (Stand 12/2026).
 
 Am Kopf der Außenmole steht ein Feuer Fl R 3s, das seit 2023 vorübergehend gelöscht ist. Die Innenmole zeigt Fl R 1,5s, die Ostmole Fl G 3s, je 7 m, 3 sm (Stand 2025).
 
