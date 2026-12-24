@@ -6,15 +6,19 @@ befunde:
   schweregrad: mittel
   befund: Pub. 113 (Nov. 2025) führt das Hafenfeuer Sidi Ferruch (Nr. 22434) unter ALGER und das Feuer der Île Colombi (Nr.
     22516) unter TENES. Zuordnung im Text nach Position.
-  richtung: Zuordnung in der nächsten Ausgabe von Pub. 113 oder in amtlicher algerischer Feuerliste gegenprüfen.
-  status: offen
+  richtung: 'Zuordnung in der nächsten Ausgabe von Pub. 113 oder in amtlicher algerischer Feuerliste gegenprüfen. Entschieden
+    24.12.2026 (Q5.2, Stufe gering, E11): Zuordnung nach Position bleibt; ONSM-Feuerliste nicht erreichbar, Gegenprüfung nach
+    E11 nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: Pub. 131 (6.17) gibt für Cap Kalah dieselbe Position an wie für Cap Kramis (36°20'N, 0°40'E); die Lage 4 sm ostnordöstlich
     von Pointe Rouge passt nicht dazu. Cap Kalah bleibt ohne Position.
-  richtung: 'Position von Cap Kalah aus aktueller Karte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  richtung: 'Position von Cap Kalah aus aktueller Karte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte
+    als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte
+    geprüft); Befund geschlossen.'
   status: entschieden
 - id: b-003
   abschnitt: book
@@ -22,25 +26,31 @@ befunde:
   schweregrad: wesentlich
   befund: Die Kleinfahrzeughäfen Sidi Fredj, Ras Acrata und Tipasa sowie das Becken Vieux Port in Algier sind nur genannt;
     Angaben zu Gastliegeplätzen, Tiefen und Versorgung für Sportboote fehlen.
-  richtung: Im Nachlauf Hafenseiten und weitere Quellen zu Sportboothäfen und Gastliegeplätzen prüfen.
-  status: offen
+  richtung: 'Im Nachlauf Hafenseiten und weitere Quellen zu Sportboothäfen und Gastliegeplätzen prüfen. Entschieden 24.12.2026
+    (Q5.2, Stufe gering, E11): Sidi Fredj und Raïs Hamidou ergänzt (Hafenverwaltung über PredictWind, nicht amtlich); Ras
+    Acrata, Tipasa, Vieux Port nach E11 nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
   art: fakt
   schweregrad: wesentlich
   befund: Aussetzung der Durchfahrt bis 10 sm zwischen 3°15'E und 4°10'E ist ohne Datum belegt; Geltung für Yachten und heutiger
     Stand offen.
-  richtung: Aktuelle Navigationswarnungen (NAVAREA III) und algerische Bekanntmachungen prüfen; mit Band Ostalgerien und Grundlagenband
-    abstimmen.
-  status: offen
+  richtung: 'Aktuelle Navigationswarnungen (NAVAREA III) und algerische Bekanntmachungen prüfen; mit Band Ostalgerien und
+    Grundlagenband abstimmen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Keine aktuelle NAVAREA-III-Warnung gefunden;
+    Geltung nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet. Befund geschlossen.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
   art: fakt
   schweregrad: gering
   befund: Bauarbeiten an den Wellenbrecherköpfen und in der Bucht (Stand 2021) sowie Grundangabe Ankergebiet Nr. 3 (2001)
     ohne neueren Beleg.
-  richtung: 'Hafenseite Algier und aktuelle Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.26, S. 127, nennt unverändert Arbeiten an den Wellenbrecherköpfen und in der Bucht (2021) und die Bodenangabe für Ankergebiet Nr. 3 (2001); neuere Angaben liegen nicht vor, Hafenseite Algier nicht geprüft.'
+  richtung: 'Hafenseite Algier und aktuelle Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt
+    im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.26, S. 127, nennt unverändert Arbeiten an den Wellenbrecherköpfen
+    und in der Bucht (2021) und die Bodenangabe für Ankergebiet Nr. 3 (2001); neuere Angaben liegen nicht vor, Hafenseite
+    Algier nicht geprüft.'
   status: entschieden
 - id: b-006
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
@@ -48,5 +58,7 @@ befunde:
   schweregrad: mittel
   befund: 'Feuer Cap Matifou: Pub. 131 (7.3) nennt ein 11 m hohes Bauwerk 1 sm östlich des Kaps, Pub. 113 Nr. 22368 einen
     weißen quadratischen Turm mit Wohnhaus, Feuerhöhe 74 m, mit dem Zusatz Luftfahrtfeuer im Namen.'
-  richtung: Feuer mit amtlicher Liste oder Karte abgleichen und Text bei Bedarf anpassen.
-  status: offen
+  richtung: 'Feuer mit amtlicher Liste oder Karte abgleichen und Text bei Bedarf anpassen. Entschieden 24.12.2026 (Q5.2, Stufe
+    gering, E11): Cap Matifou: Pub. 113 und Leuchtturmverzeichnis stimmen überein; 11-m-Angabe aus Pub. 131 als Turmhöhe gelesen,
+    im Text erklärt. Befund geschlossen.'
+  status: entschieden

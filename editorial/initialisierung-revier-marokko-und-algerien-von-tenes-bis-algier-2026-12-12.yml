@@ -5,5 +5,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Fachliche Nachprüfung der Grundlagenangaben steht aus.
-  richtung: Grundlagenangaben gegen amtliche Quellen prüfen.
-  status: offen
+  richtung: 'Grundlagenangaben gegen amtliche Quellen prüfen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Grundlagenangaben
+    des Bandes folgen Pub. 131 und Pub. 113; amtliche Gegenquelle nicht erreichbar, Rest nach E11. Befund geschlossen.'
+  status: entschieden

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.1, S. 105; 6.23, S. 119; 6.24, S. 119; Feuer Pub. 113 (Nov. 2025) Nr. 22432, 22434. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Sidi Fredj: Hafenverwaltung EPET/Sidi-Fredj nach predictwind.com (Le Port de Sidi Fredj, Algiers); Plätze weichen ab (400 gegen 450 bei getboat.com); Position bei getboat falsch (3,68° E), Text bleibt bei Pub. 131/113. Ras Acrata: nichts gefunden, E11. Zuordnung Sidi Ferruch (Pub. 113 unter ALGER): bleibt nach Position, ONSM-Liste nicht erreichbar.
+
 ## Manuskript
 
 ### Oued Mazafran
@@ -32,13 +34,13 @@ Der Oued Mazafran mündet 4,5 sm südwestlich von Cap Sidi Ferruch. Nordwestwind
 
 ### Sidi Fredj
 
-Cap Sidi Ferruch (Sidi Fredj) wird von einer kleinen Halbinsel gebildet, der mehrere Inselchen vorgelagert sind. An der Nordostseite der Halbinsel liegt ein Hafen für Kleinfahrzeuge. Etwa 0,5 sm südwestlich eines großen Felsens dicht vor der Westspitze des Kaps wird auf 18 m geankert.
+Cap Sidi Ferruch (Sidi Fredj) wird von einer kleinen Halbinsel gebildet, der mehrere Inselchen vorgelagert sind. An der Nordostseite der Halbinsel liegt ein Hafen für Kleinfahrzeuge, die Marina Sidi Fredj. Sie untersteht dem Tourismusministerium und hat nach Angaben der Hafenverwaltung (über PredictWind, nicht amtlich) etwa 400 Liegeplätze an drei Kais (Hauptkai 200 m, Nebenkai 80 m, Kai A 280 m) auf 3,1 ha Wasserfläche; eine Tankstelle liegt im Hafen, und ein Kai nimmt Boote auf Zwischenstopp oder mit technischem Schaden auf. Tiefen, Funk und Preise sind nicht belegt (Stand 12/2026). Etwa 0,5 sm südwestlich eines großen Felsens dicht vor der Westspitze des Kaps wird auf 18 m geankert.
 
 Feuer (alle Stand 2025): Sidi Ferruch Fl(3) W 12s, Feuerhöhe 42 m, Tragweite 13 sm, weißes Haus; Hafen, Hauptmole, Kopf Iso WG 4s, Feuerhöhe 14 m, Tragweite weiß 11 sm, grün 8 sm, weiß 190°–129°, grün 129°–190°.
 
 ### Ras Acrata
 
-Ras Acrata, 3,5 sm nordöstlich von Cap Sidi Ferruch, ist das Westende eines großen Vorgebirges und von Felsen gesäumt. 0,5 sm südöstlich liegt ein Hafen für Kleinfahrzeuge. Vom Turm eines Flugplatzes 22,5 sm südlich von Ras Acrata wird zeitweise ein Luftfahrtfeuer gezeigt.
+Ras Acrata, 3,5 sm nordöstlich von Cap Sidi Ferruch (Gastliegeplätze und Versorgung nicht belegt, Stand 12/2026), ist das Westende eines großen Vorgebirges und von Felsen gesäumt. 0,5 sm südöstlich liegt ein Hafen für Kleinfahrzeuge. Vom Turm eines Flugplatzes 22,5 sm südlich von Ras Acrata wird zeitweise ein Luftfahrtfeuer gezeigt.
 
 ### Aïn Benian
 
