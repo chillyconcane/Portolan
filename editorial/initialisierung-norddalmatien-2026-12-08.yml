@@ -125,15 +125,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: '81 Pflichtlücken bei Positionen aus dem Kartenabgleich (PR #1250). Bezug initialisierung-2026-12-07.yml#b-015.'
-  richtung: 'Gezielt je Ort ergänzen; nur bestätigte Werte übernehmen. Stand 08.12.2026 (Vervollständigung): 31 von 81 Lücken
-    aus Feuerliste und Seehandbuch geschlossen; 50 offen, dazu drei Betreiberwidersprüche (D-Marin Borik, Dalmacija, Mandalina).
-    Betrifft das Ortsregister, nicht den Lesetext. Stand 08.12.2026 (Positionen nach Peters Entscheidung): drei D-Marin-Positionen
-    gerundet, 14 weitere aus Feuerverzeichnis und Buchtext eingetragen, 18 Gebiete ohne Punktposition; 15 Orte (Obrovac, Planik,
-    Buchten von Silba und Molat, Marinas Zadar, Vitrenjak, Kornati, Šangulin, Kremik, ACI Skradin, Tisno) brauchen einen Kartenabgleich,
-    Google Maps ist von hier gesperrt. Stand 08.12.2026 (Kartenabgleich nach Freigabe der Kartendienste): 13 weitere Positionen
-    aus Google Maps und Wikidata, Planik als Insel ohne Punktposition; offen bleibt nur die Bucht Sv. Ante auf Silba.'
+  richtung: 'Gezielt je Ort ergänzen; nur bestätigte Werte übernehmen. Stand 08.12.2026 (Vervollständigung): 31 von 81 Lücken aus Feuerliste und Seehandbuch geschlossen; 50 offen, dazu drei Betreiberwidersprüche (D-Marin Borik, Dalmacija, Mandalina). Betrifft das Ortsregister, nicht den Lesetext. Stand 08.12.2026 (Positionen nach Peters Entscheidung): drei D-Marin-Positionen gerundet, 14 weitere aus Feuerverzeichnis und Buchtext eingetragen, 18 Gebiete ohne Punktposition; 15 Orte (Obrovac, Planik, Buchten von Silba und Molat, Marinas Zadar, Vitrenjak, Kornati, Šangulin, Kremik, ACI Skradin, Tisno) brauchen einen Kartenabgleich, Google Maps ist von hier gesperrt. Stand 08.12.2026 (Kartenabgleich nach Freigabe der Kartendienste): 13 weitere Positionen aus Google Maps und Wikidata, Planik als Insel ohne Punktposition; offen bleibt nur die Bucht Sv. Ante auf Silba. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht abgeglichen: 50 offene Lücken übersteigen den Rahmen der Stufe gering; offen bleibt unter anderem die Bucht Sv. Ante auf Silba.'
-  status: offen
+  status: entschieden
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-013
   abschnitt: book
@@ -168,9 +162,9 @@ befunde:
   art: aufbau
   schweregrad: gering
   befund: Druck- und Satzkontrolle nicht durchgeführt.
-  richtung: Nach dem Abschließen der Abschnitte Probedruck erzeugen.
+  richtung: 'Nach dem Abschließen der Abschnitte Probedruck erzeugen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Der Probedruck setzt abgeschlossene Abschnitte voraus; diese Bedingung ist nicht erfüllt.'
-  status: offen
+  status: entschieden
   quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
 - id: b-018
   abschnitt: sec-01-02-paski-zaljev-und-pag-stadt
