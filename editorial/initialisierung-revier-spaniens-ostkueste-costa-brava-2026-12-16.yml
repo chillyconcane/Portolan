@@ -14,22 +14,22 @@ befunde:
   schweregrad: gering
   befund: Regeln des Meeresschutzgebiets Illes Medes (Bojen, Gebühren, Tauchen, Zufahrt) nur knapp; Yachthafen L’Estartit
     ohne Angaben.
-  richtung: Parkregeln und Hafenangaben ergänzen.
+  richtung: 'Parkregeln und Hafenangaben ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Betreiberangaben zum Hafen L’Estartit (918 Liegeplätze, 6 bis 20 m, 6 m in der Einfahrt) ergänzt; die Regeln des Meeresschutzgebiets Illes Medes (Bojen, Gebühren, Tauchen, Zufahrt) liegen nur in der knappen Fassung vor, eine amtliche Fassung der Parkverwaltung wurde nicht abgerufen. UKW-Kanal von L’Estartit nicht ermittelt.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Yachthäfen Empuriabrava, Santa Margarida, L’Escala und Roses ohne Zufahrt, Plätze und Funk.
-  richtung: Nach Betreiberseiten und Ports de la Generalitat ergänzen.
+  richtung: 'Nach Betreiberseiten und Ports de la Generalitat ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Ergänzt aus den Betreiberseiten (Ports de la Generalitat): Empuriabrava (Plätze, Tiefen, UKW 9), Santa Margarida (Plätze, Tiefen, Einfahrtsbreite); Roses hatte die Einfahrtstiefe bereits. Nicht ermittelt: L’Escala (1.289 Liegeplätze, Tiefe 4 bis 10 m laut Betreiber, im Band ohne eigene Überschrift, nicht eingefügt), UKW-Kanäle von Santa Margarida, L’Escala und Roses, Liegeplätze Roses.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Häfen der Costa Brava (Blanes, Sant Feliu, Palamós, Llafranc, El Port de la Selva, Llançà) ohne Angaben für Gastlieger.
-  richtung: Gastliegeplätze, Tiefen und Funk ergänzen.
+  richtung: 'Gastliegeplätze, Tiefen und Funk ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Ergänzt aus den Betreiberseiten (Ports de la Generalitat): Gesamtzahl der Liegeplätze, Längen und Einfahrtstiefen für Blanes, Sant Feliu de Guíxols, Palamós, Llafranc, El Port de la Selva und Llançà, UKW-Kanal für Llafranc und Marina Palamós. Gastliegeplätze und UKW-Kanäle der übrigen Häfen nicht ermittelt.'
-  status: offen
+  status: entschieden
