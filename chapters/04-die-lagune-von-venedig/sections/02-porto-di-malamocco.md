@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.9, S. 456–457, und 19.10, S. 461 (Nachtbeschränkung); Feuer Pub. 113 (Nov. 2025) Nr. 11484, 11488 (Fl.(3)W. 12s, 25 m, 16 sm), 11490, 11496, 11500. Die Molenkopffeuer stehen in der Liste unter der Gruppe CHIOGGIA, ihre Positionen (45°20'N) liegen aber an der Einfahrt Malamocco. Der 250-m-Kreis um die ozeanographische Tonne (nicht belegt, siehe Nachrecherche) und der Satz zu den Bauarbeiten 2008 sind gestrichen; Befund. Marker entfernt. Keine Freigabe.
 
+**Befunde geschlossen 24.12.2026 (#1315, E11/E12):** b-003: Küstenwarnung IT-70CB4073 (12./13.11.2026: Durchfahrt Lido, Malamocco, Chioggia verboten, 500 m Abstand) nach sealagom.com; Ordinanza 10/2023 Capitaneria di porto Venezia nach velaveneta.it (15.07.2025); Schleuse Malamocco für große Schiffe, Schleusen Lido und Chioggia für Fischer- und Sportboote nach Sky TG24. Verbleibende Lücken stehen als „nicht belegt“ im Text. Stufe gering. Keine Freigabe durch diesen Eintrag.
+
 ## Manuskript
 
 Porto di Malamocco (45°20'N, 12°19'E) liegt 6,3 sm nördlich der Einfahrt von Chioggia und ist die südliche der beiden Haupteinfahrten nach Venedig, ein Nebenhafen Venedigs. Durch ihn läuft vor allem der Verkehr zum Industriehafen Porto Marghera.
@@ -53,6 +55,8 @@ Zwischen den Wellenbrechern läuft der Strom zeitweise mit mehr als 5 kn. Bei Fo
 - Im Einfahrtskanal wird nicht überholt; auslaufende Schiffe haben Vorrang.
 - Im Canale Litoraneo gilt höchstens 6 kn.
 - Lotsenpflicht; die Lotsen sind über UKW-Kanal 12 oder 13 erreichbar und steigen etwa 2 sm ostsüdöstlich des Nordmolenkopfs über. Vor dem Ankern ist die Lotsenstation zu rufen (Stand 2025).
+
+Bei Hochwasser schließen die Sperrwerke des MOSE die Einfahrt. Während der Schließung ist die Durchfahrt verboten, und zu den Toren ist 500 m Abstand zu halten; die Schließungen werden als Küstenwarnung bekanntgegeben (Stand November 2026). Eine Schleuse für große Schiffe hält den Verkehr nach Porto Marghera auch bei geschlossenen Toren offen. Ob Sportboote sie benutzen dürfen, ist nicht belegt.
 
 #### Ankern und Gefahren
 

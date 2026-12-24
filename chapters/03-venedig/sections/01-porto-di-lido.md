@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.10, S. 457–462; Feuer Pub. 113 (Nov. 2025) Nr. 11516 (L.Fl.(2)W. 12s, 26 m, 15 sm, Bauwerk 25 m), 11520, 11524, 11528. Der Bandauszug ordnete dem Abschnitt kein Feuer zu; Nummern aus der Gesamtliste nachgeschlagen. Satz zu den Bauarbeiten 2008/2010 gestrichen; MOSE und Sportbootregeln als Befund (Nachlauf). Marker entfernt. Keine Freigabe.
 
+**Befunde geschlossen 24.12.2026 (#1315, E11/E12):** b-003: Küstenwarnung IT-70CB4073 (12./13.11.2026: Durchfahrt Lido, Malamocco, Chioggia verboten, 500 m Abstand) nach sealagom.com; Ordinanza 10/2023 Capitaneria di porto Venezia nach velaveneta.it (15.07.2025); Schleuse Malamocco für große Schiffe, Schleusen Lido und Chioggia für Fischer- und Sportboote nach Sky TG24. Verbleibende Lücken stehen als „nicht belegt“ im Text. Stufe gering. Keine Freigabe durch diesen Eintrag.
+
 ## Manuskript
 
 Porto di Lido (45°25'N, 12°26'E), auch Porto di Venezia genannt, ist die nördliche der beiden Haupteinfahrten nach Venedig. Sie liegt 7 sm nordnordöstlich der Einfahrt von Malamocco zwischen zwei Wellenbrechern. Das Zufahrtsfahrwasser ist auf 11 m gebaggert, versandet aber; in den Zufahrten und in Venedig selbst wurden deutlich geringere Tiefen als in der Karte gemeldet. Aktuelle Tiefen gibt die Hafenbehörde.
@@ -51,4 +53,4 @@ Es gelten dieselben Einlaufregeln wie für Malamocco (Abschnitt 4.2): Innerhalb 
 - Dicht nordöstlich der befeuerten Bake etwa 0,8 sm nordwestlich des Südwellenbrecherkopfs liegt ein Wrack mit 13,7 m Wassertiefe, etwa 0,6 sm nordwestlich des Kopfs ein weiteres mit 10,1 m.
 - Im Hafen und in den Kanälen fahren viele Fähren.
 
-Für den Betrieb des Sperrwerks MOSE in der Einfahrt und die Regeln für Sportboote liegen für diesen Stand keine belegten Angaben vor.
+Bei Hochwasser schließen die Sperrwerke des MOSE die Einfahrt. Während der Schließung ist die Durchfahrt verboten, und zu den Toren ist 500 m Abstand zu halten; die Schließungen werden als Küstenwarnung bekanntgegeben (Stand November 2026). Die Sicherheitsregeln für den Betrieb setzt die Capitaneria di porto Venezia (Verordnung 10/2023). Für Fischer- und Sportboote ist an der Einfahrt eine Schleuse gebaut; ob sie während einer Schließung für Yachten in Betrieb ist, ist nicht belegt. Die Geschwindigkeitsgrenzen für Sportboote stehen in den Abschnitten 3.2 und 4.3.

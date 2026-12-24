@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt nach Themen gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.7, S. 454–455; Ansteuerungsbaken Pub. 113 (Nov. 2025) Nr. 11484 und 11508. Marker, QUELLE-PRÜFEN-Vermerk und Quellenliste entfernt; Marinas Chioggia und MOSE als Befund (Nachlauf). Keine Freigabe.
 
+**Befunde geschlossen 24.12.2026 (#1315, E11/E12):** b-003: Verweis auf 2.1, 3.1, 4.2. Verbleibende Lücken stehen als „nicht belegt“ im Text. Stufe gering. Keine Freigabe durch diesen Eintrag.
+
 ## Manuskript
 
 Die Lagune von Venedig hat drei Einfahrten: Porto di Chioggia im Süden (Abschnitt 2.1), Porto di Malamocco in der Mitte (Abschnitt 4.2) und Porto di Lido im Norden (Abschnitt 3.1). Die Zufahrten aus See sind dicht befahren und geregelt.
@@ -44,4 +46,4 @@ Etwa 9 sm nordöstlich der Brentamündung liegt ein Verkehrstrennungsgebiet mit 
 
 Die Tiefen um die Lagune ändern sich. Vor dem Anlaufen lohnt die Nachfrage beim zuständigen Hafenamt.
 
-Für den Betrieb der Sperrwerke (MOSE) in den Einfahrten und die Durchfahrtsregeln für Sportboote liegen für diesen Stand keine belegten Angaben vor.
+Den Betrieb der Sperrwerke (MOSE) in den Einfahrten beschreiben die Abschnitte 2.1, 3.1 und 4.2.

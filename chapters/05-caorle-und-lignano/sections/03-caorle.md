@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Ergänzung Liegeplätze 24.12.2026 (#1639, L-06):** Marina 4 nach marina4.com (Darsena: 450 Plätze, 4–25 m, 13 Stege, Stemmtor; Startseite: Schließung bei 70 cm; Kontakte: Transitdienst nicht aktiv) und caorle.eu (Lage 400 m, Tiefe 3 m, Kraftstoff, Kran 40 t, Slip 50 t; dort 600–700 Plätze inkl. privater Kanalplätze). Darsena dell'Orologio nach darsenaorologio.com (480 Plätze, 7–22 m, 500 m vom Zentrum, Litoranea Veneta), caorle.eu (Kran 20 t) und CruisersWiki (40 Gastplätze, 3,5 m, UKW 9/16, Lage 2 km; Einfahrtstiefe 3–3,5 m bei Niedrigwasser, Juni 2015). Versorgung im Ort weiter nicht belegt. Stufe gering. Keine Freigabe.
 
+**Befunde geschlossen 24.12.2026 (#1315, E11/E12):** b-001: Lücke Versorgung gekennzeichnet. Verbleibende Lücken stehen als „nicht belegt“ im Text. Stufe gering. Keine Freigabe durch diesen Eintrag.
+
 ## Manuskript
 
 Porto Santa Margherita di Caorle (45°35'N, 12°52'E) liegt an der Mündung der Livenza zwischen zwei Molen. Die Einfahrt versandet, und die Angaben zur Tiefe gehen auseinander: amtlich nur für Boote mit weniger als 2 m Tiefgang, 2015 gemessen rund 3 bis 3,5 m bei Niedrigwasser. Die aktuelle Tiefe erfragt man vorher bei den Häfen. Die Molenköpfe zeigen Fl.R 3 s (West) und Fl.G 3 s (Ost), Stand 2025.
@@ -45,4 +47,4 @@ Marina 4 liegt in Porto Santa Margherita rund 400 m oberhalb der Mündung der Li
 
 Die Darsena dell'Orologio liegt am Canale dell'Orologio rund 2 km oberhalb der Mündung, 500 m vom Ortskern. Sie hat 480 Plätze für Boote von 7 bis 22 m, davon etwa 40 für Gäste; festgemacht wird an vier Pfählen. Die Tiefe beträgt 3,5 m. Es gibt Strom und Wasser am Platz und einen Kran bis 20 t (Stand 2026). Man ruft die Darsena auf UKW-Kanal 9 oder 16; telefonisch ist sie oft besser zu erreichen. Die Darsena liegt an den Binnenkanälen der Litoranea Veneta.
 
-Zum Ankern vor der Küste siehe Abschnitt 5.2.
+Für Einkauf und weitere Versorgung im Ort liegen für diesen Stand keine belegten Angaben vor. Zum Ankern vor der Küste siehe Abschnitt 5.2.
