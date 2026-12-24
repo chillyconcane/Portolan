@@ -331,3 +331,255 @@ checks:
     sec-05-02-espiguette-und-die-wandernde-flachkueste: sha256:183b9a9996915e46
   report: editorial/lektorat-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
   notes: 1
+- id: pr-031
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-01-01-ueberblick: sha256:adbc75ad24ec5257
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-032
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-01-01-ueberblick: sha256:adbc75ad24ec5257
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-033
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-01-01-ueberblick: sha256:adbc75ad24ec5257
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-034
+  kind: structure
+  scope:
+  - sec-02-02-cap-dagde-und-brescou
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-02-02-cap-dagde-und-brescou: sha256:b167426a19d0f08d
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-035
+  kind: language
+  scope:
+  - sec-02-02-cap-dagde-und-brescou
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-02-02-cap-dagde-und-brescou: sha256:b167426a19d0f08d
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-036
+  kind: proofreading
+  scope:
+  - sec-02-02-cap-dagde-und-brescou
+  date: '2026-12-24'
+  result: passed
+  time: '22:20'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-02-02-cap-dagde-und-brescou: sha256:b167426a19d0f08d
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-037
+  kind: structure
+  scope:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-03-02-etang-de-thau-und-hafennutzung: sha256:d3d1966c901bc1ed
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-038
+  kind: language
+  scope:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-03-02-etang-de-thau-und-hafennutzung: sha256:d3d1966c901bc1ed
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-039
+  kind: proofreading
+  scope:
+  - sec-03-02-etang-de-thau-und-hafennutzung
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-03-02-etang-de-thau-und-hafennutzung: sha256:d3d1966c901bc1ed
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-040
+  kind: structure
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-04-01-ueberblick: sha256:3b00794e4a1b9234
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-041
+  kind: language
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-04-01-ueberblick: sha256:3b00794e4a1b9234
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-042
+  kind: proofreading
+  scope:
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-04-01-ueberblick: sha256:3b00794e4a1b9234
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-043
+  kind: structure
+  scope:
+  - sec-04-02-la-grande-motte
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-04-02-la-grande-motte: sha256:7d7ef3d467bfa101
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-044
+  kind: language
+  scope:
+  - sec-04-02-la-grande-motte
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-04-02-la-grande-motte: sha256:7d7ef3d467bfa101
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-045
+  kind: proofreading
+  scope:
+  - sec-04-02-la-grande-motte
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-04-02-la-grande-motte: sha256:7d7ef3d467bfa101
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-046
+  kind: structure
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-05-01-ueberblick: sha256:bed0a2a1286631bf
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-047
+  kind: language
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-05-01-ueberblick: sha256:bed0a2a1286631bf
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-048
+  kind: proofreading
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-05-01-ueberblick: sha256:bed0a2a1286631bf
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-049
+  kind: structure
+  scope:
+  - sec-05-02-espiguette-und-die-wandernde-flachkueste
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-05-02-espiguette-und-die-wandernde-flachkueste: sha256:21a6a29846ac9fd0
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-050
+  kind: language
+  scope:
+  - sec-05-02-espiguette-und-die-wandernde-flachkueste
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-05-02-espiguette-und-die-wandernde-flachkueste: sha256:21a6a29846ac9fd0
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
+- id: pr-051
+  kind: proofreading
+  scope:
+  - sec-05-02-espiguette-und-die-wandernde-flachkueste
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: 36c959e95468085cf4454b309499b5ad08889581
+  digests:
+    sec-05-02-espiguette-und-die-wandernde-flachkueste: sha256:21a6a29846ac9fd0
+  report: editorial/umsetzung-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc-2026-12-24.md
+  notes: 0
