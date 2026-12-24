@@ -14,8 +14,8 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: UKW-Kanäle der Hafenpolizei und Sprechkanäle der Küstenfunkstellen nicht amtlich bestätigt.
-  richtung: Kanäle mit amtlicher Liste der griechischen Küstenwache oder Olympia Radio abgleichen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Kanäle der Hafenkapitäne stehen nach Pub. 132 (2026) im Text; für alle übrigen Häfen sind die Kanäle nicht belegt (Stand 12/2026); Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-003
   abschnitt: sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
@@ -23,8 +23,8 @@ befunde:
   schweregrad: wesentlich
   befund: Ablauf beim Ausklarieren in die Türkei, ICC als Befähigungsnachweis (6.5) und TEPAI bei kurzen Abstechern nur aus
     Segelportalen.
-  richtung: Mit Hafenpolizei oder amtlicher Stelle (AADE, Küstenwache) bestätigen.
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, E11): Ausklarieren in die Türkei, ICC und TEPAI nach Segelportalen nicht amtlich belegt; im Text so gekennzeichnet (Stand 12/2026); Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden

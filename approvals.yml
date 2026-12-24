@@ -447,3 +447,17 @@ entries:
   by: chat
   commit: 564fe267d8d3c02a7093091bd8bc8d6557b6682d
   note: content_sha256=e2d35debff43ce44e15ef753da89435831bc8d28743d62416e8137f0e4001def
+- kind: section
+  id: sec-05-05-funk-und-verkehrsdienste
+  action: revoked
+  at: '2026-12-24T23:30:00Z'
+  by: claude
+  commit: 17370437a74f7554b977b320f1ae72f537676878
+  note: 'Q7.2 Nordägäis: Text ergänzt (Vermerk nicht belegt), Abschnittsfreigabe zurückgenommen'
+- kind: section
+  id: sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
+  action: revoked
+  at: '2026-12-24T23:30:00Z'
+  by: claude
+  commit: 17370437a74f7554b977b320f1ae72f537676878
+  note: 'Q7.2 Nordägäis: Text ergänzt (Vermerk nicht belegt), Abschnittsfreigabe zurückgenommen'
