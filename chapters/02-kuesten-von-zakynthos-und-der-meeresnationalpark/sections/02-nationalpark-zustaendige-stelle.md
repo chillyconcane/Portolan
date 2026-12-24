@@ -26,10 +26,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel ohne Verwaltungsbegriff. Belege: NECCA, Verwaltungseinheiten der Schutzgebiete, Abruf 04.12.2026 (`src-necca-contact-20261204`). Zonierung und Ankerregeln in Laganas ohne amtliche Karte; Nachlauf. Keine Freigabe.
 
+**Q8.2 24.12.2026:** NECCA-Seite erreichbar, Parkseite nmp-zak.org gesperrt; Zonen A bis C nur aus Revierseiten und der Naturschutzorganisation Archelon, Wortlaut und Karte nicht belegt. Text mit Kennzeichnung nach Revierangaben; Befund b-001 (12-15) entschieden.
+
 ## Manuskript
 
 ### Laganas und der Meeresnationalpark
 
 Die Bucht von Laganas und Teile der Küste von Zakynthos gehören zum Meeresnationalpark Zakynthos. Er wird von einer eigenen Verwaltungseinheit der griechischen Naturschutzbehörde NECCA für Zakynthos und den Ainos auf Kefalonia betreut.
 
-Eine amtliche Karte der zulässigen Liege- und Ankerflächen liegt hier noch nicht vor. Vor einem Aufenthalt in Laganas sind die aktuelle Zonierung und die Regeln bei der Parkverwaltung zu erfragen. Dass ein Platz frei ist und der Anker hält, bedeutet hier nicht, dass man liegen darf.
+Nach übereinstimmenden Revierangaben (keine amtliche Quelle) ist die Bucht in drei Zonen geteilt: In Zone A darf man nicht einlaufen; in Zone B gelten 6 kn, Ankern und Festmachen sind verboten; in Zone C gelten 6 kn, Ankern ist erlaubt. Der amtliche Wortlaut und die Zonenkarte sind nicht belegt (Stand 12/2026). Vor einem Aufenthalt in Laganas sind die aktuelle Zonierung und die Regeln bei der Parkverwaltung zu erfragen. Dass ein Platz frei ist und der Anker hält, bedeutet hier nicht, dass man liegen darf.

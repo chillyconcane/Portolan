@@ -26,8 +26,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel ohne Quellenbezug. Pub. 132 (2020) beschreibt Kyparissia nicht (Abschn. 7.9, S. 123, nur Marathos und Proti). Hafenbeschreibung über amtliche bzw. Hafenquelle im Nachlauf. Keine Freigabe.
 
+**Q8.2 24.12.2026:** Weder Pub. 132 noch erreichbare Hafenquellen beschreiben den Hafen Kyparissia; als nicht belegt (Stand 12/2026) gekennzeichnet. Befund b-002 entschieden.
+
 ## Manuskript
 
 ### Kyparissia
 
-Kyparissia liegt an der Westküste der Peloponnes, an der langen, flachen Küste zwischen Katakolo im Norden und Kap Marathos mit der Insel Proti im Süden (Abschnitt 5.1). Für den Hafen von Kyparissia liegt noch keine geprüfte Beschreibung mit Einfahrt, Tiefen und Liegeplätzen vor; sie folgt mit der Nachprüfung. Tiefen aus den Nachbarhäfen lassen sich nicht übertragen.
+Kyparissia liegt an der Westküste der Peloponnes, an der langen, flachen Küste zwischen Katakolo im Norden und Kap Marathos mit der Insel Proti im Süden (Abschnitt 5.1). Eine geprüfte Beschreibung des Hafens mit Einfahrt, Tiefen und Liegeplätzen ist nicht belegt (Stand 12/2026). Tiefen aus den Nachbarhäfen lassen sich nicht übertragen.
