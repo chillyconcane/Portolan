@@ -28,11 +28,13 @@ Inneres Becken mit 11 bis 18 m Sand und Schlick, Sperrgebiet im Norden nach Hafe
 
 Im inneren Becken, Limenas Moudrou, ankert man fast überall auf 11 bis 18 m Sand und Schlick, frei von den Gefahren und Untiefen. Ausgenommen ist ein Sperrgebiet im Nordteil der Bucht: Nach der besonderen Hafenordnung des Hafenamts Myrina für die Bucht von Moudros (Nr. 20/2015) ist Ankern im Seegebiet innerhalb der Grenzen des Luftwaffenstützpunkts verboten. Die genauen Grenzen sind nicht belegt (Stand 12/2026); vor dem Ankern im Nordteil fragt man beim Hafenamt nach. Im Gallipoli-Feldzug 1915 war die Bucht der wichtigste britische Stützpunkt und Sammelankerplatz der Flotte.
 
+### Wind vor der Südküste
+
 Vor der Südküste von Limnos weht der Wind den größten Teil des Jahres aus Ost, im Winter oft auch aus Nordost; von April bis Juni wechselt er.
 
 ### Kap Plaka
 
-Kap Plaka (40°02′N 25°27′E), ein steiles Kap mit flachem Gipfel, bildet das Nordostende der Insel; davor liegt ein Riff. Das Feuer steht auf einem auffälligen, 21 m hohen Bauwerk und zeigt Fl(3) W 30s, 55 m, 22 sm; am Sockel zeigt ein festes rotes Feuer F R, 36 m, 13 sm (Stand 2025). Rund 2,5 sm nördlich liegt eine einzelne Untiefe mit 12,8 m. Dicht südwestlich des Kaps liegt ein kleiner Hafen; die Molenköpfe zeigen Fl G 3s im Süden und Fl R 3s im Norden, je 8 m und 3 sm (Stand 2025).
+Kap Plaka (40°02′N 25°27′E), ein steiles Kap mit flachem Gipfel, bildet das Nordostende der Insel; davor liegt ein Riff. Das Feuer steht auf einem auffälligen, 21 m hohen Bauwerk und zeigt Fl(3)W 30 s, 55 m, 22 sm; am Sockel zeigt ein festes rotes Feuer F.R, 36 m, 13 sm (Stand 2025). Rund 2,5 sm nördlich liegt eine einzelne Untiefe mit 12,8 m. Dicht südwestlich des Kaps liegt ein kleiner Hafen; die Molenköpfe zeigen Fl.G 3 s im Süden und Fl.R 3 s im Norden, je 8 m und 3 sm (Stand 2025).
 
 ### Ifaloi Keros
 

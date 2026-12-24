@@ -1,0 +1,25 @@
+bericht: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-zourafa-und-entfernungstaeuschung
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Zourafa und Entfernungstäuschung“ verspricht die Warnung zur Entfernungsschätzung, die nach 1.1 (Kap Akrotiri) gewandert ist.
+  richtung: Titel auf „Zourafa“ kürzen oder die Warnung mit Verweis in 1.2 aufgreifen.
+  frage: Titel kürzen oder Warnung in 1.2 wiederholen?
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Titel „Myrina und die Westküste“ deckt Sideritis und die Bucht Pournia (Nordküste) nicht ab.
+  richtung: Titel erweitern oder Pournia in ein Nordküsten-Kapitel verschieben.
+  frage: Titel erweitern oder Pournia verschieben?
+  status: offen
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Pub. 113 nennt die Sektoren von Agioi Apostoli (W 039°–294°, R bis 312°) und den Sichtbereich des F.R von Kap Plaka (301°–346° über Keros); beides fehlt im Text (Plaka, Abschnitt 3.2).
+  richtung: Belegbare Angaben aus Pub. 113 ergänzen.
+  status: offen

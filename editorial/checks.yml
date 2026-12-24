@@ -1,0 +1,81 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-02-zourafa-und-entfernungstaeuschung
+  - sec-02-01-ueberblick
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:47'
+  commit: de927e16892eb1cb1a02648abe9eb3f12265a0f2
+  digests:
+    sec-01-02-zourafa-und-entfernungstaeuschung: sha256:cea772e1a4b15de5
+    sec-02-01-ueberblick: sha256:9dd9aaf293563422
+    sec-03-02-ankergrund-sperrraum-und-ostgefahren: sha256:cb328abab99c5105
+    sec-04-01-ueberblick: sha256:98556dd570b75251
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 3
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:47'
+  commit: de927e16892eb1cb1a02648abe9eb3f12265a0f2
+  digests:
+    sec-01-01-ueberblick: sha256:a053f500ceca32c5
+    sec-03-01-ueberblick: sha256:8eeee730a8f7d656
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 3
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-zourafa-und-entfernungstaeuschung
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:47'
+  commit: de927e16892eb1cb1a02648abe9eb3f12265a0f2
+  digests:
+    sec-01-01-ueberblick: sha256:a053f500ceca32c5
+    sec-01-02-zourafa-und-entfernungstaeuschung: sha256:cea772e1a4b15de5
+    sec-02-01-ueberblick: sha256:9dd9aaf293563422
+    sec-03-01-ueberblick: sha256:8eeee730a8f7d656
+    sec-03-02-ankergrund-sperrraum-und-ostgefahren: sha256:cb328abab99c5105
+    sec-04-01-ueberblick: sha256:98556dd570b75251
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 3
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-zourafa-und-entfernungstaeuschung
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  - sec-04-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:47'
+  commit: de927e16892eb1cb1a02648abe9eb3f12265a0f2
+  digests:
+    sec-01-01-ueberblick: sha256:a053f500ceca32c5
+    sec-01-02-zourafa-und-entfernungstaeuschung: sha256:cea772e1a4b15de5
+    sec-02-01-ueberblick: sha256:9dd9aaf293563422
+    sec-03-01-ueberblick: sha256:8eeee730a8f7d656
+    sec-03-02-ankergrund-sperrraum-und-ostgefahren: sha256:cb328abab99c5105
+    sec-04-01-ueberblick: sha256:98556dd570b75251
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 3

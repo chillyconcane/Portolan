@@ -30,11 +30,11 @@ Samothraki (40°27′N 25°35′E) liegt im Nordosten der Ägäis in der Anfahrt
 
 ### Kap Akrotiri
 
-Kap Akrotiri (40°28′N 25°27′E), das Westende der Insel, ist niedrig. Dicht südöstlich seiner Spitze steht ein 12 m hoher Gittermast mit Fl W 5s, 12 m, 10 sm (Stand 2025). Bei Nacht und unsichtigem Wetter ist hier Vorsicht geboten: Das hohe Land dicht dahinter macht jede Abstandsschätzung unsicher.
+Kap Akrotiri (40°28′N 25°27′E), das Westende der Insel, ist niedrig. Dicht südöstlich seiner Spitze steht ein 12 m hoher Gittermast mit Fl.W 5 s, 12 m, 10 sm (Stand 2025). Bei Nacht und unsichtigem Wetter ist hier Vorsicht geboten: Das hohe Land dicht dahinter macht jede Abstandsschätzung unsicher.
 
 ### Kamariotissa
 
-Kamariotissa, ein kleiner Hafen mit Kais, liegt am Südostende der Bucht von Kamariotissa, die dicht östlich des Feuers in die Küste greift. Wellenbrecher schützen ihn; an den Kais stehen 2,2 bis 7 m. Den Hafen nutzen vor allem Fischer und die örtlichen Fähren. Der Wellenbrecherkopf zeigt Fl R 3s, 7 m, 3 sm (Stand 2025). Man ankert auf 25 bis 30 m rund 200 m westnordwestlich des Wellenbrecherkopfs.
+Kamariotissa, ein kleiner Hafen mit Kais, liegt am Südostende der Bucht von Kamariotissa, die dicht östlich des Feuers in die Küste greift. Wellenbrecher schützen ihn; an den Kais stehen 2,2 bis 7 m. Den Hafen nutzen vor allem Fischer und die örtlichen Fähren. Der Wellenbrecherkopf zeigt Fl.R 3 s, 7 m, 3 sm (Stand 2025). Man ankert auf 25 bis 30 m rund 200 m westnordwestlich des Wellenbrecherkopfs.
 
 ### Kap Pirgos
 
@@ -42,4 +42,4 @@ Kap Pirgos liegt 4,5 sm ostnordöstlich von Kap Akrotiri und trägt einen auffä
 
 ### Therma
 
-An der Nordküste liegt der kleine Hafen Therma; der Kopf der Nordmole zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+An der Nordküste liegt der kleine Hafen Therma; der Kopf der Nordmole zeigt Fl.R 3 s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
