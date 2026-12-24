@@ -7,7 +7,8 @@ befunde:
   befund: 'Pylos: Yachtliegeplätze, Versorgung und Hafenamt ohne aktuellen Beleg (Pub. 132 nennt 600 m für kleine Fahrzeuge).'
   richtung: 'Nachlauf: Hafenamt Pylos.'
   frage: 'Teilweise (23.12.2026): Hafenamt belegt, Pub. 132 (2026), Tabelle „Ormos Navarinou—Contact Information“: UKW-Kanäle 12, 16, 18 und 68; im Text bereits so angegeben. Nicht ermittelt: Yachtliegeplätze und Versorgung; Pub. 132 nennt nur 600 m Liegeraum für kleine Fahrzeuge (Abschn. 7.8).'
-  status: offen
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine aktuelle Quelle für Liegeplätze, Versorgung, Hafenamt Pylos; Text 1.2 kennzeichnet nicht belegt (Stand 12/2026) (E11)."
 - id: b-002
   abschnitt: sec-04-01-ueberblick
   art: fakt
