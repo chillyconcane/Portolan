@@ -35,4 +35,4 @@ Das Dorf Sumartin liegt am Ende der kleinen Luka Sumartin, deren Einfahrt sich 2
 
 ### Povlja
 
-Die Luka Povlja, 3,2 sm NW von Rt Lašćatna, ist die südöstliche von mehreren Buchten einer verzweigten Bucht. Im äußeren Teil ankert man unter dem Nordostufer auf 30 m, Schlick. Der kleine Ort Povlja am Ende der Bucht hat einen auffälligen Glockenturm und einen Steg für Kleinfahrzeuge.
+Die Luka Povlja, 3,2 sm NW von Rt Lašćatna, ist der südöstliche von mehreren Armen einer verzweigten Bucht. Im äußeren Teil ankert man unter dem Nordostufer auf 30 m, Schlick. Der kleine Ort Povlja am Ende der Bucht hat einen auffälligen Glockenturm und einen Steg für Kleinfahrzeuge.

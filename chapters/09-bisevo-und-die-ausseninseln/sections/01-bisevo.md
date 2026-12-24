@@ -33,7 +33,7 @@ Biševo (42°58'N, 16°01'E) ist hügelig und bewaldet. Die kleine Insel steigt 
 
 ### Biševski kanal
 
-Der Biševski kanal (43°00'N, 16°02'E), 2,2 sm breit, führt zwischen Biševo und Vis. Bei gutem Wetter lässt sich damit der Weg aus der Adria abkürzen; im Winter mit starkem Wind und Strom meidet man ihn besser. Das Seehandbuch nennt für den Kanal irrtümlich 42°00'N.
+Der Biševski kanal (43°00'N, 16°02'E), 2,2 sm breit, führt zwischen Biševo und Vis. Bei gutem Wetter lässt sich damit der Weg aus der Adria abkürzen; im Winter mit starkem Wind und Strom meidet man ihn besser.
 
 ### Modra špilja
 

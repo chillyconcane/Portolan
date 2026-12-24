@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Dugi Rat
 
-Dugi Rat, ein kleiner Ort am Ende einer kleinen Bucht 2,3 sm westlich von Omiš, hat ein auffälliges Fabrikgebäude dicht westlich mit einem Kai von 160 m und 8,3 m Tiefe. Eine flache Bank an der Westseite der Bucht bezeichnet eine Leuchttonne. Das Seehandbuch gibt für Dugi Rat irrtümlich die Position von Rt Ražanj an; eine bestätigte eigene Position fehlt hier.
+Dugi Rat, ein kleiner Ort am Ende einer kleinen Bucht 2,3 sm westlich von Omiš, hat ein auffälliges Fabrikgebäude dicht westlich mit einem Kai von 160 m und 8,3 m Tiefe. Eine flache Bank an der Westseite der Bucht bezeichnet eine Leuchttonne.
 
 Von Dugi Rat zieht die Festlandsküste 10 sm nach WNW bis vor Split. Untiefen mit 8 bis 15 m reichen bis 3 sm hinaus. Zwischen Festland und Inseln liegen mehrere Seekabel und Rohrleitungen.
 

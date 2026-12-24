@@ -35,6 +35,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 
 ![](bild:img-05-01-mitteldalmatien-uebersicht)
+
 ### Gebrauch und Redaktionsstand
 
 Dieser Band behandelt Mitteldalmatien vom Rt Ploča bis Gradac mit den vorgelagerten Inseln Čiovo, Šolta, Brač, Hvar und Vis sowie den Außeninseln bis Jabuka. Er beschreibt ausgewählte Küstenabschnitte, Häfen, Marinas, Buchten und Gefahren; ein vollständiges Liegeplatzverzeichnis ist er nicht. Wetter, Strom, Funk, Seekarten und Einreise stehen im Grundlagenband der Serie Adria, „Das Revier im Überblick“.
@@ -45,7 +46,7 @@ Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstando
 
 ### Rt Ploča
 
-Rt Ploča (43°30'N, 15°58'E) liegt 1 sm SO von Rt Movar. Das steile Kap aus weißlichem Fels trägt ein Leuchtfeuer (Fl.G. 5 s, Feuerhöhe 9 m, Nenntragweite 5 sm; Stand 2025) und die auffällige Ruine einer Kapelle; Felsen säumen den Fuß. Ein heller Hügel 0,8 sm NNW hebt sich gut gegen die dunklen Berge im Hinterland ab. 0,5 sm OSO liegt Otočić Melevrin, an dem die See häufig bricht.
+Rt Ploča (43°30'N, 15°58'E) liegt 1 sm SO von Rt Movar. Das steile Kap aus weißlichem Fels trägt ein Leuchtfeuer (Fl.G 5 s, Feuerhöhe 9 m, Nenntragweite 5 sm; Stand 2025) und die auffällige Ruine einer Kapelle; Felsen säumen den Fuß. Ein heller Hügel 0,8 sm NNW hebt sich gut gegen die dunklen Berge im Hinterland ab. 0,5 sm OSO liegt Otočić Melevrin, an dem die See häufig bricht.
 
 Um das Kap läuft starker Strom: Der Küstenstrom setzt mit etwa 0,5 kn nach NW, der Ebbstrom verstärkt ihn auf bis zu 1 kn. Auflandiger Wind erzeugt dort beträchtliche Wirbel; bei Scirocco und Libeccio steht vor Rt Movar hohe See mit kräftigem Ebbstrom.
 
@@ -53,6 +54,6 @@ Um das Kap läuft starker Strom: Der Küstenstrom setzt mit etwa 0,5 kn nach NW,
 
 Otočić Arkanđel (43°28'N, 16°02'E), 72 m hoch, steil und mit Buschwerk bewachsen, liegt 3 sm SO von Rt Ploča dicht vor der Festlandsküste an der Nordseite der Westeinfahrt in den Drvenički kanal. Die auffällige Ruine an seiner Nordostseite macht ihn leicht kenntlich. Die Festlandsküste ist hier steil und felsig, mit vielen kleinen Buchten.
 
-Otočić Muljica liegt 0,4 sm westlich des Westendes von Arkanđel und trägt an seinem Südostende ein Leuchtfeuer (Fl.W. 3 s, Feuerhöhe 15 m, Nenntragweite 5 sm; Stand 2025). Etwa 0,5 sm NW davon liegt der kahle, gelbliche Felsen Hridi Muljica; die See bricht gelegentlich darüber.
+Otočić Muljica liegt 0,4 sm westlich des Westendes von Arkanđel und trägt an seinem Südostende ein Leuchtfeuer (Fl.W 3 s, Feuerhöhe 15 m, Nenntragweite 5 sm; Stand 2025). Etwa 0,5 sm NW davon liegt der kahle, gelbliche Felsen Hridi Muljica; die See bricht gelegentlich darüber.
 
 Die Uvala Stari Trogir öffnet sich 0,8 sm NO von Muljica. Im Nordostteil ankern Großfahrzeuge auf 20 bis 31 m, Sand. Von Westen kommend nördlich an Hridi Muljica vorbeilaufen.
