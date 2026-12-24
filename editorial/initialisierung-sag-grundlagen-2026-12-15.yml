@@ -7,8 +7,8 @@ befunde:
   befund: Windangaben (Stärke, Tagesgang, Monate) nur gegen die Seehandbuchausgabe 2020 und Revierportale abgeglichen, nicht
     gegen die Ausgabe 2026.
   richtung: Abschnitte 2 bis 4 gegen Pub. 132 (2026) prüfen und Stellen belegen.
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 132, 17. Aufl. 2026, bestätigt nur Teile des Abschnitts: stetiger Nordwest im Sommer um Rhodos (Abschn. 6.2), Nordwind im Kafireas-Kanal besonders von Mai bis September und auch von November bis März (14.27), Nordwest als fast einziger sommerlicher Störwind an Kretas Nordküste, nach Westen schwächer, aber nie ganz verschwindend (6.16). Die Stärkeangaben (20 bis 25 kn, 7 bis 8 Bft, See bis 4 m), der Tagesgang und die Dauer bis zu zehn Tagen stehen in keiner vorhandenen amtlichen Quelle.'
-  status: offen
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132, 17. Aufl. 2026, bestätigt nur Teile des Abschnitts: stetiger Nordwest im Sommer um Rhodos (Abschn. 6.2), Nordwind im Kafireas-Kanal besonders von Mai bis September und auch von November bis März (14.27), Nordwest als fast einziger sommerlicher Störwind an Kretas Nordküste, nach Westen schwächer, aber nie ganz verschwindend (6.16). Die Stärkeangaben (20 bis 25 kn, 7 bis 8 Bft, See bis 4 m), der Tagesgang und die Dauer bis zu zehn Tagen stehen in keiner vorhandenen amtlichen Quelle. Entschieden 24.12.2026 (Peter, Variante A): Bezug auf die Seehandbuchausgabe 2020 auf Pub. 132 (17. Aufl. 2026) umgestellt, ebenso der Kapitelvermerk. Stärke, Tagesgang und Dauer stützen sich weiter nur auf Revierportale; das steht im Recherchevermerk des Abschnitts.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-03-04-gewitter
   art: fakt

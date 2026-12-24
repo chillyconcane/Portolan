@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 132 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Aufbau, Reihenfolge der Kapitel, Grundlage Pub. 132 (Ausgabe 2026) und wie geprüfte Angaben gekennzeichnet sind.
 
 ## Ziel des Kapitels
 
