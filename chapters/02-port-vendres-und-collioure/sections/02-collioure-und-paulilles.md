@@ -20,7 +20,7 @@ Cap Gros, Baie de Collioure zwischen Pointe del Mich und Presqu'île Saint-Vince
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Paulilles nach 2.1 verlegt. Belege: Pub. 131 (2025) Abschn. 9.6, S. 156; Feuer Pub. 113 (Nov. 2025) Nr. 6056. Keine Freigabe.
 
@@ -38,4 +38,4 @@ Bei Wind aus Südwest bis Nord bietet die Bucht kleinen, ortskundigen Fahrzeugen
 
 #### Feuer
 
-Collioure, Molenkopf Fl(3) G 12s, Feuerhöhe 13 m, Tragweite 6 sm, dunkelgrüner zylindrischer Bau, sichtbar 135°–278° (Stand 2025).
+Collioure, Molenkopf Fl(3)G 12 s, Feuerhöhe 13 m, Tragweite 6 sm, dunkelgrüner zylindrischer Bau, sichtbar 135°–278° (Stand 2025).

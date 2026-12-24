@@ -20,7 +20,7 @@ Cap Cerbère mit Feuer, Landmarken Cabo de Creus, Dedos de Cadaqués, Sant Pere 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.2, S. 154–155; Feuer Pub. 113 (Nov. 2025) Nr. 6008. Keine Freigabe.
 
@@ -36,7 +36,7 @@ Von Süden oder Osten ist die dunkle Masse des Cabo de Creus gut auszumachen, 1,
 
 #### Feuer
 
-Cap Cerbère Fl W 4s, Feuerhöhe 55 m, Tragweite 15 sm, grauer pyramidenförmiger Bau mit rotem Kopf (Stand 2025).
+Cap Cerbère Fl.W 4 s, Feuerhöhe 55 m, Tragweite 15 sm, grauer pyramidenförmiger Bau mit rotem Kopf (Stand 2025).
 
 ### Anse de Cerbère
 

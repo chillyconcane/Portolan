@@ -20,7 +20,7 @@ Cap Castell, Cap Oullestrell mit Ankerverbot, Anse de Paulilles mit Pier und Roc
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 9.1–9.6, gedruckte S. 154–156, PDF-S. 163–165. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Frankreich PDF-S. 280 (Sonderregeln für Segler in der Hafenzufahrt). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
@@ -48,7 +48,7 @@ Innerhalb von 6 sm um Cap Béar liegen zahlreiche Wracks. Wegen Unterwasserkabel
 
 #### Feuer
 
-Cap Béar Fl(3) W 15s, Feuerhöhe 80 m, Tragweite 30 sm, sichtbar 146°–056° (Stand 2025).
+Cap Béar Fl(3)W 15 s, Feuerhöhe 80 m, Tragweite 30 sm, sichtbar 146°–056° (Stand 2025).
 
 ### Port-Vendres
 
@@ -78,9 +78,10 @@ In der Zufahrt und den Ankerflächen gelten Sonderregeln der Préfecture maritim
 
 #### Feuer
 
-Feuer (alle Stand 2025): Fort Fanal, Westseite der Einfahrt Oc G 4s, Feuerhöhe 29 m, Tragweite 8 sm, weißer viereckiger Turm, sichtbar 147°–264°; Bake 50 m ostsüdöstlich davon Fl(2) G 6s, Feuerhöhe 9 m, Tragweite 4 sm; Mole Abri, Kopf Fl(2) R 6s, Feuerhöhe 20 m, Tragweite 8 sm, sichtbar 110°–287°; Richtfeuer Unterfeuer Q W, Feuerhöhe 12 m, Tragweite 8 sm, Oberfeuer 200 m dahinter Dir Q W, Feuerhöhe 23 m, Tragweite 10 sm, Richtlinie 198,5°.
+Feuer (alle Stand 2025): Fort Fanal, Westseite der Einfahrt Oc.G 4 s, Feuerhöhe 29 m, Tragweite 8 sm, weißer viereckiger Turm, sichtbar 147°–264°; Bake 50 m ostsüdöstlich davon Fl(2)G 6 s, Feuerhöhe 9 m, Tragweite 4 sm; Mole Abri, Kopf Fl(2)R 6 s, Feuerhöhe 20 m, Tragweite 8 sm, sichtbar 110°–287°; Richtfeuer Unterfeuer Q.W, Feuerhöhe 12 m, Tragweite 8 sm, Oberfeuer 200 m dahinter Dir Q.W, Feuerhöhe 23 m, Tragweite 10 sm, Richtlinie 198,5°.
 
 #### Yachtbecken und Capitainerie (Stand 12/2026)
 
-Die Capitainerie des Yachtbeckens liegt am Quai Joly (Tel. +33 4 68 82 08 84, UKW 9) und ist in der Saison täglich von 8 bis 20 Uhr besetzt, sonst von 8 bis 12 und 14 bis 18 Uhr. Man meldet die Ankunft auf UKW 9, legt dann am Besucherkai an und erledigt die Formalitäten in der Capitainerie. Gäste können höchstens fünf aufeinanderfolgende Nächte bleiben; die Zahl der Gastplätze wird mit 20 bis 30 angegeben, weshalb eine telefonische Reservierung in der Hochsaison ratsam ist. Fahrzeuge über 24 m laufen den Quai Forgas an. Das Becken gilt als tief, die Quellen nennen 7 bis 8 m und weichen damit voneinander ab; die Tiefe am Liegeplatz ist vor Ort zu erfragen. Der Hafen liegt gut geschützt gegen die Tramontane.
+Die Capitainerie des Yachtbeckens liegt am Quai Joly (Tel. +33 4 68 82 08 84, UKW 9) und ist in der Saison täglich von 8 bis 20 Uhr besetzt, sonst von 8 bis 12 und 14 bis 18 Uhr. Man meldet die Ankunft auf UKW 9, legt dann am Besucherkai an und erledigt die Formalitäten in der Capitainerie. Gäste können höchstens fünf aufeinanderfolgende Nächte bleiben; die Zahl der Gastplätze wird mit 20 bis 30 angegeben, weshalb eine telefonische Reservierung in der Hochsaison ratsam ist. Fahrzeuge über 24 m laufen den Quai Forgas an. Das Becken gilt als tief; die Quellen nennen 7 bis 8 m und stimmen nicht überein, die Tiefe am Liegeplatz ist vor Ort zu erfragen. Der Hafen liegt gut geschützt gegen die Tramontane.
+
 (Hafenführer Figaro Nautisme, maplaceauport.com und hellonautic.com, Abruf 24.12.2026; Betreiber ist die Compagnie Port-Vendraise, nicht amtlich.)
