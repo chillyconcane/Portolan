@@ -34,10 +34,10 @@ Die Punta di Arcu (Pointe d'Arco), 8 sm südsüdöstlich von Bastia, trägt eine
 
 ### Campoloro
 
-Südlich des Fium'Alto reichen die Berge wieder bis an den Strand. Marine de Padulella mit mehreren auffälligen, darunter einem sehr weißen Haus liegt 3,5 sm südlich des Fium'Alto, landeinwärts steht einzeln der Glockenturm von San-Nicolao. 2 sm südlich von Marine de Padulella liegt der Yachthafen Campoloro hinter zwei Wellenbrechern; sein Feuer zeigt Fl R 4s, 7 m, 6 sm (Stand 2025). Dahinter erheben sich der Monte San Petrone mit 1767 m und die Pointe de Caldane mit 1724 m.
+Südlich des Fium'Alto reichen die Berge wieder bis an den Strand. Marine de Padulella mit mehreren auffälligen Häusern, darunter einem sehr weißen, liegt 3,5 sm südlich des Fium'Alto, landeinwärts steht einzeln der Glockenturm von San-Nicolao. 2 sm südlich von Marine de Padulella liegt der Yachthafen Campoloro hinter zwei Wellenbrechern; sein Feuer zeigt Fl.R 4 s, 7 m, 6 sm (Stand 2025). Dahinter erheben sich der Monte San Petrone mit 1767 m und die Pointe de Caldane mit 1724 m.
 
 Der Yachthafen heißt amtlich Port de Taverna und ist der einzige Hafen zwischen Bastia und Solenzara. Er hat 450 Liegeplätze an Stegen und nimmt Boote bis 25 m Länge und 3 m Tiefgang auf. Das Hafenbüro hört auf UKW 9 und ist im Sommer von 8 bis 20 Uhr besetzt (Stand 12/2026); die Zahl der Gästeplätze ist nicht belegt (Stand 12/2026).
 
 ### Alistro
 
-Die Turmruine Tour d'Alistro steht 11,5 sm südlich des Fium'Alto. 0,8 sm nordwestlich davon trägt ein 23 m hoher Turm das große Feuer Fl(2) W 10s, 93 m, 22 sm (Stand 2025), daneben eine aufgegebene Signalstation. Von hier bis Solenzara, 25 sm weiter südsüdwestlich, ist die Küste niedrig und sumpfig und bietet keinen geschützten Ankerplatz.
+Die Turmruine Tour d'Alistro steht 11,5 sm südlich des Fium'Alto. 0,8 sm nordwestlich davon trägt ein 23 m hoher Turm das große Feuer Fl(2)W 10 s, 93 m, 22 sm (Stand 2025), daneben eine aufgegebene Signalstation. Von hier bis Solenzara, 25 sm weiter südsüdwestlich, ist die Küste niedrig und sumpfig und bietet keinen geschützten Ankerplatz.
