@@ -42,14 +42,14 @@ befunde:
   schweregrad: gering
   befund: 'Antipsara: Seehandbuch-Koordinaten passen nicht zur Lage; Ortsregister nutzt OpenStreetMap. Abschnittstitel nennt
     noch die Quelle.'
-  richtung: Position an Seekarte prüfen; Titel bei der Durchsicht ändern, etwa „Antipsara und Schutzgebiet“.
+  richtung: 'Position an Seekarte prüfen; Titel bei der Durchsicht ändern, etwa „Antipsara und Schutzgebiet“. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt keine Feuer auf Antipsara, die Seekarte liegt nicht vor; die Position bleibt offen. Die Titeländerung (Index, Belegliste und Cover-Spezifikation führen den Titel) bleibt der Durchsicht vorbehalten.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Volissos: Tiefe und Grund des Ankerplatzes sowie zuständige Behörde fehlen.'
-  richtung: Hafenhandbuch, Verzeichnis der Küstenwache.
+  richtung: 'Hafenhandbuch, Verzeichnis der Küstenwache. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, 19.11, S. 277) nennt Volissos nur als kleinen, flachen Hafen mit Wellenbrecher und Ankern 0,5 sm südlich der Burg; Tiefe, Grund und Behörde stehen in keiner vorhandenen Quelle.'
-  status: offen
+  status: entschieden
