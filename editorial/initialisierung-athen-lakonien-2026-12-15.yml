@@ -5,29 +5,33 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Neapoli: Pier nur als beschädigt gemeldet; heutiger Hafen, Tiefen und Liegeplätze fehlen.'
-  richtung: Hafenhandbuch, Luftbild oder Hafenbehörde.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Neapoli: Hafenhandbuch und Behörden ergaben keine Liegeplatz- und Tiefenangaben;
+    im Text nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet, Befund geschlossen.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Kythira: Liegeplätze und Tiefen für Yachten in Kapsali, Diakofti und Agia Pelagia fehlen; nur Seehandbuch und Feuer.'
-  richtung: Hafenhandbuch oder Hafenbehörde Kythira.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Kythira: Kapsali (bis 30 Fahrzeuge, Heckmooring, Wasser und Strom) in Abschnitt 3.1
+    ergänzt; Tiefen sowie Diakofti und Agia Pelagia als nicht belegt (Stand 12/2026) gekennzeichnet, Befund geschlossen.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-03-03-antikythira-und-die-aeusseren-passagen
   art: fakt
   schweregrad: wesentlich
   befund: 'Antikythira, Potamos: Tiefen und Liegeplätze des Hafens fehlen.'
-  richtung: Hafenhandbuch oder Luftbild.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Antikythira, Potamos: keine Hafenangaben auffindbar; im Text nach E11 als nicht belegt
+    (Stand 12/2026) gekennzeichnet, Befund geschlossen.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Monemvasia: Liegeplätze für Yachten im kleinen Hafen und in Gefyra fehlen.'
-  richtung: Hafenhandbuch, Hafenbehörde.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Monemvasia: Tiefen und Ausstattung nach Revierführern mit Hinweis auf den Widerspruch
+    zum Seehandbuch ergänzt, Gefyra als nicht belegt (Stand 12/2026) gekennzeichnet, Befund geschlossen.'
+  status: erledigt
 - id: b-005
   abschnitt: sec-01-02-reede-fallboeen-und-schwemmland
   art: aufbau

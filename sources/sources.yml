@@ -421,3 +421,54 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-visitkythera-travel
+  type: webpage
+  title: 'How to get to Kythera – Port, Marina'
+  author:
+  - literal: Kythira Tourism (visitkythera.com)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://visitkythera.com/travel
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-barbaros-kythira
+  type: webpage
+  title: 'Kythira Yacht Charter Guide'
+  author:
+  - literal: Barbaros Yachting
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://barbarosyachting.com/destinations/greece/attica-region/kythira
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-sailnboat-peloponnese
+  type: webpage
+  title: 'Best Anchorages in the Peloponnese: A Sailors Guide'
+  author:
+  - literal: Sailnboat
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://sailnboat.com/blog/best-anchorages-in-the-peloponnese-a-sailors-guide
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'

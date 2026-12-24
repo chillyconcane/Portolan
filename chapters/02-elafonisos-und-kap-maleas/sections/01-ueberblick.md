@@ -22,6 +22,8 @@ Kap Koulendi mit Turm; Elafonisos 276 m, Ankerplatz Sarakiniko auf 15 bis 27 m, 
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.8 und 12.9, S. 196. Feuer Pub. 113 (Nov. 2025) Nr. 15028, 15030, 15036. Zustand des Piers Neapoli nur als „beschädigt gemeldet“ (Befund). Keine Freigabe.
 
+**Fakten Q6.2 24.12.2026:** Neapoli: Suche nach Hafenhandbuch, Hafenbehörde und Betreiberseiten ergab keine Liegeplatz- oder Tiefenangaben; nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet.
+
 ## Manuskript
 
 ### Kap Koulendi
@@ -38,6 +40,6 @@ Kap Agia Maria (36°28′N 22°56′E), die Südwestspitze von Elafonisos, bilde
 
 ### Neapoli
 
-Die große Bucht Ormos Vatika (36°30′N 23°02′E) liegt an der Nordseite der Elafonisos-Straße; Fahrzeuge, die dort auf starken Gegenwind treffen, suchen sie gern auf. An ihrer Nordostseite steht der Ort Neapoli mit einer auffälligen Kirche. Vor dem Ort liegt ein Pier für kleine Fahrzeuge, der als beschädigt gemeldet ist. Der Nordwestkopf der Mole zeigt Fl G 3s, 8 m, 3 sm, das Feuer der Bucht Fl W 3s, 16 m, 7 sm (Stand 2025).
+Die große Bucht Ormos Vatika (36°30′N 23°02′E) liegt an der Nordseite der Elafonisos-Straße; Fahrzeuge, die dort auf starken Gegenwind treffen, suchen sie gern auf. An ihrer Nordostseite steht der Ort Neapoli mit einer auffälligen Kirche. Vor dem Ort liegt ein Pier für kleine Fahrzeuge, der als beschädigt gemeldet ist; Liegeplätze und Tiefen für Yachten sind nicht belegt (Stand 12/2026). Der Nordwestkopf der Mole zeigt Fl G 3s, 8 m, 3 sm, das Feuer der Bucht Fl W 3s, 16 m, 7 sm (Stand 2025).
 
 Man ankert nach Belieben vor Neapoli auf 27 m oder etwa 0,5 sm vom Buchtkopf auf 18 bis 22 m. Auf der Ostseite der Bucht ist der Grund unsicher und stellenweise felsig. Südwind setzt schweren Schwell in die Bucht.
