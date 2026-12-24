@@ -1,0 +1,225 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-03-kueste-bis-castro
+  - sec-02-01-capo-d-otranto
+  - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  - sec-03-01-kueste-vor-brindisi
+  - sec-03-02-capo-cavallo
+  - sec-04-03-polignano-a-mare
+  - sec-04-04-mola-di-bari
+  - sec-05-01-ueberblick
+  - sec-05-03-wind-und-strom
+  - sec-05-05-ankern-und-gefahren
+  - sec-06-01-santo-spirito-und-giovinazzo
+  - sec-06-03-bisceglie
+  - sec-06-04-trani
+  - sec-07-01-golfo-di-manfredonia
+  - sec-07-02-margherita-di-savoia-bis-zapponeta
+  - sec-07-04-manfredonia-bis-testa-del-gargano
+  date: '2026-12-24'
+  result: passed
+  time: '21:05'
+  commit: 547e89f4ddd24ffa0cddc9830d8202f8366bc8b1
+  digests:
+    sec-01-01-ueberblick: sha256:21bc9c68cd451a05
+    sec-01-03-kueste-bis-castro: sha256:1dc7b6b6980e59ce
+    sec-02-01-capo-d-otranto: sha256:9c7a137e46edf29e
+    sec-02-03-baia-di-alimini-bis-punta-san-cataldo: sha256:e0c8b6dfd85c6651
+    sec-03-01-kueste-vor-brindisi: sha256:0c46878772d468e7
+    sec-03-02-capo-cavallo: sha256:309e884774175f20
+    sec-04-03-polignano-a-mare: sha256:c13d17975f1a440d
+    sec-04-04-mola-di-bari: sha256:895ad6aba2ae09df
+    sec-05-01-ueberblick: sha256:e59657ee67fcb4ed
+    sec-05-03-wind-und-strom: sha256:d2b3c52f26aa2103
+    sec-05-05-ankern-und-gefahren: sha256:77c7a2101d7fe9d5
+    sec-06-01-santo-spirito-und-giovinazzo: sha256:d8b4089e1898565b
+    sec-06-03-bisceglie: sha256:5586d3df6027cac1
+    sec-06-04-trani: sha256:d65210ca6f52a198
+    sec-07-01-golfo-di-manfredonia: sha256:395b5f35d6ad7495
+    sec-07-02-margherita-di-savoia-bis-zapponeta: sha256:4e23c14d58f42101
+    sec-07-04-manfredonia-bis-testa-del-gargano: sha256:852a28aa9ab51f54
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Lektorat 24.12.2026 mit Nachtrag (Ergänzung PR #3464); Hinweise S-01 bis S-06 siehe Bericht'
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-02-capo-santa-maria-di-leuca
+  - sec-02-02-porto-di-otranto
+  - sec-03-03-porto-di-brindisi
+  - sec-04-01-torre-canne-und-villanova
+  - sec-04-02-monopoli
+  - sec-05-02-ansteuerung
+  - sec-05-04-verkehrsregeln-stand-2011
+  - sec-06-02-molfetta
+  - sec-06-05-barletta
+  - sec-07-03-manfredonia
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '21:05'
+  commit: 547e89f4ddd24ffa0cddc9830d8202f8366bc8b1
+  digests:
+    sec-01-02-capo-santa-maria-di-leuca: sha256:ecfdbcd004b83e39
+    sec-02-02-porto-di-otranto: sha256:4809a7bce91e18f2
+    sec-03-03-porto-di-brindisi: sha256:c8c8e7ef1f99b663
+    sec-04-01-torre-canne-und-villanova: sha256:70ef3b04da9a8ed9
+    sec-04-02-monopoli: sha256:4c9fad3034f9384a
+    sec-05-02-ansteuerung: sha256:fa17075925e79ff3
+    sec-05-04-verkehrsregeln-stand-2011: sha256:55f8161fc2668219
+    sec-06-02-molfetta: sha256:cf89de5669dadf77
+    sec-06-05-barletta: sha256:71d0c3174382e152
+    sec-07-03-manfredonia: sha256:eab1c68133c771a6
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Lektorat 24.12.2026 mit Nachtrag (Ergänzung PR #3464); Hinweise S-01 bis S-06 siehe Bericht'
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-03-kueste-bis-castro
+  - sec-02-01-capo-d-otranto
+  - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  - sec-03-01-kueste-vor-brindisi
+  - sec-03-02-capo-cavallo
+  - sec-04-03-polignano-a-mare
+  - sec-04-04-mola-di-bari
+  - sec-05-01-ueberblick
+  - sec-05-03-wind-und-strom
+  - sec-05-05-ankern-und-gefahren
+  - sec-06-01-santo-spirito-und-giovinazzo
+  - sec-06-03-bisceglie
+  - sec-06-04-trani
+  - sec-07-01-golfo-di-manfredonia
+  - sec-07-02-margherita-di-savoia-bis-zapponeta
+  - sec-07-04-manfredonia-bis-testa-del-gargano
+  date: '2026-12-24'
+  result: passed
+  time: '21:05'
+  commit: 547e89f4ddd24ffa0cddc9830d8202f8366bc8b1
+  digests:
+    sec-01-01-ueberblick: sha256:21bc9c68cd451a05
+    sec-01-03-kueste-bis-castro: sha256:1dc7b6b6980e59ce
+    sec-02-01-capo-d-otranto: sha256:9c7a137e46edf29e
+    sec-02-03-baia-di-alimini-bis-punta-san-cataldo: sha256:e0c8b6dfd85c6651
+    sec-03-01-kueste-vor-brindisi: sha256:0c46878772d468e7
+    sec-03-02-capo-cavallo: sha256:309e884774175f20
+    sec-04-03-polignano-a-mare: sha256:c13d17975f1a440d
+    sec-04-04-mola-di-bari: sha256:895ad6aba2ae09df
+    sec-05-01-ueberblick: sha256:e59657ee67fcb4ed
+    sec-05-03-wind-und-strom: sha256:d2b3c52f26aa2103
+    sec-05-05-ankern-und-gefahren: sha256:77c7a2101d7fe9d5
+    sec-06-01-santo-spirito-und-giovinazzo: sha256:d8b4089e1898565b
+    sec-06-03-bisceglie: sha256:5586d3df6027cac1
+    sec-06-04-trani: sha256:d65210ca6f52a198
+    sec-07-01-golfo-di-manfredonia: sha256:395b5f35d6ad7495
+    sec-07-02-margherita-di-savoia-bis-zapponeta: sha256:4e23c14d58f42101
+    sec-07-04-manfredonia-bis-testa-del-gargano: sha256:852a28aa9ab51f54
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Lektorat 24.12.2026 mit Nachtrag (Ergänzung PR #3464); Hinweise S-01 bis S-06 siehe Bericht'
+- id: pr-004
+  kind: language
+  scope:
+  - sec-01-02-capo-santa-maria-di-leuca
+  - sec-02-02-porto-di-otranto
+  - sec-03-03-porto-di-brindisi
+  - sec-04-01-torre-canne-und-villanova
+  - sec-04-02-monopoli
+  - sec-05-02-ansteuerung
+  - sec-05-04-verkehrsregeln-stand-2011
+  - sec-06-02-molfetta
+  - sec-06-05-barletta
+  - sec-07-03-manfredonia
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '21:05'
+  commit: 547e89f4ddd24ffa0cddc9830d8202f8366bc8b1
+  digests:
+    sec-01-02-capo-santa-maria-di-leuca: sha256:ecfdbcd004b83e39
+    sec-02-02-porto-di-otranto: sha256:4809a7bce91e18f2
+    sec-03-03-porto-di-brindisi: sha256:c8c8e7ef1f99b663
+    sec-04-01-torre-canne-und-villanova: sha256:70ef3b04da9a8ed9
+    sec-04-02-monopoli: sha256:4c9fad3034f9384a
+    sec-05-02-ansteuerung: sha256:fa17075925e79ff3
+    sec-05-04-verkehrsregeln-stand-2011: sha256:55f8161fc2668219
+    sec-06-02-molfetta: sha256:cf89de5669dadf77
+    sec-06-05-barletta: sha256:71d0c3174382e152
+    sec-07-03-manfredonia: sha256:eab1c68133c771a6
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Lektorat 24.12.2026 mit Nachtrag (Ergänzung PR #3464); Hinweise S-01 bis S-06 siehe Bericht'
+- id: pr-005
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-03-kueste-bis-castro
+  - sec-02-01-capo-d-otranto
+  - sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  - sec-03-01-kueste-vor-brindisi
+  - sec-03-02-capo-cavallo
+  - sec-04-03-polignano-a-mare
+  - sec-04-04-mola-di-bari
+  - sec-05-01-ueberblick
+  - sec-05-03-wind-und-strom
+  - sec-05-05-ankern-und-gefahren
+  - sec-06-01-santo-spirito-und-giovinazzo
+  - sec-06-03-bisceglie
+  - sec-06-04-trani
+  - sec-07-01-golfo-di-manfredonia
+  - sec-07-02-margherita-di-savoia-bis-zapponeta
+  - sec-07-04-manfredonia-bis-testa-del-gargano
+  date: '2026-12-24'
+  result: passed
+  time: '21:05'
+  commit: 547e89f4ddd24ffa0cddc9830d8202f8366bc8b1
+  digests:
+    sec-01-01-ueberblick: sha256:21bc9c68cd451a05
+    sec-01-03-kueste-bis-castro: sha256:1dc7b6b6980e59ce
+    sec-02-01-capo-d-otranto: sha256:9c7a137e46edf29e
+    sec-02-03-baia-di-alimini-bis-punta-san-cataldo: sha256:e0c8b6dfd85c6651
+    sec-03-01-kueste-vor-brindisi: sha256:0c46878772d468e7
+    sec-03-02-capo-cavallo: sha256:309e884774175f20
+    sec-04-03-polignano-a-mare: sha256:c13d17975f1a440d
+    sec-04-04-mola-di-bari: sha256:895ad6aba2ae09df
+    sec-05-01-ueberblick: sha256:e59657ee67fcb4ed
+    sec-05-03-wind-und-strom: sha256:d2b3c52f26aa2103
+    sec-05-05-ankern-und-gefahren: sha256:77c7a2101d7fe9d5
+    sec-06-01-santo-spirito-und-giovinazzo: sha256:d8b4089e1898565b
+    sec-06-03-bisceglie: sha256:5586d3df6027cac1
+    sec-06-04-trani: sha256:d65210ca6f52a198
+    sec-07-01-golfo-di-manfredonia: sha256:395b5f35d6ad7495
+    sec-07-02-margherita-di-savoia-bis-zapponeta: sha256:4e23c14d58f42101
+    sec-07-04-manfredonia-bis-testa-del-gargano: sha256:852a28aa9ab51f54
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Lektorat 24.12.2026 mit Nachtrag (Ergänzung PR #3464); Hinweise S-01 bis S-06 siehe Bericht'
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-02-capo-santa-maria-di-leuca
+  - sec-02-02-porto-di-otranto
+  - sec-03-03-porto-di-brindisi
+  - sec-04-01-torre-canne-und-villanova
+  - sec-04-02-monopoli
+  - sec-05-02-ansteuerung
+  - sec-05-04-verkehrsregeln-stand-2011
+  - sec-06-02-molfetta
+  - sec-06-05-barletta
+  - sec-07-03-manfredonia
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '21:05'
+  commit: 547e89f4ddd24ffa0cddc9830d8202f8366bc8b1
+  digests:
+    sec-01-02-capo-santa-maria-di-leuca: sha256:ecfdbcd004b83e39
+    sec-02-02-porto-di-otranto: sha256:4809a7bce91e18f2
+    sec-03-03-porto-di-brindisi: sha256:c8c8e7ef1f99b663
+    sec-04-01-torre-canne-und-villanova: sha256:70ef3b04da9a8ed9
+    sec-04-02-monopoli: sha256:4c9fad3034f9384a
+    sec-05-02-ansteuerung: sha256:fa17075925e79ff3
+    sec-05-04-verkehrsregeln-stand-2011: sha256:55f8161fc2668219
+    sec-06-02-molfetta: sha256:cf89de5669dadf77
+    sec-06-05-barletta: sha256:71d0c3174382e152
+    sec-07-03-manfredonia: sha256:eab1c68133c771a6
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Lektorat 24.12.2026 mit Nachtrag (Ergänzung PR #3464); Hinweise S-01 bis S-06 siehe Bericht'
