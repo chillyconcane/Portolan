@@ -32,7 +32,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Gesperrte Küstenzone
 
-Algerien hat 1996 die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste zwischen 3°15'E und 4°10'E vorübergehend ausgesetzt; die Aussetzung war im Dezember 2019 noch in Kraft, ein Ende ist nicht bekannt (Stand 2026). Eine aktuelle NAVAREA-III-Warnung oder algerische Bekanntmachung dazu fand die Suche am 24.12.2026 nicht; Geltung für Yachten und die Längengrenze des Korridors nach Zemmouri (in der Quelle nur 3°33,5’E) sind nicht belegt (Stand 12/2026). Schiffe, die die Häfen in diesem Abschnitt anlaufen oder verlassen, halten sich an festgelegte Nord-Süd-Korridore: nach Zemmouri ab 3°33,5'E, nach Dellys zwischen 3°54,8'E und 3°55,8'E, auf das grüne Hafenfeuer ausgerichtet, und nach Pointe Tigzirt zwischen 4°07,8'E und 4°08,6'E.
+Algerien hat 1996 die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste zwischen 3°15'E und 4°10'E vorübergehend ausgesetzt; die Aussetzung war im Dezember 2019 noch in Kraft, ein Ende ist nicht bekannt (Stand 2026). Eine aktuelle NAVAREA-III-Warnung oder algerische Bekanntmachung dazu fand die Suche am 24.12.2026 nicht; Geltung für Yachten und die Längengrenze des Korridors nach Zemmouri (in der Quelle nur 3°33,5'E) sind nicht belegt (Stand 12/2026). Schiffe, die die Häfen in diesem Abschnitt anlaufen oder verlassen, halten sich an festgelegte Nord-Süd-Korridore: nach Zemmouri ab 3°33,5'E, nach Dellys zwischen 3°54,8'E und 3°55,8'E, auf das grüne Hafenfeuer ausgerichtet, und nach Pointe Tigzirt zwischen 4°07,8'E und 4°08,6'E.
 
 #### Fischerei und Fischfarmen
 
@@ -50,23 +50,23 @@ Die Gruppe kleiner Inselchen liegt etwa 0,7 sm vor der Küste, 5 sm ostsüdöstl
 
 Cap el Achaichi, 14,2 sm ostsüdöstlich von Cap Matifou, liegt am Nordende einer Bergkette. Deren auffälligste Gipfel, Djebel Bou Arous (444 m) und Mont Sidi Feredj (452 m), stehen etwa 4 sm südöstlich; von Nordwest wirken sie wie ein Sattel, von Nordost wie zwei scharfe Spitzen. An der Südwestseite einer Spitze 2,3 sm ostnordöstlich des Kaps liegt der von zwei Molen geschützte Kleinfahrzeughafen Zemmouri (Courbet-Marine).
 
-Feuer (Stand 2025): Zemmouri (Courbet-Marine), Nordostmole, Kopf Fl(3) W 10s, Feuerhöhe 16 m, Tragweite 8 sm, 2025 als gelöscht gemeldet; an der nordwestlichen Nebenmole Fl G 4s.
+Feuer (Stand 2025): Zemmouri (Courbet-Marine), Nordostmole, Kopf Fl(3)W 10 s, Feuerhöhe 16 m, Tragweite 8 sm, 2025 als gelöscht gemeldet; an der nordwestlichen Nebenmole Fl.G 4 s.
 
 ### Cap Djenet
 
 Das hohe Cap Djenet, 11,5 sm nordöstlich von Cap el Achaichi, trägt ein Feuer; 1,5 sm südöstlich steht ein markanter, 438 m hoher Hügel. Dicht südwestlich des Kaps liegt eine befeuerte Mole. Die Baie Mersat Djenet dicht südwestlich des Kaps bietet kleinen Fahrzeugen mit Ortskenntnis einen vorübergehenden Ankerplatz mit Schutz gegen Ostwind. Der kegelförmige, 593 m hohe Djebel Bou Berak, 5,5 sm östlich des Kaps, ist auffällig.
 
-Feuer (alle Stand 2025): Cap Djenet Fl(3) R 12s, Tragweite 10 sm; Mole Fl(2) G 12s, Tragweite 8 sm.
+Feuer (alle Stand 2025): Cap Djenet Fl(3)R 12 s, Tragweite 10 sm; Mole Fl(2)G 12 s, Tragweite 8 sm.
 
 ### Cap Bengut
 
 Cap Bengut, 8,7 sm ostnordöstlich von Cap Djenet, ist von See leicht zu erkennen. Es bildet das Ostende der Bergkette und wirkt aus manchen Richtungen sattelförmig. Ein Riff reicht 0,1 sm nordnordwestlich vom Kap.
 
-Feuer (Stand 2025): Cap Bengut Fl(3) W 12s, Tragweite 25 sm, weißer quadratischer Turm, sichtbar 079°–287°; zeitweise gelöscht, Tragweite vorübergehend 17 sm (2022); NAVAREA III meldete das Feuer schon 2020 als unbeleuchtet (Warnung 0833/20), der heutige Betriebsstand ist nicht belegt (Stand 12/2026).
+Feuer (Stand 2025): Cap Bengut Fl(3)W 12 s, Tragweite 25 sm, weißer quadratischer Turm, sichtbar 079°–287°; zeitweise gelöscht, Tragweite vorübergehend 17 sm (2022); NAVAREA III meldete das Feuer schon 2020 als unbeleuchtet (Warnung 0833/20), der heutige Betriebsstand ist nicht belegt (Stand 12/2026).
 
 ### Dellys
 
-Die hohe, schmale Pointe de Dellys, 1,2 sm ostnordöstlich von Cap Bengut, ist von einem Ausläufer gesäumt. Der kleine Handels- und Fischereihafen Dellys liegt im Westteil der Bucht dicht östlich der Spitze. Zwischen Dellys und Cap Sigli ist Wassertiefen unter 37 m fernzubleiben.
+Die hohe, schmale Pointe de Dellys, 1,2 sm ostnordöstlich von Cap Bengut, ist von einem Ausläufer gesäumt. Der kleine Handels- und Fischereihafen Dellys liegt im Westteil der Bucht dicht östlich der Spitze. Zwischen Dellys und Cap Sigli sind Wassertiefen unter 37 m zu meiden.
 
 #### Hafen
 
@@ -86,7 +86,7 @@ Die Reede vor dem Hafen ist gegen West- und Nordwestwind geschützt und hat gute
 
 #### Feuer
 
-Feuer (alle Stand 2025): Pointe de Dellys Fl(2) R 8s, Feuerhöhe 41 m, Tragweite 10 sm, gelber Turm mit roter Laterne, sichtbar 066°–336°, unter 094° durch Cap Bengut verdeckt; Wellenbrecher, Kopf Oc W 4s, Feuerhöhe 12 m, Tragweite 10 sm, weißer Turm, unter 193° durch Pointe de Dellys verdeckt, zeitweise gelöscht; Südkai, Südostecke Fl(2) R 8s, Feuerhöhe 12 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Pointe de Dellys Fl(2)R 8 s, Feuerhöhe 41 m, Tragweite 10 sm, gelber Turm mit roter Laterne, sichtbar 066°–336°, unter 094° durch Cap Bengut verdeckt; Wellenbrecher, Kopf Oc.W 4 s, Feuerhöhe 12 m, Tragweite 10 sm, weißer Turm, unter 193° durch Pointe de Dellys verdeckt, zeitweise gelöscht; Südkai, Südostecke Fl(2)R 8 s, Feuerhöhe 12 m, Tragweite 6 sm.
 
 ### Häfen und Sportboote im Band
 

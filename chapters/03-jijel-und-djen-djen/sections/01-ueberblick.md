@@ -52,4 +52,4 @@ Der Wasserstand im Hafen schwankt zuweilen um bis zu 0,5 m, besonders im März u
 
 #### Feuer
 
-Feuer (alle Stand 2025): Jetée Nord, Wurzel Oc(2+1) WR 12s, Feuerhöhe 12 m, Tragweite weiß 12 sm, rot 9 sm, gelber quadratischer Turm, rot 096°–101°; Jetée Nord, Kopf Iso G 4s, Feuerhöhe 9 m, Tragweite 7 sm; Jetée Sud F R, Feuerhöhe 7 m, Tragweite 7 sm.
+Feuer (alle Stand 2025): Jetée Nord, Wurzel Oc(2+1)WR 12 s, Feuerhöhe 12 m, Tragweite weiß 12 sm, rot 9 sm, gelber quadratischer Turm, rot 096°–101°; Jetée Nord, Kopf Iso.G 4 s, Feuerhöhe 9 m, Tragweite 7 sm; Jetée Sud F.R, Feuerhöhe 7 m, Tragweite 7 sm.

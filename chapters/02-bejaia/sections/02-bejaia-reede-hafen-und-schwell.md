@@ -56,4 +56,4 @@ Ein in der Karte begrenztes, betonntes Gefahrengebiet liegt um einen Punkt 0,5 s
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ostmole Oc W 4s, Feuerhöhe 16 m, Tragweite 15 sm, schwarzer Metallturm, unter 205° verdeckt; Jetée Sud Oc(2) R 6s, Feuerhöhe 10 m, Tragweite 10 sm.
+Feuer (alle Stand 2025): Ostmole Oc.W 4 s, Feuerhöhe 16 m, Tragweite 15 sm, schwarzer Metallturm, unter 205° verdeckt; Jetée Sud Oc(2)R 6 s, Feuerhöhe 10 m, Tragweite 10 sm.

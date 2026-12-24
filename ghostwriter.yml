@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Algeriens Küste von Cap Matifou bis zur tunesischen Grenze: Häfen, Kaps, Inseln, Ankerplätze und Feuer.'
-  description: 'Der Band führt entlang der ostalgerischen Küste von Cap Matifou durch die gesperrte Küstenzone nach Dellys, über Tigzirt, Azeffoun und Cap Corbelin nach Cap Sigli und in den Golf von Béjaïa, weiter über Jijel, Djen Djen und Cap Bougaroun nach Collo und in den Golfe de Stora mit Skikda und Port Méthanier, über Cap de Fer, Cap Takouch und Chetaïbi in den Golf von Annaba und über Cap Rosa und El Kala bis zur tunesischen Grenze. Er beschreibt Ansteuerung, Landmarken, Strom, Gefahren, Lotsen- und Meldepflichten, Reeden und Ankerplätze sowie die Feuer mit Kennung nach dem Stand 2025.'
+  description: 'Der Band führt entlang der ostalgerischen Küste von Cap Matifou durch die gesperrte Küstenzone nach Dellys, über Tigzirt, Azeffoun und Cap Corbelin nach Cap Sigli und in den Golf von Béjaïa, weiter über Jijel, Djen Djen und Cap Bougaroun nach Collo und in den Golfe de Stora mit Skikda und Port Méthanier, über Cap de Fer, Cap Takouch und Chetaïbi in den Golf von Annaba und über Cap Rosa und El Kala bis zur tunesischen Grenze. Er beschreibt Ansteuerung, Landmarken, Strom, Gefahren, Lotsen- und Meldepflichten, Reeden und Ankerplätze sowie die Feuer mit Kennung nach dem Stand 2025. Liegeplätze, Einklarierung und Versorgung für Sportboote sind für die Häfen des Bandes nicht belegt (Stand 12/2026).'
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -148,7 +148,7 @@ structure:
       path: chapters/05-annaba/sections/01-ueberblick.md
     - id: sec-05-02-hafen-und-datierte-tiefen
       public: false
-      title: Golfe d’Annaba und Hafen Annaba
+      title: Golfe d'Annaba und Hafen Annaba
       path: chapters/05-annaba/sections/02-hafen-und-datierte-tiefen.md
   - id: ch-06-el-kala
     public: true

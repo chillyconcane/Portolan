@@ -32,13 +32,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Ras Atia (Moghreb), 2,5 sm nordnordöstlich des Îlot Lamein, trägt ein Feuer. Die Bucht Mersa Damous, 2,3 sm ostnordöstlich, ist an einigen Häusern mit roten Dächern auf einem Kliff an ihrer Westseite zu erkennen; an ihrem Ende liegt eine auffällige Schlucht.
 
-Feuer (Stand 2025): Ras Atia (im Feuerverzeichnis Ras el Moghreb) Fl W 5s, Feuerhöhe 30 m, Tragweite 7 sm, weißer Turm.
+Feuer (Stand 2025): Ras Atia (im Feuerverzeichnis Ras el Moghreb) Fl.W 5 s, Feuerhöhe 30 m, Tragweite 7 sm, weißer Turm.
 
 ### Cap Bougaroun
 
 Cap Bougaroun (Ras Seba Rous), 10,5 sm ostnordöstlich von Ras Atia, ist das Nordende eines Bergvorsprungs zwischen Îlot Lamein und Collo. Dicht östlich des Feuers steht eine Signalstation. Westlich des Kaps setzt ein starker Strom nach Norden an der Küste entlang und erzeugt bei Nordwind wirre See. Im Winter, von Oktober bis Mai, herrscht am Kap den ganzen Tag über Westwind vor, von Juni bis September Ostwind.
 
-Feuer (Stand 2025): Cap Bougaroun Fl(2) W 10s, Feuerhöhe 91 m, Tragweite 29 sm, weißer achteckiger Turm, sichtbar 087°–280°.
+Feuer (Stand 2025): Cap Bougaroun Fl(2)W 10 s, Feuerhöhe 91 m, Tragweite 29 sm, weißer achteckiger Turm, sichtbar 087°–280°.
 
 ### Buchten südöstlich von Cap Bougaroun
 
@@ -48,7 +48,7 @@ Die kleine Halbinsel Ras el Kbiba liegt 4,5 sm südöstlich des Kaps; nordwestli
 
 Pointe Djerda (Cap Collo) ist das Nordostende der kleinen Halbinsel Presqu'île Djerda. Etwa 0,5 sm nordöstlich liegt eine Untiefe mit 22 m.
 
-Feuer (Stand 2025): Pointe Djerda Fl G 5s, Feuerhöhe 26 m, Tragweite 20 sm, weißer achteckiger Turm mit schwarzer Kuppel, sichtbar 146°–323°, 2024 zeitweise gelöscht.
+Feuer (Stand 2025): Pointe Djerda Fl.G 5 s, Feuerhöhe 26 m, Tragweite 20 sm, weißer achteckiger Turm mit schwarzer Kuppel, sichtbar 146°–323°, 2024 zeitweise gelöscht.
 
 ### Collo
 
@@ -66,4 +66,4 @@ Die Stadt liegt an der Wurzel der Halbinsel. Auf dem 99 m hohen Koudiat Djezair 
 
 Die Baie de Collo ist eine der besten offenen Reeden der algerischen Küste und bietet sehr guten Schutz gegen West- und Nordwind. Große Schiffe ankern auf 27 m etwa 0,4 sm südöstlich der Stadt, der Halt ist meist ausgezeichnet. Kleine Fahrzeuge ankern auf 6 bis 10 m etwa 100 m vor dem Ufer.
 
-Feuer (Stand 2025): Collo, Molenkopf Fl(2) G 5s, Feuerhöhe 13 m, Tragweite 8 sm, unter 221° verdeckt.
+Feuer (Stand 2025): Collo, Molenkopf Fl(2)G 5 s, Feuerhöhe 13 m, Tragweite 8 sm, unter 221° verdeckt.

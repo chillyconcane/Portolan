@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Cap Rosa ist felsig, mit Buschwerk bewachsen und wird vom 247 m hohen Djebel Karoussa überragt; seine Westseite fällt mit rötlichen Kliffs ab. Der kegelförmige, 35 m hohe Rocher du Schiavone liegt dicht vor einer Spitze 1,5 sm südöstlich des Kaps.
 
-Feuer (Stand 2025): Cap Rosa Fl(2) W 6s, Feuerhöhe 130 m, Tragweite 19 sm, weißer zylindrischer Turm mit schwarzer Kuppel und weißem Wohnhaus.
+Feuer (Stand 2025): Cap Rosa Fl(2)W 6 s, Feuerhöhe 130 m, Tragweite 19 sm, weißer zylindrischer Turm mit schwarzer Kuppel und weißem Wohnhaus.
 
 ### Canier-Buchten
 
@@ -56,4 +56,4 @@ Fahrzeuge mit Ortskenntnis ankern in einer Bucht nordwestlich der Pointe Noire; 
 
 #### Feuer
 
-Feuer (alle Stand 2025): Einfahrt Ostseite Iso R 4s, Feuerhöhe 17 m, Tragweite 10 sm, weißer Turm mit roter Laterne, südlich 091° durch Pointe Noire verdeckt; Pointe du Cimetière, Molenkopf Fl G 4s, Feuerhöhe 10 m, Tragweite 2 sm.
+Feuer (alle Stand 2025): Einfahrt Ostseite Iso.R 4 s, Feuerhöhe 17 m, Tragweite 10 sm, weißer Turm mit roter Laterne, südlich 091° durch Pointe Noire verdeckt; Pointe du Cimetière, Molenkopf Fl.G 4 s, Feuerhöhe 10 m, Tragweite 2 sm.

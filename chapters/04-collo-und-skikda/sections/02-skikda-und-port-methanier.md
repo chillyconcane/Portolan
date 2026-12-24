@@ -36,13 +36,13 @@ Pointe Esrah (Pointe Asra), 4,5 sm östlich von Ras Bibi, ist von Inselchen ges�
 
 Die 48 m hohe Île Sridgina (Île Srijina), 0,3 sm nordöstlich von Cap d'Akmès, ist von Felsen und Untiefen umgeben und trägt nahe ihrer Mitte ein Feuer. Cap Est liegt 0,9 sm südsüdöstlich von Cap d'Akmès; dicht nordöstlich davon liegt die 31 m hohe Île du Lion mit einem kleinen Inselchen daneben, ebenfalls befeuert. Der weniger als 1 m hohe Rocher du Lazaret liegt etwa 0,1 sm vor der Küste, 0,5 sm südlich von Cap Est.
 
-Feuer (alle Stand 2025): Île Sridgina Fl R 5s, Feuerhöhe 54 m, Tragweite 8 sm, weißer quadratischer Turm mit roter Spitze und weißem Wohnhaus, Notfeuer; Île du Lion Fl G 5s, Feuerhöhe 24 m, Tragweite 10 sm, weißer quadratischer Turm.
+Feuer (alle Stand 2025): Île Sridgina Fl.R 5 s, Feuerhöhe 54 m, Tragweite 8 sm, weißer quadratischer Turm mit roter Spitze und weißem Wohnhaus, Notfeuer; Île du Lion Fl.G 5 s, Feuerhöhe 24 m, Tragweite 10 sm, weißer quadratischer Turm.
 
 ### Stora
 
 Das Îlot des Singes an der Nordwestseite der Baie de Stora, 0,8 sm südlich von Cap Est, liegt dicht unter Land und ist durch eine Brücke mit dem Festland verbunden. Vom Inselchen reicht ein in der Karte begrenztes Ankerverbotsgebiet nach Nordosten. Das Dorf Stora liegt am Buchtende, 0,3 sm südsüdwestlich; östlich davon liegt ein kleiner, durch Wellenbrecher geschützter Hafen.
 
-Feuer (Stand 2025): Îlot des Singes Fl WG 4s, Feuerhöhe 17 m, Tragweite weiß 15 sm, grün 9 sm, weißer quadratischer Turm, grün 193,5°–216°, weiß bis 023°, grün bis 080°.
+Feuer (Stand 2025): Îlot des Singes Fl.WG 4 s, Feuerhöhe 17 m, Tragweite weiß 15 sm, grün 9 sm, weißer quadratischer Turm, grün 193,5°–216°, weiß bis 023°, grün bis 080°.
 
 ### Skikda
 
@@ -74,4 +74,4 @@ Die Wellenbrecherköpfe von Skikda und Port Méthanier fallen unter Wasser nicht
 
 #### Feuer
 
-Feuer (alle Stand 2025): Skikda, Nordmole, Kopf Oc(2) WR 6s, Feuerhöhe 21 m, Tragweite weiß 12 sm, rot 9 sm, weiß 160°–288°; Jetée Ouest (du Château-Vert) Fl(2) G 5s, Feuerhöhe 10 m, Tragweite 5 sm; Traverse Nord Fl(2) R 5s, Feuerhöhe 10 m, Tragweite 6 sm; Port Méthanier, Hauptwellenbrecher, Kopf Fl G 4s, Feuerhöhe 16 m, Tragweite 10 sm; Leewellenbrecher, Kopf Fl R 4s, Feuerhöhe 10 m, Tragweite 10 sm.
+Feuer (alle Stand 2025): Skikda, Nordmole, Kopf Oc(2)WR 6 s, Feuerhöhe 21 m, Tragweite weiß 12 sm, rot 9 sm, weiß 160°–288°; Jetée Ouest (du Château-Vert) Fl(2)G 5 s, Feuerhöhe 10 m, Tragweite 5 sm; Traverse Nord Fl(2)R 5 s, Feuerhöhe 10 m, Tragweite 6 sm; Port Méthanier, Hauptwellenbrecher, Kopf Fl.G 4 s, Feuerhöhe 16 m, Tragweite 10 sm; Leewellenbrecher, Kopf Fl.R 4 s, Feuerhöhe 10 m, Tragweite 10 sm.

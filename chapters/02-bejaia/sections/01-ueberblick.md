@@ -32,7 +32,7 @@ Cap Sigli, 16 sm östlich von Cap Corbelin, ist von Felsen gesäumt und nur aus 
 
 Auf dem 672 m hohen Djebel Mindjou, 1,8 sm südlich des Kaps, stehen markante Felsformationen, die Ruinen gleichen. Der 1317 m hohe Djebel Arbalou, 10 sm südsüdöstlich, beherrscht diesen Küstenabschnitt; von Nordwest wirkt sein Gipfel kegelförmig, aus anderen Richtungen rund. Das rötlich-gelbe, 33 m hohe Felsinselchen El Euch liegt dicht unter Land 1,5 sm ostsüdöstlich von Cap Sigli, mit einem kleinen Felsen an seinem Nordende.
 
-Feuer (Stand 2025): Cap Sigli Fl W 5s, Feuerhöhe 57 m, Tragweite 22 sm, weißer achteckiger Turm mit schwarzer Kuppel und weißem Wohnhaus, 000°–010° teilweise verdeckt; 2024 zeitweise als Festfeuer F W gemeldet.
+Feuer (Stand 2025): Cap Sigli Fl.W 5 s, Feuerhöhe 57 m, Tragweite 22 sm, weißer achteckiger Turm mit schwarzer Kuppel und weißem Wohnhaus, 000°–010° teilweise verdeckt; 2024 zeitweise als Festfeuer F.W gemeldet.
 
 ### Pointe Boulima
 
@@ -42,7 +42,7 @@ Die rötliche Pointe Boulima, 12 sm ostsüdöstlich von Cap Sigli, liegt am Oste
 
 Cap Carbon, 4,5 sm ostsüdöstlich von Pointe Mezaia, wird von einem kleinen, 220 m hohen Kegelhügel überragt, auf dessen Gipfel das Hauptfeuer steht; ein zweites Feuer steht am Fuß der Kliffs an der Nordseite des Kaps. Der 660 m hohe Djebel Gouraya, 1 sm westsüdwestlich, trägt ein markantes Fort und eine Signalstation.
 
-Feuer (alle Stand 2025): Cap Carbon Fl(3) W 20s, Feuerhöhe 220 m, Tragweite 28 sm, weißer runder Turm, sichtbar 090°–022°; Nebenfeuer am Fuß der Kliffs Fl WR 1,5s, Feuerhöhe 32 m, Tragweite weiß 13 sm, rot 10 sm, rot 114°–126°.
+Feuer (alle Stand 2025): Cap Carbon Fl(3)W 20 s, Feuerhöhe 220 m, Tragweite 28 sm, weißer runder Turm, sichtbar 090°–022°; Nebenfeuer am Fuß der Kliffs Fl.WR 1,5 s, Feuerhöhe 32 m, Tragweite weiß 13 sm, rot 10 sm, rot 114°–126°.
 
 ### Golfe de Béjaïa
 
@@ -56,8 +56,8 @@ Das Südufer wird von einer Bergkette beherrscht. Der höchste Gipfel, der 1969 
 
 Die Île Mansouria ist der äußerste Felsen einer Gruppe etwa 0,5 sm vor der Küste, 12 sm ostnordöstlich von Pointe Aokas, und trägt an ihrer Nordseite ein Feuer. Cap Cavallo (Ras Talou), 23 sm östlich von Cap Carbon, ist das Ende einer Kette hoher Kegelhügel. Die 52 m hohe, mit Buschwerk bewachsene Insel Grand Cavallo liegt 0,5 sm vor der Küste, 0,7 sm nordöstlich des Kaps; das flache, von Riffen umgebene Petit Cavallo liegt 0,2 sm vor der Küste, 2,6 sm nordöstlich von Grand Cavallo. Das 17 m hohe Îlot Hadjret Tafalkout, 1,1 sm westsüdwestlich von Cap Cavallo, ist die äußerste von mehreren Gefahren in diesem Bereich.
 
-Vor Ras Afia, 5 sm nordöstlich von Cap Cavallo, liegen die Banc des Kabyles mit mindestens 7 m, 3,2 sm nordwestlich, und die Écueil de la Salamandre mit mindestens 4 m, 2 sm nordnordwestlich. Über der Bank bricht die See bei schlechtem Wetter; beide sind oft an Stromkabbelungen zu erkennen. Etwa auf 36°49,2'N, 5°39,4'E liegt ein Wrack.
+Vor Ras Afia, 5 sm nordöstlich von Cap Cavallo, liegen die Untiefen Banc des Kabyles mit mindestens 7 m, 3,2 sm nordwestlich, und Écueil de la Salamandre mit mindestens 4 m, 2 sm nordnordwestlich. Über dem Banc des Kabyles bricht die See bei schlechtem Wetter; beide Untiefen sind oft an Stromkabbelungen zu erkennen. Etwa auf 36°49,2'N, 5°39,4'E liegt ein Wrack.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Île Mansouria Fl W 2,5s, Feuerhöhe 54 m, Tragweite 7 sm, weiße Säule; Hadjret Tafalkout Fl(9) W 15s, Feuerhöhe 21 m, Tragweite 5 sm, weißer Metallmast; Ras Afia Fl R 5s, Feuerhöhe 43 m, Tragweite 18 sm, gelber achteckiger Turm mit roter Kuppel und weißem Wohnhaus, sichtbar 027°–255°.
+Feuer (alle Stand 2025): Île Mansouria Fl.W 2,5 s, Feuerhöhe 54 m, Tragweite 7 sm, weiße Säule; Hadjret Tafalkout Fl(9)W 15 s, Feuerhöhe 21 m, Tragweite 5 sm, weißer Metallmast; Ras Afia Fl.R 5 s, Feuerhöhe 43 m, Tragweite 18 sm, gelber achteckiger Turm mit roter Kuppel und weißem Wohnhaus, sichtbar 027°–255°.

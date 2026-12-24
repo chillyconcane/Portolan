@@ -40,4 +40,4 @@ Cap Roux, 8,5 sm ostnordöstlich von El Kala, ist an den rötlichen Kliffs seine
 
 Ras Tabarqah (Cap Tabarka), 6 sm ostnordöstlich von Cap Roux auf tunesischer Seite, besteht aus zerklüfteten grauen Kliffs mit vorgelagerten Felsen; dicht westlich steht ein markantes weißes Haus auf einem Küstenhügel. Die 95 m hohe Insel Jazirat Tabarqah, 0,2 sm vor der Küste und 0,7 sm ostsüdöstlich des Kaps, trägt eine Burgruine mit einem Feuer und ist an ihrem Südende über einen Steindamm mit dem Festland verbunden.
 
-Feuer (Stand 2025): Jazirat Tabarqah Fl W 5s, Feuerhöhe 72 m, Tragweite 17 sm, weißer Turm.
+Feuer (Stand 2025): Jazirat Tabarqah Fl.W 5 s, Feuerhöhe 72 m, Tragweite 17 sm, weißer Turm.

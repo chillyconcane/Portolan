@@ -1,0 +1,115 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+  - sec-03-01-ueberblick
+  - sec-03-02-djen-djen
+  - sec-04-01-ueberblick
+  - sec-04-02-skikda-und-port-methanier
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:40'
+  commit: 00bf3445ca727b53b3f98f05b02a026c71eb8768
+  digests:
+    sec-02-01-ueberblick: sha256:fc79f751b0b61060
+    sec-02-02-bejaia-reede-hafen-und-schwell: sha256:ac8f59e0c5f9d849
+    sec-03-01-ueberblick: sha256:5179b4d9faa320fa
+    sec-03-02-djen-djen: sha256:5f75b87a4d796828
+    sec-04-01-ueberblick: sha256:5a9b917600b5cd26
+    sec-04-02-skikda-und-port-methanier: sha256:1722e2df8518094c
+    sec-05-01-ueberblick: sha256:de9ea8b95a950029
+    sec-06-01-ueberblick: sha256:8aa0bd97197d67b6
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 4
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  - sec-05-02-hafen-und-datierte-tiefen
+  - sec-06-02-bis-zur-grenze
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:40'
+  commit: 00bf3445ca727b53b3f98f05b02a026c71eb8768
+  digests:
+    sec-01-01-ueberblick: sha256:5c0a463ded6df41d
+    sec-01-02-azeffoun-und-die-felsige-kueste: sha256:25481d170584c089
+    sec-05-02-hafen-und-datierte-tiefen: sha256:072260b7b5d1f13b
+    sec-06-02-bis-zur-grenze: sha256:bca9225eca511d4f
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 4
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  - sec-02-01-ueberblick
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+  - sec-03-01-ueberblick
+  - sec-03-02-djen-djen
+  - sec-04-01-ueberblick
+  - sec-04-02-skikda-und-port-methanier
+  - sec-05-01-ueberblick
+  - sec-05-02-hafen-und-datierte-tiefen
+  - sec-06-01-ueberblick
+  - sec-06-02-bis-zur-grenze
+  date: '2026-12-24'
+  result: passed
+  time: '22:40'
+  commit: 00bf3445ca727b53b3f98f05b02a026c71eb8768
+  digests:
+    sec-01-01-ueberblick: sha256:5c0a463ded6df41d
+    sec-01-02-azeffoun-und-die-felsige-kueste: sha256:25481d170584c089
+    sec-02-01-ueberblick: sha256:fc79f751b0b61060
+    sec-02-02-bejaia-reede-hafen-und-schwell: sha256:ac8f59e0c5f9d849
+    sec-03-01-ueberblick: sha256:5179b4d9faa320fa
+    sec-03-02-djen-djen: sha256:5f75b87a4d796828
+    sec-04-01-ueberblick: sha256:5a9b917600b5cd26
+    sec-04-02-skikda-und-port-methanier: sha256:1722e2df8518094c
+    sec-05-01-ueberblick: sha256:de9ea8b95a950029
+    sec-05-02-hafen-und-datierte-tiefen: sha256:072260b7b5d1f13b
+    sec-06-01-ueberblick: sha256:8aa0bd97197d67b6
+    sec-06-02-bis-zur-grenze: sha256:bca9225eca511d4f
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 4
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  - sec-02-01-ueberblick
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+  - sec-03-01-ueberblick
+  - sec-03-02-djen-djen
+  - sec-04-01-ueberblick
+  - sec-04-02-skikda-und-port-methanier
+  - sec-05-01-ueberblick
+  - sec-05-02-hafen-und-datierte-tiefen
+  - sec-06-01-ueberblick
+  - sec-06-02-bis-zur-grenze
+  date: '2026-12-24'
+  result: passed
+  time: '22:40'
+  commit: 00bf3445ca727b53b3f98f05b02a026c71eb8768
+  digests:
+    sec-01-01-ueberblick: sha256:5c0a463ded6df41d
+    sec-01-02-azeffoun-und-die-felsige-kueste: sha256:25481d170584c089
+    sec-02-01-ueberblick: sha256:fc79f751b0b61060
+    sec-02-02-bejaia-reede-hafen-und-schwell: sha256:ac8f59e0c5f9d849
+    sec-03-01-ueberblick: sha256:5179b4d9faa320fa
+    sec-03-02-djen-djen: sha256:5f75b87a4d796828
+    sec-04-01-ueberblick: sha256:5a9b917600b5cd26
+    sec-04-02-skikda-und-port-methanier: sha256:1722e2df8518094c
+    sec-05-01-ueberblick: sha256:de9ea8b95a950029
+    sec-05-02-hafen-und-datierte-tiefen: sha256:072260b7b5d1f13b
+    sec-06-01-ueberblick: sha256:8aa0bd97197d67b6
+    sec-06-02-bis-zur-grenze: sha256:bca9225eca511d4f
+  report: editorial/lektorat-rundumpruefung-2026-12-24.md
+  notes: 4

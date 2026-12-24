@@ -34,7 +34,7 @@ Ras Filfila (Felfelah), 8 sm ostnordöstlich von Port Méthanier, besteht aus Fe
 
 Der Oued el Kebir mündet 9 sm nordöstlich von Ras Filfila; seine Mündung ist von Westen gut zu sehen. Die Pointe de Sidi Bou Merouane, 1,5 sm nördlich davon, ist von unreinem Grund gesäumt; dicht südlich steht das Feuer El Mersa. Auf der Reede, die die Spitze etwas schützt, ankern Fahrzeuge mit Ortskenntnis; der Nordwestteil ist mit Felsen durchsetzt.
 
-Feuer (Stand 2025): El Mersa Iso W 4s, Feuerhöhe 10 m, Tragweite 10 sm, weißer Mast.
+Feuer (Stand 2025): El Mersa Iso.W 4 s, Feuerhöhe 10 m, Tragweite 10 sm, weißer Mast.
 
 ### Cap de Fer
 
@@ -42,7 +42,7 @@ Cap de Fer, 17 sm nordöstlich von Skikda, ist eines der hervorstehendsten Kaps 
 
 Große Schiffe finden südlich des Kaps etwa 0,7 sm vor der Küste guten Schutz gegen Ostwind und ankern auf 30 m. Der Grund besteht meist aus Schlamm, Muscheln und Korallen, stellenweise aus Fels und Kies.
 
-Feuer (Stand 2025): Cap de Fer Fl(3) W 15s, Feuerhöhe 65 m, Tragweite 22 sm, weißer Turm mit gelber Laterne, sichtbar 312°–254°.
+Feuer (Stand 2025): Cap de Fer Fl(3)W 15 s, Feuerhöhe 65 m, Tragweite 22 sm, weißer Turm mit gelber Laterne, sichtbar 312°–254°.
 
 #### Küste bis Cap Takouch
 
@@ -56,19 +56,19 @@ Die Seiche du Cap Takouch, ein felsiges Untiefenplateau mit mindestens 13 m, lie
 
 Der kegelförmige, 545 m hohe Sidi Yahia, 2 sm südsüdwestlich des Kaps, trägt einen Marabout-Turm. Der oben flache Kegelberg Sidi Benout (538 m), 0,7 sm landeinwärts und 4 sm südöstlich des Kaps, trägt einen weißen Marabout-Turm.
 
-Feuer (Stand 2025): Cap Takouch Oc WR 4s, Feuerhöhe 128 m, Tragweite weiß 8 sm, rot 5 sm, weißer Turm mit schwarzer Laterne, weiß 140°–278°, rot bis 290°, weiß bis 320°.
+Feuer (Stand 2025): Cap Takouch Oc.WR 4 s, Feuerhöhe 128 m, Tragweite weiß 8 sm, rot 5 sm, weißer Turm mit schwarzer Laterne, weiß 140°–278°, rot bis 290°, weiß bis 320°.
 
 ### Chetaïbi
 
 Die Baie de Takouch liegt zwischen der Île Djezira und La Pointe Percée, 2 sm südsüdöstlich. Am Buchtende liegt das Dorf Mersa Takouch (Chetaïbi) mit einem kleinen Hafen zwischen zwei nach Süden reichenden Molen; der 125 m lange Kai dazwischen hat 5 bis 6 m Wassertiefe. Die Bucht bietet ausgezeichneten Schutz gegen Westwind, Nordost- und Ostwind schicken aber schwere See und Schwell hinein. Geankert wird auf 10 bis 20 m westlich der Dorfkirche.
 
-Feuer (alle Stand 2025): Westmole, Kopf Fl(4) R 4s, Feuerhöhe 12 m, Tragweite 8 sm; Ostmole, Kopf Oc(2) G 6s, Feuerhöhe 12 m, Tragweite 8 sm.
+Feuer (alle Stand 2025): Westmole, Kopf Fl(4)R 4 s, Feuerhöhe 12 m, Tragweite 8 sm; Ostmole, Kopf Oc(2)G 6 s, Feuerhöhe 12 m, Tragweite 8 sm.
 
 ### Cap Matfouch und Roche Akeine
 
 Das rötliche Cap Matfouch (Cap Akeine), 6 sm südöstlich von Cap Takouch, wird von einem 571 m hohen Hügel überragt. Die befeuerte Roche Akeine liegt 0,5 sm nördlich des Kaps und hat mehrere Felsköpfe, einer davon in Höhe der Wasseroberfläche.
 
-Feuer (Stand 2025): Roche Akcine Fl(2) W 6s, Feuerhöhe 16 m, Tragweite 8 sm, Einzelgefahrenzeichen, sichtbar 054°–324°.
+Feuer (Stand 2025): Roche Akeine (im Feuerverzeichnis Roche Akcine) Fl(2)W 6 s, Feuerhöhe 16 m, Tragweite 8 sm, Einzelgefahrenzeichen, sichtbar 054°–324°.
 
 ### Cap du Pain de Sucre
 
