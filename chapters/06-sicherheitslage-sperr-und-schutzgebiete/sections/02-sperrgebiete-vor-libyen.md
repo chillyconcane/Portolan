@@ -29,9 +29,11 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Textvorschläge Q6 15.12.2026 (Issue #2308):** Gebiete A und B als Minengebiete gekennzeichnet nach Pub. 140 (Stand 2026), Libyen PDF-S. 425–426 („Mines have been reported“); C und D sind Sperrgebiete. Satz zur Geltung aus der Tabellenzeile D als eigener Absatz gesetzt (V1, Projektordner `quellen-abgleich/q6-west-b.md`).
 
+**Pub.-Verweise 24.12.2026:** Bezug auf Pub. 132 (2020, Stand 2024) im Text auf die 17. Aufl. 2026 umgestellt. Pub. 132 (2026), Abschn. 1.1, S. 2, nennt die Zonen A bis D mit denselben Eckpunkten wie die Tabelle (auf ganze Minuten gerundet; am Auszug geprüft). Keine Freigabe.
+
 ## Manuskript
 
-Vor Libyen sind vier Sperrgebiete erklärt, die Zonen A bis D (Stand 2024). A und B liegen vor Tripolis und waren früher als Minengebiete gemeldet, C liegt in der Großen Syrte, D westlich von Tripolis. Die Eckpunkte stehen hier gerundet auf ganze Minuten; maßgeblich sind die Seekarte und die Nachrichten für Seefahrer.
+Vor Libyen sind vier Sperrgebiete erklärt, die Zonen A bis D (Stand 2026). A und B liegen vor Tripolis und waren früher als Minengebiete gemeldet, C liegt in der Großen Syrte, D westlich von Tripolis. Die Eckpunkte stehen hier gerundet auf ganze Minuten; maßgeblich sind die Seekarte und die Nachrichten für Seefahrer.
 
 | Gebiet | Lage | Ausdehnung etwa |
 |---|---|---|
