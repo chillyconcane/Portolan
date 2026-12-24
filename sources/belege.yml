@@ -74,3 +74,16 @@ belege:
   certainty: likely
   sections:
   - sec-03-02-reede-und-verkehrsraeume
+- id: bel-0012
+  src: src-decret-rn-iles-cap-corse-2017
+  claim: 'Schutzinseln am Kap: Umfang des Reservats, Landeverbot, Annäherung 10 m, Fischerei, Ankern, Überflug 300 m, Biwak und Feuer'
+  locator: Art. 1, 7, 10, 14 bis 17
+  certainty: confirmed
+  sections:
+  - sec-02-02-schutzinseln-am-kap
+- id: bel-0013
+  src: src-seaseek-capense
+  claim: 'Schutzinseln am Kap: Capense liegt vor dem Hafen von Centuri und schützt ihn gegen Süd bis Südwest'
+  certainty: likely
+  sections:
+  - sec-02-02-schutzinseln-am-kap
