@@ -76,3 +76,72 @@ checks:
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   note: Q2.3 Vollbehandlung 24.12.2026
   notes: 13
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-propriano
+  - sec-02-01-ueberblick
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  - sec-02-03-ergaenzende-amtliche-einordnung
+  - sec-03-02-lava-und-sagone
+  date: '2026-12-24'
+  result: passed
+  time: '22:22'
+  commit: 62d993076c52abe588196f088bb4adbf35e6f526
+  digests:
+    sec-01-01-ueberblick: sha256:accce92d03eed56e
+    sec-01-02-propriano: sha256:6022df2a5fabd4ce
+    sec-02-01-ueberblick: sha256:d40fab61e8241a04
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:f78f70b79a94cc53
+    sec-02-03-ergaenzende-amtliche-einordnung: sha256:dd65c39628a34a98
+    sec-03-02-lava-und-sagone: sha256:d5c4727b3db1bbe9
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  note: Q2.4 Vollbehandlung 24.12.2026, Nachprüfung nach Umsetzung
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-propriano
+  - sec-02-01-ueberblick
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  - sec-02-03-ergaenzende-amtliche-einordnung
+  - sec-03-02-lava-und-sagone
+  date: '2026-12-24'
+  result: passed
+  time: '22:22'
+  commit: 62d993076c52abe588196f088bb4adbf35e6f526
+  digests:
+    sec-01-01-ueberblick: sha256:accce92d03eed56e
+    sec-01-02-propriano: sha256:6022df2a5fabd4ce
+    sec-02-01-ueberblick: sha256:d40fab61e8241a04
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:f78f70b79a94cc53
+    sec-02-03-ergaenzende-amtliche-einordnung: sha256:dd65c39628a34a98
+    sec-03-02-lava-und-sagone: sha256:d5c4727b3db1bbe9
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  note: Q2.4 Vollbehandlung 24.12.2026, Nachprüfung nach Umsetzung
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-propriano
+  - sec-02-01-ueberblick
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  - sec-02-03-ergaenzende-amtliche-einordnung
+  - sec-03-02-lava-und-sagone
+  date: '2026-12-24'
+  result: passed
+  time: '22:22'
+  commit: 62d993076c52abe588196f088bb4adbf35e6f526
+  digests:
+    sec-01-01-ueberblick: sha256:accce92d03eed56e
+    sec-01-02-propriano: sha256:6022df2a5fabd4ce
+    sec-02-01-ueberblick: sha256:d40fab61e8241a04
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:f78f70b79a94cc53
+    sec-02-03-ergaenzende-amtliche-einordnung: sha256:dd65c39628a34a98
+    sec-03-02-lava-und-sagone: sha256:d5c4727b3db1bbe9
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  note: Q2.4 Vollbehandlung 24.12.2026, Nachprüfung nach Umsetzung
+  notes: 0
