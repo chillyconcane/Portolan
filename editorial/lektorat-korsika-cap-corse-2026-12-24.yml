@@ -5,8 +5,8 @@ befunde:
   art: aufbau
   schweregrad: wesentlich
   befund: 'Ausführlichkeit: strecken. Landeverbot, Annäherungsverbot (10 m), Fischereiverbot, Überflugverbot unter 300 m, Biwak- und Feuerverbot, Fläche und Lage von Capense fehlen; Abschnitt hat rund 100 Wörter.'
-  richtung: 'Q2.4 (Opus): aus der DREAL-Seite (`src-dreal-cap-corse`) und Pub. 131 11.4 belegbare Angaben ergänzen, nie Fülltext; Lage von Capense angeben.'
-  status: offen
+  richtung: 'Q2.4 (Opus): aus der DREAL-Seite (`src-dreal-cap-corse`) und Pub. 131 11.4 belegbare Angaben ergänzen, nie Fülltext; Lage von Capense angeben. Umgesetzt in Q2.4 am 24.12.2026 (editorial/lektorat-korsika-cap-corse-q2-4-2026-12-24.md).'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
