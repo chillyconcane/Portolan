@@ -44,6 +44,6 @@ Kein Abschnitt hat den Befund „strecken“.
 - Strukturlektorat mit Ausführlichkeit: Kapitel 2 und 4 bestanden; Kapitel 1, 3, 5 und 6 bestanden mit Hinweisen (b-001, b-002, b-003, b-004).
 - Sprachlektorat: alle sechs Kapitel bestanden (Stimme einheitlich, keine KI-Muster, keine Dreierreihen, keine Moral am Absatzende).
 - Schlusskorrektur: alle sechs Kapitel bestanden nach den Korrekturen oben.
-- Bandbeschreibung (`project.description`, `description_short`): 420 Zeichen, ohne interne Hinweise und Platzhalter; Orte, Feuer und Gefahren stimmen mit dem Buch überein; nach einer Korrektur geprüft ohne Befund.
+- Bandbeschreibung (`project.description`, `description_short`): 440 Zeichen, ohne interne Hinweise und Platzhalter; Orte, Feuer und Gefahren stimmen mit dem Buch überein; nach einer Korrektur geprüft ohne Befund.
 
 Nicht getan: Abschlüsse (Q7.5). Alle Abschnitte bleiben offen (Status revision), weil die Ergebnisse Hinweise tragen und die Faktenpunkte aus Q7.2 noch nicht abgeschlossen sind.

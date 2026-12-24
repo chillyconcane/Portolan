@@ -1,0 +1,255 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kavanas-stavros-und-strymon
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:48'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-01-01-ueberblick: sha256:75fd8c25cb3c601e
+    sec-01-02-kavanas-stavros-und-strymon: sha256:9e15f7a4b5df9a29
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 1
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kavanas-stavros-und-strymon
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-01-01-ueberblick: sha256:75fd8c25cb3c601e
+    sec-01-02-kavanas-stavros-und-strymon: sha256:9e15f7a4b5df9a29
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kavanas-stavros-und-strymon
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-01-01-ueberblick: sha256:75fd8c25cb3c601e
+    sec-01-02-kavanas-stavros-und-strymon: sha256:9e15f7a4b5df9a29
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-02-01-ueberblick: sha256:763439a346bb7ff8
+    sec-02-02-wetter-und-vorgelagerte-anlagen: sha256:6b59bd99dbf0fc62
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-02-01-ueberblick: sha256:763439a346bb7ff8
+    sec-02-02-wetter-und-vorgelagerte-anlagen: sha256:6b59bd99dbf0fc62
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-02-01-ueberblick: sha256:763439a346bb7ff8
+    sec-02-02-wetter-und-vorgelagerte-anlagen: sha256:6b59bd99dbf0fc62
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  - sec-03-02-nestos-und-kuestenbaenke
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-03-01-ueberblick: sha256:86d354c9f6c87477
+    sec-03-02-nestos-und-kuestenbaenke: sha256:74030df8517b3994
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 1
+- id: pr-008
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  - sec-03-02-nestos-und-kuestenbaenke
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-03-01-ueberblick: sha256:86d354c9f6c87477
+    sec-03-02-nestos-und-kuestenbaenke: sha256:74030df8517b3994
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  - sec-03-02-nestos-und-kuestenbaenke
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-03-01-ueberblick: sha256:86d354c9f6c87477
+    sec-03-02-nestos-und-kuestenbaenke: sha256:74030df8517b3994
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-limenaria-und-prinos
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-04-01-ueberblick: sha256:1ab8b686ed6a5ff6
+    sec-04-02-limenaria-und-prinos: sha256:636f8fc0eee003a9
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 0
+- id: pr-011
+  kind: language
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-limenaria-und-prinos
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-04-01-ueberblick: sha256:1ab8b686ed6a5ff6
+    sec-04-02-limenaria-und-prinos: sha256:636f8fc0eee003a9
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-limenaria-und-prinos
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-04-01-ueberblick: sha256:1ab8b686ed6a5ff6
+    sec-04-02-limenaria-und-prinos: sha256:636f8fc0eee003a9
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-013
+  kind: structure
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-05-01-ueberblick: sha256:be18b50e303034e7
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 1
+- id: pr-014
+  kind: language
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-05-01-ueberblick: sha256:be18b50e303034e7
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-015
+  kind: proofreading
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-05-01-ueberblick: sha256:be18b50e303034e7
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-016
+  kind: structure
+  scope:
+  - sec-06-01-ueberblick
+  - sec-06-02-reede-und-unsichere-wetterlagen
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-06-01-ueberblick: sha256:ce1d85ce9d6f120e
+    sec-06-02-reede-und-unsichere-wetterlagen: sha256:0151c5e4058ea9f5
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 1
+- id: pr-017
+  kind: language
+  scope:
+  - sec-06-01-ueberblick
+  - sec-06-02-reede-und-unsichere-wetterlagen
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-06-01-ueberblick: sha256:ce1d85ce9d6f120e
+    sec-06-02-reede-und-unsichere-wetterlagen: sha256:0151c5e4058ea9f5
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 1
+- id: pr-018
+  kind: proofreading
+  scope:
+  - sec-06-01-ueberblick
+  - sec-06-02-reede-und-unsichere-wetterlagen
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9fcc3e21bbb455aee264b6bcda0d0a5b073594fe
+  digests:
+    sec-06-01-ueberblick: sha256:ce1d85ce9d6f120e
+    sec-06-02-reede-und-unsichere-wetterlagen: sha256:0151c5e4058ea9f5
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 1
