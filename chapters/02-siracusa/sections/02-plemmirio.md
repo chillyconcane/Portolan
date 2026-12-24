@@ -41,3 +41,7 @@ Gelbe Markierungsfeuer nördlich und südlich: Fl Y 4s, 5 m, 3 sm (Stand 2025).
 Die Baia di Ognina öffnet sich zwischen Capo Murro di Porco und Capo Ognina, 4 sm WSW. Capo Ognina trägt unauffällige Turmruinen, ein von Süden sichtbarer Turm steht 1 sm WNW davon. Die Ufer sind felsig, ganz innen liegt eine Sandbucht. Die Bucht schützt bei Wind aus N und W; im Nordteil wird auf 24 m über gut haltendem Schlick und Sand geankert. Jedes Jahr werden in der Bucht Thunfischnetze ausgelegt. Vom Südteil der Bucht reicht wegen Seekabeln ein Ankerverbotsgebiet seewärts, das in der Karte steht.
 
 Ognina Feuer: Iso W 2s, 5 m, 2 sm (Stand 2025).
+
+### Regeln im Meeresschutzgebiet
+
+Im Meeresschutzgebiet Plemmirio ist das Ankern nach dem Faltblatt der Verwaltung verboten, um den Seegrasgrund zu schützen. Stattdessen liegen auf beiden Seiten Bojen, die nur mit vorheriger Genehmigung benutzt werden dürfen; das Entgelt richtet sich nach der Länge des Fahrzeugs. In Zone A dürfen nur Boote der zugelassenen Tauchzentren festmachen. Zonengrenzen, Gebühren und Buchungsweg nennt das Buch nicht.
