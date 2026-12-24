@@ -26,7 +26,7 @@ Befeuertes Inselchen vor Kap Papadia; Toroni als kleiner Einschnitt für ortskun
 
 ### Kap Papadia
 
-Kap Papadia, 6,7 sm nordwestlich von Kap Ambelos, ist die Südspitze einer kleinen Halbinsel. Dicht vor dem Kap liegt ein Inselchen mit einem Sektorenfeuer, Fl WR 3s, 7 m, 5/3 sm (Stand 2025).
+Kap Papadia, 6,7 sm nordwestlich von Kap Ambelos, ist die Südspitze einer kleinen Halbinsel. Dicht vor dem Kap liegt ein Inselchen mit einem Sektorenfeuer, Fl.WR 3 s, 7 m, 5/3 sm (Stand 2025).
 
 ### Toroni
 
@@ -42,4 +42,4 @@ Kap Kastro, 13 sm nordnordwestlich von Kap Papadia, hat Felsen vor sich. Eine Ba
 
 ### Skala Gerakini
 
-Am Kopf des Golfs liegt das Erzterminal Skala Gerakini (40°16′N 23°26′E) mit einer Fabrik dicht am Ufer und einem kleinen Leichterpier; der Pierkopf zeigt zwei rote Festfeuer übereinander, 8 m, 3 sm (Stand 2025). Schiffe ankern auf 10 m rund 0,2 sm nordnordöstlich des Piers und laden aus Leichtern. 1,5 sm nordwestlich lässt sich auf 22 m dicht südlich des Piers von Skala Kalivia ankern. Lotsen sind nicht vorgeschrieben, kommen aber auf Anforderung aus Thessaloniki; der Hafen hört UKW-Kanal 7 und 12 ab.
+Am Kopf des Golfs liegt das Erzterminal Skala Gerakini (40°16′N 23°26′E) mit einer Fabrik dicht am Ufer und einem kleinen Leichterpier; der Pierkopf zeigt zwei rote Festfeuer übereinander, 8 m, 3 sm (Stand 2025). Schiffe ankern auf 10 m rund 0,2 sm nordnordöstlich des Piers und laden aus Leichtern. 1,5 sm nordwestlich lässt sich auf 22 m dicht südlich des Piers von Skala Kalivia ankern. Lotsen sind nicht vorgeschrieben, kommen aber auf Anforderung aus Thessaloniki; der Hafen hört UKW 7 und 12 ab.

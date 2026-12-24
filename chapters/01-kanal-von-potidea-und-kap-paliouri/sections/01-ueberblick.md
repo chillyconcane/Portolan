@@ -34,8 +34,8 @@ Der Ort Potidea liegt an der Nordseite der östlichen Kanaleinfahrt, 26 sm nordw
 
 ### Nea Moudania
 
-Nea Moudania, 3,2 sm nordnordwestlich der westlichen Kanaleinfahrt, hat einen kleinen Hafen hinter einer Mole; er hört UKW-Kanal 12 und 19 ab. Nea Moudania ist amtliche Grenzübergangsstelle der EU; hier kann einklarieren, wer aus einem Drittstaat kommt.
+Nea Moudania, 3,2 sm nordnordwestlich der westlichen Kanaleinfahrt, hat einen kleinen Hafen hinter einer Mole; er hört UKW 12 und 19 ab. Nea Moudania ist amtliche Grenzübergangsstelle der EU; hier kann einklarieren, wer aus einem Drittstaat kommt.
 
 ### Sani
 
-An der Westküste Kassandras liegt die Sani Marina (40°05,8′N 23°18,4′E); ihr Molenkopf zeigt Q G, 7 m, 3 sm (Stand 2025). Tiefen und Liegeplätze der Marina sind nicht belegt (Stand 12/2026).
+An der Westküste Kassandras liegt die Sani Marina (40°05,8′N 23°18,4′E); ihr Molenkopf zeigt Q.G, 7 m, 3 sm (Stand 2025). Tiefen und Liegeplätze der Marina sind nicht belegt (Stand 12/2026).

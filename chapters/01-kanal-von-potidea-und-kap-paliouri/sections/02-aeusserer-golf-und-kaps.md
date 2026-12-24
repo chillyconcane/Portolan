@@ -30,7 +30,7 @@ Der Toronäische Golf (Golf von Kassandra, 39°56′N 23°50′E) liegt zwischen
 
 ### Kap Paliouri
 
-Kap Paliouri (39°55′N 23°45′E) ist die niedrige Südostspitze Kassandras, der ein gefährlicher Felsen vorliegt. Das Feuer an der Westseite der Einfahrt zeigt Fl W 4s, 20 m, 7 sm (Stand 2025).
+Kap Paliouri (39°55′N 23°45′E) ist die niedrige Südostspitze Kassandras, der ein gefährlicher Felsen vorliegt. Das Feuer an der Westseite der Einfahrt zeigt Fl.W 4 s, 20 m, 7 sm (Stand 2025).
 
 ### Soulina
 
@@ -42,7 +42,7 @@ Nea Fokea liegt 2,8 sm nordwestlich von Kap Soulina; ein auffälliger Turm, von 
 
 ### Kap Kassandra
 
-Kap Kassandra (39°57′N 23°21′E), die Südwestspitze der Halbinsel, ist ein niedriges Vorgebirge, das von weitem wie eine Insel aussieht. Das Feuer steht auf einem achteckigen Turm mit Wohnhaus 0,7 sm nordöstlich der Spitze und zeigt Fl(2) W 15s, 19 m, 24 sm (Stand 2025). Bei Wind zwischen Nordwest und Nordost ankert man ostsüdöstlich des Feuers auf 24 m feinem Sand und Muscheln. Bei ablandigem Wind lässt sich auch rund 1,5 sm nordnordöstlich des Feuers auf 22 m Schlick ankern; der Grund ist dort uneben, und die Tiefen nehmen zur Küste rasch ab.
+Kap Kassandra (39°57′N 23°21′E), die Südwestspitze der Halbinsel, ist ein niedriges Vorgebirge, das von weitem wie eine Insel aussieht. Das Feuer steht auf einem achteckigen Turm mit Wohnhaus 0,7 sm nordöstlich der Spitze und zeigt Fl(2)W 15 s, 19 m, 24 sm (Stand 2025). Bei Wind zwischen Nordwest und Nordost ankert man ostsüdöstlich des Feuers auf 24 m feinem Sand und Muscheln. Bei ablandigem Wind lässt sich auch rund 1,5 sm nordnordöstlich des Feuers auf 22 m Schlick ankern; der Grund ist dort uneben, und die Tiefen nehmen zur Küste rasch ab.
 
 ### Kap Pirgos
 
