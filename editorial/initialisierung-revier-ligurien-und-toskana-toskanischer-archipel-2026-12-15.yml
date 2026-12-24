@@ -18,6 +18,7 @@ befunde:
     nur allgemein beschrieben; Grenzen nur in Parkkarten.
   richtung: 'Nachlauf: Parkkarten und Regeln für Capraia und Gorgona lesen; Liegeplätze Porto di Capraia ergänzen.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -42,6 +43,7 @@ befunde:
     sm aus Pub. 131 gegen heutige Zonierung abgleichen.
   richtung: 'Nachlauf: Parkkarte Giannutri lesen und Korridore beschreiben.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-006
   abschnitt: book
   art: fakt
