@@ -6,9 +6,9 @@ befunde:
   schweregrad: gering
   befund: Kleine Yachthäfen zwischen Cap Gros und Vilanova (Roda de Berà, Segur de Calafell, Cunit u. a.) nur pauschal erwähnt;
     Feuer in Pub. 113 vorhanden.
-  richtung: Häfen mit Feuern, Tiefen und Funk ergänzen.
+  richtung: 'Häfen mit Feuern, Tiefen und Funk ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Ergänzt: Feuer aus Pub. 113 (Nr. 5705, 5706, 5707) und Betreiberangaben (Ports de la Generalitat) für Torredembarra, Roda de Berà und Segur de Calafell. Nicht ermittelt: Tiefen und Funk für Cunit, weitere kleine Häfen der Küste.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -22,14 +22,14 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Lotsenübernahme Nordeinfahrt: Pub. 131 (2025) 41°20,7′ N, frühere Textfassung (Stand August 2026) 41°20,8′ N.'
-  richtung: Gegen aktuelle Bekanntmachung der Lotsen Barcelona prüfen.
+  richtung: 'Gegen aktuelle Bekanntmachung der Lotsen Barcelona prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Ausgabe 2025) nennt 41°20,7′N, die berichtigte Abgleichsfassung (Stand 27.08.2026) 41°20,8′N; im Text die jüngere Angabe übernommen. Eine amtliche Bekanntmachung der Lotsen Barcelona wurde nicht gefunden.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
   art: fakt
   schweregrad: gering
   befund: Feuer der Yachthäfen Sitges, Vallbona und Ginesta nicht eingetragen; Zuordnung Pub. 113 Nr. 5745–5747 unsicher.
-  richtung: Mit Seekarte zuordnen und ergänzen.
+  richtung: 'Mit Seekarte zuordnen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Vallbona ergänzt (Pub. 113 Nr. 5745 bis 5747, dort ausdrücklich „Puerto deportivo de Vallbona“). Für Sitges (Aiguadolc) und Port Ginesta steht kein Feuer im Feuerverzeichnis (Nov. 2025) zwischen Nr. 5700 und 5767; Seekarte oder Libro de Faros nötig.'
-  status: offen
+  status: entschieden
