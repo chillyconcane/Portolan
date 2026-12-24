@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der alte Hafen wird durch zwei Molen geschützt und dient Fischerei und Yachten. Garavan liegt nordöstlich als eigener großer Sportboothafen. Die NGA nennt bei gutem Wetter östlich bis südöstlich der alten Einfahrt 10 bis 15 m, weiter außen 20 bis 25 m. Bei auf Ost oder Süd drehendem Wind muss die offene Reede verlassen werden. Ein ausgewiesener Ankerkreis liegt zugleich in einem Wasserflugzeuglandebereich; er ist deshalb kein beliebig nutzbarer Dauerliegeplatz.
+Der alte Hafen wird durch zwei Molen geschützt und dient Fischerei und Yachten. Garavan liegt nordöstlich als eigener Sportboothafen mit umfangreichen Einrichtungen für Yachten. Die NGA nennt bei gutem Wetter östlich bis südöstlich der alten Einfahrt 10 bis 15 m, weiter außen 20 bis 25 m. Große Fahrzeuge müssen die offene Reede verlassen, wenn der Wind auf Ost oder Süd dreht. Ein ausgewiesener Ankerkreis liegt zugleich in einem Wasserflugzeuglandebereich; er ist deshalb kein beliebig nutzbarer Dauerliegeplatz.

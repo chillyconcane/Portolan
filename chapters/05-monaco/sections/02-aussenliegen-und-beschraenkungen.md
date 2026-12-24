@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA nennt östlich der Haupteinfahrt 60 bis 85 m über Schlamm und Sand. Geschützte Lebensgemeinschaften am Grund verlangen das Freihalten bewachsener Flächen; diese Tiefen stellen keine allgemeine Yachtankerempfehlung dar. Vor Fontvieille und dem Heliport bestehen Sperrflächen, bei Larvotto Schutzgebiete mit Verboten für Motorboote, Ankern und Fischerei. Auch vor dem schwimmenden Wellenbrecher ist Ankern nach der Quelle untersagt.
+Die NGA nennt östlich der Haupteinfahrt 60 bis 85 m über Schlamm und Sand. Geschützte Lebensgemeinschaften am Grund verlangen das Freihalten bewachsener Flächen; diese Tiefen stellen keine allgemeine Yachtankerempfehlung dar. Vor Fontvieille und dem Heliport bestehen Sperrflächen, bei Larvotto Schutzgebiete mit Verboten für Motorboote, Ankern und Fischerei. Auch vor dem schwimmenden Wellenbrecher ist Ankern nach der NGA untersagt.

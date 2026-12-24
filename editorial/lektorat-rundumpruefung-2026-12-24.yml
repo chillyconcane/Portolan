@@ -1,0 +1,144 @@
+bericht: editorial/lektorat-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: ton
+  schweregrad: wesentlich
+  befund: Quellenreferat-Stil in allen Abschnitten („Die NGA nennt/beschreibt“), Vorbehalte als Redaktionsnotiz im Fließtext.
+  richtung: Beim Neufassen (INITIAL) als eigene Revierbeschreibung formulieren.
+  status: offen
+- id: b-002
+  abschnitt: book
+  art: aufbau
+  schweregrad: gering
+  befund: Platzhalter „Ziel des Abschnitts“ und „Kurzbeschreibung“ in allen Abschnitten.
+  richtung: Bei Initialisierung/Beschreibung ersetzen.
+  status: offen
+- id: b-003
+  abschnitt: sec-01-02-ankern-und-cap-dantibes
+  art: aufbau
+  schweregrad: gering
+  befund: „Redaktionsstand“ und „Positionsangaben“ sind bandweite Hinweise, stehen nur in 1.2.
+  richtung: Im Bandvorspann bündeln.
+  status: offen
+- id: b-004
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 1.1: strecken. Es fehlen belegbare Angaben der Pub. 131: Häfen Moure-Rouge, Golfe-Juan, Gallice, Juan-les-Pins, Hovercraft-Fahrwasser, Strömung (Pub. 131 9.60).'
+  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q1.4).
+  status: offen
+- id: b-005
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 2.1: strecken. Es fehlen belegbare Angaben der Pub. 131: Lotsenfunk, Gezeiten, Ankerverbot über 20 m südlich Cap d’Antibes (9.64).'
+  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q1.4).
+  status: offen
+- id: b-006
+  abschnitt: sec-02-02-baie-des-anges-und-var-muendung
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 2.2: strecken. Es fehlen belegbare Angaben der Pub. 131: Marina Baie des Anges, Saint-Laurent-du-Var, Erkennungsmerkmale der Var-Mündung (9.65, 9.66).'
+  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q1.4).
+  status: offen
+- id: b-007
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 3.1: strecken. Es fehlen belegbare Angaben der Pub. 131: Wasserstandsschwankung, Landmarken (9.67).'
+  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q1.4).
+  status: offen
+- id: b-008
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 4.1: strecken. Es fehlen belegbare Angaben der Pub. 131: Tempo 5 kn, Segler ohne Vorrang, Sperrzonen, Häfen Villefranche (9.68, 9.69).'
+  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q1.4).
+  status: offen
+- id: b-009
+  abschnitt: sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 4.2: strecken. Es fehlen belegbare Angaben der Pub. 131: Cap Roux, Silva Maris, Èze, Cap d’Ail (9.70, 9.71).'
+  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q1.4).
+  status: offen
+- id: b-010
+  abschnitt: sec-05-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 5.1: strecken. Es fehlen belegbare Angaben der Pub. 131: Gezeitenwerte, Einfahrt, Tiefen, größte Fahrzeuge, Fontvieille, Lotsenpflicht, Hafenmeister (9.72).'
+  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q1.4).
+  status: offen
+- id: b-011
+  abschnitt: sec-06-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit 6.1: strecken. Es fehlen belegbare Angaben der Pub. 131: Verbotszone bei Pointe de la Vieille, Roquebrune (9.73).'
+  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q1.4).
+  status: offen
+- id: b-012
+  abschnitt: sec-03-02-becken-und-geregelte-einfahrt
+  art: aufbau
+  schweregrad: gering
+  befund: „Die Lotsenregelung entspricht dem Stand der NGA-Ausgabe“ nennt keine Regelung.
+  richtung: Inhalt aus Pub. 131 9.67 ergänzen oder Satz streichen.
+  status: offen
+- id: b-013
+  abschnitt: sec-06-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: '„eine Leitung zieht südwärts“: Pub. 131 9.73 nennt eine Abwasserleitung (outfall pipeline) von 0,5 sm.'
+  richtung: Art und Länge ergänzen.
+  status: offen
+  frage: Soll die Leitung als Abwasserleitung mit 0,5 sm genannt werden?
+- id: b-014
+  abschnitt: sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  art: fakt
+  schweregrad: mittel
+  befund: 'Scaletta: Pub. 131 9.70 nennt den Ankerplatz nur für Fahrzeuge mit Ortskenntnis (gute Haltefähigkeit); der Vorbehalt fehlt im Text.'
+  richtung: Vorbehalt „nur mit Ortskenntnis“ ergänzen.
+  status: offen
+  frage: Vorbehalt „nur mit Ortskenntnis“ aufnehmen?
+- id: b-015
+  abschnitt: sec-03-02-becken-und-geregelte-einfahrt
+  art: sprache
+  schweregrad: gering
+  befund: 'Sprachkorrektur umgesetzt: beigesetzten→beigefügten, Handelsschifffunktionen, Lotsensatz.'
+  richtung: Im PR umgesetzt.
+  status: erledigt
+- id: b-016
+  abschnitt: sec-04-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: 'Sprachkorrektur umgesetzt: Redaktionsvoice, Zonenweisung.'
+  richtung: Im PR umgesetzt.
+  status: erledigt
+- id: b-017
+  abschnitt: sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  art: sprache
+  schweregrad: gering
+  befund: 'Sprachkorrektur umgesetzt: „damalige Tiefgänge“.'
+  richtung: Im PR umgesetzt.
+  status: erledigt
+- id: b-018
+  abschnitt: sec-05-02-aussenliegen-und-beschraenkungen
+  art: sprache
+  schweregrad: gering
+  befund: 'Sprachkorrektur umgesetzt: „nach der Quelle“→„nach der NGA“.'
+  richtung: Im PR umgesetzt.
+  status: erledigt
+- id: b-019
+  abschnitt: sec-06-02-haefen-und-wetterabhaengige-reede
+  art: sprache
+  schweregrad: gering
+  befund: 'Sprachkorrektur umgesetzt: Garavan: „großer“ → umfangreiche Einrichtungen (Pub. 131 9.74).'
+  richtung: Im PR umgesetzt.
+  status: erledigt
+- id: b-020
+  abschnitt: sec-06-02-haefen-und-wetterabhaengige-reede
+  art: sprache
+  schweregrad: gering
+  befund: 'Sprachkorrektur umgesetzt: Reede: nur große Fahrzeuge müssen bei Ost/Süd weichen (9.74).'
+  richtung: Im PR umgesetzt.
+  status: erledigt
