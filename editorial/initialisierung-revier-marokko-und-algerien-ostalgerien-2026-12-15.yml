@@ -6,26 +6,31 @@ befunde:
   schweregrad: wesentlich
   befund: 'Gesperrte Küstenzone zwischen 3°15''E und 4°10''E: Pub. 131 (7.1) nennt 1996 und Stand Dezember 2019; die Längengrenze
     des Korridors nach Zemmouri ist in der Quelle abgeschnitten (nur 3°33,5''E). Heutiger Stand und Geltung für Yachten offen.'
-  richtung: Aktuelle NAVAREA-III-Warnungen und algerische Bekanntmachungen prüfen; Korridorgrenze Zemmouri aus Karte ergänzen;
-    mit Band Von Ténès bis Algier und Grundlagenband abstimmen.
-  status: offen
+  richtung: 'Aktuelle NAVAREA-III-Warnungen und algerische Bekanntmachungen prüfen; Korridorgrenze Zemmouri aus Karte ergänzen;
+    mit Band Von Ténès bis Algier und Grundlagenband abstimmen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Keine aktuelle
+    NAVAREA-III-Warnung gefunden; Geltung und Korridorgrenze nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet. Befund
+    geschlossen.'
+  status: entschieden
 - id: b-002
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
   befund: Für die Häfen des Bandes fehlen Angaben zu Liegeplätzen, Einklarierung und Versorgung für Sportboote; die Seehandbücher
     beschreiben Handels-, Öl- und Fischereihäfen.
-  richtung: Im Nachlauf Hafenseiten (Béjaïa, Djen Djen, Annaba) und weitere Quellen zu Sportbootliegeplätzen prüfen; bisherige
-    Hafenquellen wurden mangels Textbezug entfernt.
-  status: offen
+  richtung: 'Im Nachlauf Hafenseiten (Béjaïa, Djen Djen, Annaba) und weitere Quellen zu Sportbootliegeplätzen prüfen; bisherige
+    Hafenquellen wurden mangels Textbezug entfernt. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Absatz „Häfen und Sportboote
+    im Band“ am Ende von 1.1; Liegeplatzangaben nach E11 als nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: Pub. 113 (Nov. 2025) meldet mehrere Feuer als gelöscht oder zeitweise gelöscht (Zemmouri 2025, Cap Bengut, Wellenbrecher
     Dellys, Cap Corbelin, Pointe Djerda 2024).
-  richtung: Aktuellen Betriebsstand vor dem Abschluss mit Navigationswarnungen prüfen.
-  status: offen
+  richtung: 'Aktuellen Betriebsstand vor dem Abschluss mit Navigationswarnungen prüfen. Entschieden 24.12.2026 (Q5.2, Stufe
+    gering, E11): Cap Bengut 2020 laut NAVAREA III unbeleuchtet; heutiger Betriebsstand aller gelöschten Feuer nach E11 nicht
+    belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -33,8 +38,9 @@ befunde:
   befund: Pub. 113 ordnet Cap Corbelin und Azeffoun (Nr. 22340, 22344) unter DELLYS, die Djenet-Mole (Nr. 22362.2) als DELLYS
     / Jetty und die Mole Pointe du Cimetière bei El Kala (Nr. 22166) unter MANZIL BU RUQAYBAH ein; Zuordnung im Text nach
     Position. Zemmouri ist dort als Courbet-Marine geführt.
-  richtung: Zuordnung bei der nächsten Ausgabe gegenprüfen.
-  status: offen
+  richtung: 'Zuordnung bei der nächsten Ausgabe gegenprüfen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Zuordnung bleibt
+    nach Position; ONSM-Liste nicht erreichbar, nach E11 nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -50,6 +56,9 @@ befunde:
   befund: Abschnitt 6.2 enthält mit Ras Tabarqah und Jazirat Tabarqah zwei Orte jenseits der Grenze; sie sind als erste Landmarken
     in Tunesien beschrieben.
   richtung: Mit der Serie Tunesien und Libyen abstimmen, ob die Angaben dort stehen und hier gekürzt werden.
-  frage: 'Geprüft, nicht gekürzt (23.12.2026): Ras Tabarqah und Jazirat Tabarqah stehen im Band Tunesien (Kapitel 1, Tabarka, 1.1) ausführlich und mit Abschn. 7.25 (Pub. 131, S. 141) übereinstimmend; hier bleiben sie als erste Landmarken jenseits der Grenze. Ob die Doppelung bleibt, ist eine redaktionelle Entscheidung, keine Quellenfrage.'
-  quelle: 'Q8a 24.12.2026: Redaktionell entschieden: Ras Tabarqah und Jazirat Tabarqah bleiben in 6.2 als erste Landmarken jenseits der Grenze; Angaben stimmen mit dem Band Tunesien (1.1) und Pub. 131 Abschn. 7.25 überein.'
+  frage: 'Geprüft, nicht gekürzt (23.12.2026): Ras Tabarqah und Jazirat Tabarqah stehen im Band Tunesien (Kapitel 1, Tabarka,
+    1.1) ausführlich und mit Abschn. 7.25 (Pub. 131, S. 141) übereinstimmend; hier bleiben sie als erste Landmarken jenseits
+    der Grenze. Ob die Doppelung bleibt, ist eine redaktionelle Entscheidung, keine Quellenfrage.'
+  quelle: 'Q8a 24.12.2026: Redaktionell entschieden: Ras Tabarqah und Jazirat Tabarqah bleiben in 6.2 als erste Landmarken
+    jenseits der Grenze; Angaben stimmen mit dem Band Tunesien (1.1) und Pub. 131 Abschn. 7.25 überein.'
   status: entschieden

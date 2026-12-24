@@ -26,11 +26,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 7.1, S. 125; 7.3, S. 126; 7.4, 7.5, S. 126; Pub. 140 (2025, berichtigt bis 24.09.2026), Algerien; Feuer Pub. 113 (Nov. 2025) Nr. 22348, 22352, 22356, 22360, 22362, 22362.2, 22364, 22368. Keine Freigabe.
 
+**Fakten Q5.2 24.12.2026:** Sperrzone: keine aktuelle Bekanntmachung gefunden (E11). Betriebsstand der Feuer: NAVAREA III 0833/20 (Italienisches Hydrografisches Institut, Sammlung 2/2021) für Cap Bengut; übrige Feuer ohne aktuelle Quelle. Häfen: marinaspots.com (Béjaïa), Wikipedia-Hafenliste, Guide Algérie; Djen Djen und Annaba ohne Sportbootangaben; nach E11 gekennzeichnet. Zuordnung der Feuer (b-004) bleibt nach Position.
+
 ## Manuskript
 
 ### Gesperrte Küstenzone
 
-Algerien hat 1996 die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste zwischen 3°15'E und 4°10'E vorübergehend ausgesetzt; die Aussetzung war im Dezember 2019 noch in Kraft, ein Ende ist nicht bekannt (Stand 2026). Schiffe, die die Häfen in diesem Abschnitt anlaufen oder verlassen, halten sich an festgelegte Nord-Süd-Korridore: nach Zemmouri ab 3°33,5'E, nach Dellys zwischen 3°54,8'E und 3°55,8'E, auf das grüne Hafenfeuer ausgerichtet, und nach Pointe Tigzirt zwischen 4°07,8'E und 4°08,6'E.
+Algerien hat 1996 die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste zwischen 3°15'E und 4°10'E vorübergehend ausgesetzt; die Aussetzung war im Dezember 2019 noch in Kraft, ein Ende ist nicht bekannt (Stand 2026). Eine aktuelle NAVAREA-III-Warnung oder algerische Bekanntmachung dazu fand die Suche am 24.12.2026 nicht; Geltung für Yachten und die Längengrenze des Korridors nach Zemmouri (in der Quelle nur 3°33,5’E) sind nicht belegt (Stand 12/2026). Schiffe, die die Häfen in diesem Abschnitt anlaufen oder verlassen, halten sich an festgelegte Nord-Süd-Korridore: nach Zemmouri ab 3°33,5'E, nach Dellys zwischen 3°54,8'E und 3°55,8'E, auf das grüne Hafenfeuer ausgerichtet, und nach Pointe Tigzirt zwischen 4°07,8'E und 4°08,6'E.
 
 #### Fischerei und Fischfarmen
 
@@ -60,7 +62,7 @@ Feuer (alle Stand 2025): Cap Djenet Fl(3) R 12s, Tragweite 10 sm; Mole Fl(2) G 1
 
 Cap Bengut, 8,7 sm ostnordöstlich von Cap Djenet, ist von See leicht zu erkennen. Es bildet das Ostende der Bergkette und wirkt aus manchen Richtungen sattelförmig. Ein Riff reicht 0,1 sm nordnordwestlich vom Kap.
 
-Feuer (Stand 2025): Cap Bengut Fl(3) W 12s, Tragweite 25 sm, weißer quadratischer Turm, sichtbar 079°–287°; zeitweise gelöscht, Tragweite vorübergehend 17 sm (2022).
+Feuer (Stand 2025): Cap Bengut Fl(3) W 12s, Tragweite 25 sm, weißer quadratischer Turm, sichtbar 079°–287°; zeitweise gelöscht, Tragweite vorübergehend 17 sm (2022); NAVAREA III meldete das Feuer schon 2020 als unbeleuchtet (Warnung 0833/20), der heutige Betriebsstand ist nicht belegt (Stand 12/2026).
 
 ### Dellys
 
@@ -85,3 +87,7 @@ Die Reede vor dem Hafen ist gegen West- und Nordwestwind geschützt und hat gute
 #### Feuer
 
 Feuer (alle Stand 2025): Pointe de Dellys Fl(2) R 8s, Feuerhöhe 41 m, Tragweite 10 sm, gelber Turm mit roter Laterne, sichtbar 066°–336°, unter 094° durch Cap Bengut verdeckt; Wellenbrecher, Kopf Oc W 4s, Feuerhöhe 12 m, Tragweite 10 sm, weißer Turm, unter 193° durch Pointe de Dellys verdeckt, zeitweise gelöscht; Südkai, Südostecke Fl(2) R 8s, Feuerhöhe 12 m, Tragweite 6 sm.
+
+### Häfen und Sportboote im Band
+
+Für Dellys, Béjaïa, Djen Djen, Jijel, Skikda, Annaba und El Kala sind Liegeplätze, Einklarierung und Versorgung für Sportboote nicht belegt (Stand 12/2026). Béjaïa und Annaba sind Handels- und Fahrgasthäfen; ein Buchungsportal führt Béjaïa mit Anschrift und Telefon, ohne Angaben zu Plätzen. Ein Reiseführer (Guide Algérie, nicht amtlich) nennt El Kala unter den Yachthäfen des Landes. Den Ablauf der Einklarierung beschreibt der Grundlagenband in Abschnitt 5.5.
