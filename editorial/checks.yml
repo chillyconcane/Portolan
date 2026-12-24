@@ -1,0 +1,78 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  - sec-04-01-ueberblick
+  - sec-04-02-zwischenraum-und-kabel
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: cc3f637b4
+  digests:
+    sec-01-01-ueberblick: sha256:e5b792ea6aa6cc21
+    sec-01-02-saint-raphael: sha256:4b124225adf5006b
+    sec-02-01-ueberblick: sha256:3fb0a86e8b289ece
+    sec-02-02-rote-kaps-bis-theoule: sha256:4ea95fd4c0ef77ce
+    sec-03-01-ueberblick: sha256:d96a1ed9c2b6987c
+    sec-03-02-cannes-und-pierre-canto: sha256:8a5aea1e98ede624
+    sec-04-01-ueberblick: sha256:6a251aa4fd3ab995
+    sec-04-02-zwischenraum-und-kabel: sha256:3e9514398ab732e1
+  report: editorial/lektorat-strukturlektorat-2026-12-24.md
+  notes: 6
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  - sec-04-01-ueberblick
+  - sec-04-02-zwischenraum-und-kabel
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: cc3f637b4
+  digests:
+    sec-01-01-ueberblick: sha256:e5b792ea6aa6cc21
+    sec-01-02-saint-raphael: sha256:4b124225adf5006b
+    sec-02-01-ueberblick: sha256:3fb0a86e8b289ece
+    sec-02-02-rote-kaps-bis-theoule: sha256:4ea95fd4c0ef77ce
+    sec-03-01-ueberblick: sha256:d96a1ed9c2b6987c
+    sec-03-02-cannes-und-pierre-canto: sha256:8a5aea1e98ede624
+    sec-04-01-ueberblick: sha256:6a251aa4fd3ab995
+    sec-04-02-zwischenraum-und-kabel: sha256:3e9514398ab732e1
+  report: editorial/lektorat-sprachlektorat-2026-12-24.md
+  notes: 3
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  - sec-04-01-ueberblick
+  - sec-04-02-zwischenraum-und-kabel
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: cc3f637b4
+  digests:
+    sec-01-01-ueberblick: sha256:e5b792ea6aa6cc21
+    sec-01-02-saint-raphael: sha256:4b124225adf5006b
+    sec-02-01-ueberblick: sha256:3fb0a86e8b289ece
+    sec-02-02-rote-kaps-bis-theoule: sha256:4ea95fd4c0ef77ce
+    sec-03-01-ueberblick: sha256:d96a1ed9c2b6987c
+    sec-03-02-cannes-und-pierre-canto: sha256:8a5aea1e98ede624
+    sec-04-01-ueberblick: sha256:6a251aa4fd3ab995
+    sec-04-02-zwischenraum-und-kabel: sha256:3e9514398ab732e1
+  report: editorial/lektorat-schlusskorrektur-2026-12-24.md
+  notes: 4
