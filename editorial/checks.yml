@@ -1,0 +1,104 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-02-sapientza-und-schiza
+  - sec-05-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 69cdebf43631fe7dfd38ca1a6886f011b530cd74
+  digests:
+    sec-01-01-ueberblick: sha256:0f2e87574d37bf67
+    sec-02-02-sapientza-und-schiza: sha256:c103aa491adf2c6f
+    sec-05-01-ueberblick: sha256:a4378f578e3e4211
+  report: editorial/lektorat-revier-ionisches-meer-messenien-und-die-mani-2026-12-24.md
+  notes: 7
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-02-hafen-und-ankerraum
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-nemi-und-suedliches-vorfeld
+  - sec-04-01-ueberblick
+  - sec-04-02-ankern-und-versandung
+  - sec-05-02-suedliche-mani-bis-tenaro
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 69cdebf43631fe7dfd38ca1a6886f011b530cd74
+  digests:
+    sec-01-02-hafen-und-ankerraum: sha256:1f9b670e40e22cbe
+    sec-02-01-ueberblick: sha256:3984e9f1d7e5d95e
+    sec-03-01-ueberblick: sha256:e8430411ea8bbcb9
+    sec-03-02-nemi-und-suedliches-vorfeld: sha256:7b460de69d737667
+    sec-04-01-ueberblick: sha256:3de4187184967c77
+    sec-04-02-ankern-und-versandung: sha256:1679360733ae5e57
+    sec-05-02-suedliche-mani-bis-tenaro: sha256:9cd5f562749dded7
+  report: editorial/lektorat-revier-ionisches-meer-messenien-und-die-mani-2026-12-24.md
+  notes: 7
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-02-hafen-und-ankerraum
+  - sec-02-01-ueberblick
+  - sec-02-02-sapientza-und-schiza
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-ankern-und-versandung
+  - sec-05-01-ueberblick
+  - sec-05-02-suedliche-mani-bis-tenaro
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 69cdebf43631fe7dfd38ca1a6886f011b530cd74
+  digests:
+    sec-01-02-hafen-und-ankerraum: sha256:1f9b670e40e22cbe
+    sec-02-01-ueberblick: sha256:3984e9f1d7e5d95e
+    sec-02-02-sapientza-und-schiza: sha256:c103aa491adf2c6f
+    sec-03-01-ueberblick: sha256:e8430411ea8bbcb9
+    sec-04-01-ueberblick: sha256:3de4187184967c77
+    sec-04-02-ankern-und-versandung: sha256:1679360733ae5e57
+    sec-05-01-ueberblick: sha256:a4378f578e3e4211
+    sec-05-02-suedliche-mani-bis-tenaro: sha256:9cd5f562749dded7
+  report: editorial/lektorat-revier-ionisches-meer-messenien-und-die-mani-2026-12-24.md
+  notes: 7
+- id: pr-004
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-03-02-nemi-und-suedliches-vorfeld
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 69cdebf43631fe7dfd38ca1a6886f011b530cd74
+  digests:
+    sec-01-01-ueberblick: sha256:0f2e87574d37bf67
+    sec-03-02-nemi-und-suedliches-vorfeld: sha256:7b460de69d737667
+  report: editorial/lektorat-revier-ionisches-meer-messenien-und-die-mani-2026-12-24.md
+  notes: 7
+- id: pr-005
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 69cdebf43631fe7dfd38ca1a6886f011b530cd74
+  digests:
+    sec-01-01-ueberblick: sha256:0f2e87574d37bf67
+    sec-01-02-hafen-und-ankerraum: sha256:1f9b670e40e22cbe
+    sec-02-01-ueberblick: sha256:3984e9f1d7e5d95e
+    sec-02-02-sapientza-und-schiza: sha256:c103aa491adf2c6f
+    sec-03-01-ueberblick: sha256:e8430411ea8bbcb9
+    sec-03-02-nemi-und-suedliches-vorfeld: sha256:7b460de69d737667
+    sec-04-01-ueberblick: sha256:3de4187184967c77
+    sec-04-02-ankern-und-versandung: sha256:1679360733ae5e57
+    sec-05-01-ueberblick: sha256:a4378f578e3e4211
+    sec-05-02-suedliche-mani-bis-tenaro: sha256:9cd5f562749dded7
+  report: editorial/lektorat-revier-ionisches-meer-messenien-und-die-mani-2026-12-24.md
+  notes: 7
