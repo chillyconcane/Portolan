@@ -55,3 +55,7 @@ Feuer (alle Stand 2025): Lanterna Fl(2) W 20s, Feuerhöhe 117 m, Tragweite 25 sm
 Der Badeort liegt 4,8 sm ostsüdöstlich der Osteinfahrt von Genua, mit vielen großen Hotels und Villen. Zwischen Nervi und Camogli, 5 sm südöstlich, ist die Küste felsig, stark gegliedert und steil; Bogliasco erkennt man an einem hohen gemauerten Viadukt, Sori an Eisenbahnviadukt und Autobahnbrücke. Mehrere Leitungen reichen hier bis 1 sm seewärts.
 
 Feuer Nervi, Anlegerkopf: 2 F R übereinander, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
+
+### Marina Porto Antico
+
+Die Marina Porto Antico liegt in der Altstadt von Genua und hat nach Angabe des Betreibers 270 Liegeplätze für Boote von 6 bis 75 m Länge mit bis zu 7 m Tiefgang. Eine Revierseite nennt für den Funk den UKW-Kanal 74; im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. Angaben zu Duca degli Abruzzi und zum Wellenbrecher hat das Buch nicht ermittelt.
