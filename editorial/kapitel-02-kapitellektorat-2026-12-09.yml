@@ -20,7 +20,8 @@ befunde:
   thema: feuer
   befund: Kapitel 2 nennt als einziges Kapitel des Bands keine Feuerkennung (Faro della Vittoria, Einfahrten Triest, Muggia, Porto San Rocco); Recherche-Vermerk 2.2 „nur Ausgabe 2011“ überholt, Kapitel 3 nutzt Pub. 113 (November 2025).
   richtung: Kennungen nach Pub. 113 (2025) als Faktenpunkt in #1305 klären, dann in 2.2 und 2.3 in der Bandform „… (Stand November 2025)“ ergänzen.
-  status: offen
+  quelle: 'Q8a 24.12.2026: Kennungen in Kapitel 2 stehen im Text und stimmen mit Pub. 113 (Nov. 2025) Nr. 11676 bis 11732 überein; Befund überholt.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-02-03-baia-di-muggia
   schweregrad: mittel
@@ -94,4 +95,5 @@ befunde:
   befund: Funkkanäle bandweit in zwei Formen („UKW-Kanal 14“/„Kanal 16“ in 2.2 und 1.3, „UKW 17“ in Datenzeilen und in 1.6, 3.2, 3.3); in Kapitel 2 nach Textsorte getrennt.
   richtung: Bandweit eine Form festlegen (Vorschlag „UKW 14“) und bei einer bandweiten Schlusskorrektur angleichen.
   frage: 'Nicht umgesetzt (23.12.2026): Bandweite Stilregel (Funkkanäle) steht aus; Änderung beträfe abgeschlossene Abschnitte.'
-  status: offen
+  quelle: 'Stilregel festgelegt 24.12.2026 (editorial/stilregeln-bandweit-2026-12-24.md); Anwendung auf abgeschlossene Abschnitte im Auflagenlauf.'
+  status: entschieden
