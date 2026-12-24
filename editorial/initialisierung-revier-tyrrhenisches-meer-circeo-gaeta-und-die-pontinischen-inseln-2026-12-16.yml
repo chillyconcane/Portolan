@@ -7,6 +7,7 @@ befunde:
   befund: 'San Felice Circeo: Marina ohne Beschreibung (Tiefen, Liegeplätze, Feuer); Registereintrag ohne eigene Überschrift.'
   richtung: Marina-Seite und Pub. 113 auswerten, Ort ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: 'Ponza: Gastliegeplätze, Bojenfelder und Ankerregeln der Saison fehlen; Sperrzonen wegen Erdrutsch nur allgemein.'
   richtung: Ordinanze der Capitaneria Gaeta/Ponza auswerten.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -29,3 +31,4 @@ befunde:
   befund: 'Gaeta und Formia: Marinas und Gastliegeplätze fehlen; Ölsteg und Offshore-Liegeplatz Stand 2001.'
   richtung: Betreiberseiten und Capitaneria auswerten.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
