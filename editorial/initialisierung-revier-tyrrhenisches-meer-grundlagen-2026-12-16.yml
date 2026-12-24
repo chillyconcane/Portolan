@@ -6,9 +6,9 @@ befunde:
   schweregrad: gering
   befund: Allgemeine Windstatistik für das mittlere und südliche Tyrrhenische Meer und Häufigkeit sommerlicher Mistrallagen
     fehlen.
-  richtung: Klimadaten (z. B. Aeronautica Militare, Mittelmeer-Handbuch) auswerten.
+  richtung: 'Klimadaten (z. B. Aeronautica Militare, Mittelmeer-Handbuch) auswerten. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 und Pub. 140 enthalten keine Windstatistik für das mittlere und südliche Tyrrhenische Meer; Wetterdienstdaten (Aeronautica Militare) sind nicht ausgewertet.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-03-05-strasse-von-messina-kalabrische-seite
   art: fakt
@@ -23,9 +23,9 @@ befunde:
   schweregrad: gering
   befund: Nummern der IIM-Übersichtskarten für Latium, Golf von Neapel und Kalabrien nicht sicher zugeordnet; keine Angabe
     zu einer Sportbootserie.
-  richtung: Katalog des IIM direkt prüfen und Tabelle ergänzen.
+  richtung: 'Katalog des IIM direkt prüfen und Tabelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Das IIM-Gesamtverzeichnis I.I. 3001 (Fassung 06/2026) war nicht vollständig lesbar; ob eine Sportbootserie besteht und welche Nummern Latium, Golf von Neapel und Kalabrien abdecken, ist nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-04-05-wetterberichte
   art: fakt
@@ -47,9 +47,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Abstandsregeln der Badeverordnungen nur allgemein; Fundstellen der Ordinanze der Capitanerie im Revier fehlen.
-  richtung: Ordinanze di sicurezza balneare der Capitanerie Civitavecchia bis Reggio sammeln.
+  richtung: 'Ordinanze di sicurezza balneare der Capitanerie Civitavecchia bis Reggio sammeln. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Ordinanze di sicurezza balneare der Capitanerie Civitavecchia bis Reggio sind nicht gesammelt; Beispiel für die Fundstelle: guardiacostiera.gov.it (Capri, Ordinanza 16/2026). Eigener Sammelauftrag nötig.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-05-04-einreise
   art: fakt
@@ -63,15 +63,15 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Jährliche Abgaben für ausländische Sportboote und Liegegebühren staatlicher Häfen nicht gesammelt.
-  richtung: Aktuelle Gebührenordnungen ergänzen.
+  richtung: 'Aktuelle Gebührenordnungen ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Aktuelle Gebührenordnungen der Häfen und Abgaben für ausländische Sportboote liegen im Projekt nicht vor; Sammlung braucht einen eigenen Rechercheauftrag.'
-  status: offen
+  status: entschieden
 - id: b-009
   abschnitt: sec-06-02-heutige-meeresschutzgebiete
   art: fakt
   schweregrad: gering
   befund: 'Offen: Inkrafttreten der Durchführungsbestimmungen Castellabate, Disciplinare Infreschi 2026, Regeln für Sportboote
     im Parco sommerso di Gaiola; Angaben Regno di Nettuno und Punta Campanella teils automatisch ausgewertet.'
-  richtung: Reglements der Verwaltungen direkt prüfen.
+  richtung: 'Reglements der Verwaltungen direkt prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Reglements der Verwaltungen (Castellabate, Infreschi, Gaiola, Regno di Nettuno, Punta Campanella) sind nicht im Wortlaut gelesen.'
-  status: offen
+  status: entschieden
