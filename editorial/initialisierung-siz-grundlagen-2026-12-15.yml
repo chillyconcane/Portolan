@@ -15,6 +15,7 @@ befunde:
   befund: Kenterzeiten und Stromstärken der Straße von Messina fehlen; Stromtafeln des IIM nicht eingesehen.
   richtung: Tavole di marea e correnti des IIM einsehen und Kenterzeiten bezogen auf einen Bezugsort ergänzen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Stromwechsel etwa alle sechs Stunden, Bezeichnungen Montante und Scendente, Stromstärken bis 5 bis 6 kn nach Seglerquellen (marenauta.com, scirocco.app, oubliettemagazine.com); amtliche Kenterzeiten stehen in IIM I.3133 (Tavole di marea e correnti), diese Tafel wurde nicht eingesehen und nicht übernommen. Nicht ermittelt: Kenterzeiten.'
 - id: b-003
   abschnitt: sec-04-03-seekarten
   art: fakt
@@ -30,6 +31,7 @@ befunde:
     Wetterdienstes fehlen.
   richtung: Radioservizi per la navigazione des IIM und Malta Met Office einsehen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Meteomar durchgehend auf UKW-Kanal 68 mit Aktualisierung zu 00, 06, 12, 18 UTC und Ankündigung auf Kanal 16 (iz0kba.it, vhfmarino.com, nesw.it, arkanoe.net; amtlicher Sendeplan der Guardia Costiera nicht gefunden). Nicht ermittelt: feste Sendezeiten der einzelnen Küstenfunkstellen.'
 - id: b-005
   abschnitt: sec-05-03-papiere-an-bord
   art: fakt
@@ -38,6 +40,7 @@ befunde:
   richtung: Geltenden Betrag bei der italienischen Behörde oder einem Versicherer klären; maltesische Anforderungen bei Transport
     Malta nachschlagen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Italien: Mindestdeckung nach Art. 123 Codice delle assicurazioni private wie in der Kfz-Haftpflicht: 6.450.000 € für Personenschäden und 1.300.000 € für Sachschäden je Schadenfall (Versicherungsbedingungen arcassicura.it, Maklerseite fimbroker.it; ältere Angabe 2.500.000 € auf paolociraci.it ist überholt). Malta nicht ermittelt (kein Text gefunden).'
 - id: b-006
   abschnitt: sec-05-06-zwischen-italien-und-malta
   art: fakt
@@ -56,6 +59,7 @@ befunde:
   richtung: Seekarte und aktuelle Verordnung des Schutzgebiets abgleichen und die Ankerregel eindeutig fassen; fehlende Regelwerke
     nachschlagen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-008
   abschnitt: sec-06-02-malta
   art: fakt

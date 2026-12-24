@@ -7,6 +7,7 @@ befunde:
   befund: Zahlen zur Häufigkeit von Nebel auf Sizilien waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-002
   abschnitt: sec-04-03-seekarten
   art: fakt
@@ -16,6 +17,7 @@ befunde:
     Admiralty-Karten für Malta war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-003
   abschnitt: sec-04-04-wetterberichte
   art: fakt
@@ -23,7 +25,8 @@ befunde:
   befund: Wo der maltesische Wetterdienst seine Seewetterberichte im Internet veröffentlicht,
     war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Maltesischer Wetterdienst: Malta Met Office beim Flughafen Luqa, maltametoffice.com (Mariners Forecast für 50 sm um die Küste, Detailprognose, Radar), laut Flughafenseite maltairport.com/weather/detailed-forecast abgerufen 24.12.2026.'
 - id: b-004
   abschnitt: sec-05-04-einreise-nach-italien
   art: fakt
@@ -31,7 +34,8 @@ befunde:
   befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine
     besondere Regel für Yachtcrews war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Ergebnis: keine besondere Regel für Yachtcrews; allgemeine Regeln des Schengener Grenzkodex (VO (EU) 2016/399, Anhang VI Nr. 3.2.4 bis 3.2.6 für Sportboote; 90 Tage in 180 Tagen), nach Formular der französischen Zollverwaltung douane.gouv.fr und ialacolreg.com. Text ergänzt.'
 - id: b-005
   abschnitt: sec-05-06-zwischen-italien-und-malta
   art: fakt
@@ -41,6 +45,7 @@ befunde:
     nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen kein amtlicher Text, der die Lücke sicher schließt.'
 - id: b-006
   abschnitt: sec-06-01-meeresschutzgebiete
   art: fakt
@@ -48,6 +53,7 @@ befunde:
   befund: Die Gebühren waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-007
   abschnitt: sec-06-01-meeresschutzgebiete
   art: fakt
@@ -56,6 +62,7 @@ befunde:
     wenn die Durchführungsbestimmungen gelten; deren Stand war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-008
   abschnitt: sec-06-04-fischerei
   art: fakt
@@ -64,3 +71,4 @@ befunde:
     war nicht zu ermitteln; mit Stellnetzen ist weiter zu rechnen.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
