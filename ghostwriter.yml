@@ -8,10 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Revierband der Serie Adria: Süddalmatien.'
-  description: Korčula, Pelješac, Neretvamündung mit Ploče, Neum und Ston, Lastovo mit Sušac
-    und Palagruža, Mljet und die Elaphiten bis Slano. Eigenständige Revierbeschreibung mit Ortsgliederung,
-    Skizzen und interner Belegführung; aktuelle örtliche Verfahren und variable Angaben mit ausgewiesenen
-    Prüfgrenzen.
+  description: 'Dieser Band der Serie Adria beschreibt die süddalmatinische Küste von Korčula und Pelješac über die Neretvamündung mit Ploče, Neum und Ston bis Slano, dazu Lastovo mit Sušac und Palagruža, Mljet und die Elaphiten. Das Revier ist nach Orten und Kanälen gegliedert und mit Skizzen versehen. Beschrieben sind Ansteuerung, Häfen und Marinas, Ankerplätze, Gefahren, Verkehrsregeln sowie die Regeln der National- und Naturparks. Veränderliche Angaben wie Gebühren und Platzzahlen sind vor dem Anlaufen beim Betreiber zu bestätigen.'
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: draft

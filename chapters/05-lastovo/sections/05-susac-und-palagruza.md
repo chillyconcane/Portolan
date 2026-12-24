@@ -35,9 +35,9 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Sušac
 
-Sušac (42°46'N, 16°31'E) steigt im Südwesten auf 82 m und im Nordosten auf 239 m an und wirkt von weitem wie zwei Inselchen. Die Seiten sind teils bewaldet, klippig und steil. Auf Rt Triščavac, der Südwestspitze, steht ein auffälliger Leuchtturm mit Wohngebäude; das Feuer hat 94 m Feuerhöhe.
+Sušac (42°46'N, 16°31'E) steigt im Südwesten auf 82 m und im Nordosten auf 239 m an und wirkt von weitem wie zwei Inselchen. Die Seiten sind klippig und steil und teils bewaldet. Auf Rt Triščavac, der Südwestspitze, steht ein auffälliger Leuchtturm mit Wohngebäude; das Feuer hat 94 m Feuerhöhe.
 
-Sušac gehört mit einem 500 m breiten Meeresstreifen um die Insel zum Naturpark Lastovsko otočje (Gesetz NN 111/2006). Wer diesen Streifen befährt, ist im Park: Anlegen und Ankern sind nur an gekennzeichneten Stellen erlaubt, die Einfahrt setzt eine Eintrittskarte voraus (HHI-Küstenhandbuch Peljar I, Berichtigung 3/2025). Die Ausgabe 2026 des amerikanischen Seehandbuchs verzeichnet für denselben Streifen ein Fahrverbot. Eine kroatische Vorschrift, die dort die Durchfahrt verbietet, ist nicht belegt; die 500 m sind amtlich nur als Parkgrenze nachgewiesen (Abgleich 15.12.2026).
+Sušac gehört mit einem 500 m breiten Meeresstreifen um die Insel zum Naturpark Lastovsko otočje (Gesetz NN 111/2006). Wer diesen Streifen befährt, ist im Park: Anlegen und Ankern sind nur an gekennzeichneten Stellen erlaubt, die Einfahrt setzt eine Eintrittskarte voraus (HHI-Küstenhandbuch Peljar I, Berichtigung 3/2025). Die Ausgabe 2026 des amerikanischen Seehandbuchs verzeichnet für denselben Streifen ein Fahrverbot. Eine kroatische Vorschrift, die dort die Durchfahrt verbietet, ist nicht belegt; die 500 m sind amtlich nur als Parkgrenze nachgewiesen (Stand 15.12.2026).
 
 ### Palagruža
 

@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Pelješac
 
-Die Halbinsel Pelješac (42°53'N, 17°33'E) springt vom Festland am Nordende des Koločepski kanal, 2 sm NO von Olipa, 38 sm nach NW vor. Zwei parallele Bergketten mit einem deutlichen Sattel bilden sie; die größten Höhen liegen im Nordwesten. Höchster Punkt ist der Sveti Ilija, 961 m, 7 sm westlich von Rt Osičac, der Südwestspitze, die ebenfalls ein Leuchtfeuer trägt.
+Die Halbinsel Pelješac (42°53'N, 17°33'E) springt vom Festland am Nordende des Koločepski kanal, 2 sm NO von Olipa, 38 sm nach NW vor. Sie besteht aus zwei parallelen Bergketten mit einem deutlichen Sattel; die größten Höhen liegen im Nordwesten. Höchster Punkt ist der Sveti Ilija, 961 m, 7 sm westlich von Rt Osičac. Rt Osičac, die Südwestspitze, trägt ein Leuchtfeuer.
 
 ### Rt Lovište und Lovište
 

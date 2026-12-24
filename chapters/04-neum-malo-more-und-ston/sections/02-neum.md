@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Zaliv Klek-Neum
 
-Der schmale Zaliv Klek-Neum (42°56'N, 17°35'E) an der Nordostseite des Kanals Malog Stona ist ein Badegebiet. Er öffnet sich zwischen Rt Rep Kleka, 5,3 sm NW von Rt Nedjelja, und Rt Međed, 0,4 sm NW davon. Die Ufer sind nicht besonders steil, werden aber dicht von steilem Bergland begleitet.
+Der schmale Zaliv Klek-Neum (42°56'N, 17°35'E) an der Nordostseite des Kanals Malog Stona ist ein Erholungsgebiet. Er öffnet sich zwischen Rt Rep Kleka, 5,3 sm NW von Rt Nedjelja, und Rt Međed, 0,4 sm NW davon. Die Ufer sind nicht besonders steil, werden aber dicht von steilem Bergland begleitet.
 
 - Rt Rep Kleka ist von einer Bank gesäumt und trägt ein Leuchtfeuer. Hrid Lopata, ein flacher Felsen auf einem Riff 0,6 sm östlich davon, ist zu meiden; er trägt ein grünes Feuer.
 - Klek, 0,8 sm NNE von Rt Rep Kleka, ist an zwei auffälligen Türmen und einem Kreuz zu erkennen.
@@ -43,7 +43,7 @@ Der schmale Zaliv Klek-Neum (42°56'N, 17°35'E) an der Nordostseite des Kanals 
 
 ### Neum
 
-Neum liegt am Ostteil der Bucht, auf dem schmalen Küstenstreifen, mit dem Bosnien-Herzegowina an die Adria reicht. Nach dem Seehandbuch hat das Dorf Polače an der Nordseite des Ostteils einen Kai, der der Stadt dient; der Hafen hat ein rotes Feuer. Die Bucht ist gegen Seewind geschützt, vor der Küste liegen viele Muschelzuchten.
+Neum liegt am Ostteil der Bucht, auf dem schmalen Küstenstreifen, mit dem Bosnien-Herzegowina an die Adria reicht. Das Dorf Polače an der Nordseite des Ostteils hat einen Kai, der Neum dient; die Stadt liegt 0,5 sm landeinwärts. Der Hafen hat ein rotes Feuer. Die Bucht ist gegen Seewind geschützt, vor der Küste liegen viele Muschelzuchten.
 
 Einrichtungen für Yachten gibt es nicht. Nach Revierkenntnis des Autors finden Sportboote kaum Gästeliegeplätze. Teile der Bucht vor der Stadt sind um 20 m tief, was das Ankern schwierig macht. Beides ist in keiner amtlichen Quelle nachgeprüft.
 

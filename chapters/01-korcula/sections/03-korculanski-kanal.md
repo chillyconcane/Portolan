@@ -2,11 +2,11 @@
 id: sec-01-03-korculanski-kanal
 number: '1.3'
 title: Korčulanski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Korčulanski kanal
@@ -31,7 +31,7 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Schießgebie
 
 ## Manuskript
 
-Der Korčulanski kanal (43°03'N, 16°35'E) ist von Süden zwischen Vis und Korčula oder von Westen über den Viški kanal zwischen Vis und Hvar zu erreichen. Nach Osten geht er in den Neretvanski kanal über und ist Teil der Hauptzufahrt nach Ploče. Er ist leicht zu befahren. Šćedro und Pločica lassen sich auf beiden Seiten passieren; für größere Schiffe ist der Weg in der Mitte sicherer.
+Der Korčulanski kanal (43°03'N, 16°35'E) ist von Süden zwischen Vis und Korčula oder von Westen über den Viški kanal zwischen Vis und Hvar zu erreichen. Nach Osten geht er in den Neretvanski kanal über und ist Teil der Hauptzufahrt nach Ploče. Er ist leicht zu befahren. Šćedro und Pločica lassen sich auf beiden Seiten passieren; für größere Schiffe ist die mittlere Route sicherer.
 
 Die Bora weht hier und im Neretvanski kanal zeitweise mit großer Stärke. In beiden Kanälen sind Störungen der Missweisung beobachtet worden. Mehrere Seekabel queren den Korčulanski und den Neretvanski kanal; sie sind in der Seekarte eingetragen.
 

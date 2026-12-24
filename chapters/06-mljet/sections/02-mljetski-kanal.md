@@ -33,6 +33,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der Mljetski kanal (42°47'N, 17°35'E) zwischen Mljet und Pelješac ist frei von Gefahren und leicht zugänglich. Sein Nordostufer an Pelješac ist hoch und weißlich (siehe 2.3). An seinem Westende quert eine Rohrleitung, und mehrere Seekabel verbinden die Inseln mit dem Festland; Leitung und Kabel sind in der Seekarte eingetragen.
 
+### Pomena
+
+Pomena liegt im Nordwesten der Insel im Nationalpark. Ankern und Festmachen sind in der Bucht Lokva und in Polače erlaubt; Regeln und Gebühren stehen in 6.1.
+
 ### Polače
 
 Polače im Nationalpark ist eine breite, gut geschützte Bucht mit einem Kai und Bojen der Restaurants. Ein Leuchtfeuer steht auf Hrid Kula in der Bucht.

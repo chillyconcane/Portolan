@@ -39,7 +39,7 @@ Der Prolaz Harpoti führt zwischen Šipan und Jakljan hindurch. Von der Nordosts
 
 ### Šipanska Luka
 
-Šipanska Luka an der Nordwestseite der Insel ist einer der beiden Orte mit Liegeplätzen. Der Molenkopf trägt ein rotes Feuer (Fl R 5s, 7 m, 3 sm, roter Turm; Pub. 113, Nov. 2025, Nr. 14020 „Luka, mole, head“ bei 42°43,7'N, 17°51,6'E). Die Bucht liegt geschützt; nur starker Nordwest schickt Schwell herein. Mit hohem Mast vor dem Einlaufen die Freileitung über die Uvala Luka in der Seekarte prüfen.
+Šipanska Luka an der Nordwestseite der Insel ist einer der beiden Orte mit Liegeplätzen. Der Molenkopf trägt ein rotes Feuer (Fl.R 5 s, 7 m, 3 sm, roter Turm, 42°43,7'N, 17°51,6'E). Die Bucht liegt geschützt; nur starker Nordwest schickt Schwell herein. Mit hohem Mast vor dem Einlaufen die Freileitung über die Uvala Luka in der Seekarte prüfen.
 
 ### Suđurađ
 
