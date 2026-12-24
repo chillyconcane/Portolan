@@ -10,7 +10,8 @@ befunde:
   richtung: 'Q2.4: den Ort „Étang de Diane“ samt Aleria und Calsarello als Küstenstück Alistro bis Solenzara
     nach 1.1 verschieben oder 1.2 umbenennen; Ortsregister und story/places.yml nachziehen, danach Struktur
     erneut prüfen.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-002
   abschnitt: sec-01-02-terminal-und-kabelbereiche
   absatz: 5
@@ -20,7 +21,8 @@ befunde:
     aber nirgends eingeführt. Nach Pub. 131 11.8 steht sie auf einem 48 m hohen Küstenhügel, 3,5 sm südlich
     der Tour d''Alistro.'
   richtung: 'Q2.4: zusammen mit b-001 die Lage der Tour Bravone nennen (Bezug Tour d''Alistro).'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-003
   abschnitt: sec-02-02-pinarellu-und-san-ciprianu
   absatz: 1
@@ -29,7 +31,8 @@ befunde:
   befund: 'Der Absatz zur Punta de Fautea steht ohne Überschrift vor „Pinarellu“; die Kurzbeschreibung kündigt
     die Tour de Fautea an. Ort ohne eigene Überschrift und ohne Eintrag im Ortsregister.'
   richtung: 'Q2.4: Überschrift „Fautea“ setzen und den Ort im Ortsregister anlegen.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-004
   abschnitt: sec-02-01-ueberblick
   art: aufbau
@@ -37,7 +40,8 @@ befunde:
   befund: 'Unter „### Favone“ stehen auch die Küste von Solenzara bis San Ciprianu und die Anse de Cannella;
     die Überschrift deckt nur einen Teil ab.'
   richtung: 'Q2.4: Überschrift „Cannella und Favone“ (oder Teilung) und Ortsregister anpassen (pl-favone ohne Position).'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-005
   abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
   art: aufbau
@@ -45,7 +49,8 @@ befunde:
   befund: 'Tankerfahrwasser und Lotsenpflicht stehen vor den Angaben für Yachten; Liegeplätze und Anmeldung des
     Yachthafens kommen erst im letzten Absatz.'
   richtung: 'Q2.4: Reihenfolge Hafenbild, Yachthafen mit Anmeldung, dann Feuer, Pflichtfahrwasser und Lotsen.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-006
   abschnitt: sec-01-01-ueberblick
   absatz: 2
@@ -57,7 +62,8 @@ befunde:
   neu: 'Sand und Kraut'
   frage: 'Ist „Kraut“ (Pflanzenbewuchs, Pub. 131: weed) gewollt, oder wurde Seegras anderweitig belegt?'
   richtung: 'Q2.4: einheitlich „Kraut“ oder „Bewuchs“ und Verweis auf Grundlagen 6.6.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-007
   abschnitt: sec-03-01-ueberblick
   art: sprache
@@ -67,7 +73,8 @@ befunde:
   neu: '10 bis 20 m Schlick und Kraut'
   frage: 'Wie b-006.'
   richtung: 'Q2.4: wie b-006.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-008
   abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
   art: sprache
@@ -77,7 +84,8 @@ befunde:
   neu: 'auf 6 m Schlick und Kraut'
   frage: 'Wie b-006.'
   richtung: 'Q2.4: wie b-006.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-009
   abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
   art: fakt
@@ -89,7 +97,8 @@ befunde:
   neu: 'der Hafen bietet insgesamt 250 m Liegelänge bei 5,5 m Wassertiefe am Kai, Schiffe bis 5,2 m Tiefgang'
   frage: 'Gilt die Angabe für den Handelskai allein oder für beide Hafenteile? Die Quelle sagt „total“.'
   richtung: 'Q2.4: auf den Wortlaut der Quelle zurückführen oder mit Betreiberquelle belegen.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-010
   abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
   art: fakt
@@ -99,7 +108,8 @@ befunde:
     ob die 200 in den 550 stecken und ob der Umbau noch aussteht.'
   frage: 'Sind die 200 neuen Plätze in den 550 enthalten? Ist der Umbau der Einfahrt abgeschlossen?'
   richtung: 'Q2.4: Zählung und Zeitform nach der Betreiberquelle (Figaro Nautisme, Interview 20.05.2026) klären.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-011
   abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
   art: fakt
@@ -108,7 +118,8 @@ befunde:
     den Semaphor La Chiappa auf UKW 12 und 16 und die Lotsen auf UKW 12; ETA mindestens 24 Stunden vorher.
     Für den Yachthafen fehlt der Hinweis, wen man bei Einlaufen im Golf anruft.'
   richtung: 'Q2.4: Kontakte der Hafenkapitänerie und des Semaphors ergänzen (Pub. 131, Stand 2025).'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-012
   abschnitt: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
   absatz: 3
@@ -119,7 +130,8 @@ befunde:
   alt: 'halten sich Segelfahrzeuge aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, und Motorboote unter 20 m behindern diese Schiffe nicht'
   frage: 'Wie lautet die Regel in Pub. 140 (France, 2025) genau? Der Text lässt sich ohne Quelle nicht sicher umstellen.'
   richtung: 'Q2.4: mit Pub. 140 abgleichen und in zwei Sätzen neu fassen.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-013
   abschnitt: book
   art: fakt
@@ -130,7 +142,8 @@ befunde:
     Länge 586 Zeichen, keine internen Hinweise.'
   richtung: 'Q2.4: „Favone“ aus der Ankeraussage nehmen (oder belegen), „geschützten“ durch „unter Naturschutz
     stehenden“ ersetzen.'
-  status: offen
+  status: erledigt
+  erledigt: Q2.4 24.12.2026, siehe editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
 - id: b-014
   abschnitt: sec-01-01-ueberblick
   art: zeichensetzung
