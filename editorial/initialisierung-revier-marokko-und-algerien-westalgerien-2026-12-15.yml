@@ -7,41 +7,51 @@ befunde:
   befund: Pub. 113 (Nov. 2025) führt das Hauptfeuer Ghazaouet (Nr. 22700, Nemours) und den Ostwellenbrecher Beni Saf (Nr.
     22692) unter der Überschrift MERS EL-KEBIR sowie die Feuer von Arzew (Nr. 22540 bis 22560) unter Mostaganem. Zuordnung
     im Text nach Position.
-  richtung: Zuordnung bei der nächsten Ausgabe von Pub. 113 oder in amtlicher algerischer Feuerliste gegenprüfen.
-  status: offen
+  richtung: 'Zuordnung bei der nächsten Ausgabe von Pub. 113 oder in amtlicher algerischer Feuerliste gegenprüfen. Entschieden
+    24.12.2026 (Q5.2, Stufe gering, E11): Zuordnung der Feuer bleibt nach Position; ONSM-Feuerliste war nicht abrufbar, Gegenprüfung
+    nach E11 als nicht belegt (Stand 12/2026). Befund geschlossen.'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Sicherheitshinweis für algerische Gewässer stammt aus 1999 (Pub. 131, 6.1). Aktueller Stand zu Sicherheit, Einreise
     und Formalitäten für Yachten in Algerien fehlt im Band.
-  richtung: Im Nachlauf aktuelle Reise- und Sicherheitshinweise (Auswärtiges Amt) und algerische Einklarierungsregeln für
-    Yachten prüfen und im Grundlagenband ergänzen.
-  status: offen
+  richtung: 'Im Nachlauf aktuelle Reise- und Sicherheitshinweise (Auswärtiges Amt) und algerische Einklarierungsregeln für
+    Yachten prüfen und im Grundlagenband ergänzen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Teilreisewarnung des
+    Auswärtigen Amts (24.12.2026) und Verweis auf Grundlagenband 5.5 und 6.5 ergänzt; amtliche algerische Einklarierungsregeln
+    nicht belegt. Befund geschlossen.'
+  status: entschieden
 - id: b-003
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
   befund: Für keinen Hafen des Bandes liegen Angaben zu Liegeplätzen oder Versorgung für Sportboote vor; Pub. 131 nennt nur
     das Becken Vieux Port in Oran als von Sportbooten genutzt.
-  richtung: Hafenseiten (Ghazaouet, Oran, Arzew, Mostaganem) und weitere Quellen auf Sportboothäfen und Gastliegeplätze prüfen.
-  status: offen
+  richtung: 'Hafenseiten (Ghazaouet, Oran, Arzew, Mostaganem) und weitere Quellen auf Sportboothäfen und Gastliegeplätze prüfen.
+    Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Absatz „Sportboote und Gastliegeplätze im Band“ am Ende von 1.1; Liegeplatzangaben
+    nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet. Befund geschlossen.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-02-habibas-und-die-inselgefahren
   art: fakt
   schweregrad: mittel
   befund: 'Turmfarbe Îles Habibas widersprüchlich: Pub. 131 (6.2) braunes, Pub. 113 Nr. 22684 rotes quadratisches Bauwerk.
     Text nennt keine Farbe.'
-  richtung: Mit aktueller Karte oder Fotos klären und Farbe ergänzen.
-  status: offen
+  richtung: 'Mit aktueller Karte oder Fotos klären und Farbe ergänzen. Entschieden 24.12.2026 (Q5.2, Stufe gering, E11): Turmfarbe
+    im Text als widersprüchlich und nicht belegt (Stand 12/2026) gekennzeichnet. Befund geschlossen.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Kelah als Erzverladehafen mit Verladeanlage (Pub. 131, 6.3) ist wahrscheinlich ein älterer Stand; heutiger Betrieb
     nicht belegt.
-  richtung: 'Betriebsstand Kelah über Karten oder Hafenquellen prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.3, S. 109, beschreibt Kelah unverändert als Erzverladehafen (111 m Kai, 7 m, Schiffe bis 100 m und 6,5 m Tiefgang ''have been accommodated''); Pub. 113 und keine weitere vorhandene Quelle belegen den heutigen Betrieb.'
+  richtung: 'Betriebsstand Kelah über Karten oder Hafenquellen prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die
+    Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.3, S. 109, beschreibt Kelah unverändert als Erzverladehafen
+    (111 m Kai, 7 m, Schiffe bis 100 m und 6,5 m Tiefgang ''have been accommodated''); Pub. 113 und keine weitere vorhandene
+    Quelle belegen den heutigen Betrieb.'
   status: entschieden
 - id: b-006
   abschnitt: sec-03-02-oran-handelsbecken-strom-und-reede
@@ -49,6 +59,10 @@ befunde:
   schweregrad: gering
   befund: Bauarbeiten im Vorhafen Oran mit Stand 2018 und nicht von der IMO angenommenes Verkehrstrennungsgebiet (Pub. 131,
     6.11) ohne neueren Beleg.
-  richtung: 'Hafenseite Oran und aktuelle Karte auf Abschluss der Arbeiten und Lage des Verkehrstrennungsgebiets prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.11, S. 114-115, nennt unverändert ''Works are in progress (2018)'' im Außenhafen und das nicht von der IMO angenommene Verkehrstrennungsgebiet; neuere Angaben liegen nicht vor, Hafenseite Oran nicht geprüft.'
+  richtung: 'Hafenseite Oran und aktuelle Karte auf Abschluss der Arbeiten und Lage des Verkehrstrennungsgebiets prüfen. Entschieden
+    24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts;
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2026) Abschn. 6.11, S. 114-115, nennt unverändert ''Works are in progress
+    (2018)'' im Außenhafen und das nicht von der IMO angenommene Verkehrstrennungsgebiet; neuere Angaben liegen nicht vor,
+    Hafenseite Oran nicht geprüft.'
   status: entschieden
