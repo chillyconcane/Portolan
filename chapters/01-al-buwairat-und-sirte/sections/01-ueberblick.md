@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.14, S. 9, 10, PDF-S. 20, 21. Keine Freigabe.
 
+**Pub.-Verweise 24.12.2026:** Verweise auf Pub. 132 (2020, Stand 2024) im Recherchevermerk gelten für die 17. Aufl. 2026 (Peters Entscheidung, Befund b-001); der Text nennt keine Ausgabe 2020. Keine Freigabe.
+
 ## Manuskript
 
 ### Große Syrte
