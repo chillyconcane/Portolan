@@ -32,7 +32,7 @@ Die Fourni-Inseln (37°35′N 26°30′E) sind eine Gruppe aus Inseln, Inselchen
 
 ### Stenon Fournon
 
-Vom Südwestende von Samos trennt die Gruppe die Meerenge Stenon Fournon; der Strom setzt dort immer nach Norden und erzeugt eine verworrene See.
+Die Meerenge Stenon Fournon trennt die Gruppe vom Südwestende von Samos; der Strom setzt dort immer nach Norden und erzeugt eine verworrene See.
 
 ### Fourni
 
@@ -40,19 +40,19 @@ Fourni, die größte Insel, besteht aus zwei Teilen, die eine schmale Landenge v
 
 ### Kap Alonaki
 
-Kap Alonaki (im Feuerverzeichnis Akra Malaki), die Nordspitze von Fourni, zeigt Fl(2) W 12s, 40 m, 8 sm (Stand 2025).
+Kap Alonaki (im Feuerverzeichnis Akra Malaki), die Nordspitze von Fourni, zeigt Fl(2)W 12 s, 40 m, 8 sm (Stand 2025).
 
 ### Chrysomilia
 
-Die Molenköpfe von Chrysomilia zeigen Fl G 3s und Fl R 3s, je 7 m, 3 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Die Molenköpfe von Chrysomilia zeigen Fl.G 3 s und Fl.R 3 s, je 7 m, 3 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Thymaina
 
-Thymaina ist mit 470 m die westliche Insel der Gruppe.
+Thymaina, 470 m hoch, ist die westliche Insel der Gruppe.
 
 ### Kap Trachili
 
-Kap Trachili, die Westspitze von Thymaina, zeigt Fl(2) W 15s, 37 m, 7 sm (Stand 2025).
+Kap Trachili, die Westspitze von Thymaina, zeigt Fl(2)W 15 s, 37 m, 7 sm (Stand 2025).
 
 ### Alatonisi
 

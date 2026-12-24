@@ -34,12 +34,12 @@ In der Inselmitte erhebt sich der auffällige Karvounis, 1.150 m hoch, mit runde
 
 ### Kap Agios Dominikos
 
-Kap Agios Dominikos, ein steiles Kap, bildet die Südwestspitze der Insel und zeigt Fl W 3,6s, 16 m, 5 sm (Stand 2025).
+Kap Agios Dominikos, ein steiles Kap, bildet die Südwestspitze der Insel und zeigt Fl.W 3,6 s, 16 m, 5 sm (Stand 2025).
 
 ### Bucht von Marathokampos
 
-Östlich von Kap Agios Dominikos schneidet die weite Bucht von Marathokampos in die Südküste ein. Ankern sollte man hier nicht: Bei Nordwind fallen gefährliche Böen von den Bergen herab. In der Bucht liegt ein kleines Sperrgebiet für das Sprengen von Explosivstoffen; seine Grenzen zeigt die Seekarte. Der Molenkopf im Ormos Koumaiikon zeigt Fl R 3s, 7 m, 3 sm, die Bucht Limnonaki Fl G 2s, 9 m, 3 sm (Stand 2025).
+Östlich von Kap Agios Dominikos schneidet die weite Bucht von Marathokampos in die Südküste ein. Ankern sollte man hier nicht: Bei Nordwind fallen gefährliche Böen von den Bergen herab. In der Bucht liegt ein kleines Sperrgebiet für das Sprengen von Explosivstoffen; seine Grenzen zeigt die Seekarte. Der Molenkopf im Ormos Koumaiikon zeigt Fl.R 3 s, 7 m, 3 sm, die Bucht Limnonaki Fl.G 2 s, 9 m, 3 sm (Stand 2025).
 
 ### Marathokampos
 
-Das Dorf Marathokampos steht auf einem Hügel nahe dem Kopf der Bucht; davor liegt ein kleiner, durch Wellenbrecher geschützter Hafen. Die Nordmole zeigt Fl G 5s, die Südmole Fl R 5s, je 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Das Dorf Marathokampos steht auf einem Hügel nahe dem Kopf der Bucht; davor liegt ein kleiner, durch Wellenbrecher geschützter Hafen. Die Nordmole zeigt Fl.G 5 s, die Südmole Fl.R 5 s, je 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
