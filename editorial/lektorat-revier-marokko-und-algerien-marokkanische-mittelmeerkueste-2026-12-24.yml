@@ -1,0 +1,165 @@
+bericht: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-02-mdiq-und-cabo-negro
+  art: fakt
+  schweregrad: gering
+  befund: 'Martil: Das Feuer auf einem 16 m hohen Turm steht ohne Kennung im Text; Pub. 113 führt es nicht (Befund der Initialisierung).'
+  richtung: Im Faktenabgleich (INITIAL #1377) aus Seekarte oder Leuchtfeuerverzeichnis ergänzen, sonst als „nicht belegt (Stand 12/2026)“ kennzeichnen.
+  status: offen
+- id: b-002
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Redaktionsstand-Vermerk und Positionshinweis stehen am Ende von 1.2 unter „Ensenada de Tamerabel“, gelten aber für das ganze Buch.
+  richtung: Ins Vorwort oder an eine buchweite Stelle verlegen.
+  frage: Soll der Hinweis ins Vorwort wandern?
+  status: offen
+- id: b-003
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  art: fakt
+  schweregrad: gering
+  befund: 'Isle Iris: Die Einfahrt des Hafens Cala Iris „ist befeuert“, die Kennung fehlt; Pub. 113 führt das Hafenfeuer nicht (Befund der Initialisierung).'
+  richtung: Im Faktenabgleich ergänzen oder als „nicht belegt (Stand 12/2026)“ kennzeichnen.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  art: sprache
+  schweregrad: gering
+  befund: 'Die Bucht heißt in Isle Iris „Ensenada de Iris“, in Cap Baba „Baie d’Iris“; ob beides dieselbe Bucht ist, geht aus dem Text nicht hervor.'
+  richtung: 'Eine Bezeichnung wählen oder beide verbinden („Ensenada de Iris (Baie d’Iris)“), sobald die Gleichsetzung aus Seekarte oder Pub. 131 sicher ist.'
+  frage: Sind Ensenada de Iris und Baie d’Iris dieselbe Bucht?
+  status: offen
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Al Hoceïma gilt als Einklarierungshafen, der Text nennt aber weder Ablauf noch den Vermerk „nicht belegt (Stand 12/2026)“ wie bei Smir und Kabila.'
+  richtung: Einklarierung belegen (amtliche Quelle) oder ausdrücklich als nicht belegt kennzeichnen (Q5.4).
+  status: offen
+- id: b-006
+  abschnitt: sec-03-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: '„Oberfeuer 140 m in 330°“: Bezugspunkt der 140 m (vom Unterfeuer, in welcher Richtung) ist nicht eindeutig.'
+  richtung: Bezug nach Pub. 131 oder Leuchtfeuerverzeichnis klären („140 m hinter dem Unterfeuer in 330°“?), erst dann umformulieren.
+  frage: Liegt das Oberfeuer 140 m hinter dem Unterfeuer in Peilung 330°?
+  status: offen
+- id: b-007
+  abschnitt: sec-03-02-reeden-und-sportbootbereich
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit „strecken“: Die Sportbootzone Al Hoceïma, für Yachten der wichtigste Ort des Kapitels, besteht aus zwei Sätzen (180 Boote, 6 bis 35 m); Tiefen, Gastplätze, Funk und Gebühren fehlen und sind nicht als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
+  richtung: Belegbare Angaben ergänzen (Betreiber Agence Nationale des Ports, Hafenführer), sonst als nicht belegt kennzeichnen; kein Fülltext (Q5.4).
+  status: offen
+- id: b-008
+  abschnitt: sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit „strecken“: Der Abschnitt beschreibt Melilla und Nador fast nur als Handelshäfen (Lotsen, Kais, Reede); der Yachthafen Melilla (Puerto Noray) fehlt, ebenso Liegeplätze, Ansteuerung für Yachten und Formalitäten (Initialisierung: „Nachlauf“).'
+  richtung: Yachthafen Melilla mit belegbaren Angaben ergänzen (Hafenverwaltung, Hafenführer); Formalitäten mit Verweis auf die bandübergreifende Nachprüfung zu Ceuta und Melilla (Q5.4).
+  status: offen
+- id: b-009
+  abschnitt: sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  art: sprache
+  schweregrad: gering
+  befund: '„Melilla ist die größte Stadt im Osten Marokkos und eine spanische Gemeinde“ verbindet geografische Lage und Staatszugehörigkeit missverständlich.'
+  richtung: Lage und Zugehörigkeit trennen, etwa „spanische Stadt an der marokkanischen Küste“; Wortlaut ist Autorenentscheidung.
+  frage: Wie soll die Zugehörigkeit von Melilla formuliert werden?
+  status: offen
+- id: b-010
+  abschnitt: sec-05-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Ras Kebdana wird als Hafen für Fischer und Yachten genannt, ohne Liegeplätze, Tiefen oder Formalitäten und ohne den Vermerk „nicht belegt (Stand 12/2026)“ (Initialisierung: „Nachlauf“).'
+  richtung: Belegbare Angaben ergänzen oder ausdrücklich als nicht belegt kennzeichnen (Q5.4).
+  status: offen
+- id: b-011
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Feuer: Für das Feuer auf Cap de l’Eau (8 m hohes Bauwerk) fehlt die Kennung, und kein Eintrag in Pub. 113 passt. Die Feuer der Wellenbrecher Ras Kebdana stehen nur mit Farbe (Fl.G, Fl.R), ohne Takt, Höhe und Tragweite; Nr. 22722 hat in Pub. 113 keine brauchbare Position (0°00′ N).'
+  richtung: Im Faktenabgleich aus Seekarte oder Leuchtfeuerverzeichnis ergänzen, sonst als „nicht belegt (Stand 12/2026)“ kennzeichnen; die Bandbeschreibung sagt dazu „soweit die Quellen sie belegen“.
+  status: offen
+- id: b-012
+  abschnitt: sec-05-02-moulouya-und-saidia
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit „strecken“: 69 Wörter (16 % des Bandmedians 426), der Ort Oued Moulouya hat einen Satz, Saïdia zwei; die Marina Saïdia fehlt („in Pub. 131 nicht beschrieben; Nachlauf“), ebenso Ansteuerung, Wetterschutz, Liegeplätze und Formalitäten an der Grenze zu Algerien.'
+  richtung: Marina Saïdia, Mündungsbereich und Grenzlage mit belegbaren Angaben ergänzen (Betreiber, Hafenführer, amtliche Quellen); was nicht belegbar ist, als „nicht belegt (Stand 12/2026)“ kennzeichnen (Q5.4).
+  status: offen
+- id: b-013
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  art: sprache
+  schweregrad: gering
+  befund: '„Das kühne, dunkle Kap“ ist eine wörtliche Übernahme von „bold“ und liest sich im Deutschen pathetisch.'
+  alt: Das kühne, dunkle Kap
+  neu: Das markante, dunkle Kap
+  richtung: Wort ersetzt, Bedeutung („steil, weit vorspringend“) bleibt.
+  status: erledigt
+- id: b-014
+  abschnitt: sec-02-02-pescadores-cala-iris-und-cap-baba
+  art: sprache
+  schweregrad: gering
+  befund: 'Der Titel nennt „Cala Iris“, im Text kommt der Name nicht vor; der Hafen wird nur „kleiner Hafen“ genannt.'
+  alt: liegt ein kleiner Hafen für Fischer und Freizeitboote
+  neu: liegt der kleine Hafen Cala Iris für Fischer und Freizeitboote
+  richtung: Name aus Titel und Initialisierungsbericht übernommen, kein neuer Sachverhalt.
+  status: erledigt
+- id: b-015
+  abschnitt: sec-03-01-ueberblick
+  art: satzbau
+  schweregrad: gering
+  befund: 'Satzbau: „sind … erreichbar, 1 Stunde vor Ankunft anzurufen und kommen …“ wechselt das Subjekt mitten im Satz.'
+  alt: Die Lotsen sind auf UKW-Kanal 14 und 16 erreichbar, 1 Stunde vor Ankunft anzurufen und kommen etwa 0,4 sm nordnordöstlich der Hafeneinfahrt an Bord.
+  neu: Die Lotsen sind auf UKW-Kanal 14 und 16 erreichbar und 1 Stunde vor Ankunft anzurufen; sie kommen etwa 0,4 sm nordnordöstlich der Hafeneinfahrt an Bord.
+  richtung: Satz geteilt, Inhalt unverändert.
+  status: erledigt
+- id: b-016
+  abschnitt: sec-03-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: '„Richtlinie“ ist kein seemännischer Begriff für eine Richtfeuerlinie.'
+  alt: Richtlinie Nr. 2
+  neu: Richtfeuerlinie Nr. 2
+  richtung: Fachbegriff gesetzt.
+  status: erledigt
+- id: b-017
+  abschnitt: sec-03-02-reeden-und-sportbootbereich
+  art: sprache
+  schweregrad: gering
+  befund: '„gemeldet 7 m“ ist elliptisch und lässt offen, was gemessen wurde.'
+  alt: mit mehreren Festmachebojen und gemeldet 7 m;
+  neu: mit mehreren Festmachebojen und mit gemeldeten 7 m Wassertiefe;
+  richtung: Ergänzt, Zahl unverändert.
+  status: erledigt
+- id: b-018
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: 'Apostrophe in Namen waren gemischt (M’diq im Titel, M''diq im Text; l''Eau, d''Iris, d''Al Hoceïma gerade, Kapiteltitel typografisch).'
+  richtung: Alle Apostrophe zwischen Buchstaben in Manuskript, Ziel, Kurzbeschreibung und Bandbeschreibung auf ’ vereinheitlicht (wie im Band Languedoc); Koordinatenminuten unverändert.
+  status: erledigt
+- id: b-019
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: 'Feuerkennungen standen in alter Form (Fl G 3s, Fl(2) W 10s, Oc(2+1) W 12s).'
+  richtung: 'Auf die Zielform nach #1102 gebracht (Fl.G 3 s, Fl(2)W 10 s, Oc(2+1)W 12 s); 29 Kennungen in 10 Abschnitten, nur Schreibweise, keine Werte geändert.'
+  status: erledigt
+- id: b-020
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Die Bandbeschreibung sagt „Feuer stehen mit Kennung, Feuerhöhe und Tragweite beim jeweiligen Ort“; für Martil, Cala Iris, Cap de l’Eau und Ras Kebdana trifft das nicht zu (b-001, b-003, b-011).'
+  alt: Feuer stehen mit Kennung, Feuerhöhe und Tragweite beim jeweiligen Ort.
+  neu: Feuer stehen, soweit die Quellen sie belegen, mit Kennung, Feuerhöhe und Tragweite beim jeweiligen Ort.
+  richtung: Satz an den Buchinhalt angepasst; Beschreibung hat danach über 300 Zeichen und keine internen Hinweise.
+  status: erledigt
+- id: b-021
+  abschnitt: sec-03-02-reeden-und-sportbootbereich
+  art: wiederholung
+  schweregrad: gering
+  befund: 'Der Initialisierungsabsatz im Abschnittskopf stand doppelt; in vier Abschnittsköpfen endete ein Satz mit „..“ (Hafenregeln..).'
+  richtung: Doppelung entfernt, „..“ zu „.“; nur Arbeitsteil, nicht Manuskript.
+  status: erledigt

@@ -20,7 +20,7 @@ Morro Nuevo (Ras Tarf) mit Feuer, Bucht zwischen Morro Nuevo und Ras Sidi Chaib,
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 5.9, S. 97–98; 5.10, S. 98; Feuer Pub. 113 (Nov. 2025) Nr. 22788, 22800, 22804, 22808. Keine Freigabe.
 
@@ -30,11 +30,11 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Punta de los Frailes, 4,5 sm ostnordöstlich von Pointe Boussikour, ist von einem Riff gesäumt und trägt das Feuer von Morro Nuevo auf einem 16 m hohen Bauwerk. Punta Morro Nuevo (Ras Tarf), 1 sm südöstlich, ist ein hohes, auffälliges Vorgebirge aus unzugänglichen weißen und gelben Kliffs mit rostfarbenen Flecken von Eisengestein.
 
-Feuer (Stand 2025): Morro Nuevo Fl(2) W 10s, Feuerhöhe 151 m, Tragweite 20 sm, sichtbar 082°–275°.
+Feuer (Stand 2025): Morro Nuevo Fl(2)W 10 s, Feuerhöhe 151 m, Tragweite 20 sm, sichtbar 082°–275°.
 
 ### Bucht von Al Hoceïma
 
-Die Baie d'Al Hoceïma liegt zwischen Punta Morro Nuevo und Ras Sidi Chaib, 8 sm ostnordöstlich. Östlich und westlich umgibt sie Gebirge, an ihrem Scheitel ist das Land niedrig. Etwa 0,3 sm vor der Küste, 3 sm südsüdöstlich von Punta Morro Nuevo, liegt der Peñón de Alhucemas, ein am Nordende 27 m hohes, weitgehend mit Gebäuden und Befestigungen bedecktes Inselchen. 0,5 sm westnordwestlich davon liegen die niedrigen, zerklüfteten Islote de Mar und Islote de Tierra. Der Strom in der Bucht ist unregelmäßig, folgt dem vorherrschenden Wind und erreicht zuweilen 1 kn; vor beiden Einfahrtsspitzen treten Wirbel und Kabbelungen auf.
+Die Baie d’Al Hoceïma liegt zwischen Punta Morro Nuevo und Ras Sidi Chaib, 8 sm ostnordöstlich. Östlich und westlich umgibt sie Gebirge, an ihrem Scheitel ist das Land niedrig. Etwa 0,3 sm vor der Küste, 3 sm südsüdöstlich von Punta Morro Nuevo, liegt der Peñón de Alhucemas, ein am Nordende 27 m hohes, weitgehend mit Gebäuden und Befestigungen bedecktes Inselchen. 0,5 sm westnordwestlich davon liegen die niedrigen, zerklüfteten Islote de Mar und Islote de Tierra. Der Strom in der Bucht ist unregelmäßig, folgt dem vorherrschenden Wind und erreicht zuweilen 1 kn; vor beiden Einfahrtsspitzen treten Wirbel und Kabbelungen auf.
 
 ### Al Hoceïma
 
@@ -50,8 +50,8 @@ Der 330 m hohe Monte de Malmusi, 2 sm südwestlich von Cabo Morro Nuevo, hat auf
 
 #### Lotsen und Meldungen
 
-Für Handelsschiffe über 100 BRZ und Segelschiffe über 80 BRZ ist das Lotsen Pflicht. Die Lotsen sind auf UKW-Kanal 14 und 16 erreichbar, 1 Stunde vor Ankunft anzurufen und kommen etwa 0,4 sm nordnordöstlich der Hafeneinfahrt an Bord. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden.
+Für Handelsschiffe über 100 BRZ und Segelschiffe über 80 BRZ ist das Lotsen Pflicht. Die Lotsen sind auf UKW-Kanal 14 und 16 erreichbar und 1 Stunde vor Ankunft anzurufen; sie kommen etwa 0,4 sm nordnordöstlich der Hafeneinfahrt an Bord. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Richtlinie Nr. 2, Unterfeuer Oc G 6s, Feuerhöhe 27 m, Tragweite 6 sm; Oberfeuer 140 m in 330° Oc G 6s, Feuerhöhe 46 m, Tragweite 6 sm; Ostwellenbrecher Iso G 4s, Feuerhöhe 12 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Richtfeuerlinie Nr. 2, Unterfeuer Oc.G 6 s, Feuerhöhe 27 m, Tragweite 6 sm; Oberfeuer 140 m in 330° Oc.G 6 s, Feuerhöhe 46 m, Tragweite 6 sm; Ostwellenbrecher Iso.G 4 s, Feuerhöhe 12 m, Tragweite 6 sm.

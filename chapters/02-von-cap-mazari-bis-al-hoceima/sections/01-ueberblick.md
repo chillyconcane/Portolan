@@ -20,7 +20,7 @@ Ensenada de Mazari auf 13 bis 15 m, Cap Menkal mit Turm und Oued-Laou-Feuer, Kab
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 5.6, S. 96; 5.7, S. 97; Feuer Pub. 113 (Nov. 2025) Nr. 22822. Keine Freigabe.
 
@@ -36,7 +36,7 @@ Cap Menkal (Pointe Omara), 15 sm südöstlich von Ras el Aswad, ist steil, hat e
 
 Hinter dieser Küste stehen südwestlich von Cap Menkal Berge über 2.000 m. Der 1.926 m hohe Jebel Kelti, 11 sm südwestlich des Kaps, ist an seiner Alleinlage und dem flachen, dunkelgrauen, kahlen Felsgipfel gut zu erkennen; bei Ostwind liegt er oft in Wolken.
 
-Feuer (Stand 2025): Oued Laou Oc(2) W 6s, Feuerhöhe 150 m, Tragweite 18 sm.
+Feuer (Stand 2025): Oued Laou Oc(2)W 6 s, Feuerhöhe 150 m, Tragweite 18 sm.
 
 ### Punta Targa und Banco Cotelle
 

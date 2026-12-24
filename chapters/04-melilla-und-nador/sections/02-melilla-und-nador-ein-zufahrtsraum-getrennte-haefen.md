@@ -20,7 +20,7 @@ Melilla als spanischer Hafen hinter Dique del Nordeste und Dique Sur, Ostwind un
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 5.13, S. 100–101; 5.14, S. 101–102; Feuer Pub. 113 (Nov. 2025) Nr. 22736, 22740, 22742, 22744, 22748, 22749, 22752, 22754, 22756, 22760. Yachthafen Melilla (Puerto Noray) nicht in Pub. 131; Nachlauf. Keine Freigabe.
 
@@ -54,7 +54,7 @@ Große Schiffe ankern auf 25 bis 40 m über Schlamm und Sand mit gutem Halt in e
 
 #### Feuer
 
-Feuer (alle Stand 2025): Melilla Oc(2) W 6s, Feuerhöhe 40 m, Tragweite 14 sm; Muelle Nordeste, Südostkopf Fl G 4s, Feuerhöhe 32 m, Tragweite 7 sm; Muelle Nordeste 3 Fl G 4s, Feuerhöhe 7 m, Tragweite 5 sm; Muelle Nordeste 2 Fl(2) G 7s, Feuerhöhe 7 m, Tragweite 3 sm; Muelle de Ribera II Fl(2+1) G 12s, Feuerhöhe 7 m, Tragweite 1 sm; Erzkai Fl(2+1) R 12s, Feuerhöhe 8 m, Tragweite 3 sm; kleiner Anleger Fl R 5s, Feuerhöhe 4 m, Tragweite 5 sm; Muelle de Ribera I Fl(4) G 11s, Feuerhöhe 8 m, Tragweite 1 sm; Dársena Pesquera Fl(4) R 11s, Feuerhöhe 4 m, Tragweite 1 sm.
+Feuer (alle Stand 2025): Melilla Oc(2)W 6 s, Feuerhöhe 40 m, Tragweite 14 sm; Muelle Nordeste, Südostkopf Fl.G 4 s, Feuerhöhe 32 m, Tragweite 7 sm; Muelle Nordeste 3 Fl.G 4 s, Feuerhöhe 7 m, Tragweite 5 sm; Muelle Nordeste 2 Fl(2)G 7 s, Feuerhöhe 7 m, Tragweite 3 sm; Muelle de Ribera II Fl(2+1)G 12 s, Feuerhöhe 7 m, Tragweite 1 sm; Erzkai Fl(2+1)R 12 s, Feuerhöhe 8 m, Tragweite 3 sm; kleiner Anleger Fl.R 5 s, Feuerhöhe 4 m, Tragweite 5 sm; Muelle de Ribera I Fl(4)G 11 s, Feuerhöhe 8 m, Tragweite 1 sm; Dársena Pesquera Fl(4)R 11 s, Feuerhöhe 4 m, Tragweite 1 sm.
 
 ### Nador
 
@@ -62,4 +62,4 @@ Port Nador grenzt an den Hafen von Melilla und ist der wichtigste marokkanische 
 
 Für Fahrzeuge über 100 BRZ ist das Lotsen Pflicht, erreichbar auf UKW-Kanal 16. Bis 150 m Länge kommt der Lotse etwa 0,5 sm nordöstlich des Dique Principal auf 35°17,7' N, 2°54,7' W an Bord, bei größeren Schiffen etwa 1 sm vor der Hauptmole. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden; 3 Stunden vor Ankunft meldet man sich bei der Hafenkontrolle auf Kanal 16, beim Lotsen in UKW-Reichweite und mindestens 1 Stunde vorher. 3 sm ostsüdöstlich der Hafeneinfahrt liegt eine befeuerte Wellenmessboje.
 
-Feuer (Stand 2025): Beni Enzar, Kopf Q(2) R 6s, Feuerhöhe 9 m, Tragweite 8 sm.
+Feuer (Stand 2025): Beni Enzar, Kopf Q(2)R 6 s, Feuerhöhe 9 m, Tragweite 8 sm.

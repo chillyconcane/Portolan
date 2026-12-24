@@ -20,7 +20,7 @@ Nordost von März bis Oktober, sonst Südwest und Nordwest, Gegenstrom nach West
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 5.1–5.15, gedruckte S. 95–103, PDF-S. 104–112. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 5.1, S. 95; 5.3, S. 96; Feuer Pub. 113 (Nov. 2025) Nr. 22838. Liegeplätze und Einklarierung in Smir und Kabila nicht in Pub. 131; Nachlauf. Keine Freigabe.
 
@@ -48,7 +48,7 @@ Die kleine Ensenada de la Almadraba, 2 sm westsüdwestlich von Punta Almina, bie
 
 Die Anlage auf 35°45' N, 5°20' W ist teils Ferienort, teils Einklarierungshafen. Wellenbrecher schützen sie, in der Einfahrt wurden 3 m gemeldet. Ein- und Auslaufen überwacht die Königliche Marine. Nach Hafenführern (nicht amtlich) hat die Marina etwa 450 Liegeplätze für Yachten bis 60 m; die Tiefgangsangaben reichen von 2,5 bis 4,5 m und widersprechen der gemeldeten Einfahrtstiefe, maßgeblich bleiben die 3 m. Der Ort gilt als Einklarierungshafen; Ablauf, Gebühren und Gastliegeplatzpreise sind nicht belegt (Stand 12/2026).
 
-Feuer (Stand 2025): Wellenbrecherkopf Fl G 3s, Feuerhöhe 10 m, Tragweite 6 sm.
+Feuer (Stand 2025): Wellenbrecherkopf Fl.G 3 s, Feuerhöhe 10 m, Tragweite 6 sm.
 
 ### Marina Kabila
 
