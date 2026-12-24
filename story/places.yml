@@ -236,6 +236,18 @@ places:
     accuracy_unit: sm
     source: estimate
     note: 'OpenStreetMap (Nominatim), Ortspunkt „Santa Maria di Leuca“, abgefragt 23.12.2026; Übersichtspunkt, kein Navigationswegpunkt; Pub. 131 nennt keine Koordinate.'
+- id: pl-porto-turistico-marina-di-leuca
+  name: Porto Turistico Marina di Leuca
+  kind: Hafen
+  sections:
+  - sec-01-02-capo-santa-maria-di-leuca
+  position:
+    lat: 39.79333
+    lon: 18.36267
+    accuracy: 0.05
+    accuracy_unit: sm
+    source: text
+    note: 'Porto Turistico Marina di Leuca s.p.a., Seiten „Il porto“ und „Ormeggio Puglia“: 39°47,60''N, 18°21,76''E, abgerufen 24.12.2026. Punktzweck: Mittelpunkt des Hafenbeckens nach Betreiberangabe, kein Ansteuerungs- oder Ankerwegpunkt; Betreiberangabe, nicht amtlich bestätigt.'
 - id: pl-porto-di-tricase
   name: Porto di Tricase
   kind: Hafen

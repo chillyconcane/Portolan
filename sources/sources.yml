@@ -56,3 +56,85 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-porto-turistico-marina-di-leuca
+  type: webpage
+  title: 'Porto Turistico Marina di Leuca: Il porto, Servizi, Ormeggio Puglia'
+  author:
+  - literal: Porto Turistico Marina di Leuca s.p.a.
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://www.portodileuca.it/il-porto/
+  note: 'Betreiberseite mit Stammdaten des Hafenbeckens (760 Plätze, 7 bis 40 m, größte Tiefe
+    7,5 m, UKW 12, 3 kn, durchgehende Öffnung) und der Serviceliste; am 24.12.2026 abgerufen
+    (Seiten „Il porto“, „Servizi“, „Ormeggio Puglia“). Betreiberangabe, keine amtliche Bestätigung.'
+  gw:
+    kind: web
+    license: Betreiberseite; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:45f16f62fcbf2681e501fb924fdd946118ebdb504beaac9b97f345283539d071
+- id: src-guardiacostiera-ulm-santa-maria-di-leuca
+  type: webpage
+  title: Ufficio locale marittimo di Santa Maria di Leuca
+  author:
+  - literal: Capitanerie di porto – Guardia Costiera
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://www.guardiacostiera.gov.it/portale/l/197530
+  authority: Ministero delle Infrastrutture e dei Trasporti
+  note: 'Amtliche Behördenangaben zur Außenstelle der Compamare Gallipoli in Santa Maria di
+    Leuca: Anschrift Doppia Croce, Telefon 0833 758580, Öffnungszeiten, Zuständigkeit; am
+    24.12.2026 abgerufen. Keine Aussage zu Liegeplätzen oder Tiefen.'
+  gw:
+    kind: web
+    license: Amtliche Bekanntmachung; keine Lizenz angegeben
+    snapshot: sha256:4d97808dee6903b84a889207af61ed87f461ba754b3fe972cae672642158221c
+- id: src-portodiotranto
+  type: webpage
+  title: 'Il Porto di Otranto: Informationen des Hafenportals'
+  author:
+  - literal: Portodiotranto.it
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://www.portodiotranto.it/otranto-il-porto/
+  note: 'Hafenportal mit Angaben des Hafenbetriebs und der Lega Navale Italiana Otranto:
+    etwa 700 Liegeplätze bei vier Stellen, Tiefen 1 bis 5 m im Sportbootbereich und 5 bis 8 m
+    an der Handelskaje, Bezeichnung der Einfahrt, Untiefen im Südwesten, Offenheit zu Tramontana
+    und Grecale, Ufficio Circondariale Marittimo mit UKW 16; am 24.12.2026 abgerufen. Betreiber-
+    und Vereinsangabe, keine amtliche Bestätigung.'
+  gw:
+    kind: web
+    license: Betreiberseite; keine Lizenz angegeben, nur Faktenangaben übernommen
+    snapshot: sha256:506471f902838eb6ee8c1d3388a1fdd54236e958114ce9b78846083ae12cac96
+- id: src-comune-otranto-posti-barca-2025
+  type: document
+  title: 'Avviso pubblico per l''assegnazione dei posti barca disponibili presso i pontili
+    galleggianti nell''approdo turistico di Otranto in prossimità dei Bastioni Pelasgi in
+    località Aia delle Fabbriche'
+  author:
+  - literal: Comune di Otranto, Settore Urbanistica, Servizio Demanio
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  URL: https://comune.otranto.le.it/wp-content/uploads/2025/01/Avviso-pubblico.pdf
+  authority: Comune di Otranto
+  note: 'Amtliche Bekanntmachung (Frist 04.02.2025) zur Vergabe der Plätze an den kommunalen
+    Schwimmstegen: Konzession vom 24.05.2021, 184 Plätze (170 Dauer-, 14 Transitplätze),
+    Platzmaße und Rangfolge der Vergabe; am 24.12.2026 abgerufen. Jahresgebühren nicht
+    übernommen, da keine Gastliegeplatzpreise.'
+  gw:
+    kind: web
+    license: Amtliche Bekanntmachung; keine Lizenz angegeben
+    snapshot: sha256:d06989aa36c421a4496bcb08f827a67981057b7cf3281ed1d12f7adc62caa19b

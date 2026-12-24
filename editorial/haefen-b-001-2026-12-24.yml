@@ -1,0 +1,45 @@
+bericht: editorial/haefen-b-001-2026-12-24.md
+befunde:
+- id: b-201
+  abschnitt: sec-01-02-capo-santa-maria-di-leuca
+  art: fakt
+  schweregrad: mittel
+  befund: 'Hafen von Leuca war ohne belegte Angaben. Jetzt belegt: 760 Liegeplätze für 7 bis 40 m, größte
+    Tiefe 7,5 m, UKW 12, 3 kn, durchgehend geöffnet, Wasser, Strom, Treibstoff, Travelift 50 t, Werft und Segelreparatur
+    (Betreiber); zuständig ist das Ufficio locale marittimo di Santa Maria di Leuca der Compamare Gallipoli.'
+  richtung: 'Amtliche Bestätigung der Platzzahl und Ansteuerungstiefe offen; Hafenführer im Netz weicht ab (b-205).'
+  status: erledigt
+- id: b-202
+  abschnitt: sec-02-02-porto-di-otranto
+  art: fakt
+  schweregrad: mittel
+  befund: 'Liegeplätze in Otranto waren ohne belegte Angaben. Jetzt belegt: etwa 700 Plätze bei kommunalem
+    Landungssteg, Lega Navale, A.N.C.O. und AssoNautica; Tiefen 1 bis 5 m im Sportbootbereich, 5 bis 8 m an der
+    Handelskaje; Grund Sand und Schlick; Einfahrt mit Seitentonne und rotem Feuer am Molo San Nicola; Untiefen im
+    Südwesten; offen zu Tramontana und Grecale; kommunale Schwimmstege mit 184 Plätzen (170 Dauer-, 14 Transitplätze).'
+  richtung: 'Lage der Untiefen nach Seekarte präzisieren, wenn der Nachlauf sie liefert.'
+  status: erledigt
+- id: b-203
+  abschnitt: sec-01-03-kueste-bis-castro
+  art: fakt
+  schweregrad: gering
+  befund: 'Für Tricase und Castro wurde in diesem Lauf keine Betreiber- oder Behördenquelle mit belastbaren Zahlen
+    gefunden. Die regionale Hafendatenbank und ein Hafenführer im Netz nennen für Tricase 211 beziehungsweise 150
+    Plätze und 2 beziehungsweise 3 bis 6 m Tiefe; die Angaben widersprechen sich.'
+  richtung: 'Im Browser-Nachlauf beim Betreiber oder bei der Capitaneria Gallipoli klären; bis dahin bleibt der Lückensatz.'
+  status: offen
+- id: b-204
+  abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
+  art: fakt
+  schweregrad: gering
+  befund: 'Für San Cataldo wurde keine Betreiber- oder Behördenquelle gefunden; der Lückensatz bleibt stehen.'
+  richtung: 'Nachlauf beim Betreiber des kleinen Hafens; Zugriff aus der Cloud nicht möglich.'
+  status: offen
+- id: b-205
+  abschnitt: sec-01-02-capo-santa-maria-di-leuca
+  art: fakt
+  schweregrad: gering
+  befund: 'Ein Hafenführer im Netz nennt für Marina di Leuca 450 Plätze, 30 m Höchstlänge, 4 bis 7 m Tiefe und
+    UKW 09/16, der Betreiber 760 Plätze, 40 m, 7,5 m und UKW 12.'
+  richtung: 'Widerspruch nicht mitteln; die Betreiberangabe steht im Text, der Hafenführer ist als unsicher vermerkt.'
+  status: entschieden
