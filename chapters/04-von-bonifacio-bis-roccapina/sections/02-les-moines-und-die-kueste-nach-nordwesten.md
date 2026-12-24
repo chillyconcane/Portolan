@@ -20,7 +20,7 @@ Drei Felsgruppen mit Feuer und Zufahrtsverbot, 1,3 sm breite Durchfahrt zu den O
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.21, S. 271. Feuer Pub. 113 (Nov. 2025) Nr. 7984, 7988. Keine Freigabe.
+Quellen: Pub. 131 (2025) Abschn. 11.21, S. 271. Feuer nach Pub. 113 (Nov. 2025) Nr. 7984, 7988.
 
 ## Manuskript
 

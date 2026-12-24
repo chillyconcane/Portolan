@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Windverstärkung und Strom in der Meerenge | `revision` |
+| 1.1 | Die Meerenge: Breite, Wind und Durchfahrt | `revision` |
 | 1.2 | Windstrom und Verkehrsführung | `revision` |
 
 ## Kapitelstatus

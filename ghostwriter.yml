@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Die Straße von Bonifacio und die Südküste Korsikas: Durchfahrt, Windströme und BONIFREP, der Hafen Bonifacio, Lavezzi, Cavallo und Perduto, Figari, Les Moines und Senetosa, mit Feuern, Ankerplätzen und Schutzregeln.'
-  description: 'Die Straße zwischen Korsika und Sardinien verstärkt den Wind und treibt Ströme bis 4 kn; Fahrzeuge ab 20 m folgen dort vorgeschriebenen Wegen, und Schiffe ab 300 BRZ melden sich bei Bonifacio Traffic. Der Band beschreibt die Durchfahrt bei Tag und Nacht nach den großen Feuern, den fjordartigen Hafen von Bonifacio mit seinen geregelten Flächen und Ankerkreisen, den Lavezzi-Archipel mit Passagen, Gefahren und den Vogelschutzzonen sowie die Küste nach Westen mit Figari, den Olmeto-Untiefen, Les Moines und Senetosa. Feuer, Tiefen und Regeln tragen ihren Stand.'
+  description: 'Die Straße zwischen Korsika und Sardinien verstärkt den Wind und treibt Ströme bis 4 kn; Fahrzeuge ab 20 m folgen dort vorgeschriebenen Wegen, und Schiffe ab 300 BRZ melden sich bei Bonifacio Traffic. Der Band beschreibt die Durchfahrt bei Tag und Nacht nach den großen Feuern, den fjordartigen Hafen von Bonifacio mit seinen geregelten Flächen, Ankerkreisen, Liegeplätzen und Versorgung, den Lavezzi-Archipel mit Passagen, Gefahren und den Ruhezonen für Seevögel sowie die Küste nach Westen mit Figari, den Olmeto-Untiefen, Les Moines und Senetosa. Feuer, Tiefen und Regeln tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -93,7 +93,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Windverstärkung und Strom in der Meerenge
+      title: 'Die Meerenge: Breite, Wind und Durchfahrt'
       path: chapters/01-die-strasse-von-bonifacio/sections/01-ueberblick.md
     - id: sec-01-02-windstrom-und-verkehrsfuehrung
       public: false
@@ -125,11 +125,11 @@ structure:
       path: chapters/03-die-lavezzi-inseln-und-cavallo/sections/01-ueberblick.md
     - id: sec-03-02-reservat-und-ruhebereiche
       public: false
-      title: Reservat und Ruhebereiche
+      title: Reservat und Ruhezonen
       path: chapters/03-die-lavezzi-inseln-und-cavallo/sections/02-reservat-und-ruhebereiche.md
   - id: ch-04-von-bonifacio-bis-roccapina
     public: true
-    title: Von Bonifacio bis Roccapina
+    title: Von Bonifacio bis Senetosa
     path: chapters/04-von-bonifacio-bis-roccapina
     status: in_progress
     sections:

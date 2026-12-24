@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Lavezzi, Cavallo und ihre Gefahren | `revision` |
-| 3.2 | Reservat und Ruhebereiche | `revision` |
+| 3.2 | Reservat und Ruhezonen | `revision` |
 
 ## Kapitelstatus
 

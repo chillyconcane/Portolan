@@ -79,3 +79,81 @@ checks:
     sec-04-02-les-moines-und-die-kueste-nach-nordwesten: sha256:76b218d0b69cedf6
   report: editorial/lektorat-schlusskorrektur-2026-12-24.md
   notes: 2
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+  - sec-02-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
+  - sec-03-01-ueberblick
+  - sec-03-02-reservat-und-ruhebereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  date: '2026-12-24'
+  result: passed
+  time: '22:24'
+  commit: 1c643e6
+  digests:
+    sec-01-01-ueberblick: sha256:a3dd2bf2022b1cf8
+    sec-01-02-windstrom-und-verkehrsfuehrung: sha256:f0a35b78d66d932e
+    sec-02-01-ueberblick: sha256:ef4547fcccdeaecc
+    sec-02-02-hafenraeume-und-ankerflaechen: sha256:34dd6e6ef0e124dd
+    sec-03-01-ueberblick: sha256:c4baa14a3bc3d617
+    sec-03-02-reservat-und-ruhebereiche: sha256:9aedfccc423d72fd
+    sec-04-01-ueberblick: sha256:287d63270cdd70cb
+    sec-04-02-les-moines-und-die-kueste-nach-nordwesten: sha256:76b218d0b69cedf6
+  report: editorial/lektorat-nachpruefung-q24-2026-12-24.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+  - sec-02-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
+  - sec-03-01-ueberblick
+  - sec-03-02-reservat-und-ruhebereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  date: '2026-12-24'
+  result: passed
+  time: '22:24'
+  commit: 1c643e6
+  digests:
+    sec-01-01-ueberblick: sha256:a3dd2bf2022b1cf8
+    sec-01-02-windstrom-und-verkehrsfuehrung: sha256:f0a35b78d66d932e
+    sec-02-01-ueberblick: sha256:ef4547fcccdeaecc
+    sec-02-02-hafenraeume-und-ankerflaechen: sha256:34dd6e6ef0e124dd
+    sec-03-01-ueberblick: sha256:c4baa14a3bc3d617
+    sec-03-02-reservat-und-ruhebereiche: sha256:9aedfccc423d72fd
+    sec-04-01-ueberblick: sha256:287d63270cdd70cb
+    sec-04-02-les-moines-und-die-kueste-nach-nordwesten: sha256:76b218d0b69cedf6
+  report: editorial/lektorat-nachpruefung-q24-2026-12-24.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-windstrom-und-verkehrsfuehrung
+  - sec-02-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
+  - sec-03-01-ueberblick
+  - sec-03-02-reservat-und-ruhebereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  date: '2026-12-24'
+  result: passed
+  time: '22:24'
+  commit: 1c643e6
+  digests:
+    sec-01-01-ueberblick: sha256:a3dd2bf2022b1cf8
+    sec-01-02-windstrom-und-verkehrsfuehrung: sha256:f0a35b78d66d932e
+    sec-02-01-ueberblick: sha256:ef4547fcccdeaecc
+    sec-02-02-hafenraeume-und-ankerflaechen: sha256:34dd6e6ef0e124dd
+    sec-03-01-ueberblick: sha256:c4baa14a3bc3d617
+    sec-03-02-reservat-und-ruhebereiche: sha256:9aedfccc423d72fd
+    sec-04-01-ueberblick: sha256:287d63270cdd70cb
+    sec-04-02-les-moines-und-die-kueste-nach-nordwesten: sha256:76b218d0b69cedf6
+  report: editorial/lektorat-nachpruefung-q24-2026-12-24.md
+  notes: 0

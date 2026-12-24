@@ -87,6 +87,18 @@ places:
     source: text
     note: 'src-nga-pub131-2025 Abschn. 11.17, S. 253, PDF-S. 260: 41°22''N., 9°11''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
       Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-di-u-sperone
+  name: Punta di u Sperone
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 41.36667
+    lon: 9.26667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 11.15, S. 268: 41°22''N., 9°16''E.. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt. Ergänzt 24.12.2026.'
 - id: pl-passage-de-la-piantarella
   name: Passage de la Piantarella
   kind: Ort

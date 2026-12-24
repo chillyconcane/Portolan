@@ -1,14 +1,14 @@
 belege:
 - id: bel-0001
   src: src-nga-pub131-2025
-  claim: 'Windverstärkung und Strom in der Meerenge: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  claim: 'Die Meerenge – Breite, Wind und Durchfahrt: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
   locator: Abschn. 11.16, S. 268–269; 11.17, S. 269; 11.18, S. 269–270
   certainty: likely
   sections:
   - sec-01-01-ueberblick
 - id: bel-0002
   src: src-nga-pub113-2025-11
-  claim: 'Windverstärkung und Strom in der Meerenge: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Die Meerenge – Breite, Wind und Durchfahrt: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 7948, 7952, 8196
   certainty: confirmed
   sections:
@@ -76,14 +76,14 @@ belege:
   - sec-03-01-ueberblick
 - id: bel-0012
   src: src-nga-pub131-2025
-  claim: 'Reservat und Ruhebereiche: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  claim: 'Reservat und Ruhezonen: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
   locator: Abschn. 11.15, S. 268
   certainty: likely
   sections:
   - sec-03-02-reservat-und-ruhebereiche
 - id: bel-0013
   src: src-premar-lavezzi-2023
-  claim: 'Reservat und Ruhebereiche: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Reservat und Ruhezonen: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-03-02-reservat-und-ruhebereiche
@@ -115,3 +115,33 @@ belege:
   certainty: confirmed
   sections:
   - sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+- id: bel-0018
+  src: src-web-figaronautisme-fiche-port-bonifacio
+  claim: 'Bonifacio: Einfahrtsbreite, Nachtansteuerung, vorherrschender Wind, Liegeplätze, Pendelleinen in der Catena, Tarife Hauptsaison 2026, Tankstelle'
+  locator: Fiche port Bonifacio, Mise à jour 2026
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
+- id: bel-0019
+  src: src-bonifacio-rpp-2026
+  claim: 'Bonifacio: Anmeldung bei Ankunft, Gebühren nach Gemeindebeschluss, zulässige Bewegungen, Höchstgeschwindigkeit 5 kn Zufahrt und 3 kn Becken'
+  locator: Art. 7, 19, 21, 22
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-hafenraeume-und-ankerflaechen
+- id: bel-0020
+  src: src-bonifacio-marina-services
+  claim: 'Bonifacio: Bürozeiten, Reservierung, Wasser und Strom, Duschen, WLAN, Wetterbericht, Taucher, Bewachung, Entsorgungspumpe'
+  locator: Seiten Les services du port, Les tarifs, Réserver une place
+  certainty: confirmed
+  sections:
+  - sec-02-02-hafenraeume-und-ankerflaechen
+- id: bel-0021
+  src: src-web-rnbb-reglementation-generale
+  claim: 'Reservat Bouches de Bonifacio: Landgang auf Lavezzu, Îlot de la Pyramide und Piana, Cerbicale nur 1.9. bis 31.3.; Hunde, Zelten und Biwak verboten'
+  locator: Faltblatt, Abschnitt Zones de protection renforcée
+  certainty: confirmed
+  sections:
+  - sec-03-02-reservat-und-ruhebereiche
