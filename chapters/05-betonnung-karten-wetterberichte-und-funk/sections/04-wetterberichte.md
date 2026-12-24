@@ -40,4 +40,4 @@ In der Liste der Internationalen Fernmeldeunion sind die beiden Stationen so ver
 
 Die internationalen NAVTEX-Stationen Griechenlands sind Limnos, Iraklio und Kerkyra.
 
-Olympia Radio hört ständig auf Kanal 16. Für die Relaisstationen ist amtlich nur der DSC-Kanal 70 bestätigt; die Sprechkanäle oben, für Thessaloniki 23 und 24, sind nicht amtlich bestätigt (Stand 2017).
+Olympia Radio hört ständig auf Kanal 16. Für die Relaisstationen ist amtlich nur der DSC-Kanal 70 bestätigt (Stand 2017). Die Sprechkanäle oben sind nicht amtlich bestätigt; für Thessaloniki nennt eine ältere Revierbeschreibung die Kanäle 23 und 24.

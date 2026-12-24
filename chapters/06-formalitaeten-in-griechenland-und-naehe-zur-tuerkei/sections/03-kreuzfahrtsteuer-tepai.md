@@ -38,4 +38,12 @@ Für private und gewerbliche Sportboote über 7 m Gesamtlänge wird in griechisc
 | mehr als 10 bis 12 m | 33 € |
 | mehr als 12 m | 8 € pro Meter Länge |
 
-Kürzere Zeiträume als einen Monat gibt es nicht; ein Aufenthalt von wenigen Tagen kostet den vollen Monatssatz. Gezahlt wird spätestens am Tag, an dem die Yacht in griechische Gewässer einläuft, für jeden weiteren Monat vor dessen Beginn. Wer innerhalb von drei Tagen nach dem Ende eines bezahlten Monats ausläuft, zahlt keinen neuen. Bei Jahreszahlung im Dezember oder Januar sinkt der Betrag um 10 Prozent; für Boote über 12 m mit ganzjährigem Liegeplatz in Griechenland kommen mit Bescheinigung der Hafenbehörde weitere 20 Prozent Ermäßigung hinzu. Liegt das Boot an Land, ruht die Steuer. Erstattungen bei früherer Abreise sind nicht vorgesehen. Wer für einen bezahlten Monat nach Griechenland zurückkehrt, etwa von einem Abstecher in die Türkei, zahlt für den Rest dieses Monats nicht erneut; bleibt das Boot über das Monatsende hinaus, ist der nächste Monat vor dessen Beginn zu bezahlen. Nach Angaben der Steuerverwaltung (Fragen und Antworten, Stand Februar 2026) gelten für 2026 weiterhin 33 € für Boote über 10 bis 12 m und 8 € je Meter ab dem ersten Meter für Boote über 12 m.
+Kürzere Zeiträume als einen Monat gibt es nicht; ein Aufenthalt von wenigen Tagen kostet den vollen Monatssatz.
+
+Gezahlt wird spätestens am Tag, an dem die Yacht in griechische Gewässer einläuft, für jeden weiteren Monat vor dessen Beginn. Wer innerhalb von drei Tagen nach dem Ende eines bezahlten Monats ausläuft, zahlt keinen neuen.
+
+Bei Jahreszahlung im Dezember oder Januar sinkt der Betrag um 10 Prozent; für Boote über 12 m mit ganzjährigem Liegeplatz in Griechenland kommen mit Bescheinigung der Hafenbehörde weitere 20 Prozent Ermäßigung hinzu. Liegt das Boot an Land, ruht die Steuer. Erstattungen bei früherer Abreise sind nicht vorgesehen.
+
+Wer für einen bezahlten Monat nach Griechenland zurückkehrt, etwa von einem Abstecher in die Türkei, zahlt für den Rest dieses Monats nicht erneut; bleibt das Boot über das Monatsende hinaus, ist der nächste Monat vor dessen Beginn zu bezahlen.
+
+Nach Angaben der Steuerverwaltung (Fragen und Antworten, Stand Februar 2026) gelten für 2026 weiterhin 33 € für Boote über 10 bis 12 m und 8 € je Meter ab dem ersten Meter für Boote über 12 m. Für die Sätze von 16 € und 25 € liegt keine Bestätigung der Steuerverwaltung vor (Stand 12/2026).

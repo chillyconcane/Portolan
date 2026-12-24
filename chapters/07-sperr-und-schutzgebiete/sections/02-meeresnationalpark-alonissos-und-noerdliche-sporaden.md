@@ -41,4 +41,8 @@ Die ganze Gruppe der Nördlichen Sporaden liegt in einem Meeresschutzgebiet. Um 
 - **Skantzoura:** Ankern tagsüber in der Bucht Limani, Landgang erlaubt.
 - **Kleine Inseln Korakas, Skantili und Polemika:** Annähern und Ankern verboten.
 
-An der Küste von Alonissos zwischen Kap Kalamos und Kap Amoni gilt im 200-m-Streifen ebenfalls eine Höchstgeschwindigkeit von 10 kn, und Übernachten ist dort für alle Boote verboten. Die Regeln für Piperi, Psathoura und Kyra Panagia galten im August 2026 unverändert; ob die Zonenregeln seither geändert wurden, erfährt man bei der Schutzgebietsverwaltung. Für Zone A ist seit Herbst 2021 eine Eintrittskarte vorgeschrieben. Sie wird im Ticketportal der Verwaltung gelöst und kostet je Besucher und Tag 5,50 €; unter 12 und über 65 Jahren gilt die Hälfte. Für das Boot selbst kommt eine eigene Karte hinzu, wenn es in der Zone bleibt, festmacht oder ankert: 33,50 € je Tag für die ersten sieben Tage, danach 18,50 € je Tag; für Boote bis 6 m gilt die Hälfte. Sie wird vor dem Festmachen elektronisch oder bei einem Parkwächter bezahlt (Stand Dezember 2026).
+Die Regeln für Piperi, Psathoura und Kyra Panagia galten im August 2026 unverändert; ob die Zonenregeln seither geändert wurden, erfährt man bei der Schutzgebietsverwaltung.
+
+An der Küste von Alonissos zwischen Kap Kalamos und Kap Amoni gilt im 200-m-Streifen ebenfalls eine Höchstgeschwindigkeit von 10 kn, und Übernachten ist dort für alle Boote verboten.
+
+Für Zone A ist seit Herbst 2021 eine Eintrittskarte vorgeschrieben. Sie wird im Ticketportal der Verwaltung gelöst und kostet je Besucher und Tag 5,50 €; unter 12 und über 65 Jahren gilt die Hälfte. Für das Boot selbst kommt eine eigene Karte hinzu, wenn es in der Zone bleibt, festmacht oder ankert: 33,50 € je Tag für die ersten sieben Tage, danach 18,50 € je Tag; für Boote bis 6 m gilt die Hälfte. Sie wird vor dem Festmachen elektronisch oder bei einem Parkwächter bezahlt (Stand Dezember 2026).
