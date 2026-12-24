@@ -34,4 +34,4 @@ Der Hafen von Glossa ist Loutraki. Er liegt 2,8 sm südsüdöstlich des Feuers u
 
 ### Neo Klima
 
-Weiter südlich liegt der kleine Hafen Neo Klima mit Fl R 3s an der West- und Fl G 3s an der Ostmole, 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Weiter südlich liegt der kleine Hafen Neo Klima mit Fl R 3s an der West- und Fl G 3s an der Ostmole, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
