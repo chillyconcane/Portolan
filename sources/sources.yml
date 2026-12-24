@@ -425,3 +425,20 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-aade-etepai
+  type: webpage
+  title: 'Elektronische TEPAI (eTEPAI) – Informationsbroschüre'
+  author:
+  - literal: Unabhängige Behörde für öffentliche Einnahmen (AADE)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.aade.gr
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
