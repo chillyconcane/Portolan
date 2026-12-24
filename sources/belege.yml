@@ -126,14 +126,14 @@ belege:
   - sec-05-01-ueberblick
 - id: bel-0019
   src: src-nga-pub131-2025
-  claim: 'Golfe d’Annaba und Hafen Annaba: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  claim: 'Golfe d'Annaba und Hafen Annaba: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
   locator: Abschn. 7.21, S. 134–135; 7.22, S. 135–136
   certainty: likely
   sections:
   - sec-05-02-hafen-und-datierte-tiefen
 - id: bel-0020
   src: src-nga-pub113-2025-11
-  claim: 'Golfe d’Annaba und Hafen Annaba: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Golfe d'Annaba und Hafen Annaba: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 22176, 22180, 22184, 22188, 22192, 22204, 22208
   certainty: confirmed
   sections:

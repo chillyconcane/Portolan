@@ -48,13 +48,13 @@ Pointe de Timliline, 5 sm östlich von Cap Tedles, wird von zwei markanten, 281 
 
 Azeffoun liegt mit einer kleinen Mole im Südostteil der Bucht zwischen Pointe de Mers el Farm und Cap Corbelin, 4,5 sm ostsüdöstlich. Fahrzeuge mit Ortskenntnis ankern westlich der Mole auf 7 bis 10 m geschützt gegen Ostwind.
 
-Feuer (Stand 2025): Azeffoun, Molenkopf Fl R 2s, Feuerhöhe 6 m; ein Fl G 2s bezeichnet die Ostseite.
+Feuer (Stand 2025): Azeffoun, Molenkopf Fl.R 2 s, Feuerhöhe 6 m; ein weiteres Feuer, Fl.G 2 s, bezeichnet die Ostseite.
 
 ### Cap Corbelin
 
 Das rötlich-gelbe, markante Cap Corbelin ist das Nordwestende eines bergigen Vorsprungs. Weil das Land östlich davon sehr niedrig ist, scheint von See dort eine tiefe Bucht zu liegen. Der 1278 m hohe Tamgout, 5,5 sm südlich des Kaps, ist von See sehr auffällig.
 
-Feuer (Stand 2025): Cap Corbelin Fl(2+1) WR 15s, Feuerhöhe 42 m, Tragweite weiß 17 sm, rot 14 sm, runder Turm, rot 001,5°–104,5°, unter 266° verdeckt, zeitweise gelöscht.
+Feuer (Stand 2025): Cap Corbelin Fl(2+1)WR 15 s, Feuerhöhe 42 m, Tragweite weiß 17 sm, rot 14 sm, runder Turm, rot 001,5°–104,5°, unter 266° verdeckt, zeitweise gelöscht.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

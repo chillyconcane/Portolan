@@ -1,14 +1,14 @@
 ---
 id: sec-05-02-hafen-und-datierte-tiefen
 number: '5.2'
-title: Golfe d’Annaba und Hafen Annaba
+title: Golfe d'Annaba und Hafen Annaba
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 5.2 Golfe d’Annaba und Hafen Annaba
+# 5.2 Golfe d'Annaba und Hafen Annaba
 
 ## Ziel des Abschnitts
 
@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Ras el Hamra, 6 sm östlich von Cap du Pain de Sucre, ist die westliche Einfahrtsspitze des Golfs von Annaba. Aus der Ferne von Osten oder Westen sieht es wie eine Insel aus; es ist von Felsen gesäumt, nahe seinem Ende stehen zwei Hügel. Das Feuer steht 0,5 sm westlich des Kaps, eine Signalstation auf einem Hügel 0,2 sm südwestlich davon.
 
-Feuer (Stand 2025): Cap de Garde (Ras el Hamra) Fl W 5s, Feuerhöhe 143 m, Tragweite 29 sm, grauer quadratischer Turm.
+Feuer (Stand 2025): Cap de Garde (Ras el Hamra) Fl.W 5 s, Feuerhöhe 143 m, Tragweite 29 sm, grauer quadratischer Turm.
 
 ### Golfe d'Annaba
 
@@ -70,4 +70,4 @@ Felsen mit 13 m liegen etwa 1,5 sm östlich und 3,5 sm ostsüdöstlich der Hafen
 
 #### Feuer
 
-Feuer (alle Stand 2025): Fort Génois Oc(2) W 6s, Feuerhöhe 61 m, Tragweite 13 sm, weißer Turm; Jetée du Lion, Kopf Fl G 4s, Feuerhöhe 19 m, Tragweite 13 sm; Jetée Sud, Kopf Oc(2) R 6s, Feuerhöhe 15 m, Tragweite 14 sm; Jetée Sud, Nordseite F R, Feuerhöhe 7 m, Tragweite 2 sm; Grand Bassin, Einfahrt Nordseite Fl(2) G 5s, Feuerhöhe 3 m, Tragweite 7 sm; Darse de la Grenouillère, Einfahrt Südseite Fl(2) R 5s, Feuerhöhe 3 m, Tragweite 7 sm.
+Feuer (alle Stand 2025): Fort Génois Oc(2)W 6 s, Feuerhöhe 61 m, Tragweite 13 sm, weißer Turm; Jetée du Lion, Kopf Fl.G 4 s, Feuerhöhe 19 m, Tragweite 13 sm; Jetée Sud, Kopf Oc(2)R 6 s, Feuerhöhe 15 m, Tragweite 14 sm; Jetée Sud, Nordseite F.R, Feuerhöhe 7 m, Tragweite 2 sm; Grand Bassin, Einfahrt Nordseite Fl(2)G 5 s, Feuerhöhe 3 m, Tragweite 7 sm; Darse de la Grenouillère, Einfahrt Südseite Fl(2)R 5 s, Feuerhöhe 3 m, Tragweite 7 sm.
