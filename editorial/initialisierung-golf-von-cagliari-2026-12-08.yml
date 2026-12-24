@@ -30,9 +30,9 @@ befunde:
   schweregrad: gering
   befund: Naturschutzgebiet zwischen Punta Zavorra und Capo Sant'Elia nur nach Pub. 131 (eingeschränkte Fischerei); Art und
     Zuständigkeit amtlich nicht bestätigt.
-  richtung: 'Nachlauf 09.12.2026: Websuche ohne Beleg für ein Schutzgebiet zwischen Punta Zavorra und Capo Sant''Elia. Zweite Suche: Land ist als Gebiet "Monte Sant''Elia, Cala Mosca e Cala Fighera" mit Managementplan geschützt (Zugang und Wandern, Dekret 23.09.2025), zu Seeregeln nichts. Befund Prüf-Thread: ZSC ITB042243 (Monte Sant''Elia, Cala Mosca e Cala Fighera, ca. 27 ha, vor allem Land; Managementplan Dekret 1226/Dec. A7 vom 30.03.2023, Träger Gemeinde Cagliari), größeres Natura-2000-Gebiet Costa di Cagliari ITB040021 mit ungeklärtem Meeresanteil. Ankern: kein belegtes Meeresschutzgebiet mit Ankerverbot, Zuständigkeit Capitaneria Cagliari. Unbestätigt (Presse): 50 m Fahr-/Halteverbot zur Küste zwischen Marina Piccola und Sant''Elia. Art und Zuständigkeit des Meeresteils nicht amtlich belegt, bleibt offen: Regione Sardegna oder Capitaneria Cagliari fragen.'
+  richtung: 'Nachlauf 09.12.2026: Websuche ohne Beleg für ein Schutzgebiet zwischen Punta Zavorra und Capo Sant''Elia. Zweite Suche: Land ist als Gebiet "Monte Sant''Elia, Cala Mosca e Cala Fighera" mit Managementplan geschützt (Zugang und Wandern, Dekret 23.09.2025), zu Seeregeln nichts. Befund Prüf-Thread: ZSC ITB042243 (Monte Sant''Elia, Cala Mosca e Cala Fighera, ca. 27 ha, vor allem Land; Managementplan Dekret 1226/Dec. A7 vom 30.03.2023, Träger Gemeinde Cagliari), größeres Natura-2000-Gebiet Costa di Cagliari ITB040021 mit ungeklärtem Meeresanteil. Ankern: kein belegtes Meeresschutzgebiet mit Ankerverbot, Zuständigkeit Capitaneria Cagliari. Unbestätigt (Presse): 50 m Fahr-/Halteverbot zur Küste zwischen Marina Piccola und Sant''Elia. Art und Zuständigkeit des Meeresteils nicht amtlich belegt, bleibt offen: Regione Sardegna oder Capitaneria Cagliari fragen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Stand 23.12.2026 keine neuere Quelle; Art und Zuständigkeit des Meeresteils bleiben ohne amtlichen Beleg (siehe Nachlauf 09.12.2026 oben).'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -61,24 +61,24 @@ befunde:
   schweregrad: gering
   befund: 'Positionen: 9 von 20 Orten mit Übersichtspunkt aus Pub. 131, Rest ohne Position (u. a. Porto di Teulada, Porto
     di Malfatano, Isola Rossa, Capo Carbonara). OSM-Abgleich erst im Korrekturlauf.'
-  richtung: Korrekturlauf mit OSM.
+  richtung: 'Korrekturlauf mit OSM. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die fehlenden Positionen (Porto di Teulada, Porto di Malfatano, Isola Rossa, Capo Carbonara u. a.) stehen in keiner vorhandenen Quelle; der OSM-Abgleich ist der Korrekturlauf und nicht Teil dieses Laufs.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: book
   art: buchweit
   schweregrad: gering
   befund: 'Quellbilder: der Bandauszug fand auf den Quellseiten (Pub. 131 S. 278-283) keine Bildobjekte; optische Prüfung
     der Seiten nicht durchgeführt. Neue Ortsskizzen (Cagliari, Golfo di Teulada) noch nicht in Queue 265 vorgemerkt.'
-  richtung: Bildthread.
+  richtung: 'Bildthread. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die optische Prüfung der Quellseiten (Pub. 131 S. 278–283) und das Vormerken neuer Ortsskizzen sind Bildarbeit und mit den vorhandenen Textextrakten nicht möglich.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: Zweitquellen je Abschnitt (amtlich und ergänzend) und Forenbereiche (Queue 1083) noch nicht durchgegangen; EU-Zoll-
     und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen.
-  richtung: Nachlauf C/E.
+  richtung: 'Nachlauf C/E. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Zweitquellen je Abschnitt, Forenbereiche und die EU-Zoll- und Schengen-Grundlagen sind ein eigener Nachlauf, kein geringer Einzelbefund; nicht umgesetzt.'
-  status: offen
+  status: entschieden
