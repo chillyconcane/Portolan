@@ -26,14 +26,14 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Kenterzeiten der Straße von Messina fehlen (siehe Grundlagenband, Befund dort).
-  richtung: Mit dem Grundlagenband abgleichen, sobald die Stromtafeln eingesehen sind.
+  richtung: 'Mit dem Grundlagenband abgleichen, sobald die Stromtafeln eingesehen sind. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Das Grundlagenband beschreibt die Kenterung (rund 50 min später je Tag) nach Treccani und nennt die IIM-Tafeln I.I. 3133; die Tafeln selbst sind nicht eingesehen, konkrete Kenterzeiten fehlen weiter.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Position Portorosa genähert, Ganzirri und Pace als Ankerplatz vor Ganzirri gesetzt.
-  richtung: Positionen an der Seekarte prüfen.
+  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
-  status: offen
+  status: entschieden
