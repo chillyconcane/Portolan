@@ -35,6 +35,8 @@ Offener Faktenpunkt: Die Skizze img-02-03-koper-marina (OpenSeaMap 05.12.2026) z
 
 **Nachlauf 22.12.2026 (INITIAL #1305, Faktenprüfung Q3a):** Feuer Koper alter Hafen nach Pub. 113 Nr. 11828 bis 11832: Nordmole bestätigt, Südmole Fl.G 5 s, 6 m, 3 sm, weißer Metallturm, vorübergehend gelöscht (2024), Buch bisher 7 m, 4 sm. Marina-Feuer 11820/11820.5 bestätigt. Ankergebiete nach Pub. 131 20.19: 0,2 bis 2 sm SSW und 0,7 bis 2 sm NW von Rt Debeli. Der Text folgt Pub. 113, nicht der OpenSeaMap-Skizze img-02-03-koper-marina; die Skizze weicht ab. Bericht `/mnt/project-files/nachlauf/adria/band2-kap1-3-faktenpruefung-2026-12-22.md` (Projektordner).
 
+**Lektoratsänderung 24.12.2026 (Q8a, b-002 Kapitel 3):** Ankerhinweis für Yachten im Koprski zaliv ergänzt; Quelle für die Schutzgebiete: Umweltministerium Slowenien 2025, Bericht quellenabgleich-adria/abgleich-test-adria-ost-reviergrundlagen-belege.md (Projektordner). Eine Ankerlage für Yachten ist nicht belegt.
+
 ## Manuskript
 
 Koper (italienisch Capodistria, 45°33'N, 13°44'E) liegt im Nordostteil der Bucht auf leicht ansteigendem Felsgelände, das von See aus wie eine Insel wirkt. An der Westseite der Stadt liegt ein kleiner, von zwei Molen gebildeter alter Hafen für Fischer und kleine Fahrzeuge, wenig nordöstlich davon die Marina Koper. Nördlich der Stadt erstreckt sich entlang des Ostufers der große Handelshafen mit Liegeplätzen für Massengut, Container, Ro-Ro und Tanker.
@@ -59,4 +61,5 @@ Die Marina Koper am Rand der Altstadt hat rund 75 Plätze für Boote bis 18 m un
 ### Koper – Ankergebiete und Verkehr
 
 - Die Ankergebiete der Berufsschifffahrt liegen in 18 bis 24 m Tiefe auf Schlick südsüdwestlich und nordwestlich von Rt Debeli (Stand 2025). Für Yachten sind sie nicht ausgewiesen.
+- Für Yachten nennen die amtlichen Handbücher im Koprski zaliv weder eine Ankerlage noch eine Ankerregel (Pub. 131, Stand 2025). Die Meeresteile der Landschaftsparks Debeli rtič und Strunjan (3.3) sind geschützt (Umweltministerium Slowenien, 2025). Vor dem Ankern die Hafenbehörde (oben) fragen und die Seekarte prüfen.
 - In den Zufahrten sind viele Fischerboote unterwegs.

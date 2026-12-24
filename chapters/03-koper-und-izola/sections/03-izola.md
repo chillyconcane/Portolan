@@ -33,6 +33,8 @@ Marina Izola: Kapazität, Grenzmaße, Kanal und Schwellhinweis aus der Erstreche
 
 **Geringe Befunde 23.12.2026:** Farbe des Feuers Rt Petelin ergänzt: weiß (Fl.W, Periode 5 s, 7 m, 6 sm) nach Pub. 113 (Nov. 2025) Nr. 11836. Die roten Molenfeuer (Nr. 11840 Fl.R 3 s, Nr. 11844 Fl(2)R 10 s, rote Metalltürme) stimmen mit dem Text überein. „Starkem Nordwind“ im Abschnitt Marina Izola ist in den Quellen nicht belegt (Nicht ermittelt, Befund bleibt offen). Keine Freigabe.
 
+**Lektoratsänderung 24.12.2026 (Q8a, b-003 und K-09):** Zufahrt zur Marina: Betonnung nicht belegt (OSM-Hinweis „betonnter Zufahrtsweg“ nicht übernommen). Küste zwischen Izola und Piran mit dem Landschaftspark Strunjan ergänzt (Verordnung Art. 3 und 8; Quelle im Bericht quellenabgleich-adria/abgleich-test-adria-ost-reviergrundlagen-belege.md, Projektordner).
+
 ## Manuskript
 
 Izola (italienisch Isola, 45°32'N, 13°39'E) liegt im Südwestteil der Bucht und füllt eine kleine Halbinsel ganz aus. An ihrer Westseite liegt ein von zwei Molen geschützter Hafen, der Yachten, Fischern und Passagierschiffen vorbehalten ist. In diesem Hafen liegt die Marina Izola. Ob es daneben öffentliche Plätze für Gäste gibt, ist ungeklärt; vor dem Anlaufen erfragen.
@@ -43,4 +45,8 @@ Rt Petelin trägt Fl W 5s, 7 m, 6 sm. An der Einfahrt zeigt die Nordmole Fl R 3s
 
 ### Marina Izola
 
-Die Marina Izola ist die größte Marina Sloweniens: rund 700 Plätze für Boote bis 30 m und 4,5 m Tiefgang, UKW 17. Bei starkem Nordwind steht Schwell an den äußeren Plätzen (Stand vor 2026; vor dem Anlaufen beim Betreiber erfragen).
+Die Marina Izola ist die größte Marina Sloweniens: rund 700 Plätze für Boote bis 30 m und 4,5 m Tiefgang, UKW 17. Bei starkem Nordwind steht Schwell an den äußeren Plätzen (Stand vor 2026; vor dem Anlaufen beim Betreiber erfragen). Die Marina liegt im Hafen hinter den Molenköpfen; ob ihre Zufahrt betonnt ist, belegt keine amtliche Quelle. Bei der Einfahrt nach den Molenfeuern fahren und die Zufahrt vor dem Anlaufen beim Betreiber erfragen.
+
+### Izola – Küste nach Piran und Landschaftspark Strunjan
+
+Zwischen Izola und Rt Madona (4.2) liegt der Landschaftspark Strunjan. Zum Naturreservat Strunjan – Stjuža gehört auch ein Teil des Meeres. Dort ist das Ankern jedes Fahrzeugs verboten, ebenso die Fahrt mit motorgetriebenen Booten, außer an Stellen, die der Managementplan des Parks dafür bestimmt (Verordnung über den Landschaftspark Strunjan, Art. 3 und 8, konsolidierte Fassung 2014). Wo die Grenzen des Reservats im Wasser verlaufen, ist hier nicht geklärt; die Seekarte mit ihren Berichtigungen geht vor. Pub. 131 beschreibt diese Küste nicht und nennt keine Beschränkung.

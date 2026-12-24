@@ -17,7 +17,8 @@ befunde:
   befund: Kennungen mit und ohne Leerzeichen vor „s“; dasselbe Feuer Rt Savudrija in 4.1 „Fl(3)W 15s“, in 5.1 „Fl(3)W 15 s“. Kapitel 3, 4, 9 ohne, übrige überwiegend mit Leerzeichen. (K-02)
   richtung: Bandweit eine Schreibweise festlegen und in einem Durchgang angleichen; Vorschlag mit Leerzeichen.
   frage: 'Nicht umgesetzt (23.12.2026): Bandweite Stilregel (Leerzeichen vor „s“) steht aus; Änderung beträfe abgeschlossene Abschnitte.'
-  status: offen
+  quelle: 'Stilregel festgelegt 24.12.2026 (editorial/stilregeln-bandweit-2026-12-24.md); Anwendung auf abgeschlossene Abschnitte im Auflagenlauf.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-04-02-piran
   art: fakt
@@ -49,7 +50,8 @@ befunde:
   schweregrad: mittel
   befund: Aussagen zum Ankern auf „Wind und Seegang“ und „Ankern, Sperr- und Schutzgebiete“ verteilt; der Windsatz setzt einen Ankerplatz voraus, den der Ankerteil erst danach ausschließt. (K-06)
   richtung: Satz „Einen bei allen Windrichtungen geschützten Ankerplatz …“ in den Ankerteil nach „Ein ausgewiesener Ankerplatz für Sportboote ist nicht bekannt.“ verschieben.
-  status: offen
+  quelle: 'Q8a 24.12.2026: Satz in den Ankerteil von 4.1 verschoben.'
+  status: erledigt
 - id: b-007
   abschnitt: sec-04-03-portoroz
   art: kontinuitaet
@@ -77,7 +79,8 @@ befunde:
   befund: Küste zwischen Izola und Rt Madona (Strunjan, Landschaftspark Strunjan, Fiesa) fehlt im Band; Ansteuerung Piran nur von Norden oder Westen. (K-09)
   richtung: Im Nachlauf klären; bei Stoff kurzer Teil am Ende von 3.3 oder Ansteuerung „von Osten“ in 4.2. Faktenpunkt #1305.
   frage: Gelten zwischen Izola und Piran Fahr- oder Ankerbeschränkungen (Landschaftspark Strunjan), die ins Buch gehören?
-  status: offen
+  quelle: 'Q8a 24.12.2026: Küste Izola bis Rt Madona mit Landschaftspark Strunjan in 3.3, Verweis in 4.2.'
+  status: erledigt
 - id: b-010
   abschnitt: book
   art: aufbau

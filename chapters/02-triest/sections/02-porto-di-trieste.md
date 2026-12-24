@@ -29,17 +29,19 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Geringe Befunde 23.12.2026:** Quellenabgleich-Vermerk vom 05.12.2026 als überholt gekennzeichnet; kein Eingriff in den Manuskripttext. Keine Freigabe.
 
+**Stilregel 24.12.2026 (Q8a, Befund b-003 Schreibweisen):** Die vier `####`-Ebenen unter „Triest“ stehen jetzt als `### Triest – Thema`, wie in den übrigen Abschnitten; Text unverändert.
+
 ## Manuskript
 
 ### Triest
 
 Triest (45°39'N, 13°46'E) ist einer der größten Häfen der Adria und hat eine Freihandelszone. Der Hafen gliedert sich von Nord nach Süd in Porto Franco Vecchio, den alten Stadthafen Porto Doganale zwischen Molo IV und Molo Fratelli Bandiera und Porto Franco Nuovo mit den großen Umschlaganlagen bis zur Baia di Muggia. Den Porto Doganale nutzen Passagierschiffe, Fischer und Sportboote. Vorgelagerte Wellenbrecher schützen die Hafenteile.
 
-#### Ansteuerung
+### Triest – Ansteuerung
 
 Dunst verdeckt die Landmarken oft bis auf kurze Entfernung; bei klarem Wetter sind die Berge hinter der Küste gut zu sehen, am höchsten der Monte Nanos (1.300 m), 14 sm NO. Auffälligstes Zeichen ist der Faro della Vittoria 0,5 sm nördlich des Hafens, ein 68 m hoher Steinturm mit Bronzestatue, der ein Leuchtfeuer trägt: Fl(2)W 10 s, Feuerhöhe 115 m, Tragweite 21 sm (Feuerverzeichnis November 2025). Weitere Landmarken sind zwei Gruppen von je vier Funkmasten 0,4 sm OSO des Leuchtturms, ein 110 m hoher Fernsehmast auf dem Monte Concanello und auf dem Monte Grisa der pyramidenförmige Tempio Mariano, der im Sommer nachts beleuchtet ist.
 
-#### Fahrwasser, Funk und Verkehrsregelung
+### Triest – Fahrwasser, Funk und Verkehrsregelung
 
 Die Berufsschifffahrt läuft über den Canale Nord ein, Tanker über den Canale Sud zur Baia di Muggia. In den Zufahrten sind häufig viele Fischerboote unterwegs.
 
@@ -47,15 +49,15 @@ Das Queren des Canale Nord ist vorher mit der Lotsenstation abzustimmen; andernf
 
 Für Triest VTS ist die Teilnahme ab 300 BRZ (Bruttoraumzahl) oder 45 m Schiffslänge vorgeschrieben (Stand 2025); Meldungen laufen auf UKW-Kanal 11. Lotsenstation, Operations Center und VTS erfüllen verschiedene Aufgaben; die Kanäle sind nicht austauschbar.
 
-#### Feuer der Einfahrten
+### Triest – Feuer der Einfahrten
 
 Am abgesetzten Wellenbrecher vor dem Canale Nord zeigt der Südkopf Fl.R 3 s, 7 m, 6 sm, der Nordkopf Fl.G 3 s, 10 m, 8 sm. In den Porto Doganale weisen die Molo Fratelli Bandiera Fl.R 5 s, 7 m, 5 sm und der Ostkopf des Wellenbrechers Fl(2)G 4 s, 7 m, 5 sm (Feuerverzeichnis November 2025). Die Zuordnung zum Porto Doganale ergibt sich nur aus Lage und Namen; in der Seekarte gegenprüfen. Für das Bacino Sacchetta führt das Feuerverzeichnis keine Feuer.
 
-#### Wind und Wasserstand
+### Triest – Wind und Wasserstand
 
 Die Bora weht vor allem im Spätherbst und Winter; im Golf von Triest ist sie in Hafennähe am stärksten. Sie kann den Wasserstand um 1,2 bis 1,5 m absenken. Die Hochwasserhöhe liegt bei Springzeit um 0,6 m, bei Nippzeit um 0,5 m. Ohne gesicherten Bezugsstand sind diese Werte weder Tidenhub noch verfügbare Wassertiefe. Der Strom in der Hafeneinfahrt ist meist unbedeutend und erreicht selten 1 kn.
 
-#### Hindernisse
+### Triest – Hindernisse
 
 Aus Richtung Duino führt eine Wasserleitung am Grund nach Triest (siehe 2.1 und 1.6). Eine Abwasserleitung führt 2,5 sm nach WNW aus dem Hafen; in ihrer Nähe sind Ankern und Fischen verboten. 1,2 sm SW des Faro della Vittoria liegt ein ehemaliges Versenkungsgebiet für Munition, 0,5 sm NW des nördlichen Wellenbrechers ein Wrack auf 19,5 m Tiefe (Stand 2025).
 

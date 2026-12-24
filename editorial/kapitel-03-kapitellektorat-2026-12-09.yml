@@ -14,21 +14,24 @@ befunde:
   art: aufbau
   befund: Keine Ankermöglichkeit oder Ankerregel für Yachten im Koprski zaliv; Strunjan fehlt in Kapitel 3 und 4.
   frage: Gibt es Ankerverbote oder Ankerlagen für Yachten im Koprski zaliv, und soll Strunjan in den Band?
-  status: offen
+  quelle: 'Q8a 24.12.2026: Ankerhinweis in 3.2, Strunjan in 3.3 ergänzt.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-03-03-izola
   schweregrad: mittel
   art: aufbau
   befund: Zufahrt zur Marina Izola fehlt; places.yml nennt einen betonnten Zufahrtsweg.
   frage: Ist die Zufahrt zur Marina Izola betonnt, und mit welchen Zeichen?
-  status: offen
+  quelle: 'Q8a 24.12.2026: Betonnung nicht belegt, in 3.3 ausgesprochen.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-03-02-koper
   schweregrad: mittel
   art: sprache
   befund: „Stand vor 2026“ an Marina Koper und Marina Izola sagt dem Leser nichts über das Alter der Angaben.
   richtung: Betreiberangaben im Nachlauf lesen (#1076) oder eine verständliche, bandweit gleiche Form wählen.
-  status: offen
+  quelle: 'Stilregel festgelegt 24.12.2026 (editorial/stilregeln-bandweit-2026-12-24.md); Anwendung auf abgeschlossene Abschnitte im Auflagenlauf.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-03-02-koper
   schweregrad: gering
@@ -68,7 +71,8 @@ befunde:
   befund: Richtungen nach Entfernungen mal abgekürzt (0,3 sm W, 0,2 sm NO), mal ausgeschrieben (5 sm nordöstlich), auch bandweit.
   richtung: Bandweite Regel festlegen und in einem Durchgang angleichen.
   frage: 'Nicht umgesetzt (23.12.2026): Bandweite Stilregel (Richtungsangaben) steht aus; Änderung beträfe abgeschlossene Abschnitte.'
-  status: offen
+  quelle: 'Stilregel festgelegt 24.12.2026 (editorial/stilregeln-bandweit-2026-12-24.md); Anwendung auf abgeschlossene Abschnitte im Auflagenlauf.'
+  status: entschieden
 - id: b-010
   abschnitt: book
   schweregrad: gering
