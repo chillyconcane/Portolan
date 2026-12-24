@@ -6,9 +6,9 @@ befunde:
   schweregrad: gering
   befund: Feuer Kara Ada (Nr. 20224) liegt bei 27°25,5′E, die Insel nach Pub. 132 bei 27°30′E; Zuordnung zur Nordwestspitze
     prüfen.
-  richtung: Gegen aktuelle Seekarte prüfen.
+  richtung: 'Gegen aktuelle Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 18.18) setzt Kara Ada auf 36°58′N 27°30′E mit Feuer am Nordwestende; Pub. 113 (Nov. 2025) Nr. 20224 liegt bei 36°59,8′ N 27°25,5′ E, also gut 4 sm weiter westlich. Beide Quellen sind in sich stimmig, der Widerspruch ist ohne Seekarte nicht aufzulösen.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-02-bodrum
   art: fakt
@@ -36,9 +36,9 @@ befunde:
   schweregrad: gering
   befund: Liegeplätze in Gündoğan, Türkbükü und Torba sind nicht belegt; das Feuer Nr. 20172 heißt im Verzeichnis Kara Ada,
     liegt aber bei Fener Adası.
-  richtung: Liegeplätze ergänzen, Feuername gegen Seekarte prüfen.
+  richtung: 'Liegeplätze ergänzen, Feuername gegen Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Namensteil geklärt: Pub. 113 Nr. 20172 („Kara Ada, NW. point“, 37°10,5′ N 27°21,3′ E, Fl W 5s) liegt bei Fener Adası nördlich Konel Adası (Pub. 132, 2026, Abschn. 18.30, S. 271–272: Licht an der Nordspitze von Fener Adası; Büyük Farilya 37°09′N 27°21′E). Liegeplätze in Gündoğan, Türkbükü und Torba sind in keiner vorhandenen Quelle belegt.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-02-03-guelluek
   art: fakt
@@ -51,9 +51,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Iasos und Kuyucak werden von der Grundlage nicht beschrieben.
-  richtung: Aus aktueller Revierquelle ergänzen.
+  richtung: 'Aus aktueller Revierquelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Weder Pub. 132 (2026) noch Pub. 113 (Nov. 2025) beschreiben Iasos oder Kuyucak; Revierquelle nötig, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-02-05-didim
   art: fakt
@@ -66,6 +66,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Sieben neue Ortspositionen (Kaps, Golf, Inselgruppe) sind genähert und nicht gegen die Seekarte geprüft.
-  richtung: Positionen gegen aktuelle Seekarte prüfen.
+  richtung: 'Positionen gegen aktuelle Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
