@@ -30,15 +30,15 @@ Agios Efstratios (39°32′N 25°02′E) ist eine kleine Insel, von Felsen und U
 
 ### Kap Tripiti
 
-Kap Tripiti, das Südende der Insel, zeigt Fl(2) W 10s, 41 m, 8 sm (Stand 2025).
+Kap Tripiti, das Südende der Insel, zeigt Fl(2)W 10 s, 41 m, 8 sm (Stand 2025).
 
 ### Hafen Agios Efstratios
 
-Der gleichnamige Ort liegt am Kopf einer kleinen Bucht an der Nordwestküste, 4,5 sm nördlich des Feuers von Kap Tripiti. Davor liegt ein Hafen für kleine Fahrzeuge hinter einem Wellenbrecher; der Molenkopf zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Der gleichnamige Ort liegt am Kopf einer kleinen Bucht an der Nordwestküste, 4,5 sm nördlich des Feuers von Kap Tripiti. Davor liegt ein Hafen für kleine Fahrzeuge hinter einem Wellenbrecher; der Molenkopf zeigt Fl.R 3 s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Agioi Apostoli
 
-Das Inselchen Agioi Apostoli (39°34′N 25°01′E) liegt dicht vor Kap Kalamaki, dem Nordende der Insel, und ist durch ein Riff mit ihm verbunden. Auf seinem Südostende steht ein Sektorenfeuer mit Fl WR 5s, 34 m, 10/7 sm (Stand 2025).
+Das Inselchen Agioi Apostoli (39°34′N 25°01′E) liegt dicht vor Kap Kalamaki, dem Nordende der Insel, und ist durch ein Riff mit ihm verbunden. Auf seinem Südostende steht ein Sektorenfeuer mit Fl.WR 5 s, 34 m, 10/7 sm (Stand 2025).
 
 ### Kap Thaskoloi
 

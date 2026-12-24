@@ -30,11 +30,11 @@ Limnos (39°55′N 25°15′E) liegt im Norden der Ägäis, 16 sm nordnordöstli
 
 ### Bucht von Moudros
 
-Die große Bucht von Moudros (39°50′N 25°15′E) öffnet sich zwischen Kap Velanidia, vor dem ein Riff liegt, und dem 3,2 sm westlich gelegenen Kap Koumbi, einem runden, 78 m hohen Kopf. Die Bucht bietet großen Schiffen einen hervorragenden Sommerankerplatz auf Schlick und gilt auch im Winter als sicher. In das innere Becken führen drei Fahrwasser; das mittlere ist etwa 0,2 sm breit und hat mindestens 11,3 m. In der Bucht zeigen Aspros Kavos Fl W 3s, 13 m, 5 sm und Kap Lena an der Bucht Kondia Fl W 3,3s, 6 m, 5 sm (Stand 2025).
+Die große Bucht von Moudros (39°50′N 25°15′E) öffnet sich zwischen Kap Velanidia, vor dem ein Riff liegt, und dem 3,2 sm westlich gelegenen Kap Koumbi, einem runden, 78 m hohen Kopf. Die Bucht bietet großen Schiffen einen hervorragenden Sommerankerplatz auf Schlick und gilt auch im Winter als sicher. In das innere Becken führen drei Fahrwasser; das mittlere ist etwa 0,2 sm breit und hat mindestens 11,3 m. In der Bucht zeigen Aspros Kavos Fl.W 3 s, 13 m, 5 sm und Kap Lena an der Bucht Kondia Fl.W 3,3 s, 6 m, 5 sm (Stand 2025).
 
 ### Koumbi
 
-Das 61 m hohe Inselchen Koumbi liegt dicht ostsüdöstlich von Kap Koumbi und ist durch ein Riff mit dem Kap verbunden. Auf seinem Gipfel steht ein Gittermast mit Fl(2) W 6s, 61 m, 10 sm (Stand 2025).
+Das 61 m hohe Inselchen Koumbi liegt dicht ostsüdöstlich von Kap Koumbi und ist durch ein Riff mit dem Kap verbunden. Auf seinem Gipfel steht ein Gittermast mit Fl(2)W 6 s, 61 m, 10 sm (Stand 2025).
 
 ### Moudros
 

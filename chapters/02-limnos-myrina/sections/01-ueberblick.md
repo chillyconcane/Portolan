@@ -34,13 +34,13 @@ Die beiden Inselchen Diavates liegen auf einem Riff vor einer Spitze 1,4 sm nör
 
 ### Myrina
 
-Myrina (39°52′N 25°03′E), ein kleiner, gut sichtbarer Ort, liegt auf dem Hals eines 116 m hohen felsigen Vorgebirges, das zwei Buchten trennt. Auf dem Vorgebirge steht eine Burg mit dem Feuer Fl W 6s, 83 m, 11 sm (Stand 2025). Rund 1 sm westnordwestlich der Spitze des Vorgebirges liegt eine Untiefe mit 10 m.
+Myrina (39°52′N 25°03′E), ein kleiner, gut sichtbarer Ort, liegt auf dem Hals eines 116 m hohen felsigen Vorgebirges, das zwei Buchten trennt. Auf dem Vorgebirge steht eine Burg mit dem Feuer Fl.W 6 s, 83 m, 11 sm (Stand 2025). Rund 1 sm westnordwestlich der Spitze des Vorgebirges liegt eine Untiefe mit 10 m.
 
-Der kleine Hafen mit Kais liegt am Nordostende der Bucht südlich des Vorgebirges, geschützt durch einen Wellenbrecher. An den Kais stehen bis 5,2 m; genutzt wird er vor allem von kleinen Fahrzeugen und Fähren. Die Wellenbrecherköpfe zeigen Fl R 3s, 12 m, 6 sm im Norden, Q R, 10 m, 3 sm im Osten und Fl G 3s, 10 m, 5 sm im Süden (Stand 2025). Auf der südlichen Einfahrtsspitze der Bucht steht eine auffällige Kirche. Man ankert auf 18 m Sand etwa 0,2 sm vor dem Wellenbrecherkopf, doch der Grund hält nicht gut. Myrina ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren.
+Der kleine Hafen mit Kais liegt am Nordostende der Bucht südlich des Vorgebirges, geschützt durch einen Wellenbrecher. An den Kais stehen bis 5,2 m; genutzt wird er vor allem von kleinen Fahrzeugen und Fähren. Die Wellenbrecherköpfe zeigen Fl.R 3 s, 12 m, 6 sm im Norden, Q.R, 10 m, 3 sm im Osten und Fl.G 3 s, 10 m, 5 sm im Süden (Stand 2025). Auf der südlichen Einfahrtsspitze der Bucht steht eine auffällige Kirche. Man ankert auf 18 m Sand etwa 0,2 sm vor dem Wellenbrecherkopf, doch der Grund hält nicht gut. Myrina ist amtliche Grenzübergangsstelle der EU; wer aus einem Drittstaat kommt, etwa aus der Türkei, kann hier einklarieren.
 
 ### Kap Mourtzeflos
 
-Kap Mourtzeflos (39°59′N 25°02′E), das Nordwestende der Insel, ist eine kleine kegelförmige Halbinsel, die über einen niedrigen Hals mit Limnos verbunden ist; dicht südlich davon stehen mehrere auffällige gelbe Klippen. Das Feuer zeigt Fl(2) W 14s, 59 m, 13 sm (Stand 2025).
+Kap Mourtzeflos (39°59′N 25°02′E), das Nordwestende der Insel, ist eine kleine kegelförmige Halbinsel, die über einen niedrigen Hals mit Limnos verbunden ist; dicht südlich davon stehen mehrere auffällige gelbe Klippen. Das Feuer zeigt Fl(2)W 14 s, 59 m, 13 sm (Stand 2025).
 
 ### Sideritis
 
