@@ -82,7 +82,7 @@ structure:
   chapters:
   - id: ch-01-port-la-nouvelle-und-gruissan
     public: true
-    title: Port-La-Nouvelle und Gruissan
+    title: Port-la-Nouvelle und Gruissan
     path: chapters/01-port-la-nouvelle-und-gruissan
     status: in_progress
     sections:

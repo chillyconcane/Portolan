@@ -52,7 +52,7 @@ Etwa 12 sm südöstlich der Einfahrt liegt eine Ansteuerungstonne. Die Montagne 
 
 #### Hafenregeln und Lotsen
 
-Ankunft auf der Reede wird der Hafenmeisterei auf UKW-Kanal 12 gemeldet. Vor dem Einlaufen durch die Passe de l'Est ist ihre Erlaubnis einzuholen; Einlaufende halten sich nordöstlich, Auslaufende südwestlich der Mittellinie. Im Hafen manövriert man nur mit Erlaubnis und hört dabei Kanal 12 mit. Lotsenpflicht gilt bis zur Pont de la Victoire ab 55 m Länge, darüber hinaus ab 50 m. Bei schlechtem Wetter kann das Einlaufen nachts ausgesetzt werden.
+Die Ankunft auf der Reede meldet man der Hafenmeisterei auf UKW-Kanal 12. Vor dem Einlaufen durch die Passe de l'Est ist ihre Erlaubnis einzuholen; Einlaufende halten sich nordöstlich, Auslaufende südwestlich der Mittellinie. Im Hafen manövriert man nur mit Erlaubnis und hört dabei Kanal 12 mit. Lotsenpflicht gilt bis zur Pont de la Victoire ab 55 m Länge, darüber hinaus ab 50 m. Bei schlechtem Wetter kann das Einlaufen nachts ausgesetzt werden.
 
 Zwischen Hafen und äußerer Ansteuerungstonne verläuft ein Pflichtzufahrtsweg für Tanker. Andere Fahrzeuge dürfen ihn ohne Erlaubnis der Behörden weder befahren noch darin ankern.
 
@@ -62,7 +62,7 @@ Ein Ankergebiet mit Beschränkungen reicht von der Südseite des freistehenden W
 
 #### Feuer
 
-Feuer (alle Stand 2025): Mont Saint-Clair Fl W 5s, Feuerhöhe 93 m, Tragweite 27 sm, sichtbar 215°–105°; Mole Saint-Louis Fl(4) R 15s, Feuerhöhe 34 m, Tragweite 7 sm, weißer Kegelstumpfturm mit roter Laterne; freistehender Wellenbrecher, Ostende Iso R 4s, Feuerhöhe 20 m, Tragweite 11 sm; Epi Dellon, Kopf Fl G 4s, Feuerhöhe 10 m, Tragweite 6 sm; Ansteuerungstonne Iso W 4s, Mitte-Fahrwasser-Tonne mit Radarreflektor.
+Feuer (alle Stand 2025): Mont Saint-Clair Fl.W 5 s, Feuerhöhe 93 m, Tragweite 27 sm, sichtbar 215°–105°; Mole Saint-Louis Fl(4)R 15 s, Feuerhöhe 34 m, Tragweite 7 sm, weißer Kegelstumpfturm mit roter Laterne; freistehender Wellenbrecher, Ostende Iso.R 4 s, Feuerhöhe 20 m, Tragweite 11 sm; Epi Dellon, Kopf Fl.G 4 s, Feuerhöhe 10 m, Tragweite 6 sm; Ansteuerungstonne Iso.W 4 s, Mitte-Fahrwasser-Tonne mit Radarreflektor.
 
 #### Yachthafen und Brücken (Stand 12/2026)
 

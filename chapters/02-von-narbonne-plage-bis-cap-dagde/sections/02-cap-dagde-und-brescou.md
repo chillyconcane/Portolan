@@ -46,7 +46,7 @@ Zwischen dem Kap und der Mündung des Hérault, 3 sm westlich, säumen Felsen un
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ostmole, Kopf Q G, Feuerhöhe 14 m, Tragweite 6 sm; Westmole, Kopf Q R, Feuerhöhe 14 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Ostmole, Kopf Q.G, Feuerhöhe 14 m, Tragweite 6 sm; Westmole, Kopf Q.R, Feuerhöhe 14 m, Tragweite 6 sm.
 
 ### Port du Cap d'Agde
 
@@ -54,7 +54,7 @@ Der kleine Hafen dicht westlich des Kaps liegt zwischen zwei Wellenbrechern und 
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ostmole Fl(3) G 12s, Feuerhöhe 8 m, Tragweite 6 sm; Westmole Fl(3) R 12s, Feuerhöhe 8 m, Tragweite 6 sm, beide synchron; Bake La Lauze Fl G 4s, Feuerhöhe 10 m, Tragweite 5 sm, weißer Kegelstumpfturm mit grünem Kopf.
+Feuer (alle Stand 2025): Ostmole Fl(3)G 12 s, Feuerhöhe 8 m, Tragweite 6 sm; Westmole Fl(3)R 12 s, Feuerhöhe 8 m, Tragweite 6 sm, beide synchron; Bake La Lauze Fl.G 4 s, Feuerhöhe 10 m, Tragweite 5 sm, weißer Kegelstumpfturm mit grünem Kopf.
 
 ### Îlot Brescou
 
@@ -62,7 +62,7 @@ Die flache Felsinsel 1 sm südwestlich von Cap d'Agde trägt den grauen Bau des 
 
 #### Feuer
 
-Brescou Fl(2) WR 6s, Feuerhöhe 22 m, Tragweite weiß 13 sm, rot 10 sm, Rotsektor 113°–190°, weißer Turm mit rotem Kopf (Stand 2025).
+Brescou Fl(2)WR 6 s, Feuerhöhe 22 m, Tragweite weiß 13 sm, rot 10 sm, Rotsektor 113°–190°, weißer Turm mit rotem Kopf (Stand 2025).
 
 ### Port Ambonne
 
@@ -70,7 +70,7 @@ Der kleine Yachthafen 1,2 sm nordnordöstlich von Cap d'Agde liegt zwischen zwei
 
 #### Feuer
 
-Feuer (alle Stand 2025): Nordostmole, Kopf Fl(2) G 6s, Feuerhöhe 7 m, Tragweite 4 sm; Südwestmole, Kopf Fl(2) R 6s, Feuerhöhe 9 m, Tragweite 6 sm, beide synchron.
+Feuer (alle Stand 2025): Nordostmole, Kopf Fl(2)G 6 s, Feuerhöhe 7 m, Tragweite 4 sm; Südwestmole, Kopf Fl(2)R 6 s, Feuerhöhe 9 m, Tragweite 6 sm, beide synchron.
 
 #### Häfen und Liegeplätze (Stand 12/2026)
 

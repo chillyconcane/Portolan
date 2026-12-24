@@ -38,7 +38,7 @@ Der 5 m hohe Felsen dicht nordöstlich des Hafens trägt die versandeten Reste e
 
 #### Feuer
 
-Feuer (alle Stand 2025): Bassin des Exals Fl(3) W 12s, Feuerhöhe 24 m, Tragweite 15 sm, grauer Metallturm, sichtbar 220°–040°; Südmole Fl(3) R 12s, Feuerhöhe 7 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Bassin des Exals Fl(3)W 12 s, Feuerhöhe 24 m, Tragweite 15 sm, grauer Metallturm, sichtbar 220°–040°; Südmole Fl(3)R 12 s, Feuerhöhe 7 m, Tragweite 6 sm.
 
 ### Aude-Mündung
 
@@ -46,7 +46,7 @@ An der Mündung der Aude, gut 2 sm nordöstlich von Narbonne-Plage, sind die Dei
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ostdeich, Kopf Fl(2) G 6s, Feuerhöhe 10 m, Tragweite 8 sm; Westdeich, Kopf Fl R 4s, Feuerhöhe 7 m, Tragweite 5 sm; Mimosa Fl(2) W 10s, schwarze Bake mit Toppzeichen.
+Feuer (alle Stand 2025): Ostdeich, Kopf Fl(2)G 6 s, Feuerhöhe 10 m, Tragweite 8 sm; Westdeich, Kopf Fl.R 4 s, Feuerhöhe 7 m, Tragweite 5 sm; Mimosa Fl(2)W 10 s, schwarze Bake mit Toppzeichen.
 
 ### Valras-Plage
 
@@ -54,7 +54,7 @@ Der Badeort liegt an der Mündung des Orb, 6,5 sm nordöstlich des Rocher Saint-
 
 #### Feuer
 
-Feuer (alle Stand 2025): Südwestmole, Kopf Fl(4) W 15s, Feuerhöhe 9 m, Tragweite 9 sm; Nordostmole, Kopf Fl G 4s, Feuerhöhe 9 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Südwestmole, Kopf Fl(4)W 15 s, Feuerhöhe 9 m, Tragweite 9 sm; Nordostmole, Kopf Fl.G 4 s, Feuerhöhe 9 m, Tragweite 6 sm.
 
 ### Vias
 
@@ -64,4 +64,4 @@ Der Ort liegt 1,5 sm landeinwärts, 6,2 sm nordöstlich von Valras-Plage. Ein sc
 
 Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
 
-**Narbonne-Plage:** Der Hafen an der Mündung der Aude hat 600 Liegeplätze und 1,2 bis 1,8 m Wassertiefe; eine Reservierung ist nicht möglich. Die Einfahrt ist 60 m breit. Bei starkem Wind aus Südost bis Nordost (Stärke 7 bis 8) ist sie schwierig, der Seegang kann dort 1 bis 1,2 m erreichen.
+**Narbonne-Plage:** Der Hafen hat 600 Liegeplätze und 1,2 bis 1,8 m Wassertiefe; eine Reservierung ist nicht möglich. Die Einfahrt ist 60 m breit. Bei starkem Wind aus Südost bis Nordost (Stärke 7 bis 8) ist sie schwierig, der Seegang kann dort 1 bis 1,2 m erreichen.
