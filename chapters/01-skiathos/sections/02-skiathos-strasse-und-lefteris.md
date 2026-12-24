@@ -26,17 +26,17 @@ Mindestens 2 sm breit, im Fahrwasser 18 m, aber unvollkommen vermessen; Akra Sip
 
 ### Skiathos-Straße
 
-Die Skiathos-Straße (Dhiavlos Skiathou, 39°10′N 23°22′E) trennt die Südostküste der Halbinsel Magnisia von der Westküste von Skiathos. Sie ist mindestens 2 sm breit und hat im Fahrwasser mindestens 18 m. Für Schiffe mit großem Tiefgang ist sie trotzdem nicht empfohlen: Die Vermessung ist unvollkommen, und bei Nordostwind treiben häufig Seegras und Treibholz in der Straße. Ein Seekabel quert sie; in seiner Nähe ist Ankern verboten.
+Die Skiathos-Straße (Dhiavlos Skiathou, 39°10′N 23°22′E) trennt die Südostküste der Halbinsel Magnisia von der Westküste von Skiathos. Sie ist mindestens 2 sm breit und hat im Fahrwasser mindestens 18 m. Für Schiffe mit großem Tiefgang ist sie trotzdem nicht empfohlen: Die Vermessung ist unvollkommen, und bei Nordostwind treiben häufig Seegras und Treibholz in der Straße. Ein Seekabel quert sie; in seiner Nähe ist Ankern verboten. Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m geschützt; Lage und Auflagen zeigt die Seekarte.
 
-Der Strom ist veränderlich und hängt vom Wind ab, setzt aber meist mit 1 bis 2 kn nach Norden. Nahe der Südeinfahrt lief im Januar bei Windstille ein Strom von 2 kn nach Ostsüdost. Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m geschützt; Lage und Auflagen zeigt die Seekarte.
+Der Strom ist veränderlich und hängt vom Wind ab, setzt aber meist mit 1 bis 2 kn nach Norden. Nahe der Südeinfahrt lief im Januar bei Windstille ein Strom von 2 kn nach Ostsüdost.
 
 ### Akra Sipias
 
-Akra Sipias (39°11′N 23°21′E), der nordwestliche Eingangspunkt, ist ein steiles, sehr dunkles Kap von 111 m Höhe. Sein Feuer zeigt LFl W 10s, 105 m, 10 sm (Stand 2025). Akra Arapis, der südwestliche Eingangspunkt, liegt 3,6 sm südwestlich davon.
+Akra Sipias (39°11′N 23°21′E), der nordwestliche Eingangspunkt, ist ein steiles, sehr dunkles Kap von 111 m Höhe. Sein Feuer zeigt LFl.W 10 s, 105 m, 10 sm (Stand 2025). Akra Arapis, der südwestliche Eingangspunkt, liegt 3,6 sm südwestlich davon.
 
 ### Lefteris
 
-Am Südende der Straße liegt auf der Westseite des Fahrwassers die Felsuntiefe Lefteris (Ifalos Levkari, auch Ifalos Levtheris), 1,8 sm östlich von Akra Arapis. Sie trägt eine Einzelgefahrenbake (schwarz-rot-schwarz) mit Fl(2) W 8s, 11 m, 9 sm (Stand 2025) und wird weiträumig gerundet.
+Am Südende der Straße liegt auf der Westseite des Fahrwassers die Felsuntiefe Lefteris (Ifalos Levkari, auch Ifalos Levtheris), 1,8 sm östlich von Akra Arapis. Sie trägt eine Einzelgefahrenbake (schwarz-rot-schwarz) mit Fl(2)W 8 s, 11 m, 9 sm (Stand 2025) und wird weiträumig gerundet.
 
 ### Agia Eleni
 

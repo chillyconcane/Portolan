@@ -26,13 +26,13 @@ Die Alonnisos-Straße mit ihren Fahrwassern und Strömen sowie die Westküste vo
 
 ### Alonnisos-Straße
 
-Die Alonnisos-Straße (Dhiavlos Alonnisou, auch Iliodhromias, 39°08′N 23°49′E) ist 2 sm breit und führt zwischen dem Ostende von Skopelos und dem Südwestende von Alonnisos hindurch. Agios Georgios (Nisis Ayios Yeoryios), an der Südost- und Westseite von Felsuntiefen gesäumt, und das Inselchen Mikro teilen sie; Mikro zeigt Fl W 4s, 21 m, 6 sm (Stand 2025).
+Die Alonnisos-Straße (Dhiavlos Alonnisou, auch Iliodhromias, 39°08′N 23°49′E) ist 2 sm breit und führt zwischen dem Ostende von Skopelos und dem Südwestende von Alonnisos hindurch. Sie wird durch Agios Georgios (Nisis Ayios Yeoryios), das an der Südost- und Westseite von Felsuntiefen gesäumt ist, und das Inselchen Mikro geteilt; Mikro zeigt Fl.W 4 s, 21 m, 6 sm (Stand 2025).
 
 Das Hauptfahrwasser liegt zwischen der Ostseite von Mikro und dem Westende von Alonnisos; es ist 0,7 sm breit, tief und frei. Das Fahrwasser zwischen Agios Georgios und Mikro ist ebenfalls tief und frei, aber nur 0,2 sm breit und wird kaum benutzt. Zwischen Akra Kiourto und der Westseite von Agios Georgios ist es tief, aber eng. Die Ströme in der Straße hängen stark vom Wind ab und erreichen zeitweise beträchtliche Stärke.
 
 ### Akra Telion
 
-Alonnisos ist überwiegend kahl und hügelig und an mehreren Stellen von kleinen Inselchen und Felsen gesäumt; der 476 m hohe Gipfel steht im Nordteil. Akra Telion, das Südwestende, zeigt Fl(3) W 12s, 21 m, 12 sm (Stand 2025). Akra Notos, das Südende, liegt 1 sm südöstlich davon.
+Alonnisos ist überwiegend kahl und hügelig und an mehreren Stellen von kleinen Inselchen und Felsen gesäumt; der 476 m hohe Gipfel steht im Nordteil. Akra Telion, das Südwestende, zeigt Fl(3)W 12 s, 21 m, 12 sm (Stand 2025). Akra Notos, das Südende, liegt 1 sm südöstlich davon.
 
 ### Akra Kokkinokastro
 

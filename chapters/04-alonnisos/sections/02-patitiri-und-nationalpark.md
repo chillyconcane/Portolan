@@ -16,7 +16,7 @@ Patitiri als Hafen von Alonnisos mit Feuern und die Eintrittsregeln des National
 
 ## Kurzbeschreibung
 
-Hauptort und Hafen von Alonnisos; Molenfeuer; Nationalpark mit Eintrittskarte für Zone A (5,50 € je Besucher und Tag, Stand Dezember 2026); Tiefen und Kaimaße noch zu ergänzen.
+Hauptort und Hafen von Alonnisos; Molenfeuer; Nationalpark mit Eintrittskarte für Zone A (5,50 € je Besucher und Tag, Stand Dezember 2026); Tiefen, Kaimaße und Yachtliegeplätze nicht belegt (Stand 12/2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,8 @@ Hauptort und Hafen von Alonnisos; Molenfeuer; Nationalpark mit Eintrittskarte f�
 
 ### Patitiri
 
-Patitiri ist Hauptort und Hafen von Alonnisos. Der Wellenbrecherkopf zeigt Fl G 1,5s, 7 m, 3 sm, die Westseite der Bucht Fl R 1,5s, 11 m, 3 sm (Stand 2025). Tiefen, Kaimaße und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
+Patitiri ist Hauptort und Hafen von Alonnisos. Der Wellenbrecherkopf zeigt Fl.G 1,5 s, 7 m, 3 sm, die Westseite der Bucht Fl.R 1,5 s, 11 m, 3 sm (Stand 2025). Tiefen, Kaimaße und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
-Die Inselgruppe liegt im Meeresnationalpark der Nördlichen Sporaden. Die Parkverwaltung (NECCA) ist neben Alonnisos unter anderem für Peristera, Kyra Panagia, Gioura, Psathoura, Piperi und Skantzoura zuständig. Für die streng geschützte Zone A ist seit Oktober 2021 eine Eintrittskarte vorgeschrieben. Sie wird im Ticketportal der Verwaltung gelöst und kostet je Besucher und Tag 5,50 €; unter 12 und über 65 Jahren sowie für Boote bis 6 m gilt die Hälfte (Stand Dezember 2026).
+### Meeresnationalpark
+
+Alonnisos und die umliegenden Inseln liegen im Meeresnationalpark der Nördlichen Sporaden. Die Parkverwaltung (NECCA, Natural Environment and Climate Change Agency) ist neben Alonnisos unter anderem für Peristera, Kyra Panagia, Gioura, Psathoura, Piperi und Skantzoura zuständig. Für die streng geschützte Zone A ist seit Oktober 2021 eine Eintrittskarte vorgeschrieben. Sie wird im Ticketportal der Verwaltung gelöst und kostet je Besucher und Tag 5,50 €; für Besucher unter 12 und über 65 Jahren sowie für Boote bis 6 m gilt die Hälfte (Stand Dezember 2026).

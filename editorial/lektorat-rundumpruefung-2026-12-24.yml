@@ -1,0 +1,194 @@
+bericht: editorial/lektorat-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: '1.1 Skiathos: Ausführlichkeit „strecken“: Hafenabschnitt ohne Liegeplätze, Wetterschutz im Hafen, Versorgung und
+    Formalitäten; nur Pub. 132/List of Lights verarbeitet, Betreiber- und Hafenangaben in Q7.2 nicht gefunden.'
+  richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie
+    Fülltext; danach erneut Strukturlektorat.'
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: '2.1 Skopelos: Ausführlichkeit „strecken“: Hafenabschnitt ohne Liegeplätze, Wetterschutz im Hafen, Versorgung und
+    Formalitäten; nur Pub. 132/List of Lights verarbeitet, Betreiber- und Hafenangaben in Q7.2 nicht gefunden.'
+  richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie
+    Fülltext; danach erneut Strukturlektorat.'
+  status: offen
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: wesentlich
+  befund: '3.1 Loutraki und Neo Klima: Ausführlichkeit „strecken“: Hafenabschnitt ohne Liegeplätze, Wetterschutz im Hafen,
+    Versorgung und Formalitäten; nur Pub. 132/List of Lights verarbeitet, Betreiber- und Hafenangaben in Q7.2 nicht gefunden.'
+  richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie
+    Fülltext; danach erneut Strukturlektorat.'
+  status: offen
+- id: b-004
+  abschnitt: sec-04-02-patitiri-und-nationalpark
+  art: aufbau
+  schweregrad: wesentlich
+  befund: '4.2 Patitiri: Ausführlichkeit „strecken“: Hafenabschnitt ohne Liegeplätze, Wetterschutz im Hafen, Versorgung und
+    Formalitäten; nur Pub. 132/List of Lights verarbeitet, Betreiber- und Hafenangaben in Q7.2 nicht gefunden.'
+  richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie
+    Fülltext; danach erneut Strukturlektorat.'
+  status: offen
+- id: b-005
+  abschnitt: sec-01-02-skiathos-strasse-und-lefteris
+  art: aufbau
+  schweregrad: gering
+  befund: 'Skiathos-Straße: Ausführlichkeit „knapp, Quellen ausgeschöpft“ (Gegenstand sind Inselchen, Kaps und Untiefen; Pub.
+    131/132 und List of Lights ausgewertet, Hafen- und Ankerangaben nicht belegt und gekennzeichnet).'
+  richtung: Kein Strecken ohne neue Quelle; hindert das Bestehen nicht.
+  status: entschieden
+- id: b-006
+  abschnitt: sec-02-02-westkueste-und-inselpassagen
+  art: aufbau
+  schweregrad: gering
+  befund: 'Westküste und Inselpassagen: Ausführlichkeit „knapp, Quellen ausgeschöpft“ (Gegenstand sind Inselchen, Kaps und
+    Untiefen; Pub. 131/132 und List of Lights ausgewertet, Hafen- und Ankerangaben nicht belegt und gekennzeichnet).'
+  richtung: Kein Strecken ohne neue Quelle; hindert das Bestehen nicht.
+  status: entschieden
+- id: b-007
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Alonnisos-Straße: Ausführlichkeit „knapp, Quellen ausgeschöpft“ (Gegenstand sind Inselchen, Kaps und Untiefen;
+    Pub. 131/132 und List of Lights ausgewertet, Hafen- und Ankerangaben nicht belegt und gekennzeichnet).'
+  richtung: Kein Strecken ohne neue Quelle; hindert das Bestehen nicht.
+  status: entschieden
+- id: b-008
+  abschnitt: sec-05-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Peristera und Gefahren: Ausführlichkeit „knapp, Quellen ausgeschöpft“ (Gegenstand sind Inselchen, Kaps und Untiefen;
+    Pub. 131/132 und List of Lights ausgewertet, Hafen- und Ankerangaben nicht belegt und gekennzeichnet).'
+  richtung: Kein Strecken ohne neue Quelle; hindert das Bestehen nicht.
+  status: entschieden
+- id: b-009
+  abschnitt: sec-06-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Skantzoura: Ausführlichkeit „knapp, Quellen ausgeschöpft“ (Gegenstand sind Inselchen, Kaps und Untiefen; Pub. 131/132
+    und List of Lights ausgewertet, Hafen- und Ankerangaben nicht belegt und gekennzeichnet).'
+  richtung: Kein Strecken ohne neue Quelle; hindert das Bestehen nicht.
+  status: entschieden
+- id: b-010
+  abschnitt: sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Titel „Schutzgebiet und damaliges Meidegebiet“ widerspricht dem Text: Der Text beschreibt das IMO-Meidegebiet als
+    geltend (Stand 2026), das Wort „damaliges“ legt Abgelaufenes nahe.'
+  richtung: Titel angleichen oder im Text klarstellen, was „damals“ meint; die Abschnitts-ID enthält den Titel und bliebe
+    gleich.
+  status: offen
+  frage: Soll der Titel „Schutzgebiet und Meidegebiet“ lauten?
+  varianten:
+  - Titel „Schutzgebiet und Meidegebiet“ (ID unverändert)
+  - Titel behalten und im Text ergänzen, seit wann und warum „damaliges“ gilt (nur mit Quelle)
+- id: b-011
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Liegeplätze Yachten im Hafen Skiathos waren ohne Kennzeichnung „nicht belegt“ (anders als 2.1, 3.1, 4.2).
+  richtung: Satz „Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026).“ ergänzt (E11 aus Q7.2).
+  status: erledigt
+- id: b-012
+  abschnitt: sec-01-02-skiathos-strasse-und-lefteris
+  art: aufbau
+  schweregrad: gering
+  befund: Satz zu geschützten Wracks stand im Absatz zum Strom, nicht beim Seekabel/Ankerverbot.
+  richtung: Satz hinter das Ankerverbot verschoben.
+  status: erledigt
+- id: b-013
+  abschnitt: sec-02-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: '„Skopelos … ist 680 m hoch, fruchtbar und dicht bewaldet.“: Reihung, „ist 680 m hoch“ liest sich wie der Ort statt
+    der Berg.'
+  richtung: „Die Insel Skopelos … steigt bis 680 m an; sie ist fruchtbar und dicht bewaldet.“
+  status: erledigt
+- id: b-014
+  abschnitt: sec-02-02-westkueste-und-inselpassagen
+  art: aufbau
+  schweregrad: gering
+  befund: Hafen Agnontas stand ohne eigene Überschrift im Unterabschnitt Akra Stafilos, obwohl die Kurzbeschreibung ihn nennt.
+  richtung: Eigener Unterabschnitt „Agnontas“; Akra Miti beim Kap.
+  status: erledigt
+- id: b-015
+  abschnitt: sec-02-02-westkueste-und-inselpassagen
+  art: satzbau
+  schweregrad: gering
+  befund: Satzanfang mit Zahl („3 sm südwestlich davon liegt Akra Stafilos“).
+  richtung: Satz umgestellt.
+  status: erledigt
+- id: b-016
+  abschnitt: sec-02-02-westkueste-und-inselpassagen
+  art: sprache
+  schweregrad: mittel
+  befund: '„fahren kleine Fahrzeuge und Segler nicht hindurch“ klingt wie Tatsachenaussage; gemeint ist die Meidungsempfehlung
+    (Kurzbeschreibung: „Passagen bei Dhasia meiden“).'
+  richtung: „Kleine Fahrzeuge und Segler meiden die Durchfahrten …“
+  status: erledigt
+- id: b-017
+  abschnitt: sec-02-02-westkueste-und-inselpassagen
+  art: wiederholung
+  schweregrad: gering
+  befund: Schlusssatz im Unterabschnitt Paximada fasst Dhasia-Gruppe nur zusammen („Diese Inselchen und Felsen bilden die
+    äußeren Gefahren …“), nichts Neues.
+  richtung: Satz gestrichen.
+  status: erledigt
+- id: b-018
+  abschnitt: sec-04-01-ueberblick
+  art: satzbau
+  schweregrad: gering
+  befund: Satz „Agios Georgios …, an der Südost- und Westseite von Felsuntiefen gesäumt, und das Inselchen Mikro teilen sie“
+    verschachtelt, Verb am Ende.
+  richtung: 'Passiv: „Sie wird durch Agios Georgios …, das … gesäumt ist, und das Inselchen Mikro geteilt.“'
+  status: erledigt
+- id: b-019
+  abschnitt: sec-04-02-patitiri-und-nationalpark
+  art: aufbau
+  schweregrad: gering
+  befund: Parkregeln standen ohne Überschrift im Unterabschnitt Patitiri.
+  richtung: Eigener Unterabschnitt „Meeresnationalpark“.
+  status: erledigt
+- id: b-020
+  abschnitt: sec-04-02-patitiri-und-nationalpark
+  art: sprache
+  schweregrad: gering
+  befund: „NECCA“ ohne Auflösung; „unter 12 und über 65 Jahren“ ohne Bezugswort; „Inselgruppe“ unklar.
+  richtung: NECCA ausgeschrieben, „für Besucher unter 12 und über 65 Jahren“, „Alonnisos und die umliegenden Inseln“.
+  status: erledigt
+- id: b-021
+  abschnitt: sec-04-02-patitiri-und-nationalpark
+  art: aufbau
+  schweregrad: gering
+  befund: Kurzbeschreibung enthielt interne Notiz „Tiefen und Kaimaße noch zu ergänzen“.
+  richtung: Ersetzt durch „nicht belegt (Stand 12/2026)“.
+  status: erledigt
+- id: b-022
+  abschnitt: sec-05-02-kyra-panagia-gioura-und-psathoura
+  art: aufbau
+  schweregrad: gering
+  befund: Planitis verweist auf die Parkregeln, ohne den Abschnitt zu nennen.
+  richtung: Verweis „(Abschnitt 5.3)“ ergänzt.
+  status: erledigt
+- id: b-023
+  abschnitt: book
+  art: zeichensetzung
+  schweregrad: gering
+  befund: '21 Feuerangaben in 9 Abschnitten abweichend von der bandweiten Form (#1102): „Fl R 3s“, „Fl(3) W 30s“, „LFl W 10s“.'
+  richtung: Angeglichen auf „Fl.R 3 s“, „Fl(3)W 30 s“, „LFl.W 10 s“; Werte unverändert gegen Pub. 113 (Nov. 2025) belassen.
+  status: erledigt
+- id: b-024
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: 'Bandbeschreibung (484 Zeichen): ohne Platzhalter und interne Hinweise, Fakten stimmen mit den Abschnitten; „Gebühren“
+    im Plural, im Buch gibt es eine Eintrittsgebühr.'
+  richtung: „Gebühr“ im Singular; Bandbeschreibung bestanden.
+  status: erledigt

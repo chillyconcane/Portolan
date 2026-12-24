@@ -24,10 +24,10 @@ Nach Nordost offene Bucht; kleiner Hafen hinter zwei Wellenbrechern mit 3 bis 5 
 
 ## Manuskript
 
-Skopelos (39°09′N 23°40′E) ist 680 m hoch, fruchtbar und dicht bewaldet.
+Die Insel Skopelos (39°09′N 23°40′E) steigt bis 680 m an; sie ist fruchtbar und dicht bewaldet.
 
 ### Skopelos (Stadt und Hafen)
 
 Die Bucht von Skopelos (Ormos Skopelou) schneidet in die Nordostseite der Insel ein und liegt den vorherrschenden, zeitweise heftigen Nordwinden völlig offen. Die auffällige Stadt Skopelos steht auf einem Felsvorsprung an der Südwestseite der Bucht; südlich davon erstreckt sich eine Ebene vor bewaldeten Hügeln.
 
-Zwei Wellenbrecher schützen den kleinen Hafen vor der Stadt. Er hat 3 bis 5 m und dient Fähren, kleinen Fahrzeugen und Küstenmotorschiffen. Der Nordwellenbrecher zeigt Fl G 2s, 7 m, 6 sm (Stand 2025). Kleine Fahrzeuge mit Ortskenntnis ankern unter den Kliffs im Nordwestteil der Bucht auf 12 bis 18 m und machen mit einer Leine an den Felsen am Fuß der Kliffs fest. Im Winter läuft bei Nordost eine kurze, schwere See in die Bucht; dann ankert man dort nur im Notfall. Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026).
+Zwei Wellenbrecher schützen den kleinen Hafen vor der Stadt. Er hat 3 bis 5 m und dient Fähren, kleinen Fahrzeugen und Küstenmotorschiffen. Der Nordwellenbrecher zeigt Fl.G 2 s, 7 m, 6 sm (Stand 2025). Kleine Fahrzeuge mit Ortskenntnis ankern unter den Kliffs im Nordwestteil der Bucht auf 12 bis 18 m und machen mit einer Leine an den Felsen am Fuß der Kliffs fest. Im Winter läuft bei Nordost eine kurze, schwere See in die Bucht; dann ankert man dort nur im Notfall. Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026).
