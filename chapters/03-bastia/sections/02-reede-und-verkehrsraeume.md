@@ -26,7 +26,7 @@ Pflichtfahrwasser für Gefahrgutschiffe, Zufahrt für andere südlich davon, 20 
 
 ### Bastia
 
-Ein Pflichtfahrwasser für Schiffe über 1600 BRZ mit Kohlenwasserstoffen oder Gefahrgut beginnt 7 sm östlich des Hafens; seine Grenzen zeigt die Seekarte. Andere Fahrzeuge laufen auf einem Zufahrtsweg südlich davon an. Innerhalb von 1 sm um den Hafen gilt eine Höchstgeschwindigkeit von 20 kn. Lotsenpflicht besteht für Schiffe ab 45 m Länge; Hafenmeisterei und Lotsen sind über UKW-Kanal 12 und 16 erreichbar.
+Ein Pflichtfahrwasser für Schiffe über 1600 BRZ mit Kohlenwasserstoffen oder Gefahrgut beginnt 7 sm östlich des Hafens; seine Grenzen zeigt die Seekarte. Andere Fahrzeuge laufen auf einem Zufahrtsweg südlich davon an. Innerhalb von 1 sm um den Hafen gilt eine Höchstgeschwindigkeit von 20 kn. Lotsenpflicht besteht für Schiffe ab 45 m Länge; Hafenmeisterei und Lotsen sind über die UKW-Kanäle 12 und 16 erreichbar.
 
 In der Zufahrt und auf den Ankerflächen von Bastia halten sich Segelfahrzeuge aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, und Motorboote unter 20 m behindern diese Schiffe nicht. Sportboote fahren dort nur, um ein- oder auszulaufen oder einen Ankerplatz einzunehmen; Schwimmen, Tauchen und Windsurfen sind verboten. In den Zufahrten liegen außerdem Anker-, Fischerei- und Tauchverbotsflächen, die in der Seekarte eingetragen sind.
 

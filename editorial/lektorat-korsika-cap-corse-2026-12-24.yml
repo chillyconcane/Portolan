@@ -1,0 +1,37 @@
+bericht: editorial/lektorat-korsika-cap-corse-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-schutzinseln-am-kap
+  art: aufbau
+  schweregrad: wesentlich
+  befund: 'Ausführlichkeit: strecken. Landeverbot, Annäherungsverbot (10 m), Fischereiverbot, Überflugverbot unter 300 m, Biwak- und Feuerverbot, Fläche und Lage von Capense fehlen; Abschnitt hat rund 100 Wörter.'
+  richtung: 'Q2.4 (Opus): aus der DREAL-Seite (`src-dreal-cap-corse`) und Pub. 131 11.4 belegbare Angaben ergänzen, nie Fülltext; Lage von Capense angeben.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Entscheidung E11 zu INITIAL b-003: „nicht belegt“ sollte im Text stehen, fehlte.'
+  richtung: 'Satz „Tiefen im Hafen und Gästeplätze sind nicht belegt (Stand 12/2026).“ ergänzt.'
+  status: erledigt
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: kontinuitaet
+  schweregrad: gering
+  befund: '„kleinen Hafen“ neben 577 Liegeplätzen; Giraglia-Absatz ohne Hinweis auf das Ankerverbot aus 2.2.'
+  richtung: '„kleinen“ gestrichen; Satz mit Verweis auf Abschnitt 2.2 ergänzt.'
+  status: erledigt
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: '„nur wenige für Gäste“ und „lassen sich nicht reservieren“ widersprechen Q2.2 (Gästeplätze nicht belegt, Reservierung nicht festgelegt).'
+  richtung: 'Auf „Zahl der Gästeplätze nicht belegt (Stand 12/2026), Reservierung nicht festgelegt“ geändert.'
+  status: erledigt
+- id: b-005
+  abschnitt: sec-03-01-ueberblick
+  art: rechtschreibung
+  schweregrad: gering
+  befund: 'Feuerkennungen weichen von der Zielform ab (#1102), in 1.1, 2.1 und 3.1 zusammen 14 Stellen.'
+  richtung: 'Auf Zielform gebracht (Punkt, Leerzeichen vor „s“, keine Leerzeichen in Gruppen).'
+  status: erledigt

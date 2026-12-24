@@ -24,7 +24,7 @@ Giraglia, Capense und Finocchiarola stehen unter Naturschutz; Ankern 10 m um Gir
 
 ## Manuskript
 
-Giraglia, Capense und die Finocchiarola-Inseln gehören zum Naturreservat der Inseln des Cap Corse (Réserve naturelle des îles du Cap Corse). Innerhalb von 10 m um Giraglia und Capense und im ganzen Meeresteil des Reservats an den Finocchiarola-Inseln ist Ankern verboten (Stand Dezember 2026). Die Grenzen zeigt der amtliche Plan des Reservats. Die Ankerplätze der Rade de Sainte-Marie liegen außerhalb.
+Giraglia, Capense und die Finocchiarola-Inseln gehören zum Naturreservat der Inseln des Cap Corse (Réserve naturelle des îles du Cap Corse). Innerhalb von 10 m um Giraglia und Capense und im ganzen Meeresteil des Reservats an den Finocchiarola-Inseln ist Ankern verboten (Stand 12/2026). Die Grenzen zeigt der amtliche Plan des Reservats. Die Ankerplätze der Rade de Sainte-Marie liegen außerhalb.
 
 ### Îles Finocchiarola
 
