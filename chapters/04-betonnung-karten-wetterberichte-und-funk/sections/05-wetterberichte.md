@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Wetterberichte.
+Zeigen, wie der Skipper an Küstenbulletins, Warnungen und Seegebiete von Météo-France kommt.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Méditerranée und Funkkanäle.
+Küstenbulletins und Seegebiete, Sendezeiten und UKW-Kanäle der Stationen, Sturmwarnung (BMS), Grenzwelle, Navtex, Internet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Météo-France gibt für die französische Mittelmeerküste vier Küstenbulletins heraus: Languedoc-Roussillon (spanische Grenze bis Port-Camargue), Provence (Port-Camargue bis Saint-Raphaël), Côte d’Azur (Saint-Raphaël bis Menton) und Korsika. Für die offene See gelten die Gebiete Lion, Provence, Ligure, Corse, Maddalena, Elbe und Sardaigne.
 
-Das CROSS kündigt die Sendungen auf Kanal 16 an. Das CROSS Méditerranée (La Garde) sendet die Küstenbulletins dreimal täglich, um 7.30, 13.30 und 19.30 Uhr Ortszeit. Für dieses Revier gelten nach der Direction interrégionale de la Mer Méditerranée (Stand 19. Januar 2026): von Cerbère bis Port-Camargue Néoulos (Pic de Néoulos) auf UKW-Kanal 64 und Agde auf Kanal 79, von Port-Camargue bis Saint-Raphaël Couronne auf Kanal 80 und Mont Coudon auf Kanal 63. Eine Sturmwarnung (bulletin météo spécial, BMS) erscheint für die Küste ab Windstärke 7, für die offene See ab Stärke 8. Bei Wind über Stärke 7 (Avis de grand frais) sendet das CROSS ein Sturmwarnbulletin (BMS côte) auf Französisch und Englisch sofort nach Eingang und danach stündlich, jeweils ab Minute 03, nach Ankündigung auf Kanal 16. Für die offene See gibt das CROSS die Bulletins auch über Grenzwelle (MHF) auf 1696 und 2677 kHz um 10, 16 und 22 Uhr UTC aus.
+Das CROSS Méditerranée (La Garde) sendet die Küstenbulletins dreimal täglich, um 7.30, 13.30 und 19.30 Uhr Ortszeit, und kündigt sie auf Kanal 16 an. Für dieses Revier gelten nach der Direction interrégionale de la Mer Méditerranée (Stand 19. Januar 2026): von Cerbère bis Port-Camargue Néoulos (Pic de Néoulos) auf UKW-Kanal 64 und Agde auf Kanal 79, von Port-Camargue bis Saint-Raphaël Couronne auf Kanal 80 und Mont Coudon auf Kanal 63. Eine Sturmwarnung (bulletin météo spécial, BMS) erscheint für die Küste ab Windstärke 7, für die offene See ab Stärke 8. Bei Wind ab Stärke 7 (Avis de grand frais) sendet das CROSS ein Sturmwarnbulletin (BMS côte) auf Französisch und Englisch sofort nach Eingang und danach stündlich, jeweils ab Minute 03, nach Ankündigung auf Kanal 16. Für die offene See gibt das CROSS die Bulletins auch über Grenzwelle (MHF) auf 1696 und 2677 kHz um 10, 16 und 22 Uhr UTC aus.
 
 Über Navtex sendet die Station La Garde (Kennung W) auf 518 kHz auf Englisch für alle genannten Seegebiete; der nationale Dienst auf 490 kHz war nach dem Guide marine zeitweise ausgesetzt. Im Internet stehen Bulletins und Warnungen auf der Seite meteofrance.com unter „Météo marine“.
 

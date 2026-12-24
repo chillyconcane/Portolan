@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Seekarten.
+Die amtlichen Seekarten der Küste nennen und sagen, wie sie erhältlich sind.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Méditerranée und Funkkanäle.
+SHOM-Kartenliste von 2021 mit acht Karten, Maßstäbe, Papierpreis, Raster- und Vektorkarten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -36,4 +36,4 @@ Die amtlichen Seekarten gibt der französische hydrographische Dienst SHOM herau
 - 6767: Fos-sur-Mer bis Marseille
 - 7406: Marseille bis Toulon
 
-Die Karten ab 6843 haben Maßstäbe um 1:50 000. Ob alle Nummern 2026 noch gelten, ist nicht ermittelt. Eine Papierkarte kostet 2026 beim SHOM 43 Euro ohne Mehrwertsteuer. Elektronisch vertreibt der SHOM seine Karten als Rasterkarten und als Vektorkarten im Format S-57. Eigene Karten für den Étang de Thau und den Canal du Rhône à Sète sind nicht ermittelt.
+Die übrigen Karten haben Maßstäbe um 1:50 000. Ob alle Nummern 2026 noch gelten, ist nicht ermittelt. Eine Papierkarte kostet 2026 beim SHOM 43 Euro ohne Mehrwertsteuer. Elektronisch vertreibt der SHOM seine Karten als Rasterkarten und als Vektorkarten im Format S-57. Eigene Karten für den Étang de Thau und den Canal du Rhône à Sète sind nicht ermittelt.

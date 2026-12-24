@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Betonnung.
+Betonnungssystem und Tempogrenzen vor der Küste so darstellen, dass der Skipper weiß, was für ihn gilt.
 
 ## Kurzbeschreibung
 
-IALA A, französische Seekarten (SHOM), Wetterberichte von Météo-France, CROSS Méditerranée und Funkkanäle.
+IALA-Region A, Leuchttonnen und Peilungen, 300-m-Küstenstreifen mit 5 kn, gelbe Strandtonnen, Taucherflaggen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

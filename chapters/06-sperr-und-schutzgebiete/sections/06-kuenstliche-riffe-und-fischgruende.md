@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Künstliche Riffe und Fischgründe.
+Die künstlichen Riffe und Fischgründe der Küste nennen, bei denen Vorsicht geboten ist.
 
 ## Kurzbeschreibung
 
-Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+Fischgründe vor Gruissan bis zum Étang de Thau, Pfahlreihen zwischen Cap Couronne und Cap Méjean, Riffarbeiten vor Marseille (Stand 2007).
 
 ## Recherche- und Brainstorming-Ergebnisse
 

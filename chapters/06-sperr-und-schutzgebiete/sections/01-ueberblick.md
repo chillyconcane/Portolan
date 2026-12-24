@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Überblick.
+Die Schutz- und Sperrgebiete zwischen Cerbère und Cap Sicié von West nach Ost einordnen und auf die Einzelabschnitte verweisen.
 
 ## Kurzbeschreibung
 
-Meeresnaturpark Golfe du Lion, Nationalpark der Calanques, Industriehäfen von Fos, Schießgebiete und Ankerverbote.
+Meeresnaturpark und Reserve im Roussillon, Côte Bleue und Riou, Calanques und Var mit ihren Ankerregeln, Gebiete der ganzen Küste.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -35,7 +35,7 @@ Zwischen Cerbère und dem Cap Sicié liegen Meeresschutzgebiete, militärische �
 
 #### Roussillon
 
-Im Süden reicht der Meeresnaturpark Golfe du Lion von der spanischen Grenze bis Leucate. Vor Banyuls liegt die Reserve Cerbère–Banyuls (6.4); die Anordnung 005/2022 begrenzt dort die Fahrt auf 5 kn in der 300-m-Zone, 8 kn im übrigen Gebiet und 3 kn in den Bojenfeldern, verbietet das Ankern in der Zone verstärkten Schutzes, im Bojenfeld am Cap l'Abeille und in der Anse de Peyrefite und erlaubt es sonst nur außerhalb der Seegraswiesen.
+Im Süden reicht der Meeresnaturpark Golfe du Lion von der spanischen Grenze bis Leucate. Vor Banyuls liegt die Reserve Cerbère–Banyuls (6.4). Die Anordnung 005/2022 begrenzt dort die Fahrt auf 5 kn in der 300-m-Zone, 8 kn im übrigen Gebiet und 3 kn in den Bojenfeldern. Sie verbietet das Ankern in der Zone verstärkten Schutzes, im Bojenfeld am Cap l’Abeille und in der Anse de Peyrefite und erlaubt es sonst nur außerhalb der Seegraswiesen.
 
 #### Côte Bleue und Marseille
 
@@ -43,7 +43,7 @@ An der Côte Bleue westlich von Marseille und bei der Île de Riou liegen Schutz
 
 #### Calanques und Var
 
-Östlich von Marseille liegt der Nationalpark der Calanques (6.3). Für Fahrzeuge ab 24 m gilt dort die Anordnung 099/2021 (Ankern nur seewärts einer Grenzlinie), für Marseille und Cassis die Anordnungen 100/2021 und 101/2021, für den Var die Anordnung 245/2020. Fahrzeuge unter 24 m ankern bei Riou, in der Bucht von Cassis und in den Buchten von La Ciotat und Saint-Cyr in ausgewiesenen Pflichtzonen mit Voranmeldung beim Sémaphore du Bec de l'Aigle.
+Östlich von Marseille liegt der Nationalpark der Calanques (6.3). Für Fahrzeuge ab 24 m gilt dort die Anordnung 099/2021 (Ankern nur seewärts einer Grenzlinie), für Marseille und Cassis die Anordnungen 100/2021 und 101/2021, für den Var die Anordnung 245/2020. Fahrzeuge unter 24 m ankern bei Riou, in der Bucht von Cassis und in den Buchten von La Ciotat und Saint-Cyr in ausgewiesenen Pflichtzonen mit Voranmeldung beim Sémaphore du Bec de l’Aigle.
 
 #### An der ganzen Küste
 

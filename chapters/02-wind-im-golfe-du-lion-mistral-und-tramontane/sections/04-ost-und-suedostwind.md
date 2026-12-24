@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt erklärt Ost- und Südostwind.
+Die Küstenstücke nennen, an denen Ost- und Südostwind gefährlich werden, und den Marin mit seinen Schauern und Gewittern einordnen.
 
 ## Kurzbeschreibung
 
-Mistral im Rhônetal und vor Marseille, Tramontane im Roussillon, Seewind, Ostwetterlagen mit Starkwind und Gewitter.
+Ost- und Südostwind bei Collioure, Port-Vendres, Sète und im Golfe de Fos, Marin im Frühjahr und Herbst, Schauer und Gewitter.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
