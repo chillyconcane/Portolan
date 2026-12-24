@@ -26,7 +26,7 @@ Größte Insel einer Gruppe niedriger Inselchen 12,5 sm ostsüdöstlich von Akra
 
 ### Skantzoura
 
-Skantzoura (Nisis Skantzoura, 39°05′N 24°06′E) liegt 12,5 sm ostsüdöstlich von Akra Notos, dem Südende von Alonnisos, und ist die größte Insel einer Gruppe niedriger Inselchen. Die Gruppe gehört zum Nationalpark. Ankerbuchten und Liegeplätze sind hier noch nicht beschrieben.
+Skantzoura (Nisis Skantzoura, 39°05′N 24°06′E) liegt 12,5 sm ostsüdöstlich von Akra Notos, dem Südende von Alonnisos, und ist die größte Insel einer Gruppe niedriger Inselchen. Die Gruppe gehört zum Nationalpark. Ankerbuchten und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Korakas
 

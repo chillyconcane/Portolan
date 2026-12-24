@@ -26,6 +26,6 @@ Hauptort und Hafen von Alonnisos; Molenfeuer; Nationalpark mit Eintrittskarte f�
 
 ### Patitiri
 
-Patitiri ist Hauptort und Hafen von Alonnisos. Der Wellenbrecherkopf zeigt Fl G 1,5s, 7 m, 3 sm, die Westseite der Bucht Fl R 1,5s, 11 m, 3 sm (Stand 2025). Tiefen, Kaimaße und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Patitiri ist Hauptort und Hafen von Alonnisos. Der Wellenbrecherkopf zeigt Fl G 1,5s, 7 m, 3 sm, die Westseite der Bucht Fl R 1,5s, 11 m, 3 sm (Stand 2025). Tiefen, Kaimaße und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Die Inselgruppe liegt im Meeresnationalpark der Nördlichen Sporaden. Die Parkverwaltung (NECCA) ist neben Alonnisos unter anderem für Peristera, Kyra Panagia, Gioura, Psathoura, Piperi und Skantzoura zuständig. Für die streng geschützte Zone A ist seit Oktober 2021 eine Eintrittskarte vorgeschrieben. Sie wird im Ticketportal der Verwaltung gelöst und kostet je Besucher und Tag 5,50 €; unter 12 und über 65 Jahren sowie für Boote bis 6 m gilt die Hälfte (Stand Dezember 2026).

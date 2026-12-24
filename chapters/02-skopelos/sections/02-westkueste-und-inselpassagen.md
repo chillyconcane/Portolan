@@ -26,7 +26,7 @@ Akra Stafilos als rötliche Landmarke; Hafen Agnontas; Dhasia, Strongylo, Kasidh
 
 ### Akra Stafilos
 
-Akra Kiourto (39°07′N 23°48′E) ist das Ostende von Skopelos. 3 sm südwestlich davon liegt Akra Stafilos, rötlich und aus der Ferne wie ein abgesetzter Felsen; das Kap fällt auf. Westlich davon liegt die Bucht Agnontas mit einem kleinen Hafen, dessen Molen Fl R 2s und Fl G 2s, 3 sm, zeigen (Stand 2025); Tiefen und Liegeplätze sind hier noch nicht beschrieben. Akra Miti, das Südwestende der Insel, liegt 4,5 sm westlich von Akra Stafilos.
+Akra Kiourto (39°07′N 23°48′E) ist das Ostende von Skopelos. 3 sm südwestlich davon liegt Akra Stafilos, rötlich und aus der Ferne wie ein abgesetzter Felsen; das Kap fällt auf. Westlich davon liegt die Bucht Agnontas mit einem kleinen Hafen, dessen Molen Fl R 2s und Fl G 2s, 3 sm, zeigen (Stand 2025); Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026). Akra Miti, das Südwestende der Insel, liegt 4,5 sm westlich von Akra Stafilos.
 
 ### Dhasia
 
