@@ -40,8 +40,8 @@ befunde:
     in sources/sources.yml; 15 Ausführlichkeitshinweise (kurze Abschnitte gemessen am Bandauszug). Recherchevermerke nennen
     noch Pub. 113 (2011).
   richtung: 'Nacharbeit: Quellen ins Verzeichnis übernehmen, kurze Abschnitte im Lektorat prüfen.'
-  frage: 'Nicht ermittelt (23.12.2026): Das Quellenverzeichnis (sources/sources.yml) und die Ausführlichkeit der kurzen Abschnitte sind Nacharbeit im Lektorat, kein Einzelbeleg; unverändert offen.'
-  status: offen
+  frage: 'Nicht ermittelt (23.12.2026): Das Quellenverzeichnis (sources/sources.yml) und die Ausführlichkeit der kurzen Abschnitte sind Nacharbeit im Lektorat, kein Einzelbeleg; unverändert offen. Entschieden 24.12.2026 (Peter, Variante A): Verweise auf Pub. 113 (2011) in den Recherchevermerken auf Ausgabe November 2025 umgestellt; Pub. 131 steht auf 2025. Quellenverzeichnis und Ausführlichkeit der kurzen Abschnitte bleiben Lektoratsarbeit (NACHARBEIT).'
+  status: erledigt
 - id: b-006
   abschnitt: sec-05-04-von-frankreich-nach-italien
   art: fakt

@@ -23,7 +23,7 @@ Die Inseln des Archipels liegen zwischen der Ostküste Korsikas und dem italieni
 
 **Initialisierung 15.12.2026:** Zugangsregeln Montecristo, Pianosa, Gorgona und Zonen nach der FAQ des Nationalparks (`src-pnat-faq`, abgerufen 15.12.2026) nachgezogen; Giannutri nach `src-pnat-giannutri-regole` (Stand 20.08.2025) bestätigt. Belege: Pub. 131 (2025) Abschn. 10.33, S. 238; 10.42, S. 242; 10.43, S. 242. Keine Freigabe.
 
-Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, Ausgabe November 2025) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 

@@ -23,7 +23,7 @@ Das Leuchtfeuerverzeichnis Pub. 113 führt die Feuer bis Piombino in Sektion 6, 
 
 **Initialisierung 15.12.2026:** Feuer an die aktuelle Liste angeglichen; nicht belegte Sektionsangabe zu Pub. 113 gestrichen. Feuer Pub. 113 (Nov. 2025) Nr. 7568, 7696, 8892. Radarbake Tino nicht gegen Pub. 113 geprüft. Keine Freigabe.
 
-Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, 2011) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
+Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterranean*, 19. Auflage 2025, sowie Pub. 113 (List of Lights, Ausgabe November 2025) für die Leuchtfeuer. Ergänzende Quellen sind im Quellenverzeichnis nachgewiesen.
 
 ## Manuskript
 
