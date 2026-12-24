@@ -26,7 +26,7 @@ Petalii-Gruppe dicht vor der Südwestseite Euböas mit starken, windabhängigen 
 
 ### Petalii-Inseln
 
-Die Petalii-Inseln (Nisoi Petalioi, 38°00′N 24°15′E) liegen dicht vor der Südwestseite von Euböa, eine Gruppe von Inseln und Inselchen. Zwischen ihnen läuft die Strömung kräftig und richtet sich stark nach dem vorherrschenden Wind. Auf dem Südkopf des Inselchens Foundion steht ein Feuer Fl W 3,6s, 8 m, 5 sm (Stand 2025).
+Die Petalii-Inseln (Nisoi Petalioi, 38°00′N 24°15′E) liegen dicht vor der Südwestseite von Euböa, eine Gruppe von Inseln und Inselchen. Zwischen ihnen läuft die Strömung kräftig und richtet sich stark nach dem vorherrschenden Wind. Auf dem Südkopf des Inselchens Foundion steht ein Feuer Fl.W 3,6 s, 8 m, 5 sm (Stand 2025).
 
 ### Megalo Petali
 
@@ -42,4 +42,4 @@ Das 22 m hohe Inselchen Akio liegt auf einer Bank 2,1 sm westlich von Kap Vigla;
 
 ### Dipsa
 
-Das niedrige Inselchen Dipsa (Nisis Dhipsa) liegt 4,5 sm westnordwestlich von Kap Vigla und zeigt Fl W 4s, 17 m, 6 sm (Stand 2025). Auch Dipsa kann man auf beiden Seiten passieren.
+Das niedrige Inselchen Dipsa (Nisis Dhipsa) liegt 4,5 sm westnordwestlich von Kap Vigla und zeigt Fl.W 4 s, 17 m, 6 sm (Stand 2025). Auch Dipsa kann man auf beiden Seiten passieren.
