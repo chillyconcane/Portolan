@@ -98,8 +98,8 @@ befunde:
   befund: Parkgebühren, Bojennutzung, Geschwindigkeitslinie und Öffnungs-/Gültigkeitsregeln noch nicht aktuell am Original
     abgeglichen.
   richtung: Parkverwaltung und geltende Nutzungs-/Preisunterlagen prüfen; Dubletten zusammenführen. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-009.
-  status: offen
-  quelle: editorial/initialisierung-2026-12-07.md
+  status: erledigt
+  quelle: "editorial/initialisierung-2026-12-07.md; Q7/E12 24.12.2026: Fortgeführt in initialisierung-norddalmatien-2026-12-08.yml#b-009 (erledigt). Text 6.4 enthält Tageskartenpreise 2026, Bojenfelder und die 10-kn-Grenze; Preise 2027 am 24.12.2026 auf der Parkseite nicht abrufbar (Seite 404)."
 - id: b-012
   abschnitt: sec-07-01-ueberblick
   art: fakt
@@ -108,8 +108,8 @@ befunde:
     nicht vollständig aktuell bestätigt.
   richtung: Amtliche Park-/Verkehrsunterlagen und Ausgangsquelle gezielt abgleichen; Gebührenabgleich allein erledigt diese
     Punkte nicht. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-009.
-  status: offen
-  quelle: editorial/initialisierung-2026-12-07.md
+  status: erledigt
+  quelle: "editorial/initialisierung-2026-12-07.md; Q7/E12 24.12.2026: Fortgeführt in initialisierung-norddalmatien-2026-12-08.yml#b-009 (erledigt): Ankerbereiche im Nationalpark Kornati nach Parkkarte, Preise 2027 nicht bestätigt (offen bis Veröffentlichung)."
 - id: b-013
   abschnitt: sec-09-04-krka
   art: fakt
@@ -149,7 +149,7 @@ befunde:
   richtung: Je Abschnitt Ausgangsquelle sowie amtliche und ergänzende Quelle abgleichen; Pub.113 November2025 tatsächlich
     auswerten. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-001.
   status: offen
-  quelle: editorial/initialisierung-2026-12-07.md
+  quelle: "editorial/initialisierung-2026-12-07.md; Q7/E12 24.12.2026: Nicht ermittelt: Fortgeführt in initialisierung-norddalmatien-2026-12-08.yml#b-001 (offen): flächendeckende Prüfung von Seezeichen, Funk, Tiefen und Kontakten ist ein Lektoratslauf je Abschnitt (NACHARBEIT), kein Einzelbefund."
 - id: b-017
   abschnitt: book
   art: kontinuitaet
@@ -168,4 +168,4 @@ befunde:
   richtung: Vorhandene Aufträge/Metadaten und NGA-Bildobjekte gezielt prüfen; keine optische oder Druckkontrolle behaupten.
     Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-014.
   status: offen
-  quelle: editorial/initialisierung-2026-12-07.md
+  quelle: "editorial/initialisierung-2026-12-07.md; Q7/E12 24.12.2026: Nicht ermittelt: Bildrechte und Originalprüfung gehören zu E6 (Bildthread); fortgeführt in initialisierung-norddalmatien-2026-12-08.yml#b-014."

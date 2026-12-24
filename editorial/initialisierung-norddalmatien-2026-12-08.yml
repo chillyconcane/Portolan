@@ -146,7 +146,7 @@ befunde:
   befund: Ortsskizzen fehlen; Rechte und Originalprüfung der 15 vorhandenen Bildmetadaten offen. Bezug initialisierung-2026-12-07.yml#b-018.
   richtung: 'Skizzen in die Bildwarteschlange #265 eintragen und dort bearbeiten.'
   status: offen
-  quelle: editorial/initialisierung-norddalmatien-2026-12-08.md
+  quelle: "editorial/initialisierung-norddalmatien-2026-12-08.md; Q7/E12 24.12.2026: Nicht ermittelt: Ortsskizzen, Rechte und Originalprüfung gehören zu E6 (Bildthread, Queue #265)."
 - id: b-015
   abschnitt: book
   art: buchweit
