@@ -22,6 +22,8 @@ Golf von Epidavros mit schweren Fallböen; Palaia Epidavros mit Kleinfahrzeughaf
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.8 und 13.9, S. 206. Feuer Pub. 113 (Nov. 2025) Nr. 15272, 15280–15292, 15304. Nicht aufgenommen: Abschn. 13.10 (Kenchreai, Isthmia, Kanal von Korinth), kein passender Abschnitt im Band; Feuer Nea Epidavros Nr. 15296 (Fl R 3s, 7 m, 3 sm), Ort im Band noch nicht beschrieben. Keine Freigabe.
 
+**Fakten Q6.2 24.12.2026:** Nea Epidavros: dem Band zugeordnet (Gliederungsentscheidung: Lage im Golf von Epidavros); Kanalzugang Abschn. 13.10 liegt im Band 9 der Serie Ionisches Meer.
+
 ## Manuskript
 
 ### Golf von Epidavros
@@ -39,6 +41,10 @@ Dicht südlich von Kap Kleftis bietet die Bucht Agios Vlasi bei gutem Wetter, vo
 ### Sofiko-Bucht
 
 Zwischen Kap Kalamaki und Kap Trakhili, 4,5 sm nördlich, bieten mehrere kleine Buchten ortskundigen kleinen Fahrzeugen begrenzten Schutz. Die Sofiko-Bucht (Ormos Sofikou) im Nordwestteil der Bucht zwischen Kap Trakhili und Kap Trelli bietet ihnen Ankergrund auf 7 bis 9 m festem, feinem Sand; wegen des hohen Ufers sind die Winde dort stets verworren. Das Feuer der Bucht zeigt Fl W 4s, 11 m, 5 sm (Stand 2025).
+
+### Nea Epidavros
+
+Nea Epidavros (Ormos Neas Epidhavrou, 37°40,7′N 23°09,1′E) hat ein Molenfeuer Fl R (Nr. 15296, Pub. 113, Nov. 2025). Es gehört zum Golf von Epidavros; der Zugang zum Kanal von Korinth (Pub. 132, Abschn. 13.10) wird im Band „Kanal von Korinth und Golf von Korinth“ der Serie Ionisches Meer beschrieben.
 
 ### Petronisi
 
