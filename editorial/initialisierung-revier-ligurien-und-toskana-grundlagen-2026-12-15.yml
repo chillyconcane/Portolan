@@ -8,6 +8,7 @@ befunde:
     bestätigt.
   richtung: 'Nachlauf: Nummern, Gebiete und Maßstäbe im IIM-Katalog prüfen.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-06-02-schutzgebiete-an-der-kueste
   art: fakt
@@ -16,6 +17,7 @@ befunde:
     bestätigt; Text verweist nur auf das Dekret.
   richtung: 'Nachlauf: Dekret und aktuelles Reglement lesen, Regeln für Sportboote ergänzen.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-003
   abschnitt: sec-04-03-pflichtwege-im-golf-von-la-spezia
   art: fakt
@@ -23,6 +25,7 @@ befunde:
   befund: Geltung der drei Pflichtwege und der Meldung bei Isola Palmaria für Sportboote ungeklärt.
   richtung: 'Nachlauf: Ordinanza der Capitaneria La Spezia prüfen.'
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-04-05-wetterberichte
   art: fakt

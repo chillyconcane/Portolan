@@ -36,3 +36,7 @@ Frankreich und Italien gehören zur EU und zum Schengen-Raum; wer von Menton nac
 **Ankunft von außerhalb der EU.** Wer aus einem Staat außerhalb der EU nach Italien kommt, etwa aus der Türkei oder aus Nordafrika, braucht außerdem die gesundheitsbehördliche Zulassung zum freien Verkehr, die libera pratica sanitaria. Sie wird von den Gesundheitsämtern für Häfen und Flughäfen (USMAF) erteilt. Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt für die Anfrage einen Zeitraum von zwölf bis vier Stunden vor der erwarteten Ankunft. Es richtet sich an die Berufsschifffahrt und belegt nicht, wie das Verfahren für ein Sportboot abläuft. Das ist vor der Überfahrt bei der Capitaneria di porto oder dem zuständigen USMAF-Büro des Ankunftshafens zu klären.
 
 **Abgaben.** Eine jährliche Abgabe für ausländische Sportboote war in den Quellen nicht zu finden. Die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien (ÖAMTC).
+
+### Besatzung aus Drittstaaten
+
+Für Yachten gibt es keine eigene Aufenthaltsregel. Besatzungsmitglieder und Gäste aus Drittstaaten dürfen sich höchstens 90 Tage in einem Zeitraum von 180 Tagen im Schengen-Raum aufhalten. Auf Fahrten ausschließlich zwischen Schengen-Häfen gibt es keine Grenzkontrolle; Fahrzeuge aus oder in Drittstaaten werden nach Anhang VI des Schengener Grenzkodex kontrolliert und müssen dazu einen Grenzübergang anlaufen.
