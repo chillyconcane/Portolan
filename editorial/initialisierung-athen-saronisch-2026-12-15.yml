@@ -39,17 +39,17 @@ befunde:
   schweregrad: gering
   befund: 18 Orte ohne Position, u. a. Alexandos, Kap Bisti, Skindos-Bucht, Ifalos Lonev, Platia, Petrokaravo, Bourtzi, Kira,
     Dorousa, Petronisi, Skrofes-Felsen, Arsida, Kap Kolias.
-  richtung: Positionen aus Seekarte oder Feuerliste ergänzen.
+  richtung: 'Positionen aus Seekarte oder Feuerliste ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Für die Orte ohne Position nennen Pub. 132 (2026) und Pub. 113 keine eindeutigen Koordinaten; Treffer wie Nisis Platia (Pub. 132, 12.21) und Petrokaravo (Pub. 113 Nr. 15168) liegen im Argolischen Golf und sind nicht dieselben Orte. Seekarte oder OSM nötig. Kap Krasopilia ist neu mit Position eingetragen (siehe b-007).'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Bild Piräus-Aufnahme aus der Quelle: Rechte ungeprüft.'
-  richtung: Rechte klären oder Bild ersetzen.
+  richtung: 'Rechte klären oder Bild ersetzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Rechte am Bild der Piräus-Aufnahme lassen sich aus den Projektquellen nicht klären; Rechteklärung oder Bildersatz liegt beim Autor.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-04-01-ueberblick
   art: aufbau
