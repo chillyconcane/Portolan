@@ -76,3 +76,69 @@ checks:
     sec-04-02-zwischenraum-und-kabel: sha256:3e9514398ab732e1
   report: editorial/lektorat-schlusskorrektur-2026-12-24.md
   notes: 4
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  date: '2026-12-24'
+  result: passed
+  time: '22:08'
+  commit: e2d808f4e8e6c475087700d1426eba8d86df377e
+  digests:
+    sec-01-01-ueberblick: sha256:4e2cf8863ecf62ac
+    sec-01-02-saint-raphael: sha256:f081c51ef652f00c
+    sec-02-01-ueberblick: sha256:a19733c99d1e4129
+    sec-02-02-rote-kaps-bis-theoule: sha256:67cb4ca2c998eb86
+    sec-03-01-ueberblick: sha256:5eb408a7cf45dd04
+    sec-03-02-cannes-und-pierre-canto: sha256:5964ed721ba7171d
+  report: editorial/lektorat-nachpruefung-q14-2026-12-24.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  date: '2026-12-24'
+  result: passed
+  time: '22:08'
+  commit: e2d808f4e8e6c475087700d1426eba8d86df377e
+  digests:
+    sec-01-01-ueberblick: sha256:4e2cf8863ecf62ac
+    sec-01-02-saint-raphael: sha256:f081c51ef652f00c
+    sec-02-01-ueberblick: sha256:a19733c99d1e4129
+    sec-02-02-rote-kaps-bis-theoule: sha256:67cb4ca2c998eb86
+    sec-03-01-ueberblick: sha256:5eb408a7cf45dd04
+    sec-03-02-cannes-und-pierre-canto: sha256:5964ed721ba7171d
+  report: editorial/lektorat-nachpruefung-q14-2026-12-24.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  date: '2026-12-24'
+  result: passed
+  time: '22:09'
+  commit: e2d808f4e8e6c475087700d1426eba8d86df377e
+  digests:
+    sec-01-01-ueberblick: sha256:4e2cf8863ecf62ac
+    sec-01-02-saint-raphael: sha256:f081c51ef652f00c
+    sec-02-01-ueberblick: sha256:a19733c99d1e4129
+    sec-02-02-rote-kaps-bis-theoule: sha256:67cb4ca2c998eb86
+    sec-03-01-ueberblick: sha256:5eb408a7cf45dd04
+    sec-03-02-cannes-und-pierre-canto: sha256:5964ed721ba7171d
+  report: editorial/lektorat-nachpruefung-q14-2026-12-24.md
+  notes: 0

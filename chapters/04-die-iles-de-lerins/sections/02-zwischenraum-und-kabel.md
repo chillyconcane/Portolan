@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Zwischenraum und Kabel.
+Ankerplätze zwischen und bei den Îles de Lérins, Kabel und Geschwindigkeitsgrenze im Zwischenkanal.
 
 ## Kurzbeschreibung
 
-Zwischenraum und Kabel.
+Ankern zwischen den Lérins-Inseln, Kabel und 5-kn-Grenze.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
