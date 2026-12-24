@@ -33,16 +33,15 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: "Die Zwölf Inseln sind nicht einzeln beschrieben; Tiefen und Ankergründe fehlen."
-  richtung: "Seekarte und Ortskenntnis im Nachlauf ergänzen."
+  richtung: 'Seekarte und Ortskenntnis im Nachlauf ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 5.27) nennt zu Skopea Limanı nur „zu tief zum Ankern“ und beschreibt die Zwölf Inseln nicht einzeln; Tiefen und Ankergründe sind in keiner vorhandenen Quelle belegt.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: >-
     Ortsregister: Positionen der Orte fehlten; für 9 von 12 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 3 Orte bleiben ohne Position (Baba Adası, Kurşunlu, Skopea Limanı).
-  richtung: >-
-    Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt.
+  richtung: 'Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt. Baba Adası hat inzwischen eine Position (Pub. 113 Nr. 20520 stimmt mit dem Eintrag überein); Kurşunlu und Skopea Limanı bleiben ohne.'
-  status: offen
+  status: entschieden

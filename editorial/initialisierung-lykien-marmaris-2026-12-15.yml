@@ -36,6 +36,6 @@ befunde:
   schweregrad: gering
   befund: Fahrrinne in den Dalyan und Regeln des Schutzgebiets Köyceğiz-Dalyan fehlen; Positionen Kaunos, Kurşunlu, Skopea
     Limanı, Akça Burun, Kurdoğlu Burnu fehlen.
-  richtung: Schutzgebietsverwaltung und Seekarte auswerten.
+  richtung: 'Schutzgebietsverwaltung und Seekarte auswerten. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Browser-Nachlauf 23.12.2026: Position Kaunos ergänzt (OpenStreetMap, Nominatim, ODbL, Abruf 23.12.2026; archäologische Stätte, 500 m, nicht gegen Seekarte geprüft). Nicht ermittelt: Kurşunlu, Skopea Limanı, Akça Burun und Kurdoğlu Burnu (in OSM unter diesen Namen nicht gefunden), Fahrrinne in den Dalyan und Regeln des Schutzgebiets Köyceğiz-Dalyan (Suche nach amtlicher Quelle ohne Treffer).'
-  status: offen
+  status: entschieden
