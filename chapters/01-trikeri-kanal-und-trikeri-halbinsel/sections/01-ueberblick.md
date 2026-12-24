@@ -30,11 +30,11 @@ Der Trikeri-Kanal (Dhiavlos Trikeri, 39°05′N 23°10′E) ist die Zufahrt in d
 
 ### Untiefe Levkari
 
-Wer von Norden durch die Skiathos-Straße kommt, trifft an ihrem Südende, 1,8 sm östlich von Kap Arapis, auf die felsige Untiefe Levkari (Levtheris) am Westrand des Fahrwassers. Sie trägt eine Bake mit Fl(2) W 8s, 11 m, 9 sm (Stand 2025) und wird weiträumig gerundet.
+Wer von Norden durch die Skiathos-Straße kommt, trifft an ihrem Südende, 1,8 sm östlich von Kap Arapis, auf die felsige Untiefe Levkari (Levtheris) am Westrand des Fahrwassers. Sie trägt eine Bake mit Fl(2)W 8 s, 11 m, 9 sm (Stand 2025) und wird weiträumig gerundet.
 
 ### Kap Kavoulia
 
-Kap Kavoulia, auch Kap Trikeri, ist die Südwestspitze der Halbinsel. Das Feuer steht auf einem auffälligen viereckigen Turm mit Wohnhaus und zeigt LFl(3) W 20s, 22 m, 20 sm (Stand 2025). Zwischen diesem Kap und Kap Stavros, dem nordwestlichen Eingangspunkt des Oreoi-Kanals 3,5 sm südsüdöstlich, öffnet sich die Volos-Straße in den Golf.
+Kap Kavoulia, auch Kap Trikeri, ist die Südwestspitze der Halbinsel. Das Feuer steht auf einem auffälligen viereckigen Turm mit Wohnhaus und zeigt LFl(3)W 20 s, 22 m, 20 sm (Stand 2025). Zwischen diesem Kap und Kap Stavros, dem nordwestlichen Eingangspunkt des Oreoi-Kanals 3,5 sm südsüdöstlich, öffnet sich die Volos-Straße in den Golf.
 
 ### Pagasitischer Golf
 

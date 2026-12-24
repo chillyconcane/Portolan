@@ -28,7 +28,11 @@ Bucht am Kopf des Golfs; Agria mit Piers und Ankerplatz auf 13 bis 20 m; Zementw
 
 ### Bucht von Volos
 
-Die Bucht von Volos (Ormos Volou, 39°19′N 22°59′E) schneidet in den Kopf des Pagasitischen Golfs ein und bildet die Zufahrt zum Hafen. Sie öffnet sich zwischen Kap Angistri und einer Landspitze 3,5 sm ostnordöstlich. Rund 1,3 sm nordwestlich von Agria stehen ein auffälliges Zementwerk mit Schornstein und ein Tanklager. Am kurzen Pier des Tanklagers liegen 9,5 m am Kopf; Tanker bis 7,9 m Tiefgang machen dort mit dem Heck an. Er zeigt drei feste grüne Lichter übereinander. Vor dem Zementwerk liegen zwei Anleger: der östliche, 130 m lang, mit 20 m am Kopf und einer kleinen unreinen Stelle dicht südlich, der westliche, 200 m lang, mit 13 m; am Pierkopf Tsimenta steht Fl(2) W 10s, 19 m, 12 sm (Stand 2025). Rund 150 m von der Südwestecke des Anlegers liegt ein Wrack mit 4,5 m Wasser darüber. Zwei Landeflächen für Wasserflugzeuge liegen 0,3 sm nördlich und 0,5 sm nordöstlich von Kap Sesklo. Die äußere Bucht ist daher keine beliebig nutzbare Liegefläche.
+Die Bucht von Volos (Ormos Volou, 39°19′N 22°59′E) schneidet in den Kopf des Pagasitischen Golfs ein und bildet die Zufahrt zum Hafen. Sie öffnet sich zwischen Kap Angistri und einer Landspitze 3,5 sm ostnordöstlich. Rund 1,3 sm nordwestlich von Agria stehen ein auffälliges Zementwerk mit Schornstein und ein Tanklager. Am kurzen Pier des Tanklagers liegen 9,5 m am Kopf; Tanker bis 7,9 m Tiefgang machen dort mit dem Heck an. Er zeigt drei feste grüne Lichter übereinander (Stand 2025).
+
+Vor dem Zementwerk liegen zwei Anleger: der östliche, 130 m lang, mit 20 m am Kopf und einer kleinen unreinen Stelle dicht südlich, der westliche, 200 m lang, mit 13 m; am Pierkopf Tsimenta steht Fl(2)W 10 s, 19 m, 12 sm (Stand 2025). Rund 150 m von der Südwestecke des Anlegers liegt ein Wrack mit 4,5 m Wasser darüber.
+
+Zwei Landeflächen für Wasserflugzeuge liegen 0,3 sm nördlich und 0,5 sm nordöstlich von Kap Sesklo.
 
 ### Agria
 
@@ -36,7 +40,7 @@ An der Ostseite der Bucht liegt die kleine Bucht von Agria; der Ort zieht sich m
 
 ### Volos
 
-Der Hafen von Volos (39°22′N 22°57′E) liegt am Kopf eines Einschnitts an der Nordwestseite der Bucht, zwischen Kap Sesklo und Kap Goritsa 1,3 sm östlich. Ein Wellenbrecher, der von der Ostseite des Einschnitts nach Westsüdwest läuft, schützt ihn. Von der Nordseite gehen mehrere Piers mit zusammen 2.500 m Kailänge und 8,3 bis 11,6 m Wassertiefe ab, für Stückgut, Tanker, Ro-Ro-Schiffe und Massengut; Schiffe bis 35.000 tdw, 200 m Länge und 9,8 m Tiefgang haben dort gelegen. An der Mündung des Anavros steht Fl Y 2s, 4 m, 4 sm (Stand 2025).
+Der Hafen von Volos (39°22′N 22°57′E) liegt am Kopf eines Einschnitts an der Nordwestseite der Bucht, zwischen Kap Sesklo und Kap Goritsa 1,3 sm östlich. Ein Wellenbrecher, der von der Ostseite des Einschnitts nach Westsüdwest läuft, schützt ihn. Von der Nordseite gehen mehrere Piers mit zusammen 2.500 m Kailänge und 8,3 bis 11,6 m Wassertiefe ab, für Stückgut, Tanker, Ro-Ro-Schiffe und Massengut; Schiffe bis 35.000 tdw, 200 m Länge und 9,8 m Tiefgang haben dort gelegen. An der Mündung des Anavros steht Fl.Y 2 s, 4 m, 4 sm (Stand 2025).
 
 Hinter der Nordostseite des Hafens steht das Geschäftsviertel. Ein auffälliges Krankenhaus mit rotem Dach steht im Südostteil der Stadt, ein Silo an der Nordseite des Hafens. Nahe der Wurzel des Wellenbrechers steht ein Turm, 0,2 sm nordnordwestlich davon ein Glockenturm.
 

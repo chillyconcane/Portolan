@@ -36,4 +36,4 @@ Dicht westlich von Kap Angistri führt eine Unterwasserleitung 0,4 sm nach Süde
 
 Die Bucht von Sourpi im Südwestteil der Almyros-Bucht wird westlich der Halbinsel angelaufen. Die Siedlung Tsingeli an ihrer Südwestseite erkennt man an einem Haus mit auffälligem rotem Dach; vor ihr liegt ein Anleger mit 3,5 m am Kopf. Rund 0,4 sm östlich davon ankert man auf 12 m. Ein Wrack mit 7 m Wasser darüber liegt 0,4 sm, eine Untiefe mit 8 m 0,7 sm ostnordöstlich des Anlegerkopfs. Dicht nördlich von Tsingeli hat eine Fabrik einen 500 m langen Pier. Den Ankerplatz wählt man nach der Karte, nicht allein nach der Uferform.
 
-Am Pier von Myloi steht Fl R 4s, 7 m, 3 sm, an einem zweiten Pierkopf Fl G 3s, 8 m, 5 sm (Stand 2025).
+Am Pier von Myloi steht Fl.R 4 s, 7 m, 3 sm, am Pierkopf von Sourpi Fl.G 3 s, 8 m, 5 sm (Stand 2025).

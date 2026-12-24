@@ -30,6 +30,8 @@ Die Bucht von Amaliapoli, auf älteren Karten Mitzellas, liegt an der Ostseite d
 
 ### Bucht von Nies
 
-Die Bucht von Nies, 3,8 sm südsüdöstlich, eignet sich nur für einen vorübergehenden Aufenthalt und ist Nordwind ausgesetzt.
+Die Bucht von Nies, 3,8 sm südsüdöstlich von Amaliapoli, eignet sich nur für einen vorübergehenden Aufenthalt und ist Nordwind ausgesetzt.
+
+### Sperrgebiet im Westteil des Golfs
 
 Im westlichen Teil des Golfs liegt ein für die Schifffahrt gesperrtes Gebiet, das bis 4 sm vom Ufer nach Osten reicht. Seine Grenzen zeigt die Seekarte; befahren werden darf es nur mit Genehmigung der Marinebehörden.
