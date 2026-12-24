@@ -6,30 +6,40 @@ befunde:
   schweregrad: wesentlich
   befund: Yachthäfen (Port Gardian, Port-Saint-Louis, Saint-Gervais, Port-de-Bouc, Martigues, Carro, Sausset, Carry) ohne
     Einfahrtstiefen, Gastplätze und Kontakt; die Quelle nennt nur Lage und Schutz.
-  richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  richtung: 'Im Nachlauf Hafenseiten der Betreiber lesen. Entschieden 24.12.2026 (Q4.2, E11): Hafendaten Port-Gardian, Port-Saint-Louis,
+    Port-de-Bouc, Martigues, Carro, Sausset, Carry und Saint-Gervais ergänzt (nicht amtlich); Lücken im Text als „nicht belegt
+    (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-02-port-de-bouc-und-caronte
   art: fakt
   schweregrad: wesentlich
   befund: Freileitung über dem Canal de Caronte ohne Durchfahrtshöhe; Öffnungszeiten von Drehbrücke und Klappbrücke fehlen.
-  richtung: Im Nachlauf Seekarte und Hafenseite Martigues prüfen.
-  status: offen
+  richtung: 'Im Nachlauf Seekarte und Hafenseite Martigues prüfen. Entschieden 24.12.2026 (Q4.2, E11): Öffnungszeiten Pont
+    Levant Martigues und Durchfahrt der Drehbrücke ergänzt; Durchfahrtshöhe der Freileitung sowie Zeiten der Dreh- und Klappbrücke
+    als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-003
   abschnitt: sec-02-02-schleuse-und-aussenbereich
   art: fakt
   schweregrad: mittel
   befund: 'Schleuse Saint-Louis: Betriebszeiten und Anmeldung für Sportboote nicht ermittelt.'
-  richtung: Im Nachlauf Seite des Grand Port Maritime de Marseille lesen.
-  status: offen
+  richtung: 'Im Nachlauf Seite des Grand Port Maritime de Marseille lesen. Entschieden 24.12.2026 (Q4.2, E11): Schleusenbetrieb
+    (UKW 19, Zeiten laut Veröffentlichung 2016) im Text ergänzt; Aktualität der Zeiten als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
   art: fakt
   schweregrad: mittel
   befund: Schutzzonen des Parc Marin ohne Koordinaten und ohne Nummer der Anordnungen.
-  richtung: Im Nachlauf Anordnungen der Préfecture maritime lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  richtung: 'Im Nachlauf Anordnungen der Préfecture maritime lesen. Entschieden 24.12.2026 (Q4.2): Zonen und Nummern der Anordnungen
+    (192/2026, 45/2025, 8/2000, 23/1997) im Text; Koordinaten „nicht belegt (Stand 12/2026)“; Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext
+    ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan
+    und Reglement.'

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.14, S. 163; Feuer Pub. 113 (Nov. 2025) Nr. 6330, 6331, 6340. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Port-Gardian nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026). Keine Freigabe.
+
 ## Manuskript
 
 ### Saintes-Maries-de-la-Mer
@@ -45,3 +47,9 @@ Der kleine Yachthafen 1 sm östlich der Flussmündung liegt zwischen zwei Wellen
 #### Feuer
 
 Feuer (alle Stand 2025): Westdeich, Kopf Fl R 4s, Feuerhöhe 9 m, Tragweite 7 sm, sichtbar 117°–075°; Ostdeich, Kopf Fl G 2.5s, Feuerhöhe 7 m, Tragweite 2 sm, sichtbar 140°–326°.
+
+#### Hafen Port-Gardian (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+Port-Gardian liegt im Ort Saintes-Maries-de-la-Mer. Die Zufahrt führt durch eine enge Passe, das Becken ist klein. Der Hafen hat 375 Liegeplätze, davon 34 für Gäste, bei 2,5 m Wassertiefe. Bei starkem Südostwind ist die Zufahrt schwierig; vor dem Hafen liegt an der Mündung des Petit Rhône (Grau d'Orgon) eine Sandbank auf 400 m Länge. Reservierung: Tel. +33 4 90 97 85 87.

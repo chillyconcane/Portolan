@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 164, 166; 9.18, S. 166; Feuer Pub. 113 (Nov. 2025) Nr. 6394, 6395. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Schleusenbetrieb Saint-Louis nach Avis à la batellerie (2016) und Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026); Aktualität der Zeiten nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Schleuse Saint-Louis
@@ -39,3 +41,8 @@ Leuchttonnen etwa 0,5 sm nördlich, 1,2 sm südsüdöstlich und 2,5 sm südlich 
 #### Feuer
 
 Feuer (alle Stand 2025): Balancelle VQ(3) W 5s, Feuerhöhe 4 m, Tragweite 4 sm, Ost-Kardinalbake; Annibal Est Q(2) W 10s, Feuerhöhe 7 m, Tragweite 3 sm.
+
+#### Betrieb der Schleuse (Stand 12/2026)
+
+Die Schleuse ist auf UKW-Kanal 19 und unter Tel. +33 4 42 86 02 04 erreichbar. Handelsschiffe schleust man das ganze Jahr täglich von 5 bis 21 Uhr. Sportboote werden zusammen mit einem Handelsschiff geschleust oder nach einem festen Fahrplan; die Veröffentlichung des Hafenbetreibers von 2016 nennt für die Rhône-Seite die Öffnung um 6.00, 8.15, 11.50, 16.15 und 18.45 Uhr und für die Meerseite um 6.20, 8.45, 12.30, 16.45 und 19.15 Uhr. Ob dieser Fahrplan heute noch gilt, ist nicht belegt (Stand 12/2026); das Hafenbüro nennt die gültigen Zeiten. An den Toren zeigen zwei feste rote Lichter, dass die Schleuse geschlossen ist; ein rotes und ein grünes Licht bedeuten, dass sie sich öffnet, zwei grüne Lichter erlauben die Einfahrt.
+(Avis à la batellerie „Le Rhône, le Canal de Barcarin et le Canal d'Arles à Bouc“ (2016); Hafenführer Figaro Nautisme, Abruf 24.12.2026.)

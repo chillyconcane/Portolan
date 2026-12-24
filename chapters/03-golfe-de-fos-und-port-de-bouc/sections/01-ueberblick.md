@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 163–166; 9.19, S. 167; Feuer Pub. 113 (Nov. 2025) Nr. 6396, 6400, 6456, 6460, 6464. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Windpark Provence Grand Large (Betrieb seit 2025) als Hinweis ergänzt; Kennzeichnung nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Golfe de Fos
@@ -59,3 +61,8 @@ Ein großer, durch einen Wellenbrecher geschützter Yachthafen liegt an der Osts
 #### Feuer
 
 Feuer (alle Stand 2025): Pointe de Saint-Gervais Dir Q(2) WRG 12s, Feuerhöhe 45 m, Tragweite weiß 18 sm, rot und grün 14 sm, grauer Turm; Yachthafen, Südwellenbrecher, Kopf Fl G 4s, Feuerhöhe 7 m, Tragweite 5 sm; Richtfeuer Fos, Unterfeuer Dir Q W, Feuerhöhe 11 m, Oberfeuer 500 m dahinter in 287° Dir Q W, Feuerhöhe 29 m, beide Tragweite 11 sm; Flughafen Istres Mo(F) W 4s, Feuerhöhe 59 m, Tragweite 23 sm.
+
+#### Windpark Provence Grand Large (Stand 12/2026)
+
+Der schwimmende Windpark Provence Grand Large (25 MW) liegt rund 17 km vor Port-Saint-Louis-du-Rhône und ist seit 2025 in Betrieb. Kennzeichnung und mögliche Sperrflächen sind nicht belegt (Stand 12/2026); maßgeblich sind die Avurnav der Préfecture maritime de la Méditerranée.
+(France renouvelables, „Éolien en mer“; Orel'N Énergie, 09.05.2026, Abruf 24.12.2026.)

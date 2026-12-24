@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 9.17, S. 163–164; 9.23, 9.24, S. 169; Feuer Pub. 113 (Nov. 2025) Nr. 6540, 6544, 6548, 6548.5, 6549, 6550, 6551, 6552, 6556. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Sausset, Carry und Saint-Gervais nach Metropole Aix-Marseille-Provence, Hafenführern und Hafenverzeichnissen. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Couronne
@@ -85,3 +87,13 @@ Die Spitze liegt 2,3 sm nordöstlich der Île de l'Erevine. 3 sm nordöstlich da
 #### Feuer
 
 Pointe Esquilladou Fl(4) WR 15s, Feuerhöhe 44 m, Tragweite weiß 10 sm, rot 7 sm, Rotsektor 233°–263° (Stand 2025).
+
+#### Häfen an der Côte Bleue und im Golf von Fos (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
+
+**Sausset-les-Pins:** 523 Liegeplätze, 39 Gastplätze für Boote unter 16 m; Tel. +33 4 95 09 57 90, UKW 9; die Quellen geben 1,8 m (Hafenführer) und 3 m (Metropole Aix-Marseille-Provence) als Tiefgang an, die Tiefe ist vor Ort zu erfragen.
+
+**Carry-le-Rouet:** 559 Liegeplätze, davon 30 bis 48 für Gäste (bis 15 m); Capitainerie am Quai Vayssière (Tel. +33 4 95 09 50 64, UKW 9). Gäste legen an der Empfangspanne vor der Capitainerie an. Der Hafen schützt gegen Seegang, ist aber bei starkem Mistral ungeschützt.
+
+**Saint-Gervais (Fos-sur-Mer):** 840 Liegeplätze, 35 Gastplätze am Quai der Capitainerie; Boote bis 15 m und 2,8 m Tiefgang; Tel. +33 4 42 47 70 57, UKW 9. Die Wassertiefen betragen an der Außenmole 3,5 m, im Vorhafen 3 m und im Becken 2,5 bis 2,8 m.
