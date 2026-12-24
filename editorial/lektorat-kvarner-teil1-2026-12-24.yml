@@ -1,0 +1,158 @@
+bericht: editorial/lektorat-kvarner-teil1-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Die Küstenform Ostistriens (Ziel des Abschnitts) bekommt nur zwei Sätze; ein Überblick über die Abschnitte 1.2 bis 1.4 fehlt. Die Zwischenüberschrift „Kvarner“ trägt nur ein Bild.'
+  richtung: 'Im Q3.4 zwei bis drei belegbare Sätze zur Küste (Pub. 132, 11.38) und einen Wegweiser auf 1.2 bis 1.4 ergänzen; Bildüberschrift als „Übersichtskarte Kvarner“ fassen.'
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-rt-marlera-bis-luka-krnica
+  art: aufbau
+  schweregrad: gering
+  befund: 'Luka Krnica nennt weder Tiefen noch Ankerlage, Luka Vinjole hat vier Sätze. Ob Pub. 132 (11.46) mehr hergibt, ist hier nicht gelesen.'
+  richtung: 'Im Q3.4 gegen Pub. 132, 11.46 prüfen; bei fehlenden Angaben „knapp, Quellen ausgeschöpft“ vermerken.'
+  status: offen
+- id: b-003
+  abschnitt: sec-01-04-rt-crna-punta-bis-rabac
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Trget liegt im Raški zaljev (Abschnitt 1.3) und steht doch in 1.4; der Titel „Rt Crna Punta bis Rabac“ deckt weder Plomin noch Trget ab. Abschnitt 1.3 verweist deshalb auf 1.4.'
+  richtung: 'Trget nach 1.3 verschieben (Verweis in 1.3 entfällt) oder den Titel von 1.4 um Plomin erweitern. Strukturentscheidung, nicht still geändert.'
+  status: offen
+- id: b-004
+  abschnitt: sec-01-04-rt-crna-punta-bis-rabac
+  art: aufbau
+  schweregrad: gering
+  befund: 'Der Schlusssatz „Zwischen Plomin und Brestova ersetzt diese Auswahlbeschreibung …“ führt Brestova ein, das im Band nirgends als Ort beschrieben ist; die Küste zwischen Plomin und Brestova fehlt (2.5 nennt nur die kleinen Häfen).'
+  richtung: 'Den Hinweis in „Gebrauch und Redaktionsstand“ (1.1) führen und die Lücke Plomin–Brestova (Lovran, Medveja, Brestova) mit 2.5 abgleichen.'
+  status: offen
+- id: b-005
+  abschnitt: sec-01-04-rt-crna-punta-bis-rabac
+  art: aufbau
+  schweregrad: gering
+  befund: 'Die Sätze zur Učka und zu den Seekabeln im Kvarner stehen ohne Bezug mitten im Rabac-Text; die Abschnittskarte steht vor Rabac und Plomin, die sie zeigt.'
+  richtung: 'Učka-Satz nach 1.1 oder an den Beginn des Rabac-Teils, Seekabel-Satz in den Gefahrenhinweis; Karte hinter den Rabac-Absatz.'
+  status: offen
+- id: b-006
+  abschnitt: sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  art: aufbau
+  schweregrad: gering
+  befund: 'Kvarner und Kvarnerić haben je einen Satz ohne Verweis auf die zugehörigen Abschnitte (Vela Vrata: 2.2; Srednja vrata: 4.4); Wind und Strom im Becken fehlen als Überblick.'
+  richtung: 'Querverweise auf 2.2 und 4.4 ergänzen; Überblickssatz zu Wind und Strom aus 2.2 und 2.3 übernehmen.'
+  status: offen
+- id: b-007
+  abschnitt: sec-02-03-rijeka
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Der Absatz „Verkehrsüberwachung und Lotsen“ führt auf rund 230 Wörtern sieben Themen (VTS-Kanäle, Lotsenkanal, Manövriersektor, Hörwache, Geschwindigkeit, Meldepflicht). Yachtliegeplätze und Formalitäten (Seegrenzübergang Rijeka, 1.1) fehlen oder stehen in 2.5.'
+  richtung: 'Absatz in Funk/VTS, Lotsen und Hafenordnung gliedern; Verweise auf 1.1 und 2.5 ergänzen; den Satz zu Yachtliegeplätzen in Rijeka aus 2.5 hierher übernehmen.'
+  status: offen
+- id: b-008
+  abschnitt: sec-02-04-martinscica-bis-bakar
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Martinšćica hat einen Satz; die Namensgleichheit mit Martinšćica auf Cres (6.3) ist nicht aufgelöst. Der einzelne Listenpunkt Urinj hängt ohne Überschrift unter Bakar.'
+  richtung: 'Martinšćica belegbar ergänzen (Lage, Werft, Zufahrt) und gegen Cres abgrenzen; Urinj als eigenen Ort mit Überschrift führen.'
+  status: offen
+- id: b-009
+  abschnitt: sec-02-05-riviera-von-opatija
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Die Küste von Preluk bis Mošćenička Draga wird nur als Liste der Häfen genannt; Küstenbild, Wind und Ansteuerung fehlen. Die Listenpunkte zu Opatija stehen unter „Marina Admiral“. Der Satz „Ein angekündigtes Marina-Projekt …“ hat keinen Bezug im Text, der Satz zu Rijeka gehört nach 2.3.'
+  richtung: 'Küsteneinleitung und je ein Absatz zu Opatija-Hafen, Volosko, Lovran, Medveja belegbar ergänzen; Listenpunkte unter eigene Überschrift; Projektbezug nennen oder streichen.'
+  status: offen
+- id: b-010
+  abschnitt: sec-03-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: 'Ausführlichkeit: strecken. Der Überblick über Krk hat vier Sätze ohne Buchtnamen, ohne Verweise auf 3.2 bis 3.5 und Kapitel 4 und ohne Windbild; die Brücke zum Festland ist ohne Verweis auf den Tihi kanal (3.4).'
+  richtung: 'Buchten und Abschnitte benennen, Windbild und Brückenverweis ergänzen, nur belegbare Angaben (Pub. 132, Bandauszug).'
+  status: offen
+- id: b-011
+  abschnitt: sec-03-02-omisaljski-zaljev
+  art: aufbau
+  schweregrad: gering
+  befund: '„Die ältere Lotsen- und Kanalliste“ ist im Abschnitt nicht eingeführt; der Satz hat keinen Bezug.'
+  richtung: 'Die Liste benennen (welche Quelle) oder den Satz streichen; er sagt nur, was nicht gilt.'
+  status: offen
+- id: b-012
+  abschnitt: sec-01-01-ueberblick
+  art: satzbau
+  schweregrad: gering
+  befund: 'Ein Satz mit zwei Semikola führt drei Regeln (Anlegen außerhalb, höhere Gewalt, Meldung des Hafenbetreibers) zusammen.'
+  richtung: 'Nach dem ersten Teil einen Punkt setzen.'
+  alt: 'Zollamt; bei höherer Gewalt'
+  neu: 'Zollamt. Bei höherer Gewalt'
+  status: offen
+- id: b-013
+  abschnitt: sec-01-01-ueberblick
+  art: sprache
+  schweregrad: gering
+  befund: '„Abschnitte 1.2 und 9.3“ können als Abschnitte der Pub. 140 gelesen werden; gemeint sind Abschnitte dieses Bandes.'
+  richtung: 'Bezug nennen.'
+  alt: '(Abschnitte 1.2 und 9.3)'
+  neu: '(siehe Abschnitte 1.2 und 9.3 dieses Bandes)'
+  status: offen
+- id: b-014
+  abschnitt: sec-01-02-rt-marlera-bis-luka-krnica
+  art: satzbau
+  schweregrad: gering
+  befund: '„0,8 sm SSW“ hängt am Satzende; der Bezugspunkt (von Rt Seka?) ist nicht sicher.'
+  richtung: 'Bezugspunkt nennen, wenn Pub. 132 ihn hergibt.'
+  alt: 'Rt Arne, 0,8 sm SSW'
+  frage: 'Von welchem Punkt liegt Rt Arne 0,8 sm SSW?'
+  status: offen
+- id: b-015
+  abschnitt: sec-01-03-raski-zaljev
+  art: satzbau
+  schweregrad: gering
+  befund: 'Gleiche Bauart wie b-014: „Rt Mulac, 0,5 sm WSW“ ohne Bezugspunkt.'
+  richtung: 'Bezugspunkt nennen (von Rt Ubac?).'
+  alt: 'und Rt Mulac, 0,5 sm WSW'
+  frage: 'Von welchem Punkt liegt Rt Mulac 0,5 sm WSW?'
+  status: offen
+- id: b-016
+  abschnitt: sec-01-04-rt-crna-punta-bis-rabac
+  art: satzbau
+  schweregrad: gering
+  befund: 'Der Satz zur Grenzabfertigung ist verschachtelt („darf nicht … abgeleitet werden“).'
+  richtung: 'Aktiv fassen.'
+  alt: 'Eine erforderliche Grenzabfertigung darf nicht aus der Nutzbarkeit des Hafens abgeleitet werden.'
+  neu: 'Aus der Nutzbarkeit des Hafens folgt nicht, dass dort eine erforderliche Grenzabfertigung möglich ist.'
+  status: offen
+- id: b-017
+  abschnitt: sec-02-03-rijeka
+  art: wiederholung
+  schweregrad: gering
+  befund: 'Im Absatz „Wind“ stehen „Im Winter“ und die Bora in drei Sätzen hintereinander; der zweite und dritte Satz sagen Ähnliches.'
+  richtung: 'Zweiten Satz kürzen.'
+  alt: 'Im Winter ist beim Anlaufen jederzeit mit plötzlich einsetzender Bora zu rechnen.'
+  neu: 'Beim Anlaufen ist jederzeit mit plötzlich einsetzender Bora zu rechnen.'
+  status: offen
+- id: b-018
+  abschnitt: sec-02-03-rijeka
+  art: sprache
+  schweregrad: gering
+  befund: '„Hier“ im Satz zur Hörwache ist unbestimmt (Manövriersektor oder Hafengebiet?).'
+  richtung: 'Bezug nennen.'
+  alt: 'Hier verlangt die Hafenordnung Hörwache auf UKW 9'
+  frage: 'Gilt die Hörwache auf UKW 9 im Manövriersektor oder im Hafengebiet?'
+  status: offen
+- id: b-019
+  abschnitt: sec-02-03-rijeka
+  art: kontinuitaet
+  schweregrad: gering
+  befund: 'Der Hafen „liegt am Nordufer“, später „an der Nordostseite“ des Golfs.'
+  richtung: 'Eine Lagebezeichnung wählen (Pub. 132, 11.xx).'
+  frage: 'Nordufer oder Nordostseite?'
+  status: offen
+- id: b-020
+  abschnitt: sec-01-04-rt-crna-punta-bis-rabac
+  art: sprache
+  schweregrad: gering
+  befund: 'Namensform: „Luka Rabac“, „Luka Budava“ (Luka vorn), aber „Plomin Luka“.'
+  richtung: 'Bandweit eine Form wählen; gegen Seekarte prüfen.'
+  frage: '„Plomin Luka“ oder „Luka Plomin“?'
+  status: offen

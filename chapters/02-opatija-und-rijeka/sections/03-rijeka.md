@@ -38,9 +38,11 @@ Rijeka (45°20'N, 14°26'E) liegt am Nordufer des Riječki zaljev und umfasst de
 ### Landmarken
 
 Die Stadt mit vielen auffälligen Gebäuden zieht sich am Ufer entlang vor hohem Land. Nördlich des Wellenbrecherkopfs steht ein Leuchtfeuer auf einem 38 m hohen Turm, 0,3 sm OSO davon ein großes Steinkrankenhaus mit rotem Dach. Westlich liegen Raffinerie und Tanklager.
+
 ### Wind
 
 Im Winter weht die Bora im Nordteil des Golfs oft mit äußerster Gewalt; die Lage des Hafens an der Nordostseite schützt ihn aber weitgehend. Im Winter ist beim Anlaufen jederzeit mit plötzlich einsetzender Bora zu rechnen. Der feuchte Scirocco herrscht im Frühjahr und Herbst vor, bringt oft lang anhaltenden Regen und Dunst und erzeugt im Westteil des Hafens leichten Seegang.
+
 ### Ankern
 
 Vier bezeichnete Ankergebiete A bis D liegen etwa 1,5 sm vor dem Hafen. A und B sind auch für Yachten beschrieben, C und D für Schiffe mit gefährlicher oder umweltgefährdender Ladung. Zwischen den bezeichneten Gebieten besteht ein Ankerverbot (Beschreibungsstand April 2024). Die heutige Zuweisung ist mit der Hafenbehörde zu klären; bei starkem Südwind kann die Reede unhaltbar werden. In den Zufahrten liegen mehrere Wracks.

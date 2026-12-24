@@ -40,6 +40,7 @@ Das Planungshandbuch Pub. 140 (Stand 2026) führt außerdem den Teil der Luka Bu
 ### Luka Vinjole
 
 Luka Vinjole, eine bewaldete Bucht 1,3 sm NNE von Rt Seka, bietet ortskundigen kleinen Fahrzeugen Schutz. **Eine felsige Untiefe liegt mitten in der Einfahrt und teilt sie.** Für die Einfahrtsgefahr liegen unterschiedliche ältere Tiefenangaben von 0,3 und 1,1 m vor; die genaue Zuordnung und heutige geringste Tiefe sind hier nicht abschließend bestätigt. Auch die aktuelle Kennzeichnung ist vor einer Passage anhand berichtigter Seekarten zu prüfen.
+
 ### Luka Krnica
 
 Luka Krnica (44°57'N, 14°03'E), eine schmale Bucht mit hohen Ufern südlich der Einfahrt zum Raški zaljev, schützt bei allen Winden außer aus SO. Am Ende liegt ein kleines Fischerdorf.

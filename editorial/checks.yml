@@ -474,99 +474,103 @@ checks:
 - id: pr-023
   kind: structure
   scope:
-  - sec-05-03-tihi-kanal
-  - sec-06-01-ueberblick
-  - sec-06-02-cres-stadt
-  - sec-06-03-westkueste-im-kvarner
-  - sec-06-04-ostkueste-im-kvarneric
-  - sec-07-01-losinj
-  - sec-07-02-luka-mali-losinj
-  - sec-07-03-losinjski-kanal-und-osor
-  - sec-07-04-unije-und-srakane
-  - sec-07-05-unijski-kanal
-  - sec-07-06-susak-und-galiola
+  - sec-01-01-ueberblick
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-02-03-rijeka
+  - sec-03-02-omisaljski-zaljev
   date: '2026-12-24'
   result: passed_with_notes
-  time: '21:59'
-  commit: da094779a81aa9b5825d2349444bbe925b1a3219
+  commit: e6a43194fbd8ed0a793e05f0e21107348beb6e01
   digests:
-    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
-    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
-    sec-06-02-cres-stadt: sha256:f005601fc5432138
-    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
-    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
-    sec-07-01-losinj: sha256:0af259926a22af7a
-    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
-    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
-    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
-    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
-    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
-  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
-  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
-  notes: 17
+    sec-01-01-ueberblick: sha256:85f88e2c8d2bbb5f
+    sec-01-02-rt-marlera-bis-luka-krnica: sha256:8ad47ae37e00f5c9
+    sec-01-03-raski-zaljev: sha256:cc06a7580ed87c01
+    sec-01-04-rt-crna-punta-bis-rabac: sha256:656f8b6b1d5fde66
+    sec-02-01-rijecki-zaljev-und-seine-zufahrten: sha256:332ccad044809417
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+    sec-02-03-rijeka: sha256:7babd89a4352afc1
+    sec-03-02-omisaljski-zaljev: sha256:ecd3392784223010
+  report: editorial/lektorat-kvarner-teil1-2026-12-24.md
+  notes: 20
 - id: pr-024
+  kind: structure
+  scope:
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: failed
+  commit: e6a43194fbd8ed0a793e05f0e21107348beb6e01
+  digests:
+    sec-02-04-martinscica-bis-bakar: sha256:63b49d44745d03c2
+    sec-02-05-riviera-von-opatija: sha256:6a357083d79ff1f9
+    sec-03-01-ueberblick: sha256:5f89a13e16780b36
+  report: editorial/lektorat-kvarner-teil1-2026-12-24.md
+  note: 'Ausführlichkeit: strecken (b-008, b-009, b-010), Umsetzung in Q3.4'
+  notes: 20
+- id: pr-025
   kind: language
   scope:
-  - sec-05-03-tihi-kanal
-  - sec-06-01-ueberblick
-  - sec-06-02-cres-stadt
-  - sec-06-03-westkueste-im-kvarner
-  - sec-06-04-ostkueste-im-kvarneric
-  - sec-07-01-losinj
-  - sec-07-02-luka-mali-losinj
-  - sec-07-03-losinjski-kanal-und-osor
-  - sec-07-04-unije-und-srakane
-  - sec-07-05-unijski-kanal
-  - sec-07-06-susak-und-galiola
+  - sec-01-01-ueberblick
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-02-03-rijeka
+  - sec-03-02-omisaljski-zaljev
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
   date: '2026-12-24'
   result: passed_with_notes
-  time: '21:59'
-  commit: da094779a81aa9b5825d2349444bbe925b1a3219
+  commit: e6a43194fbd8ed0a793e05f0e21107348beb6e01
   digests:
-    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
-    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
-    sec-06-02-cres-stadt: sha256:f005601fc5432138
-    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
-    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
-    sec-07-01-losinj: sha256:0af259926a22af7a
-    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
-    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
-    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
-    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
-    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
-  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
-  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
-  notes: 17
-- id: pr-025
+    sec-01-01-ueberblick: sha256:85f88e2c8d2bbb5f
+    sec-01-02-rt-marlera-bis-luka-krnica: sha256:8ad47ae37e00f5c9
+    sec-01-03-raski-zaljev: sha256:cc06a7580ed87c01
+    sec-01-04-rt-crna-punta-bis-rabac: sha256:656f8b6b1d5fde66
+    sec-02-01-rijecki-zaljev-und-seine-zufahrten: sha256:332ccad044809417
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+    sec-02-03-rijeka: sha256:7babd89a4352afc1
+    sec-02-04-martinscica-bis-bakar: sha256:63b49d44745d03c2
+    sec-02-05-riviera-von-opatija: sha256:6a357083d79ff1f9
+    sec-03-01-ueberblick: sha256:5f89a13e16780b36
+    sec-03-02-omisaljski-zaljev: sha256:ecd3392784223010
+  report: editorial/lektorat-kvarner-teil1-2026-12-24.md
+  notes: 20
+- id: pr-026
   kind: proofreading
   scope:
-  - sec-05-03-tihi-kanal
-  - sec-06-01-ueberblick
-  - sec-06-02-cres-stadt
-  - sec-06-03-westkueste-im-kvarner
-  - sec-06-04-ostkueste-im-kvarneric
-  - sec-07-01-losinj
-  - sec-07-02-luka-mali-losinj
-  - sec-07-03-losinjski-kanal-und-osor
-  - sec-07-04-unije-und-srakane
-  - sec-07-05-unijski-kanal
-  - sec-07-06-susak-und-galiola
+  - sec-01-01-ueberblick
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-02-03-rijeka
+  - sec-03-02-omisaljski-zaljev
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
   date: '2026-12-24'
-  result: passed_with_notes
-  time: '21:59'
-  commit: da094779a81aa9b5825d2349444bbe925b1a3219
+  result: passed
+  commit: e6a43194fbd8ed0a793e05f0e21107348beb6e01
   digests:
-    sec-05-03-tihi-kanal: sha256:868dbc74208712b5
-    sec-06-01-ueberblick: sha256:9c913ab078cdf32d
-    sec-06-02-cres-stadt: sha256:f005601fc5432138
-    sec-06-03-westkueste-im-kvarner: sha256:1122534a9f0f4a58
-    sec-06-04-ostkueste-im-kvarneric: sha256:f835abd9e0f40e67
-    sec-07-01-losinj: sha256:0af259926a22af7a
-    sec-07-02-luka-mali-losinj: sha256:c48c1145ee966018
-    sec-07-03-losinjski-kanal-und-osor: sha256:763a1f1039970f5a
-    sec-07-04-unije-und-srakane: sha256:e9df37c9b3723b52
-    sec-07-05-unijski-kanal: sha256:71d45bc792cd9663
-    sec-07-06-susak-und-galiola: sha256:d9d50f67c391a7a4
-  report: editorial/lektorat-kvarner-teil3-2026-12-24.md
-  note: Q3.3 Teil 3 (Abschnitte 22–32), Lektorat nach docs/LEKTORAT.md, 24.12.2026
-  notes: 17
+    sec-01-01-ueberblick: sha256:85f88e2c8d2bbb5f
+    sec-01-02-rt-marlera-bis-luka-krnica: sha256:8ad47ae37e00f5c9
+    sec-01-03-raski-zaljev: sha256:cc06a7580ed87c01
+    sec-01-04-rt-crna-punta-bis-rabac: sha256:656f8b6b1d5fde66
+    sec-02-01-rijecki-zaljev-und-seine-zufahrten: sha256:332ccad044809417
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+    sec-02-03-rijeka: sha256:7babd89a4352afc1
+    sec-02-04-martinscica-bis-bakar: sha256:63b49d44745d03c2
+    sec-02-05-riviera-von-opatija: sha256:6a357083d79ff1f9
+    sec-03-01-ueberblick: sha256:5f89a13e16780b36
+    sec-03-02-omisaljski-zaljev: sha256:ecd3392784223010
+  report: editorial/lektorat-kvarner-teil1-2026-12-24.md
+  notes: 20
