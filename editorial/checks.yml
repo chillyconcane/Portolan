@@ -289,3 +289,239 @@ checks:
     sec-01-02-terminal-und-kabelbereiche: sha256:7258a21591067003
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 13
+- id: pr-025
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-01-01-ueberblick: sha256:ea3f6f822718d15a
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-026
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-01-01-ueberblick: sha256:ea3f6f822718d15a
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-027
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-01-01-ueberblick: sha256:ea3f6f822718d15a
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-028
+  kind: structure
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:a149e935cb1974b8
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-029
+  kind: language
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:a149e935cb1974b8
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-030
+  kind: proofreading
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:a149e935cb1974b8
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-031
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-02-01-ueberblick: sha256:db713bdf2132c56f
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-032
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-02-01-ueberblick: sha256:db713bdf2132c56f
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-033
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-02-01-ueberblick: sha256:db713bdf2132c56f
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-034
+  kind: structure
+  scope:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-02-02-pinarellu-und-san-ciprianu: sha256:91c18db09222c1e9
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-035
+  kind: language
+  scope:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-02-02-pinarellu-und-san-ciprianu: sha256:91c18db09222c1e9
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-036
+  kind: proofreading
+  scope:
+  - sec-02-02-pinarellu-und-san-ciprianu
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-02-02-pinarellu-und-san-ciprianu: sha256:91c18db09222c1e9
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-037
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-03-01-ueberblick: sha256:3efa89d80443fac6
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-038
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-03-01-ueberblick: sha256:3efa89d80443fac6
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-039
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-03-01-ueberblick: sha256:3efa89d80443fac6
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-040
+  kind: structure
+  scope:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-03-02-innerer-hafen-und-liegeplatzunterschiede: sha256:93a8951ac2b8fa8d
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-041
+  kind: language
+  scope:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-03-02-innerer-hafen-und-liegeplatzunterschiede: sha256:93a8951ac2b8fa8d
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-042
+  kind: proofreading
+  scope:
+  - sec-03-02-innerer-hafen-und-liegeplatzunterschiede
+  date: '2026-12-24'
+  result: passed
+  time: '22:21'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-03-02-innerer-hafen-und-liegeplatzunterschiede: sha256:93a8951ac2b8fa8d
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0
+- id: pr-043
+  kind: analysis:bandbeschreibung
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:22'
+  commit: cdf843caae12fb24e7b7a4ab701c54995c9e0348
+  digests:
+    sec-01-01-ueberblick: sha256:ea3f6f822718d15a
+    sec-01-02-terminal-und-kabelbereiche: sha256:a149e935cb1974b8
+    sec-02-01-ueberblick: sha256:db713bdf2132c56f
+    sec-02-02-pinarellu-und-san-ciprianu: sha256:91c18db09222c1e9
+    sec-03-01-ueberblick: sha256:3efa89d80443fac6
+    sec-03-02-innerer-hafen-und-liegeplatzunterschiede: sha256:93a8951ac2b8fa8d
+    sec-04-01-ueberblick: sha256:c8aae15c892310a0
+    sec-04-02-rondinara-und-santa-manza: sha256:0a70ea33d34129a4
+    mat-vorwort: sha256:92fac8c34705f742
+  report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
+  notes: 0

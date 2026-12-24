@@ -22,7 +22,11 @@ Tour de Fautea, Pinarellu mit Turminsel und Felsen in der Einfahrt, Ankern auf 1
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.10, S. 266–267. Feuer Pub. 113 (Nov. 2025) Nr. 8156. Keine Freigabe.
 
+**Umbau Q2.4 24.12.2026:** Überschrift „Fautea“ gesetzt und Ort im Ortsregister angelegt (Position Pub. 131 11.10: 41°43′N 9°25′E; Befund b-003). Keine Freigabe.
+
 ## Manuskript
+
+### Fautea
 
 Die Punta de Fautea ist das Ostende eines felsigen Vorgebirges unter der weithin sichtbaren Tour de Fautea; dicht davor liegt die 32 m hohe Île de Fautea.
 

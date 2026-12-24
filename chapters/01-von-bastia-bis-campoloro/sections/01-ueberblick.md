@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Die flache Ostküste von Bastia bis Alistro mit Lagune, Landmarken, dem Ankerplatz bei Arco und dem Yachthafen Campoloro beschreiben.
+Die flache Ostküste von Bastia bis Solenzara mit Lagunen, Landmarken, dem Ankerplatz bei Arco, dem Yachthafen Campoloro und der sumpfigen Küste von Alistro bis zum Fium d'Orbo beschreiben.
 
 ## Kurzbeschreibung
 
-Niedrige Küste vor dem Gebirge, Étang de Biguglia, offener Ankerplatz bei Arco mit sehr gutem Halt, Yachthafen Campoloro, Alistro mit großem Leuchtfeuer und südlich eine sumpfige Küste ohne Schutz.
+Niedrige Küste vor dem Gebirge, Étang de Biguglia, offener Ankerplatz bei Arco mit sehr gutem Halt, Yachthafen Campoloro, Alistro mit großem Leuchtfeuer; südlich eine sumpfige Küste ohne Schutz mit Tour Bravone, Étang de Diane, Aleria und Calsarello und Kompassabweichungen bis 5°.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,13 +24,15 @@ Niedrige Küste vor dem Gebirge, Étang de Biguglia, offener Ankerplatz bei Arco
 
 **Fakten Q2.2 24.12.2026:** Taverna-Campoloro nach der Hafenseite (`src-web-port-taverna`) und dem Dossier der Präfektur der Haute-Corse (`src-web-prefecture-haute-corse-taverna-step`): 450 Liegeplätze, Boote unter 25 m, Tiefgang 3 m, UKW 9. Gästeplätze und Wassertiefen nicht belegt.
 
+**Umbau Q2.4 24.12.2026:** Ort „Étang de Diane“ mit Tour Bravone, Aleria und Calsarello aus 1.2 übernommen (Pub. 131 [2025] Abschn. 11.8, S. 265–266; Befunde b-001, b-002). „Seegras“ durch „Kraut“ ersetzt (Pub. 131 11.7: sand and weed; Befund b-006). Keine Freigabe.
+
 ## Manuskript
 
 Zwischen Bastia und Alistro, auf 27 sm, ist die Küste überwiegend niedrig; die Berge stehen 2 bis 5 sm landeinwärts. 2 sm südlich von Bastia beginnt der Étang de Biguglia, eine 7 sm lange Lagune hinter einer schmalen, bewachsenen Düne.
 
 ### Arco
 
-Die Punta di Arcu (Pointe d'Arco), 8 sm südsüdöstlich von Bastia, trägt einen verfallenen Turm und ein weißes Gebäude. Der Mouillage d'Arco, 2 sm nördlich der Spitze, ist ein offener Ankerplatz auf 20 m Sand und Seegras mit sehr gutem Halt. 2,5 sm südlich der Spitze mündet der Golo; 1,2 sm nordwestlich der Mündung stehen von See sichtbare Öltanks. Bis zum Fium'Alto, 5 sm weiter südlich, reicht die flache Ebene stellenweise 4 sm ins Land.
+Die Punta di Arcu (Pointe d'Arco), 8 sm südsüdöstlich von Bastia, trägt einen verfallenen Turm und ein weißes Gebäude. Der Mouillage d'Arco, 2 sm nördlich der Spitze, ist ein offener Ankerplatz auf 20 m Sand und Kraut mit sehr gutem Halt; zum Ankern über Seegraswiesen siehe Grundlagenband, Abschnitt 6.6. 2,5 sm südlich der Spitze mündet der Golo; 1,2 sm nordwestlich der Mündung stehen von See sichtbare Öltanks. Bis zum Fium'Alto, 5 sm weiter südlich, reicht die flache Ebene stellenweise 4 sm ins Land.
 
 ### Campoloro
 
@@ -41,3 +43,9 @@ Der Yachthafen heißt amtlich Port de Taverna und ist der einzige Hafen zwischen
 ### Alistro
 
 Die Turmruine Tour d'Alistro steht 11,5 sm südlich des Fium'Alto. 0,8 sm nordwestlich davon trägt ein 23 m hoher Turm das große Feuer Fl(2)W 10 s, 93 m, 22 sm (Stand 2025), daneben eine aufgegebene Signalstation. Von hier bis Solenzara, 25 sm weiter südsüdwestlich, ist die Küste niedrig und sumpfig und bietet keinen geschützten Ankerplatz.
+
+### Étang de Diane und Aleria
+
+Die Turmruine Tour Bravone steht auf einem 48 m hohen Küstenhügel, 3,5 sm südlich der Tour d'Alistro; 6 sm südlich der Tour d'Alistro ist die Kapelle Sainte-Marie gut zu sehen. Die Lagune Étang de Diane liegt 3,5 sm südlich der Tour Bravone und hat ihre Mündung am Nordende; an der Südseite der Mündung stehen die Reste der Tour de Diane. Im Winter ist die Lagune mit Booten befahrbar. Östlich der Lagune ist mit örtlichen magnetischen Störungen zu rechnen; an der ganzen Ostküste zwischen 42°17′N und 41°35′N sind Ablenkungen bis 5° beobachtet worden.
+
+Südlich der Lagune liegt an der Tavignano-Mündung Padulone (Marine d'Aleria); der Glockenturm von Aleria und die alte Strafanstalt Casabianda sind von See gut zu sehen. 5 sm südwestlich von Padulone steht am Fium d'Orbo das Dorf Calsarello mit einem leuchtturmähnlichen Turm; 1 sm südlich der Flussmündung liegt ein gestrandetes Wrack.

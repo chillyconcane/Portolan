@@ -24,6 +24,8 @@ Solenzara mit Ölterminal, Fliegerhorst und Hafen sowie die Buchten Cannella und
 
 **Fakten Q2.2 24.12.2026:** Solenzara nach der Tourismusstelle Alta Rocca und Agence du Tourisme de la Corse (`src-web-alta-rocca-solenzara`, `src-web-visit-corsica-solenzara`): Liegeplätze, Tiefgang, UKW 9, Anmeldung.
 
+**Umbau Q2.4 24.12.2026:** Überschrift „Favone“ zu „Cannella und Favone“ erweitert (Befund b-004). Keine Freigabe.
+
 ## Manuskript
 
 ### Solenzara
@@ -34,6 +36,6 @@ Der Fluss Travo mündet 1 sm südwestlich des Terminals; landeinwärts ist er an
 
 Der Yachthafen liegt an der Mündung der Solenzara und hat 450 Liegeplätze, davon 150 für Gäste; er nimmt Boote bis 30 m Länge und 3 m Tiefgang auf. Das Becken ist 2,5 ha groß und gegen Nord-, Nordost- und Westwinde gut geschützt. Gäste melden sich vor der Ankunft beim Hafenbüro an, per Telefon, auf UKW 9 oder per E-Mail; ein Boot des Hafens oder das Personal an den Stegen und Kais weist ein, danach registriert man sich im Büro (Stand 12/2026).
 
-### Favone
+### Cannella und Favone
 
 Von Solenzara bis zur Punta San Ciprianu, 15 sm weiter südlich, ist die Küste felsig, dicht dahinter stehen kiefernbewachsene Berge. Die Anse de Cannella, 3,5 sm südlich der Solenzara-Mündung, ist an roten Kliffs über ihrem Strand zu erkennen. Die Anse de Favone, 5 sm südlich der Mündung, hat auf ihrer nördlichen Einfahrtsspitze eine auffällige Kapelle.
