@@ -28,6 +28,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 9.3, S. 159, und Feuerverzeichnis Pub. 113 (Nov. 2025) Nr. 6012 geprüft: Cap Dosne, Baie de Banyuls mit Île Grosse (7 m) und Île Petite (3 m), Anse de la Ville und Anse de Fontaulé, Ankern in der Anse de la Ville auf 5 bis 6 m über Seegras, 12 m nordöstlich von Cap Dosne, Schutzgebiet mit 5 kn innerhalb 300 m und 8 kn sonst sowie das Feuer Île Petite (Q R, 10 m, 6 sm) stimmen überein. Die Anordnung 005/2022 war nicht Gegenstand. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
 
+**Fakten Q4.2 24.12.2026 (Stufe gering):** Inhalt der Anordnung 005/2022 (Art. 2 und 3, Volltext des Département 66) ergänzt; Zonenlage der Anse de la Ville und Koordinaten nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Dosne
@@ -48,9 +50,17 @@ Bei Nord- und Nordwestwind kann in der Anse de la Ville östlich des Ortes auf 5
 
 ### Meeresschutzgebiet Cerbère-Banyuls
 
-Zwischen Cap Peyrefite und Banyuls-sur-Mer reicht ein Meeresschutzgebiet bis 0,8 sm seewärts; gelbe Tonnen bezeichnen es. Fischen und das Einbringen von Abfällen sind dort verboten. Innerhalb von 300 m vor der Küste gilt höchstens 5 kn, im übrigen Schutzgebiet höchstens 8 kn. Ankern ist im Schutzgebiet nur eingeschränkt erlaubt, verboten ist alles, was die Umwelt dort gefährdet.
+Zwischen Cap Peyrefite und Banyuls-sur-Mer reicht ein Meeresschutzgebiet bis 0,8 sm seewärts; gelbe Tonnen bezeichnen es. Fischen und das Einbringen von Abfällen sind dort verboten. Innerhalb von 300 m vor der Küste gilt höchstens 5 kn, im übrigen Schutzgebiet höchstens 8 kn. Ankern ist im Schutzgebiet nur eingeschränkt erlaubt; Einzelheiten stehen im folgenden Absatz.
 
-Die Einzelheiten regelt die Anordnung n° 005/2022 über Fahrt, Ankern und Tauchen in der Réserve naturelle marine de Cerbère-Banyuls mit Zonenplan. Sie geht den allgemeinen Angaben vor. Das Schutzgebiet liegt im Meeresnaturpark Golfe du Lion, dessen Grenzen die Seekarte zeigt.
+Die Einzelheiten regelt die Anordnung n° 005/2022 des Präfekten für die Seefahrt der Mittelmeerküste vom 14. Januar 2022 über Fahrt, Ankern und Tauchen in der Réserve naturelle marine de Cerbère-Banyuls mit Zonenplan (Anhang I). Sie geht den allgemeinen Angaben vor. Das Schutzgebiet liegt im Meeresnaturpark Golfe du Lion, dessen Grenzen die Seekarte zeigt.
+
+
+#### Anordnung 005/2022 im Einzelnen (Stand 12/2026)
+
+Außerhalb der Bojenfelder gelten höchstens 5 kn in der 300-m-Küstenzone und 8 kn im übrigen Schutzgebiet; in den beiden Bojenfeldern (Zonen für Mouillages et Équipements Légers, ZMEL) sind es 3 kn. Das Ankern ist verboten in der Zone verstärkten Schutzes, in der Schutzzone um die Abwasserleitung von Banyuls, in der ZMEL am Cap l'Abeille und in der gesamten Anse de Peyrefite. In den beiden Bojenfeldern darf man nur an den ausgelegten Bojen festmachen. Für Fahrzeuge ab 24 m Länge gilt zusätzlich die Ankergrenze der Anordnung 221/2020; ihre Lage steht nicht in den ausgewerteten Quellen (nicht belegt, Stand 12/2026). Sonst ist Ankern nur außerhalb der Posidonia-Seegraswiesen erlaubt. Das Bojenfeld am Cap l'Abeille hat 24 Bojen, davon 14 vorrangig für Tauchschiffe und 10 für durchreisende Yachten.
+
+Ob die Anse de la Ville innerhalb des Schutzgebiets liegt, belegen die Quellen nicht; nach dem Antrag der Reservenverwaltung beginnt die Schutzzone am Hafenausgang von Banyuls. Wegen der Seegraswiesen ist die Angabe „5 bis 6 m über Seegras“ in diesem Abschnitt für das Ankern nicht als Empfehlung zu lesen; die Lage der Zonengrenzen ist dem Zonenplan zu entnehmen. Koordinaten der Zonen: nicht belegt (Stand 12/2026).
+(Anordnung 005/2022, Préfecture maritime de la Méditerranée, Art. 2 und 3; Antrag Zone de protection forte der Réserve, DIRM Méditerranée.)
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

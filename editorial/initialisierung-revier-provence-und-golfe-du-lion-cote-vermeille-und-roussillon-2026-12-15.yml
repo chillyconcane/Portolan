@@ -6,39 +6,52 @@ befunde:
   schweregrad: wesentlich
   befund: Häfen Argelès, Saint-Cyprien, Canet, Sainte-Marie, Barcarès, Port Leucate nur mit Lage und Feuern; Einfahrtstiefen,
     Gastplätze, Versorgung und Kontakt fehlen in der Quelle.
-  richtung: Im Nachlauf Hafenseiten der Betreiber und Gemeinden lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  richtung: 'Im Nachlauf Hafenseiten der Betreiber und Gemeinden lesen. Entschieden 24.12.2026 (Q4.2, Stufe gering, E11):
+    Hafendaten Argelès, Saint-Cyprien, Sainte-Marie, Leucate und Canet (Teilangaben) aus Hafenführern ergänzt (nicht amtlich);
+    Canet (Tiefe, Gastplätze) und Barcarès als „nicht belegt (Stand 12/2026)“ im Text gekennzeichnet; Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-01-02-banyuls-und-das-meeresschutzgebiet
   art: fakt
   schweregrad: mittel
   befund: Inhalt der Anordnung 005/2022 (Zonen, Ankerverbote, Bojenfelder) nicht im Text ausgeführt; Ankerplatz Anse de la
     Ville möglicherweise im Schutzgebiet.
-  richtung: Im Nachlauf Anordnung und Zonenplan der Réserve naturelle marine lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  richtung: 'Im Nachlauf Anordnung und Zonenplan der Réserve naturelle marine lesen. Entschieden 24.12.2026 (Q4.2): Anordnung
+    005/2022 (Geschwindigkeit, Ankerverbote, Bojenfelder, Seegras) im Text ausgeführt; Koordinaten und Lage der Anse de la
+    Ville „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext
+    ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan
+    und Reglement.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: Yachtbecken Port-Vendres ohne Tiefen, Liegeplätze und Kontakt.
-  richtung: Im Nachlauf Hafenseite Port-Vendres lesen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  richtung: 'Im Nachlauf Hafenseite Port-Vendres lesen. Entschieden 24.12.2026 (Q4.2): Kontakt, Zeiten, Gastplätze und Tiefenangabe
+    im Text ergänzt (Quellen weichen ab, als Spanne angegeben); Befund geschlossen.'
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Gestrandetes Wrack nördlich Barcarès: ob es heute noch liegt und beleuchtet ist, nicht bestätigt.'
-  richtung: 'Im Nachlauf Gemeinde- oder Hafenseite Le Barcarès prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Der Lydia, das auf dem Strand von Le Barcarès liegende Schiff, ist belegt (Gemeinde, seit 1967 gestrandet, heute Ausstellungsschiff); ob es das in Pub. 131 genannte Wrack ist und ob es beleuchtet ist, belegt keine gefundene Quelle. Gemeinde- oder Hafenseite von Le Barcarès nötig.'
+  richtung: 'Im Nachlauf Gemeinde- oder Hafenseite Le Barcarès prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die
+    Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Der Lydia, das auf dem Strand von Le Barcarès liegende Schiff, ist belegt (Gemeinde,
+    seit 1967 gestrandet, heute Ausstellungsschiff); ob es das in Pub. 131 genannte Wrack ist und ob es beleuchtet ist, belegt
+    keine gefundene Quelle. Gemeinde- oder Hafenseite von Le Barcarès nötig.'
   status: entschieden
 - id: b-005
   abschnitt: sec-04-02-wetter-und-quellenumfang
   art: fakt
   schweregrad: mittel
   befund: Örtlicher Nordwestwind (Tramontane) und Seewetterberichte für den Golfe du Lion nicht beschrieben.
-  richtung: Im Nachlauf Météo-France Marine lesen.
-  status: offen
+  richtung: 'Im Nachlauf Météo-France Marine lesen. Entschieden 24.12.2026 (Q4.2): Tramontane benannt, Wetterberichte (Kanäle
+    und Zeiten, Sonderberichte, NAVTEX) nach DIRM Méditerranée ergänzt; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
