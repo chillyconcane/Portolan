@@ -79,5 +79,5 @@ befunde:
   schweregrad: mittel
   befund: Positionsangaben des Bandes (Meldepunkte, Grenzhäfen, Sperrgebiete) stehen nur in Worten; der Band hat kein Ortsregister.
     Sperrgebietsgrenzen und Kompassablenkung bei İmralı nur nach Pub. 140.
-  richtung: Im Nachlauf an der aktuellen türkischen Seekarte und den Bekanntmachungen der Kıyı Emniyeti prüfen.
-  status: offen
+  richtung: 'Im Nachlauf an der aktuellen türkischen Seekarte und den Bekanntmachungen der Kıyı Emniyeti prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  status: entschieden
