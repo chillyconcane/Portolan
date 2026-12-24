@@ -138,3 +138,123 @@ checks:
   result: unknown
   report: editorial/lektorat-strukturlektorat-2026-12-23.md
   note: 'Häkchen im NACHARBEIT-Issue ohne Beleg (K2, 23.12.2026): Bericht bewertet 6.1 mit „strecken“; eine Strukturnachprüfung nach dem Strecken liegt nicht vor. Ungeprüft.'
+- id: pr-009
+  kind: structure
+  scope:
+  - sec-03-05-gewitter
+  - sec-03-06-saison
+  - sec-05-04-wetterberichte
+  - sec-05-05-funk-und-verkehrsdienste
+  - sec-06-02-hafenbehoerden
+  - sec-06-03-kreuzfahrtsteuer-tepai
+  - sec-06-04-bootsdokumente-dekpa-und-transit-log
+  - sec-06-05-versicherung-und-papiere-an-bord
+  - sec-06-06-einreise-der-besatzung
+  - sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
+  - sec-06-08-gebuehren
+  - sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+  - sec-07-04-militaerische-sperrgebiete
+  - sec-07-05-grenzgewaesser-zur-tuerkei
+  - sec-07-07-weitere-schutzgebiete
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 77975cb
+  digests:
+    sec-03-05-gewitter: sha256:188f60e6c8fa7d0a
+    sec-03-06-saison: sha256:d3bdc84f6f4e30ce
+    sec-05-04-wetterberichte: sha256:10549c25da77da2b
+    sec-05-05-funk-und-verkehrsdienste: sha256:f1f395f3abca2b58
+    sec-06-02-hafenbehoerden: sha256:6839bbea35228fc4
+    sec-06-03-kreuzfahrtsteuer-tepai: sha256:89fbca6389620c61
+    sec-06-04-bootsdokumente-dekpa-und-transit-log: sha256:58f5234a3866a3ef
+    sec-06-05-versicherung-und-papiere-an-bord: sha256:fcca1cb585e1c954
+    sec-06-06-einreise-der-besatzung: sha256:6b4d52bce093614c
+    sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos: sha256:68b1fcbd916e67a1
+    sec-06-08-gebuehren: sha256:e6e5dcd0b2499056
+    sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden: sha256:443c35a7c852039b
+    sec-07-04-militaerische-sperrgebiete: sha256:5e456c8542da36d1
+    sec-07-05-grenzgewaesser-zur-tuerkei: sha256:27927c74ed4917b6
+    sec-07-07-weitere-schutzgebiete: sha256:a3eaafbf541053df
+  report: editorial/lektorat-q73-2026-12-24.md
+  note: Q7.3 Lektorat Nordägäis Band 1; Befunde in editorial/lektorat-q73-2026-12-24.yml
+  notes: 6
+- id: pr-010
+  kind: language
+  scope:
+  - sec-03-05-gewitter
+  - sec-03-06-saison
+  - sec-05-04-wetterberichte
+  - sec-05-05-funk-und-verkehrsdienste
+  - sec-06-02-hafenbehoerden
+  - sec-06-03-kreuzfahrtsteuer-tepai
+  - sec-06-04-bootsdokumente-dekpa-und-transit-log
+  - sec-06-05-versicherung-und-papiere-an-bord
+  - sec-06-06-einreise-der-besatzung
+  - sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
+  - sec-06-08-gebuehren
+  - sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+  - sec-07-04-militaerische-sperrgebiete
+  - sec-07-05-grenzgewaesser-zur-tuerkei
+  - sec-07-07-weitere-schutzgebiete
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 77975cb
+  digests:
+    sec-03-05-gewitter: sha256:188f60e6c8fa7d0a
+    sec-03-06-saison: sha256:d3bdc84f6f4e30ce
+    sec-05-04-wetterberichte: sha256:10549c25da77da2b
+    sec-05-05-funk-und-verkehrsdienste: sha256:f1f395f3abca2b58
+    sec-06-02-hafenbehoerden: sha256:6839bbea35228fc4
+    sec-06-03-kreuzfahrtsteuer-tepai: sha256:89fbca6389620c61
+    sec-06-04-bootsdokumente-dekpa-und-transit-log: sha256:58f5234a3866a3ef
+    sec-06-05-versicherung-und-papiere-an-bord: sha256:fcca1cb585e1c954
+    sec-06-06-einreise-der-besatzung: sha256:6b4d52bce093614c
+    sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos: sha256:68b1fcbd916e67a1
+    sec-06-08-gebuehren: sha256:e6e5dcd0b2499056
+    sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden: sha256:443c35a7c852039b
+    sec-07-04-militaerische-sperrgebiete: sha256:5e456c8542da36d1
+    sec-07-05-grenzgewaesser-zur-tuerkei: sha256:27927c74ed4917b6
+    sec-07-07-weitere-schutzgebiete: sha256:a3eaafbf541053df
+  report: editorial/lektorat-q73-2026-12-24.md
+  note: Q7.3 Lektorat Nordägäis Band 1; Befunde in editorial/lektorat-q73-2026-12-24.yml
+  notes: 6
+- id: pr-011
+  kind: proofreading
+  scope:
+  - sec-03-05-gewitter
+  - sec-03-06-saison
+  - sec-05-04-wetterberichte
+  - sec-05-05-funk-und-verkehrsdienste
+  - sec-06-02-hafenbehoerden
+  - sec-06-03-kreuzfahrtsteuer-tepai
+  - sec-06-04-bootsdokumente-dekpa-und-transit-log
+  - sec-06-05-versicherung-und-papiere-an-bord
+  - sec-06-06-einreise-der-besatzung
+  - sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
+  - sec-06-08-gebuehren
+  - sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
+  - sec-07-04-militaerische-sperrgebiete
+  - sec-07-05-grenzgewaesser-zur-tuerkei
+  - sec-07-07-weitere-schutzgebiete
+  date: '2026-12-24'
+  result: passed_with_notes
+  commit: 77975cb
+  digests:
+    sec-03-05-gewitter: sha256:188f60e6c8fa7d0a
+    sec-03-06-saison: sha256:d3bdc84f6f4e30ce
+    sec-05-04-wetterberichte: sha256:10549c25da77da2b
+    sec-05-05-funk-und-verkehrsdienste: sha256:f1f395f3abca2b58
+    sec-06-02-hafenbehoerden: sha256:6839bbea35228fc4
+    sec-06-03-kreuzfahrtsteuer-tepai: sha256:89fbca6389620c61
+    sec-06-04-bootsdokumente-dekpa-und-transit-log: sha256:58f5234a3866a3ef
+    sec-06-05-versicherung-und-papiere-an-bord: sha256:fcca1cb585e1c954
+    sec-06-06-einreise-der-besatzung: sha256:6b4d52bce093614c
+    sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos: sha256:68b1fcbd916e67a1
+    sec-06-08-gebuehren: sha256:e6e5dcd0b2499056
+    sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden: sha256:443c35a7c852039b
+    sec-07-04-militaerische-sperrgebiete: sha256:5e456c8542da36d1
+    sec-07-05-grenzgewaesser-zur-tuerkei: sha256:27927c74ed4917b6
+    sec-07-07-weitere-schutzgebiete: sha256:a3eaafbf541053df
+  report: editorial/lektorat-q73-2026-12-24.md
+  note: Q7.3 Lektorat Nordägäis Band 1; Befunde in editorial/lektorat-q73-2026-12-24.yml
+  notes: 6
