@@ -2,11 +2,11 @@
 id: sec-05-04-lastovski-kanal
 number: '5.4'
 title: Lastovski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Lastovski kanal
@@ -31,6 +31,6 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Schießgebie
 
 ## Manuskript
 
-Der Lastovski kanal (42°50'N, 16°51'E) zwischen Lastovo und Korčula ist breit, tief und frei von Gefahren; nach Osten setzt er sich im Mljetski kanal fort. Meist setzt ein Strom nach Westen, der bei Ostwind an der Westeinfahrt Wirbel bildet. Im Winter weht die Bora im Kanal heftig. Segelboote und schwach motorisierte Fahrzeuge suchen beim ersten Anzeichen Schutz.
+Der Lastovski kanal (42°50'N, 16°51'E) zwischen Lastovo und Korčula ist breit und tief und frei von Gefahren; nach Osten setzt er sich im Mljetski kanal fort. Meist setzt ein Strom nach Westen, der bei Ostwind an der Westeinfahrt Wirbel bildet. Im Winter weht die Bora im Kanal heftig. Segelboote und schwach motorisierte Fahrzeuge suchen beim ersten Anzeichen Schutz.
 
 Im Ostteil des Kanals, zwischen der Südostküste von Korčula und dem Westende von Mljet, liegt das militärische Schießgebiet P-7 (Planungshandbuch Pub. 140, Stand 2026). Schießzeiten stehen in den nautischen Warnnachrichten; siehe Abschnitt 1.1.

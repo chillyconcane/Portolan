@@ -35,4 +35,4 @@ Der große Zaliv Vela Luka öffnet sich an der Westseite von Korčula zwischen R
 
 ### Vela Luka
 
-Die kleine Stadt Vela Luka liegt am Ende der Bucht. Ihr kleiner Hafen hat 2 bis 4,8 m Wassertiefe und dient kleinen Fahrzeugen und Fähren; am Westkopf der Pier steht ein grünes Feuer. Revierportale nennen für Yachten eine Marina Korkyra mit UKW-Kanal 17; Betreiber, Platzzahl und Leistungen sind nicht bestätigt.
+Die kleine Stadt Vela Luka (42°57,5'N, 17°08,5'E) liegt am Ende der Bucht. Ihr kleiner Hafen hat 2 bis 4,8 m Wassertiefe und dient kleinen Fahrzeugen und Fähren; am Westkopf der Pier steht ein grünes Feuer. Die Hafenbehörde hört UKW-Kanal 10 und 16. Revierportale nennen für Yachten eine Marina Korkyra mit UKW-Kanal 17; Betreiber, Platzzahl und Leistungen sind nicht bestätigt.

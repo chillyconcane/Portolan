@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.1 Überblick
@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Lastovo
 
-Lastovo (42°45'N, 16°52'E) ist ein Bergstock, umgeben von vielen Inselchen und Felsgründen. Höchster Punkt ist das Brdo Hum, 417 m, in der Mitte der Insel, mit einer Kapelle. Die Küsten sind felsig, steil und klippenreich; bis auf die Südostseite ist die Insel von vielen Buchten eingeschnitten. Häfen und Ankerbuchten stehen in 5.2, die vorgelagerten Gefahren in 5.3.
+Lastovo (42°45'N, 16°52'E) ist ein Bergstock, umgeben von vielen Inselchen und Felsgründen. Höchster Punkt ist das Brdo Hum, 417 m, in der Mitte der Insel, mit einer Kapelle. Die Küsten sind felsig und steil, mit vielen Klippen; bis auf die Südostseite ist die Insel von vielen Buchten eingeschnitten. Häfen und Ankerbuchten stehen in 5.2, die vorgelagerten Gefahren in 5.3.
 
 ### Naturpark Lastovsko otočje
 
