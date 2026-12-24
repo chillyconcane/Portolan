@@ -20,7 +20,7 @@ Cap de Feno mit Richtfeuer, Tonnara-Inselchen, Ventilegne mit Felsbank, Baie de 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.20, S. 271. Feuer Pub. 113 (Nov. 2025) Nr. 7980, 7986. Keine Freigabe.
+Quellen: Pub. 131 (2025) Abschn. 11.20, S. 271. Feuer nach Pub. 113 (Nov. 2025) Nr. 7980, 7986.
 
 ## Manuskript
 
@@ -34,4 +34,4 @@ Die Baie de Figari öffnet sich zwischen der Punta de Ventilegne und der Pointe 
 
 ### Olmeto
 
-Die weiße, auffällige Tour d'Olmeto steht 2,8 sm nordwestlich der Pointe de Figari unter dem 412 m hohen Sommet La Petrosa. Von ihr reichen drei Gefahrengruppen bis 2 sm nach Südwest: außen der Petit Écueil d'Olmeto mit 3,9 m, in der Mitte der Grand Écueil d'Olmeto mit 0,2 m und am nächsten zur Küste der Écueil du Prêtre mit 0,8 m. Dessen Bake wurde 1986 als zerstört gemeldet; man verlässt sich nicht auf sie.
+Die weiße, auffällige Tour d'Olmeto steht 2,8 sm nordwestlich der Pointe de Figari unter dem 412 m hohen Sommet La Petrosa. Von ihr reichen drei Gefahrengruppen bis 2 sm nach Südwest: außen der Petit Écueil d'Olmeto mit 3,9 m Wassertiefe, in der Mitte der Grand Écueil d'Olmeto mit nur 0,2 m und am nächsten zur Küste der Écueil du Prêtre mit 0,8 m. Er ist nicht mit der Untiefe Le Prêtre bei der Punta di u Sperone zu verwechseln (Abschnitt 1.2). Seine Bake wurde 1986 als zerstört gemeldet; man verlässt sich nicht auf sie.

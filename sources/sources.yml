@@ -455,3 +455,55 @@ references:
   gw:
     kind: web
     version_date: '2026-12-24'
+- id: src-web-figaronautisme-fiche-port-bonifacio
+  type: webpage
+  title: 'Port Bonifacio: Toutes les informations sur le port (Fiche port)'
+  author:
+  - literal: Figaro Nautisme (Bloc Marine)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://figaronautisme.meteoconsult.fr/bloc-marine/fiche-port/9427-informations-port-bonifacio
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Hafenführer, Mise à jour 2026; Einfahrt, Nachtansteuerung, Liegeplätze, Versorgung, Tarife.
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-bonifacio-rpp-2026
+  type: report
+  title: Règlement particulier de police des ports de pêche et de plaisance de Bonifacio (Annexe 2026)
+  author:
+  - literal: Commune de Bonifacio, Port de plaisance
+  issued:
+    date-parts:
+    - - 2026
+      - 9
+  URL: https://www.bonifacio-marina.corsica/wp-content/uploads/2026/09/99.2026-annexe-reglement-particulier-de-police-des-ports-de-plaisance-et-de-peche-de-bonifacio.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Amtliche Hafenordnung; Art. 7 Anmeldung, Art. 19 Gebühren, Art. 21 Geschwindigkeit, Art. 38 Betankung.
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-bonifacio-marina-services
+  type: webpage
+  title: Les services du port; Les tarifs (Horaires); Réserver une place
+  author:
+  - literal: Bonifacio Marina
+  URL: https://www.bonifacio-marina.corsica/fr/services-portuaires/services-portuaires-2-2/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  note: Betreiberseiten; Dienste, Bürozeiten (/fr/les-tarifs/), Reservierung (/fr/reserver-une-place/).
+  gw:
+    kind: web
+    version_date: '2026-12-24'

@@ -20,7 +20,7 @@ Triftströme bis 4 kn nach Ost; BONIFREP ab 300 BRZ auf UKW 10 und 16; Pflichtwe
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 11.16, S. 268–269; 11.17, S. 269; 11.18, S. 270. Feuer Pub. 113 (Nov. 2025) Nr. 7944. Keine Freigabe.
+Quellen: Pub. 131 (2025) Abschn. 11.16, S. 268–269; 11.17, S. 269; 11.18, S. 270. Feuer nach Pub. 113 (Nov. 2025) Nr. 7944.
 
 ## Manuskript
 
@@ -34,4 +34,4 @@ Durch die Straße laufen mehrere Seekabel, auch Stromkabel; in ihrer Nähe sind 
 
 ### Capo Pertusato
 
-Capo Pertusato, die Südspitze Korsikas, liegt 1,7 sm westlich der Punta di u Sperone. Dicht südlich liegt die Île Saint-Antoine mit einer Kapelle. 0,2 sm ostnordöstlich des Kaps steht ein 17 m hoher Turm mit dem großen Feuer Fl(2)W 10 s, 100 m, 25 sm (Stand 2025), 0,5 sm nordwestlich davon eine Signalstation. Etwa 0,4 sm westsüdwestlich der Punta di u Sperone liegt die Untiefe Le Prêtre mit 4,6 m, durch eine Bake bezeichnet.
+Capo Pertusato, die Südspitze Korsikas, liegt 1,7 sm westlich der Punta di u Sperone. Dicht südlich liegt die Île Saint-Antoine mit einer Kapelle. 0,2 sm ostnordöstlich des Kaps steht ein 17 m hoher Turm mit dem großen Feuer Fl(2)W 10 s, 100 m, 25 sm (Stand 2025), 0,5 sm nordwestlich davon eine Signalstation. Etwa 0,4 sm westsüdwestlich der Punta di u Sperone liegt die Untiefe Le Prêtre mit mindestens 4,6 m Wassertiefe, durch eine Bake bezeichnet. Sie ist nicht mit dem Écueil du Prêtre vor der Tour d'Olmeto zu verwechseln (Abschnitt 4.1).
