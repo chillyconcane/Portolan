@@ -38,7 +38,7 @@ Bei West- und Nordwestwind kann ostnordöstlich des Kaps auf 5 bis 6 m über San
 
 #### Gefahren
 
-Nordöstlich des Kaps liegen mehrere Verbotsgebiete mit künstlichen Fischereiriffen, die durch Leuchttonnen bezeichnet sind. Etwa 1,2 sm südöstlich der Hafeneinfahrt liegt ein durch Leuchttonnen bezeichnetes Ankerverbotsgebiet. Die Grenzen zeigt die Seekarte.
+Nordöstlich des Kaps liegen mehrere Verbotsgebiete mit künstlichen Fischereiriffen, die durch Leuchttonnen bezeichnet sind. Ein weiteres, durch Leuchttonnen bezeichnetes Ankerverbotsgebiet liegt nach Pub. 131 etwa 1,2 sm südöstlich einer Hafeneinfahrt bei Cap d'Agde; welcher Hafen gemeint ist, sagt die Quelle nicht (nicht belegt, Stand 12/2026). Die Grenzen beider Gebiete zeigt die Seekarte.
 
 ### Hérault-Mündung und Agde
 

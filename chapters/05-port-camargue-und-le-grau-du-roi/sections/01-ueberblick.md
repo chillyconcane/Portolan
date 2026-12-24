@@ -48,4 +48,4 @@ Feuer (alle Stand 2025): Westmole, Kopf Fl.G 4 s, Feuerhöhe 9 m, Tragweite 9 sm
 
 Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
 
-Port-Camargue hat reichlich Platz. Zur Ansteuerung hält man sich genau an die Betonnung; wer von Südwesten kommt, bleibt mindestens 500 m von der Südmole entfernt (Sandbank). Die Strömung an der Einfahrt ist ausnahmsweise spürbar; die Capitainerie hilft auf Anfrage beim Anlegen. Der Hafen liegt geschützt gegen Wind und Seegang.
+Port-Camargue hat reichlich Platz. Zur Ansteuerung hält man sich genau an die Betonnung; wer von Südwesten kommt, bleibt mindestens 500 m von der Südmole entfernt (Sandbank). In der Einfahrt kann gelegentlich, aber selten, Strom stehen; die Capitainerie hilft auf Anfrage beim Anlegen. Der Hafen liegt geschützt gegen Wind und Seegang.

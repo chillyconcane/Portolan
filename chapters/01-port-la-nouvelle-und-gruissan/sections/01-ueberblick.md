@@ -54,8 +54,8 @@ Südlich am Zufahrtsfahrwasser liegt, mit Mitte 1,5 sm südsüdöstlich der Einf
 
 Rund 11 sm östlich der Einfahrt liegt auf 43°01,4′N 3°19,2′E der schwimmende Windpark EOLMED mit drei Windturbinen, die über Festmacherleinen miteinander verbunden sind. Die Einfahrt in einen Kreis von 2 sm um den Windpark ist verboten. Im Gebiet um das Seekabel vom Windpark zur Küste sind Ankern, Baggern und Einleiten verboten.
 
-Die drei schwimmenden Turbinen leisten je 10 MW; der Windpark liegt nach Angabe des Betreibers 15 km vor Gruissan. Er wurde im April 2026 an das Netz angeschlossen und ist seit Mai 2026 in Betrieb. Wie die Anlage nach der Inbetriebnahme gekennzeichnet ist und ob der Sperrkreis von 2 sm unverändert gilt, belegen die ausgewerteten Quellen nicht (nicht belegt, Stand 12/2026); maßgeblich sind die aktuellen Avurnav der Préfecture maritime de la Méditerranée.
-(BW Ideol, Projektseite EolMed, Abruf 24.12.2026.)
+Die drei schwimmenden Turbinen leisten je 10 MW. Die 11 sm (gut 20 km) beziehen sich auf die Einfahrt von Port-la-Nouvelle und passen zur Position; die Betreiber nennen einen Abstand von gut 18 km zur Küste vor Gruissan und Port-la-Nouvelle, ältere Projektangaben 15 km. Der Windpark wurde im April 2026 an das Netz angeschlossen und ist seit Mai 2026 in Betrieb. Wie die Anlage nach der Inbetriebnahme gekennzeichnet ist und ob der Sperrkreis von 2 sm unverändert gilt, belegen die ausgewerteten Quellen nicht (nicht belegt, Stand 12/2026); maßgeblich sind die aktuellen Avurnav der Préfecture maritime de la Méditerranée.
+(BW Ideol, Projektseite EolMed, Abruf 24.12.2026; TotalEnergies, Mitteilung zur Investitionsentscheidung 2022; Projektvorstellung EolMed 2023.)
 
 #### Regeln für Sportboote
 

@@ -13,7 +13,8 @@ befunde:
   schweregrad: gering
   befund: 'Lageangaben des Windparks weichen ab: 11 sm östlich der Einfahrt Port-la-Nouvelle (Pub. 131) gegenüber 15 km vor Gruissan (Betreiber, rund 8 sm); die Bezugspunkte sind verschieden, die Angaben nicht ohne Weiteres vereinbar.'
   richtung: "Im Faktenabgleich (INITIAL #1412) gegen Seekarte oder Avurnav prüfen; im Text bleibt der Betreiber als Quelle genannt."
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Bezugspunkte getrennt: 11 sm (gut 20 km) ab Einfahrt Port-la-Nouvelle passen zur Position nach Pub. 131; Betreiber nennen gut 18 km Küstenabstand (TotalEnergies 2022, Projektvorstellung 2023), ältere Angabe 15 km. Text angepasst."
 - id: b-003
   abschnitt: book
   art: buchweit
@@ -39,7 +40,8 @@ befunde:
   befund: 'Unter „Gefahren“ ist „die Hafeneinfahrt“ nicht eindeutig (Port du Cap d’Agde oder Port Ambonne).'
   richtung: "Bezug nennen, sobald er aus Seekarte oder Pub. 131 sicher ist."
   frage: "Welcher Hafen ist gemeint?"
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Pub. 131 nennt den Hafen nicht; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, Bezug eindeutig formuliert (E11)."
 - id: b-006
   abschnitt: sec-03-01-ueberblick
   art: satzbau
@@ -62,28 +64,32 @@ befunde:
   schweregrad: wesentlich
   befund: 'Ausführlichkeit: strecken. Der Titel verspricht Étang de Thau und Hafennutzung; der Text hat 194 Wörter gegen 819 Wörter Quellstellen im Bandauszug. Mèze steht nur im Feuerverzeichnis, ohne Ortsabschnitt; Hafen, Zufahrt und Nutzung der Lagune fehlen.'
   richtung: "Belegbare Angaben aus Pub. 131 und Betreiberseiten ergänzen (Mèze, Marseillan, Zufahrt über Canal de Sète, Brücken, Tiefen), nie Fülltext. Aufgabe für Q4.4."
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Marseillan-Plage (Liegeplätze, Kontakt), Zufahrt in die Lagune über Marseillan oder Sète mit Verweis auf Brücken und Strom in 3.1, Kardinalbaken, Ortsabschnitt Mèze mit Hafendaten ergänzt (Ports d’Occitanie)."
 - id: b-009
   abschnitt: sec-04-01-ueberblick
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit: strecken. Frontignan-Le Peyrade hat unter 25 Wörter; Frontignan selbst ohne Liegeplätze und Kontakt (nicht belegt, Stand 12/2026); die Entfernung Frontignan–Sète steht mit 3 sm hier, mit 3,5 sm in 3.1.'
   richtung: "Ort ergänzen, wenn Quellen vorliegen; Entfernung abgleichen. Aufgabe für Q4.4."
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Frontignan-Le Peyrade mit Feuern (Pub. 113) und Nutzung, Yachthafen Frontignan mit Liegeplätzen, Grenzen und Kontakt (Ports d’Occitanie, Hérault Tourisme); Entfernung geklärt: Yachthafen 3 sm, Stadt 3,5 sm."
 - id: b-010
   abschnitt: sec-04-02-la-grande-motte
   art: aufbau
   schweregrad: wesentlich
   befund: 'Ausführlichkeit: strecken. 164 Wörter gegen 628 Wörter Quellstellen; Grau de Pérols (Port de Carnon) und der Golfe d’Aigues-Mortes ohne Hafen-, Wetter- und Gefahrenangaben.'
   richtung: "Belegbare Angaben ergänzen. Aufgabe für Q4.4."
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Golf mit Verhalten bei Südost und Espiguette-Hinweis, Hafen Carnon (Zufahrt, Liegeplätze, Kontakt), La Grande-Motte mit Liegeplätzen, Tiefen und Bauarbeiten bis 2028 ergänzt (Figaro Nautisme)."
 - id: b-011
   abschnitt: sec-04-02-la-grande-motte
   art: fakt
   schweregrad: gering
   befund: 'Feuerangaben unvollständig: Ostmole Grau de Pérols ohne Feuerhöhe und Tragweite, bei La Grande-Motte nur Digue Ouest, Ostmole fehlt (Einfahrt mit „grünem Feuer“ im Hafentext).'
   richtung: "Gegen List of Lights (Pub. 113) ergänzen."
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Ostmole Carnon nach Pub. 113 Nr. 6280 (Fl.G 4 s, 8 m, 5 sm); Ostmole La Grande-Motte nach Figaro Nautisme (Fl.G 4 s, 9 m, 5 sm), in Pub. 113 nicht verzeichnet."
 - id: b-012
   abschnitt: sec-05-01-ueberblick
   art: sprache
@@ -92,21 +98,24 @@ befunde:
   alt: "Die Strömung an der Einfahrt ist ausnahmsweise spürbar"
   richtung: "Aussage der Quelle klären und eindeutig formulieren."
   frage: "Ist die Strömung selten spürbar oder ungewöhnlich stark?"
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Quelle (Figaro Nautisme: „exceptionnellement, courant à l’entrée“) meint selten; eindeutig formuliert."
 - id: b-013
   abschnitt: sec-05-02-espiguette-und-die-wandernde-flachkueste
   art: aufbau
   schweregrad: wesentlich
   befund: 'Ausführlichkeit: strecken. 188 Wörter gegen 983 Wörter Quellstellen; die 33 sm lange Küste bis zum Golfe de Fos nur in drei Sätzen, Wracks ohne Lage, Ansteuerung Espiguette ohne Ankern und Wetter.'
   richtung: "Belegbare Angaben ergänzen. Aufgabe für Q4.4."
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Ansteuerung Espiguette, Hinweis zum Ankern (nicht belegt), Wracks, Petit Rhône, Port Gardian, Saintes-Maries-de-la-Mer und Cap Couronne mit Feuern ergänzt (Pub. 131 Abschn. 9.13–9.14, Pub. 113)."
 - id: b-014
   abschnitt: sec-05-02-espiguette-und-die-wandernde-flachkueste
   art: fakt
   schweregrad: mittel
   befund: 'Südwest-Tonne „VQ(2) W 10 s“ ist als West-Kardinaltonne bezeichnet; eine West-Kardinaltonne zeigt VQ(9) 10 s. List of Lights (Nr. 6312) nennt V.Q.(2) W. 10 s; Kennung oder Zeichenart bedürfen der Klärung.'
   richtung: "Gegen Seekarte oder Avurnav klären; bis dahin die Bezeichnung „West-Kardinaltonne“ prüfen."
-  status: offen
+  status: erledigt
+  erledigt: "Q4.4: Zeichenart West-Kardinal bestätigt (Pub. 113 Bauwerk, Figaro Nautisme); Kennung VQ(2) gegen VQ(9) im Text als Widerspruch und „nicht belegt (Stand 12/2026)“ gekennzeichnet (E11)."
 - id: b-015
   abschnitt: book
   art: rechtschreibung

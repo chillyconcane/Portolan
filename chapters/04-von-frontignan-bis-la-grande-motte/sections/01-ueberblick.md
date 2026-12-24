@@ -16,7 +16,7 @@ Der Abschnitt beschreibt den Fischereihafen Frontignan-Le Peyrade am Rhône-Sèt
 
 ## Kurzbeschreibung
 
-Frontignan-Le Peyrade als Einfahrt zum Canal du Rhône à Sète, Yachthafen Frontignan, betonntes Fischereiriff, Kirchenruine Maguelone im Pinienwald, Mont Bauzille mit Kapellenruine, Palavas-les-Flots mit Gebäudegruppe, Flughafenfeuer, Fläche mit treibenden und versunkenen Objekten, Wrack auf 6 m, Feuer.
+Frontignan-Le Peyrade als Einfahrt zum Canal du Rhône à Sète mit Feuern, Yachthafen Frontignan mit Liegeplätzen und Kontakt, betonntes Fischereiriff, Kirchenruine Maguelone im Pinienwald, Mont Bauzille mit Kapellenruine, Palavas-les-Flots mit Gebäudegruppe, Flughafenfeuer, Fläche mit treibenden und versunkenen Objekten, Wrack auf 6 m, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,15 +26,21 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Hafendaten Palavas-les-Flots nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026); Frontignan nicht belegt. Keine Freigabe.
 
+**Ausbau Q4.4 24.12.2026 (Stufe gering):** Hafendaten Frontignan nach Ports d’Occitanie und Hérault Tourisme (Abruf 24.12.2026); Feuer Frontignan-Le Peyrade nach Pub. 113 (Nov. 2025) Nr. 6214.1, 6214.2, 6216; Entfernung zu 3.1 abgeglichen (Yachthafen 3 sm, Stadt 3,5 sm). Keine Freigabe.
+
 ## Manuskript
 
 ### Frontignan-Le Peyrade
 
-Der kleine Fischereihafen 1,5 sm nordöstlich der Haupteinfahrt von Sète liegt hinter Wellenbrechern und bildet die Einfahrt zum Canal du Rhône à Sète.
+Der kleine Fischereihafen 1,5 sm nordöstlich der Haupteinfahrt von Sète liegt hinter Wellenbrechern und bildet die Einfahrt zum Canal du Rhône à Sète. Er dient der Fischerei; Liegeplätze für Yachten sind dort nicht belegt (Stand 12/2026), Yachten laufen den Yachthafen Frontignan an.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Wellenbrecher, Köpfe Fl(3)G 12 s, Feuerhöhe 15 m, Tragweite 7 sm, und Fl(3)R 12 s, Feuerhöhe 9 m, Tragweite 6 sm; Canal Fluvio Fl(2)WG 6 s, Feuerhöhe 8 m.
 
 ### Frontignan
 
-Der große Yachthafen 3 sm nordöstlich der Hafeneinfahrt von Sète liegt hinter Wellenbrechern. Ein Verbotsgebiet mit künstlichem Fischereiriff liegt mit Mitte 4 sm ostnordöstlich des Hafens; Leuchttonnen bezeichnen es.
+Der große Yachthafen 3 sm nordöstlich der Hafeneinfahrt von Sète liegt hinter Wellenbrechern; die Stadt Frontignan mit ihren Landmarken (siehe 3.1) steht etwa 3,5 sm nordöstlich von Sète. Ein Verbotsgebiet mit künstlichem Fischereiriff liegt mit Mitte 4 sm ostnordöstlich des Hafens; Leuchttonnen bezeichnen es.
 
 #### Feuer
 
@@ -62,4 +68,4 @@ Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen V
 
 **Palavas-les-Flots:** Der Hafen liegt an der Mündung des Lez und besteht aus einem Vorhafen am Meer und dem Becken Paul Riquet am Fluss. Bei schwerem Wetter aus Süd oder Ost ist die Einfahrt schwierig; man hält sich eng am roten Feuer. Das Becken Paul Riquet erreicht man über den Lez bei 2 m Wassertiefe.
 
-**Frontignan:** Liegeplätze, Tiefen und Kontakt sind nicht belegt (Stand 12/2026).
+**Frontignan:** Der Yachthafen hat zwei Becken, Ost und West, mit rund 600 Liegeplätzen, davon etwa 60 für Gäste; der regionale Hafenverband nennt 600, das Fremdenverkehrsamt 750 Plätze. Zugelassen sind Boote bis 18 m Länge und 2,5 m Tiefgang. Capitainerie: Avenue des Étangs, Frontignan-Plage, Tel. +33 4 67 18 44 90, UKW 9. (Ports d’Occitanie; Hérault Tourisme; Abruf 24.12.2026.)
