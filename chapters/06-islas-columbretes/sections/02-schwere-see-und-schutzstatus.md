@@ -37,3 +37,7 @@ Wind aus NE wirft in der Umgebung der Columbretes häufig schwere See auf. Vor d
 #### Meeresschutzgebiet
 
 Um die Columbretes liegt ein Meeresschutzgebiet, in dem Fischen und Ankern verboten sind. Seine Grenzen stehen in der Seekarte.
+
+### Besuchsregeln der Reserve
+
+Die Inseln bilden eine Reserva Natural, die die Generalitat Valenciana verwaltet; die umgebende Reserva Marina von 5.543 ha untersteht dem spanischen Landwirtschafts- und Fischereiministerium. Die freie Fahrt ist in der Reserva Marina erlaubt. Ankern mit dem Anker ist verboten, festgemacht wird nur an den Bojen der Reserve. Bei Illa Grossa liegen nach Angabe eines Veranstalters zehn Bojen für Übernachtungen, dazu drei äußere Bojen bei Illa Grossa, zwei bei La Ferrera und eine bei La Foradada, die nur tagsüber genutzt werden dürfen. Die Bojen lassen sich nicht reservieren, Fahrzeuge der Verwaltung und angemeldete Tauchboote haben Vorrang. Betreten darf man nur Illa Grossa, und zwar von zwei Stunden nach Sonnenaufgang bis zwei Stunden vor Sonnenuntergang und in Begleitung des Reservepersonals. Von Dezember bis Februar ist die Insel für Besucher gesperrt. Tauchen und Sportfischen sind genehmigungspflichtig (Orden ARM/3841/2008).
