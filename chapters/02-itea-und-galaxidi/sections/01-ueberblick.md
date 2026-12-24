@@ -16,7 +16,7 @@ Der Abschnitt beschreibt das Nordufer zwischen Psaromita und Andromachi, den Gol
 
 ## Kurzbeschreibung
 
-Eratini und Panormos, Kap Andromachi, Golf von Itea zwischen Andromachi und Makri-Nikolaos, unmarkierte Passagen im Westteil, Itea mit Pier, Erzanlegern, Ankerplatz, Aufliegergebiet, Leitungen.
+Eratini und Panormos, Kap Andromachi, Golf von Itea zwischen Andromachi und Makri-Nikolaos, unmarkierte Passagen im Westteil, Itea mit Pier, Erzanlegern, Ankerplatz, Aufliegergebiet, Leitungen, Lotsen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -32,27 +32,27 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 Zwischen Kap Psaromita und Kap Andromachi, 9 sm östlich, ist das Ufer durch mehrere kleine Buchten gegliedert. Am Kopf der westlichen liegt das gut sichtbare Dorf Eratini.
 
-Feuer (Stand 2025): Eratini, Westpier 2 F R übereinander, Feuerhöhe 7 m, Tragweite 3 sm; Bucht von Panormos, Nordmole Fl R 3s, Feuerhöhe 8 m, Tragweite 4 sm.
+Feuer (Stand 2025): Eratini, Westpier 2 F.R übereinander, Feuerhöhe 7 m, Tragweite 3 sm; Bucht von Panormos, Nordmole Fl.R 3 s, Feuerhöhe 8 m, Tragweite 4 sm.
 
 ### Kap Andromachi
 
 Das 93 m hohe Kap fällt steil ab.
 
-Feuer Kap Andromachi: Fl(3) W 15s, Feuerhöhe 14 m, Tragweite 10 sm (Stand 2025).
+Feuer Kap Andromachi: Fl(3)W 15 s, Feuerhöhe 14 m, Tragweite 10 sm (Stand 2025).
 
 ### Golf von Itea
 
 Der Golf öffnet sich zwischen Kap Andromachi und Kap Makri-Nikolaos, 8,8 sm ostsüdöstlich. In seinem Westteil liegen zahlreiche Inselchen, Felsen und Untiefen. Die engen, unmarkierten Durchfahrten zwischen ihnen meiden große und tiefgehende Fahrzeuge.
 
-Feuer Kap Makri-Nikolaos: Fl W 4,5s, Feuerhöhe 18 m, Tragweite 5 sm (Stand 2025).
+Feuer Kap Makri-Nikolaos: Fl.W 4,5 s, Feuerhöhe 18 m, Tragweite 5 sm (Stand 2025).
 
 ### Itea
 
 Der kleine Erzhafen liegt am Kopf des Golfs. Vor dem Ort liegt ein Stückgutpier mit zwei Liegeplätzen und 6,3 bis 7,5 m Wassertiefe; zwei Bauxit-Anleger aus kurzen Piers liegen gesondert im Hafenraum. Einen guten Ankerplatz findet man etwa 0,3 sm südwestlich des Piers auf 18 m über Schlick. Den größten Teil des Südwestteils der Bucht nimmt ein Ankergebiet für aufgelegte Schiffe ein. Mehrere Abwasserleitungen liegen im Hafenbereich. Ankergebiet und Leitungen sind in der Seekarte eingetragen.
 
-Lotsenpflicht gilt für ausländische Schiffe und griechische Schiffe über 500 BRZ; die Lotsen sind auf UKW-Kanal 12 erreichbar.
+Lotsenpflicht gilt für ausländische Schiffe und griechische Schiffe über 500 BRZ; die Lotsen sind auf UKW-Kanal 12 erreichbar. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
-Feuer (Stand 2025): Pier, T-Kopf Q R, Feuerhöhe 7 m, Tragweite 5 sm; Pierkopf Fl RG 3s, Feuerhöhe 9 m, Tragweite 4 sm.
+Feuer (Stand 2025): Pier, T-Kopf Q.R, Feuerhöhe 7 m, Tragweite 5 sm; Pierkopf Fl.RG 3 s, Feuerhöhe 9 m, Tragweite 4 sm.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

@@ -1,0 +1,95 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-04-03-betriebsstand-vom-04-12-2026
+  date: '2026-12-24'
+  result: passed
+  time: '22:46'
+  commit: '8620744'
+  digests:
+    sec-04-03-betriebsstand-vom-04-12-2026: sha256:6be92bf6ba1de473
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: 'Q8.3 Struktur mit Ausführlichkeit: 4.3 knapp, Quellen ausgeschöpft'
+  notes: 8
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  - sec-03-01-ueberblick
+  - sec-03-02-loutraki-und-kabelgebiet
+  - sec-04-01-ueberblick
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  date: '2026-12-24'
+  result: failed
+  time: '22:47'
+  commit: '8620744'
+  digests:
+    sec-01-01-ueberblick: sha256:c1bdf5504b139b47
+    sec-02-01-ueberblick: sha256:33b31c1d2eeeb549
+    sec-02-02-galaxidi-und-seine-vorgelagerten-inseln: sha256:3338daa1c80ceedc
+    sec-03-01-ueberblick: sha256:a155881f52b74d90
+    sec-03-02-loutraki-und-kabelgebiet: sha256:e5095285b95a4e4b
+    sec-04-01-ueberblick: sha256:1c2502038f50cec9
+    sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln: sha256:560698082b719893
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: 'Q8.3 Struktur: Ausführlichkeit strecken (b-001 bis b-007)'
+  notes: 8
+- id: pr-003
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  - sec-03-01-ueberblick
+  - sec-03-02-loutraki-und-kabelgebiet
+  - sec-04-01-ueberblick
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  - sec-04-03-betriebsstand-vom-04-12-2026
+  date: '2026-12-24'
+  result: passed
+  time: '22:47'
+  commit: '8620744'
+  digests:
+    sec-01-01-ueberblick: sha256:c1bdf5504b139b47
+    sec-02-01-ueberblick: sha256:33b31c1d2eeeb549
+    sec-02-02-galaxidi-und-seine-vorgelagerten-inseln: sha256:3338daa1c80ceedc
+    sec-03-01-ueberblick: sha256:a155881f52b74d90
+    sec-03-02-loutraki-und-kabelgebiet: sha256:e5095285b95a4e4b
+    sec-04-01-ueberblick: sha256:1c2502038f50cec9
+    sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln: sha256:560698082b719893
+    sec-04-03-betriebsstand-vom-04-12-2026: sha256:6be92bf6ba1de473
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: Q8.3 Rundumprüfung
+  notes: 8
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  - sec-03-01-ueberblick
+  - sec-03-02-loutraki-und-kabelgebiet
+  - sec-04-01-ueberblick
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  - sec-04-03-betriebsstand-vom-04-12-2026
+  date: '2026-12-24'
+  result: passed
+  time: '22:47'
+  commit: '8620744'
+  digests:
+    sec-01-01-ueberblick: sha256:c1bdf5504b139b47
+    sec-02-01-ueberblick: sha256:33b31c1d2eeeb549
+    sec-02-02-galaxidi-und-seine-vorgelagerten-inseln: sha256:3338daa1c80ceedc
+    sec-03-01-ueberblick: sha256:a155881f52b74d90
+    sec-03-02-loutraki-und-kabelgebiet: sha256:e5095285b95a4e4b
+    sec-04-01-ueberblick: sha256:1c2502038f50cec9
+    sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln: sha256:560698082b719893
+    sec-04-03-betriebsstand-vom-04-12-2026: sha256:6be92bf6ba1de473
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: Q8.3 Rundumprüfung
+  notes: 8
