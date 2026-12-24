@@ -30,16 +30,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Kap Tripiti
 
-Das niedrige, kliffige Kap trägt ein Feuer: Fl(3) W 15s, Feuerhöhe 7 m, Tragweite 7 sm (Stand 2025). 3,1 sm nordöstlich steht 1,5 sm landeinwärts eine auffällige Burg auf einem Hügel. Von einem Punkt 0,5 sm nördlich des Kaps führt ein Unterwasserkabel seewärts; in seiner Nähe ist Ankern verboten.
+Das niedrige, kliffige Kap trägt ein Feuer: Fl(3)W 15 s, Feuerhöhe 7 m, Tragweite 7 sm (Stand 2025). 3,1 sm nordöstlich steht 1,5 sm landeinwärts eine auffällige Burg auf einem Hügel. Von einem Punkt 0,5 sm nördlich des Kaps führt ein Unterwasserkabel seewärts; in seiner Nähe ist Ankern verboten.
 
 ### Mesokanali-Riff
 
-Das Riff liegt 7 sm nordwestlich von Kap Tripiti, mitten in der Durchfahrt nach Zakynthos, und hat 5 m geringste Tiefe.
+Das Riff liegt 7 sm nordwestlich von Kap Tripiti und hat 5 m geringste Tiefe.
 
 ### Munitionsversenkungsgebiet
 
-Etwa 4 sm nordnordwestlich des Hafens von Kyllini liegt ein Versenkungsgebiet für Sprengstoffe. Die Grenzen stehen in der Seekarte; Ankern und Fischen haben dort nichts verloren.
+Etwa 4 sm nordnordwestlich des Hafens von Kyllini liegt ein Versenkungsgebiet für Sprengstoffe. Die Grenzen stehen in der Seekarte; das Gebiet wird gemieden.
 
 ### Küste bis Kap Araxos
 
-Von Kap Kyllini bis Kap Araxos, 20 sm nordöstlich, ist die Küste niedrig und sandig, dahinter Wald und Ackerland. Vor Gastouni liegt ein Leuchtschwimmer mit Fl Y 2s (Stand 2025). Auf Kap Kounoupeli, 7 sm südlich von Kap Araxos, stehen die auffälligen Ruinen einer Festung. Kap Araxos selbst gehört zum Band „Golf von Patras“.
+Von Kap Kyllini bis Kap Araxos, 20 sm nordöstlich, ist die Küste niedrig und sandig, dahinter Wald und Ackerland. Vor Gastouni liegt ein Leuchtschwimmer mit Fl.Y 2 s (Stand 2025). Auf Kap Kounoupeli, 7 sm südlich von Kap Araxos, stehen die auffälligen Ruinen einer Festung. Kap Araxos selbst gehört zum Band „Golf von Patras“.

@@ -32,8 +32,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Kap Kyllini
 
-Das Kap, 6 sm nördlich von Kap Tripiti, ist niedrig und felsig. Tiefen unter 10 m reichen bis 0,8 sm nach Nordwest und Nordost, unreiner Grund bis 1,2 sm nach Norden. Das Kap wird mit weitem Abstand gerundet. Dicht westlich liegt das kleine, niedrige Inselchen Kafkalida mit einem Feuer auf einem auffälligen Bauwerk: LFl WR 10s, Feuerhöhe 21 m (Stand 2025); die Sektoren stehen in der Seekarte.
+Das Kap, 6 sm nördlich von Kap Tripiti, ist niedrig und felsig. Tiefen unter 10 m reichen bis 0,8 sm nach Nordwest und Nordost, unreiner Grund bis 1,2 sm nach Norden. Das Kap wird mit weitem Abstand gerundet. Dicht westlich liegt das kleine, niedrige Inselchen Kafkalida mit einem Feuer auf einem auffälligen Bauwerk: LFl.WR 10 s, Feuerhöhe 21 m (Stand 2025); die Sektoren stehen in der Seekarte.
 
 ### Kyllini
 
-Der kleine Hafen liegt an der Ostseite des Kaps hinter einem Wellenbrecher. Am Fischereihafen zeigt der Kopf der Südmole Fl R 3s, der Kopf der Nordmole Fl G 3s, beide Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025). Kleine Fahrzeuge ankern etwa 0,8 sm östlich des Wellenbrechers auf 9 bis 11 m. Tiefen, Liegeplätze und Fährverkehr im Hafen sind noch nicht belegt.
+Der kleine Hafen liegt an der Ostseite des Kaps hinter einem Wellenbrecher. Am Fischereihafen zeigt der Kopf der Südmole Fl.R 3 s, der Kopf der Nordmole Fl.G 3 s, Feuerhöhe an der Südmole 6 m, an der Nordmole 7 m, Tragweite je 3 sm (Stand 2025). Kleine Fahrzeuge ankern etwa 0,8 sm östlich des Wellenbrechers auf 9 bis 11 m. Tiefen, Liegeplätze und Fährverkehr im Hafen sind noch nicht belegt.

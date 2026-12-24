@@ -32,14 +32,14 @@ Zakynthos liegt südlich von Kefalonia; ihr niedriges Südostkap Geraki ist 16 s
 
 ### Kap Krioneri
 
-Das niedrige Kap an der Ostseite, 12 sm südöstlich von Kap Skinari, trägt ein Feuer auf einem weißen, viereckigen Betonhäuschen: Fl(2) W 16s, Feuerhöhe 21 m, Tragweite 6 sm (Stand 2025). Etwa 1 sm nördlich des Kaps wurde 1988 eine nicht kartierte Stelle mit 4,8 m gemeldet.
+Das niedrige Kap an der Ostseite, 12 sm südöstlich von Kap Skinari, trägt ein Feuer auf einem weißen, viereckigen Betonhäuschen: Fl(2)W 16 s, Feuerhöhe 21 m, Tragweite 6 sm (Stand 2025). Etwa 1 sm nördlich des Kaps wurde 1988 eine nicht kartierte Stelle mit 4,8 m gemeldet.
 
 ### Zakynthos-Stadt
 
-Die kleine Bucht von Zakynthos öffnet sich dicht südlich von Kap Krioneri. Die Stadt liegt an ihrer Nordwestseite hinter einem kleinen Hafen, den ein Wellenbrecher schützt. Im Hafen sind allgemein 2 bis 4 m; der Handelskai ist 500 m lang mit 5 bis 6,7 m und nimmt Schiffe bis 100 m Länge und 5 m Tiefgang auf. Feuer (Stand 2025): Kopf des Südwellenbrechers Fl R 1,5s, Feuerhöhe 8 m, Tragweite 4 sm; Kopf des Nordwellenbrechers Fl G 1,5s, Feuerhöhe 11 m, Tragweite 5 sm.
+Die kleine Bucht von Zakynthos öffnet sich dicht südlich von Kap Krioneri. Die Stadt liegt an ihrer Nordwestseite hinter einem kleinen Hafen, den ein Wellenbrecher schützt. Im Hafen sind allgemein 2 bis 4 m; der Handelskai ist 500 m lang mit 5 bis 6,7 m und nimmt Schiffe bis 100 m Länge und 5 m Tiefgang auf. Feuer (Stand 2025): Kopf des Südwellenbrechers Fl.R 1,5 s, Feuerhöhe 8 m, Tragweite 4 sm; Kopf des Nordwellenbrechers Fl.G 1,5 s, Feuerhöhe 11 m, Tragweite 5 sm.
 
 Von See aus gut zu erkennen sind eine Kirche in der Stadt, ein roter Schornstein südlich des Hafens, ein Glockenturm nahe der Wurzel des Südwellenbrechers, die Festungsruinen dicht hinter der Stadt und ein Funkmast 2 sm südwestlich. Der Hafen ist auf UKW-Kanal 12 oder 18 erreichbar. Lotsen gibt es auf Wunsch über das Hafenamt; sie steigen etwa 0,3 sm vor der Einfahrt zu. Liegeplätze für Yachten sind noch nicht belegt.
 
 ### Kap Skinari und Kap Keri
 
-Kap Skinari, die Nordwestspitze, ist 61 m hoch und oben flach; das Feuer zeigt Fl W 5s, Feuerhöhe 66 m, Tragweite 20 sm (Stand 2025). Der höchste Punkt der Insel, 676 m, liegt 7 sm südlich. An der Nordostküste steht bei Agios Nikolaos Fl W 2s, Feuerhöhe 15 m, Tragweite 7 sm. Kap Keri, die Südspitze, trägt Fl W 10s, Feuerhöhe 194 m, Tragweite 17 sm (beide Stand 2025).
+Kap Skinari, die Nordwestspitze, ist 61 m hoch und oben flach; das Feuer zeigt Fl.W 5 s, Feuerhöhe 66 m, Tragweite 20 sm (Stand 2025). Der höchste Punkt der Insel, 676 m, liegt 7 sm südlich. An der Nordostküste steht bei Agios Nikolaos Fl.W 2 s, Feuerhöhe 15 m, Tragweite 7 sm. Kap Keri, die Südspitze, trägt Fl.W 10 s, Feuerhöhe 194 m, Tragweite 17 sm (beide Stand 2025).

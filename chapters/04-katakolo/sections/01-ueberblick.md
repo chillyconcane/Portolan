@@ -32,11 +32,11 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge a
 
 ### Kap Katakolo
 
-Das Vorgebirge springt 2 sm weit nach Süden vor. Nahe seiner Südspitze steht das Feuer auf einem auffälligen Bauwerk: Fl W 4s, Feuerhöhe 49 m, Tragweite 15 sm (Stand 2025). Ein auffälliger Funkmast steht bei Pyrgos, das 6 sm ostnordöstlich auf einem Hügel liegt.
+Das Vorgebirge springt 2 sm weit nach Süden vor. Nahe seiner Südspitze steht das Feuer auf einem auffälligen Bauwerk: Fl.W 4 s, Feuerhöhe 49 m, Tragweite 15 sm (Stand 2025). Ein auffälliger Funkmast steht bei Pyrgos, das 6 sm ostnordöstlich auf einem Hügel liegt.
 
 ### Katakolo
 
-Der kleine Ort liegt an der Westseite der Bucht von Katakolo, die sich dicht östlich des Kaps öffnet. Wellenbrecher schützen den Hafen; insgesamt 600 m Handelskai mit 3 bis 8 m nehmen Schiffe bis 7,5 m Tiefgang auf. Der Hafen ist auf UKW-Kanal 12, 16 oder 18 erreichbar. Lotsenpflicht besteht nicht, Ortslotsen stehen zur Verfügung und steigen 0,5 sm ostnordöstlich des Wellenbrecherfeuers zu. Etwa 0,2 sm südöstlich der Wellenbrecherköpfe ankert man auf 9 m. Der Pierkopf zeigt Fl R 5s, Feuerhöhe 10 m (Stand 2025). Liegeplätze für Yachten sind noch nicht belegt.
+Der kleine Ort liegt an der Westseite der Bucht von Katakolo, die sich dicht östlich des Kaps öffnet. Wellenbrecher schützen den Hafen; insgesamt 600 m Handelskai mit 3 bis 8 m nehmen Schiffe bis 7,5 m Tiefgang auf. Der Hafen ist auf UKW-Kanal 12, 16 oder 18 erreichbar. Lotsenpflicht besteht nicht, Ortslotsen stehen zur Verfügung und steigen 0,5 sm ostnordöstlich des Wellenbrecherfeuers zu. Etwa 0,2 sm südöstlich der Wellenbrecherköpfe ankert man auf 9 m. Der Pierkopf zeigt Fl.R 5 s, Feuerhöhe 10 m, Tragweite 10 sm (Stand 2025). Liegeplätze für Yachten sind noch nicht belegt.
 
 ### Übungsgebiet südöstlich von Katakolo
 

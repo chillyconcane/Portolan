@@ -1,0 +1,94 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussenreede-und-kabel
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:45'
+  commit: 84d67a280a701585ede7ea16e2e70b662eabbc90
+  digests:
+    sec-01-01-ueberblick: sha256:0e33b007786828d6
+    sec-01-02-aussenreede-und-kabel: sha256:65449d5485a0ad60
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: Q8.3 mit Ausführlichkeit
+  notes: 2
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-nationalpark-zustaendige-stelle
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:45'
+  commit: 84d67a280a701585ede7ea16e2e70b662eabbc90
+  digests:
+    sec-02-01-ueberblick: sha256:7b7bf01099f9d1d8
+    sec-02-02-nationalpark-zustaendige-stelle: sha256:907f7dc50a50e7d9
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: Q8.3 mit Ausführlichkeit
+  notes: 2
+- id: pr-003
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  - sec-03-02-aeussere-gefahren
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-kyparissia-quellenluecke
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 84d67a280a701585ede7ea16e2e70b662eabbc90
+  digests:
+    sec-03-01-ueberblick: sha256:13269c15f2aaa3e9
+    sec-03-02-aeussere-gefahren: sha256:5ddf6cb3540cc49f
+    sec-04-01-ueberblick: sha256:35dc83571ccbe70c
+    sec-05-01-ueberblick: sha256:fb7de4ac04a9955f
+    sec-05-02-kyparissia-quellenluecke: sha256:cf3f68fb35322ab6
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  note: Q8.3 mit Ausführlichkeit
+  notes: 0
+- id: pr-004
+  kind: language
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 84d67a280a701585ede7ea16e2e70b662eabbc90
+  digests:
+    sec-01-01-ueberblick: sha256:0e33b007786828d6
+    sec-01-02-aussenreede-und-kabel: sha256:65449d5485a0ad60
+    sec-02-01-ueberblick: sha256:7b7bf01099f9d1d8
+    sec-02-02-nationalpark-zustaendige-stelle: sha256:907f7dc50a50e7d9
+    sec-03-01-ueberblick: sha256:13269c15f2aaa3e9
+    sec-03-02-aeussere-gefahren: sha256:5ddf6cb3540cc49f
+    sec-04-01-ueberblick: sha256:35dc83571ccbe70c
+    sec-05-01-ueberblick: sha256:fb7de4ac04a9955f
+    sec-05-02-kyparissia-quellenluecke: sha256:cf3f68fb35322ab6
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-005
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-24'
+  result: passed
+  time: '22:45'
+  commit: 84d67a280a701585ede7ea16e2e70b662eabbc90
+  digests:
+    sec-01-01-ueberblick: sha256:0e33b007786828d6
+    sec-01-02-aussenreede-und-kabel: sha256:65449d5485a0ad60
+    sec-02-01-ueberblick: sha256:7b7bf01099f9d1d8
+    sec-02-02-nationalpark-zustaendige-stelle: sha256:907f7dc50a50e7d9
+    sec-03-01-ueberblick: sha256:13269c15f2aaa3e9
+    sec-03-02-aeussere-gefahren: sha256:5ddf6cb3540cc49f
+    sec-04-01-ueberblick: sha256:35dc83571ccbe70c
+    sec-05-01-ueberblick: sha256:fb7de4ac04a9955f
+    sec-05-02-kyparissia-quellenluecke: sha256:cf3f68fb35322ab6
+  report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
+  notes: 0

@@ -36,4 +36,4 @@ Die Bucht schneidet in die Südostseite der Insel ein. Felsen, Untiefen und fels
 
 ### Kap Keri
 
-Kap Keri bildet die Südspitze der Insel und den westlichen Eckpunkt der Bucht von Laganas. Das Feuer steht auf einem runden Turm auf einem Wohnhaus, hoch über dem Wasser: Fl W 10s, Feuerhöhe 194 m, Tragweite 17 sm (Stand 2025).
+Kap Keri bildet die Südspitze der Insel und den westlichen Eckpunkt der Bucht von Laganas. Das Feuer steht auf einem runden Turm auf einem Wohnhaus, hoch über dem Wasser: Fl.W 10 s, Feuerhöhe 194 m, Tragweite 17 sm (Stand 2025).
