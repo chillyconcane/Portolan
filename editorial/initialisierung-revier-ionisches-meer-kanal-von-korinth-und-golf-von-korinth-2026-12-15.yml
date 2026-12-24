@@ -8,6 +8,7 @@ befunde:
     503). Wiedereröffnung offen.
   richtung: 'Nachlauf: Betreiberseite, aktueller Betriebsstand; Text 4.3 und Verweis in 4.2 nachziehen.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis: Betreiberseite corinthcanal.com am 24.12.2026 erreichbar; Sperrung seit 03.11.2026 (06:00) bestätigt, Mitteilung nennt keinen Wiedereröffnungstermin. Wiedereröffnung bleibt offen, Text auf Stand 24.12.2026 gesetzt."
 - id: b-002
   abschnitt: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
   art: fakt
@@ -16,6 +17,7 @@ befunde:
     für Yachten beim Betreiber nicht ausgewertet.
   richtung: 'Nachlauf: Betreiberseiten Yachting transits und Tarif 2026.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Teilergebnis: Betreiberseite corinthcanal.com nennt keine Regeltexte im abgerufenen Auszug; Fremdseiten (canalagent.com, charterm.ee) geben Betrieb rund um die Uhr außer dienstags 06:00 bis 18:00 (Wartung) an, nicht amtlich. Nicht ermittelt: Regeln, UKW-Kanal und Gebühren für Yachten beim Betreiber; Text bleibt bei Pub. 132 mit Kennzeichnung."
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
