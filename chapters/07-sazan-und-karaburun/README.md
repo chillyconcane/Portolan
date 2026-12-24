@@ -13,7 +13,7 @@ Die Insel Sazan und die Halbinsel Karaburun beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 7.1 | Karaburun | `revision` |
-| 7.2 | Sazan | `revision` |
+| 7.2 | Sazan | `approved` |
 
 ## Kapitelstatus
 

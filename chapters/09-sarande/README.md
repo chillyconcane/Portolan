@@ -12,8 +12,8 @@ Sarandë und die Küste bis zur Grenze zu Griechenland beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 9.1 | Straße von Korfu und Ansteuerung | `revision` |
-| 9.2 | Kep i Kefali | `revision` |
+| 9.1 | Straße von Korfu und Ansteuerung | `approved` |
+| 9.2 | Kep i Kefali | `approved` |
 | 9.3 | Sarandë und Gji i Sarandës | `revision` |
 | 9.4 | Ksamil und Butrint | `writing` |
 

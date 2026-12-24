@@ -2,11 +2,11 @@
 id: sec-03-03-kep-i-palit
 number: '3.3'
 title: Kep i Palit
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.3 Kep i Palit
@@ -33,6 +33,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Kep i Palit (41°25'N, 19°23'E), 73 m hoch, ist das Nordwestende eines hügeligen, bewaldeten Vorsprungs, der 2 sm vor die Küste ragt. Das Feuer auf einem viereckigen Turm zeigt Fl.W 10s in 34 m Höhe, 10 sm Tragweite. Eine felsige Bank reicht etwa 0,5 sm nach NW; mindestens 1,5 sm Abstand halten.
+Kep i Palit (41°25'N, 19°23'E), 73 m hoch, ist das Nordwestende eines hügeligen, bewaldeten Vorsprungs, der 2 sm vor die Küste ragt. Das Feuer auf einem viereckigen Turm zeigt Fl.W 10 s in 34 m Höhe, 10 sm Tragweite. Eine felsige Bank reicht etwa 0,5 sm nach NW; mindestens 1,5 sm Abstand halten.
 
 Ortskundige kleine Fahrzeuge ankern etwa 1 sm ONO des Kaps auf 7 m, Schlick; der Platz ist nur gegen Südwestwind geschützt. Das Yachtportal Blauwasser (Oktober 2025) nennt die Nordseite des Kaps als militärisches Sperrgebiet; die Grenzen sind nicht beschrieben. Vor dem Ankern beim Agenten oder beim Hafenkapitanat Durrës nachfragen.

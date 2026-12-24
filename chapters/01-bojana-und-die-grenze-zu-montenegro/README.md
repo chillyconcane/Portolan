@@ -13,8 +13,8 @@ Den Übergang nach Albanien beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Gebrauch, Einreise und Bojana | `revision` |
-| 1.2 | Hrid Deran und die Ansteuerung von Norden | `revision` |
-| 1.3 | Küstenstrom | `revision` |
+| 1.2 | Hrid Deran und die Ansteuerung von Norden | `approved` |
+| 1.3 | Küstenstrom | `approved` |
 
 ## Kapitelstatus
 

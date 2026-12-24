@@ -12,11 +12,11 @@ Die Küste zwischen Karaburun und Sarandë beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 8.1 | Überblick | `revision` |
+| 8.1 | Überblick | `approved` |
 | 8.2 | Porto Palermo | `revision` |
 | 8.3 | Himarë und Gryk e Spiles | `revision` |
-| 8.4 | Rrugë e Bardhë | `revision` |
-| 8.5 | Strom | `revision` |
+| 8.4 | Rrugë e Bardhë | `approved` |
+| 8.5 | Strom | `approved` |
 
 ## Kapitelstatus
 

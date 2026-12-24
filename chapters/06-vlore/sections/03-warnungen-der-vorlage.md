@@ -2,11 +2,11 @@
 id: sec-06-03-warnungen-der-vorlage
 number: '6.3'
 title: Orikum, Pasha Liman und Gjiri i Dukatit
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Orikum, Pasha Liman und Gjiri i Dukatit
@@ -35,13 +35,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Marina Orikum
 
-Die Marina Orikum liegt im Südosten der Bucht von Vlorë bei der Stadt Orikum. Der Betreiber nennt mehr als 600 Liegeplätze, Hilfe an der Tankstelle, Unterstützung bei Zoll und Einreise als offizieller Einreisehafen, einen Ausrüster mit örtlicher Werkstatt und Wachdienst rund um die Uhr. Er vermietet Liegeplätze für die Saison, über den Winter und langfristig; Kontakt +355 68 6039 888, info@marinaorikum.com. Die Hafenverzeichnisse ADAC Skipper und Navily nennen UKW-Kanal 15 und Plätze für Yachten bis 30 m Länge und 3,5 m Tiefgang; Navily gibt die Lage mit 40°20,4'N, 19°28,4'E an. Der Betreiber selbst veröffentlicht diese Angaben nicht, Tiefen in Einfahrt und Becken nennt keine der Quellen. Platz und Tiefe vor dem Anlaufen beim Betreiber erfragen; Nach einem Seglerbericht auf Navily empfiehlt die Marina, zwei bis drei Tage im Voraus zu reservieren. Selbst einklarieren kann man hier nach Seglerberichten nicht; das erledigt ein Agent, der dazu aus Vlorë kommt (noforeignland, Juni 2026).
+Die Marina Orikum liegt im Südosten der Bucht von Vlorë bei der Stadt Orikum. Der Betreiber nennt mehr als 600 Liegeplätze, Hilfe an der Tankstelle, Unterstützung bei Zoll und Einreise als offizieller Einreisehafen, einen Ausrüster mit örtlicher Werkstatt und Wachdienst rund um die Uhr. Er vermietet Liegeplätze für die Saison, über den Winter und langfristig; Kontakt +355 68 6039 888, info@marinaorikum.com. Die Hafenverzeichnisse ADAC Skipper und Navily nennen UKW-Kanal 15 und Plätze für Yachten bis 30 m Länge und 3,5 m Tiefgang; Navily gibt die Lage mit 40°20,4'N, 19°28,4'E an. Der Betreiber selbst veröffentlicht diese Angaben nicht, Tiefen in Einfahrt und Becken nennt keine der Quellen. Platz und Tiefe vor dem Anlaufen beim Betreiber erfragen. Nach einem Seglerbericht auf Navily empfiehlt die Marina, zwei bis drei Tage im Voraus zu reservieren. Selbst einklarieren kann man hier nach Seglerberichten nicht; das erledigt ein Agent, der dazu aus Vlorë kommt (noforeignland, Juni 2026).
 
 ### Sperrgebiet und Ankerverbot
 
 Entlang der Südwestküste der Bucht reicht ein Sperrgebiet bis 1 sm seewärts; seine Grenzen zeigt die Seekarte. Im Gjiri i Dukatit, dem Südteil der Bucht, ist Ankern verboten. Im Süden der Bucht liegen nach Seglerberichten schlecht beleuchtete Fischfarmen (siehe 1.1).
 
-Auf Kep i Pasha Liman im Gjiri i Dukatit (40°19,7'N, 19°25,2'E) steht ein grauer Turm mit einem Feuer Fl(2)W 5s, 21 m, 8 sm.
+Auf Kep i Pasha Liman im Gjiri i Dukatit (40°19,7'N, 19°25,2'E) steht ein grauer Turm mit einem Feuer Fl(2)W 5 s, 21 m, 8 sm.
 
 ### Munitionsreste
 

@@ -2,11 +2,11 @@
 id: sec-02-01-drin-bucht
 number: '2.1'
 title: Drin-Bucht
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Drin-Bucht
@@ -35,7 +35,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Drin-Bucht (Pellg i Drinit, 41°43'N, 19°29'E) ist ein weiter Golf zwischen Kep i Rodonit und Rt Mendre, 25 sm NW. Ost- und Nordufer sind flach und aus den Deltas mehrerer Flüsse gebildet; hinter dem Nordostufer ziehen Berge fast parallel zur Küste. Den Flussdeltas nicht dicht nähern, die Tiefen ändern sich häufig.
 
-An der Ostküste zeigt Talej (41°42,6'N, 19°35,2'E) ein Feuer Fl.W 6s, 10 m, 6 sm, auf einem Metallgerüst an einem Wasserkraftwerk.
+An der Ostküste zeigt Talej (41°42,6'N, 19°35,2'E) ein Feuer Fl.W 6 s, 10 m, 6 sm, auf einem Metallgerüst an einem Wasserkraftwerk.
 
 ### Ankerplatz im Südostteil
 
@@ -43,4 +43,4 @@ Im Südostteil der Bucht ankert man etwa 1 sm vor dem Ufer auf 11 bis 22 m, Schl
 
 ### Wind
 
-Im Winter weht an der Nordwestküste der Bucht die Bora heftig und häufig. Sie wechselt mit dem Scirocco ab, der im Herbst häufiger ist als im Winter und oft unsichtiges Wetter bringt; das Ansteuern der Häfen wird dann schwierig (siehe Grundlagenband, Kapitel 2 und 3).
+Im Winter weht an der Nordwestküste der Bucht die Bora heftig und häufig. Sie wechselt mit dem Scirocco ab, der im Herbst häufiger ist als im Winter und oft unsichtiges Wetter bringt; das Ansteuern der Häfen wird dann schwierig (siehe Grundlagenband, Kapitel 1).

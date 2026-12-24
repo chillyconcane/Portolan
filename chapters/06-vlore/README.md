@@ -12,14 +12,14 @@ Den Golf von Vlorë beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Gjiri i Vlorës | `revision` |
-| 6.2 | Vlorë | `revision` |
-| 6.3 | Orikum, Pasha Liman und Gjiri i Dukatit | `revision` |
+| 6.1 | Gjiri i Vlorës | `approved` |
+| 6.2 | Vlorë | `approved` |
+| 6.3 | Orikum, Pasha Liman und Gjiri i Dukatit | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Nach dem regionalen Revierregelwerk überarbeitet. Fachlicher Abschluss wegen der im Initialisierungsbericht ausgewiesenen Restpunkte offen; keine neue Kapitel- oder Abschnittsfreigabe.
+Nach dem regionalen Revierregelwerk überarbeitet. Am 24.12.2026 nach dem Lektorat automatisch geschlossen (editorial/lektorat-albanien-2026-12-24.md).

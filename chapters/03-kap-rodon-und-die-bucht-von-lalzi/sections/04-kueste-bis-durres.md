@@ -2,11 +2,11 @@
 id: sec-03-04-kueste-bis-durres
 number: '3.4'
 title: Kep i Palit bis Durrës
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.4 Kep i Palit bis Durrës
@@ -39,4 +39,4 @@ Zwischen dem Gji i Durrësit und Kep i Rodonit ist die Küste hoch und zerklüft
 
 Nördlich von Durrës entsteht mit Porto Romano ein neuer Güterhafen; der Umschlag soll dorthin aus dem Stadthafen von Durrës verlegt werden (siehe 4.2). Porto Romano gehört zum Bereich des Hafenkapitanats Durrës. Ein Anlaufen ist für Yachten nicht vorgesehen.
 
-Erst die Ausgabe 2026 des Seehandbuchs beschreibt den Hafen. Porto Romano (41°23'N, 19°25'E) liegt unmittelbar nördlich von Durrës und wird weiter ausgebaut. Am Ende einer Mole im Norden liegt ein Tankerterminal, an einer Mole in der Mitte des Hafens ein Terminal für flüssige Güter, am Südrand liegen mehrere Kais für Schüttgut. Angelaufen wird der Hafen von Schiffen bis etwa 184 m Länge und 11,7 m Tiefgang. Lotsenpflicht besteht nach dem Seehandbuch für ausländische Schiffe und für Schiffe über 500 BRZ (zur Befreiung von Vergnügungsfahrzeugen siehe 1.1). Die Lotsen steigen bei 41°22,6'N, 19°23,4'E oder bei 41°21,8'N, 19°23,6'E über und sind über UKW-Kanal 13 erreichbar; das Hafenkapitanat Durrës hört Kanal 15 und 16.
+Der Hafen (41°23'N, 19°25'E) liegt unmittelbar nördlich von Durrës und wird weiter ausgebaut. Am Ende einer Mole im Norden liegt ein Tankerterminal, an einer Mole in der Mitte des Hafens ein Terminal für flüssige Güter, am Südrand liegen mehrere Kais für Schüttgut. Angelaufen wird der Hafen von Schiffen bis etwa 184 m Länge und 11,7 m Tiefgang. Lotsenpflicht besteht nach dem Seehandbuch für ausländische Schiffe und für Schiffe über 500 BRZ (zur Befreiung von Vergnügungsfahrzeugen siehe 1.1). Die Lotsen steigen bei 41°22,6'N, 19°23,4'E oder bei 41°21,8'N, 19°23,6'E über und sind über UKW-Kanal 13 erreichbar; das Hafenkapitanat Durrës hört Kanal 15 und 16.

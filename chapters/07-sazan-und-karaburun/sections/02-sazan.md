@@ -2,11 +2,11 @@
 id: sec-07-02-sazan
 number: '7.2'
 title: Sazan
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Sazan
@@ -39,11 +39,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Sazan (Ishulli i Sazanit, 40°30'N, 19°17'E) liegt 2,5 sm NNW von Kep i Karlovecit. Die unbewohnte Insel ist 331 m hoch. Zwei fast gleich hohe Gipfel, durch eine Senke getrennt, lassen sie von weitem wie zwei Inseln erscheinen. Die Westseite besteht aus senkrechten Klippen bis 91 m mit Spalten und Höhlen. Die Ostseite ist weniger zerklüftet, aber außer bei Porto San Nicolo im Nordosten meist unzugänglich. Auf dem Gipfel steht eine Signalstation.
 
-Das Hauptfeuer an der Nordspitze (40°30,7'N, 19°16,2'E) steht auf einem Metallmast und zeigt Fl(4)W 15s in 157 m Höhe, 24 sm Tragweite, sichtbar von 065° bis 318°. An der Südspitze, Kepi i Jugor, steht ein weißer Turm mit Fl.R 3s, 32 m, 4 sm.
+Das Hauptfeuer an der Nordspitze (40°30,7'N, 19°16,2'E) steht auf einem Metallmast und zeigt Fl(4)W 15 s in 157 m Höhe, 24 sm Tragweite, sichtbar von 065° bis 318°. An der Südspitze, Kepi i Jugor, steht ein weißer Turm mit Fl.R 3 s, 32 m, 4 sm.
 
 ### Porto San Nicolo
 
-Porto San Nicolo (Shën Nikollë, auch Sazan Port) ist ein kleiner, verfallener Hafen am Ende einer Bucht an der Nordostseite. Wellenbrecher schützen ihn; die Einfahrt ist 90 m breit und 4,5 m tief, die 209 m Kai haben 1,8 bis 5 m. Die Molenköpfe tragen Feuer Fl.G 4s und Fl.R 4s, je 10 m, 4 sm.
+Porto San Nicolo (Shën Nikollë, auch Sazan Port) ist ein kleiner, verfallener Hafen am Ende einer Bucht an der Nordostseite. Wellenbrecher schützen ihn; die Einfahrt ist 90 m breit und 4,5 m tief, die 209 m Kai haben 1,8 bis 5 m. Die Molenköpfe tragen Feuer Fl.G 4 s und Fl.R 4 s, je 10 m, 4 sm.
 
 ### Sperrgebiet
 

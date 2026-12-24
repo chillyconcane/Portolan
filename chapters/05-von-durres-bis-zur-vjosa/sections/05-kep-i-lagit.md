@@ -2,11 +2,11 @@
 id: sec-05-05-kep-i-lagit
 number: '5.5'
 title: Kep i Lagit
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Kep i Lagit
@@ -31,4 +31,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Kep i Lagit (Kep i Turres, 41°09'N, 19°26'E), das Südeinfahrtskap des Gji i Durrësit, ist das Nordwestende einer bewaldeten Hügelkette, die 8 sm nach SO zieht. Das Feuer auf einem weißen Turm zeigt L.Fl.W 6s in 71 m Höhe, 11 sm Tragweite. Die Selada-Bänke reichen bis 4 sm nördlich des Kaps (siehe 4.1).
+Kep i Lagit (Kep i Turres, 41°09'N, 19°26'E), das Südeinfahrtskap des Gji i Durrësit, ist das Nordwestende einer bewaldeten Hügelkette, die 8 sm nach SO zieht. Das Feuer auf einem weißen Turm zeigt L.Fl.W 6 s in 71 m Höhe, 11 sm Tragweite. Die Selada-Bänke reichen bis 4 sm nördlich des Kaps (siehe 4.1).

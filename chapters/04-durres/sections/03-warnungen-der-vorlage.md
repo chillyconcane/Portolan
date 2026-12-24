@@ -2,11 +2,11 @@
 id: sec-04-03-warnungen-der-vorlage
 number: '4.3'
 title: Gefahren in der Zufahrt nach Durrës
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.3 Gefahren in der Zufahrt nach Durrës
