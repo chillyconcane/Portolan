@@ -37,7 +37,7 @@ Fano (43°51'N, 13°01'E) wirkt von See aus wie eine große Stadt und liegt an d
 
 ### Hafen
 
-Vor der Stadt liegt ein kleiner Hafen zwischen Molen an der Kanalmündung, 3 m tief und versandend, für Fischer, Yachten und kleine Fahrzeuge. Etwa 0,2 sm südlich der Einfahrt quert eine Drehbrücke den Kanal. Das Feuer Fano steht auf einem 20 m hohen weißen Turm im inneren Teil des Kanals: Fl.W 5s, 21 m, 15 sm, mit AIS. An den Molenköpfen stehen Fl.R 3s, 9 m, 8 sm (Ost) und Fl.G 3s, 8 m, 8 sm (West). Der Hafen hört UKW-Kanal 14 und 16. Ankern etwa 1,5 sm vor dem Ufer auf 11 m, Schlick.
+Vor der Stadt liegt ein kleiner Hafen zwischen Molen an der Kanalmündung, 3 m tief und versandend, für Fischer, Yachten und kleine Fahrzeuge. Etwa 0,2 sm südlich der Einfahrt quert eine Drehbrücke den Kanal. Das Feuer Fano steht auf einem 20 m hohen weißen Turm im inneren Teil des Kanals: Fl.W 5 s, 21 m, 15 sm, mit AIS. An den Molenköpfen stehen Fl.R 3 s, 9 m, 8 sm (Ost) und Fl.G 3 s, 8 m, 8 sm (West). Der Hafen hört UKW-Kanal 14 und 16. Ankern etwa 1,5 sm vor dem Ufer auf 11 m, Schlick.
 
 ### Marina dei Cesari
 
@@ -45,7 +45,7 @@ Die Marina dei Cesari ist durch eine Außenschüttung und die Lage ihrer Einfahr
 
 ### Wrack
 
-Bei 43°51'18,6''N, 13°01'12,0''E liegt ein Wrack auf 5 m; im Umkreis von 200 m sind Ankern, Fischen und Tauchen verboten.
+Bei 43°51'18,6"N, 13°01'12,0"E liegt ein Wrack auf 5 m; im Umkreis von 200 m sind Ankern, Fischen und Tauchen verboten.
 
 ### Küste bis Pesaro
 

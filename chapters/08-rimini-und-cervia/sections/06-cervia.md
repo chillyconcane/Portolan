@@ -39,7 +39,7 @@ Cervia (44°16'N, 12°21'E), ein bekannter Badeort am Südende eines großen Pin
 
 ### Hafen und Feuer
 
-Dicht NO der Stadt liegt ein kleiner, flacher Hafen zwischen zwei Molen. Das Feuer Cervia steht auf einem 16 m hohen vieleckigen Turm an der Südseite des Hafens: Iso.W 2s, 16 m, 11 sm; außerhalb des Fahrwassers verdecken es hohe Gebäude. An den Molenköpfen stehen Fl.G 3s, 8 m, 4 sm (Nord) und Fl.R 3s, 8 m, 4 sm (Süd). Der Hafen hört UKW-Kanal 14 und 16. ADAC Skipper nennt für die Marina di Cervia 260 Liegeplätze, höchstens 3,5 m Tiefgang, UKW-Kanal 10 und einen Wasserstandswechsel bis 0,6 m (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft aus nördlicher Richtung in die befeuerte Flussmündung ein und biegt nach 300 m nach Backbord in den Hafen; die Zufahrt kann versanden.
+Dicht NO der Stadt liegt ein kleiner, flacher Hafen zwischen zwei Molen. Das Feuer Cervia steht auf einem 16 m hohen vieleckigen Turm an der Südseite des Hafens: Iso.W 2 s, 16 m, 11 sm; außerhalb des Fahrwassers verdecken es hohe Gebäude. An den Molenköpfen stehen Fl.G 3 s, 8 m, 4 sm (Nord) und Fl.R 3 s, 8 m, 4 sm (Süd). Der Hafen hört UKW-Kanal 14 und 16. ADAC Skipper nennt für die Marina di Cervia 260 Liegeplätze, höchstens 3,5 m Tiefgang, UKW-Kanal 10 und einen Wasserstandswechsel bis 0,6 m (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft aus nördlicher Richtung in die befeuerte Flussmündung ein und biegt nach 300 m nach Backbord in den Hafen; die Zufahrt kann versanden.
 
 ### Ankern und Gefahren
 

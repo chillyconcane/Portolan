@@ -33,11 +33,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Hafen
 
-Der kleine Hafen Porto Civitanova (43°19'N, 13°44'E), 8,3 sm NNW von Porto San Giorgio, wird von zwei Molen gebildet, 3 bis 5 m tief, mit umfangreichen Anlagen für Fischer und Yachten; empfohlen ist höchstens 3 m Tiefgang. An den Molenköpfen stehen Fl.G 5s, 9 m, 8 sm und Fl.R 5s, 10 m, 8 sm. ADAC Skipper nennt für den Porto Turistico 600 Liegeplätze, aber weder Tiefgang noch UKW-Kanal (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft von N in das befeuerte Hafenbecken zu den westlichen Stegen; der Hafen kann versanden. Ein UKW-Kanal für Gastyachten ist nicht belegt.
+Der kleine Hafen Porto Civitanova (43°19'N, 13°44'E), 8,3 sm NNW von Porto San Giorgio, wird von zwei Molen gebildet, 3 bis 5 m tief, mit umfangreichen Anlagen für Fischer und Yachten; empfohlen ist höchstens 3 m Tiefgang. An den Molenköpfen stehen Fl.G 5 s, 9 m, 8 sm und Fl.R 5 s, 10 m, 8 sm. ADAC Skipper nennt für den Porto Turistico 600 Liegeplätze, aber weder Tiefgang noch UKW-Kanal (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft von N in das befeuerte Hafenbecken zu den westlichen Stegen; der Hafen kann versanden. Ein UKW-Kanal für Gastyachten ist nicht belegt.
 
 ### Landmarken
 
-Die Stadt auf einem 155 m hohen Hügel ist an drei auffälligen Campanili und einem viereckigen Turm zu erkennen; dazu ein großer Palast, ein Wasserbehälter und ein hoher Schornstein. Das Feuer Civitanova steht auf dem 46 m hohen Glockenturm der Kirche Cristo Re in der Stadt: Fl.(4)W 20s, 42 m, 11 sm. Der Monte San Vicino mit trapezförmigem Gipfel, etwa 30 sm westlich, ist eine der besten Landmarken dieser Küste.
+Die Stadt auf einem 155 m hohen Hügel ist an drei auffälligen Campanili und einem viereckigen Turm zu erkennen; dazu ein großer Palast, ein Wasserbehälter und ein hoher Schornstein. Das Feuer Civitanova steht auf dem 46 m hohen Glockenturm der Kirche Cristo Re in der Stadt: Fl.(4)W 20 s, 42 m, 11 sm. Der Monte San Vicino mit trapezförmigem Gipfel, etwa 30 sm westlich, ist eine der besten Landmarken dieser Küste.
 
 ### Ankern
 

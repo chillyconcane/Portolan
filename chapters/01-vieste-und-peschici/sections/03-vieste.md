@@ -35,11 +35,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Isola Sant'Eufemia
 
-Die Isola Sant'Eufemia (41°53'N, 16°11'E) liegt dicht ONO von Punta Santa Croce in der Zufahrt nach Vieste. Auf ihr steht das Feuer Vieste auf einem 27 m hohen, auffälligen Bauwerk: Fl.(3)W 15s, 40 m, 25 sm, sichtbar von 124° bis 348°. Über die Durchfahrt zwischen Insel und Kap führt eine Freileitung mit etwa 20 m lichter Höhe. **Fahrzeuge mit mehr als 18 m Masthöhe dürfen diese Durchfahrt nicht benutzen.**
+Die Isola Sant'Eufemia (41°53'N, 16°11'E) liegt dicht ONO von Punta Santa Croce in der Zufahrt nach Vieste. Auf ihr steht das Feuer Vieste auf einem 27 m hohen, auffälligen Bauwerk: Fl.(3)W 15 s, 40 m, 25 sm, sichtbar von 124° bis 348°. Über die Durchfahrt zwischen Insel und Kap führt eine Freileitung mit etwa 20 m lichter Höhe. **Fahrzeuge mit mehr als 18 m Masthöhe dürfen diese Durchfahrt nicht benutzen.**
 
 ### Vieste
 
-Die kleine Stadt Vieste liegt an den Hängen um eine Bucht zwischen Punta San Francesco und Punta Santa Croce, 0,3 sm NW. Am Südwestende steht ein auffälliges Fort mit schachbrettartig gemusterter Signalstation, dicht östlich davon die Kathedrale mit hohem Glockenturm. An der Nordseite liegt der von Molen geschützte Hafen, vor allem für Fischer, nach dem Seehandbuch für Fahrzeuge bis 30 m Länge und 3 m Tiefgang; das Hafenamt hört UKW-Kanal 14 und 16. Am Molenkopf Cala San Lorenzo steht ein Feuer F.R, 7 m, 4 sm.
+Die kleine Stadt Vieste liegt an den Hängen um eine Bucht zwischen Punta San Francesco und Punta Santa Croce, 0,3 sm NW. Am Südwestende steht ein auffälliges Fort mit schachbrettartig gemusterter Signalstation, dicht östlich davon die Kathedrale mit hohem Glockenturm. An der Nordseite liegt der von Molen geschützte Hafen, vor allem für Fischer, für Fahrzeuge bis 30 m Länge und 3 m Tiefgang; das Hafenamt hört UKW-Kanal 14 und 16. Am Molenkopf Cala San Lorenzo steht ein Feuer F.R, 7 m, 4 sm.
 
 ### Marina di Vieste
 

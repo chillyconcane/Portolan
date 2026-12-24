@@ -33,4 +33,4 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Riccione
 
-Riccione (44°00'N, 12°40'E), 5 sm NW von Cattolica, ist ein weitläufiger Ort mit einem Teil zwischen Bäumen und einem Teil mit Strandvillen. Vor ihm liegt ein kleiner Hafen für kleine Fahrzeuge zwischen zwei Molen. Ein großes Hotel 0,5 sm SO der Einfahrt und ein einzeln stehender hoher Schornstein nahe der Einfahrt sind auffällig. Am Kopf der Ostmole steht ein Feuer Fl.R 3s, 10 m, 5 sm. Tiefen und Liegeplätze für Gastyachten sind nicht belegt.
+Riccione (44°00'N, 12°40'E), 5 sm NW von Cattolica, ist ein weitläufiger Ort mit einem Teil zwischen Bäumen und einem Teil mit Strandvillen. Vor ihm liegt ein kleiner Hafen für kleine Fahrzeuge zwischen zwei Molen. Ein großes Hotel 0,5 sm SO der Einfahrt und ein einzeln stehender hoher Schornstein nahe der Einfahrt sind auffällig. Am Kopf der Ostmole steht ein Feuer Fl.R 3 s, 10 m, 5 sm. Tiefen und Liegeplätze für Gastyachten sind nicht belegt.

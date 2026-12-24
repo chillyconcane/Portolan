@@ -35,7 +35,7 @@ Falconara Marittima (43°38'N, 13°24'E), 5,5 sm westlich von Ancona, zieht sich
 
 ### Ölterminal
 
-Vor dem Ort liegt der Ölterminal API mit einem Steg 0,6 sm vor der Küste, einer Inselplattform 1,4 sm NNO davon und einem Tankerliegeplatz 8 sm NO, verbunden durch bezeichnete Leitungen. Der Stegkopf trägt das Feuer 3F.Y (senkrecht), 10 m, 2 sm, die Plattform Fl.Y 3s, 30 m, 6 sm. Um die Anlagen gelten Anker- und Fischereiverbote.
+Vor dem Ort liegt der Ölterminal API mit einem Steg 0,6 sm vor der Küste, einer Inselplattform 1,4 sm NNO davon und einem Tankerliegeplatz 8 sm NO, verbunden durch bezeichnete Leitungen. Der Stegkopf trägt das Feuer 3F.Y (senkrecht), 10 m, 2 sm, die Plattform Fl.Y 3 s, 30 m, 6 sm. Um die Anlagen gelten Anker- und Fischereiverbote.
 
 ### Gefahren
 

@@ -37,7 +37,7 @@ Bellaria (44°09'N, 12°28'E), ein großer Badeort an der Mündung des Uso, hat 
 
 ### Cesenatico
 
-Cesenatico (44°12'N, 12°24'E), 4 sm NW von Bellaria, hat einen kleinen Hafen zwischen zwei Molen mit 3 bis 4,5 m, vor allem für ortskundige Fischer; höchstens 3,4 m Tiefgang. Das Feuer Cesenatico steht auf einem weißen runden Turm: Fl.(2)W 6s, 18 m, 15 sm, mit AIS. An den Molenköpfen stehen Fl.R 5s, 8 m, 8 sm und Fl.G 5s, 8 m, 8 sm.
+Cesenatico (44°12'N, 12°24'E), 4 sm NW von Bellaria, hat einen kleinen Hafen zwischen zwei Molen mit 3 bis 4,5 m, vor allem für ortskundige Fischer; höchstens 3,4 m Tiefgang. Das Feuer Cesenatico steht auf einem weißen runden Turm: Fl.(2)W 6 s, 18 m, 15 sm, mit AIS. An den Molenköpfen stehen Fl.R 5 s, 8 m, 8 sm und Fl.G 5 s, 8 m, 8 sm.
 
 ### Sperrwerk Cesenatico
 

@@ -35,7 +35,7 @@ Porto Nuovo ist eine leicht eingebuchtete, sandige Bucht zwischen dem Conero-Vor
 
 ### Scogliera I Travi
 
-Das Felsband Scogliera I Travi bildet das Nordwesteinfahrtskap und reicht etwa 0,6 sm nach OSO wie ein natürlicher Wellenbrecher. Ein gelbes Sonderzeichen mit Kreuz-Toppzeichen trägt das Feuer Fl.Y 5s, 3 m, 2 sm.
+Das Felsband Scogliera I Travi bildet das Nordwesteinfahrtskap und reicht etwa 0,6 sm nach OSO wie ein natürlicher Wellenbrecher. Ein gelbes Sonderzeichen mit Kreuz-Toppzeichen trägt das Feuer Fl.Y 5 s, 3 m, 2 sm.
 
 ### Ankern
 

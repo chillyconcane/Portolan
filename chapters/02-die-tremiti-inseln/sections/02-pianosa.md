@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Isola Pianosa
 
-Die Isola Pianosa (42°13'N, 15°45'E), etwa 12 sm ONO der Tremiti, ist 3 m hoch und felsig. Ihre Nordküste ist recht steil, die übrigen Küsten sind von Riffen unter 10 m gesäumt. An der Nordseite steht ein Feuer auf einem weißen Gitterturm von 17 m: Fl.(2)W 10s, 25 m, 12 sm.
+Die Isola Pianosa (42°13'N, 15°45'E), etwa 12 sm ONO der Tremiti, ist 3 m hoch und felsig. Ihre Nordküste ist recht steil, die übrigen Küsten sind von Riffen unter 10 m gesäumt. An der Nordseite steht ein Feuer auf einem weißen Gitterturm von 17 m: Fl.(2)W 10 s, 25 m, 12 sm.
 
 ### Sperrzone
 

@@ -35,11 +35,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Halbinsel und Feuer
 
-Termoli (42°00'N, 15°00'E) liegt auf einer flachen, felsigen, 21 m hohen Halbinsel. Die Altstadt auf der Spitze ist von einer auffälligen Mauer umgeben, die Neustadt liegt südlich auf einem flachen Hügel. Auf der Festung am Nordende steht das Feuer Termoli auf einem weißen Gitterturm von 19 m: Fl.(2)W 10s, 41 m, 15 sm.
+Termoli (42°00'N, 15°00'E) liegt auf einer flachen, felsigen, 21 m hohen Halbinsel. Die Altstadt auf der Spitze ist von einer auffälligen Mauer umgeben, die Neustadt liegt südlich auf einem flachen Hügel. Auf der Festung am Nordende steht das Feuer Termoli auf einem weißen Gitterturm von 19 m: Fl.(2)W 10 s, 41 m, 15 sm.
 
 ### Hafen
 
-Der kleine Hafen östlich der Halbinsel wird von zwei Molen gebildet, in der Einfahrt 4 bis 4,3 m, in der Mitte 3 bis 3,3 m tief. Er nimmt Fahrzeuge bis 80 m Länge und 3 m Tiefgang auf; von hier fährt die Fähre zu den Tremiti. Am Kopf der Nordmole steht ein Feuer Fl.G 3s, 9 m, 8 sm, am Kopf der Südmole Fl.(2)Y 6s, 9 m, 8 sm. Ein- und Auslaufen ist nur bei Tag erlaubt; mindestens 1 sm vor der Einfahrt holt man über UKW-Kanal 16 die Erlaubnis der Guardia Costiera Termoli ein. Für Fahrzeuge ab 500 BRZ ist ein Lotse Pflicht.
+Der kleine Hafen östlich der Halbinsel wird von zwei Molen gebildet, in der Einfahrt 4 bis 4,3 m, in der Mitte 3 bis 3,3 m tief. Er nimmt Fahrzeuge bis 80 m Länge und 3 m Tiefgang auf; von hier fährt die Fähre zu den Tremiti. Am Kopf der Nordmole steht ein Feuer Fl.G 3 s, 9 m, 8 sm, am Kopf der Südmole Fl.(2)Y 6 s, 9 m, 8 sm. Ein- und Auslaufen ist nur bei Tag erlaubt; mindestens 1 sm vor der Einfahrt holt man über UKW-Kanal 16 die Erlaubnis der Guardia Costiera Termoli ein. Für Fahrzeuge ab 500 BRZ ist ein Lotse Pflicht.
 
 ### Liegeplätze für Yachten
 
