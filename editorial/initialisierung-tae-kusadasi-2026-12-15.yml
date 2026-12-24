@@ -5,25 +5,25 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Güzelçamlı und Davutlar werden von der Grundlage nicht beschrieben.
-  richtung: Häfen und Ankerplätze aus aktueller Revierquelle ergänzen.
+  richtung: 'Häfen und Ankerplätze aus aktueller Revierquelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) und Pub. 113 (Nov. 2025) enthalten keine Angaben zu Güzelçamlı und Davutlar; Revierquelle nötig, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-03-kusadasi
   art: fakt
   schweregrad: wesentlich
   befund: Liegeplätze, Gebühren und Abfertigung für Yachten in der Marina Kuşadası sind nicht belegt; Position des Ankergebiets
     Nr. 1 in der Quelle fehlerhaft.
-  richtung: Marina aus aktueller Quelle ergänzen, Ankergebiet gegen Seekarte prüfen.
-  status: offen
+  richtung: 'Marina aus aktueller Quelle ergänzen, Ankergebiet gegen Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-04-oezdere
   art: fakt
   schweregrad: gering
   befund: Özdere wird von der Grundlage nicht beschrieben.
-  richtung: Aus aktueller Revierquelle ergänzen.
+  richtung: 'Aus aktueller Revierquelle ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) und Pub. 113 (Nov. 2025) enthalten keine Angaben zu Özdere; Revierquelle nötig, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-02-sigacik
   art: fakt
@@ -51,9 +51,9 @@ befunde:
   schweregrad: gering
   befund: Häfen Dalyan und Ilıca (Altın Yunus) sind nicht beschrieben; Feuer Nr. 19974 heißt im Verzeichnis Alev Ada, liegt
     aber bei Toprak Adası.
-  richtung: Hafenangaben ergänzen, Feuername gegen Seekarte prüfen.
+  richtung: 'Hafenangaben ergänzen, Feuername gegen Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Namensteil geklärt: Pub. 113 Nr. 19974 „Alev Ada“ (38°23,3′ N 26°16,4′ E) ist das Feuer Toprak Adası (Pub. 132, 2026, Abschn. 19.19: 38°23′N 26°16′E, Feuer). Für die Häfen Dalyan und Ilıca liegt über die Feuer hinaus keine Quelle vor.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-02-06-golf-von-ildir
   art: fakt
@@ -67,6 +67,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Zwölf neue Ortspositionen (Kaps, Golfe, Buchten) sind genähert und nicht gegen die Seekarte geprüft.
-  richtung: Positionen gegen aktuelle Seekarte prüfen.
+  richtung: 'Positionen gegen aktuelle Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt.'
-  status: offen
+  status: entschieden
