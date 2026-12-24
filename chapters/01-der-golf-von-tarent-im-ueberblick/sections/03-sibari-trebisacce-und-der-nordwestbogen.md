@@ -35,11 +35,11 @@ Zwischen Capo Trionto und der Mündung des Fiume Saraceno ist der Strand wellig 
 
 ### Crati-Mündung
 
-Punta Coscio ist eine flache, dicht bewaldete Spitze, durch die der Fiume Crati mit zwei Armen mündet. Nach starkem Regen ist das Wasser bis etwa 1 sm vor der Küste verfärbt. Das Feuer Punta Coscio zeigt Fl(4) W 20s, Feuerhöhe 23 m, Tragweite 12 sm (Stand 2025).
+Punta Coscio ist eine flache, dicht bewaldete Spitze, durch die der Fiume Crati mit zwei Armen mündet. Nach starkem Regen ist das Wasser bis etwa 1 sm vor der Küste verfärbt. Das Feuer Punta Coscio zeigt Fl(4)W 20 s, Feuerhöhe 23 m, Tragweite 12 sm (Stand 2025).
 
 ### Sibari
 
-Die ausgedehnte Yachtanlage von Sibari liegt dicht nördlich der Crati-Mündung, 5 sm nordnordwestlich von Schiavonea. Man erreicht sie durch einen Kanal mit 4 m Wassertiefe, den zwei Molen schützen. Ein Richtfeuer bezeichnet die Zufahrt; das Unterfeuer zeigt Iso W 2s, der Kopf der Südmole Q R; auf dem Kopf der Nordmole steht ein privates grünes Festfeuer (Zuordnung nach Position und Farbe, Stand 2025). An dieser Schwemmlandküste versanden Kanäle leicht, deshalb ist die angegebene Tiefe vor dem Einlaufen beim Betreiber zu erfragen.
+Die ausgedehnte Yachtanlage von Sibari liegt dicht nördlich der Crati-Mündung, 5 sm nordnordwestlich von Schiavonea. Man erreicht sie durch einen Kanal mit 4 m Wassertiefe, den zwei Molen schützen. Ein Richtfeuer bezeichnet die Zufahrt: Das Unterfeuer zeigt Iso.W 2 s. Der Kopf der Südmole zeigt Q.R, auf dem Kopf der Nordmole steht ein privates grünes Festfeuer, F.G (Zuordnung nach Position und Farbe, Stand 2025). An dieser Schwemmlandküste versanden Kanäle leicht, deshalb ist die angegebene Tiefe vor dem Einlaufen beim Betreiber zu erfragen.
 
 ### Trebisacce
 

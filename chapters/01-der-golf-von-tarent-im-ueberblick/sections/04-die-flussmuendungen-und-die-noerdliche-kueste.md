@@ -2,11 +2,11 @@
 id: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
 number: '1.4'
 title: Die Flussmündungen und die nördliche Küste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.4 Die Flussmündungen und die nördliche Küste
@@ -44,7 +44,6 @@ Der Sinni mündet durch eine sandige Spitze; sein schlammiges Wasser reicht zeit
 Torre Scanzano steht einzeln nahe dem Strand, ein dunkler pyramidenförmiger Bau mit kleinem Aufsatz. Etwa 1,5 sm östlich des Turms kann auf 13 m geankert werden, im Winter besser weiter draußen. Der Platz erfordert Ortskenntnis und ist bei Wind aus Ostsüdost oder Süd zu verlassen.
 
 ### Ginosa
-
 
 ![](bild:img-tarent-ginosa-bauwerkschema)
 Torre Mattoni, halb verfallen, steht 10,5 sm nordnordöstlich von Torre Scanzano am Strandrand. Landeinwärts sind der Bahnhof von Metaponto mit großem Wasserturm und der Bahnhof von Ginosa mit roten und gelben Häusern gute Marken. Dicht südöstlich des Bahnhofs Ginosa steht ein aufgegebenes Feuer, ein quadratischer Turm auf einem zweistöckigen Haus; es zeigt kein Licht. Ostsüdöstlich davon kann mit Ortskenntnis geankert werden. Zwischen Ginosa und Tarent stehen drei auffällige zylindrische Pfeiler an der Küste.

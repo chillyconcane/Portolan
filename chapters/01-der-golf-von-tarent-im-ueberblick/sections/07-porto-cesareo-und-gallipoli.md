@@ -39,7 +39,7 @@ Von Capo San Vito bis Torre dell'Ovo, 15 sm ostsüdöstlich, ist die Küste übe
 
 ### Porto Cesareo
 
-Porto Cesareo ist ein kleiner Hafen an der Südostseite einer Spitze, auf der Torre Cesareo steht, ein großer viereckiger Bau. Eine schmale Landzunge, die von Torre Squillace 1,5 sm südöstlich aus 1,2 sm nach Nordwest reicht, schützt das Becken. Die Einfahrt hat 5,0 m Wassertiefe, das Becken 1,5 bis 4,0 m. Ein Richtfeuer in 034° führt hinein: Unterfeuer Iso W 2s, Oberfeuer Oc W 3s (Stand 2025).
+Porto Cesareo ist ein kleiner Hafen an der Südostseite einer Spitze, auf der Torre Cesareo steht, ein großer viereckiger Bau. Eine schmale Landzunge, die von Torre Squillace 1,5 sm südöstlich aus 1,2 sm nach Nordwest reicht, schützt das Becken. Die Einfahrt hat 5,0 m Wassertiefe, das Becken 1,5 bis 4,0 m. Ein Richtfeuer in 034° führt hinein: Unterfeuer Iso.W 2 s, Oberfeuer Oc.W 3 s (Stand 2025).
 
 Vor der Küste liegt das Meeresschutzgebiet Porto Cesareo. Es wurde mit Dekret des Umweltministers vom 12. Dezember 1997 errichtet und reicht bis 7 sm hinaus; es erstreckt sich von Punta Prosciutto im Norden bis Torre dell'Inserraglio im Süden, einem weißen Turm 3,2 sm südlich von Torre Squillace. Das Gebiet ist in die Zonen A, B und C geteilt. Zone A besteht aus zwei Streifen von je etwa 500 m Breite, von Torre Sant'Isidoro bis zur Landspitze bei Casa Giorgella und vor der Penisola della Strega. Zone B umfasst zwei Flächen, eine im Nordwesten und eine im Südosten; Zone C ist die übrige Fläche. Die Grenzen zeigt die Seekarte.
 
@@ -53,12 +53,12 @@ Für Schiffe über 500 BRZ verbietet die Verordnung des Hafenamts Gallipoli Nr. 
 
 ### Gallipoli
 
-Gallipoli steht teils auf einer niedrigen Landzunge, teils auf einer felsigen Insel westlich davon; eine 137 m lange gemauerte Brücke verbindet beide. Alte Bastionen prägen das Stadtbild. Der Hafen liegt an der Nordseite der Landzunge und ist durch Molen geschützt; die äußere Hauptmole reicht 0,4 sm nach Ostnordost von der Nordseite der Insel. Die Molenköpfe zeigen Fl G 5s und Fl R 5s (Stand 2025).
+Gallipoli steht teils auf einer niedrigen Landzunge, teils auf einer felsigen Insel westlich davon; eine 137 m lange gemauerte Brücke verbindet beide. Alte Bastionen prägen das Stadtbild. Der Hafen liegt an der Nordseite der Landzunge und ist durch Molen geschützt; die äußere Hauptmole reicht 0,4 sm nach Ostnordost von der Nordseite der Insel. Die Molenköpfe zeigen Fl.G 5 s und Fl.R 5 s (Stand 2025).
 
-Etwa 0,3 sm westnordwestlich des Molenkopfs liegt Secca del Rafo mit nur 2,6 m, bezeichnet durch eine Leuchttonne (Q W, Stand 2025). Wer von Süd oder West kommt, passiert sie an ihrer Nordseite. Dicht südwestlich der Untiefe liegt bei 40°03,7′N 17°58,6′E ein gefährliches Wrack in einem Sperrgebiet, ein weiteres südwestlich des Scoglio dei Piccioni bei 40°02,9′N 17°57,9′E. Zwischen Gallipoli und den beiden Felsen westsüdwestlich der Stadt ist ein weiteres Sperrgebiet eingerichtet. Isola Sant'Andrea, 0,8 sm westsüdwestlich der Insel, ist niedrig und wird bei starkem Südost fast ganz überspült; ihr Feuer steht auf einem 43 m hohen Turm: Fl(2) W 10s, Feuerhöhe 45 m, Tragweite 19 sm (Stand 2025).
+Etwa 0,3 sm westnordwestlich des Molenkopfs liegt Secca del Rafo mit nur 2,6 m, bezeichnet durch eine Leuchttonne (Q.W, Stand 2025). Wer von Süd oder West kommt, passiert sie an ihrer Nordseite. Dicht südwestlich der Untiefe liegt bei 40°03,7′N 17°58,6′E ein gefährliches Wrack in einem Sperrgebiet, ein weiteres südwestlich des Scoglio dei Piccioni bei 40°02,9′N 17°57,9′E. Zwischen Gallipoli und den beiden Felsen westsüdwestlich der Stadt ist ein weiteres Sperrgebiet eingerichtet. Isola Sant'Andrea, 0,8 sm westsüdwestlich der Insel, ist niedrig und wird bei starkem Südost fast ganz überspült; ihr Feuer steht auf einem 43 m hohen Turm: Fl(2)W 10 s, Feuerhöhe 45 m, Tragweite 19 sm (Stand 2025).
 
 Starker Nordwest- und Nordostwind erschwert das Einlaufen. Im Hafen können die Tiefen geringer sein als in der Karte von 1995 angegeben. Geankert wird auf 15 m etwa 300 m nordwestlich des Molenkopfs oder auf 16 m an der Südseite der Landzunge, rund 0,3 sm südsüdöstlich der Insel. Das Hafenamt hört UKW-Kanal 11 und 16; Ankerplätze für Schiffe, die auf den Umschlag warten, vergibt es auf Kanal 16. Von Februar bis November stehen bei Gallipoli Thunfischnetze, und nordöstlich des Hafens können das ganze Jahr Reusen ausliegen.
 
 ### Canneto-Hafen
 
-Der kleine Hafen Seno del Canneto liegt südlich der Brücke zwischen Insel und Landzunge und ist durch Wellenbrecher geschützt; der Kopf des Wellenbrechers zeigt F R (Stand 2025).
+Der kleine Hafen Seno del Canneto liegt südlich der Brücke zwischen Insel und Landzunge und ist durch Wellenbrecher geschützt; der Kopf des Wellenbrechers zeigt F.R (Stand 2025).

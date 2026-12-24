@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Gestalt des Golfs und offene Küsten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.1 Gestalt des Golfs und offene Küsten
@@ -39,10 +39,10 @@ Für die Yacht bedeutet das: Zwischen Crotone und Gallipoli gibt es wenige gesch
 
 Im Golf übt die italienische Marine mit U-Booten in einem in der Karte eingetragenen Gebiet; beim Durchqueren ist ein guter Ausguck zu halten. Vor vielen Abschnitten der italienischen Küste stehen von März bis November Thunfischnetze, an einzelnen Orten auch länger; die örtlichen Angaben stehen bei den Häfen.
 
-Wer aus einem Staat außerhalb der EU nach Italien kommt, etwa aus Albanien, Montenegro, der Türkei oder Tunesien, braucht außerdem die gesundheitsbehördliche Zulassung zum freien Verkehr, die libera pratica sanitaria. Sie wird von den Gesundheitsämtern für Häfen und Flughäfen (USMAF) erteilt. Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt für die Anfrage einen Zeitraum von zwölf bis vier Stunden vor der erwarteten Ankunft. Es richtet sich an die Berufsschifffahrt und belegt nicht, wie das Verfahren für ein Sportboot abläuft. Das ist vor der Überfahrt bei der Capitaneria di porto oder dem zuständigen USMAF-Büro des Ankunftshafens zu klären.
+Wer aus einem Staat außerhalb der EU nach Italien kommt, etwa aus Albanien, Montenegro, der Türkei oder Tunesien, braucht außerdem die gesundheitsbehördliche Zulassung zum freien Verkehr, die libera pratica sanitaria. Sie wird von den Gesundheitsämtern für Häfen und Flughäfen (USMAF) erteilt. Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) nennt für die Anfrage einen Zeitraum zwischen zwölf und vier Stunden vor der erwarteten Ankunft. Es richtet sich an die Berufsschifffahrt und belegt nicht, wie das Verfahren für ein Sportboot abläuft. Das ist vor der Überfahrt bei der Capitaneria di porto oder dem zuständigen USMAF-Büro des Ankunftshafens zu klären.
 
 ### Ionische Küste Kalabriens südwestlich des Golfs
 
 Südwestlich von Capo Colonne schließt sich die ionische Küste Kalabriens an, von Capo Spartivento bis zum Golf. Sie ist offen und hat kaum Schutz. Brancaleone Marina, Bianco, Bovalino Marina, Ardore Marina und Siderno Marina sind Küstenorte ohne Yachthafen. Vor Bianco liegt dicht unter Land, 1,5 sm nordöstlich, eine Sandbank, vermutlich von Flussschlamm aufgeschüttet. Ankern lässt sich vor Bianco auf 20 m und vor Siderno Marina auf 20 bis 26 m, bei Südost- bis Ostwind steht dort aber schwere See; vor Marina di Gioiosa Ionica ist das Wasser zu tief zum Ankern.
 
-Roccella Ionica, 38°19'N 16°24'E, erkennt man an der Zitadelle mit einem Turm unmittelbar nördlich; aus Nordost oder Südwest wirken beide wie zwei große Burgen. Dicht vor der Küste südwestlich der Stadt liegt ein gefährliches Wrack. Der kleine Hafen nordöstlich der Stadt dient überwiegend Sportbooten; einlaufen dürfen Fahrzeuge bis 2 m Tiefgang. Vor der Stadt liegt guter Ankergrund auf Schlamm. Der Strand wächst aber ständig seewärts, der Grund versandet, und Ortskenntnis ist nötig. Im Winter kann jeder Ankerplatz dieser Küste bei schlechtem Wetter gefährlich werden.
+Roccella Ionica, 38°19′N 16°24′E, erkennt man an der Zitadelle mit einem Turm unmittelbar nördlich; aus Nordost oder Südwest wirken beide wie zwei große Burgen. Dicht vor der Küste südwestlich der Stadt liegt ein gefährliches Wrack. Der kleine Hafen nordöstlich der Stadt dient überwiegend Sportbooten; einlaufen dürfen Fahrzeuge bis 2 m Tiefgang. Vor der Stadt liegt guter Ankergrund auf Schlamm. Der Strand wächst aber ständig seewärts, der Grund versandet, und Ortskenntnis ist nötig. Im Winter kann jeder Ankerplatz dieser Küste bei schlechtem Wetter gefährlich werden.

@@ -1,0 +1,77 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+  - sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: a726a7e49c1b3b71f2e9811d11c49542dfb5f28b
+  digests:
+    sec-01-01-ueberblick: sha256:f44bfe695201d016
+    sec-01-02-punta-alice-und-die-westliche-golfkueste: sha256:bd2317581008a83a
+    sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste: sha256:9959d978516e5278
+  report: editorial/strukturlektorat-golf-von-tarent-2026-12-24.md
+  notes: 0
+- id: pr-002
+  kind: structure
+  scope:
+  - sec-01-03-sibari-trebisacce-und-der-nordwestbogen
+  - sec-01-05-tarent-mar-grande-und-mar-piccolo
+  - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  - sec-01-07-porto-cesareo-und-gallipoli
+  - sec-01-08-ugento-und-leuca
+  date: '2026-12-24'
+  result: failed
+  time: '16:44'
+  commit: a726a7e49c1b3b71f2e9811d11c49542dfb5f28b
+  digests:
+    sec-01-03-sibari-trebisacce-und-der-nordwestbogen: sha256:4c7482ea296df64c
+    sec-01-05-tarent-mar-grande-und-mar-piccolo: sha256:8ee458cea92b6d97
+    sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent: sha256:cd45a8f8b05b95d6
+    sec-01-07-porto-cesareo-und-gallipoli: sha256:3c6a360a8b795be6
+    sec-01-08-ugento-und-leuca: sha256:7a4f2b188ce43905
+  report: editorial/strukturlektorat-golf-von-tarent-2026-12-24.md
+  notes: 6
+- id: pr-003
+  kind: language
+  scope:
+  - ch-01-der-golf-von-tarent-im-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: a726a7e49c1b3b71f2e9811d11c49542dfb5f28b
+  digests:
+    sec-01-01-ueberblick: sha256:f44bfe695201d016
+    sec-01-02-punta-alice-und-die-westliche-golfkueste: sha256:bd2317581008a83a
+    sec-01-03-sibari-trebisacce-und-der-nordwestbogen: sha256:4c7482ea296df64c
+    sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste: sha256:9959d978516e5278
+    sec-01-05-tarent-mar-grande-und-mar-piccolo: sha256:8ee458cea92b6d97
+    sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent: sha256:cd45a8f8b05b95d6
+    sec-01-07-porto-cesareo-und-gallipoli: sha256:3c6a360a8b795be6
+    sec-01-08-ugento-und-leuca: sha256:7a4f2b188ce43905
+  report: editorial/sprachlektorat-schlusskorrektur-golf-von-tarent-2026-12-24.md
+  notes: 0
+- id: pr-004
+  kind: proofreading
+  scope:
+  - ch-01-der-golf-von-tarent-im-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '16:44'
+  commit: a726a7e49c1b3b71f2e9811d11c49542dfb5f28b
+  digests:
+    sec-01-01-ueberblick: sha256:f44bfe695201d016
+    sec-01-02-punta-alice-und-die-westliche-golfkueste: sha256:bd2317581008a83a
+    sec-01-03-sibari-trebisacce-und-der-nordwestbogen: sha256:4c7482ea296df64c
+    sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste: sha256:9959d978516e5278
+    sec-01-05-tarent-mar-grande-und-mar-piccolo: sha256:8ee458cea92b6d97
+    sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent: sha256:cd45a8f8b05b95d6
+    sec-01-07-porto-cesareo-und-gallipoli: sha256:3c6a360a8b795be6
+    sec-01-08-ugento-und-leuca: sha256:7a4f2b188ce43905
+  report: editorial/sprachlektorat-schlusskorrektur-golf-von-tarent-2026-12-24.md
+  notes: 0

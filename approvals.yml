@@ -125,3 +125,24 @@ entries:
   by: chillyconcane
   commit: 9e1b9adbeb05ff36f9b5167d274a25e6c415f946
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=fda16c3ce05338164454ada68920bb7368331c5a50b9c8ea67d91553a3cc7ca1
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-24T16:45:09+00:00'
+  by: chillyconcane
+  commit: 2613bcf3d3e0166c4164945d92e4410e3e99e214
+  note: content_sha256=f44bfe695201d016c752e0227bce38b2297bc84291676eb0e91214a5bb816912
+- kind: section
+  id: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  action: granted
+  at: '2026-12-24T16:45:09+00:00'
+  by: chillyconcane
+  commit: 2613bcf3d3e0166c4164945d92e4410e3e99e214
+  note: content_sha256=bd2317581008a83aefe48519830e42cfd7e91f9c0c44779e99749d10461e539b
+- kind: section
+  id: sec-01-04-die-flussmuendungen-und-die-noerdliche-kueste
+  action: granted
+  at: '2026-12-24T16:45:09+00:00'
+  by: chillyconcane
+  commit: 2613bcf3d3e0166c4164945d92e4410e3e99e214
+  note: content_sha256=9959d978516e5278ca8f03597f0fc870c8ab6d56608d1cb2522af33837668bf2
