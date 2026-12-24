@@ -40,7 +40,7 @@ Etwa 0,2 sm östlich der Ostspitze steht auf einer Untiefe der 1 m hohe Felsen L
 
 #### Feuer
 
-Feuer (alle Stand 2025): Port Abri, Ostmole, Kopf Fl R 4s, Feuerhöhe 5 m, Tragweite 4 sm; Westmole, Kopf Fl G 4s, Feuerhöhe 3 m, Tragweite 4 sm.
+Feuer (alle Stand 2025): Port Abri, Ostmole, Kopf Fl.R 4 s, Feuerhöhe 5 m, Tragweite 4 sm; Westmole, Kopf Fl.G 4 s, Feuerhöhe 3 m, Tragweite 4 sm.
 
 ### Pointe de la Cride
 
@@ -52,7 +52,7 @@ Der kleine Hafen an der Westseite der Bucht liegt hinter einem Wellenbrecher und
 
 #### Feuer
 
-Feuer (alle Stand 2025): Port Bandol Q R, Feuerhöhe 9 m, Tragweite 11 sm, weißer Mast mit rotem Kopf; Jetée Est, Kopf Q G, Feuerhöhe 2 m, Tragweite 4 sm.
+Feuer (alle Stand 2025): Port Bandol, Q.R, Feuerhöhe 9 m, Tragweite 11 sm, weißer Mast mit rotem Kopf; Jetée Est, Kopf Q.G, Feuerhöhe 2 m, Tragweite 4 sm.
 
 #### Hafen Bandol (Stand 12/2026)
 
