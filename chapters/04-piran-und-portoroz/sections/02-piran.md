@@ -2,11 +2,11 @@
 id: sec-04-02-piran
 number: '4.2'
 title: Piran
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Piran
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Lektoratsänderung 24.12.2026 (Q8a, K-09):** Verweis auf die Küste Izola bis Rt Madona (3.3) in der Ansteuerung.
 
+**Lektorat 24.12.2026 (Adria Band 2):** Molenfeuer nach Stilregel `Fl.R 3 s`, `Fl.G 3 s`. marinap.si am 24.12.2026 nicht lesbar (Bot-Prüfung); Hafenangaben bleiben Stand 2011.
+
 ## Manuskript
 
 ### Piran – Überblick
@@ -37,7 +39,7 @@ Piran (italienisch Pirano, 45°32'N, 13°34'E) liegt auf der Halbinsel, die in R
 
 ### Piran – Ansteuerung
 
-Das Feuer auf Rt Madona (45°31,8'N, 13°33,8'E, 4.1) steht an der West- bis Nordwestspitze der Halbinsel. Die Hafeneinfahrt liegt rund 0,3 sm südsüdöstlich davon in 45°31,5'N, 13°34,0'E. Den Kopf der Nordmole bezeichnet Fl R 3s, 7 m, 4 sm von einem roten viereckigen gemauerten Turm, den Kopf der Quermole an der Südseite der Einfahrt Fl G 3s, 7 m, 4 sm von einer grünen Säule (Stand November 2025). Wer von Norden oder Westen kommt, rundet Rt Madona außerhalb des Naturschutzgebiets (siehe unten). Die Küste von Izola bis hierher mit dem Landschaftspark Strunjan beschreibt 3.3.
+Das Feuer auf Rt Madona (45°31,8'N, 13°33,8'E, 4.1) steht an der West- bis Nordwestspitze der Halbinsel. Die Hafeneinfahrt liegt rund 0,3 sm südsüdöstlich davon in 45°31,5'N, 13°34,0'E. Den Kopf der Nordmole bezeichnet Fl.R 3 s, 7 m, 4 sm von einem roten viereckigen gemauerten Turm, den Kopf der Quermole an der Südseite der Einfahrt Fl.G 3 s, 7 m, 4 sm von einer grünen Säule (Stand November 2025). Wer von Norden oder Westen kommt, rundet Rt Madona außerhalb des Naturschutzgebiets (siehe unten). Die Küste von Izola bis hierher mit dem Landschaftspark Strunjan beschreibt 3.3.
 
 ### Piran – Gefahren und Naturschutzgebiet
 
