@@ -28,4 +28,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Betreiber hat die Schifffahrt im Kanal am 03.11.2026 um 06:00 Uhr ausgesetzt, um die abschließenden Arbeiten zur Sicherung der Böschungen auszuführen. Den Termin der Wiedereröffnung will er gesondert bekanntgeben. Beim Abruf am 04.12.2026 war der Kanal gesperrt; die Durchfahrt nach Abschnitt 4.2 ist damit bis auf Weiteres nicht möglich.
+Der Betreiber hat die Schifffahrt im Kanal am 03.11.2026 um 06:00 Uhr ausgesetzt, um die abschließenden Arbeiten zur Sicherung der Böschungen auszuführen. Den Termin der Wiedereröffnung will er gesondert bekanntgeben. Beim Abruf am 04.12.2026 und erneut am 24.12.2026 auf der Betreiberseite war der Kanal gesperrt; ein Wiedereröffnungstermin ist dort nicht genannt. Die Durchfahrt nach Abschnitt 4.2 ist damit bis auf Weiteres nicht möglich.
