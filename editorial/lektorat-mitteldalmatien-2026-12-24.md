@@ -97,7 +97,7 @@ Strukturlektorat bestanden: 27 von 36. Sprachlektorat und Schlusskorrektur: 36 v
 - **S-08 (8.2):** „Im Hafen sind es 3 bis 8 m“ ohne Subjekt (Wassertiefe?); „ohne Reservierung“ ist mehrdeutig (nicht reservierbar oder nicht nötig).
 - **S-09 (1.1):** „Um das Kap läuft starker Strom“ neben 0,5 kn (bis 1 kn bei Ebbe); „stark“ passt kaum zu den Zahlen.
 - **S-10 (6.4):** „nach Süd und Südwest offen“ → „nach Süden und Südwesten offen“.
-- **S-11 (7.3):** Der Abschnitt beginnt mit einem Boraßsatz zu „Stari Grad und Jelsa“ ohne Ortseinführung; Stari Grad gehört zu 7.1.
+- **S-11 (7.3):** Der Abschnitt beginnt mit einem Borasatz zu „Stari Grad und Jelsa“ ohne Ortseinführung; Stari Grad gehört zu 7.1.
 - **S-12 (8.4):** „ist die Fahrt verboten“ → „ist das Befahren verboten“; der Zusatz „Vis war bis 1989 militärisches Sperrgebiet für Ausländer“ ist Landeskunde nahe an einer Anekdote; kürzen oder streichen, wenn der Platz fehlt.
 
 ## Fachfragen für den INITIAL-Issue (hier nicht entschieden)
