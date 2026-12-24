@@ -26,13 +26,15 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.17, S. 125; 7.20, S. 126; 7.21, S. 126–127; Feuer Pub. 113 (Nov. 2025) Nr. 14781, 14784, 14788. Brückenfeuer mit Racon nicht in Pub. 113 gefunden; Nachlauf. Keine Freigabe.
 
+**Q8.2 24.12.2026:** Brückenbetreiber GEFYRA (gefyra.gr) und Hafenseiten: keine Durchfahrtshöhen je Brückenfeld und keine Sportbootregeln veröffentlicht; Hinweise aus Segelforen (UKW 14, Anmeldung rund 5 sm vor der Brücke) sind nicht amtlich und nicht übernommen. Als nicht belegt gekennzeichnet; Befund b-005 entschieden.
+
 ## Manuskript
 
 Die Meerenge von Rio–Antirrio verbindet den Golf von Patras mit dem Golf von Korinth. Im Fahrwasser beträgt die Mindesttiefe 27 m.
 
 Bei Springzeit erreicht der Gezeitenstrom 2 kn; Stärke und Richtung hängen aber vom Wind ab. Meist setzt der Strom bei Flut nach Ost und bei Ebbe nach West. Bei starkem Wind kann der aus dem Golf von Korinth auslaufende Ebbstrom in der Mitte der Enge 3,5 kn, an den Seiten 5 kn erreichen; östlich der Enge lässt er nach.
 
-Eine Brücke überspannt die Enge zwischen Kap Rio und Kap Antirrio. In der Mitte beträgt die Durchfahrtshöhe 45 m; ein Feuer mit Racon kennzeichnet sie. Die Durchfahrt ist meldepflichtig (Abschnitt 3.2).
+Eine Brücke überspannt die Enge zwischen Kap Rio und Kap Antirrio. In der Mitte beträgt die Durchfahrtshöhe 45 m; ein Feuer mit Racon kennzeichnet sie. Die Durchfahrt ist meldepflichtig (Abschnitt 3.2). Durchfahrtshöhen je Brückenfeld und Regeln für Sportboote sind amtlich nicht belegt (Stand 12/2026); das Feuer mit Racon ließ sich in der Feuerliste Pub. 113 (2025) nicht finden.
 
 ### Kap Rio
 
