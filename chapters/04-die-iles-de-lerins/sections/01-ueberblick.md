@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Sainte-Marguerite und Saint-Honorat liegen auf einer weit südwärts reichenden felsigen Bank mit weniger als 5 m. Vor dem Nordwestende Sainte-Marguerites zieht eine Untiefe mit weniger als 2 m vor; weiter nordwestlich bricht bei Südwind See über einer 8,6-m-Stelle. Saint-Honorat ist östlich von Felsen und Inselchen umgeben. Das südliche Bankende ist markiert. Zitadelle, Abtei und das schlossartige Gebäude an der Südküste sind die beschriebenen Landmarken.
+Sainte-Marguerite und Saint-Honorat liegen auf einer weit südwärts reichenden felsigen Bank mit weniger als 5 m. Vor dem Nordwestende Sainte-Marguerites zieht eine Untiefe mit weniger als 2 m vor; weiter nordwestlich bricht bei Südwind See über einer 8,6-m-Stelle. Das Ostende Saint-Honorats ist von Felsen und Inselchen umgeben. Das südliche Bankende ist markiert. Zitadelle, Abtei und das schlossartige Gebäude an der Südküste sind die beschriebenen Landmarken.

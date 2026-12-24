@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Dramont bildet ein hohes rötliches Kliff mit alter Signalstation. Vor seiner Südostseite liegen Felsen und Inselchen. Westlich steht auf der Île d’Or ein auffälliger quadratischer Turm; ein Felsrücken mit überspültem Hindernis zieht südwestlich vor. Agay öffnet sich zwischen Dramont und Baumette. Die NGA nennt guten Halt über Schlamm und Seegras, Schutz gegen Mistral und Offenheit gegen Südost; seewärtige Dünung kann einlaufen. Genannt werden 15 bis 16 m westlich Baumette sowie 7 bis 8 m am Buchtscheitel.
+Dramont bildet ein hohes rötliches Kliff mit alter Signalstation. Vor seiner Südostseite liegen Felsen und Inselchen. Westlich steht auf der Île d’Or ein auffälliger quadratischer Turm; ein Felsrücken mit überspültem Hindernis zieht südwestlich vor. Agay öffnet sich zwischen Dramont und Baumette. Die NGA nennt guten Halt über Schlamm und Seegras, Schutz gegen Mistral und Offenheit gegen Südost; seewärtige Dünung kann einlaufen. Genannt werden Ankertiefen von 15 bis 16 m westlich Baumette sowie von 7 bis 8 m am Buchtscheitel.

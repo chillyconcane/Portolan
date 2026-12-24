@@ -26,7 +26,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Hafen wird durch zwei breite Molen geschützt. Die 60 m breite Einfahrt ist an ihrer Nordseite versandungsanfällig. Nordwestwind erzeugt kurze, unruhige See im Hafen; Südwind schickt starke Brandung hinein. Die NGA bezeichnet ihn bei schlechtem Wetter zeitweise als unzugänglich. Kirchenkuppel und quadratischer Uhrturm helfen bei der Erkennung. Die umfangreichen Voranmelde- und Tiefgangsangaben der Quelle gelten als Stand Juli 2025 und sind mit dem jeweiligen Hafenbetrieb abzugleichen.
+Der Hafen wird durch zwei breite Molen geschützt. Die 60 m breite Einfahrt ist an ihrer Nordseite versandungsanfällig. Nordwestwind erzeugt kurze, unruhige See im Hafen; Südwind schickt starke Brandung hinein. Die NGA bezeichnet den Hafen bei schlechtem Wetter zeitweise als unzugänglich. Kirchenkuppel und quadratischer Uhrturm helfen bei der Erkennung. Die umfangreichen Voranmelde- und Tiefgangsangaben der Quelle gelten als Stand Juli 2025 und sind mit dem jeweiligen Hafenbetrieb abzugleichen.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

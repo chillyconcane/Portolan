@@ -24,4 +24,4 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der Golf liegt zwischen Pointe de l’Aiguille und Croisette. Im Westen laufen die Gebirgsausläufer in den Piton San Peyre aus; im Osten liegt Cannes. Die NGA beschreibt Théoule, La Napoule und Anlagen an der Siagne-Mündung als Kleinfahrzeughäfen. Der nautisch wichtige Übergang vom felsigen Westufer zur niedrigen Flussmündung verlangt eine eindeutige Unterscheidung der Einfahrten.
+Der Golf liegt zwischen Pointe de l’Aiguille und Cap de la Croisette. Im Westen laufen die Gebirgsausläufer in den Piton San Peyre aus; im Osten liegt Cannes. Die NGA beschreibt Théoule, La Napoule und Anlagen an der Siagne-Mündung als Kleinfahrzeughäfen. Der nautisch wichtige Übergang vom felsigen Westufer zur niedrigen Flussmündung verlangt eine eindeutige Unterscheidung der Einfahrten.
