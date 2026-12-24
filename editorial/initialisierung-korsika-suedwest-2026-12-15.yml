@@ -30,14 +30,14 @@ befunde:
   schweregrad: gering
   befund: 'Pflichtzufahrt Ajaccio: Quelle verweist auf Abschn. 11.1; Grenzen, Meldekanal und Gültigkeit für Yachten nicht
     geprüft.'
-  richtung: Mit Abschn. 11.1 und aktueller Préfecture-maritime-Regel abgleichen.
+  richtung: 'Mit Abschn. 11.1 und aktueller Préfecture-maritime-Regel abgleichen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 11.27) nennt für Ajaccio keine Pflichtzufahrt für Yachten; Abschn. 11.1 und die aktuelle Regel der Préfecture maritime liegen nicht vor.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-03-02-lava-und-sagone
   art: fakt
   schweregrad: gering
   befund: Hafen Cargèse nur über Feuer beschrieben (Liegeplätze, Tiefen fehlen).
-  richtung: Hafenangaben Cargèse ergänzen.
+  richtung: 'Hafenangaben Cargèse ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 11.31) beschreibt Cargèse nur als Dorf mit Türmen und dem Riff Marifaja, nicht den Hafen; Liegeplätze und Tiefen nicht ermittelt.'
-  status: offen
+  status: entschieden
