@@ -104,3 +104,15 @@ Korrekturen in der Korrekturschleife: Mattinata „innen ganz mit Kaje“ → �
 | 7.4 Manfredonia bis Testa del Gargano | bestanden | ausreichend | bestanden | bestanden |
 
 Strukturlektorat bestanden: 27 von 27. Kein Abschnitt wird geschlossen: Die Faktenpunkte im INITIAL-Issue #1313 sind offen (b-001 zweite Quelle je Hafen, b-002, b-008, Fachabgleich mit Behörden- und Betreiberseiten). Kein Eintrag in `approvals.yml`.
+
+## Nachtrag 24.12.2026, abends: Abschluss
+
+Hinweis S-07 (7.2) umgesetzt: „Die ganze Küste erkennt man …“ → „Die Küste erkennt man …“. Prüfungen in `editorial/checks.yml` eingetragen (pr-001 bis pr-006).
+
+Geschlossen nach Peters Regel vom 23.12.2026 und seiner Freigabe für Apulien (24.12.2026): 15 Abschnitte ohne offene Hinweise und ohne offene Faktenpunkte: 1.1, 2.1, 3.1, 3.2, 4.3, 4.4, 5.1, 5.3, 5.5, 6.1, 6.3, 6.4, 7.1, 7.2, 7.4.
+
+Weiter offen (verhindern das Schließen):
+- 1.3: Befund b-203 (Tricase, Castro); 2.3: Befund b-204 (San Cataldo).
+- S-01 Lotsenpflicht „ab“ oder „über 500 BRZ“: 2.2, 3.3, 5.2, 6.2, 6.5, 7.3.
+- S-02 (2.2), S-03 (4.1), S-04 (4.2), S-05 (5.4), S-06 (1.2).
+- Kein Kapitel geschlossen: Jedes Kapitel enthält mindestens einen offenen Abschnitt.

@@ -2,11 +2,11 @@
 id: sec-07-02-margherita-di-savoia-bis-zapponeta
 number: '7.2'
 title: Margherita di Savoia bis Zapponeta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Margherita di Savoia bis Zapponeta
@@ -37,6 +37,6 @@ Bei gutem Wetter ankert man etwa 1 sm vor der Kanaleinfahrt auf 11 bis 13 m übe
 
 ### Zapponeta
 
-Zapponeta, 9 sm NW von Margherita di Savoia, fällt mit seinen Häusern und rot gedeckten Schuppen am Strand auf. Landeinwärts liegen das Dorf Trinitapoli mit auffälliger Kuppel, 3 sm westlich von Margherita di Savoia, und das höher gelegene San Ferdinando, 6 sm SW. Die ganze Küste erkennt man an den Masten einer Seilbahn, die Salz von Margherita di Savoia nach Barletta bringt.
+Zapponeta, 9 sm NW von Margherita di Savoia, fällt mit seinen Häusern und rot gedeckten Schuppen am Strand auf. Landeinwärts liegen das Dorf Trinitapoli mit auffälliger Kuppel, 3 sm westlich von Margherita di Savoia, und das höher gelegene San Ferdinando, 6 sm SW. Die Küste erkennt man an den Masten einer Seilbahn, die Salz von Margherita di Savoia nach Barletta bringt.
 
 Zwischen Manfredonia und Zapponeta liegen etwa 1 sm vor der Küste Betonblöcke gegen illegale Schleppnetzfischerei, in einem Gebiet von etwa 7 sm Länge und 2 sm Breite, das sechs befeuerte Tonnen bezeichnen.
