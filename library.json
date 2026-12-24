@@ -130,8 +130,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:44:47Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T15:29:33+01:00",
+      "last_commit": "Merge pull request #3364 from chillyconcane/claude/q8a-das-revier-im-ueberblick",
       "editions": [],
       "last_edition": null,
       "jobs": {
@@ -3017,7 +3017,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1992,
+        "words": 2151,
         "sections": {
           "total": 8,
           "open": 0,
@@ -3064,13 +3064,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 2151,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:49:54Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T15:29:38+01:00",
+      "last_commit": "Merge pull request #3366 from chillyconcane/claude/q8a-bonifacio",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3670,8 +3680,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-24T12:50:59Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T15:29:41+01:00",
+      "last_commit": "Merge pull request #3367 from chillyconcane/claude/q8a-genua",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -3861,8 +3871,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:51:20Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T15:29:43+01:00",
+      "last_commit": "Merge pull request #3368 from chillyconcane/claude/q8a-lig-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -5245,8 +5255,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:54:03Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T15:29:46+01:00",
+      "last_commit": "Merge pull request #3369 from chillyconcane/claude/q8a-ostalgerien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -7167,7 +7177,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2258,
+        "words": 2346,
         "sections": {
           "total": 8,
           "open": 0,
@@ -7214,13 +7224,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 2346,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:57:30Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T15:29:49+01:00",
+      "last_commit": "Merge pull request #3370 from chillyconcane/claude/q8a-attika",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -7515,7 +7535,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5317,
+        "words": 5513,
         "sections": {
           "total": 14,
           "open": 0,
@@ -7572,13 +7592,23 @@
               "written": 14,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 5513,
+            "sections": {
+              "total": 14,
+              "open": 0,
+              "written": 14,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T12:58:07Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.0 (e25b012)",
+      "updated_at": "2026-12-24T15:29:52+01:00",
+      "last_commit": "Merge pull request #3371 from chillyconcane/claude/q8a-saronischer-golf",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -12986,7 +13016,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 12054,
+        "words": 12063,
         "sections": {
           "total": 38,
           "open": 0,
@@ -13116,7 +13146,7 @@
           },
           {
             "date": "2026-12-24",
-            "words": 12054,
+            "words": 12063,
             "sections": {
               "total": 38,
               "open": 0,
@@ -13129,14 +13159,14 @@
       },
       "pending": 0,
       "open_pulls": {
-        "total": 2,
+        "total": 1,
         "changes": 0,
         "chat": 0,
-        "claude": 1,
+        "claude": 0,
         "other": 1
       },
-      "updated_at": "2026-12-24T13:22:40Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T15:29:30+01:00",
+      "last_commit": "Merge pull request #3363 from chillyconcane/claude/q8a-triest-4-3",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -13695,8 +13725,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T13:23:55Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-24T15:29:35+01:00",
+      "last_commit": "Merge pull request #3365 from chillyconcane/claude/q8a-test-sueddalmatien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
