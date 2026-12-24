@@ -21,9 +21,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Marina Aschkelon: Liegeplätze und Tiefen nicht belegt; Sicherheitszone der Gasplattform nur nach Seglerbericht.'
-  richtung: 'Nachlauf: Marina Aschkelon.'
+  richtung: 'Nachlauf: Marina Aschkelon. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026) beschreibt nur das Ölterminal; zur Marina nennt keine amtliche Quelle Liegeplätze oder Tiefen. Nichtamtliche Verzeichnisse widersprechen sich (max. Tiefgang 4 m bzw. 6 m, 600 Liegeplätze, Einfahrt bei Wind und Dünung schwierig laut Noonsite) und sind deshalb nicht übernommen. Sicherheitszone der Gasplattform weiter nur nach Seglerberichten.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -36,6 +36,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 6 Orte ohne Position (u. a. Gaza, Kap Karmel, Rosch haNikra, Mari-B).
-  richtung: Positionen im Korrekturlauf ergänzen (Mari-B 31°44′N 34°18′E aus Pub. 140).
+  richtung: 'Positionen im Korrekturlauf ergänzen (Mari-B 31°44′N 34°18′E aus Pub. 140). Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Teilweise erledigt (23.12.2026): Positionen Gaza, Kap Karmel, Rosch haNikra und Mari-B aus Pub. 132 (2026) und Pub. 140 ergänzt. Nicht ermittelt: Marina Aschdod und Nahariyya; Pub. 132 nennt für Nahariyya nur ''4,5 sm S von Ras en Naqurah'' und für die Marina Aschdod keine Koordinate, Seekarte oder OSM nötig.'
-  status: offen
+  status: entschieden
