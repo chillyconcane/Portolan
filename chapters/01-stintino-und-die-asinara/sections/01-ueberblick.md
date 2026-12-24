@@ -70,3 +70,7 @@ Der kleine Ort Stintino liegt 1 sm südlich von Punta Negra und hat mehrere auff
 #### Feuer
 
 Feuer (alle Stand 2025): Isola Asinara, Punta della Scorno Fl(4) W 20s, Feuerhöhe 80 m, Tragweite 16 sm; Rada della Reale Fl WR 5s, Feuerhöhe 11 m, Tragweite weiß 7 sm; Passaggio dei Fornelli Fl WRG 3s, Feuerhöhe 6 m, Tragweite weiß 6 sm; Punta Salippi Fl WRG 3s, Feuerhöhe 6 m, Tragweite weiß 5 sm; Stintino Fl R 4s, Feuerhöhe 6 m, Tragweite 4 sm; Molenkopf Fl G 4s, Feuerhöhe 6 m, Tragweite 8 sm.
+
+### Bojenfelder und Zugang
+
+Der Park hat fünf Bojenfelder an der Ostseite der Insel, von Süden nach Norden: Fornelli, Cala Reale mit Lazzaretto, Punta Trabuccato mit Cala delle Barche Napoletane, Cala del Bianco mit Ponte Bianco und Cala d'Oliva. Vor dem Einlaufen in den Meeresschutzbereich ist eine Anmeldung Pflicht. Die Zone A der Vollreserve darf weder unter Segel noch unter Motor befahren werden. Mit dem Beiboot dürfen nur die Hauptmolen von Cala d'Oliva und Cala Reale angelaufen werden. Der Zugang zur Insel ist nach dem Disciplinare 2026 nur an den Molen von Fornelli, Cala Reale und Cala d'Oliva erlaubt. Vor Cala Reale reicht eine Untiefe mit aufragenden Felsen von der großen Leuchtbake fast eine Meile nach Südosten.
