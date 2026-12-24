@@ -384,7 +384,6 @@ entries:
   by: chat
   commit: fcd5725b6974c447a8692eef2b5bb6cb480dd113
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
-
 - kind: writing
   id: sec-02-01-ueberblick
   action: granted
@@ -510,3 +509,17 @@ entries:
   by: chillyconcane
   commit: 38b8c6bacc0f86ac95d8640487998a7a8d8d8ef2
   note: content_sha256=3c44b464e565309ef39790e0a73c51771cfdc014e32a2305f2837a307b0de2cf
+- kind: section
+  id: sec-05-03-einreise-und-papiere
+  action: revoked
+  at: '2026-12-24T15:19:56Z'
+  by: claude
+  commit: a0ea48cf216c93826ef1f090812eaddfce5448fb
+  note: 'Q7 E12: Text ergänzt, Abschnittsfreigabe zurückgenommen'
+- kind: chapter
+  id: ch-05-formalitaeten-in-frankreich
+  action: revoked
+  at: '2026-12-24T15:19:56Z'
+  by: claude
+  commit: a0ea48cf216c93826ef1f090812eaddfce5448fb
+  note: 'Q7 E12: Text ergänzt, Kapitelfreigabe zurückgenommen'

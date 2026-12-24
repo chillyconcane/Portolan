@@ -197,7 +197,7 @@ structure:
     public: true
     title: Formalitäten in Frankreich
     path: chapters/05-formalitaeten-in-frankreich
-    status: approved
+    status: in_progress
     sections:
     - id: sec-05-01-ueberblick
       public: true
