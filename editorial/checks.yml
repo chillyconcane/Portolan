@@ -70,3 +70,81 @@ checks:
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   note: Q4.3 Vollbehandlung 24.12.2026
   notes: 10
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-bandol-und-bendor
+  - sec-03-01-ueberblick
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 41b2d4e6ec947e00eb70b99d9e60c286eb987ea8
+  digests:
+    sec-01-01-ueberblick: sha256:4f2809591f41c93d
+    sec-02-01-ueberblick: sha256:e7709ed62b7c5b87
+    sec-02-02-bandol-und-bendor: sha256:8e4daeee34a568c3
+    sec-03-01-ueberblick: sha256:8ef9456d7772c506
+    sec-03-02-le-brusc-embiez-und-rouveau: sha256:ba5697c0daa05615
+  report: editorial/lektorat-umsetzung-q4-4-2026-12-24.md
+  note: Q4.4 Vollbehandlung 24.12.2026
+  notes: 0
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-02-reede-und-haltegrund
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:19'
+  commit: 41b2d4e6ec947e00eb70b99d9e60c286eb987ea8
+  digests:
+    sec-01-02-reede-und-haltegrund: sha256:3141de4077a671ec
+  report: editorial/lektorat-umsetzung-q4-4-2026-12-24.md
+  note: Q4.4 Vollbehandlung 24.12.2026
+  notes: 1
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-bandol-und-bendor
+  - sec-03-01-ueberblick
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  - sec-01-02-reede-und-haltegrund
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 41b2d4e6ec947e00eb70b99d9e60c286eb987ea8
+  digests:
+    sec-01-01-ueberblick: sha256:4f2809591f41c93d
+    sec-01-02-reede-und-haltegrund: sha256:3141de4077a671ec
+    sec-02-01-ueberblick: sha256:e7709ed62b7c5b87
+    sec-02-02-bandol-und-bendor: sha256:8e4daeee34a568c3
+    sec-03-01-ueberblick: sha256:8ef9456d7772c506
+    sec-03-02-le-brusc-embiez-und-rouveau: sha256:ba5697c0daa05615
+  report: editorial/lektorat-umsetzung-q4-4-2026-12-24.md
+  note: Q4.4 Vollbehandlung 24.12.2026
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-und-haltegrund
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-le-brusc-embiez-und-rouveau
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 41b2d4e6ec947e00eb70b99d9e60c286eb987ea8
+  digests:
+    sec-01-01-ueberblick: sha256:4f2809591f41c93d
+    sec-01-02-reede-und-haltegrund: sha256:3141de4077a671ec
+    sec-02-01-ueberblick: sha256:e7709ed62b7c5b87
+    sec-03-01-ueberblick: sha256:8ef9456d7772c506
+    sec-03-02-le-brusc-embiez-und-rouveau: sha256:ba5697c0daa05615
+  report: editorial/lektorat-umsetzung-q4-4-2026-12-24.md
+  note: Q4.4 Vollbehandlung 24.12.2026
+  notes: 0

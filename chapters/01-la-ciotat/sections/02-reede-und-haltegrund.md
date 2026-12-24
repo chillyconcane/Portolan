@@ -28,16 +28,17 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Regeln für große Fahrzeuge nach Anordnung 099/2021 (hebt 11/2021 auf) und Parc national; Grenzen nicht belegt. Registerort pl-haltegrund trägt bereits den Namen „Rade de Ceyreste“ (nur die technische Kennung bleibt). Keine Freigabe.
 
+**Umsetzung Q4.4 24.12.2026 (Stufe gering):** Doppelte Nennung der Pflichtzonen im Absatz „Beschränkungen“ durch einen Verweis ersetzt, Ortsüberschrift auf die ganze Bucht erweitert (Ortsregister pl-haltegrund mitgeführt). Befund b-004 erledigt. Keine inhaltliche Änderung. Keine Freigabe.
+
 ## Manuskript
 
-### Rade de Ceyreste
+### Baie de la Ciotat und Rade de Ceyreste
 
 Die Bucht hat schlechten Haltegrund aus Schlamm und Seegras; bei starkem Wind vertreibt man leicht. Man ankert innerhalb von 0,3 sm vor der Küste, um möglichst viel Schutz vom Land zu haben und dem steilen Abfall des Grundes weiter draußen auszuweichen. Ein guter Ankerplatz liegt etwa 0,3 sm nordöstlich der Hafeneinfahrt, ein weiterer auf 14 m in der Rade de Ceyreste, etwa 0,7 sm nordöstlich der Einfahrt.
 
 #### Beschränkungen
 
-Beschränkte Ankerflächen liegen auf 43°10′13,2″N 5°37′49,2″E und 43°09′46,8″N 5°40′00,0″E, ein Hindernis auf 43°10′18,0″N 5°38′01,2″E. Für große Fahrzeuge weist der Nationalpark der Calanques in La Ciotat und Saint-Cyr eigene Pflichtzonen aus (Abrufstand 04.12.2026).
-
+Beschränkte Ankerflächen liegen auf 43°10′13,2″N 5°37′49,2″E und 43°09′46,8″N 5°40′00,0″E, ein Hindernis auf 43°10′18,0″N 5°38′01,2″E. Die Regeln für große Fahrzeuge und die Pflichtzonen des Nationalparks stehen im folgenden Block.
 
 #### Regeln für große Fahrzeuge und Pflichtzonen (Stand 12/2026)
 

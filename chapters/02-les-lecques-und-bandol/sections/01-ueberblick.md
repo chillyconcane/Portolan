@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Häfen Les Lecques nach Stadt Saint-Cyr-sur-Mer und Hello Nautic. Keine Freigabe.
 
+**Umsetzung Q4.4 24.12.2026 (Stufe gering):** Hafenblock von der Baie de la Moutte zum Ort Les Lecques verschoben, Wortlaut unverändert (b-001). Keine Freigabe.
+
 ## Manuskript
 
 ### Les Lecques
@@ -35,6 +37,11 @@ Der Port des Lecques im Nordostteil der Baie de la Ciotat besteht aus zwei Becke
 #### Feuer
 
 Feuer (alle Stand 2025): Südwellenbrecher, Südwestkopf Iso.G 4 s, Feuerhöhe 10 m, Tragweite 6 sm; Knick Q.R, Feuerhöhe 8 m, Tragweite 4 sm; Gegenmole, Kopf Iso.R 4 s, Feuerhöhe 3 m, Tragweite 3 sm.
+
+#### Hafen Les Lecques (Stand 12/2026)
+
+Die Angaben stammen von der Gemeinde und aus einem Hafenverzeichnis, nicht aus amtlichen Hafenvorschriften. Der neue Hafen hat 434 Liegeplätze für Boote von 6 bis 15 m, ist täglich von 7 bis 20 Uhr besetzt und hält ständig Wache auf UKW 9 (Tel. +33 4 94 26 21 98). Der alte Hafen hat 200 Liegeplätze, davon 40 für Gäste; im Sommer ist er von Montag bis Samstag besetzt (8 bis 12 und 13.30 bis 17.30 Uhr), von Oktober bis April nur donnerstagvormittags. Die Stadt Saint-Cyr-sur-Mer führt beide Häfen.
+(Stadt Saint-Cyr-sur-Mer, „Ports“; Hello Nautic; Abruf 24.12.2026.)
 
 ### Les Beaumelles
 
@@ -51,10 +58,3 @@ Die Spitze ist an ihren 29 m hohen weißen Kliffs zu erkennen, die vom höheren 
 ### Baie de la Moutte
 
 Die von auffälligen rötlichen Kliffs gesäumte Bucht öffnet sich zwischen der Pointe du Deffend und der Pointe des Engraviers, 1,2 sm südöstlich. 0,2 sm südöstlich der Pointe des Engraviers liegt die 18 m hohe Île Rousse. In der Bucht liegt eine Landefläche für Wasserflugzeuge, die die Seekarte zeigt.
-
-#### Häfen der Baie de la Ciotat (Stand 12/2026)
-
-Die Angaben stammen aus Hafenführern, Betreiber- und Gemeindeseiten, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
-
-**Les Lecques (Saint-Cyr-sur-Mer):** Der neue Hafen hat 434 Liegeplätze für Boote von 6 bis 15 m, ist täglich von 7 bis 20 Uhr besetzt und hält ständig Wache auf UKW 9 (Tel. +33 4 94 26 21 98). Der alte Hafen hat 200 Liegeplätze, davon 40 für Gäste; im Sommer ist er von Montag bis Samstag besetzt (8 bis 12 und 13.30 bis 17.30 Uhr), von Oktober bis April nur donnerstagvormittags. Die Stadt Saint-Cyr-sur-Mer führt beide Häfen.
-(Stadt Saint-Cyr-sur-Mer, „Ports“; Hello Nautic; Abruf 24.12.2026.)

@@ -4,69 +4,99 @@ befunde:
   abschnitt: book
   art: aufbau
   schweregrad: mittel
-  befund: Die Hafenblöcke „Stand 12/2026“ stehen als `####` unter fremden `###`-Orten (2.1 unter Baie de la Moutte, 3.1 nach Minengebiet unter La Coudoulière, 3.2 unter Cap Sicié); in 3.2 ist der Bezug des ersten Absatzes erst nach der Korrektur klar.
-  richtung: Beim Umsetzen (Q4.4) je Hafenort einen eigenen Ort (`###`) mit Eintrag im Ortsregister anlegen oder den Hafenblock unter den passenden Ort setzen.
-  status: offen
+  befund: Die Hafenblöcke „Stand 12/2026“ stehen als `####` unter fremden `###`-Orten (2.1 unter Baie de la Moutte, 3.1 nach
+    Minengebiet unter La Coudoulière, 3.2 unter Cap Sicié); in 3.2 ist der Bezug des ersten Absatzes erst nach der Korrektur
+    klar.
+  richtung: 'Beim Umsetzen (Q4.4) je Hafenort einen eigenen Ort (`###`) mit Eintrag im Ortsregister anlegen oder den Hafenblock
+    unter den passenden Ort setzen. Umsetzung Q4.4: Hafenblöcke unter die eigenen Orte gestellt (Les Lecques, Sanary-sur-Mer,
+    La Coudoulière, Le Brusc, Île des Embiez); die Orte stehen bereits im Ortsregister.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: 'UKW und Lotsenposition: Der Text nennt für den Hafen Kanal 8 (Berichtigungsstand 2026), der Hafenblock sagt „alle Capitainerien führen Kanal 9“ (Pub. 131 2025 nennt für den Hafen Kanal 9). Die Lotsenposition steht mit 5°38,6′E im Text, Pub. 131 (2025) nennt 5°38,5′E; Grundlage ist die Abgleichsfassung 2026, nicht im Wortlaut gegengelesen.'
-  richtung: 'Im Nachlauf klarstellen: Kanal 8 gilt für Hafenbehörde und Lotsen, Kanal 9 für die Capitaineries; Position gegen die Abgleichsfassung 2026 (PDF-S. 193–194) prüfen.'
-  status: offen
+  befund: 'UKW und Lotsenposition: Der Text nennt für den Hafen Kanal 8 (Berichtigungsstand 2026), der Hafenblock sagt „alle
+    Capitainerien führen Kanal 9“ (Pub. 131 2025 nennt für den Hafen Kanal 9). Die Lotsenposition steht mit 5°38,6′E im Text,
+    Pub. 131 (2025) nennt 5°38,5′E; Grundlage ist die Abgleichsfassung 2026, nicht im Wortlaut gegengelesen.'
+  richtung: 'Im Nachlauf klarstellen: Kanal 8 gilt für Hafenbehörde und Lotsen, Kanal 9 für die Capitaineries; Position gegen
+    die Abgleichsfassung 2026 (PDF-S. 193–194) prüfen. Umsetzung Q4.4: Abgleichsfassung 2026 (9.31, PDF-S. 194) bestätigt
+    Kanal 8 und 43°09,6′N 5°38,6′E; Text nennt Kanal 8 für Hafen und Lotsen, Kanal 9 für die Capitainerien.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: aufbau
   schweregrad: mittel
-  befund: 'Ausführlichkeit 1.1: strecken. Es fehlen belegbare Angaben der Pub. 131 und List of Lights: Werfthafen (Kai 1.610 m, Tiefen 1,3 bis 7,6 m, Schiffe bis 380 m, private Werftlotsen; 9.31), Feuer 6724 Bassin des Capucins (Fl(3)R 6 s, 7 m, 4 sm) und 6704 Banc de la Cassidaigne (Fl(2)W 6 s, 18 m, 7 sm).'
-  richtung: Belegbare Angaben ergänzen, nie Fülltext (Q4.4).
-  status: offen
+  befund: 'Ausführlichkeit 1.1: strecken. Es fehlen belegbare Angaben der Pub. 131 und List of Lights: Werfthafen (Kai 1.610
+    m, Tiefen 1,3 bis 7,6 m, Schiffe bis 380 m, private Werftlotsen; 9.31), Feuer 6724 Bassin des Capucins (Fl(3)R 6 s, 7
+    m, 4 sm) und 6704 Banc de la Cassidaigne (Fl(2)W 6 s, 18 m, 7 sm).'
+  richtung: 'Belegbare Angaben ergänzen, nie Fülltext (Q4.4). Umsetzung Q4.4: Werfthafen, Werftlotsen, Lotsenanforderung,
+    Feuer 6724 und 6704 ergänzt.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-01-02-reede-und-haltegrund
   art: aufbau
   schweregrad: gering
-  befund: 'Die Pflichtzonen des Nationalparks stehen zweimal (Absatz „Beschränkungen“ und Block „Regeln für große Fahrzeuge“); die Überschrift „Rade de Ceyreste“ steht für die ganze Baie de la Ciotat, während der Absatz auch La Ciotat selbst meint.'
-  richtung: 'Doppelung im Absatz „Beschränkungen“ streichen (Verweis auf den Block genügt); Überschrift in „Ankern in der Baie de la Ciotat“ ändern, sofern das Ortsregister (pl-haltegrund) mitgeführt wird (Q4.4).'
-  status: offen
+  befund: Die Pflichtzonen des Nationalparks stehen zweimal (Absatz „Beschränkungen“ und Block „Regeln für große Fahrzeuge“);
+    die Überschrift „Rade de Ceyreste“ steht für die ganze Baie de la Ciotat, während der Absatz auch La Ciotat selbst meint.
+  richtung: 'Doppelung im Absatz „Beschränkungen“ streichen (Verweis auf den Block genügt); Überschrift in „Ankern in der
+    Baie de la Ciotat“ ändern, sofern das Ortsregister (pl-haltegrund) mitgeführt wird (Q4.4). Umsetzung Q4.4: Doppelung durch
+    Verweis ersetzt, Überschrift „Baie de la Ciotat und Rade de Ceyreste“, research/ortsunterabschnitte.yml mitgeführt.'
+  status: erledigt
 - id: b-005
   abschnitt: sec-02-02-bandol-und-bendor
   art: aufbau
   schweregrad: gering
-  befund: 'Ort „Baie de Bandol“ hat nur einen Satz (Vorprüfung: unter 25 Wörtern); Pub. 131 gibt dazu nicht mehr her. Das Feuer Port Bandol (6744) hat laut List of Lights Sektoren (rot 003° bis 351°, weiß 351° bis 003°), im Text fehlen sie; die Angabe ist im Auszug unsicher.'
-  richtung: 'Kein Strecken möglich („knapp, Quellen ausgeschöpft“). Sektoren der Feuer 6744 gegen die List of Lights im Original prüfen und bei Bestätigung ergänzen.'
-  status: offen
+  befund: 'Ort „Baie de Bandol“ hat nur einen Satz (Vorprüfung: unter 25 Wörtern); Pub. 131 gibt dazu nicht mehr her. Das
+    Feuer Port Bandol (6744) hat laut List of Lights Sektoren (rot 003° bis 351°, weiß 351° bis 003°), im Text fehlen sie;
+    die Angabe ist im Auszug unsicher.'
+  richtung: 'Kein Strecken möglich („knapp, Quellen ausgeschöpft“). Sektoren der Feuer 6744 gegen die List of Lights im Original
+    prüfen und bei Bestätigung ergänzen. Umsetzung Q4.4: knapp, Quellen ausgeschöpft. Rohzeile Pub. 113 Nr. 6744 nennt Q.R.
+    mit Sektoren R 003°–351°, W 351°–003°; Kennung und weißer Sektor widersprechen sich, daher nicht übernommen.'
+  status: entschieden
 - id: b-006
   abschnitt: sec-03-01-ueberblick
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit 3.1: strecken (klein). Das Feuer 6766 Sanary, Gegenmole (Fl(2)G 6 s, 2 m, 2 sm) fehlt.'
-  richtung: Belegbare Angabe ergänzen (Q4.4).
-  status: offen
+  richtung: 'Belegbare Angabe ergänzen (Q4.4). Umsetzung Q4.4: Feuer 6766 ergänzt.'
+  status: erledigt
 - id: b-007
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: 'Gastliegeplätze Sanary: Der Text nennt Reservierung 48 Stunden vorab über ein Formular und höchstens zwei Nächte; die Stadtseite nennt Reservierung über Navily, Telefon oder UKW 9, das Hafenverzeichnis (Figaro Nautisme) höchstens drei Nächte außer bei Schlechtwetter.'
-  richtung: 'Im Nachlauf an der Stadtseite (sanarysurmer.com, „Les ports“) klären und Reservierungsweg und Höchstdauer angleichen.'
-  status: offen
+  befund: 'Gastliegeplätze Sanary: Der Text nennt Reservierung 48 Stunden vorab über ein Formular und höchstens zwei Nächte;
+    die Stadtseite nennt Reservierung über Navily, Telefon oder UKW 9, das Hafenverzeichnis (Figaro Nautisme) höchstens drei
+    Nächte außer bei Schlechtwetter.'
+  richtung: 'Im Nachlauf an der Stadtseite (sanarysurmer.com, „Les ports“) klären und Reservierungsweg und Höchstdauer angleichen.
+    Umsetzung Q4.4: nach sanarysurmer.com „Les ports“ (Abruf 24.12.2026) Reservierung über Navily, Telefon oder UKW 9; Formular/48
+    h/zwei Nächte entfällt, Höchstdauer drei Nächte nur nach Hafenführer.'
+  status: erledigt
 - id: b-008
   abschnitt: sec-03-02-le-brusc-embiez-und-rouveau
   art: aufbau
   schweregrad: gering
-  befund: 'Ausführlichkeit 3.2: strecken (klein). Es fehlen die Feuer 6776.5 Le Brusc, Einfahrt (Dir.Oc.WRG 4 s, 3 m) und 6778 Port des Jeunes (Fl.R 4 s, 2 m, 4 sm).'
-  richtung: Belegbare Angaben ergänzen; Tragweiten der Richtfeuer vorher im Original prüfen (Q4.4).
-  status: offen
+  befund: 'Ausführlichkeit 3.2: strecken (klein). Es fehlen die Feuer 6776.5 Le Brusc, Einfahrt (Dir.Oc.WRG 4 s, 3 m) und
+    6778 Port des Jeunes (Fl.R 4 s, 2 m, 4 sm).'
+  richtung: 'Belegbare Angaben ergänzen; Tragweiten der Richtfeuer vorher im Original prüfen (Q4.4). Umsetzung Q4.4: Feuer
+    6776.5 (Tragweiten W 9, R 7, G 7 sm, Sektoren aus der Rohzeile Pub. 113) und 6778 ergänzt.'
+  status: erledigt
 - id: b-009
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: 'Bandbeschreibung (`ghostwriter.yml`): ausformuliert, 300 Zeichen überschritten, ohne interne Hinweise, Fakten stimmen mit dem Buch; sie nennt aber die Hafendaten (Liegeplätze, Gastplätze, Capitaineries) und die Regeln für große Fahrzeuge (Anordnung 099/2021) nicht.'
-  richtung: Beschreibung in Q4.4 um Hafendaten und die Regeln für große Fahrzeuge ergänzen und danach den Haken „Bandbeschreibung“ setzen.
-  status: offen
+  befund: 'Bandbeschreibung (`ghostwriter.yml`): ausformuliert, 300 Zeichen überschritten, ohne interne Hinweise, Fakten stimmen
+    mit dem Buch; sie nennt aber die Hafendaten (Liegeplätze, Gastplätze, Capitaineries) und die Regeln für große Fahrzeuge
+    (Anordnung 099/2021) nicht.'
+  richtung: 'Beschreibung in Q4.4 um Hafendaten und die Regeln für große Fahrzeuge ergänzen und danach den Haken „Bandbeschreibung“
+    setzen. Umsetzung Q4.4: Beschreibung um Hafendaten, Lotsen/UKW La Ciotat und Regeln für große Fahrzeuge ergänzt (1 046
+    Zeichen).'
+  status: erledigt
 - id: b-010
   abschnitt: sec-01-02-reede-und-haltegrund
   art: aufbau
   schweregrad: gering
-  befund: '„Redaktionsstand“ und „Positionsangaben“ sind bandweite Hinweise, stehen aber nur am Ende von 1.2.'
-  richtung: Im Bandvorspann bzw. Grundlagenband bündeln, nicht in einem Ankerabschnitt.
+  befund: „Redaktionsstand“ und „Positionsangaben“ sind bandweite Hinweise, stehen aber nur am Ende von 1.2.
+  richtung: 'Im Bandvorspann bzw. Grundlagenband bündeln, nicht in einem Ankerabschnitt. Umsetzung Q4.4: einen Bandvorspann
+    gibt es im Buchmodell nicht; die beiden Hinweise stehen in allen Provence-Bänden in einem Abschnitt. Entscheidung serienweit
+    (wie b-003 Côte d''Azur Band 5).'
   status: offen
