@@ -7,6 +7,7 @@ befunde:
   befund: Liegeplätze für Yachten in Lipari (Marina Corta, Marina Lunga, Pignataro) und Stand des gemeldeten Yachthafens fehlen.
   richtung: Hafenbehörde Lipari und Marinabetreiber nachschlagen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -14,6 +15,7 @@ befunde:
   befund: Aktuelle Warnstufe des Zivilschutzes für Vulcano und Liegeplätze im Porto di Levante und Porto di Ponente fehlen.
   richtung: Dipartimento della Protezione Civile und örtliche Verordnungen nachschlagen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -37,6 +39,7 @@ befunde:
   befund: Aktuelle Alarmstufe und Sperrflächen des Zivilschutzes für Stromboli sowie Anlegemöglichkeiten fehlen.
   richtung: Verordnungen der Capitaneria und des Zivilschutzes für Stromboli einsehen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-006
   abschnitt: sec-06-01-ueberblick
   art: fakt
