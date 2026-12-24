@@ -31,11 +31,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Santo Spirito
 
-Die Kleinstadt Santo Spirito (41°10'N, 16°45'E), 4,8 sm WNW von Bari, liegt an einer nach Norden offenen Bucht. Vor dem Ort liegt zwischen zwei Wellenbrechern ein kleiner Hafen für Fischer und kleine Fahrzeuge. Die Einfahrt zeigt an der Nordseite 2 F G und an der Südseite 2 F R, jeweils senkrecht übereinander, Feuerhöhe 10 m, Tragweite 3 sm (Stand 2025).
+Die Kleinstadt Santo Spirito (41°10'N, 16°45'E), 4,8 sm WNW von Bari, liegt an einer nach Norden offenen Bucht. Vor dem Ort liegt zwischen zwei Wellenbrechern ein kleiner Hafen für Fischer und kleine Fahrzeuge. Die Einfahrt zeigt an der Nordseite 2 F.G und an der Südseite 2 F.R, jeweils senkrecht übereinander, Feuerhöhe 10 m, Tragweite 3 sm (Stand 2025).
 
 ### Giovinazzo
 
-Giovinazzo, 4 sm WNW von Santo Spirito, steht gut sichtbar an der Küste und ist zur See hin teilweise von einer Mauer umgeben. Der Glockenturm der Kathedrale soll von See aus auffallen. Vor dem Ort liegt ein kleiner Bootshafen; sein Westwellenbrecher zeigt F G, Feuerhöhe 8 m, Tragweite 4 sm (Stand 2025). Dicht nordwestlich der Stadt liegt ein Einschnitt für kleine Küstenschiffe, vor dessen östlichem Einfahrtskap eine flache Untiefe.
+Giovinazzo, 4 sm WNW von Santo Spirito, steht gut sichtbar an der Küste und ist zur See hin teilweise von einer Mauer umgeben. Der Glockenturm der Kathedrale soll von See aus auffallen. Vor dem Ort liegt ein kleiner Bootshafen; sein Westwellenbrecher zeigt F.G, Feuerhöhe 8 m, Tragweite 4 sm (Stand 2025). Dicht nordwestlich der Stadt liegt ein Einschnitt für kleine Küstenschiffe, vor dessen östlichem Einfahrtskap eine flache Untiefe liegt.
 
 Etwa 1,8 sm NNE von Giovinazzo liegt ein mit Tonnen bezeichnetes Hindernis, dicht südwestlich davon eine Fischzucht mit befeuerten Tonnen.
 

@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Capo d'Otranto
 
-Capo d'Otranto (40°06'N, 18°31'E) ist das Ostende einer hohen, steil zum Meer abfallenden Hochfläche. Auf dem Kap steht ein 8 m hohes Feuerbauwerk mit Fl W 5s, Feuerhöhe 60 m, Tragweite 18 sm (Stand 2025). Am Fuß des Kaps steht ein stillgelegter Leuchtturm, oben eine stillgelegte Signalstation. In der Nähe des Kaps führen Seekabel nach Südosten.
+Capo d'Otranto (40°06'N, 18°31'E) ist das Ostende einer hohen, steil zum Meer abfallenden Hochfläche. Auf dem Kap steht ein 8 m hohes Feuerbauwerk mit Fl.W 5 s, Feuerhöhe 60 m, Tragweite 18 sm (Stand 2025). Am Fuß des Kaps steht ein stillgelegter Leuchtturm, oben eine stillgelegte Signalstation. In der Nähe des Kaps führen Seekabel nach Südosten.
 
 Ab Capo d'Otranto ist die Küste bis Capo Gallo bei Brindisi niedrig und von vielen kleinen Buchten eingeschnitten.
 

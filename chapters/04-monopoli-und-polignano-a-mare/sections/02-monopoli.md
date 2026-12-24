@@ -39,7 +39,7 @@ Der kleine Hafen Monopoli (40°57'N, 17°18'E) liegt 35 sm NW von Brindisi und w
 
 Auffällig sind ein spitzer Glockenturm, die Kirche San Francesco mit Uhr, die drei Schornsteine eines Zementwerks und dicht östlich davon der Schornstein einer Ölraffinerie. An der Wurzel der Südmole steht eine Burg. Von Südosten erscheint die Stadt bei klarem Wetter aus 15 bis 20 sm als schmaler, niedriger, weißer Streifen. Die Stadt Conversano, 8 sm westlich auf einer Anhöhe, ist von See aus gut zu sehen.
 
-Der Kopf des Molo Margherita zeigt Fl R 3s, Feuerhöhe 15 m, Tragweite 8 sm, der Kopf der Nordmole Fl G 3s, Feuerhöhe 13 m, Tragweite 8 sm (Stand 2025).
+Der Kopf des Molo Margherita zeigt Fl.R 3 s, Feuerhöhe 15 m, Tragweite 8 sm, der Kopf der Nordmole Fl.G 3 s, Feuerhöhe 13 m, Tragweite 8 sm (Stand 2025).
 
 #### Strom und Tiefen
 

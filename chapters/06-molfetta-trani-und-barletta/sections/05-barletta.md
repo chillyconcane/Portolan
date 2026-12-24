@@ -39,7 +39,7 @@ Der kleine Hafen Barletta (41°19'N, 16°17'E), 6,5 sm WNW von Trani, wird von z
 
 Bei schlechter Sicht sieht man zuerst die gerade, weiße Straße, die vom Hafen nach Süden ins 5,5 sm entfernte Andria führt. 1 sm westlich der Stadt liegt an der Küste ein auffälliger Friedhof. In der Stadt fallen der weißliche Campanile einer Kirche im Ostteil auf, östlich davon eine große Bastionsburg, 0,5 sm WSW des Campanile die große Kuppel einer Kirche und östlich der Burg mehrere Schornsteine. Am Hafen stehen 44 m hohe Silos. Anders als in den Nachbarorten sind die Häuser nicht weiß getüncht.
 
-Das Leuchtfeuer steht auf einem 29 m hohen achteckigen Turm an einem inneren Sporn des Westwellenbrechers (Molo di Tramontana). Es zeigt L Fl(2) W 12s, Feuerhöhe 36 m, Tragweite 17 sm. Die Molenköpfe zeigen Fl G 4s und Fl R 4s (Diga di Levante), Feuerhöhe jeweils 12 m, Tragweite 8 sm (alle Stand 2025).
+Das Leuchtfeuer steht auf einem 29 m hohen achteckigen Turm an einem inneren Sporn des Westwellenbrechers (Molo di Tramontana). Es zeigt LFl(2)W 12 s, Feuerhöhe 36 m, Tragweite 17 sm. Die Molenköpfe zeigen Fl.G 4 s und Fl.R 4 s (Diga di Levante), Feuerhöhe jeweils 12 m, Tragweite 8 sm (alle Stand 2025).
 
 #### Tiefen und Regeln
 

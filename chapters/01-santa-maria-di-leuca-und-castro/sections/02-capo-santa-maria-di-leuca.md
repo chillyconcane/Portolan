@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Capo Santa Maria di Leuca
 
-Das Kap (39°48'N, 18°22'E) bildet die Südostspitze Apuliens. Es ist 140 m hoch; von Süden wirkt es felsig und steil, aus den anderen Richtungen steigt es sanfter an. Das Leuchtfeuer steht auf einem weißen, 48 m hohen Turm über einem Gebäude, 0,2 sm NNE der Punta Meliso, der Südwestspitze des Kaps. Es zeigt Fl(3) W 15s, Feuerhöhe 102 m, Tragweite 24 sm (Stand 2025); dazu kommt ein Nebenfeuer.
+Das Kap (39°48'N, 18°22'E) bildet die Südostspitze Apuliens. Es ist 140 m hoch; von Süden wirkt es felsig und steil, aus den anderen Richtungen steigt es sanfter an. Das Leuchtfeuer steht auf einem weißen, 48 m hohen Turm über einem Gebäude, 0,2 sm NNE der Punta Meliso, der Südwestspitze des Kaps. Es zeigt Fl(3)W 15 s, Feuerhöhe 102 m, Tragweite 24 sm (Stand 2025); dazu kommt ein Nebenfeuer.
 
 Auffällig ist eine Signalstation mit Rundbogenfenstern 1,5 sm NW des Feuers. Die alte Signalstation 1,5 sm NE des Feuers erkennt man erst aus der Nähe. Das Dorf Gagliano del Capo, 3 sm nördlich, sieht man schon aus einigen Meilen Abstand über dem Kap, mit einem markanten Kirchturm.
 

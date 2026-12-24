@@ -41,7 +41,7 @@ Südwestwind fällt zeitweise kurz in schweren Böen ein und macht das Ein- und 
 
 Der Monte Calvo, 1.055 m, 9 sm NW, ist der höchste und auffälligste Gipfel der Gegend. Der Monte degli Angeli, 886 m, 5 sm nördlich, trägt nahe dem Gipfel ein Dorf mit auffälligem Turm. In der Stadt fallen eine nachts angestrahlte Burg an der Ostseite, die Kuppel einer Kirche dicht südwestlich davon und ein kegelstumpfförmiger Turm nahe der Wurzel des Südwellenbrechers auf. Nordöstlich der Stadt liegt eine nachts hell beleuchtete Industrieanlage mit großen Gebäuden, Tanks und Schornsteinen, südwestlich eine Ferienanlage.
 
-Das Leuchtfeuer steht auf einem weißen, achteckigen Turm über einem zweistöckigen Gebäude, 18 m hoch, nahe der Wurzel des Ostwellenbrechers des alten Hafens. Es zeigt Fl W 5s, Feuerhöhe 20 m, Tragweite 23 sm. Die Köpfe des Molo di Levante und des Molo di Mezzogiorno zeigen Fl G 3s und Fl R 3s, die Molen des Industriehafens Oc G 3s und Oc R 3s, Tragweite jeweils 7 sm (alle Stand 2025).
+Das Leuchtfeuer steht auf einem weißen, achteckigen Turm über einem zweistöckigen Gebäude, 18 m hoch, nahe der Wurzel des Ostwellenbrechers des alten Hafens. Es zeigt Fl.W 5 s, Feuerhöhe 20 m, Tragweite 23 sm. Die Köpfe des Molo di Levante und des Molo di Mezzogiorno zeigen Fl.G 3 s und Fl.R 3 s, die Molen des Industriehafens Oc.G 3 s und Oc.R 3 s, Tragweite jeweils 7 sm (alle Stand 2025).
 
 #### Tiefen
 

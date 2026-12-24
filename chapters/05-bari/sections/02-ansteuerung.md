@@ -37,7 +37,7 @@ Die Altstadt liegt zwischen den beiden Häfen nahe der Wurzel des großen Außen
 
 #### Feuer
 
-Das Leuchtfeuer Punta San Cataldo steht an der Westseite des Haupthafens auf einem weißen, achteckigen, 62 m hohen Turm mit zweistöckigem Wohnhaus. Es zeigt Fl(3) W 20s, Feuerhöhe 66 m, Tragweite 24 sm (Stand 2025). Der Kopf des Nuovo Molo Foraneo (41°08,9'N, 16°50,9'E) zeigt Fl R 3s, Feuerhöhe 12 m, Tragweite 7 sm, und trägt ein Racon; der Kopf des Molo San Cataldo zeigt Fl G 3s, Feuerhöhe 11 m, Tragweite 7 sm. Am Porto Vecchio zeigt der Molo Sant'Antonio Fl G 5s, Feuerhöhe 17 m, Tragweite 9 sm (alle Stand 2025).
+Das Leuchtfeuer Punta San Cataldo steht an der Westseite des Haupthafens auf einem weißen, achteckigen, 62 m hohen Turm mit zweistöckigem Wohnhaus. Es zeigt Fl(3)W 20 s, Feuerhöhe 66 m, Tragweite 24 sm (Stand 2025). Der Kopf des Nuovo Molo Foraneo (41°08,9'N, 16°50,9'E) zeigt Fl.R 3 s, Feuerhöhe 12 m, Tragweite 7 sm, und trägt ein Racon; der Kopf des Molo San Cataldo zeigt Fl.G 3 s, Feuerhöhe 11 m, Tragweite 7 sm. Am Porto Vecchio zeigt der Molo Sant'Antonio Fl.G 5 s, Feuerhöhe 17 m, Tragweite 9 sm (alle Stand 2025).
 
 #### Lotsen
 

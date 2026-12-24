@@ -37,14 +37,14 @@ Dicht nördlich der Bucht reicht die Secca Missipezza, ein steiles Felsriff, etw
 
 ### Torre Sant'Andrea
 
-Torre Sant'Andrea (40°15'N, 18°27'E) steht auf einer Erhebung an der Küste und trägt eine stillgelegte Signalstation. Vom schachbrettartig gemusterten Turm zeigt ein Feuer Fl(2) WR 7s, Feuerhöhe 24 m (Stand 2025). In der Nähe stehen ein großes weißes Gebäude und ein auffälliges Bauernhaus.
+Torre Sant'Andrea (40°15'N, 18°27'E) steht auf einer Erhebung an der Küste und trägt eine stillgelegte Signalstation. Vom schachbrettartig gemusterten Turm zeigt ein Feuer Fl(2)WR 7 s, Feuerhöhe 24 m (Stand 2025). In der Nähe stehen ein großes weißes Gebäude und ein auffälliges Bauernhaus.
 
 ### Punta San Cataldo di Lecce
 
-Punta San Cataldo (40°23'N, 18°18'E), die Küstenspitze vor Lecce, ist niedrig und sandig. Dicht westlich steht am Strand ein auffälliger weißer Badepavillon. Das Leuchtfeuer auf einem weißen Turm über einem weißen Gebäude zeigt L Fl W 5s, Feuerhöhe 25 m, Tragweite 16 sm (Stand 2025). 3,2 sm NW des Feuers steht an der Küste ein Pumpwerk mit hohem Schornstein.
+Punta San Cataldo (40°23'N, 18°18'E), die Küstenspitze vor Lecce, ist niedrig und sandig. Dicht westlich steht am Strand ein auffälliger weißer Badepavillon. Das Leuchtfeuer auf einem weißen Turm über einem weißen Gebäude zeigt LFl.W 5 s, Feuerhöhe 25 m, Tragweite 16 sm (Stand 2025). 3,2 sm NW des Feuers steht an der Küste ein Pumpwerk mit hohem Schornstein.
 
 Vor der Küste nördlich der Punta San Cataldo liegt das Schießgebiet Torre Veneri. Nach den Warnmeldungen der Küstenwache (COSTAVURNAV 402/26, Oktober 2026) ist dort bei Übungen jede Fahrt, jedes Ankern und Fischen verboten; das Gebiet reicht rund 5 sm vor die Küste (etwa 40°24'N bis 40°30'N, 18°15'E bis 18°23'E). Die Übungstage stehen jeweils in den Avvisi ai naviganti, vorher nachsehen und das Gebiet meiden.
 
-Ein Felsband mit 0,9 bis 4 m reicht bis 0,3 sm östlich der Spitze. Etwa 1 sm OSO der Spitze ankert man auf 10 m über Sand.
+Ein Felsband mit 0,9 bis 4 m reicht bis 0,3 sm östlich der Spitze. Etwa 1 sm ESE der Spitze ankert man auf 10 m über Sand.
 
 Für den Hafen von San Cataldo und seine Liegeplätze liegen für diesen Stand keine belegten Angaben vor.

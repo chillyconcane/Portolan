@@ -37,4 +37,4 @@ In Villanova liegt ein kleiner Bootshafen unter einer auffälligen Burg, 5,5 sm 
 
 ### Torre Canne
 
-Torre Canne steht 10 sm SE von Monopoli an der Küste. Der Turm ist 32 m hoch und auffällig; das Feuer auf einem weißen, achteckigen Turm über einem Gebäude zeigt Fl(2) W 10s, Feuerhöhe 35 m, Tragweite 16 sm (Stand 2025), und ist aus den Zufahrten zu sehen. Etwa 0,5 sm südlich des Feuers soll ein auffälliges Hochhaus stehen.
+Torre Canne steht 10 sm SE von Monopoli an der Küste. Der Turm ist 32 m hoch und auffällig; das Feuer auf einem weißen, achteckigen Turm über einem Gebäude zeigt Fl(2)W 10 s, Feuerhöhe 35 m, Tragweite 16 sm (Stand 2025), und ist aus den Zufahrten zu sehen. Etwa 0,5 sm südlich des Feuers soll ein auffälliges Hochhaus stehen.
