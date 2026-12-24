@@ -20,7 +20,7 @@ Cap Blanc mit gelben Kliffs, Écueil du Sphinx 1,8 m, Îlot Berinshel mit unrein
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.22, S. 118–119; 6.23, S. 119; Feuer Pub. 113 (Nov. 2025) Nr. 22438, 22444, 22448, 22452. Keine Freigabe.
 
@@ -56,10 +56,10 @@ Das Tombeau de la Chrétienne, 5 sm ostsüdöstlich von Tipasa, steht auf dem Ka
 
 #### Feuer
 
-Feuer (alle Stand 2025): Ras el Kalia Oc W 4s, Feuerhöhe 32 m, Tragweite 22 sm, gelber quadratischer Turm mit dunkelgrüner Spitze auf einem Wohnhaus, abgeschwächt 341°–073°; neue Mole, Nordkopf F G 2,5s, Feuerhöhe 8 m, Tragweite 6 sm, über 154° verdeckt; Ostmole, Nordwestkopf F R, Feuerhöhe 11 m, teilweise durch Ras el Kalia verdeckt.
+Feuer (alle Stand 2025): Ras el Kalia Oc.W 4 s, Feuerhöhe 32 m, Tragweite 22 sm, gelber quadratischer Turm mit dunkelgrüner Spitze auf einem Wohnhaus, abgeschwächt 341°–073°; neue Mole, Nordkopf F.G 2,5 s, Feuerhöhe 8 m, Tragweite 6 sm, über 154° verdeckt; Ostmole, Nordwestkopf F.R, Feuerhöhe 11 m, teilweise durch Ras el Kalia verdeckt.
 
 ### Bou Haroun und Chiffalo
 
 Bou Haroun und Chiffalo sind zwei kleine, flache Fischerhäfen 10,5 und 11,5 sm ostnordöstlich von Tipasa. Zwischen Tipasa und der Mündung des Oued Mazafran, 8 sm nordöstlich von Bou Haroun, können kleine Fahrzeuge mit Ortskenntnis bei gutem Wetter vor der Küste ankern.
 
-Feuer (Stand 2025): Bou Haroun, Ostmole, Kopf Fl(2) W 6s.
+Feuer (Stand 2025): Bou Haroun, Ostmole, Kopf Fl(2)W 6 s.

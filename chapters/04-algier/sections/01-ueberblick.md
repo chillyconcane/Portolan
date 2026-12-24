@@ -20,7 +20,7 @@ Bucht zwischen Pointe Pescade und Cap Matifou, Sandstrände, Vorgebirge von Cap 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 6.25, S. 120; 6.26, S. 120–122; Feuer Pub. 113 (Nov. 2025) Nr. 22376 bis 22420. Keine Freigabe.
 
@@ -42,7 +42,7 @@ Die Nordzufahrt ist 176 m breit und 22 m tief, die Südzufahrt 240 m breit und 1
 
 #### Becken
 
-Der Hafen hat drei Becken. Für Sportboote im Bassin du Vieux Port sind Gastliegeplätze, Tiefen und Versorgung nicht belegt (Stand 12/2026); Sidi Fredj (Abschnitt 3.1) ist die nächste beschriebene Marina. Das Bassin du Vieux Port im Norden wird durch die Passe Nord angelaufen, das Bassin de Mustapha im Süden durch eine 200 m breite Einfahrt. Das Arrière-Port de l'Agha in der Mitte ist nur aus den beiden anderen Becken erreichbar.
+Der Hafen hat drei Becken. Das Bassin du Vieux Port im Norden wird durch die Passe Nord angelaufen, das Bassin de Mustapha im Süden durch eine 200 m breite Einfahrt. Das Arrière-Port de l'Agha in der Mitte ist nur aus den beiden anderen Becken erreichbar. Für Sportboote im Bassin du Vieux Port sind Gastliegeplätze, Tiefen und Versorgung nicht belegt (Stand 12/2026); Sidi Fredj (Abschnitt 3.1) ist die nächste beschriebene Marina.
 
 #### Landmarken
 
@@ -52,4 +52,4 @@ Die Kirche Notre-Dame d'Afrique steht etwa 0,3 sm landeinwärts, 1,5 sm nordwest
 
 #### Feuer
 
-Feuer (alle Stand 2025): Écueil M'Tahem Q(3) W 10s, Feuerhöhe 12 m, Tragweite 8 sm, Ost-Kardinalzeichen mit Radarreflektor; Passe Nord Fl(2) W 3s, Feuerhöhe 23 m, Tragweite 20 sm, weißer Turm, sichtbar 154°–055°, Nebelsignal; Jetée Waiter, Sporn Fl G 4s, Feuerhöhe 10 m, Tragweite 11 sm; Jetée de l'Est, Nordkopf Fl R 4s, Feuerhöhe 10 m, Tragweite 12 sm; Jetée Mustapha, Sporn Iso G 4s, Feuerhöhe 12 m, Tragweite 12 sm; Brise-Lames Est Oc R 4s, Feuerhöhe 12 m, Tragweite 13 sm. An den Einfahrten des Bassin de l'Agha und der Môle Amiral Mouchez stehen weitere Festfeuer (Pub. 113 Nr. 22408 bis 22420).
+Feuer (alle Stand 2025): Écueil M'Tahem Q(3)W 10 s, Feuerhöhe 12 m, Tragweite 8 sm, Ost-Kardinalzeichen mit Radarreflektor; Passe Nord Fl(2)W 3 s, Feuerhöhe 23 m, Tragweite 20 sm, weißer Turm, sichtbar 154°–055°, Nebelsignal; Jetée Waiter, Sporn Fl.G 4 s, Feuerhöhe 10 m, Tragweite 11 sm; Jetée de l'Est, Nordkopf Fl.R 4 s, Feuerhöhe 10 m, Tragweite 12 sm; Jetée Mustapha, Sporn Iso.G 4 s, Feuerhöhe 12 m, Tragweite 12 sm; Brise-Lames Est Oc.R 4 s, Feuerhöhe 12 m, Tragweite 13 sm. An den Einfahrten des Bassin de l'Agha und der Môle Amiral Mouchez stehen weitere Festfeuer (Pub. 113 Nr. 22408 bis 22420).

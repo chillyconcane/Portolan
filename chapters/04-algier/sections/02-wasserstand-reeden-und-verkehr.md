@@ -20,7 +20,7 @@ Kaum Gezeiten, Wasserstand bis 0,9 m windabhängig, Lotsenpflicht über 1500 t n
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
+NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 6.18–6.26, gedruckte S. 117–122, PDF-S. 126–131. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Algerien PDF-S. 18 (Aussetzung der Fahrt östlich von Algier). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
@@ -52,14 +52,14 @@ In der Bucht sind vier betonnte, in der Karte begrenzte Ankergebiete eingerichte
 
 #### Gefahren
 
-Wegen Bauarbeiten ist den Wellenbrecherköpfen weiter Abstand zu geben. Wegen Seekabeln reicht ein in der Karte begrenztes Ankerverbotsgebiet vom Buchtende nach Norden. Im Südwestteil von Gebiet Nr. 1 und im Südteil von Gebiet Nr. 2 liegen Wracks, ein gefährliches Wrack auf 36°45'35"N, 3°04'50"E. Im Nordostteil von Gebiet Nr. 2 liegt ein Seekabel. Von der Plage de la Grenouillère reichen Rohrleitungen etwa 580 und 400 m nach Nordosten. Am Südufer der Bucht, etwa 3 sm südöstlich von Algier, wurde 2021 in großem Umfang gebaut.
+Wegen Bauarbeiten (Angabe von 2021, seither nicht bestätigt, Stand 12/2026) ist den Wellenbrecherköpfen weiter Abstand zu geben. Wegen Seekabeln reicht ein in der Karte begrenztes Ankerverbotsgebiet vom Buchtende nach Norden. Im Südwestteil von Gebiet Nr. 1 und im Südteil von Gebiet Nr. 2 liegen Wracks, ein gefährliches Wrack auf 36°45'35"N, 3°04'50"E. Im Nordostteil von Gebiet Nr. 2 liegt ein Seekabel. Von der Plage de la Grenouillère reichen Rohrleitungen etwa 580 und 400 m nach Nordosten. Am Südufer der Bucht, etwa 3 sm südöstlich von Algier, wurde nach einer Angabe von 2021 in großem Umfang gebaut.
 
 ### Cap Matifou
 
 Cap Matifou (Bordj el Bahri), die östliche Einfahrtsspitze der Bucht, ist das Westende eines niedrigen Vorgebirges. Dessen Nordseite fällt mit Kliffs ab und reicht 1,7 sm nach Osten; der Ostteil steigt zu einem oben flachen Hügel an, der von weitem wie eine Insel wirkt. Ein Ausläufer reicht etwa 0,5 sm westwärts vom Kap und ist mit einer Leuchttonne bezeichnet. Die Banc de Matifou mit mindestens 9 m Wassertiefe liegt etwa 2,2 sm nördlich des Kaps und ist ebenfalls mit einer Leuchttonne bezeichnet; über der Bank laufen starke Ströme, sie ist nicht zu überqueren.
 
-Feuer (Stand 2025): Cap Matifou Fl(3) W 15s, Feuerhöhe 74 m, Tragweite 17 sm, weißer quadratischer Turm mit Wohnhaus, sichtbar 040°–310°. Pub. 131 nennt ein 11 m hohes Bauwerk; das ist die Höhe des Turms, die 74 m sind die Feuerhöhe über dem Meer, ein Widerspruch besteht nicht (Leuchtturmverzeichnis nach List of Lights, nicht amtlich: weißer Turm, Feuerhöhe 74 m).
+Feuer (Stand 2025): Cap Matifou Fl(3)W 15 s, Feuerhöhe 74 m, Tragweite 17 sm, weißer quadratischer Turm mit Wohnhaus, sichtbar 040°–310°. Pub. 131 nennt ein 11 m hohes Bauwerk; das ist vermutlich die Höhe des Turms (nicht amtlich bestätigt), die 74 m sind die Feuerhöhe über dem Meer. Das Leuchtturmverzeichnis (nach List of Lights, nicht amtlich) nennt ebenfalls einen weißen Turm mit 74 m Feuerhöhe.
 
 #### Gesperrte Küstenzone
 
-Östlich von Cap Matifou hat Algerien zwischen 3°15'E und 4°10'E die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste ausgesetzt; ein Datum für die Aufhebung ist nicht bekannt (Stand 2026). Eine aktuelle NAVAREA-III-Warnung oder algerische Bekanntmachung dazu fand die Suche am 24.12.2026 nicht; ob die Aussetzung heute noch gilt und für Yachten, ist nicht belegt (Stand 12/2026). Wer von Algier nach Osten fährt, klärt vorher mit den Behörden, ob und wo er die Zone befahren darf (siehe Band Ostalgerien und Grundlagenband).
+Östlich von Cap Matifou hat Algerien zwischen 3°15'E und 4°10'E die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste ausgesetzt; ein Datum für die Aufhebung ist nicht bekannt (Stand 2026). Eine aktuelle NAVAREA-III-Warnung oder algerische Bekanntmachung dazu ist nicht bekannt; ob die Aussetzung heute noch gilt und für Yachten, ist nicht belegt (Stand 12/2026). Wer von Algier nach Osten fährt, klärt vorher mit den Behörden, ob und wo er die Zone befahren darf (siehe Band Ostalgerien und Grundlagenband).
