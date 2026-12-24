@@ -28,6 +28,7 @@ befunde:
     Plätze und 2 beziehungsweise 3 bis 6 m Tiefe; die Angaben widersprechen sich.'
   richtung: 'Im Browser-Nachlauf beim Betreiber oder bei der Capitaneria Gallipoli klären; bis dahin bleibt der Lückensatz.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Tricase/Castro: zwei sich widersprechende Verzeichnisangaben (211 bzw. 150 Plätze), keine Betreiber- oder Behördenquelle; Lückensatz bleibt."
 - id: b-204
   abschnitt: sec-02-03-baia-di-alimini-bis-punta-san-cataldo
   art: fakt
@@ -35,6 +36,7 @@ befunde:
   befund: 'Für San Cataldo wurde keine Betreiber- oder Behördenquelle gefunden; der Lückensatz bleibt stehen.'
   richtung: 'Nachlauf beim Betreiber des kleinen Hafens; Zugriff aus der Cloud nicht möglich.'
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: San Cataldo: keine Betreiber- oder Behördenquelle gefunden; Lückensatz bleibt."
 - id: b-205
   abschnitt: sec-01-02-capo-santa-maria-di-leuca
   art: fakt
