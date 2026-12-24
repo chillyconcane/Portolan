@@ -15,6 +15,7 @@ befunde:
   befund: Überblick über Schutzgebiete und Verbote sehr knapp (27 Wörter) bei umfangreichen Quellstellen.
   richtung: Überblick in der Nacharbeit ausbauen, Gebiete nach Revierabschnitten ordnen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-003
   abschnitt: sec-05-01-was-die-vorlage-regelt
   art: fakt
@@ -22,6 +23,7 @@ befunde:
   befund: Vignette/Gebühren (Stand 2024) und Ankerregeln der Préfecture maritime ändern sich jährlich.
   richtung: Aktuelle Arrêtés der Préfecture maritime Méditerranée und Gebühren im Nachlauf prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-004
   abschnitt: sec-04-04-verkehrsdienste-und-funk
   art: fakt
