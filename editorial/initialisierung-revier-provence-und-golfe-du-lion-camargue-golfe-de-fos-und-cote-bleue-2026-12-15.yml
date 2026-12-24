@@ -8,6 +8,7 @@ befunde:
     Einfahrtstiefen, Gastplätze und Kontakt; die Quelle nennt nur Lage und Schutz.
   richtung: Im Nachlauf Hafenseiten der Betreiber lesen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-02-port-de-bouc-und-caronte
   art: fakt
@@ -15,6 +16,7 @@ befunde:
   befund: Freileitung über dem Canal de Caronte ohne Durchfahrtshöhe; Öffnungszeiten von Drehbrücke und Klappbrücke fehlen.
   richtung: Im Nachlauf Seekarte und Hafenseite Martigues prüfen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-003
   abschnitt: sec-02-02-schleuse-und-aussenbereich
   art: fakt
@@ -22,6 +24,7 @@ befunde:
   befund: 'Schleuse Saint-Louis: Betriebszeiten und Anmeldung für Sportboote nicht ermittelt.'
   richtung: Im Nachlauf Seite des Grand Port Maritime de Marseille lesen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-04-02-ankerverbote-und-schutzflaechen
   art: fakt
@@ -29,3 +32,4 @@ befunde:
   befund: Schutzzonen des Parc Marin ohne Koordinaten und ohne Nummer der Anordnungen.
   richtung: Im Nachlauf Anordnungen der Préfecture maritime lesen.
   status: offen
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
