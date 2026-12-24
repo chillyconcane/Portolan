@@ -30,9 +30,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 ### ACI Marina Opatija
 
 ACI Marina Opatija in Ičići, etwa 2 sm südlich von Opatija: 283 Wasser- und 35 Landplätze, ganzjährig. Für Tageslieger sind bis 40 m, für Jahreslieger bis 35 m Länge angegeben. Die Einfahrt von Nordosten hat eine angegebene Tiefe von 7 m; im Hafen gilt 2 kn. UKW 17, Tel. +385 98 398 840 (Betreiberabruf Dezember 2026). Die Učka mindert die Boraexposition, bietet aber keine Schutzgarantie bei jeder Wetterlage.
+
 ### Marina Admiral
 
 Marina Admiral gehört zum Hotel-Admiral-Komplex in Opatija. Der Betreiber nennt 160 Wasser- und 40 Landplätze, ganzjährigen Betrieb sowie Strom und Wasser. Für Fahrzeuge über 20 m wird der Preis vereinbart; daraus folgt keine feste Höchstlänge. Die Einfahrt ist mit 4 m beschrieben, der Wellenbrecherkopf wegen vorgelagerter Steinblöcke mit Abstand zu passieren. Arbeitskanal, passende Tiefe und Platzzuweisung sind vor der Ankunft zu bestätigen (Betreiberabruf 10.12.2026).
+
 - Der alte Hafen von Opatija hat eine Tankstelle, ist aber voll mit einheimischen Booten.
 - Die Außenstelle der Hafenmeisterei in Opatija ist unter Tel. +385 51 711 249 verzeichnet; den Arbeitskanal vorab bestätigen. Nicht mit dem Marina-Arbeitskanal gleichsetzen. Eine eigene Hafenverwaltung betreut die kleinen Häfen von Preluk, Volosko, Opatija, Ičići, Ika, Lovran, Medveja bis Mošćenička Draga.
 

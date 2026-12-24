@@ -474,104 +474,103 @@ checks:
 - id: pr-023
   kind: structure
   scope:
-  - sec-03-03-rt-zaglav-und-uvala-sapan
-  - sec-03-04-tihi-kanal
-  - sec-04-02-puntarska-draga
-  - sec-04-04-srednja-vrata-und-plavnik
-  - sec-04-05-senjska-vrata
-  - sec-05-01-vinodolski-kanal
-  - sec-05-02-novi-vinodolski
+  - sec-01-01-ueberblick
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-02-03-rijeka
+  - sec-03-02-omisaljski-zaljev
   date: '2026-12-24'
-  result: passed
-  time: '22:00'
-  commit: d01258a722659614a94556de8ce92602d24c91bf
+  result: passed_with_notes
+  commit: e6a43194fbd8ed0a793e05f0e21107348beb6e01
   digests:
-    sec-03-03-rt-zaglav-und-uvala-sapan: sha256:e83d7d15e32393f6
-    sec-03-04-tihi-kanal: sha256:631d797b80ac2ab2
-    sec-04-02-puntarska-draga: sha256:869e80781b5d1da1
-    sec-04-04-srednja-vrata-und-plavnik: sha256:ac388d8344e93152
-    sec-04-05-senjska-vrata: sha256:fa4828739d62f83d
-    sec-05-01-vinodolski-kanal: sha256:b1581825add6dce6
-    sec-05-02-novi-vinodolski: sha256:cf49531785e62126
-  report: editorial/lektorat-kvarner-teil2-2026-12-24.md
-  note: 'Q3.3 Teil 2: 7 Abschnitte, Struktur mit Ausführlichkeit bestanden.'
-  notes: 1
+    sec-01-01-ueberblick: sha256:85f88e2c8d2bbb5f
+    sec-01-02-rt-marlera-bis-luka-krnica: sha256:8ad47ae37e00f5c9
+    sec-01-03-raski-zaljev: sha256:cc06a7580ed87c01
+    sec-01-04-rt-crna-punta-bis-rabac: sha256:656f8b6b1d5fde66
+    sec-02-01-rijecki-zaljev-und-seine-zufahrten: sha256:332ccad044809417
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+    sec-02-03-rijeka: sha256:7babd89a4352afc1
+    sec-03-02-omisaljski-zaljev: sha256:ecd3392784223010
+  report: editorial/lektorat-kvarner-teil1-2026-12-24.md
+  notes: 20
 - id: pr-024
   kind: structure
   scope:
-  - sec-03-05-malinska-njivice-und-omisalj
-  - sec-04-01-krk-stadt-und-krcki-zaljev
-  - sec-04-03-baska
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
   date: '2026-12-24'
   result: failed
-  time: '22:00'
-  commit: d01258a722659614a94556de8ce92602d24c91bf
+  commit: e6a43194fbd8ed0a793e05f0e21107348beb6e01
   digests:
-    sec-03-05-malinska-njivice-und-omisalj: sha256:312e3d72650e411b
-    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:02406d6e0076770a
-    sec-04-03-baska: sha256:6cce73c666d1963f
-  report: editorial/lektorat-kvarner-teil2-2026-12-24.md
-  note: 'Q3.3 Teil 2: Ausführlichkeit strecken (3.5, 4.1, 4.3).'
-  notes: 4
+    sec-02-04-martinscica-bis-bakar: sha256:63b49d44745d03c2
+    sec-02-05-riviera-von-opatija: sha256:6a357083d79ff1f9
+    sec-03-01-ueberblick: sha256:5f89a13e16780b36
+  report: editorial/lektorat-kvarner-teil1-2026-12-24.md
+  note: 'Ausführlichkeit: strecken (b-008, b-009, b-010), Umsetzung in Q3.4'
+  notes: 20
 - id: pr-025
   kind: language
   scope:
-  - sec-03-03-rt-zaglav-und-uvala-sapan
-  - sec-03-04-tihi-kanal
-  - sec-04-02-puntarska-draga
-  - sec-04-04-srednja-vrata-und-plavnik
-  - sec-04-05-senjska-vrata
-  - sec-05-01-vinodolski-kanal
-  - sec-05-02-novi-vinodolski
-  - sec-03-05-malinska-njivice-und-omisalj
-  - sec-04-01-krk-stadt-und-krcki-zaljev
-  - sec-04-03-baska
+  - sec-01-01-ueberblick
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-02-03-rijeka
+  - sec-03-02-omisaljski-zaljev
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
   date: '2026-12-24'
-  result: passed
-  time: '22:00'
-  commit: d01258a722659614a94556de8ce92602d24c91bf
+  result: passed_with_notes
+  commit: e6a43194fbd8ed0a793e05f0e21107348beb6e01
   digests:
-    sec-03-03-rt-zaglav-und-uvala-sapan: sha256:e83d7d15e32393f6
-    sec-03-04-tihi-kanal: sha256:631d797b80ac2ab2
-    sec-03-05-malinska-njivice-und-omisalj: sha256:312e3d72650e411b
-    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:02406d6e0076770a
-    sec-04-02-puntarska-draga: sha256:869e80781b5d1da1
-    sec-04-03-baska: sha256:6cce73c666d1963f
-    sec-04-04-srednja-vrata-und-plavnik: sha256:ac388d8344e93152
-    sec-04-05-senjska-vrata: sha256:fa4828739d62f83d
-    sec-05-01-vinodolski-kanal: sha256:b1581825add6dce6
-    sec-05-02-novi-vinodolski: sha256:cf49531785e62126
-  report: editorial/lektorat-kvarner-teil2-2026-12-24.md
-  note: Q3.3 Teil 2.
-  notes: 4
+    sec-01-01-ueberblick: sha256:85f88e2c8d2bbb5f
+    sec-01-02-rt-marlera-bis-luka-krnica: sha256:8ad47ae37e00f5c9
+    sec-01-03-raski-zaljev: sha256:cc06a7580ed87c01
+    sec-01-04-rt-crna-punta-bis-rabac: sha256:656f8b6b1d5fde66
+    sec-02-01-rijecki-zaljev-und-seine-zufahrten: sha256:332ccad044809417
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+    sec-02-03-rijeka: sha256:7babd89a4352afc1
+    sec-02-04-martinscica-bis-bakar: sha256:63b49d44745d03c2
+    sec-02-05-riviera-von-opatija: sha256:6a357083d79ff1f9
+    sec-03-01-ueberblick: sha256:5f89a13e16780b36
+    sec-03-02-omisaljski-zaljev: sha256:ecd3392784223010
+  report: editorial/lektorat-kvarner-teil1-2026-12-24.md
+  notes: 20
 - id: pr-026
   kind: proofreading
   scope:
-  - sec-03-03-rt-zaglav-und-uvala-sapan
-  - sec-03-04-tihi-kanal
-  - sec-04-02-puntarska-draga
-  - sec-04-04-srednja-vrata-und-plavnik
-  - sec-04-05-senjska-vrata
-  - sec-05-01-vinodolski-kanal
-  - sec-05-02-novi-vinodolski
-  - sec-03-05-malinska-njivice-und-omisalj
-  - sec-04-01-krk-stadt-und-krcki-zaljev
-  - sec-04-03-baska
+  - sec-01-01-ueberblick
+  - sec-01-02-rt-marlera-bis-luka-krnica
+  - sec-01-03-raski-zaljev
+  - sec-01-04-rt-crna-punta-bis-rabac
+  - sec-02-01-rijecki-zaljev-und-seine-zufahrten
+  - sec-02-02-vela-vrata
+  - sec-02-03-rijeka
+  - sec-03-02-omisaljski-zaljev
+  - sec-02-04-martinscica-bis-bakar
+  - sec-02-05-riviera-von-opatija
+  - sec-03-01-ueberblick
   date: '2026-12-24'
   result: passed
-  time: '22:00'
-  commit: d01258a722659614a94556de8ce92602d24c91bf
+  commit: e6a43194fbd8ed0a793e05f0e21107348beb6e01
   digests:
-    sec-03-03-rt-zaglav-und-uvala-sapan: sha256:e83d7d15e32393f6
-    sec-03-04-tihi-kanal: sha256:631d797b80ac2ab2
-    sec-03-05-malinska-njivice-und-omisalj: sha256:312e3d72650e411b
-    sec-04-01-krk-stadt-und-krcki-zaljev: sha256:02406d6e0076770a
-    sec-04-02-puntarska-draga: sha256:869e80781b5d1da1
-    sec-04-03-baska: sha256:6cce73c666d1963f
-    sec-04-04-srednja-vrata-und-plavnik: sha256:ac388d8344e93152
-    sec-04-05-senjska-vrata: sha256:fa4828739d62f83d
-    sec-05-01-vinodolski-kanal: sha256:b1581825add6dce6
-    sec-05-02-novi-vinodolski: sha256:cf49531785e62126
-  report: editorial/lektorat-kvarner-teil2-2026-12-24.md
-  note: Q3.3 Teil 2.
-  notes: 4
+    sec-01-01-ueberblick: sha256:85f88e2c8d2bbb5f
+    sec-01-02-rt-marlera-bis-luka-krnica: sha256:8ad47ae37e00f5c9
+    sec-01-03-raski-zaljev: sha256:cc06a7580ed87c01
+    sec-01-04-rt-crna-punta-bis-rabac: sha256:656f8b6b1d5fde66
+    sec-02-01-rijecki-zaljev-und-seine-zufahrten: sha256:332ccad044809417
+    sec-02-02-vela-vrata: sha256:2e5011bb8f98eddf
+    sec-02-03-rijeka: sha256:7babd89a4352afc1
+    sec-02-04-martinscica-bis-bakar: sha256:63b49d44745d03c2
+    sec-02-05-riviera-von-opatija: sha256:6a357083d79ff1f9
+    sec-03-01-ueberblick: sha256:5f89a13e16780b36
+    sec-03-02-omisaljski-zaljev: sha256:ecd3392784223010
+  report: editorial/lektorat-kvarner-teil1-2026-12-24.md
+  notes: 20
