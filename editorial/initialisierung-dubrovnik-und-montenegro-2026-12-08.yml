@@ -18,6 +18,7 @@ befunde:
     132 (2024) für Dubrovnik UKW 12; im Lesetext kein Lotsenkanal genannt, bei Ergänzung HHI folgen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: amtliche Bestätigung von Grenzübergang und Abfertigungszeiten Gruž (MUP, Lučka kapetanija Dubrovnik) nicht gefunden; Lotsenkanal bleibt ungenannt (HHI 46-8/21: UKW 8, Pub. 132: UKW 12 widersprechen sich)."
 - id: b-003
   abschnitt: sec-02-02-cavtat
   art: fakt
@@ -27,6 +28,7 @@ befunde:
     lesen. Löst den alten Prüfmarker aus 2.3 teilweise.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Öffnungszeiten und Saison der Yachtabfertigung Cavtat nur nach Revierportalen; amtliche Quelle (Grenzpolizei, Lučka kapetanija) nicht gefunden."
 - id: b-004
   abschnitt: sec-01-02-einfahrt
   art: fakt
@@ -74,6 +76,7 @@ befunde:
     Betreiberangabe.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: amtliche Liste (Odluka o određivanju luka prema vrsti) nicht gelesen. Teilbelege: Zollarbeit FMS Tivat nennt Bar, Zelenika, Kotor, Porto Montenegro und Budva (Mai bis Oktober) als Häfen für internationalen Verkehr; Dailynautica (2026) nennt Portonovi und ein neues Grenzkontrollgesetz ab 20.10.2026 mit Pflicht zum nächsten Grenzhafen. Text unverändert, Primärquelle bleibt offen."
 - id: b-008
   abschnitt: sec-03-01-boka-kotorska
   art: fakt
@@ -83,6 +86,7 @@ befunde:
     Änderungsstand 2016; heutige Konsolidierung offen (wie Grundlagenband).'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: ob die VTS-Meldepflicht für Yachten bei der Einreise gilt, und die Vignettenbeträge 2026 nicht amtlich gefunden; Pub. 132 (2026) 9.11 nennt weiter ≥300 BRZ, ≥50 m und international fahrende Fahrzeuge."
 - id: b-009
   abschnitt: sec-03-03-topaljski-zaliv
   art: fakt
@@ -102,6 +106,7 @@ befunde:
     Betreiberbestätigung fehlt.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiberbestätigung Marina Bar, Marina Budva und Kotor-Liegeplätze fehlt (marina-bar.me geparkt, mySea und Verzeichnisse widersprechen sich); Lazure Marina erledigt."
 - id: b-010
   abschnitt: sec-04-02-tivatski-zaliv
   art: fakt
@@ -110,6 +115,7 @@ befunde:
     (Stand 2015); heutige Geltung und Rechtsgrundlage offen. Alter Prüfmarker aus 4.3.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: heutige Geltung der Sperr- und Ankerverbotsgebiete und Rechtsgrundlage nicht gefunden; Pub. 132 (2026) 9.19 führt Torpedobahn (3,2 sm) und Bauarbeiten Denovići (Stand 2015) unverändert."
 - id: b-011
   abschnitt: sec-05-04-kotor
   art: fakt
@@ -118,6 +124,7 @@ befunde:
     12 kn im Kotorski zaliv (5.3) nur nach Pub. 132; montenegrinische Rechtsgrundlage offen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
   status: offen
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: amtliche Aufhebung der Kampfmittelwarnung von 1999 nicht gefunden; Höchstgeschwindigkeit 12 kn im Kotorski zaljev steht in Pub. 132 (2026) 9.22 unverändert, montenegrinische Rechtsgrundlage nicht gefunden."
 - id: b-012
   abschnitt: sec-05-02-morinjski-zaliv-und-risan
   art: fakt
