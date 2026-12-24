@@ -29,17 +29,17 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Yachtliegeplätze Nafpaktos, Trizonia und Aigio ohne Beleg.
-  richtung: 'Nachlauf: Hafenämter bzw. Hafenquellen.'
+  richtung: 'Nachlauf: Hafenämter bzw. Hafenquellen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.21 und 7.22 nennen für Nafpaktos, Aigio und Trizonia keine Yachtliegeplätze.'
-  status: offen
+  status: entschieden
 - id: b-005
   abschnitt: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
   art: fakt
   schweregrad: gering
   befund: 'Stadthafen Galaxidi und Hafen Antikyra: Liegeplätze und Tiefen ohne Beleg.'
-  richtung: 'Nachlauf: Hafenquellen.'
+  richtung: 'Nachlauf: Hafenquellen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.24 nennt für Antikyra Erzterminal, Ankertiefen und Offshore-Liegeplätze; Galaxidi kommt in Pub. 132 nicht vor. Liegeplätze und Tiefen der beiden Häfen sind nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: book
   art: fakt
