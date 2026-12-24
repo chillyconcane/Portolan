@@ -38,4 +38,4 @@ Das 61 m hohe Inselchen Koumbi liegt dicht ostsüdöstlich von Kap Koumbi und is
 
 ### Moudros
 
-Der kleine Ort Moudros liegt am Ostufer des inneren Beckens; auffällig ist seine Kathedrale mit zwei Türmen. Vor dem Ort liegt ein kleiner Hafen, den vor allem Fischer und Fähren nutzen. Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Der kleine Ort Moudros liegt am Ostufer des inneren Beckens; auffällig ist seine Kathedrale mit zwei Türmen. Vor dem Ort liegt ein kleiner Hafen, den vor allem Fischer und Fähren nutzen. Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).

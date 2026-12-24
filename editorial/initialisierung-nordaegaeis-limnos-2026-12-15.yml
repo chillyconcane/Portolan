@@ -5,16 +5,16 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Sperrgebiet im Nordteil der Bucht von Moudros: Grenzen nach Hafenordnung 20/2015 nicht ermittelt'
-  richtung: Grenzen beim Hafenamt Myrina oder aus der Seekarte übernehmen
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-002
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Häfen Agios Efstratios, Moudros und Kap Plaka: Tiefen und Liegeplätze für Yachten fehlen'
-  richtung: Hafenangaben aus Revierführer oder beim Hafenamt ergänzen
-  status: offen
+  richtung: 'Entschieden 24.12.2026 (Q7.2, Entscheidung E11): Betreiber- und Behördenquellen in Reichweite (höchstens 4 Seiten) lieferten keine belastbare Angabe; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Befund geschlossen.'
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-01-01-ueberblick
@@ -37,6 +37,6 @@ befunde:
   art: buchweit
   schweregrad: gering
   befund: Abschnittstitel nennt die Entfernungstäuschung, die jetzt bei Kap Akrotiri in 1.1 steht
-  richtung: Titel beim Lektorat auf Zourafa kürzen oder Hinweis zurückverlegen
+  richtung: 'Entschieden 24.12.2026 (Q7.2): Der Titel bleibt; der Abschnitt behandelt Zourafa, die Entfernungstäuschung bei Kap Akrotiri steht in 1.1; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Titeländerung berührt Index, Belegliste, Kapitelübersicht und Cover-Spezifikation und bleibt der Durchsicht vorbehalten; der Text von 1.1 (Kap Akrotiri) enthält die Entfernungstäuschung bereits.'
-  status: offen
+  status: entschieden

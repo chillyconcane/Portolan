@@ -34,7 +34,7 @@ Kap Tripiti, das Südende der Insel, zeigt Fl(2) W 10s, 41 m, 8 sm (Stand 2025).
 
 ### Hafen Agios Efstratios
 
-Der gleichnamige Ort liegt am Kopf einer kleinen Bucht an der Nordwestküste, 4,5 sm nördlich des Feuers von Kap Tripiti. Davor liegt ein Hafen für kleine Fahrzeuge hinter einem Wellenbrecher; der Molenkopf zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Der gleichnamige Ort liegt am Kopf einer kleinen Bucht an der Nordwestküste, 4,5 sm nördlich des Feuers von Kap Tripiti. Davor liegt ein Hafen für kleine Fahrzeuge hinter einem Wellenbrecher; der Molenkopf zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Agioi Apostoli
 

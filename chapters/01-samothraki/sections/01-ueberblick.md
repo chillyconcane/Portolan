@@ -42,4 +42,4 @@ Kap Pirgos liegt 4,5 sm ostnordöstlich von Kap Akrotiri und trägt einen auffä
 
 ### Therma
 
-An der Nordküste liegt der kleine Hafen Therma; der Kopf der Nordmole zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+An der Nordküste liegt der kleine Hafen Therma; der Kopf der Nordmole zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
