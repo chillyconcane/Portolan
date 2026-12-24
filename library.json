@@ -4269,8 +4269,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T23:55:00+01:00",
-      "last_commit": "Merge pull request #2953 from chillyconcane/claude/geringe-revier-lykien-und-zypern-alanya-bis-iskenderun",
+      "updated_at": "2026-12-24T01:03:12+01:00",
+      "last_commit": "Merge pull request #3039 from chillyconcane/claude/project-thread-ryilix-9c74b3",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4423,8 +4423,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-24T00:01:55+01:00",
-      "last_commit": "Merge pull request #2955 from chillyconcane/claude/geringe-revier-lykien-und-zypern-grundlagen",
+      "updated_at": "2026-12-24T01:03:30+01:00",
+      "last_commit": "Merge pull request #3043 from chillyconcane/claude/project-thread-ryilix-f267d2",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4485,8 +4485,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T23:55:07+01:00",
-      "last_commit": "Merge pull request #2956 from chillyconcane/claude/geringe-revier-lykien-und-zypern-marmaris-bis-fethiye",
+      "updated_at": "2026-12-24T01:03:17+01:00",
+      "last_commit": "Merge pull request #3040 from chillyconcane/claude/project-thread-ryilix-24cf18",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -8397,15 +8397,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:52:51+01:00",
-      "last_commit": "Merge pull request #2898 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-grundlagen",
+      "updated_at": "2026-12-24T01:02:39+01:00",
+      "last_commit": "Merge pull request #3032 from chillyconcane/claude/project-thread-ryilix-3ecac8",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8558,15 +8551,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:52:48+01:00",
-      "last_commit": "Merge pull request #2897 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-malta",
+      "updated_at": "2026-12-24T01:02:35+01:00",
+      "last_commit": "Merge pull request #3031 from chillyconcane/claude/project-thread-ryilix-40c0ff",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8637,15 +8623,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:52:54+01:00",
-      "last_commit": "Merge pull request #2899 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-nordkueste-cefalu-bis-palermo",
+      "updated_at": "2026-12-24T01:02:44+01:00",
+      "last_commit": "Merge pull request #3033 from chillyconcane/claude/project-thread-ryilix-1ee371",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8726,15 +8705,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:52:59+01:00",
-      "last_commit": "Merge pull request #2901 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-ostkueste-siracusa-bis-taormina",
+      "updated_at": "2026-12-24T01:02:49+01:00",
+      "last_commit": "Merge pull request #3034 from chillyconcane/claude/project-thread-ryilix-9fbbad",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8855,15 +8827,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:53:02+01:00",
-      "last_commit": "Merge pull request #2902 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-pantelleria-und-die-pelagischen-inseln",
+      "updated_at": "2026-12-24T01:02:53+01:00",
+      "last_commit": "Merge pull request #3035 from chillyconcane/claude/project-thread-ryilix-e97c27",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -8934,15 +8899,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:53:05+01:00",
-      "last_commit": "Merge pull request #2903 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-strasse-von-messina-und-nordostkueste",
+      "updated_at": "2026-12-24T01:02:58+01:00",
+      "last_commit": "Merge pull request #3036 from chillyconcane/claude/project-thread-ryilix-0fa4d1",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -9013,15 +8971,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:53:07+01:00",
-      "last_commit": "Merge pull request #2904 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-capo-passero",
+      "updated_at": "2026-12-24T01:03:02+01:00",
+      "last_commit": "Merge pull request #3037 from chillyconcane/claude/project-thread-ryilix-272c4b",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -9102,15 +9053,8 @@
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-23T23:53:10+01:00",
-      "last_commit": "Merge pull request #2905 from chillyconcane/claude/project-thread-y7afbe-sizilien-und-malta-trapani-und-die-aegadischen-inseln",
+      "updated_at": "2026-12-24T01:03:07+01:00",
+      "last_commit": "Merge pull request #3038 from chillyconcane/claude/project-thread-ryilix-c26d96",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10980,8 +10924,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T23:54:29+01:00",
-      "last_commit": "Merge pull request #2886 from chillyconcane/claude/geringe-revier-tuerkische-aegaeis-golf-von-goekova",
+      "updated_at": "2026-12-24T01:03:26+01:00",
+      "last_commit": "Merge pull request #3042 from chillyconcane/claude/project-thread-ryilix-10de81",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -11062,8 +11006,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T23:35:50+01:00",
-      "last_commit": "Merge pull request #2876 from chillyconcane/claude/project-thread-f7tgs9",
+      "updated_at": "2026-12-24T01:03:21+01:00",
+      "last_commit": "Merge pull request #3041 from chillyconcane/claude/project-thread-ryilix-e53790",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -11154,8 +11098,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-23T23:44:56+01:00",
-      "last_commit": "Merge pull request #2882 from chillyconcane/claude/geringe-revier-tuerkische-aegaeis-grundlagen",
+      "updated_at": "2026-12-24T01:04:15+01:00",
+      "last_commit": "Merge pull request #3044 from chillyconcane/claude/project-thread-ryilix-87660c",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
