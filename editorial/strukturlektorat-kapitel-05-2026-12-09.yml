@@ -93,9 +93,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Für die Ankerlage beim Kloster fehlt die Offenheit gegen Wind.
-  richtung: Im Faktenabgleich klären; strukturell kein Hindernis.
+  richtung: 'Im Faktenabgleich klären; strukturell kein Hindernis. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 131 Abschn. 20.17 nennt zur Luka Dajla nur „small in extent“, Ankern 6 bis 8 m nahe dem Kloster; eine Aussage zur Offenheit gegen Wind fehlt. Nur Hafenführer, im Text mit Vorbehalt (Nachlauf 16.12.2026). Bisherige Frage: Gibt es eine belegte Angabe zur Offenheit der Luka Dajla?'
-  status: offen
+  status: entschieden
 - id: b-012
   abschnitt: book
   art: buchweit

@@ -27,13 +27,13 @@ befunde:
   art: aufbau
   thema: kapitelgrenze
   befund: Kapitelgrenze Punta Sottile im Lesetext nur als Bezugspunkt, ohne Lage und ohne Ortsregister-Eintrag; Küste Punta Sottile bis Rt Debeli mit der Grenze Italien–Slowenien beschreibt kein Abschnitt; Kapitel endet ohne Übergang zu 3.1.
-  richtung: Kurzen Schlussort „Punta Sottile“ in 2.3 nach Pub. 131 (Lage, Grenze, Verweis auf 3.1 und 3.4) und Eintrag pl-punta-sottile; Faktenpunkt in #1305.
+  richtung: 'Kurzen Schlussort „Punta Sottile“ in 2.3 nach Pub. 131 (Lage, Grenze, Verweis auf 3.1 und 3.4) und Eintrag pl-punta-sottile; Faktenpunkt in Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: Soll 2.3 mit einem kurzen Schlussort Punta Sottile enden, oder genügt der Lageplan in 3.1?
   varianten:
   - Schlussort Punta Sottile in 2.3 mit Grenze und Verweis auf 3.1/3.4.
   - Nur ein Verweissatz am Ende von 2.3 auf 3.1.
   - Unverändert lassen; der Lageplan 3.1 zeigt die Punta Sottile.
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-03-baia-di-muggia
   schweregrad: gering
