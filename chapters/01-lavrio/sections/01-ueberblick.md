@@ -22,6 +22,8 @@ Makronisos-Straße mindestens 1,5 sm breit, Mitte tief und frei; Gefahren Ifalos
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.3 und 15.4, S. 232–233. Feuer Pub. 113 (Nov. 2025) Nr. 15608–15616.1. Keine Freigabe.
 
+**Fakten Q6.2 24.12.2026:** Lavrio: Plätze und Kontakt des Hafens nach PredictWind (übernimmt den Text des Hafenbetreibers OLL), Olympic Marine nach ultimateglyfadaguide.com; Besucherplätze und Gebühren nicht belegt (Stand 12/2026).
+
 ## Manuskript
 
 ### Makronisos-Straße
@@ -58,7 +60,7 @@ Die kleine Bucht Gaidhouromandra öffnet sich zwischen Kap Fonias und Kap Perdhi
 
 ### Lavrio
 
-Lavrio (Lavrion, 37°43′N 24°04′E) steht an der West- und Nordwestseite einer kleinen Bucht 1,3 sm nördlich von Kap Fonias, die einen Naturhafen bildet. Eine große Halde aus Erzabraum auf der südlichen Einfahrtsspitze und vier große Schornsteine auf den steilen Hängen hinter der Stadt sind auffällig. Mehrere Kais und Piers dienen Erzfrachtern, Autofähren, Fischern und Kleinfahrzeugen. Der Zentralkai ist 100 m lang und hat 5,3 m, die L-förmige Passagierpier einen 130 m langen Liegeplatz mit 5 bis 7 m. Der Kopf der Nordmole zeigt Fl G 3s, 8 m, 9 sm (Stand 2025).
+Lavrio (Lavrion, 37°43′N 24°04′E) steht an der West- und Nordwestseite einer kleinen Bucht 1,3 sm nördlich von Kap Fonias, die einen Naturhafen bildet. Eine große Halde aus Erzabraum auf der südlichen Einfahrtsspitze und vier große Schornsteine auf den steilen Hängen hinter der Stadt sind auffällig. Mehrere Kais und Piers dienen Erzfrachtern, Autofähren, Fischern und Kleinfahrzeugen. Der Zentralkai ist 100 m lang und hat 5,3 m, die L-förmige Passagierpier einen 130 m langen Liegeplatz mit 5 bis 7 m. Der Kopf der Nordmole zeigt Fl G 3s, 8 m, 9 sm (Stand 2025). Für Yachten bietet der Hafen nach der Beschreibung der Hafenbehörde Lavrio rund 200 Liegeplätze mit Wasser und Strom (Telefon 22920 22089, UKW 8); 1 sm südlich liegt die Olympic Marine mit 680 Liegeplätzen für Yachten bis etwa 40 bis 70 m, Werft und Kran (`src-web-predictwind-lavrion`, `src-web-ultimateglyfada-olympic-marine`). Die Angaben zu Tiefen (3 m und mehr) und Plätzen sind Fremdangaben; die Plätze für Besucher sind nicht belegt (Stand 12/2026).
 
 ### Kap Ergastiria
 

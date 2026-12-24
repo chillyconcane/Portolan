@@ -5,22 +5,26 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Lavrio: Yachtliegeplätze in Hafen und Marina fehlen; die Quelle beschreibt nur Berufsschiffahrt und Kais.'
-  richtung: Marina Lavrio und Liegeplätze für Yachten aus amtlicher Quelle ergänzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Lavrio: Yachtplätze des Hafens (rund 200) und der Olympic Marine (680) in Abschnitt
+    1.1 ergänzt, Besucherplätze nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet, Befund geschlossen.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-02-02-rafina-und-die-noerdliche-attikakueste
   art: fakt
   schweregrad: wesentlich
   befund: 'Rafina und Porto Rafti: Liegeplätze für Yachten in den Kleinfahrzeughäfen nicht beschrieben.'
-  richtung: Häfen von Rafina und Porto Rafti mit Tiefen und Liegemöglichkeit ergänzen.
-  status: offen
+  richtung: 'Erledigt 24.12.2026 (Q6.2): Rafina: Hafenaufbau nach ELIME ergänzt; Yachtplätze Rafina und Porto Rafti nach E11
+    als nicht belegt (Stand 12/2026) gekennzeichnet, Befund geschlossen.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Karystos: Bauarbeiten am Westwellenbrecher nur mit Stand 2007; Marmari ohne Feuer in Pub. 113 (Nov. 2025).'
-  richtung: 'Aktuellen Stand des Hafens Karystos und Befeuerung Marmari prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 15.7 meldet die Arbeiten am Westwellenbrecher von Karystos weiter mit „(2007)“; ein neuerer Stand liegt nicht vor. Für Marmari führt Pub. 113 (Nov. 2025) kein Feuer.'
+  richtung: 'Aktuellen Stand des Hafens Karystos und Befeuerung Marmari prüfen. Entschieden 24.12.2026 (Peter, Entscheidung
+    E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 15.7 meldet die Arbeiten am Westwellenbrecher von Karystos
+    weiter mit „(2007)“; ein neuerer Stand liegt nicht vor. Für Marmari führt Pub. 113 (Nov. 2025) kein Feuer.'
   status: entschieden
 - id: b-004
   abschnitt: sec-03-02-marmari-und-die-xero-passage
@@ -28,8 +32,11 @@ befunde:
   schweregrad: gering
   befund: Abschnitt 3.2 hat nur 128 Wörter; Styra, Nea Stira und Rozani (Feuer Nr. 16269, 16270) sind im Band noch nicht beschrieben.
   richtung: Im Nachlauf Orte an der Euböa-Seite des Nordteils ergänzen oder einem Abschnitt zuordnen.
-  frage: 'Nicht umgesetzt (23.12.2026): Styra, Nea Stira und Rozani brauchen neuen Text; das ist kein minimaler Eingriff. Belegt sind die Molenfeuer Nea Stira Nr. 16269 und Rozani Nr. 16270 (Pub. 113, Nov. 2025, je Fl G, 38°10,8′N und 38°10,5′N 24°12′E).'
-  quelle: 'Q8a 24.12.2026: Nea Stira und Rozani mit Molenfeuern (Pub. 113 Nr. 16269, 16270) in 3.2 ergänzt; Orte, Liegeplätze und Tiefen in Pub. 132 (2026) nicht beschrieben, Styra ohne Beleg nicht aufgenommen.'
+  frage: 'Nicht umgesetzt (23.12.2026): Styra, Nea Stira und Rozani brauchen neuen Text; das ist kein minimaler Eingriff.
+    Belegt sind die Molenfeuer Nea Stira Nr. 16269 und Rozani Nr. 16270 (Pub. 113, Nov. 2025, je Fl G, 38°10,8′N und 38°10,5′N
+    24°12′E).'
+  quelle: 'Q8a 24.12.2026: Nea Stira und Rozani mit Molenfeuern (Pub. 113 Nr. 16269, 16270) in 3.2 ergänzt; Orte, Liegeplätze
+    und Tiefen in Pub. 132 (2026) nicht beschrieben, Styra ohne Beleg nicht aufgenommen.'
   status: erledigt
 - id: b-005
   abschnitt: sec-01-01-ueberblick
@@ -37,8 +44,11 @@ befunde:
   schweregrad: gering
   befund: '10 Orte ohne Position: Ifalos Tripiti, Ifalos Makri, Ifalos Passa, Perati, Pounda, Agios Ioannis, Xero-Passage,
     Megalo Petali, Akio, Trokhalos.'
-  richtung: 'Positionen aus Seekarte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 15.6 bis 15.8 beschreibt die Orte nur mit Lagen zu anderen Punkten; für die zehn Orte nennt keine vorhandene Quelle Koordinaten. Seekarte oder OSM nötig.'
+  richtung: 'Positionen aus Seekarte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung
+    akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft);
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 15.6 bis 15.8 beschreibt die Orte nur mit Lagen zu anderen
+    Punkten; für die zehn Orte nennt keine vorhandene Quelle Koordinaten. Seekarte oder OSM nötig.'
   status: entschieden
 - id: b-006
   abschnitt: sec-02-01-ueberblick

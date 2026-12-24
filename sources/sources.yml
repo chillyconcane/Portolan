@@ -421,3 +421,54 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-predictwind-lavrion
+  type: webpage
+  title: 'Lavrion Marina, Attica'
+  author:
+  - literal: PredictWind
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.predictwind.com/marinas/greece/attica/lavrion-marina
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-ultimateglyfada-olympic-marine
+  type: webpage
+  title: 'Olympic Marine – Marina in Sounion'
+  author:
+  - literal: Ultimate Glyfada Guide
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://www.ultimateglyfadaguide.com/marinas-olympic-marine.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
+- id: src-web-elime-rafina
+  type: webpage
+  title: 'Rafina Port Authority (O.L.R.)'
+  author:
+  - literal: Association of Greek Ports (ELIME)
+  issued:
+    date-parts:
+    - - 2026
+  URL: https://elime.gr/en/limania/organismos-limenos-rafinas-o-l-r
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 24
+  gw:
+    kind: web
+    version_date: '2026-12-24'
