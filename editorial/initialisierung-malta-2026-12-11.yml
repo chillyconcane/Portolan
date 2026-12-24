@@ -15,7 +15,7 @@ befunde:
   befund: Ortsregister mit 12 Orten angelegt; 11 mit geschätztem Übersichtspunkt, 1 ohne Position. Die Schätzungen
     sind aus der Kartenlage abgeleitet und nicht aus der Vorlage bestätigt.
   richtung: OSM-Korrekturlauf für die offenen und geschätzten Positionen; Bestätigung nur durch Peter.
-  frage: 'Nicht ermittelt (23.12.2026): Stand laut story/places.yml: 20 Orte, davon 9 mit Position aus dem Text, 11 als Schätzung aus der Kartenlage, 0 ohne Position. Die Schätzungen bleiben bis zum OSM-Korrekturlauf; Bestätigung nur durch Peter.'
+  frage: 'Browser-Nachlauf 23.12.2026: 8 geschätzte Positionen durch OpenStreetMap-Ortsmitten ersetzt (Mgarr, Valletta, Grand Harbour, Msida, Sliema, Mellieha, St Paul’s Bay, Marsaxlokk; Nominatim, ODbL, Abruf 23.12.2026, Genauigkeit 500 bis 1000 m). Nicht ersetzt: Gozo, Comino, Marsamxett (Inseln, Meerengen, Berge oder in OSM nicht eindeutig; bleiben Übersichtspunkte als Schätzung). Abgleich gegen die Seekarte steht aus; Bestätigung nur durch Peter.'
   status: offen
 - id: b-003
   abschnitt: book
