@@ -26,7 +26,7 @@ Kahle Insel Ammouliani, 100 m, mit Molenfeuer; Inselchen und Felsen zum Festland
 
 ### Ammouliani
 
-Ammouliani (40°20′N 23°54′E) im Nordostteil des Singitischen Golfs ist kahl und 100 m hoch. Zwischen ihrem Südostende und der Festlandküste liegen kleine Inselchen und Felsen. Der Molenkopf des Inselhafens zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Ammouliani (40°20′N 23°54′E) im Nordostteil des Singitischen Golfs ist kahl und 100 m hoch. Zwischen ihrem Südostende und der Festlandküste liegen kleine Inselchen und Felsen. Der Molenkopf des Inselhafens zeigt Fl R 3s, 8 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Drenia
 
@@ -38,7 +38,7 @@ Die Bucht von Provlakas liegt zwischen der Nordseite von Ammouliani und der Süd
 
 ### Ouranoupoli
 
-Ouranoupoli am Südende der Landenge hat einen Hafen, dessen Molenkopf Fl G 2s, 7 m, 3 sm zeigt (Stand 2025), und ein eigenes Hafenamt der Küstenwache. Von hier fahren die Boote nach Dafni und zu den Klöstern. Tiefen und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Ouranoupoli am Südende der Landenge hat einen Hafen, dessen Molenkopf Fl G 2s, 7 m, 3 sm zeigt (Stand 2025), und ein eigenes Hafenamt der Küstenwache. Von hier fahren die Boote nach Dafni und zu den Klöstern. Tiefen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 ### Arapis
 

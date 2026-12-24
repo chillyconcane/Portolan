@@ -30,11 +30,11 @@ Neos Marmaras liegt an der Westseite Sithonias, 5,2 sm nordnordwestlich von Kap 
 
 ### Porto Carras
 
-Porto Carras, 1 sm südlich von Neos Marmaras, ist ein Yachtbecken; an der Nordseite der Einfahrt steht ein auffälliges Hotel. Der Betreiber gibt 315 Liegeplätze für Yachten bis 60 m an; Hafenbecken und Einfahrt sind auf 5,5 m gebaggert (Stand 2026). Funkkanal und Hafenfeuer sind hier noch nicht beschrieben.
+Porto Carras, 1 sm südlich von Neos Marmaras, ist ein Yachtbecken; an der Nordseite der Einfahrt steht ein auffälliges Hotel. Der Betreiber gibt 315 Liegeplätze für Yachten bis 60 m an; Hafenbecken und Einfahrt sind auf 5,5 m gebaggert (Stand 2026). Das Hafenamt der Marina hört auf UKW 9 (Marinaverzeichnis, Stand 2026); das Hafenfeuer ist nicht belegt (Stand 12/2026).
 
 ### Nikiti
 
-Am Kopf des Golfs liegt Nikiti mit einem kleinen Hafen; der Kopf der Außenmole zeigt Fl G 3s, der Kopf der Innenmole Fl R 3s, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Am Kopf des Golfs liegt Nikiti mit einem kleinen Hafen; der Kopf der Außenmole zeigt Fl G 3s, der Kopf der Innenmole Fl R 3s, je 7 m und 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Kelifos
 

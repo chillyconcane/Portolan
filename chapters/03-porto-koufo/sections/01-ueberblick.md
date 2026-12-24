@@ -26,4 +26,4 @@ Kleine Bucht am Ostrand des Golfeingangs, Schutz gegen alle Winde; hohe Ufer an 
 
 ### Porto Koufo
 
-Porto Koufo (39°58′N 23°55′E) liegt an der Ostseite des Eingangs zum Toronäischen Golf und wird vor allem von Fischereifahrzeugen angelaufen. Die kleine Bucht bietet Schutz gegen alle Winde; das Land zu beiden Seiten der Einfahrt ist hoch und steil. An der Einfahrt zeigen Kap Pagona Fl G 3s, 13 m, 5 sm und Spilia Fl R 3s, 16 m, 4 sm (Stand 2025). Der Ort Koufos liegt an der Nordostseite der Bucht. Ankertiefen und Liegeplätze sind hier noch nicht beschrieben.
+Porto Koufo (39°58′N 23°55′E) liegt an der Ostseite des Eingangs zum Toronäischen Golf und wird vor allem von Fischereifahrzeugen angelaufen. Die kleine Bucht bietet Schutz gegen alle Winde; das Land zu beiden Seiten der Einfahrt ist hoch und steil. An der Einfahrt zeigen Kap Pagona Fl G 3s, 13 m, 5 sm und Spilia Fl R 3s, 16 m, 4 sm (Stand 2025). Der Ort Koufos liegt an der Nordostseite der Bucht. Ankertiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
