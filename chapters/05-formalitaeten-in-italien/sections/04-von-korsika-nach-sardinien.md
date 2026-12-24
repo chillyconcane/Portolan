@@ -38,3 +38,7 @@ Frankreich und Italien gehören zur EU und zum Schengen-Raum. Wer zwischen Bonif
 **Ankunft von außerhalb der EU.** Wer aus einem Staat außerhalb der EU nach Italien kommt, etwa aus Tunesien oder Algerien, braucht außerdem die gesundheitsbehördliche Zulassung zum freien Verkehr, die libera pratica sanitaria. Sie wird von den Gesundheitsämtern für Häfen und Flughäfen (USMAF) erteilt. Für die Berufsschifffahrt wird sie zwölf bis vier Stunden vor der erwarteten Ankunft beantragt; wie das Verfahren für ein Sportboot abläuft, ist damit nicht gesagt. Das ist vor der Überfahrt bei der Capitaneria di Porto oder dem zuständigen USMAF-Büro des Ankunftshafens zu klären.
 
 **Abgaben.** Eine jährliche Abgabe für ausländische Sportboote war in den Quellen nicht zu finden; die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien (ÖAMTC).
+
+### Besatzung aus Drittstaaten
+
+Für Yachten gibt es keine eigene Aufenthaltsregel. Besatzungsmitglieder und Gäste aus Drittstaaten dürfen sich höchstens 90 Tage in einem Zeitraum von 180 Tagen im Schengen-Raum aufhalten. Auf Fahrten ausschließlich zwischen Schengen-Häfen gibt es keine Grenzkontrolle; Fahrzeuge aus oder in Drittstaaten werden nach Anhang VI des Schengener Grenzkodex kontrolliert und müssen dazu einen Grenzübergang anlaufen.
