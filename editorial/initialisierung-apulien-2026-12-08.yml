@@ -11,7 +11,7 @@ befunde:
   richtung: 'Nachlauf mit Browser: Betreiberseiten und Capitanerie (Gallipoli, Otranto, Brindisi, Monopoli, Bari, Molfetta,
     Barletta, Manfredonia); guardiacostiera.gov.it aus der Cloud gesperrt.'
   status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Capitaneria-Seiten für die 19 Häfen nicht auswertbar (guardiacostiera.gov.it und Betreiberseiten liefern per Suche nur Verordnungen, keine Liegeplatzdaten); Lückensätze im Text bleiben. Nur im Browser-Nachlauf je Hafen lösbar."
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Capitaneria-Seiten für die 19 Häfen nicht auswertbar (guardiacostiera.gov.it und Betreiberseiten liefern per Suche nur Verordnungen, keine Liegeplatzdaten); Lückensätze im Text bleiben. Nur im Browser-Nachlauf je Hafen lösbar. 24.12.2026 (b-001, zweiter Lauf): Brindisi, Villanova, Monopoli, Cala Ponte (Polignano), Mola di Bari, Bari, Santo Spirito, Giovinazzo, Molfetta, Bisceglie, Trani, Barletta, Manfredonia und Mattinata aus der Hafendatenbank AI Smart der Region Apulien ergänzt, Manfredonia zusätzlich von der Betreiberseite der Marina del Gargano (Belege bel-0051 bis bel-0064, Bericht editorial/haefen-b-001-teil-2-2026-12-24.md). Offen: zweite Quelle je Hafen (Betreiber oder Capitaneria), Arbeitskanäle, Tricase, Castro und San Cataldo (b-203, b-204)."
 - id: b-002
   abschnitt: sec-03-03-porto-di-brindisi
   art: fakt

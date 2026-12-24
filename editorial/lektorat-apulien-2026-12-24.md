@@ -80,3 +80,27 @@ Strukturlektorat bestanden: 14 von 27. Sprachlektorat und Schlusskorrektur besta
 
 - L-01 bis L-05: Ausführlichkeit „strecken“ in 13 Abschnitten (Tabelle), eigener Schreibauftrag mit Recherche (Nachlauf b-001, b-002).
 - Faktenpunkte im INITIAL-Issue #1313 sind offen (Nachlauf b-001 bis b-012, Fachabgleich mit Behörden- und Betreiberseiten). Solange sie offen sind, wird kein Abschnitt abgeschlossen; alle 27 Abschnitte sind offen, ein Eintrag in `approvals.yml` ist nicht nötig.
+
+## Nachtrag 24.12.2026: Ergänzung und Wiederholung für 13 Abschnitte
+
+Nach dem Schreibauftrag „strecken“ (Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`) wurden für 3.3, 4.1 bis 4.4, 5.1, 6.1 bis 6.5, 7.3 und 7.4 Strukturlektorat (mit Ausführlichkeit), Sprachlektorat und Schlusskorrektur für die neuen Absätze und im Zusammenhang des ganzen Abschnitts wiederholt. Stufe gering.
+
+Korrekturen in der Korrekturschleife: Mattinata „innen ganz mit Kaje“ → „die innen durchgehend als Kaje ausgebaut ist“; Bisceglie „Westwellenbrecher“ → „Westmole“ (wie im Abschnitt); Trani „Molo San Nicola“ → „Braccio di San Nicola“ (wie die Feuerangabe); Polignano ein unbelegter Satz gestrichen; Manfredonia die Meldung beim Hafenamt als Empfehlung gefasst; Cala Ponte „2 sm“ → „2 km“ (Quelle). KI-Muster nach der Liste: keine.
+
+| Abschnitt | S | Ausführlichkeit | L | K |
+|---|---|---|---|---|
+| 3.3 Porto di Brindisi | bestanden | ausreichend (Einklarieren: Band 1, b-002) | bestanden | bestanden |
+| 4.1 Torre Canne und Villanova | bestanden | ausreichend | bestanden (S-03 entschärft durch „siehe unten“) | bestanden |
+| 4.2 Monopoli | bestanden | knapp, Quellen ausgeschöpft (Zahl der Gastplätze nicht belegt) | bestanden (S-04 bleibt) | bestanden |
+| 4.3 Polignano a Mare | bestanden | ausreichend (Cala Ponte) | bestanden | bestanden |
+| 4.4 Mola di Bari | bestanden | ausreichend | bestanden | bestanden |
+| 5.1 Überblick | bestanden | ausreichend | bestanden | bestanden |
+| 6.1 Santo Spirito und Giovinazzo | bestanden | knapp, Quellen ausgeschöpft (Giovinazzo) | bestanden | bestanden |
+| 6.2 Molfetta | bestanden | ausreichend | bestanden | bestanden |
+| 6.3 Bisceglie | bestanden | ausreichend | bestanden | bestanden |
+| 6.4 Trani | bestanden | ausreichend | bestanden | bestanden |
+| 6.5 Barletta | bestanden | ausreichend | bestanden | bestanden |
+| 7.3 Manfredonia | bestanden | ausreichend | bestanden | bestanden |
+| 7.4 Manfredonia bis Testa del Gargano | bestanden | ausreichend | bestanden | bestanden |
+
+Strukturlektorat bestanden: 27 von 27. Kein Abschnitt wird geschlossen: Die Faktenpunkte im INITIAL-Issue #1313 sind offen (b-001 zweite Quelle je Hafen, b-002, b-008, Fachabgleich mit Behörden- und Betreiberseiten). Kein Eintrag in `approvals.yml`.

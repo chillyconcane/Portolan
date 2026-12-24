@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Initialisierung 08.12.2026:** Abschnitt neu gefasst. Das Wrack 41°17,9'N, 16°29,9'E steht in Pub. 131 (2025) unter 17.15 (Küste Bisceglie–Trani) und ist jetzt dort (6.3) beschrieben; es liegt rund 3,5 sm östlich von Trani. Feuer nach Pub. 113 (Nov. 2025) Nr. 10972 (Molo Sant'Antonio, F.R., 8 m, 3 sm), 10976 (Molo Sant'Antonio, Kopf, Fl.W. 5s, 9 m, 12 sm), 10980 (Braccio di San Nicola, L.Fl.G. 5s, 11 m, 8 sm). Belege: Pub. 131 (2025) 17.16, S. 432. Quellenmarker entfernt. Keine Freigabe.
 
+**Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Kajen, Stege von Gemeinde und Lega Navale, Abstand 40 m, 550 Plätze, 30 m, 4 m, Ausstattung, Ufficio Locale Marittimo. Quelle src-aismart-trani, Beleg bel-0060. Offen: eine Betreiber- oder Behördenbestätigung der Zahlen. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
+
 ## Manuskript
 
 ### Porto di Trani
@@ -39,7 +41,11 @@ Die Stadt umgibt den Hafen mit niedrigen, hellen, eng stehenden Häusern. Auffä
 
 Vor dem Hafen hält der Anker gut. Bei Wind und Seegang aus dem Nordostquadranten ist die Reede nicht zu empfehlen.
 
-Für Liegeplätze von Yachten und die Versorgung liegen für diesen Stand keine belegten Angaben vor.
+#### Liegeplätze und Versorgung
+
+Die Ufer des Hafens sind ganz mit Kajen eingefasst; im Becken liegen Schwimmstege der Gemeinde und der Lega Navale Italiana. Beim Einlaufen hält man mindestens 40 m Abstand vom grünen Feuer am Kopf des Braccio di San Nicola. Nach der Hafendatenbank der Region Apulien hat Trani 550 Liegeplätze für Boote bis 30 m Länge, die größte Liegeplatztiefe beträgt 4 m.
+
+Es gibt Trinkwasser, Sanitärräume mit Duschen, einen Wetterdienst, eine Slipanlage, einen mobilen Kran sowie Motor- und Elektroreparaturen. In der Nähe arbeiten Bootswerften und Segelmacher, eine Tankstelle liegt in Hafennähe. Zuständig ist das Ufficio Locale Marittimo Trani, Telefon 0883 583763 (Stand 2026).
 
 ### Castel del Monte
 
