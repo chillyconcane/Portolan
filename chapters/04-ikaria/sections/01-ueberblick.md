@@ -30,16 +30,16 @@ Ikaria (37°36′N 26°10′E) ist eine lange, schmale Insel, von der Fourni-Gru
 
 ### Kap Drapano
 
-Kap Drapano ist ein flaches Kap an der Nordostspitze und zeigt Fl(3) W 24s, 36 m, 12 sm (Stand 2025); 0,7 sm südwestlich davon steht ein auffälliger, 153 m hoher Hügel.
+Kap Drapano ist ein flaches Kap an der Nordostspitze und zeigt Fl(3)W 24 s, 36 m, 12 sm (Stand 2025); 0,7 sm südwestlich davon steht ein auffälliger, 153 m hoher Hügel.
 
 ### Kap Papas
 
-Kap Papas an der Südwestspitze fällt steil ins Meer ab und trägt einen auffälligen, 11 m hohen runden Turm mit Wohnhaus und Fl W 20s, 75 m, 25 sm (Stand 2025). 8,5 sm ostnordöstlich dieses Feuers steht dicht östlich eines Dorfes an der Südseite eine weithin sichtbare Kirche.
+Kap Papas an der Südwestspitze fällt steil ins Meer ab und trägt einen auffälligen, 11 m hohen runden Turm mit Wohnhaus und Fl.W 20 s, 75 m, 25 sm (Stand 2025). 8,5 sm ostnordöstlich dieses Feuers steht dicht östlich eines Dorfes an der Südseite eine weithin sichtbare Kirche.
 
 ### Kap Armenistis
 
-Kap Armenistis, die Nordwestspitze, liegt 9 sm nordöstlich von Kap Papas und zeigt Fl(3) W 12s, 29 m, 11 sm (Stand 2025). Eine kleine Bucht dicht südöstlich davon bietet bei Südwind guten Ankerplatz auf 31 m; vor ihrem östlichen Einfahrtspunkt liegen mehrere kleine Inselchen.
+Kap Armenistis, die Nordwestspitze, liegt 9 sm nordöstlich von Kap Papas und zeigt Fl(3)W 12 s, 29 m, 11 sm (Stand 2025). Eine kleine Bucht dicht südöstlich davon bietet bei Südwind guten Ankerplatz auf 31 m; vor ihrem östlichen Einfahrtspunkt liegen mehrere kleine Inselchen.
 
 ### Evdilos
 
-Kap Evdilos liegt 4,8 sm östlich von Kap Armenistis; dicht nördlich davon liegt ein Inselchen mit Fl W 7,5s, 19 m, 11 sm, sichtbar von 100° bis 314° (Stand 2025). Die kleine Bucht von Evdilos steuert man dicht östlich dieses Feuers an, das Dorf steht an ihrer Westseite. Ein vom Kap nach Osten reichender Wellenbrecher schützt dicht südlich davon einen kleinen Hafen für kleine Fahrzeuge; das Hafenfeuer zeigt Fl G 2s, 11 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026). Das Hafenfeuer war nach der Nachricht für Seefahrer 1489/2026 vorübergehend erloschen. Zuständig ist die Hafenstation Evdilos.
+Kap Evdilos liegt 4,8 sm östlich von Kap Armenistis; dicht nördlich davon liegt ein Inselchen mit Fl.W 7,5 s, 19 m, 11 sm, sichtbar von 100° bis 314° (Stand 2025). Die kleine Bucht von Evdilos steuert man dicht östlich dieses Feuers an, das Dorf steht an ihrer Westseite. Ein vom Kap nach Osten reichender Wellenbrecher schützt dicht südlich davon einen kleinen Hafen für kleine Fahrzeuge; das Hafenfeuer zeigt Fl.G 2 s, 11 m, 3 sm (Stand 2025). Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026). Nach der Nachricht für Seefahrer 1489/2026 vom 4. Dezember 2026 war das Hafenfeuer vorübergehend erloschen. Zuständig ist die Hafenstation Evdilos.

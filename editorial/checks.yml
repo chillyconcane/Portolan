@@ -1,0 +1,206 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-01-01-ueberblick: sha256:adf10592dda220e9
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-01-01-ueberblick: sha256:adf10592dda220e9
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-01-01-ueberblick: sha256:adf10592dda220e9
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-02-01-ueberblick: sha256:4f0c3a9067209a2c
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 1
+- id: pr-005
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-02-01-ueberblick: sha256:4f0c3a9067209a2c
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-02-01-ueberblick: sha256:4f0c3a9067209a2c
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  - sec-03-02-marathokampos-und-fallboeen
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-03-01-ueberblick: sha256:43966de4e44e7d76
+    sec-03-02-marathokampos-und-fallboeen: sha256:09daa9e420de5841
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 1
+- id: pr-008
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  - sec-03-02-marathokampos-und-fallboeen
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-03-01-ueberblick: sha256:43966de4e44e7d76
+    sec-03-02-marathokampos-und-fallboeen: sha256:09daa9e420de5841
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  - sec-03-02-marathokampos-und-fallboeen
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-03-01-ueberblick: sha256:43966de4e44e7d76
+    sec-03-02-marathokampos-und-fallboeen: sha256:09daa9e420de5841
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-agios-kirykos
+  date: '2026-12-24'
+  result: passed_with_notes
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-04-01-ueberblick: sha256:5b4d6d7671886b9f
+    sec-04-02-agios-kirykos: sha256:6a7c0fae2af45816
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 1
+- id: pr-011
+  kind: language
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-agios-kirykos
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-04-01-ueberblick: sha256:5b4d6d7671886b9f
+    sec-04-02-agios-kirykos: sha256:6a7c0fae2af45816
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-04-01-ueberblick
+  - sec-04-02-agios-kirykos
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-04-01-ueberblick: sha256:5b4d6d7671886b9f
+    sec-04-02-agios-kirykos: sha256:6a7c0fae2af45816
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-013
+  kind: structure
+  scope:
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-05-01-ueberblick: sha256:075343169d89ecb6
+    sec-05-02-korseon-und-enger-innerer-weg: sha256:94f1f0e8d88e283b
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  note: Q7.3 mit Ausführlichkeit
+  notes: 0
+- id: pr-014
+  kind: language
+  scope:
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-05-01-ueberblick: sha256:075343169d89ecb6
+    sec-05-02-korseon-und-enger-innerer-weg: sha256:94f1f0e8d88e283b
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0
+- id: pr-015
+  kind: proofreading
+  scope:
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+  date: '2026-12-24'
+  result: passed
+  time: '22:49'
+  commit: 9b2d0ae712f0d616b2baa18b9c2eca1bfed77ca6
+  digests:
+    sec-05-01-ueberblick: sha256:075343169d89ecb6
+    sec-05-02-korseon-und-enger-innerer-weg: sha256:94f1f0e8d88e283b
+  report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+  notes: 0

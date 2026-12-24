@@ -1,0 +1,25 @@
+bericht: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Satz „Bauarbeiten im Hafen sind gemeldet (Stand 2007)“ ist veraltet; Bedeutung von „Schiffe bis 5,5 m Tiefgang“ gegenüber „Hauptkai 3,6 bis 5,6 m“ offen.'
+  richtung: Stand klären oder Satz streichen; Tiefen beim Hafenbetreiber prüfen.
+  frage: Gilt die Bauarbeitenmeldung von 2007 noch?
+  status: offen
+- id: b-002
+  abschnitt: sec-04-02-agios-kirykos
+  art: fakt
+  schweregrad: gering
+  befund: 'Mole „vom Ostufer der Bucht nach Osten“ ist in sich unstimmig.'
+  richtung: Richtung gegen Pub. 132 Abschn. 18.27 prüfen und berichtigen.
+  frage: Von welchem Ufer in welche Richtung reicht die Mole?
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Grenzverlauf „in der Nähe der Straße und nördlich von Baytak Adası“ ist unscharf.'
+  richtung: Verlauf gegen Pub. 132 Abschn. 19.4 oder Seekarte genauer fassen.
+  status: offen

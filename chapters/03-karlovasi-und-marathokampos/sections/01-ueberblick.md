@@ -30,10 +30,10 @@ Der Hafen von Karlovasi (37°48′N 26°41′E) liegt an der Nordwestküste von 
 
 Die Einfahrt ist 145 m breit, das für den größten Tiefgang sichere Fahrwasser aber nur 55 m. Lotsen sind nicht vorgeschrieben, aber verfügbar; Ortskenntnis ist zu empfehlen. Ankern kann man etwa 0,2 sm nordwestlich des Kopfs des Westwellenbrechers auf 27 bis 37 m, Sand und Seegras.
 
-Der Kopf des Nordwellenbrechers zeigt Fl G 4s, 9 m, 3 sm, die Köpfe des Ost- und des Westwellenbrechers je Fl R 3s, 7 m, 3 sm (Stand 2025).
+Der Kopf des Nordwellenbrechers zeigt Fl.G 4 s, 9 m, 3 sm, die Köpfe des Ost- und des Westwellenbrechers je Fl.R 3 s, 7 m, 3 sm (Stand 2025).
 
 Zuständig ist die Hafenstation Karlovasi. Karlovasi ist nur im Sommer Grenzübergangsstelle der EU; sonst klariert man in Vathy oder Pythagorio ein.
 
 ### Kap Pangosi
 
-Kap Pangosi an der Westseite der Einfahrt zeigt Fl W 5s, 28 m, 11 sm (Stand 2025).
+Kap Pangosi an der Westseite der Einfahrt zeigt Fl.W 5 s, 28 m, 11 sm (Stand 2025).

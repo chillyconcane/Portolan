@@ -26,11 +26,11 @@ Bucht an der Westseite des Südteils von Fourni, offen von West bis Nord; Ankerp
 
 ### Korseon
 
-Die Bucht von Korseon schneidet in die Westseite des Südteils von Fourni ein. Sie ist Wind zwischen West und Nord ausgesetzt, bietet sonst aber kleinen Fahrzeugen guten Ankerplatz auf Sand und Seegras. Am Kopf der Bucht steht der Ort Fourni, auf einem Höhenrücken 0,4 sm südwestlich davon zwei auffällige Windmühlen. Vor dem Ort liegt ein kleiner Anleger für kleine Fahrzeuge, geschützt durch einen Wellenbrecher. Zuständig ist die Hafenstation Fourni-Korseon.
+Die Bucht von Korseon liegt an der Westseite des Südteils von Fourni. Sie ist Wind zwischen West und Nord ausgesetzt, bietet sonst aber kleinen Fahrzeugen guten Ankerplatz auf Sand und Seegras. Am Kopf der Bucht steht der Ort Fourni, auf einem Höhenrücken 0,4 sm südwestlich davon zwei auffällige Windmühlen. Vor dem Ort liegt ein kleiner Anleger für kleine Fahrzeuge, geschützt durch einen Wellenbrecher. Zuständig ist die Hafenstation Fourni-Korseon.
 
 ### Kap Sbistokamiyos
 
-Kap Sbistokamiyos an der Bucht von Fourni zeigt das Sektorenfeuer Fl WR 3,5s, 18 m, 4/3 sm (Stand 2025).
+Kap Sbistokamiyos an der Bucht von Fourni zeigt das Sektorenfeuer Fl.WR 3,5 s, 18 m, 4/3 sm (Stand 2025).
 
 ### Poros Fournon
 
