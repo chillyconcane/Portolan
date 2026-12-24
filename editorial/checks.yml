@@ -79,3 +79,81 @@ checks:
     sec-04-02-port-miou-und-heutige-liegenutzung: sha256:a6f89e6534972353
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 11
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-endoume-und-aeussere-reeden
+  - sec-02-01-ueberblick
+  - sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  - sec-03-01-ueberblick
+  - sec-03-02-calanques-nutzungszonen
+  - sec-04-01-ueberblick
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 741eeff5f8fba33da13a8767522d1d3be0e81666
+  digests:
+    sec-01-01-ueberblick: sha256:c47da1dce2c2b33c
+    sec-01-02-endoume-und-aeussere-reeden: sha256:8ff9ba5cbfea4cc6
+    sec-02-01-ueberblick: sha256:546cb064b57f0c54
+    sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen: sha256:09f7947a39e48205
+    sec-03-01-ueberblick: sha256:ceb07dcb444485d9
+    sec-03-02-calanques-nutzungszonen: sha256:6405b57d17c95cf5
+    sec-04-01-ueberblick: sha256:b4958ced08d5a2f2
+    sec-04-02-port-miou-und-heutige-liegenutzung: sha256:c31de3ea97e6b4b7
+  report: editorial/lektorat-q44-ausbau-2026-12-24.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-endoume-und-aeussere-reeden
+  - sec-02-01-ueberblick
+  - sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  - sec-03-01-ueberblick
+  - sec-03-02-calanques-nutzungszonen
+  - sec-04-01-ueberblick
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 741eeff5f8fba33da13a8767522d1d3be0e81666
+  digests:
+    sec-01-01-ueberblick: sha256:c47da1dce2c2b33c
+    sec-01-02-endoume-und-aeussere-reeden: sha256:8ff9ba5cbfea4cc6
+    sec-02-01-ueberblick: sha256:546cb064b57f0c54
+    sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen: sha256:09f7947a39e48205
+    sec-03-01-ueberblick: sha256:ceb07dcb444485d9
+    sec-03-02-calanques-nutzungszonen: sha256:6405b57d17c95cf5
+    sec-04-01-ueberblick: sha256:b4958ced08d5a2f2
+    sec-04-02-port-miou-und-heutige-liegenutzung: sha256:c31de3ea97e6b4b7
+  report: editorial/lektorat-q44-ausbau-2026-12-24.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-endoume-und-aeussere-reeden
+  - sec-02-01-ueberblick
+  - sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
+  - sec-03-01-ueberblick
+  - sec-03-02-calanques-nutzungszonen
+  - sec-04-01-ueberblick
+  - sec-04-02-port-miou-und-heutige-liegenutzung
+  date: '2026-12-24'
+  result: passed
+  time: '22:19'
+  commit: 741eeff5f8fba33da13a8767522d1d3be0e81666
+  digests:
+    sec-01-01-ueberblick: sha256:c47da1dce2c2b33c
+    sec-01-02-endoume-und-aeussere-reeden: sha256:8ff9ba5cbfea4cc6
+    sec-02-01-ueberblick: sha256:546cb064b57f0c54
+    sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen: sha256:09f7947a39e48205
+    sec-03-01-ueberblick: sha256:ceb07dcb444485d9
+    sec-03-02-calanques-nutzungszonen: sha256:6405b57d17c95cf5
+    sec-04-01-ueberblick: sha256:b4958ced08d5a2f2
+    sec-04-02-port-miou-und-heutige-liegenutzung: sha256:c31de3ea97e6b4b7
+  report: editorial/lektorat-q44-ausbau-2026-12-24.md
+  notes: 0
