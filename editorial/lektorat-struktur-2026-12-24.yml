@@ -1,0 +1,130 @@
+bericht: editorial/lektorat-struktur-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: sec-07-01-ueberblick
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Navstathmos-Enge: Der Text nennt „Lotsenpflicht“ (Hafeninformation eines Schiffsagenten) und im Satz danach, dass
+    „Fahrzeuge ohne Lotsen“ ihre Absicht der Lotsenstation Piräus melden. Beides zugleich lässt offen, ob für Yachten Lotsenpflicht
+    besteht.'
+  richtung: Klären, ob die Meldung der Regelfall für Fahrzeuge ohne Lotsenpflicht ist (amtliche Quelle) oder ob die Agentenangabe
+    gilt; sonst beide Angaben klar getrennt als „amtlich“ und „Fremdangabe“ führen.
+  frage: Gilt für Sportboote Lotsenpflicht in der Navstathmos-Enge, oder melden sie nur die Absicht? Quelle?
+  status: offen
+  quelle: Abschnitt 7.1, Navstathmos-Enge, zweiter Absatz
+- id: b-002
+  abschnitt: sec-05-01-ueberblick
+  art: aufbau
+  schweregrad: mittel
+  befund: Der Verkehrsdienst Piraievs Traffic steht mit Teilnahmepflicht in 5.1 und mit Gebiet in 5.2 (Schluss); Wracks, Ankerplatz
+    und Baustelle verteilen sich auf 5.1 und 5.2.
+  richtung: 'Verkehrsdienst, Wracks und Ankerplatz je an einer Stelle führen (Vorschlag: 5.1 Piräus-Ansteuerung), 5.2 auf
+    Psittalia, Atalandi und Skrofes beschränken.'
+  status: offen
+  quelle: Abschnitt 5.1 letzter Absatz, 5.2 „Saronischer Golf“ letzter Absatz
+- id: b-003
+  abschnitt: sec-05-02-psittalia-und-verkehrsdichte
+  art: aufbau
+  schweregrad: gering
+  befund: Der Unterabschnitt „Saronischer Golf“ (Verkehrstrennungsgebiet, Schießgebiete, Winter, Übungsgebiete) gilt für den
+    ganzen Band, steht aber im Piräus-Kapitel.
+  richtung: In einen bandweiten Revierhinweis (Einleitung oder eigenes Kapitel) verlegen oder als Kapitelübergang kennzeichnen.
+  status: offen
+  quelle: Abschnitt 5.2, Überschrift „Saronischer Golf“
+- id: b-004
+  abschnitt: sec-06-02-anavyssos-bis-faliro
+  art: aufbau
+  schweregrad: mittel
+  befund: Der Absatz „Faliro“ (nach der Korrektur nur noch ein Satz) und der Abschnitt „Faliro bis Voula – Häfen und Feuer“
+    (Q8a) bilden ein Thema; die Häfen stehen als Liste statt je Ort. Die Marina Vouliagmeni fehlt als Hafen.
+  richtung: Faliro, Zea, Mikrolimano, Flisvos, Alimos, Olympisches Segelzentrum und Voula als Orte mit je einem Feuerblock
+    führen; Vouliagmeni Hafen nur mit belegbarer Quelle ergänzen.
+  status: offen
+  quelle: Abschnitt 6.2, Faliro, „Faliro bis Voula“, Vouliagmeni
+- id: b-005
+  abschnitt: sec-04-02-angistri-moni-und-die-engen
+  art: aufbau
+  schweregrad: gering
+  befund: 'Ausführlichkeit: strecken. Angistri (Ort und Kleinfahrzeughafen) steht in einem Satz ohne Anlegen, Ankern, Wetterschutz
+    und Versorgung.'
+  richtung: Belegbare Hafenführer- und Pub.-132-Angaben ergänzen (Skala, Milos, Ankerplätze); sonst „knapp, Quellen ausgeschöpft“
+    vermerken. Kein Fülltext.
+  status: offen
+  quelle: Abschnitt 4.2, Angistri
+- id: b-006
+  abschnitt: sec-02-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Das Ankerverbot am Westende des südlichen Kanals steht in 2.1 (Kanal von Poros) und zweimal in 2.2 (Kurzbeschreibung,
+    letzter Absatz); Pogonos wird in 2.1 (Kap Dana) und 2.2 beschrieben.
+  richtung: Ankerverbot und Pogonos je einmal führen (2.2 für Liegeräume, 2.1 für Zugänge).
+  status: offen
+  quelle: Abschnitt 2.1 Kanal von Poros, Abschnitt 2.2 letzter Absatz
+- id: b-007
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: „Kap Stavros“ (Inselchen mit Feuer Fl.RG 3 s) und „Kap Nedha“ haben keinen Lagebezug zu Poros; der Leser kann sie
+    nicht zuordnen.
+  richtung: Lagebezug ergänzen (Richtung und Entfernung zu Kap Dana oder Kap Formi) aus Pub. 132 Abschn. 13.3.
+  frage: Wo liegen Kap Nedha und das Inselchen bei Kap Stavros (Bezug, Richtung, Entfernung)?
+  status: offen
+  quelle: Abschnitt 2.1, Kap Dana, Kap Stavros
+- id: b-008
+  abschnitt: sec-05-02-psittalia-und-verkehrsdichte
+  art: kontinuitaet
+  schweregrad: gering
+  befund: Schreibweise „Plaetia“ (5.2, Schießgebiet LGD 86) gegen „Platia“ (2.1 vor Poros, 3.2 Kette von Kap Spiri); möglicherweise
+    drei verschiedene Orte.
+  richtung: Gegen Pub. 132 und Pub. 140 prüfen; gleiche Schreibweise nur, wenn derselbe Ort gemeint ist.
+  frage: Sind Plaetia (LGD 86), Platia bei Poros und Platia in der Kette von Kap Spiri verschiedene Orte?
+  status: offen
+  quelle: Abschnitt 5.2 „Saronischer Golf“, Abschnitt 2.1 Platia, Abschnitt 3.2 Diaporia-Inseln
+- id: b-009
+  abschnitt: sec-07-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Die Salamis-Straße wird unter der Überschrift „Keratsini“ erklärt; der Absatz Navstathmos-Enge (Regeln, Fahrwasser,
+    Sperrgebiete, Tiefgang) ist sehr lang.
+  richtung: Eigene Überschrift „Salamis-Straße“ und den Navstathmos-Absatz in Regeln, Fahrwasser und Sperrgebiete gliedern.
+  status: offen
+  quelle: Abschnitt 7.1, Keratsini und Navstathmos-Enge
+- id: b-010
+  abschnitt: sec-07-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Die Tiefe 7,1 m steht dreimal für verschiedene Untiefen (Navstathmos-Enge, Felsriff bei Kap Kanakia, Felsriff Mastif
+    in 7.2).
+  richtung: 'Gegen Pub. 132 Abschn. 13.19 bis 13.22 prüfen (Faktenabgleich im INITIAL-Issue #1426); Schreibfehler ausschließen.'
+  status: offen
+  quelle: Abschnitt 7.1 Navstathmos-Enge, Abschnitt 7.2 Kap Kanakia und Kap Petritis
+- id: b-011
+  abschnitt: sec-04-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: 'Ausführlichkeit: Marathonas-Bucht und Leonti knapp (Leonti nur ein Feuer ohne Ortsbeschreibung); der Hafen Ägina
+    führt Seehandbuch und Revierführer mit widersprüchlichen Tiefen nebeneinander.'
+  richtung: Leonti und Marathonas nur mit belegbarer Quelle ergänzen, sonst „knapp, Quellen ausgeschöpft“; Hafen Ägina in
+    „Seehandbuch“ und „Revierführer“ gliedern.
+  status: offen
+  quelle: Abschnitt 4.1, Leonti, Marathonas-Bucht, Stadt Ägina
+- id: b-012
+  abschnitt: sec-05-01-ueberblick
+  art: aufbau
+  schweregrad: gering
+  befund: Der Hinweis auf „Yacht- und Bootshäfen weiter östlich“ ohne Querverweis; das Kapitel Piräus beschreibt keinen Yachthafen
+    (Zea, Mikrolimano stehen in 6.2).
+  richtung: Querverweis auf 6.2 „Faliro bis Voula“ ergänzen oder die Zuordnung im Kapitel klären.
+  status: offen
+  quelle: Abschnitt 5.1, Piräus, erster Absatz
+- id: b-013
+  abschnitt: book
+  art: buchweit
+  schweregrad: gering
+  befund: Bandbeschreibung (445 Zeichen, ohne interne Hinweise) nennt Epidavros, Nea Epidavros und Dokos nicht; „tragen ihren
+    Stand“ ist unscharf. Die Zielgruppe (`target_audience`) nennt Argolischen Golf, Kythira und die Golfe zwischen Euböa und
+    dem Festland und passt nicht zu diesem Band.
+  richtung: Beschreibung um Epidavros und Dokos ergänzen und die Zielgruppe auf den Saronischen Golf kürzen (Q6.4).
+  frage: Soll die Zielgruppe nur diesen Band nennen?
+  status: offen
+  quelle: ghostwriter.yml, project.description und project.target_audience

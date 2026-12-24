@@ -28,7 +28,7 @@ Hydra mit 60 m breiter Einfahrt, 8 m im Zugang, an den Kais bis 4,5 m und Ankern
 
 Der Hafen von Hydra (37°21′N 23°28′E) liegt am Kopf einer kleinen Bucht und ist durch Wellenbrecher geschützt; der Ort steigt auf den Hügeln ringsum an. Die Einfahrt ist 60 m breit und hat 8 m. Im südlichen und inneren Teil sinkt die Tiefe auf 3 m und weniger, an den Kais auf höchstens 4,5 m. Fähren, Yachten und örtliche Kleinfahrzeuge teilen sich den engen Raum; Liegeplätze für Yachten, Hafenmeister und UKW-Kanal sind nicht belegt (Stand 12/2026). Bei gutem Wetter kann man in der Bucht und dicht vor dem Hafen vorübergehend auf 30 bis 60 m ankern; Ankergeschirr und Schwojraum müssen dafür ausgelegt sein.
 
-An der Ostmole zeigt die Einfahrt Fl R 1,5s, 10 m, 3 sm, am Kopf der Westmole F G, 5 m, 2 sm und am Kopf des östlichen Wellenbrechers F R, 6 m, 2 sm (Stand 2025).
+An der Ostmole zeigt die Einfahrt Fl.R 1,5 s, 10 m, 3 sm, am Kopf der Westmole F.G, 5 m, 2 sm und am Kopf des östlichen Wellenbrechers F.R, 6 m, 2 sm (Stand 2025).
 
 Die Insel ist fast durchgehend kahl und gebirgig. Der Gipfel Oros Eros (Klimakion) in der Inselmitte erreicht 564 m.
 
@@ -42,10 +42,10 @@ Der Fels Vliko, ebenfalls mit einer Kapelle, liegt 0,4 sm westsüdwestlich von K
 
 ### Straße von Hydra
 
-Von Osten führt die Straße von Hydra (Stenon Idhras) zwischen Kap Zourvas, der steilen Ostspitze Hydras, und Kap Skillaion 5 sm nordnordwestlich in den Golf von Hydra. Nachts hält man sich vom Nordufer der Passage gut frei. Auf den Tselevinia-Inseln vor Kap Skillaion zeigt Nisis Skilli Fl W 3s, 31 m, 8 sm (Stand 2025).
+Von Osten führt die Straße von Hydra (Stenon Idhras) zwischen Kap Zourvas, der steilen Ostspitze Hydras, und Kap Skillaion 5 sm nordnordwestlich in den Golf von Hydra. Nachts hält man sich vom Nordufer der Passage gut frei. Auf den Tselevinia-Inseln vor Kap Skillaion zeigt Nisis Skilli Fl.W 3 s, 31 m, 8 sm (Stand 2025).
 
 **Zwischen Kap Metokhion auf dem Festland und der Nordküste Hydras sind wegen Seekabeln Ankern und Fischen in einem Gebiet verboten, das in der Seekarte eingetragen ist.**
 
 ### Kap Zourvas
 
-Kap Zourvas trägt ein Leuchtfeuer auf einem markanten Bauwerk: Fl(3) W 20s, 36 m, 17 sm (Stand 2025).
+Kap Zourvas trägt ein Leuchtfeuer auf einem markanten Bauwerk: Fl(3)W 20 s, 36 m, 17 sm (Stand 2025).

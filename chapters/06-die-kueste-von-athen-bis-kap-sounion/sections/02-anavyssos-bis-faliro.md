@@ -28,7 +28,7 @@ Anavyssos Sommerankerplatz von 20 auf 8 m, im Winter unsicher; Küste bis Kap Zo
 
 ### Anavyssos
 
-Die Bucht Anavyssos (Ormos Anavissou), 2,7 sm nördlich von Kap Katafili, bietet ortskundigen kleinen Fahrzeugen im Sommer geeigneten Ankergrund; die Tiefe nimmt von 20 m in der Einfahrt auf 8 m in der Bucht ab. **Im Winter ist die Bucht außer bei Nordwind nicht sicher.** Das Feuer der Bucht zeigt Q WR, 9 m, 3/2 sm; das Molenfeuer F G, 8 m, 3 sm ist vorübergehend außer Betrieb (Stand 2025).
+Die Bucht Anavyssos (Ormos Anavissou), 2,7 sm nördlich von Kap Katafili, bietet ortskundigen kleinen Fahrzeugen im Sommer geeigneten Ankergrund; die Tiefe nimmt von 20 m in der Einfahrt auf 8 m in der Bucht ab. **Im Winter ist die Bucht außer bei Nordwind nicht sicher.** Das Feuer der Bucht zeigt Q.WR, 9 m, 3/2 sm; das Molenfeuer F.G, 8 m, 3 sm ist vorübergehend außer Betrieb (Stand 2025).
 
 ### Fokaia
 
@@ -42,11 +42,11 @@ Zwischen Arsida und Kap Zostir, 7 sm nordwestlich, weicht die Küste zu einer Bu
 
 ### Vouliagmeni
 
-Die Bucht Vouliagmeni (Ormos Vouliagmenis) öffnet sich zwischen Kap Zostir und dem Südende der kleinen Halbinsel Lomvardha 0,7 sm westlich, auf der ein auffälliges Hotel steht. Der 10 m hohe Fels Kasidhis liegt 0,3 sm südsüdwestlich der Südspitze der Halbinsel auf einer Bank, die bis rund 0,6 sm seewärts reicht. Die Bucht hat 5 bis 10 m und guten Ankergrund. **Ankern ist dort für alle Fahrzeuge außer Marinefahrzeugen ohne Erlaubnis der Behörden verboten.** Das Inselchen in der Bucht zeigt Fl R 4s, 11 m, 9 sm (Stand 2025).
+Die Bucht Vouliagmeni (Ormos Vouliagmenis) öffnet sich zwischen Kap Zostir und dem Südende der kleinen Halbinsel Lomvardha 0,7 sm westlich, auf der ein auffälliges Hotel steht. Der 10 m hohe Fels Kasidhis liegt 0,3 sm südsüdwestlich der Südspitze der Halbinsel auf einer Bank, die bis rund 0,6 sm seewärts reicht. Die Bucht hat 5 bis 10 m und guten Ankergrund. **Ankern ist dort für alle Fahrzeuge außer Marinefahrzeugen ohne Erlaubnis der Behörden verboten.** Das Inselchen in der Bucht zeigt Fl.R 4 s, 11 m, 9 sm (Stand 2025).
 
 ### Fleves
 
-Fleves (93 m) liegt 1,8 sm südsüdwestlich der Einfahrt von Vouliagmeni und ist von Felsen gesäumt. Das Feuer auf dem Gipfel zeigt Fl(3) W 10s, 41 m, 8 sm (Stand 2025).
+Fleves (93 m) liegt 1,8 sm südsüdwestlich der Einfahrt von Vouliagmeni und ist von Felsen gesäumt. Das Feuer auf dem Gipfel zeigt Fl(3)W 10 s, 41 m, 8 sm (Stand 2025).
 
 ### Kap Kavouri
 
@@ -54,7 +54,7 @@ Kap Kavouri (37°49′N 23°46′E), 40 m hoch, ist die Westspitze einer bewalde
 
 ### Mermingia
 
-Die Felsgruppe Mermingia, 2 sm nordwestlich von Kap Kavouri, ist durch eine befeuerte Bake bezeichnet: Fl W 3s, 7 m, 4 sm (Stand 2025).
+Die Felsgruppe Mermingia, 2 sm nordwestlich von Kap Kavouri, ist durch eine befeuerte Bake bezeichnet: Fl.W 3 s, 7 m, 4 sm (Stand 2025).
 
 ### Kap Kolias
 
@@ -62,7 +62,7 @@ Kap Kolias mit kleiner Kapelle liegt 5,2 sm nordwestlich von Kap Kavouri. **Eine
 
 ### Faliro
 
-Erst der Küstenbogen von Kap Kolias bis zur Piräus-Halbinsel besitzt mehrere durch Wellenbrecher geschützte Bootshäfen und Marinas. Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Halbinsel.
+Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Piräus-Halbinsel.
 
 ### Faliro bis Voula – Häfen und Feuer
 

@@ -1,0 +1,22 @@
+bericht: editorial/lektorat-schlusskorrektur-2026-12-24.md
+befunde:
+- id: b-001
+  abschnitt: book
+  art: rechtschreibung
+  schweregrad: gering
+  befund: 'Feuerkennungen (#1102): 51 Stellen in 13 Abschnitten wichen von der Zielform ab (`Fl W 3s`, `Fl(2) WR 12s`, `F
+    R`, `Q G`, `LFl W 10s`, `Q WR`).'
+  richtung: Auf die Zielform gebracht (`Fl.W 3 s`, `Fl(2)WR 12 s`, `F.R`, `Q.G`, `LFl.W 10 s`, `Q.WR`); Kennung, Takt, Höhe
+    und Tragweite unverändert.
+  alt: Fl W 3s
+  neu: Fl.W 3 s
+  status: erledigt
+  quelle: Abschnitte 1.1 bis 7.2 (außer 6.2 Liste, schon in Zielform)
+- id: b-002
+  abschnitt: sec-03-02-epidavros-und-die-gebirgige-westkueste
+  art: rechtschreibung
+  schweregrad: gering
+  befund: 'Nea Epidavros: Molenfeuer ohne Kennung in Zielform und mit Quellenverweisen (siehe Sprachbericht b-006).'
+  richtung: Siehe Sprachbericht.
+  status: erledigt
+  quelle: Abschnitt 3.2, Nea Epidavros

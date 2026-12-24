@@ -26,7 +26,7 @@ Westküste mit Riffen bei Kap Kanakia und Mastif; Bucht von Salamis mit Ankerpl�
 
 ### Kap Kanakia
 
-Von Kap Konkhi verläuft die Westküste von Salamis felsig, gegliedert und meist steil 2,5 sm nach Nordwest bis Kap Kanakia. **Rund 0,3 sm südsüdwestlich dieses Kaps liegt ein Felsriff mit 7,1 m.** Die beiden Kanakia-Inselchen, 0,7 sm nordnordwestlich, sind von Felsen gesäumt; das westliche, kleinere zeigt Fl W 6s, 17 m, 5 sm (Stand 2025).
+Von Kap Konkhi verläuft die Westküste von Salamis felsig, gegliedert und meist steil 2,5 sm nach Nordwest bis Kap Kanakia. **Rund 0,3 sm südsüdwestlich dieses Kaps liegt ein Felsriff mit 7,1 m.** Die beiden Kanakia-Inselchen, 0,7 sm nordnordwestlich, sind von Felsen gesäumt; das westliche, kleinere zeigt Fl.W 6 s, 17 m, 5 sm (Stand 2025).
 
 ### Kap Petritis
 
@@ -38,15 +38,15 @@ Die Bucht von Salamis (Ormos Salaminos) öffnet sich zwischen Kap Petritis und K
 
 ### Kap Karas
 
-Kap Karas zeigt Fl W 4s, 8 m, 8 sm (Stand 2025).
+Kap Karas zeigt Fl.W 4 s, 8 m, 8 sm (Stand 2025).
 
 ### Revithousa
 
-Im Vorfeld von Poros Megaron liegt Revithousa (47 m); seine Südostspitze liegt 0,5 sm westnordwestlich von Kap Karas und zeigt Fl W 1,5s, 9 m, 6 sm (Stand 2025). 300 m westlich des Westendes liegt eine Untiefe mit 5,8 m, durch eine befeuerte Tonne bezeichnet. Fahrzeuge in den Golf von Elefsina passieren die Insel meist östlich. **Das LNG-Terminal an der Südküste von Revithousa liegt in einem in der Seekarte eingetragenen Sperrgebiet; Fahrzeuge, die es nicht anlaufen, dürfen nicht einfahren.**
+Im Vorfeld von Poros Megaron liegt Revithousa (47 m); seine Südostspitze liegt 0,5 sm westnordwestlich von Kap Karas und zeigt Fl.W 1,5 s, 9 m, 6 sm (Stand 2025). 300 m westlich des Westendes liegt eine Untiefe mit 5,8 m, durch eine befeuerte Tonne bezeichnet. Fahrzeuge in den Golf von Elefsina passieren die Insel meist östlich. **Das LNG-Terminal an der Südküste von Revithousa liegt in einem in der Seekarte eingetragenen Sperrgebiet; Fahrzeuge, die es nicht anlaufen, dürfen nicht einfahren.**
 
 ### Makronisos
 
-Makronisos (42 m), 0,5 sm nördlich von Kap Karas, zeigt an der Westspitze Fl G 3s, 14 m, 3 sm (Stand 2025). Nördlich der Insel führt ein enger Kanal für Kleinfahrzeuge mit mindestens 5,3 m; das Hauptfahrwasser nach Poros Megaron verläuft südöstlich der Insel, hat mindestens 10,8 m und ist durch befeuerte Tonnen bezeichnet.
+Makronisos (42 m), 0,5 sm nördlich von Kap Karas, zeigt an der Westspitze Fl.G 3 s, 14 m, 3 sm (Stand 2025). Nördlich der Insel führt ein enger Kanal für Kleinfahrzeuge mit mindestens 5,3 m; das Hauptfahrwasser nach Poros Megaron verläuft südöstlich der Insel, hat mindestens 10,8 m und ist durch befeuerte Tonnen bezeichnet.
 
 ### Bucht Agios Georgios
 
@@ -58,13 +58,13 @@ Poros Megaron zwischen der Nordwestseite von Salamis und dem Festland führt 0,6
 
 ### Golf von Elefsina
 
-Der Golf von Elefsina (Kolpos Elevsinos) ist allseits von Land umschlossen. Süd-, Südost- und Nordseite sind von steilen Bergen gesäumt, an der niedrigen Nordostküste stehen zahlreiche Fabriken und Industrieanlagen. Der Grund ist auffallend eben, die Ufer sind meist von flachen Bänken gesäumt. Längerer Nordwind senkt den Wasserstand um bis 0,6 m. Die Nordostspitze von Salamis zeigt Fl WR 3s, 7 m, 4/3 sm (Stand 2025).
+Der Golf von Elefsina (Kolpos Elevsinos) ist allseits von Land umschlossen. Süd-, Südost- und Nordseite sind von steilen Bergen gesäumt, an der niedrigen Nordostküste stehen zahlreiche Fabriken und Industrieanlagen. Der Grund ist auffallend eben, die Ufer sind meist von flachen Bänken gesäumt. Längerer Nordwind senkt den Wasserstand um bis 0,6 m. Die Nordostspitze von Salamis zeigt Fl.WR 3 s, 7 m, 4/3 sm (Stand 2025).
 
 **Rund 1 sm nordnordwestlich der Nordeinfahrt der Salamis-Straße liegt ein Wrack mit 10,5 m (befeuerte Tonne); gefährliche Wracks sind 0,8 sm nördlich, 0,6 und 0,8 sm ostnordöstlich und 1,8 sm nordöstlich dieser Einfahrt gemeldet. Zwischen den Nordeinfahrten von Poros Megaron und Salamis-Straße erstreckt sich ein 0,4 sm breites Gebiet, in dem Ankern und Stoppen verboten sind.**
 
 ### Nea Peramos
 
-Nea Peramos an der Nordwestküste, 0,8 sm nordnordöstlich der Nordeinfahrt von Poros Megaron, ist an seiner auffälligen Kirche leicht zu erkennen. Das Feuer zeigt Fl G 2s, 8 m, 3 sm (Stand 2025).
+Nea Peramos an der Nordwestküste, 0,8 sm nordnordöstlich der Nordeinfahrt von Poros Megaron, ist an seiner auffälligen Kirche leicht zu erkennen. Das Feuer zeigt Fl.G 2 s, 8 m, 3 sm (Stand 2025).
 
 ### Elefsina
 

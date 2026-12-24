@@ -32,11 +32,11 @@ Methana (Khersonisos Methanon, 37°36′N 23°22′E) ist eine gebirgige Halbins
 
 ### Hafen Methana
 
-Der Ort Methana an der Südostseite liegt hinter einem kleinen Hafen; die Kais haben bis 6 m und dienen örtlichen Fähren und kleinen Küstenschiffen. Daneben gibt es ein Becken für Kleinfahrzeuge und Yachten, die Marina Methana mit 70 Liegeplätzen für Boote bis 25 m und bis zu 3 m Wassertiefe (Betreiberbeschreibung nach `src-web-predictwind-attica-marinas`); Hafenmeister und UKW-Kanal sind nicht belegt (Stand 12/2026). Die Südspitze bei Methana zeigt Fl G 3s, 7 m, 3 sm, der Kopf der Pier ebenfalls Fl G 3s, 7 m, 3 sm (Stand 2025).
+Der Ort Methana an der Südostseite liegt hinter einem kleinen Hafen; die Kais haben bis 6 m und dienen örtlichen Fähren und kleinen Küstenschiffen. Daneben gibt es ein Becken für Kleinfahrzeuge und Yachten, die Marina Methana mit 70 Liegeplätzen für Boote bis 25 m und bis zu 3 m Wassertiefe (Fremdangabe nach der PredictWind-Marinaliste); Hafenmeister und UKW-Kanal sind nicht belegt (Stand 12/2026). Die Südspitze bei Methana zeigt Fl.G 3 s, 7 m, 3 sm, der Kopf der Pier ebenfalls Fl.G 3 s, 7 m, 3 sm (Stand 2025).
 
 ### Vathi
 
-An der Westseite der Halbinsel steht bei Vathi ein Feuer F R, 12 m, 3 sm (Stand 2025).
+An der Westseite der Halbinsel steht bei Vathi ein Feuer F.R, 12 m, 3 sm (Stand 2025).
 
 ### Straße von Methana
 

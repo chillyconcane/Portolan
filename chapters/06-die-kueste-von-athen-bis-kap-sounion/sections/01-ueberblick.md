@@ -40,8 +40,8 @@ Die Bucht Legrena (Ormos Legrainon) mit auffälligem Sandstrand öffnet sich zwi
 
 ### Patroklos
 
-Patroklos (Nisis Patroklou, auch Gaidhouronisi, 37°39′N 23°57′E) ist 251 m hoch und steil; an der Nordseite zeigt ein Feuer LFl W 10s, 7 m, 6 sm (Stand 2025). Die Durchfahrt zum Festland hat im Fahrwasser mindestens 11 m. **Dicht vor der Südwestspitze liegt ein gefährliches Wrack, rund 0,7 sm östlich der Nordostspitze ein gefährlicher Felsen.**
+Patroklos (Nisis Patroklou, auch Gaidhouronisi, 37°39′N 23°57′E) ist 251 m hoch und steil; an der Nordseite zeigt ein Feuer LFl.W 10 s, 7 m, 6 sm (Stand 2025). Die Durchfahrt zum Festland hat im Fahrwasser mindestens 11 m. **Dicht vor der Südwestspitze liegt ein gefährliches Wrack, rund 0,7 sm östlich der Nordostspitze ein gefährlicher Felsen.**
 
 ### Kap Katafili
 
-Kap Katafili, 4,2 sm westnordwestlich von Kap Sounion, zeigt Fl W 3s, 17 m, 4 sm (Stand 2025); dicht landeinwärts steht ein auffälliger, 233 m hoher Hügel.
+Kap Katafili, 4,2 sm westnordwestlich von Kap Sounion, zeigt Fl.W 3 s, 17 m, 4 sm (Stand 2025); dicht landeinwärts steht ein auffälliger, 233 m hoher Hügel.
