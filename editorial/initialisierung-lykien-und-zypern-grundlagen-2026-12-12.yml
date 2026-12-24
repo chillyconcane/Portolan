@@ -47,9 +47,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Gebühren und aktuelle Details der digitalen Abwasseranwendung DAU sind offen.
-  richtung: Betreiberseite der Anwendung prüfen.
+  richtung: 'Betreiberseite der Anwendung prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Gebühren der DAU nennt keine amtliche Quelle im Projekt; Noonsite sagt nur, dass Pump-out-Stellen eine nach Region unterschiedliche Gebühr verlangen. Betreiberseite der Anwendung nötig. Browser-Nachlauf 23.12.2026: Noonsite bestätigt die DAU (löst die Blue Card ab, Registrierung je Schiff); eine Gebührenangabe war nicht abrufbar (Seite lieferte HTTP 403), keine Betreiberseite gefunden.'
-  status: offen
+  status: entschieden
 - id: b-008
   abschnitt: sec-05-03-kastellorizo
   art: fakt
@@ -90,6 +90,6 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Die Web-Quellen stammen aus dem vorhandenen Recherchestand und wurden im 1. Lauf nicht erneut abgerufen.
-  richtung: Im Nachlauf Abrufdatum und Inhalt erneut prüfen.
+  richtung: 'Im Nachlauf Abrufdatum und Inhalt erneut prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht erneut abgerufen (Stufe gering); die Web-Quellen mit Abrufdatum 03.12.2026 bleiben für den Browser-Nachlauf.'
-  status: offen
+  status: entschieden

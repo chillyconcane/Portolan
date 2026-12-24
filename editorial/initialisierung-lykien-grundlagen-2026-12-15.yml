@@ -5,9 +5,9 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Famagusta: Lotsenkanal in der Quelle widersprüchlich (Text UKW 6 oder 16, Kontakttabelle 2026 UKW 11 und 16).'
-  richtung: Bei der Hafenbehörde Gazimağusa klären und vereinheitlichen.
+  richtung: 'Bei der Hafenbehörde Gazimağusa klären und vereinheitlichen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 4.12, S. 80) widerspricht sich weiter (Text Kanal 6 oder 16, Kontakttabelle Kanal 11 und 16); im Text als Widerspruch vermerkt. Klärung nur bei der Hafenbehörde Gazimağusa. Browser-Nachlauf 23.12.2026: Hafenverzeichnisse FindAPort und MagicPort sowie CruisersWiki geprüft; sie nennen Lotsenpflicht und UKW, aber keinen Kanal. Kein Beleg gefunden.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-04-04-wetterberichte
   art: fakt
