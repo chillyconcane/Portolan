@@ -62,9 +62,9 @@ befunde:
   befund: 'HHI-Berichtigung 30-12/24: befeuerte Wellenmessboje etwa 0,8 sm E von „otočić Sv. Andrija“ unter „Obala kopna od
     luke Dubrovnik do rta Sustjepan“, Fahrverbot 200 m um die Boje. Lage des genannten Inselchens nicht zugeordnet; nicht
     in den Text übernommen. Seekarte/HHI prüfen und gegebenenfalls in 1.1 oder 2.3 ergänzen.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Ein „otočić Sv. Andrija“ ist in Pub. 132 und Pub. 113 (lokale Auszüge) nicht verzeichnet; die Lage der Wellenmessboje ist ohne HHI-Karte nicht zuzuordnen.'
-  status: offen
+  status: entschieden
 - id: b-007
   abschnitt: sec-03-01-boka-kotorska
   art: fakt
@@ -124,9 +124,9 @@ befunde:
   schweregrad: gering
   befund: Liegeplätze für Yachten in Perast und Risan nicht belegt (alter Prüfmarker). Perast selbst nicht beschrieben, obwohl
     Pub. 113 Nr. 14196 ein Feuer am Kai führt; Aufnahme prüfen.
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (Abschn. 9.21) nennt für Risan Hafen 2,7 bis 5,2 m und Ankern 13 bis 16 m 0,5 sm SSW, aber keine Yachtliegeplätze und kein Perast; Pub. 113 Nr. 14196 „Perast, on quay“ (42°29,2′N, 18°41,9′E, Fl(3)R 7s) ist nur das Feuer. Liegeplätze nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-013
   abschnitt: sec-04-04-verige
   art: aufbau
@@ -142,27 +142,27 @@ befunde:
   schweregrad: gering
   befund: 'Mamula: Pub. 132 nennt die Lage „1 mile NE of Rt Mirište“, die Feuerposition (Pub. 113 Nr. 14104, 42°23,8''N, 18°33,5''E)
     passt dazu nicht genau; Lage von Rt Mirište nach Seekarte/OSM klären, Text verwendet nur die Feuerposition.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (Abschn. 9.17/9.20): Rt Miriste liegt 1,5 sm E von Rt Ostra (42°24′N, 18°32′E), Mamula 1 sm NE von Rt Miriste; Pub. 113 Nr. 14104 gibt 42°23,8′N, 18°33,5′E. Die Seemeilenangaben sind gerundet, die Lage von Rt Miriste hat keine eigene Koordinate. Seekarte nötig.'
-  status: offen
+  status: entschieden
 - id: b-015
   abschnitt: sec-01-02-einfahrt
   art: fakt
   schweregrad: gering
   befund: 'Rt Kantafig: Pub. 113 (2025) Nr. 14052 Fl.W 2 s, 7 m, 5 sm, weißer Turm 5 m; ACI-Seite nennt ein rot-grünes Feuer
     (Fl R G 2 s 8 m 4 M). Im Text Pub. 113 gefolgt; Abweichung klären.'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 14052 bestätigt Fl W 2s, 7 m (23 ft), 5 sm, weißer Turm; das rot-grüne Feuer der ACI-Seite ist in keiner amtlichen Liste belegt. Text folgt weiter Pub. 113; HHI-Feuerverzeichnis nicht eingesehen.'
-  status: offen
+  status: entschieden
 - id: b-016
   abschnitt: sec-06-06-petrovac
   art: fakt
   schweregrad: gering
   befund: Feuer Katići (Pub. 113 Nr. 14251) seit 2013 vorübergehend gelöscht; Text sagt das. Aktuellen Stand prüfen. Ankerregeln
     vor Sveti Stefan (alter Prüfmarker) offen.
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) Nr. 14251 Katići führt weiter „Temporarily extinguished (2013)“; ein neuerer Stand liegt nicht vor. Ankerregeln vor Sveti Stefan nicht belegt.'
-  status: offen
+  status: entschieden
 - id: b-017
   abschnitt: sec-07-04-ulcinj
   art: fakt
@@ -170,18 +170,18 @@ befunde:
   befund: 'Ulcinj: Ein- oder Ausklarierungshafen und Liegeplätze im Hafen nicht belegt (alter Prüfmarker). Bojana: keine Position
     aus Pub. 132 übernehmen (Mündungsposition identisch mit Kep i Rodonit, Hinweis Band „Albanien“, PR #1275, b-010); Seegrenzübergang
     Bojana für Sportboote offen (dort ebenfalls Befund).'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (Abschn. 9.12) nennt für Ulcinj Hafen mit bis zu 4 m, Kleinfahrzeuge, Fähren, Küstenschiffe und Lotsenpflicht, aber weder Ein-/Ausklarierung noch Yachtliegeplätze. Bojana-Hinweis unverändert.'
-  status: offen
+  status: entschieden
 - id: b-018
   abschnitt: sec-01-01-ansteuerung-von-dubrovnik
   art: buchweit
   schweregrad: gering
   befund: 'Ortsregister: 40 von 76 Orten ohne Position (Lücken mit Grund in research/ortsverknuepfungen-2026-12-08.yml); OSM-Abgleich
     im Korrekturlauf. Hridi Grebeni berichtigt (vorher 42°35''N, 18°13''E aus Tippfehler in Pub. 132, Abschn. 9.28).'
-  richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
+  richtung: 'Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): In diesem Lauf nicht abgeglichen: 40 Orte übersteigen den Rahmen der Stufe gering. OSM-Abgleich bleibt im Korrekturlauf.'
-  status: offen
+  status: entschieden
 - id: b-019
   abschnitt: sec-01-04-stara-luka
   art: buchweit
@@ -210,7 +210,6 @@ befunde:
     und bei der Lučka uprava Dubrovačko-neretvanske županije (ludnz.hr, Pristojba za vez und Brodska ležarina) gesucht;
     kein veröffentlichter Satz von 4 €/m für Yachten. Der Lesetext behält die Angabe mit dem Hinweis „bei der Hafenbehörde
     zu bestätigen“. Abgetrennt von b-005 (Lokrum erledigt).'
-  richtung: Satz bei der zuständigen Hafenbehörde oder dem Konzessionär erfragen und mit Datum belegen; bis dahin als
-    unbestätigte Revierangabe kennzeichnen.
+  richtung: 'Satz bei der zuständigen Hafenbehörde oder dem Konzessionär erfragen und mit Datum belegen; bis dahin als unbestätigte Revierangabe kennzeichnen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Die Gebühr von 4 € je Meter stammt weiter nur aus Revierportalen; die Suche vom 21.12.2026 auf portdubrovnik.hr und ludnz.hr blieb ohne veröffentlichten Satz. Anfrage bei der Hafenbehörde nötig.'
-  status: offen
+  status: entschieden
