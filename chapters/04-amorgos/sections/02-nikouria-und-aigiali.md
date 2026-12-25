@@ -34,7 +34,7 @@ Die Bucht Kalotiri wird von der Südseite von Nikouria und der Nordwestküste vo
 
 ### Aigiali
 
-Kap Langada (36°55′N 25°57′E) an der Nordwestküste, 2,5 sm NE von Nikouria, trägt ein Feuer. Südlich davon liegt die kleine, tiefe Bucht Agia Anna, nach W offen und schwerem Wetter aus dieser Richtung ausgesetzt; der Halt ist schlecht, im Notfall wird in der Nordostecke auf 25 m über losem Kies geankert. Das Dorf Aigiali liegt im südöstlichen Teil des Buchtscheitels, davor ein kleiner Hafen hinter einer Mole mit 95 m Liegeplatz bis 6 m für kleine Fahrzeuge und Fähren. Bei unbeständigem Wetter treten wegen des hohen Landes ringsum plötzliche Winddreher und heftige Böen auf. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Kap Langada (36°55′N 25°57′E) an der Nordwestküste, 2,5 sm NE von Nikouria, trägt ein Feuer. Südlich davon liegt die kleine, tiefe Bucht Agia Anna, nach W offen und schwerem Wetter aus dieser Richtung ausgesetzt; der Halt ist schlecht, im Notfall wird in der Nordostecke auf 25 m über losem Kies geankert. Das Dorf Aigiali liegt im südöstlichen Teil des Buchtscheitels, davor ein kleiner Hafen hinter einer Mole mit 95 m Liegeplatz bis 6 m für kleine Fahrzeuge und Fähren. Bei unbeständigem Wetter treten wegen des hohen Landes ringsum plötzliche Winddreher und heftige Böen auf. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Kap Langada Feuer: Fl W 5s, 95 m, 8 sm. Molenkopf Feuer: Fl G 3s, 6 m, 5 sm (Stand 2025).
 

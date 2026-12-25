@@ -36,10 +36,10 @@ Kap Korax Feuer: Fl W 8s, 76 m, 11 sm (Stand 2025).
 
 Kap Kalotiri (36°48′N 25°45′E), die Westspitze von Amorgos, ist von Felsen gesäumt; dicht nördlich liegt die kleine Insel Gramvousa, vor deren Nordende auf einer Bank eine Gruppe Inselchen mit Feuer auf dem nördlichen liegt. Zwischen Gramvousa und Kap Kalotiri führt eine schmale Durchfahrt mit 13 m, die aber von Felsen gesäumt ist; man passiert besser nördlich der Inselchen vor Gramvousa. Etwa 0,2 sm vor der Südwestseite von Gramvousa ankern kleine Fahrzeuge vorübergehend auf 18 bis 24 m.
 
-Gramvousa Feuer: Fl W 1.5s, 14 m, 5 sm (Stand 2025).
+Gramvousa Feuer: Fl W 1,5s, 14 m, 5 sm (Stand 2025).
 
 ### Katapola
 
-Die Bucht Katapola (36°50′N 25°52′E) schneidet in die Nordküste ein, zwischen Kap Agios Ilias mit Feuer und Kap Kato Akrotiri, 0,5 sm SE. Sie ist frei von Gefahren bis auf eine Untiefe mit 5 m dicht vor dem Nordufer, 0,4 sm ESE von Kap Agios Ilias. Im Scheitel liegt man sicher auf weniger als 20 m über gut haltendem hellem Sand, auch bei starkem Nordoststurm mit Böen. Die Siedlung an der Südseite hat einen kleinen Hafen mit Kais; der 60 m lange Hauptkai dient Küstenschiffen, Fähren und kleinen Fahrzeugen. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die Bucht Katapola (36°50′N 25°52′E) schneidet in die Nordküste ein, zwischen Kap Agios Ilias mit Feuer und Kap Kato Akrotiri, 0,5 sm SE. Sie ist frei von Gefahren bis auf eine Untiefe mit 5 m dicht vor dem Nordufer, 0,4 sm ESE von Kap Agios Ilias. Im Scheitel liegt man sicher auf weniger als 20 m über gut haltendem hellem Sand, auch bei starkem Nordoststurm mit Böen. Die Siedlung an der Südseite hat einen kleinen Hafen mit Kais; der 60 m lange Hauptkai dient Küstenschiffen, Fähren und kleinen Fahrzeugen. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Kap Agios Ilias Feuer: Fl(2) W 10s, 46 m, 12 sm (Stand 2025).

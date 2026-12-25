@@ -32,9 +32,9 @@ Kap Korakas mit Feuer; Naoussa als großer, sicherer Naturhafen mit Agios Ioanni
 
 Kap Korakas (37°09′N 25°14′E), die Nordwestspitze von Paros, ist das Nordende einer unregelmäßigen Halbinsel und trägt ein Feuer auf einem 10 m hohen Bau. Die große Bucht Naoussa (37°08′N 25°14′E) nimmt den größten Teil der Nordseite ein und öffnet sich zwischen Kap Korakas und Tza-Kamaki, 1,7 sm E. Sie ist ein großer, sicherer Naturhafen. Tza-Kamaki ist das Nordwestende einer 66 m hohen Halbinsel am Nordostende der Insel; davor liegen bis 0,9 sm hinaus viele Inselchen, Felsen und Untiefen, die man weit meidet.
 
-Die Stadt Naoussa steht am Südufer mit zwei auffälligen Kirchen, davor ein kleiner Hafen. In der Einbuchtung Agios Ioannis im Nordwesten wird geschützt auf 11 bis 16 m über Schlick oder Sand und Kraut geankert. In der Einbuchtung Plastira im Südwesten ankern meist Handelsschiffe auf 7 bis 10 m; vor ihrem Nordufer liegen auf einer Bank zwei Inselchen, das westliche mit auffälliger Kapelle. Die Einbuchtung Langeri an der Ostseite bietet geschützten Ankergrund auf 11 m, ihre Einfahrt ist aber durch Untiefen versperrt, Ortskenntnis wird empfohlen. Liegeplätze für Yachten im Hafen Naoussa sind hier noch nicht beschrieben.
+Die Stadt Naoussa steht am Südufer mit zwei auffälligen Kirchen, davor ein kleiner Hafen. In der Einbuchtung Agios Ioannis im Nordwesten wird geschützt auf 11 bis 16 m über Schlick oder Sand und Kraut geankert. In der Einbuchtung Plastira im Südwesten ankern meist Handelsschiffe auf 7 bis 10 m; vor ihrem Nordufer liegen auf einer Bank zwei Inselchen, das westliche mit auffälliger Kapelle. Die Einbuchtung Langeri an der Ostseite bietet geschützten Ankergrund auf 11 m, ihre Einfahrt ist aber durch Untiefen versperrt, Ortskenntnis wird empfohlen. Liegeplätze für Yachten im Hafen Naoussa sind nicht belegt (Stand 12/2026).
 
-Kap Korakas Feuer: LFl W 12s, 60 m, 14 sm. Nordwellenbrecher, Kopf Feuer: Fl R 1.5s, 11 m, 3 sm (Stand 2025).
+Kap Korakas Feuer: LFl W 12s, 60 m, 14 sm. Nordwellenbrecher, Kopf Feuer: Fl R 1,5s, 11 m, 3 sm (Stand 2025).
 
 ### Despotiko
 
