@@ -2,11 +2,11 @@
 id: sec-05-02-santa-eularia-und-der-weg-nach-eivissa
 number: '5.2'
 title: Santa Eulària und der Weg nach Eivissa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Santa Eulària und der Weg nach Eivissa
 

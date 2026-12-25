@@ -2,11 +2,11 @@
 id: sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
 number: '1.2'
 title: Dado, Malví und die südliche Hafenumgebung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Dado, Malví und die südliche Hafenumgebung
 

@@ -2,11 +2,11 @@
 id: sec-02-03-cala-vadella-und-die-kuestenbuchten
 number: '2.3'
 title: Cala Vadella und die Küstenbuchten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Cala Vadella und die Küstenbuchten
 

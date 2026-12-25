@@ -2,11 +2,11 @@
 id: sec-02-02-es-vedra-und-die-westlichen-inseln
 number: '2.2'
 title: Es Vedrà und die westlichen Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Es Vedrà und die westlichen Inseln
 
