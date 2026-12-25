@@ -2,11 +2,11 @@
 id: sec-02-02-wind-refraktion-und-marrobbio
 number: '2.2'
 title: Wind, Strom und Marrobbio vor Tripolis
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Wind, Strom und Marrobbio vor Tripolis
 

@@ -2,11 +2,11 @@
 id: sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
 number: '3.4'
 title: Freizone Misrata
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.4 Freizone Misrata
 

@@ -2,11 +2,11 @@
 id: sec-03-02-bis-misrata-riffe-und-windstrom
 number: '3.2'
 title: Von Al-Chums bis Ras al Barq
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Von Al-Chums bis Ras al Barq
 

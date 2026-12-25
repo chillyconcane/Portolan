@@ -2,11 +2,11 @@
 id: sec-01-02-zuwara-und-die-offenen-buchten
 number: '1.2'
 title: Zuwara und die offenen Buchten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Zuwara und die offenen Buchten
 

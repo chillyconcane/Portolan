@@ -2,11 +2,11 @@
 id: sec-01-03-mellitah-zawiya-und-offshore-anlagen
 number: '1.3'
 title: Mellitah, Zawiya und Offshore-Anlagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Mellitah, Zawiya und Offshore-Anlagen
 
