@@ -24,15 +24,17 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Ausbau 25.12.2026 (A1.3):** Aussagen eigenständig formuliert eingearbeitet und Abschnitt nach Orten gegliedert; Quellennennungen aus dem Manuskript genommen (Herausgebersprache). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 2.7–2.8, PDF-S. 40–41. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 4304, 4312, Zuordnung gegen die Feuerliste geprüft. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Satz zur Fischzucht nordöstlich des Hafens gestrichen; er gehört nach Pub. 131 (Ausgaben 2011 und 2025) zu Fuengirola (3.1). Fünf Türme der Erzverladeanlage ergänzt (Pub. 131 2.7). Keine Freigabe.
+
 ## Manuskript
 
 ### Marbella
 
 Marbella (36°30′N 4°53′W) liegt zu beiden Seiten des Río de la Tenería, 2,5 sm östlich der Punta de los Nabueles. Der Leuchtturm am Westende der Stadt zeigt Fl.(2)W 14,5 s, 35 m, 22 sm, mit einem Reservefeuer von 14 sm (Stand 2025).
 
-Dicht südöstlich des Leuchtturms liegt der städtische Yachthafen zwischen zwei Molen. Die Einfahrt ist 60 m breit, die Tiefen betragen nur 0,9 bis 3 m. Zu beiden Seiten liegen zahlreiche kleine Molen privater Bootsanlagen. Rund 0,8 sm östlich des Yachthafens schützen zwei Wellenbrecher den Fischereihafen Puerto de Marbella. Bei ablandigem Wind ankert man auf 20 m über Sand etwa 0,4 sm südlich des Fischereihafens.
+Dicht südöstlich des Leuchtturms liegt der städtische Yachthafen zwischen zwei Molen. Die Einfahrt ist 60 m breit, die Tiefen betragen nur 0,9 bis 3 m. Zu beiden Seiten liegen zahlreiche kleine Molen privater Bootsanlagen. Rund 0,8 sm östlich des Yachthafens schützen zwei Wellenbrecher den Fischereihafen Puerto de Marbella; fünf Türme einer stillgelegten Erzverladeanlage stehen dicht östlich davon. Bei ablandigem Wind ankert man auf 20 m über Sand etwa 0,4 sm südlich des Fischereihafens.
 
-Südöstlich bis südwestlich von Marbella liegen dicht unter der Küste zahlreiche künstliche Fischhabitate, deren Lage die Seekarte zeigt. Nordöstlich des Hafens erstreckt sich eine durch künstliche Riffe geschützte Fischzucht, die weiträumig zu umfahren ist.
+Südöstlich bis südwestlich von Marbella liegen dicht unter der Küste zahlreiche künstliche Fischhabitate, deren Lage die Seekarte zeigt.
 
 ### Cabopino
 

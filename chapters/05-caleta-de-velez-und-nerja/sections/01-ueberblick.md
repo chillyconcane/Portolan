@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Ausbau 25.12.2026 (A1.3):** Aussagen eigenständig formuliert eingearbeitet und Abschnitt nach Orten gegliedert; Quellennennungen aus dem Manuskript genommen (Herausgebersprache). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 2.13, PDF-S. 44–45. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 4392, 4396, 4402, 4404, Zuordnung gegen die Feuerliste geprüft. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Satz zur andalusischen Hafenübersicht aus 5.2 hierher verschoben (gehört zu Caleta de Vélez). Keine Freigabe.
+
 ## Manuskript
 
 ### Punta de Vélez-Málaga
@@ -38,4 +40,4 @@ Vor dem Ort liegt die Reede Fondeadero de Torre del Mar (36°43′N 4°07′W). 
 
 ### La Caleta de Vélez
 
-Der Kleinfahrzeughafen von La Caleta de Vélez liegt 2 sm nordöstlich der Punta hinter Wellenbrechern. Dicht östlich des Ortes beginnt eine Abwasserleitung, die etwa 1 sm seewärts reicht. Feuer (Stand 2025, um 36°44,9′N 4°04,3′W): Kopf der Außenmole Fl.G 5 s, 9 m, 5 sm; Kopf des Schlickfangdamms Fl.R 4 s, 8 m, 3 sm; Kopf der Innenmole Fl.(2)R 7 s, 4 m, 3 sm. Zufahrtstiefen und Liegeplätze sind nicht amtlich veröffentlicht.
+Der Kleinfahrzeughafen von La Caleta de Vélez liegt 2 sm nordöstlich der Punta hinter Wellenbrechern. Dicht östlich des Ortes beginnt eine Abwasserleitung, die etwa 1 sm seewärts reicht. Feuer (Stand 2025, um 36°44,9′N 4°04,3′W): Kopf der Außenmole Fl.G 5 s, 9 m, 5 sm; Kopf des Schlickfangdamms Fl.R 4 s, 8 m, 3 sm; Kopf der Innenmole Fl.(2)R 7 s, 4 m, 3 sm. Zufahrtstiefen und Liegeplätze sind nicht amtlich veröffentlicht. Die amtliche andalusische Hafenübersicht führt Caleta de Vélez im Abrufstand 04.12.2026 als Fischerei- und Sportboothafen; Tiefenangaben bestätigt sie nicht.
