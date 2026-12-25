@@ -2,11 +2,11 @@
 id: sec-04-02-saint-florent-und-innere-liegeflaechen
 number: '4.2'
 title: Saint-Florent und innere Liegeflächen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Saint-Florent und innere Liegeflächen
 

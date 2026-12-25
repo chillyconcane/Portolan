@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: d20875de6c34cf776261aca35c5365b5bcd90c7a
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: content_sha256=65ab6c3b5ec932312a1728fbadd8486fdedfc159a75790f1d3dbf7f78160f05f
+- kind: section
+  id: sec-01-02-scandola-und-die-reservatsgrenzen
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: content_sha256=1145b0535bfd60b6775b9322a2ff193da2b6f38cbe89545b08854f0edd354544
+- kind: chapter
+  id: ch-01-der-golfe-de-porto-girolata-und-scandola
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: content_sha256=efe5c4439c31b9fb0b83d28f7b0e3aaa01a0117ed57c83f4cb590d7839d008b4
+- kind: section
+  id: sec-02-02-calvi-golfreede-und-hafen
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: content_sha256=30dd3194282fe5de8ef1707c4070d9823d498ee007f443e0626462fce529092e
+- kind: chapter
+  id: ch-02-calvi
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: content_sha256=de96ae1f261e848ca558f84fb6c79b671cbab936569b9a716aa60f126e4cdc61
+- kind: section
+  id: sec-03-02-vorgelagerte-untiefen
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: content_sha256=3853bdd74d1c99ba3b5656f81a543cb8a55243f297d30c50e44d82229331ff9d
+- kind: chapter
+  id: ch-03-lile-rousse
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: content_sha256=b5a82067980201bf20fc1437e852014226d0e1181b7e559c31657f7b31ee0473
+- kind: section
+  id: sec-04-02-saint-florent-und-innere-liegeflaechen
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: content_sha256=1a8490cbe77705a413a02e5f4f82729f82bfffdb126db695f94f0481e185f469
+- kind: chapter
+  id: ch-04-saint-florent-und-die-agriates
+  action: granted
+  at: '2026-12-25T20:30:40+00:00'
+  by: chat
+  commit: 78d6ad11d795520d8e252d4007566790b4dec6f5
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
