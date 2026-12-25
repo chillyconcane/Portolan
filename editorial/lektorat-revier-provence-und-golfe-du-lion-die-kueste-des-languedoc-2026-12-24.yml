@@ -21,7 +21,8 @@ befunde:
   befund: Redaktionsstand-Vermerk und Positionshinweis stehen am Ende von 1.2, gelten aber für das ganze Buch.
   richtung: Ins Vorwort oder an eine buchweite Stelle verlegen.
   frage: Soll der Hinweis ins Vorwort wandern?
-  status: offen
+  status: entschieden
+  neu: 'A.4 25.12.2026: Einen Bandvorspann gibt es in den Regionalbänden nicht. Redaktionsstand und Positionshinweis stehen jetzt am Bandende (5.2, „Redaktionsstand und Positionsangaben“), wie in Band „Côte Vermeille und Roussillon“ (4.2).'
 - id: b-004
   abschnitt: sec-02-01-ueberblick
   art: fakt

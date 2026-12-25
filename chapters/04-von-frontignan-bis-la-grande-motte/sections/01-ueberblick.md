@@ -62,7 +62,7 @@ Der kleine Hafen (Grau de Palavas) 2,3 sm nordöstlich von Maguelone liegt hinte
 
 Feuer (alle Stand 2025): Ostmole Fl(2)G 6 s, Feuerhöhe 7 m, Tragweite 6 sm; Westmole Fl(2)R 6 s, Feuerhöhe 13 m, Tragweite 6 sm, beide synchron; Le Lez Fl.R 2,5 s, Feuerhöhe 6 m, Tragweite 4 sm; Wellenbrecher, Kopf Fl.G 2,5 s, Feuerhöhe 8 m, Tragweite 4 sm; Flughafen Montpellier-Fréjorgues Mo(Y)W 12,5 s, zeitweise.
 
-#### Häfen und Liegeplätze (Stand 12/2026)
+### Häfen und Liegeplätze (Stand 12/2026)
 
 Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
 

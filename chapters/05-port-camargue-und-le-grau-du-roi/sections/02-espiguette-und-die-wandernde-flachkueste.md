@@ -59,3 +59,9 @@ Den Osteingang des Golfe de Fos bildet das Cap Couronne mit einem Leuchtturm; 0,
 #### Feuer
 
 Feuer (alle Stand 2025): Port Gardian, Westdeich Fl.R 4 s, Feuerhöhe 9 m, Tragweite 7 sm; Ostdeich Fl.G 2,5 s, Feuerhöhe 7 m, Tragweite 2 sm; Cap Couronne Fl.R 5 s, Feuerhöhe 34 m, Tragweite 20 sm.
+
+### Redaktionsstand und Positionsangaben
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
