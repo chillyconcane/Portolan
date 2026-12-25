@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Santa Margherita und Rapallo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Santa Margherita und Rapallo
 
@@ -38,13 +38,13 @@ Landmarken sind das lange, einzeln stehende Kloster Cervara 1 sm nordnordwestlic
 
 Der kleine Hafen liegt in der Südwestecke einer Bucht 2 sm nördlich der Punta di Portofino, geschützt durch eine Mole, die 0,2 sm nach Nordost reicht. Er ist auf UKW-Kanal 14 oder 16 erreichbar und nimmt Fahrzeuge bis 50 m Länge und 4,6 m Tiefgang auf. Starker Wind aus Südost bis Südwest bringt erheblichen Seegang an die Liegeplätze. Vor dem Hafen ankert man auf 14 bis 15 m über Sand mit mäßigem Halt. Eine alte Festung 0,5 sm westsüdwestlich der Punta Pagana teilt die Stadt optisch in zwei Teile; nachts ist sie hell erleuchtet und weit zu sehen.
 
-Feuer Santa Margherita, Molenkopf: Fl R 4s, Feuerhöhe 11 m, Tragweite 8 sm (Stand 2025).
+Feuer Santa Margherita, Molenkopf: Fl.R 4 s, Feuerhöhe 11 m, Tragweite 8 sm (Stand 2025).
 
 ### Rapallo
 
 Der Badeort liegt am Kopf einer kleinen Bucht im Nordteil des Golfs. Dicht nördlich der Punta Langan liegt ein Hafen hinter Molen mit einem Becken für Kleinfahrzeuge und einem großen Yachtbecken; er ist über UKW erreichbar. Man erkennt den Ort am roten Kasino dicht nordöstlich der Punta Langan, am großen Excelsior Hotel und an der Kathedrale. Die Reede vor Rapallo ist sehr offen und nur bei gutem Wetter brauchbar; große Fahrzeuge ankern südlich des Hafens auf 18 bis 30 m über Schlick mit gutem Halt. Vom Buchtkopf reicht eine Leitung 1,2 sm nach Südsüdost, in ihrer Nähe sind Ankern und Fischen verboten.
 
-Feuer (Stand 2025): Molo Langano Fl Y 4s, Feuerhöhe 6 m, Tragweite 3 sm; Molo di Levante 2 F R übereinander, Feuerhöhe 7 m, Tragweite 3 sm; Pennello Boate Fl Y 4s übereinander, Feuerhöhe 6 m, Tragweite 3 sm.
+Feuer (Stand 2025): Molo Langano Fl.Y 4 s, Feuerhöhe 6 m, Tragweite 3 sm; Molo di Levante 2 F.R übereinander, Feuerhöhe 7 m, Tragweite 3 sm; Pennello Boate Fl.Y 4 s übereinander, Feuerhöhe 6 m, Tragweite 3 sm.
 
 ### Zoagli
 

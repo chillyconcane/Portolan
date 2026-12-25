@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Arenzano, Genua und Nervi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Arenzano, Genua und Nervi
 
@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Capo Arenzano liegt 1,7 sm ostnordöstlich von Cogoleto und steigt steil zu einem flachen, bebauten Gipfel an. Dicht nördlich des Kaps liegt ein Kleinhafen; eine Sand- und Kiesbank versperrt die Einfahrt teilweise. Östlich der großen Kirche von Arenzano ankert man auf 13 m über Sand und Seegras mit gutem Halt; kleine Fahrzeuge finden dort Schutz vor West und Südwest. 1 sm südwestlich von Arenzano liegen Unterwasserhindernisse; von 44°23,3'N, 8°40,8'E hält man mehr als 80 m Abstand. Etwa 1,6 sm südsüdöstlich des Hafens liegt ein Wrack auf 30 m mit einem Anker- und Fischereiverbot im Umkreis von 0,1 sm.
 
-Feuer Arenzano, Außenmole: Fl R 3s, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).
+Feuer Arenzano, Außenmole: Fl.R 3 s, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).
 
 ### Voltri und Pra
 
@@ -48,14 +48,14 @@ Die Region Ligurien meldet 2026 den Beginn der Arbeiten im Wasser für Phase B d
 
 Die Lanterna steht 2 sm westnordwestlich der Osteinfahrt, mit Funkfeuer und einer Signalstation dicht südlich; von Süden ist sie schlecht auszumachen.
 
-Feuer (alle Stand 2025): Lanterna Fl(2) W 20s, Feuerhöhe 117 m, Tragweite 25 sm; Molo Duca di Galliera, neuer Kopf Fl R 3s, Feuerhöhe 18 m, Tragweite 15 sm; neue Mole, Südkopf F G, Feuerhöhe 8 m, Tragweite 2 sm; Punta Vagno LFl(3) W 15s, Feuerhöhe 26 m, Tragweite 16 sm.
+Feuer (alle Stand 2025): Lanterna Fl(2)W 20 s, Feuerhöhe 117 m, Tragweite 25 sm; Molo Duca di Galliera, neuer Kopf Fl.R 3 s, Feuerhöhe 18 m, Tragweite 15 sm; neue Mole, Südkopf F.G, Feuerhöhe 8 m, Tragweite 2 sm; Punta Vagno LFl(3)W 15 s, Feuerhöhe 26 m, Tragweite 16 sm.
+
+#### Marina Porto Antico
+
+Die Marina Porto Antico liegt in der Altstadt von Genua und hat nach Angabe des Betreibers 270 Liegeplätze für Boote von 6 bis 75 m Länge mit bis zu 7 m Tiefgang. Eine Revierseite nennt für den Funk den UKW-Kanal 74; im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. Nicht belegt (Stand 12/2026) sind die Angaben zum Yachthafen Duca degli Abruzzi, die Verordnungen des Hafenamts für Sportboote, das Enddatum des Ankerverbots in Zone 6 und der Stand der Bauarbeiten am neuen Wellenbrecher.
 
 ### Nervi
 
 Der Badeort liegt 4,8 sm ostsüdöstlich der Osteinfahrt von Genua, mit vielen großen Hotels und Villen. Zwischen Nervi und Camogli, 5 sm südöstlich, ist die Küste felsig, stark gegliedert und steil; Bogliasco erkennt man an einem hohen gemauerten Viadukt, Sori an Eisenbahnviadukt und Autobahnbrücke. Mehrere Leitungen reichen hier bis 1 sm seewärts.
 
-Feuer Nervi, Anlegerkopf: 2 F R übereinander, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
-
-### Marina Porto Antico
-
-Die Marina Porto Antico liegt in der Altstadt von Genua und hat nach Angabe des Betreibers 270 Liegeplätze für Boote von 6 bis 75 m Länge mit bis zu 7 m Tiefgang. Eine Revierseite nennt für den Funk den UKW-Kanal 74; im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. Angaben zu Duca degli Abruzzi und zum Wellenbrecher hat das Buch nicht ermittelt.
+Feuer Nervi, Anlegerkopf: 2 F.R übereinander, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).

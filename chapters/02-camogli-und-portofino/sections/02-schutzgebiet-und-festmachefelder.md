@@ -2,11 +2,11 @@
 id: sec-02-02-schutzgebiet-und-festmachefelder
 number: '2.2'
 title: Meeresschutzgebiet Portofino
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Meeresschutzgebiet Portofino
 
