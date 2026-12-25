@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: 544d7e8ea95d36c68d9d15f60cdf74a86f9e0e10
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: content_sha256=f8f97eed68a419afaadb9cd16065079312492773f3b7025f602afac085f44e74
+- kind: section
+  id: sec-01-02-gavrio-und-batsi
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: content_sha256=95a7530d5af7a94c9e34864e3219b43eacc9a1315b9071e7d2a3e8321ac486b9
+- kind: chapter
+  id: ch-01-andros
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: content_sha256=52b20b6052c088fd5258ffe96b12568342ce050f3f7e08caa0566c7e550699d5
+- kind: section
+  id: sec-02-02-panormos-und-disvato
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: content_sha256=7ff9648cdfa6766bd476a5e39dd6e37e7d58434872c5b9b32a407b66d140298b
+- kind: chapter
+  id: ch-02-tinos
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: content_sha256=66039f6b70e80dcdca45eb7db730a835e3b46a22b58adf5c7405ebdca6a60dc7
+- kind: section
+  id: sec-03-02-reeden-und-finikas
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: content_sha256=cbc7581e90be6a2c6b78ee4a11173c8d3447f70ec13a407167fd60558316e169
+- kind: chapter
+  id: ch-03-syros
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: content_sha256=bb228178f799a1655e74ec28b88d52f407949c41e4cd4a62782e128bcf99d248
+- kind: section
+  id: sec-04-02-ornos-suedkueste-und-delos
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: content_sha256=775806656a27ef1ef87d56d928d2f7c83ff1f0e166e845b6a7df3dc33e1a405b
+- kind: chapter
+  id: ch-04-mykonos-und-delos
+  action: granted
+  at: '2026-12-25T16:57:08+00:00'
+  by: chat
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

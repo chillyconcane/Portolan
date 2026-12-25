@@ -89,7 +89,7 @@ structure:
     public: true
     title: Andros
     path: chapters/01-andros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Tinos
     path: chapters/02-tinos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Syros
     path: chapters/03-syros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Mykonos und Delos
     path: chapters/04-mykonos-und-delos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

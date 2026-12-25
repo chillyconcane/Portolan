@@ -1,0 +1,81 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gavrio-und-batsi
+  - sec-02-01-ueberblick
+  - sec-02-02-panormos-und-disvato
+  - sec-03-01-ueberblick
+  - sec-03-02-reeden-und-finikas
+  - sec-04-01-ueberblick
+  - sec-04-02-ornos-suedkueste-und-delos
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  digests:
+    sec-01-01-ueberblick: sha256:f8f97eed68a419af
+    sec-01-02-gavrio-und-batsi: sha256:95a7530d5af7a94c
+    sec-02-01-ueberblick: sha256:52b20b6052c088fd
+    sec-02-02-panormos-und-disvato: sha256:7ff9648cdfa6766b
+    sec-03-01-ueberblick: sha256:66039f6b70e80dcd
+    sec-03-02-reeden-und-finikas: sha256:cbc7581e90be6a2c
+    sec-04-01-ueberblick: sha256:bb228178f799a165
+    sec-04-02-ornos-suedkueste-und-delos: sha256:775806656a27ef1e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gavrio-und-batsi
+  - sec-02-01-ueberblick
+  - sec-02-02-panormos-und-disvato
+  - sec-03-01-ueberblick
+  - sec-03-02-reeden-und-finikas
+  - sec-04-01-ueberblick
+  - sec-04-02-ornos-suedkueste-und-delos
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  digests:
+    sec-01-01-ueberblick: sha256:f8f97eed68a419af
+    sec-01-02-gavrio-und-batsi: sha256:95a7530d5af7a94c
+    sec-02-01-ueberblick: sha256:52b20b6052c088fd
+    sec-02-02-panormos-und-disvato: sha256:7ff9648cdfa6766b
+    sec-03-01-ueberblick: sha256:66039f6b70e80dcd
+    sec-03-02-reeden-und-finikas: sha256:cbc7581e90be6a2c
+    sec-04-01-ueberblick: sha256:bb228178f799a165
+    sec-04-02-ornos-suedkueste-und-delos: sha256:775806656a27ef1e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gavrio-und-batsi
+  - sec-02-01-ueberblick
+  - sec-02-02-panormos-und-disvato
+  - sec-03-01-ueberblick
+  - sec-03-02-reeden-und-finikas
+  - sec-04-01-ueberblick
+  - sec-04-02-ornos-suedkueste-und-delos
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 663a55126735c4d3240cf3555697ceefb1359d24
+  digests:
+    sec-01-01-ueberblick: sha256:f8f97eed68a419af
+    sec-01-02-gavrio-und-batsi: sha256:95a7530d5af7a94c
+    sec-02-01-ueberblick: sha256:52b20b6052c088fd
+    sec-02-02-panormos-und-disvato: sha256:7ff9648cdfa6766b
+    sec-03-01-ueberblick: sha256:66039f6b70e80dcd
+    sec-03-02-reeden-und-finikas: sha256:cbc7581e90be6a2c
+    sec-04-01-ueberblick: sha256:bb228178f799a165
+    sec-04-02-ornos-suedkueste-und-delos: sha256:775806656a27ef1e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

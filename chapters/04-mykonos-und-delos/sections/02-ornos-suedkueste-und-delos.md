@@ -2,11 +2,11 @@
 id: sec-04-02-ornos-suedkueste-und-delos
 number: '4.2'
 title: Ornos, Südküste und Delos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Ornos, Südküste und Delos
 
