@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: "Überblick: Sombeki Körfezi und Golf von Hisarönü"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Überblick: Sombeki Körfezi und Golf von Hisarönü
 
@@ -28,10 +28,10 @@ Golf zwischen Boz Burnu und Ince Burnu, 14 sm W; Nordseite die rötliche, bergig
 
 Der weite Golf von Hisarönü (36°42′N 27°50′E) öffnet sich zwischen Boz Burnu und Ince Burnu, 14 sm westlich. Seine Nordseite bildet die Datça-Halbinsel (Reşadiye Yarımadası), groß und rötlich, mit einem hohen Bergrücken in der Mitte. Vor der Südseite liegt nordöstlich von Boz Burnu eine Kette aus fünf Inselchen; weiter nordöstlich bilden auffällige, steile Kliffs das Ufer. An beiden Ufern liegen zahlreiche kleine Buchten, die kleine Fahrzeuge mit Ortskenntnis nutzen. Im Golf steht auf dem Inselchen Uzunca Adası ein Feuer.
 
-Uzunca Adası Feuer: Fl W 3s, 10 m, 7 sm (Stand 2025).
+Uzunca Adası Feuer: Fl.W 3 s, 10 m, 7 sm (Stand 2025).
 
 ### Ince Burnu
 
 Ince Burnu (36°39′N 27°41′E), die westliche Einfahrtsspitze des Golfs, ist das Südostende eines schmalen Vorsprungs der Datça-Halbinsel; das Feuer steht auf einem auffälligen Turm.
 
-Ince Burnu Feuer: Fl(3) W 15s, 14 m, 10 sm (Stand 2025).
+Ince Burnu Feuer: Fl(3)W 15 s, 14 m, 10 sm (Stand 2025).

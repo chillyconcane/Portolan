@@ -2,4 +2,46 @@
 # Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
 #   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
 #   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:22:40+00:00'
+  by: chat
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  note: content_sha256=ea12019d61854fb9da42db9139e9201f867012485f759d94c85c69b29c89449c
+- kind: section
+  id: sec-01-02-bozukkale
+  action: granted
+  at: '2026-12-25T15:22:40+00:00'
+  by: chat
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  note: content_sha256=7a0af5c4099e428f662e34696bc104d689e9587017239693bf9eb5d7e03dec84
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:22:40+00:00'
+  by: chat
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  note: content_sha256=ff8d7b180044acc68aae229f0672bb1a56bdcb7bf8241b5cca6db75943a6d319
+- kind: section
+  id: sec-02-05-hisaroenue
+  action: granted
+  at: '2026-12-25T15:22:40+00:00'
+  by: chat
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  note: content_sha256=c49cbd60a29cb5fc90498cde647cb2d625b468c2d032349233765317a6d3bae7
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:22:40+00:00'
+  by: chat
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  note: content_sha256=76e699183b4c571cf0622e58f0dfe006e71958ce9c5d2cadf678292d42da9414
+- kind: section
+  id: sec-03-04-palamutbuekue
+  action: granted
+  at: '2026-12-25T15:22:40+00:00'
+  by: chat
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  note: content_sha256=9fe2bcf1d3e408a4f3ecbe1fc2182fd92c0d2b0e08102f5bbe7c2beb1bde60d3
