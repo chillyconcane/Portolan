@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Spetses und sein Küstenraum
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Spetses und sein Küstenraum
 

@@ -2,11 +2,11 @@
 id: sec-02-02-reede-und-golfkopf
 number: '2.2'
 title: Reede und Golfkopf
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Reede und Golfkopf
 

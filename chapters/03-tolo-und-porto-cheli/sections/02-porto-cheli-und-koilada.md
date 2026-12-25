@@ -2,11 +2,11 @@
 id: sec-03-02-porto-cheli-und-koilada
 number: '3.2'
 title: Porto Cheli und Koilada
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Porto Cheli und Koilada
 

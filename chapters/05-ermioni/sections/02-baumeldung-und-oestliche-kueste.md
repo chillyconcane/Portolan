@@ -2,11 +2,11 @@
 id: sec-05-02-baumeldung-und-oestliche-kueste
 number: '5.2'
 title: Ermioni bis Kap Metochi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Ermioni bis Kap Metochi
 
