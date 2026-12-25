@@ -17,6 +17,7 @@ checks:
     sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore: sha256:3ba8759bde01e985
   report: editorial/lektorat-ligurien-und-toskana-toskanischer-archipel-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
 - id: pr-002
   kind: language
   scope:
@@ -33,6 +34,7 @@ checks:
     sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore: sha256:3ba8759bde01e985
   report: editorial/lektorat-ligurien-und-toskana-toskanischer-archipel-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
 - id: pr-003
   kind: proofreading
   scope:
@@ -49,3 +51,4 @@ checks:
     sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore: sha256:3ba8759bde01e985
   report: editorial/lektorat-ligurien-und-toskana-toskanischer-archipel-2026-12-11.md
   notes: 1
+  note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).

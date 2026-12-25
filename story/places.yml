@@ -1,0 +1,148 @@
+places:
+- id: pl-gorgona
+  name: Gorgona
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.2338
+    lon: 11.8792
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-capraia
+  name: Capraia
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.6034
+    lon: 11.7533
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-pianosa
+  name: Pianosa
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.5873
+    lon: 10.0986
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-montecristo
+  name: Montecristo
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  - sec-02-02-montecristo-und-scoglio-daffrica
+  position:
+    lat: 42.33333
+    lon: 10.31667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.42, S. 242, PDF-S. 251: 42°20''N., 10°19''E. Punktzweck: Übersichtspunkt (Insel);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-scoglio-d-affrica
+  name: Scoglio d’Affrica
+  kind: Ort
+  sections:
+  - sec-02-02-montecristo-und-scoglio-daffrica
+  position:
+    lat: 42.35
+    lon: 10.06667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8976, S. 156, PDF-S. -: 42° 21.0'' N, 10° 04.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-giglio
+  name: Giglio
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.5282
+    lon: 11.5643
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-giannutri
+  name: Giannutri
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  - sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+  position:
+    lat: 42.25
+    lon: 11.1
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.44, S. 242, PDF-S. 251: 42°15''N., 11°06''E. Punktzweck: Übersichtspunkt (Insel);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-toskanischer-archipel
+  name: Toskanischer Archipel
+  kind: Inselgruppe
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-punta-del-marchese
+  name: Punta del Marchese
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.61937
+    lon: 10.07957
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-cala-san-giovanni
+  name: Cala San Giovanni
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.58333
+    lon: 10.1
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8972, S. 156, PDF-S. -: 42° 35.0'' N, 10° 06.0'' E. Punktzweck: Feuer (Molenkopf);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-brigantina-und-cala-ruta
+  name: Punta Brigantina und Cala Ruta
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-giglio-marina
+  name: Giglio Marina
+  kind: Hafenort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.36667
+    lon: 10.91667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.43, S. 242, PDF-S. 251: 42°22''N., 10°55''E. Punktzweck: Übersichtspunkt (Ort);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cala-maestra
+  name: Cala Maestra
+  kind: Bucht
+  sections:
+  - sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+- id: pl-golfo-degli-spalmatoi
+  name: Golfo degli Spalmatoi
+  kind: Golf
+  sections:
+  - sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore

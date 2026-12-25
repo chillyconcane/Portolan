@@ -1,0 +1,204 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 13
+  uebereinstimmend: 6
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 2
+  anderes_feuer: 1
+  nur_name: 4
+befunde:
+- id: fa-01
+  ort: Secca Corsara Beacon / Cala Dello Scalo, mole, head
+  nr: '8856'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 43°25,7′N 9°54,6′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 2
+  text_kennung:
+  - Fl R 3s
+  - Fl(2) W 10s
+  - Fl R 3s
+  - Fl(2) W 10s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 105, 45, 8 m; Liste: Feuerhöhe 8 m, Bauwerk 4.0 m'
+- id: fa-02
+  ort: Secca Corsara Beacon / Cala Dello Scalo, mole, head
+  nr: '8856'
+  abschnitt: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+  liste:
+    kennung: Fl.R. 3s
+    position: 43°25,7′N 9°54,6′E
+    feuerhoehe_m: 8
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 2
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-03
+  ort: ISOLA CAPRAIA / NE. mole, elbow
+  nr: '8872'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 43°03,0′N 9°51,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-04
+  ort: ISOLA CAPRAIA / Inner mole, head
+  nr: '8876'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 43°02,7′N 9°50,3′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 7.0
+    tragweite_sm: 4
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-05
+  ort: Isola Pianosa
+  nr: '8968'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.(2)W. 10s
+    position: 42°35,1′N 10°05,7′E
+    feuerhoehe_m: 42
+    bauwerkshoehe_m: 18.9
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(2) W 10s
+  - F R
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 14, 42, 7 m; Liste: Feuerhöhe 42 m, Bauwerk 18.9 m'
+- id: fa-06
+  ort: Scoglio d'Africa
+  nr: '8976'
+  abschnitt: sec-02-02-montecristo-und-scoglio-daffrica
+  liste:
+    kennung: Fl.W. 5s
+    position: 42°21,0′N 10°04,0′E
+    feuerhoehe_m: 19
+    bauwerkshoehe_m: 15.8
+    tragweite_sm: 12
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 19 m; Liste: Feuerhöhe 19 m, Bauwerk 15.8 m'
+- id: fa-07
+  ort: Formiche di Grosseto, (Maggiore), N. rock
+  nr: '9056'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Fl.W. 6s
+    position: 42°34,6′N 10°52,9′E
+    feuerhoehe_m: 23
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 11
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: ISOLA DEL GIGLIO / Punta Fenaio, N. point
+  nr: '9092'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(3)W. 15s
+    position: 42°23,2′N 10°52,9′E
+    feuerhoehe_m: 39
+    bauwerkshoehe_m: null
+    tragweite_sm: 16
+  text_kennung:
+  - Fl(3) W 15s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 39 m; Liste: Feuerhöhe 39 m, Bauwerk ? m'
+- id: fa-09
+  ort: ISOLA DEL GIGLIO / Giglio Castello Marina, E. mole, head
+  nr: '9096'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 3s
+    position: 42°21,5′N 10°55,4′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 288, 402 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-10
+  ort: ISOLA DEL GIGLIO / W. mole, head
+  nr: '9100'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 42°21,5′N 10°55,3′E
+    feuerhoehe_m: 9
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 7
+  text_kennung: null
+  status: ohne_kennung
+  hinweis: 'Höhen im Satz: 288, 402 m; Liste: Feuerhöhe 9 m, Bauwerk 6.1 m'
+- id: fa-11
+  ort: ISOLA DEL GIGLIO / Punta del Capel Rosso
+  nr: '9104'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.(4)W. 30s
+    position: 42°19,2′N 10°55,3′E
+    feuerhoehe_m: 90
+    bauwerkshoehe_m: 20.1
+    tragweite_sm: 23
+  text_kennung:
+  - Fl(4) W 30s
+  - Fl(4) W 30s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 4, 50, 90 m; Liste: Feuerhöhe 90 m, Bauwerk 20.1 m'
+- id: fa-12
+  ort: Isola di Giannutri, Punta Rosso
+  nr: '9108'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 42°14,3′N 11°06,6′E
+    feuerhoehe_m: 61
+    bauwerkshoehe_m: null
+    tragweite_sm: 13
+  text_kennung:
+  - Fl(4) W 30s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 4, 50, 90 m; Liste: Feuerhöhe 61 m, Bauwerk ? m'
+- id: fa-13
+  ort: Isola di Giannutri, Punta Rosso
+  nr: '9108'
+  abschnitt: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+  liste:
+    kennung: Fl.W. 5s
+    position: 42°14,3′N 11°06,6′E
+    feuerhoehe_m: 61
+    bauwerkshoehe_m: null
+    tragweite_sm: 13
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 61, 9 m; Liste: Feuerhöhe 61 m, Bauwerk ? m'

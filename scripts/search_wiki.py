@@ -30,19 +30,24 @@ EXTRACT_CHARS = 600     # Auszug je Treffer (Einleitung, Klartext)
 LANG_RE = re.compile(r'^[a-z]{2,3}(-[a-z0-9]+)?$')
 WIKIDATA_ID_RE = re.compile(r'^[QPL]\d+$')
 WIKIDATA_API = 'https://www.wikidata.org/w/api.php'
-TERMS = {'source': 'https://foundation.wikimedia.org/wiki/Policy:User-Agent_policy', 'checked_at': ''}
-# OFFEN: Die Agent-Sitzung erreicht Wikimedia nicht (Proxy sperrt de.wikipedia.org, www.wikidata.org, www.mediawiki.org). Felder und
-# Bedingungen sind aus der Kenntnis der MediaWiki-Schnittstelle gesetzt, nicht gegen die Seiten gelesen: `checked_at` bleibt leer,
-# bis jemand mit Netz sie geprüft hat (api.php, API:Etiquette, Policy:User-Agent_policy, Terms of Use).
+TERMS = {'source': 'https://foundation.wikimedia.org/wiki/Policy:User-Agent_policy', 'checked_at': '2026-12-12'}
+# Geprüft am 12.12.2026 mit Netz (#916, Q214): `action=query` mit `generator=search` und `action=wbsearchentities` liefern die hier
+# gelesenen Felder (Titel, Auszug, Revisions-ID und -Datum, `wikibase_item`, Bezeichnung und Beschreibung) unverändert; die Anfragen ohne
+# User-Agent-Kontakt werden nicht gedrosselt, ein aussagekräftiger User-Agent bleibt Pflicht (Policy:User-Agent_policy, API:Etiquette).
 
 
 user_agent = search_http.user_agent
 
 
+HOSTS = ('*.wikipedia.org',)      # Wikipedia in der Buchsprache; Unteradressen brauchen das Wildcard (#958)
+WIKIDATA_HOSTS = ('www.wikidata.org',)
+
+
 def get_json(url, params, headers=None):
     """GET mit Parametern → JSON (gemeinsamer Zugriff `search_http`). Ein Fehler im Antwortrumpf der MediaWiki-Schnittstelle
     (`{"error": …}`, auch bei HTTP 200) wird zum `ResearchError`."""
-    data = search_http.get_json(url, params, headers, service='Wikimedia')
+    hosts = WIKIDATA_HOSTS if 'wikidata.org' in url else HOSTS
+    data = search_http.get_json(url, params, headers, service='Wikimedia', hosts=hosts)
     if data.get('error'):
         err = data['error'] if isinstance(data['error'], dict) else {}
         raise search_http._research().ResearchError(f'Wikimedia meldet einen Fehler: {err.get("code") or ""} {err.get("info") or ""}'.strip())
@@ -113,10 +118,11 @@ def search_wikidata(key, query, max_results, options):
 
 def register_all():
     search_tools.register(search_tools.Adapter(
-        id='wikipedia', label='Wikipedia', fn=search_wikipedia, requires_key=False, license='CC BY-SA 4.0',
+        id='wikipedia', label='Wikipedia', fn=search_wikipedia, hosts=HOSTS, requires_key=False, license='CC BY-SA 4.0',
         attribution='Wikipedia-Autoren', terms=dict(TERMS)), replace=True)
     search_tools.register(search_tools.Adapter(
-        id='wikidata', label='Wikidata', fn=search_wikidata, requires_key=False, license='CC0 1.0', terms=dict(TERMS)), replace=True)
+        id='wikidata', label='Wikidata', fn=search_wikidata, hosts=WIKIDATA_HOSTS, requires_key=False, license='CC0 1.0',
+        terms=dict(TERMS)), replace=True)
 
 
 register_all()

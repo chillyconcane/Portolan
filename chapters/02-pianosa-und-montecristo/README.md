@@ -12,8 +12,8 @@ Das Kapitel beschreibt Pianosa und Montecristo so, dass der Skipper die Bedingun
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Pianosa: flache Insel und strenger Schutz | `revision` |
-| 2.2 | Montecristo und Scoglio d’Affrica | `revision` |
+| 2.1 | Pianosa | `revision` |
+| 2.2 | Montecristo und Scoglio d'Affrica | `revision` |
 
 ## Kapitelstatus
 

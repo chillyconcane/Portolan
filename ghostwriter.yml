@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Toskanischer Archipel
-  description: 'Der Band behandelt die übrigen Inseln des Toskanischen Archipels: Gorgona, Capraia, Pianosa, Montecristo, Giglio und Giannutri, mit Ansteuerung, Schutzgebieten und den besonderen Zugangsregeln.'
+  description_short: 'Inseln des Toskanischen Archipels außer Elba: Gorgona, Capraia, Pianosa, Montecristo, Scoglio d''Affrica, Giglio und Giannutri, mit Nationalparkregeln.'
+  description: 'Der Band beschreibt die Inseln des Toskanischen Archipels außer Elba. Er beginnt mit dem Archipel als Ganzem, den Kabelsperrgebieten und den Zonen des Nationalparks, dann Gorgona mit Strafkolonie und Capraia mit Hafen, Landmarken und Südküste. Es folgen Pianosa mit Untiefen, Cala San Giovanni und dem Verbot, die Insel mit eigenem Boot anzulaufen, Montecristo mit Sperrabstand und Zugang über Cala Maestra, Scoglio d''Affrica mit den Untiefen der Formiche di Montecristo, Giglio mit Giglio Marina und Giannutri mit Cala Maestra, Golfo degli Spalmatoi und den Zufahrtskorridoren. Feuer stehen mit Kennung, Feuerhöhe und Tragweite beim jeweiligen Ort.'
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -98,11 +98,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: 'Pianosa: flache Insel und strenger Schutz'
+      title: Pianosa
       path: chapters/02-pianosa-und-montecristo/sections/01-ueberblick.md
     - id: sec-02-02-montecristo-und-scoglio-daffrica
       public: false
-      title: Montecristo und Scoglio d’Affrica
+      title: Montecristo und Scoglio d'Affrica
       path: chapters/02-pianosa-und-montecristo/sections/02-montecristo-und-scoglio-daffrica.md
   - id: ch-03-giglio-und-giannutri
     public: true
@@ -112,14 +112,14 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Giglio und sein Osthafen
+      title: Isola del Giglio
       path: chapters/03-giglio-und-giannutri/sections/01-ueberblick.md
     - id: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
       public: false
-      title: 'Giannutri: tiefe Buchten und Zugangskorridore'
+      title: Giannutri
       path: chapters/03-giglio-und-giannutri/sections/02-giannutri-tiefe-buchten-und-zugangskorridore.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens

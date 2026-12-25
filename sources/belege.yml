@@ -1,0 +1,101 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Gorgona und Capraia: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.33, S. 238–239
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Gorgona und Capraia: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8852, 8856, 8860, 8864, 8872, 8876
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-pnat-faq
+  claim: 'Gorgona und Capraia: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Pianosa: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.41, S. 241–242
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Pianosa: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8968, 8972
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-pnat-faq
+  claim: 'Pianosa: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub131-2025
+  claim: 'Montecristo und Scoglio d''Affrica: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.42, S. 242; 10.43, S. 242
+  certainty: likely
+  sections:
+  - sec-02-02-montecristo-und-scoglio-daffrica
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Montecristo und Scoglio d''Affrica: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8976
+  certainty: confirmed
+  sections:
+  - sec-02-02-montecristo-und-scoglio-daffrica
+- id: bel-0009
+  src: src-pnat-faq
+  claim: 'Montecristo und Scoglio d''Affrica: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-montecristo-und-scoglio-daffrica
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Isola del Giglio: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.43, S. 242
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Isola del Giglio: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9092, 9096, 9100, 9104
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0012
+  src: src-pnat-faq
+  claim: 'Isola del Giglio: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub131-2025
+  claim: 'Giannutri: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.44, S. 242–243
+  certainty: likely
+  sections:
+  - sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Giannutri: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 9108
+  certainty: confirmed
+  sections:
+  - sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
+- id: bel-0015
+  src: src-pnat-giannutri-regole
+  claim: 'Giannutri: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
