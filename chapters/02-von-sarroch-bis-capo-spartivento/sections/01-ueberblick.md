@@ -26,7 +26,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ## Manuskript
 
-Die Westseite des Golfs ist bis Punta Zavorra Industrieküste, danach folgen Kap, Inseln und lange helle Strände bis Capo Spartivento. Häfen für Yachten beschreibt dieser Stand an dieser Küste nicht; was es an kleinen Häfen gibt, ist nicht durch Betreiberangaben belegt.
+Die Westseite des Golfs ist bis Punta Zavorra Industrieküste, danach folgen Kap, Inseln und lange helle Strände bis Capo Spartivento. Kleine Häfen für Sportboote liegen bei Perd'e Sali südlich von Sarroch (OpenStreetMap, um 39°01,8′ N 009°02,0′ E, Übersichtspunkt) und in Cala Verde westlich von Capo di Pula.
 
 ### Sarroch und das Ölterminal
 
@@ -50,16 +50,16 @@ Als Landmarke dient Punta Sa Cresia, 864 m hoch und 6 sm nordwestlich des Kaps, 
 
 ### Von Capo di Pula bis Capo Spartivento
 
-Bis Capo Spartivento, 10 sm südwestlich, besteht die Küste überwiegend aus sehr hellen Sandstränden, hinter denen niedriges Land bis zu den Bergen reicht. Unter Wasser liegen Felsen, deshalb hält man mindestens 1 sm Abstand zum Ufer. Wer den Stränden aus der Nähe zusehen will, tut das besser von Land aus.
+Bis Capo Spartivento, 10 sm südwestlich, besteht die Küste überwiegend aus sehr hellen Sandstränden, hinter denen niedriges Land bis zu den Bergen reicht. Unter Wasser liegen Felsen, deshalb hält man mindestens 1 sm Abstand zum Ufer. 
 
 Die Torre di Cala d’Ostia, 7 m hoch, steht 3,2 sm südwestlich von Capo di Pula und ist von See aus gut zu erkennen. Die Torre di Chia, 44 m hoch, beherrscht 5 sm weiter südwestlich ein kleines felsiges Vorgebirge. Rund 1,2 sm südwestlich davon liegt dicht unter Land das niedrige, schwärzliche Isolotto Su Giudeu. Die Dünen am gegenüberliegenden Ufer sind so hell, dass sie von Osten wie ein großer weißer Fleck wirken.
 
 ### Capo Spartivento
 
-Capo Spartivento ist steil und felsig, ihm sind dicht unter Land mehrere Inselchen und Felsen vorgelagert. Felsstellen reichen bis 0,5 sm seewärts und sind zu meiden. Das Feuer steht auf einem 19 m hohen Bauwerk: Fl(3) W 15s, Feuerhöhe 81 m, Tragweite 18 sm (Stand 2025). Neben dem Feuer steht ein weißes Haus, 0,5 sm nördlich eine aufgegebene Signalstation.
+Capo Spartivento ist steil und felsig, ihm sind dicht unter Land mehrere Inselchen und Felsen vorgelagert. Felsstellen reichen bis 0,5 sm seewärts und sind zu meiden. Das Feuer steht auf einem 19 m hohen Bauwerk: Fl(3) W 15s, Feuerhöhe 81 m, Tragweite 22 sm (Stand 2025). Neben dem Feuer steht ein weißes Haus, 0,5 sm nördlich eine aufgegebene Signalstation.
 
 ### Porto di Malfatano
 
 Porto di Malfatano öffnet sich zwischen den Isolotti Ferraglione, 1 sm westnordwestlich von Capo Spartivento, und Capo Malfatano 1 sm weiter westlich. Capo Malfatano ist das Ende einer steilwandigen, 67 m hohen Halbinsel mit der Torre Malfatano. Nahe dem Kopf der Bucht liegt die 31 m hohe Isola Tuaredda mit einem Felsen über Wasser dicht südwestlich.
 
-Im äußeren Teil der Bucht findet sich Ankergrund auf 15 m über Seegras und Fels, etwa 0,2 sm vom Ufer. Seegras und Fels halten nicht jeden Anker gleich gut; ein sorgfältig eingefahrener Anker ist hier mehr als Formsache. Die Bucht öffnet sich nach Süden; bei auflandigem Wind ist sie kein Schutzplatz. Ob für die Bucht örtliche Anker- oder Badebeschränkungen gelten, ist für diesen Stand nicht geprüft.
+Im äußeren Teil der Bucht findet sich Ankergrund auf 15 m über Seegras und Fels, etwa 0,2 sm vom Ufer. Seegras und Fels halten nicht jeden Anker gleich gut; den Anker sorgfältig einfahren. Die Bucht öffnet sich nach Süden; bei auflandigem Wind ist sie kein Schutzplatz. Abstände zu Badestränden regelt die Badeverordnung der Capitaneria (siehe Grundlagenband, 5.2).

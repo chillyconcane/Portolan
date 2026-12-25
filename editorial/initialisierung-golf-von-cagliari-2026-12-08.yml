@@ -8,32 +8,53 @@ befunde:
     Zonen und Regeln für Ankern, Fahren und Festmachen nicht im Wortlaut gelesen; mase.gov.it und ampcapocarbonara.it aus
     der Cloud gesperrt. Ankerplatz Golfo di Carbonara steht deshalb nur mit Vorbehalt im Text.'
   richtung: 'Nachlauf im Browser: Dekret und Zonenkarte lesen, Zone des Ankerplatzes vor der Fortezza Vecchia bestimmen, Regeln
-    in 1.1 einarbeiten. Nachlauf 09.12.2026: Disciplinare 2026 (Prot. 1576 vom 28.01.2026) und REO 2017 (DM 111/2017) gelesen und in 1.1
-    eingearbeitet (Zonenregeln, Ankerflächen Campulongu und Porto Giunco, Bojenfelder, Spiaggia del Riso). Offen: Lage des Ankerplatzes
-    vor der Fortezza Vecchia gegenüber der Ankerfläche Campulongu (Zonenkarte ist eine Grafik, vor Ort prüfen); Dekret 2012 ist ein Scan.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Regeln des AMP Capo Carbonara nach Reglement (Zonen A bis D) bestätigt über Wiedergaben des Reglements (mabymare.com, pickandboat.com): Zone A keine Fahrt, kein Ankern; B, C, D Ankern nur auf sandigem Grund ohne Posidonia, ohne Badezonen nach Bestimmung RAS 817 vom 10.05.2013; 5 kn bis 300 m, 10 kn bis 600 m. Text 1.1 folgt dem Disciplinare 2026 mit den Ankerflächen in Zone C und ist enger gefasst als das allgemeine Reglement; Widerspruch nicht festgestellt. Zone des Ankerplatzes vor der Fortezza Vecchia: Zonenkarte nicht gelesen.'
+    in 1.1 einarbeiten. Nachlauf 09.12.2026: Disciplinare 2026 (Prot. 1576 vom 28.01.2026) und REO 2017 (DM 111/2017) gelesen
+    und in 1.1 eingearbeitet (Zonenregeln, Ankerflächen Campulongu und Porto Giunco, Bojenfelder, Spiaggia del Riso). Offen:
+    Lage des Ankerplatzes vor der Fortezza Vecchia gegenüber der Ankerfläche Campulongu (Zonenkarte ist eine Grafik, vor Ort
+    prüfen); Dekret 2012 ist ein Scan.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Regeln nach Disciplinare 2026 und Reglement in 1.1; Lage des Ankerplatzes vor der Fortezza Vecchia
+    gegenüber der Ankerfläche Campulongu im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026).
+    Vorher: Q7/E12 24.12.2026: Regeln des AMP Capo Carbonara nach Reglement (Zonen A bis D) bestätigt über Wiedergaben des
+    Reglements (mabymare.com, pickandboat.com): Zone A keine Fahrt, kein Ankern; B, C, D Ankern nur auf sandigem Grund ohne
+    Posidonia, ohne Badezonen nach Bestimmung RAS 817 vom 10.05.2013; 5 kn bis 300 m, 10 kn bis 600 m. Text 1.1 folgt dem
+    Disciplinare 2026 mit den Ankerflächen in Zone C und ist enger gefasst als das allgemeine Reglement; Widerspruch nicht
+    festgestellt. Zone des Ankerplatzes vor der Fortezza Vecchia: Zonenkarte nicht gelesen.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Yachtliegeplätze Cagliari (Su Siccu, Sant''Elmo, Marina Piccola): Betreiber, Gastplätze, Tiefen, Funk und Versorgung
     nicht belegt; Betreiberseiten aus der Cloud gesperrt. Meldepflicht an VTS-Punkten P und Y für Sportboote ungeklärt.'
-  richtung: 'Nachlauf: Betreiberseiten und Hafenordnung der Capitaneria Cagliari; Ergebnis in 1.1 einarbeiten. Nachlauf 09.12.2026: Seiten
-    der Stadt Cagliari (cagliariturismo.comune.cagliari.it) zu Su Siccu, Sant''Elmo und Marina Piccola gelesen und in 1.1 eingearbeitet
-    (Plätze, Ausstattung, Telefon, 3 kn und Ankerverbot im Hafen). Hafenordnung Ord. 50/2024 (Capitaneria Cagliari) gelesen und
-    eingearbeitet: Meldung bei der Einsatzzentrale nur für Sportboote ohne Yachthafenziel, 6 kn, Precautionary Area. Offen: Gastplätze, Tiefen,
-    Funk der Yachthäfen; Ord. 23/2026 und 24/2026 (Festmacherdienst) und 125/2026 nicht ausgewertet.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Marina di Sant''Elmo rund 300 Liegeplätze (marinasantelmo.it); Marina del Sole am Molo Sant''Elmo UKW 13, Tiefen 5 bis 8 m (Charterbasis csailcharter.it). Nicht ermittelt: Su Siccu, Marina Piccola, Gastplätze, Preise, Meldepflicht an den VTS-Punkten P und Y.'
+  richtung: 'Nachlauf: Betreiberseiten und Hafenordnung der Capitaneria Cagliari; Ergebnis in 1.1 einarbeiten. Nachlauf 09.12.2026:
+    Seiten der Stadt Cagliari (cagliariturismo.comune.cagliari.it) zu Su Siccu, Sant''Elmo und Marina Piccola gelesen und
+    in 1.1 eingearbeitet (Plätze, Ausstattung, Telefon, 3 kn und Ankerverbot im Hafen). Hafenordnung Ord. 50/2024 (Capitaneria
+    Cagliari) gelesen und eingearbeitet: Meldung bei der Einsatzzentrale nur für Sportboote ohne Yachthafenziel, 6 kn, Precautionary
+    Area. Offen: Gastplätze, Tiefen, Funk der Yachthäfen; Ord. 23/2026 und 24/2026 (Festmacherdienst) und 125/2026 nicht ausgewertet.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.1: doppelte Darstellung Sant''Elmo zusammengeführt, Marina del Sole (UKW 13, 5 bis 8 m) eingearbeitet;
+    Gastplätze, Tiefen und Funk von Bonaria und Sant''Elmo im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters
+    Regel vom 25.12.2026); Meldung nach Ord. 50/2024 beschrieben. Vorher: Q7/E12 24.12.2026: Teilweise ergänzt: Marina di
+    Sant''Elmo rund 300 Liegeplätze (marinasantelmo.it); Marina del Sole am Molo Sant''Elmo UKW 13, Tiefen 5 bis 8 m (Charterbasis
+    csailcharter.it). Nicht ermittelt: Su Siccu, Marina Piccola, Gastplätze, Preise, Meldepflicht an den VTS-Punkten P und
+    Y.'
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Naturschutzgebiet zwischen Punta Zavorra und Capo Sant'Elia nur nach Pub. 131 (eingeschränkte Fischerei); Art und
     Zuständigkeit amtlich nicht bestätigt.
-  richtung: 'Nachlauf 09.12.2026: Websuche ohne Beleg für ein Schutzgebiet zwischen Punta Zavorra und Capo Sant''Elia. Zweite Suche: Land ist als Gebiet "Monte Sant''Elia, Cala Mosca e Cala Fighera" mit Managementplan geschützt (Zugang und Wandern, Dekret 23.09.2025), zu Seeregeln nichts. Befund Prüf-Thread: ZSC ITB042243 (Monte Sant''Elia, Cala Mosca e Cala Fighera, ca. 27 ha, vor allem Land; Managementplan Dekret 1226/Dec. A7 vom 30.03.2023, Träger Gemeinde Cagliari), größeres Natura-2000-Gebiet Costa di Cagliari ITB040021 mit ungeklärtem Meeresanteil. Ankern: kein belegtes Meeresschutzgebiet mit Ankerverbot, Zuständigkeit Capitaneria Cagliari. Unbestätigt (Presse): 50 m Fahr-/Halteverbot zur Küste zwischen Marina Piccola und Sant''Elia. Art und Zuständigkeit des Meeresteils nicht amtlich belegt, bleibt offen: Regione Sardegna oder Capitaneria Cagliari fragen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Stand 23.12.2026 keine neuere Quelle; Art und Zuständigkeit des Meeresteils bleiben ohne amtlichen Beleg (siehe Nachlauf 09.12.2026 oben).'
+  richtung: 'Nachlauf 09.12.2026: Websuche ohne Beleg für ein Schutzgebiet zwischen Punta Zavorra und Capo Sant''Elia. Zweite
+    Suche: Land ist als Gebiet "Monte Sant''Elia, Cala Mosca e Cala Fighera" mit Managementplan geschützt (Zugang und Wandern,
+    Dekret 23.09.2025), zu Seeregeln nichts. Befund Prüf-Thread: ZSC ITB042243 (Monte Sant''Elia, Cala Mosca e Cala Fighera,
+    ca. 27 ha, vor allem Land; Managementplan Dekret 1226/Dec. A7 vom 30.03.2023, Träger Gemeinde Cagliari), größeres Natura-2000-Gebiet
+    Costa di Cagliari ITB040021 mit ungeklärtem Meeresanteil. Ankern: kein belegtes Meeresschutzgebiet mit Ankerverbot, Zuständigkeit
+    Capitaneria Cagliari. Unbestätigt (Presse): 50 m Fahr-/Halteverbot zur Küste zwischen Marina Piccola und Sant''Elia. Art
+    und Zuständigkeit des Meeresteils nicht amtlich belegt, bleibt offen: Regione Sardegna oder Capitaneria Cagliari fragen.
+    Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand
+    nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Stand 23.12.2026 keine neuere Quelle; Art und Zuständigkeit des Meeresteils bleiben
+    ohne amtlichen Beleg (siehe Nachlauf 09.12.2026 oben).'
   status: entschieden
 - id: b-004
   abschnitt: sec-03-01-ueberblick
@@ -44,18 +65,23 @@ befunde:
     am Kap nur nach Seekarte/Pub. 131.'
   richtung: 'Nachlauf: Verordnungen der Capitanerie Cagliari und Sant''Antioco und Navigationswarnungen; Sperrgebiet und Ankerfähigkeit
     von Porto di Teulada, Cala Brigantina und Porto Scudo festlegen. Nachlauf 09.12.2026: Ordinanze Capitaneria Cagliari 132/2021
-    (dauerhaft), 28/2026 (Zone Charlie 311) und 222/2026 (Bonifica Delta) gelesen und in 3.1 eingearbeitet. Ord. 15/2026 (Zone Echo 311) und
-    Sant''Antioco 42/2021 und 53/2026 ebenfalls eingearbeitet. Ord. 214/2026 (Nachtsperre), 19/2026 und 54/2026 (Porto di Teulada) sowie
-    Sant''Antioco 25/2020 (Regeln für Freizeitboote westlich des Kaps) in 3.1 eingearbeitet. Offen: Sant''Antioco 50/2026 nicht vorhanden,
-    Ankerfähigkeit von Cala Brigantina, Porto Scudo und Porto di Teulada nicht belegt. Die Ordinanza Canale Porto Pino vom 21.04.2026
-    (Kanal bei Sant''Anna Arresi gesperrt, Ende offen) gehört in den Band Sant''Antioco.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+    (dauerhaft), 28/2026 (Zone Charlie 311) und 222/2026 (Bonifica Delta) gelesen und in 3.1 eingearbeitet. Ord. 15/2026 (Zone
+    Echo 311) und Sant''Antioco 42/2021 und 53/2026 ebenfalls eingearbeitet. Ord. 214/2026 (Nachtsperre), 19/2026 und 54/2026
+    (Porto di Teulada) sowie Sant''Antioco 25/2020 (Regeln für Freizeitboote westlich des Kaps) in 3.1 eingearbeitet. Offen:
+    Sant''Antioco 50/2026 nicht vorhanden, Ankerfähigkeit von Cala Brigantina, Porto Scudo und Porto di Teulada nicht belegt.
+    Die Ordinanza Canale Porto Pino vom 21.04.2026 (Kanal bei Sant''Anna Arresi gesperrt, Ende offen) gehört in den Band Sant''Antioco.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Ordinanze 132/2021, 15/2026, 28/2026, 214/2026, 222/2026, Sant''Antioco 42/2021, 25/2020 und 53/2026
+    in 3.1; Ankerfähigkeit Cala Brigantina, Porto Scudo und Gastplätze Teulada im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte
+    der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren
+    nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-005
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: 'Feuerzuordnung: Pub. 113 Nr. 8445/8446 sind die Molenfeuer von Porto di Teulada, Nr. 8449/8449.1 die Molenfeuer von Cala Verde (Touristenhafen, rund 1 sm westlich von Capo di Pula).'
+  befund: 'Feuerzuordnung: Pub. 113 Nr. 8445/8446 sind die Molenfeuer von Porto di Teulada, Nr. 8449/8449.1 die Molenfeuer
+    von Cala Verde (Touristenhafen, rund 1 sm westlich von Capo di Pula).'
   richtung: 'Nachlauf 09.12.2026: In der Liste nachgelesen und in 3.1 bzw. Kapitel 2 eingearbeitet.'
   status: erledigt
 - id: b-006
@@ -64,8 +90,10 @@ befunde:
   schweregrad: gering
   befund: 'Positionen: 9 von 20 Orten mit Übersichtspunkt aus Pub. 131, Rest ohne Position (u. a. Porto di Teulada, Porto
     di Malfatano, Isola Rossa, Capo Carbonara). OSM-Abgleich erst im Korrekturlauf.'
-  richtung: 'Korrekturlauf mit OSM. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Die fehlenden Positionen (Porto di Teulada, Porto di Malfatano, Isola Rossa, Capo Carbonara u. a.) stehen in keiner vorhandenen Quelle; der OSM-Abgleich ist der Korrekturlauf und nicht Teil dieses Laufs.'
+  richtung: 'Korrekturlauf mit OSM. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert;
+    die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Die fehlenden Positionen (Porto di Teulada, Porto di Malfatano, Isola Rossa, Capo
+    Carbonara u. a.) stehen in keiner vorhandenen Quelle; der OSM-Abgleich ist der Korrekturlauf und nicht Teil dieses Laufs.'
   status: entschieden
 - id: b-007
   abschnitt: book
@@ -73,8 +101,10 @@ befunde:
   schweregrad: gering
   befund: 'Quellbilder: der Bandauszug fand auf den Quellseiten (Pub. 131 S. 278-283) keine Bildobjekte; optische Prüfung
     der Seiten nicht durchgeführt. Neue Ortsskizzen (Cagliari, Golfo di Teulada) noch nicht in Queue 265 vorgemerkt.'
-  richtung: 'Bildthread. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Die optische Prüfung der Quellseiten (Pub. 131 S. 278–283) und das Vormerken neuer Ortsskizzen sind Bildarbeit und mit den vorhandenen Textextrakten nicht möglich.'
+  richtung: 'Bildthread. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen,
+    die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Die optische Prüfung der Quellseiten (Pub. 131 S. 278–283) und das Vormerken neuer
+    Ortsskizzen sind Bildarbeit und mit den vorhandenen Textextrakten nicht möglich.'
   status: entschieden
 - id: b-008
   abschnitt: book
@@ -82,6 +112,8 @@ befunde:
   schweregrad: gering
   befund: Zweitquellen je Abschnitt (amtlich und ergänzend) und Forenbereiche (Queue 1083) noch nicht durchgegangen; EU-Zoll-
     und Schengen-Grundlagen (np-20261207-eu-grundlagen) weiter offen.
-  richtung: 'Nachlauf C/E. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Zweitquellen je Abschnitt, Forenbereiche und die EU-Zoll- und Schengen-Grundlagen sind ein eigener Nachlauf, kein geringer Einzelbefund; nicht umgesetzt.'
+  richtung: 'Nachlauf C/E. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“
+    stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Zweitquellen je Abschnitt, Forenbereiche und die EU-Zoll- und Schengen-Grundlagen
+    sind ein eigener Nachlauf, kein geringer Einzelbefund; nicht umgesetzt.'
   status: entschieden
