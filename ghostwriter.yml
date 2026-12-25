@@ -89,7 +89,7 @@ structure:
     public: true
     title: Hydra
     path: chapters/01-hydra
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Poros
     path: chapters/02-poros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Methana und Epidavros
     path: chapters/03-methana-und-epidavros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Ägina und Angistri
     path: chapters/04-aegina-und-angistri
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -145,7 +145,7 @@ structure:
     public: true
     title: Piräus
     path: chapters/05-piraeus
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -159,7 +159,7 @@ structure:
     public: true
     title: Die Küste von Athen bis Kap Sounion
     path: chapters/06-die-kueste-von-athen-bis-kap-sounion
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
@@ -173,7 +173,7 @@ structure:
     public: true
     title: Salamis und der Golf von Elefsina
     path: chapters/07-salamis-und-der-golf-von-elefsina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-ueberblick
       public: false

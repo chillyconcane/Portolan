@@ -2,11 +2,11 @@
 id: sec-03-02-epidavros-und-die-gebirgige-westkueste
 number: '3.2'
 title: Epidavros und die gebirgige Westküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Epidavros und die gebirgige Westküste
 

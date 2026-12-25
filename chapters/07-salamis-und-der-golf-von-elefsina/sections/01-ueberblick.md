@@ -2,11 +2,11 @@
 id: sec-07-01-ueberblick
 number: '7.1'
 title: Salamis und der östliche Zugang nach Elefsina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 7.1 Salamis und der östliche Zugang nach Elefsina
 

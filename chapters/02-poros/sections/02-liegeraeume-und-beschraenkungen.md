@@ -2,11 +2,11 @@
 id: sec-02-02-liegeraeume-und-beschraenkungen
 number: '2.2'
 title: Liegeräume und Beschränkungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Liegeräume und Beschränkungen
 

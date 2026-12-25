@@ -2,11 +2,11 @@
 id: sec-06-02-anavyssos-bis-faliro
 number: '6.2'
 title: Anavyssos bis Faliro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Anavyssos bis Faliro
 

@@ -2,11 +2,11 @@
 id: sec-05-02-psittalia-und-verkehrsdichte
 number: '5.2'
 title: Psittalia und Verkehrsdichte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Psittalia und Verkehrsdichte
 
