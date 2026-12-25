@@ -10351,9 +10351,9 @@
       "work_branch": "ghostwriter/buch/revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -10363,12 +10363,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2498,
+        "words": 2458,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -10423,20 +10423,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2498,
+            "words": 2458,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 10
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:21:04+01:00",
-      "last_commit": "Merge pull request #3644 from chillyconcane/claude/a7.3-cabo-de-palos-bis-alicante",
+      "updated_at": "2026-12-25T18:02:30+01:00",
+      "last_commit": "Merge pull request #3747 from chillyconcane/claude/project-thread-j4oa3n-cabo-de-palos-bis-alicante",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10453,9 +10453,9 @@
       "work_branch": "ghostwriter/buch/revier-spaniens-ostkueste-costa-blanca",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -10465,12 +10465,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1927,
+        "words": 1879,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -10515,20 +10515,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1927,
+            "words": 1879,
             "sections": {
               "total": 8,
               "open": 0,
               "written": 8,
-              "approved": 0
+              "approved": 8
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:21:07+01:00",
-      "last_commit": "Merge pull request #3645 from chillyconcane/claude/a7.3-costa-blanca",
+      "updated_at": "2026-12-25T18:02:32+01:00",
+      "last_commit": "Merge pull request #3748 from chillyconcane/claude/project-thread-j4oa3n-costa-blanca",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10545,9 +10545,9 @@
       "work_branch": "ghostwriter/buch/revier-spaniens-ostkueste-costa-brava",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -10557,12 +10557,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3527,
+        "words": 3459,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -10617,20 +10617,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3527,
+            "words": 3459,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 10
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:22:48+01:00",
-      "last_commit": "Merge pull request #3646 from chillyconcane/claude/a7.3-costa-brava",
+      "updated_at": "2026-12-25T18:03:38+01:00",
+      "last_commit": "Merge pull request #3752 from chillyconcane/claude/project-thread-j4oa3n-costa-brava",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10647,9 +10647,9 @@
       "work_branch": "ghostwriter/buch/revier-spaniens-ostkueste-costa-daurada-und-barcelona",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -10659,12 +10659,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2722,
+        "words": 2645,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -10726,13 +10726,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2645,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 8
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:35:29Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:02:40+01:00",
+      "last_commit": "Merge pull request #3751 from chillyconcane/claude/project-thread-j4oa3n-costa-daurada-und-barcelona",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10749,9 +10759,9 @@
       "work_branch": "ghostwriter/buch/revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 7,
-      "sections_approved": 0,
+      "sections_approved": 7,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -10761,12 +10771,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2174,
+        "words": 2142,
         "sections": {
           "total": 7,
           "open": 0,
           "written": 7,
-          "approved": 0
+          "approved": 7
         },
         "history": [
           {
@@ -10808,13 +10818,23 @@
               "written": 7,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2142,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:35:37Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:02:37+01:00",
+      "last_commit": "Merge pull request #3750 from chillyconcane/claude/project-thread-j4oa3n-costa-del-azahar-und-ebrodelta",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10831,9 +10851,9 @@
       "work_branch": "ghostwriter/buch/revier-spaniens-ostkueste-golf-von-valencia",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 6,
       "sections_total": 12,
-      "sections_approved": 0,
+      "sections_approved": 12,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -10843,12 +10863,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2742,
+        "words": 2686,
         "sections": {
           "total": 12,
           "open": 0,
           "written": 12,
-          "approved": 0
+          "approved": 12
         },
         "history": [
           {
@@ -10903,20 +10923,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2742,
+            "words": 2686,
             "sections": {
               "total": 12,
               "open": 0,
               "written": 12,
-              "approved": 0
+              "approved": 12
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:22:51+01:00",
-      "last_commit": "Merge pull request #3647 from chillyconcane/claude/a7.3-golf-von-valencia",
+      "updated_at": "2026-12-25T18:02:35+01:00",
+      "last_commit": "Merge pull request #3749 from chillyconcane/claude/project-thread-j4oa3n-golf-von-valencia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10933,9 +10953,9 @@
       "work_branch": "ghostwriter/buch/revier-spaniens-ostkueste-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 6,
       "sections_total": 26,
-      "sections_approved": 0,
+      "sections_approved": 26,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -10945,12 +10965,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3312,
+        "words": 3441,
         "sections": {
           "total": 26,
           "open": 0,
           "written": 26,
-          "approved": 0
+          "approved": 26
         },
         "history": [
           {
@@ -11015,12 +11035,12 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3312,
+            "words": 3441,
             "sections": {
               "total": 26,
               "open": 0,
               "written": 26,
-              "approved": 0
+              "approved": 26
             }
           }
         ],
@@ -11034,8 +11054,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T14:21:02+01:00",
-      "last_commit": "Merge pull request #3643 from chillyconcane/claude/a7.3-grundlagen",
+      "updated_at": "2026-12-25T18:02:27+01:00",
+      "last_commit": "Merge pull request #3746 from chillyconcane/claude/project-thread-j4oa3n-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -11052,9 +11072,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-grundlagen",
       "author": "",
       "chapters_total": 7,
-      "chapters_approved": 0,
+      "chapters_approved": 7,
       "sections_total": 37,
-      "sections_approved": 0,
+      "sections_approved": 37,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11064,12 +11084,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5953,
+        "words": 6059,
         "sections": {
           "total": 37,
           "open": 0,
           "written": 37,
-          "approved": 0
+          "approved": 37
         },
         "history": [
           {
@@ -11134,20 +11154,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 5953,
+            "words": 6059,
             "sections": {
               "total": 37,
               "open": 0,
               "written": 37,
-              "approved": 0
+              "approved": 37
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:23:21+01:00",
-      "last_commit": "Merge pull request #3649 from chillyconcane/claude/a9-3-suedaegaeis-grundlagen",
+      "updated_at": "2026-12-25T18:03:00+01:00",
+      "last_commit": "Merge pull request #3756 from chillyconcane/claude/project-thread-vngb1d-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11164,9 +11184,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-karpathos-kasos-und-kastellorizo",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 5,
-      "sections_approved": 0,
+      "sections_approved": 5,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11176,12 +11196,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1899,
+        "words": 1903,
         "sections": {
           "total": 5,
           "open": 0,
           "written": 5,
-          "approved": 0
+          "approved": 5
         },
         "history": [
           {
@@ -11233,13 +11253,23 @@
               "written": 5,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1903,
+            "sections": {
+              "total": 5,
+              "open": 0,
+              "written": 5,
+              "approved": 5
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:36:09Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:04:25+01:00",
+      "last_commit": "Merge pull request #3767 from chillyconcane/claude/project-thread-vngb1d-karpathos-kasos-und-kastellorizo",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11256,9 +11286,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-kreta-nordkueste",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11268,12 +11298,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3895,
+        "words": 3906,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -11325,13 +11355,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3906,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 10
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:36:17Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:05+01:00",
+      "last_commit": "Merge pull request #3754 from chillyconcane/claude/project-thread-vngb1d-kreta-nordkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11348,9 +11388,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-kreta-west-und-suedkueste",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11360,12 +11400,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3126,
+        "words": 3170,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 0
+          "approved": 9
         },
         "history": [
           {
@@ -11417,13 +11457,23 @@
               "written": 9,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3170,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 9
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:36:25Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:08+01:00",
+      "last_commit": "Merge pull request #3758 from chillyconcane/claude/project-thread-vngb1d-kreta-west-und-suedkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11440,9 +11490,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-mittlere-kykladen",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11452,12 +11502,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2742,
+        "words": 2752,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -11499,13 +11549,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2752,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 8
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:36:33Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:12+01:00",
+      "last_commit": "Merge pull request #3755 from chillyconcane/claude/project-thread-vngb1d-mittlere-kykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11522,9 +11582,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-noerdliche-kykladen",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11534,12 +11594,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2816,
+        "words": 2906,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -11591,13 +11651,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2906,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 8
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:36:41Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:15+01:00",
+      "last_commit": "Merge pull request #3761 from chillyconcane/claude/project-thread-vngb1d-noerdliche-kykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11614,9 +11684,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-noerdlicher-dodekanes",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11626,12 +11696,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2870,
+        "words": 2881,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -11686,20 +11756,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2870,
+            "words": 2881,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 10
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:23:24+01:00",
-      "last_commit": "Merge pull request #3650 from chillyconcane/claude/a9-3-suedaegaeis-noerdlicher-dodekanes",
+      "updated_at": "2026-12-25T18:03:19+01:00",
+      "last_commit": "Merge pull request #3757 from chillyconcane/claude/project-thread-vngb1d-noerdlicher-dodekanes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11716,9 +11786,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-rhodos",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 6,
-      "sections_approved": 0,
+      "sections_approved": 6,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11728,12 +11798,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2059,
+        "words": 2075,
         "sections": {
           "total": 6,
           "open": 0,
           "written": 6,
-          "approved": 0
+          "approved": 6
         },
         "history": [
           {
@@ -11788,27 +11858,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2059,
+            "words": 2075,
             "sections": {
               "total": 6,
               "open": 0,
               "written": 6,
-              "approved": 0
+              "approved": 6
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T14:23:26+01:00",
-      "last_commit": "Merge pull request #3651 from chillyconcane/claude/a9-3-suedaegaeis-rhodos",
+      "updated_at": "2026-12-25T18:03:22+01:00",
+      "last_commit": "Merge pull request #3745 from chillyconcane/claude/project-thread-vngb1d-rhodos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11825,9 +11888,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-suedkykladen",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 7,
-      "sections_approved": 0,
+      "sections_approved": 7,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11837,12 +11900,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1960,
+        "words": 1970,
         "sections": {
           "total": 7,
           "open": 0,
           "written": 7,
-          "approved": 0
+          "approved": 7
         },
         "history": [
           {
@@ -11887,20 +11950,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1960,
+            "words": 1970,
             "sections": {
               "total": 7,
               "open": 0,
               "written": 7,
-              "approved": 0
+              "approved": 7
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:23:28+01:00",
-      "last_commit": "Merge pull request #3652 from chillyconcane/claude/a9-3-suedaegaeis-suedkykladen",
+      "updated_at": "2026-12-25T18:03:26+01:00",
+      "last_commit": "Merge pull request #3759 from chillyconcane/claude/project-thread-vngb1d-suedkykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11917,9 +11980,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-suedlicher-dodekanes",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 7,
-      "sections_approved": 0,
+      "sections_approved": 7,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -11929,12 +11992,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2342,
+        "words": 2379,
         "sections": {
           "total": 7,
           "open": 0,
           "written": 7,
-          "approved": 0
+          "approved": 7
         },
         "history": [
           {
@@ -11986,13 +12049,23 @@
               "written": 7,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2379,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:37:13Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:29+01:00",
+      "last_commit": "Merge pull request #3753 from chillyconcane/claude/project-thread-vngb1d-suedlicher-dodekanes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -12009,9 +12082,9 @@
       "work_branch": "ghostwriter/buch/revier-suedaegaeis-westkykladen",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12021,12 +12094,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2847,
+        "words": 2869,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 0
+          "approved": 9
         },
         "history": [
           {
@@ -12068,13 +12141,23 @@
               "written": 9,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2869,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 9
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:37:21Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:33+01:00",
+      "last_commit": "Merge pull request #3764 from chillyconcane/claude/project-thread-vngb1d-westkykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -13409,9 +13492,9 @@
       "work_branch": "ghostwriter/buch/revier-tyrrhenisches-meer-amalfikueste-und-cilento",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 6,
-      "sections_approved": 0,
+      "sections_approved": 6,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13421,12 +13504,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 3508,
+        "words": 3541,
         "sections": {
           "total": 6,
           "open": 0,
           "written": 6,
-          "approved": 0
+          "approved": 6
         },
         "history": [
           {
@@ -13478,13 +13561,23 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3541,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 6
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:39:09Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:05:13+01:00",
+      "last_commit": "Merge pull request #3766 from chillyconcane/claude/project-thread-li7nvv-amalfikueste-und",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -13501,9 +13594,9 @@
       "work_branch": "ghostwriter/buch/revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 5,
-      "sections_approved": 0,
+      "sections_approved": 5,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13513,12 +13606,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2010,
+        "words": 2008,
         "sections": {
           "total": 5,
           "open": 0,
           "written": 5,
-          "approved": 0
+          "approved": 5
         },
         "history": [
           {
@@ -13570,13 +13663,23 @@
               "written": 5,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2008,
+            "sections": {
+              "total": 5,
+              "open": 0,
+              "written": 5,
+              "approved": 5
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:39:17Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:47+01:00",
+      "last_commit": "Merge pull request #3763 from chillyconcane/claude/project-thread-li7nvv-circeo-gaeta",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -13593,9 +13696,9 @@
       "work_branch": "ghostwriter/buch/revier-tyrrhenisches-meer-golf-von-neapel",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 6,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13605,12 +13708,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 5746,
+        "words": 5827,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -13675,20 +13778,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 5746,
+            "words": 5827,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 10
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:20:18+01:00",
-      "last_commit": "Merge pull request #3642 from chillyconcane/claude/project-thread-12hvra-neapel",
+      "updated_at": "2026-12-25T18:03:50+01:00",
+      "last_commit": "Merge pull request #3765 from chillyconcane/claude/project-thread-li7nvv-golf-von",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -13705,9 +13808,9 @@
       "work_branch": "ghostwriter/buch/revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 5,
-      "sections_approved": 0,
+      "sections_approved": 5,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13717,12 +13820,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 3848,
+        "words": 3832,
         "sections": {
           "total": 5,
           "open": 0,
           "written": 5,
-          "approved": 0
+          "approved": 5
         },
         "history": [
           {
@@ -13774,13 +13877,23 @@
               "written": 5,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3832,
+            "sections": {
+              "total": 5,
+              "open": 0,
+              "written": 5,
+              "approved": 5
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:39:33Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:54+01:00",
+      "last_commit": "Merge pull request #3768 from chillyconcane/claude/project-thread-li7nvv-policastro",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -13797,9 +13910,9 @@
       "work_branch": "ghostwriter/buch/revier-tyrrhenisches-meer-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 6,
       "sections_total": 30,
-      "sections_approved": 0,
+      "sections_approved": 30,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13809,12 +13922,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 4874,
+        "words": 4868,
         "sections": {
           "total": 30,
           "open": 0,
           "written": 30,
-          "approved": 0
+          "approved": 30
         },
         "history": [
           {
@@ -13899,20 +14012,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 4874,
+            "words": 4868,
             "sections": {
               "total": 30,
               "open": 0,
               "written": 30,
-              "approved": 0
+              "approved": 30
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:18:38+01:00",
-      "last_commit": "Merge pull request #3636 from chillyconcane/claude/project-thread-12hvra",
+      "updated_at": "2026-12-25T18:03:40+01:00",
+      "last_commit": "Merge pull request #3760 from chillyconcane/claude/project-thread-li7nvv-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -13929,9 +14042,9 @@
       "work_branch": "ghostwriter/buch/revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 5,
-      "sections_approved": 0,
+      "sections_approved": 5,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13941,12 +14054,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2770,
+        "words": 2725,
         "sections": {
           "total": 5,
           "open": 0,
           "written": 5,
-          "approved": 0
+          "approved": 5
         },
         "history": [
           {
@@ -14001,20 +14114,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2770,
+            "words": 2725,
             "sections": {
               "total": 5,
               "open": 0,
               "written": 5,
-              "approved": 0
+              "approved": 5
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:21:29+01:00",
-      "last_commit": "Merge pull request #3648 from chillyconcane/claude/project-thread-12hvra-messina",
+      "updated_at": "2026-12-25T18:03:57+01:00",
+      "last_commit": "Merge pull request #3769 from chillyconcane/claude/project-thread-li7nvv-kalabrische-seite",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -14031,9 +14144,9 @@
       "work_branch": "ghostwriter/buch/revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 7,
-      "sections_approved": 0,
+      "sections_approved": 7,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -14043,12 +14156,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2398,
+        "words": 2399,
         "sections": {
           "total": 7,
           "open": 0,
           "written": 7,
-          "approved": 0
+          "approved": 7
         },
         "history": [
           {
@@ -14090,13 +14203,23 @@
               "written": 7,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2399,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 7
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:39:57Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T18:03:44+01:00",
+      "last_commit": "Merge pull request #3762 from chillyconcane/claude/project-thread-li7nvv-latium-civitavecchia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
