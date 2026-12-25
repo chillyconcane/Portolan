@@ -32,7 +32,7 @@ Anafi (36°22′N 25°47′E) ist hügelig und kahl und von Untiefen und Felsen 
 
 ### Hafen Anafi
 
-Das Dorf Anafi liegt dicht landeinwärts in der Mitte der Südküste. Davor liegt ein kleiner Hafen für Kleinfahrzeuge, den ein 200 m langer Wellenbrecher nach S zu einem Inselchen gegen W schützt. Ein Anleger im Hafen dient örtlichen Fähren und Fischerbooten. Kleine Fahrzeuge ankern vor dem Hafen auf 3 m über Sand mit gutem Halt. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Das Dorf Anafi liegt dicht landeinwärts in der Mitte der Südküste. Davor liegt ein kleiner Hafen für Kleinfahrzeuge, den ein 200 m langer Wellenbrecher gegen W schützt; er läuft nach S zu einem Inselchen. Ein Anleger im Hafen dient örtlichen Fähren und Fischerbooten. Kleine Fahrzeuge ankern vor dem Hafen auf 3 m über Sand mit gutem Halt. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Anafi, Molenkopf Feuer: Fl R 3s, 11 m, 5 sm (Stand 2025).
 

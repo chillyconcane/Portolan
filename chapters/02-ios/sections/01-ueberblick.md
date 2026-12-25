@@ -30,7 +30,7 @@ Ios (36°44′N 25°20′E) ist felsig und bergig; der Gipfel Pyrgos, 713 m, ste
 
 ### Hafen Ios
 
-Die Bucht Ios (36°43′N 25°16′E) schneidet in den Nordwestteil der Insel ein; an ihrer Ostseite liegt ein kleiner Hafen mit Kais. Dicht nördlich davon ragt eine kleine Landzunge mit mehreren auffälligen Gebäuden aus dem Buchtscheitel. Die Stadt Ios steht 0,5 sm östlich des Hafens. An den Kais, die meist von Kleinfahrzeugen, Yachten und Fähren genutzt werden, sind 2 bis 6 m Wasser. Kleine Fahrzeuge ankern in der Bucht auf 10 bis 20 m; Ortskenntnis wird empfohlen. Kap Fanari, die westliche Einfahrtsspitze, trägt ein Feuer und hat ein Riff vor sich; 0,7 sm NE des Feuers steht eine auffällige kleine Kirche. Gastplätze und Wellenschutz an den Kais sind hier noch nicht beschrieben.
+Die Bucht Ios (36°43′N 25°16′E) schneidet in den Nordwestteil der Insel ein; an ihrer Ostseite liegt ein kleiner Hafen mit Kais. Dicht nördlich davon ragt eine kleine Landzunge mit mehreren auffälligen Gebäuden aus dem Buchtscheitel. Die Stadt Ios steht 0,5 sm östlich des Hafens. An den Kais, die meist von Kleinfahrzeugen, Yachten und Fähren genutzt werden, sind 2 bis 6 m Wasser. Kleine Fahrzeuge ankern in der Bucht auf 10 bis 20 m; Ortskenntnis wird empfohlen. Kap Fanari, die westliche Einfahrtsspitze, trägt ein Feuer und hat ein Riff vor sich; 0,7 sm NE des Feuers steht eine auffällige kleine Kirche. Gastplätze und Wellenschutz an den Kais sind nicht belegt (Stand 12/2026).
 
 Kap Fanari Feuer: Fl W 5s, 33 m, 9 sm. Wellenbrecherkopf Feuer: Fl G 2s, 8 m, 3 sm (Stand 2025).
 

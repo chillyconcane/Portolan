@@ -32,7 +32,7 @@ Skala Thira Feuer: Q R, 8 m, 3 sm (Stand 2025).
 
 ### Athinios
 
-In der kleinen Bucht Athinios, 1,8 sm südlich der Stadt, liegt ein 180 m langer Kai mit Anlagen für Ro-Ro-Schiffe, den die Fähren nutzen. Der Wellenbrecher trägt ein Feuer. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+In der kleinen Bucht Athinios, 1,8 sm südlich der Stadt, liegt ein 180 m langer Kai mit Anlagen für Ro-Ro-Schiffe, den die Fähren nutzen. Der Wellenbrecher trägt ein Feuer. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Athinios, Wellenbrecherkopf Feuer: Fl G 3s, 8 m, 5 sm (Stand 2025).
 
@@ -42,6 +42,6 @@ Bei ablandigem Wind wird auf 16 m geankert, etwa 0,7 sm ENE von Kap Exomitis, da
 
 ### Vlychada
 
-An der Südküste von Thira liegt bei Vlychada (36°20′N 25°26′E) ein Yachthafen zwischen zwei Molen mit Feuern an beiden Köpfen. Zufahrt, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+An der Südküste von Thira liegt bei Vlychada (36°20′N 25°26′E) ein Yachthafen zwischen zwei Molen mit Feuern an beiden Köpfen. Zufahrt, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Vlychada, Westmolenkopf Feuer: Fl R 3s, 8 m, 4 sm. Ostmolenkopf Feuer: Fl G 3s, 8 m, 4 sm (Stand 2025).

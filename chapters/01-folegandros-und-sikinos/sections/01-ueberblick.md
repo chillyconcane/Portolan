@@ -40,6 +40,6 @@ Die kleine Bucht Vathi schneidet in die Südwestseite ein und ist nach SW offen.
 
 ### Karavostasi
 
-Die Siedlung Karavostasi (36°37′N 24°57′E) liegt im Scheitel der gleichnamigen Bucht am Südostende der Insel, davor ein kleiner Hafen für Kleinfahrzeuge. Das Dorf Folegandros steht 1,7 sm NW davon. In der Südzufahrt liegt dicht unter Land ein Inselchen mit einer Kapelle in der Mitte, in der Nordzufahrt zwei Inselchen mit vorgelagerten Untiefen. Kleine Fahrzeuge ankern in der Buchtmitte auf 12 m; Ortskenntnis ist nötig. Liegeplätze und Tiefen im Hafen sind hier noch nicht beschrieben.
+Die Siedlung Karavostasi (36°37′N 24°57′E) liegt im Scheitel der gleichnamigen Bucht am Südostende der Insel, davor ein kleiner Hafen für Kleinfahrzeuge. Das Dorf Folegandros steht 1,7 sm NW davon. In der Südzufahrt liegt dicht unter Land ein Inselchen mit einer Kapelle in der Mitte, in der Nordzufahrt zwei Inselchen mit vorgelagerten Untiefen. Kleine Fahrzeuge ankern in der Buchtmitte auf 12 m; Ortskenntnis ist nötig. Liegeplätze und Tiefen im Hafen sind nicht belegt (Stand 12/2026).
 
 Karavostasi, Nordeinfahrt Feuer: Fl WR 6s, 15 m. Molenkopf Feuer: Q G, 8 m, 3 sm (Stand 2025).

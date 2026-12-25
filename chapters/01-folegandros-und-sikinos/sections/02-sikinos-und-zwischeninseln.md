@@ -42,7 +42,7 @@ Sikinos (36°41′N 25°07′E), 552 m hoch, ist felsig und kahl und an mehreren
 
 ### Skala
 
-Die kleine Bucht Skala schneidet in die Mitte der Südostküste von Sikinos ein; ihre Osteinfahrtsspitze trägt ein Feuer. Um die Bucht steht eine Siedlung mit einem kleinen Hafen für Kleinfahrzeuge. Kleine Fahrzeuge ankern in der Buchtmitte auf 6 m. Liegeplätze und Tiefen im Hafen sind hier noch nicht beschrieben.
+Die kleine Bucht Skala schneidet in die Mitte der Südostküste von Sikinos ein; ihre Osteinfahrtsspitze trägt ein Feuer. Um die Bucht steht eine Siedlung mit einem kleinen Hafen für Kleinfahrzeuge. Kleine Fahrzeuge ankern in der Buchtmitte auf 6 m. Liegeplätze und Tiefen im Hafen sind nicht belegt (Stand 12/2026).
 
 Skala, Osteinfahrt Feuer: Fl W 5s, 18 m, 8 sm. Molenkopf Feuer: Fl R 3s, 8 m, 5 sm (Stand 2025).
 

@@ -46,7 +46,7 @@ Nea Kameni Feuer: Fl W 3s, 8 m, 5 sm (Stand 2025).
 
 ### Thirasia
 
-Thirasia (36°26′N 25°20′E) ist niedrig und felsig und an mehreren Stellen von Felsen gesäumt. Mit Aspronisi bildet sie den Westrand des Kraters; südlich von ihr führt die westliche, nördlich die nördliche Zufahrt ins Becken. Ein Feuer ist für die Insel nicht verzeichnet. Hauptort ist Manolas auf dem Kraterrand. Nach Angaben des Hafenfonds Thira liegt der Hafen Riva am Nordende, gegenüber Ammoudi auf Thira, und Korfos unterhalb von Manolas; Tiefen und Liegeplätze beider Häfen sind amtlich nicht belegt. Fahrtensegler berichten, amtlich nicht bestätigt, dass die Bucht von Korfos größtenteils mit Festmachern belegt und zum Ankern zu tief ist. Zwischen Thirasia und Thira ist wegen des Seekabels das Ankern verboten (siehe Kraterbecken).
+Thirasia (36°26′N 25°20′E) ist niedrig und felsig und an mehreren Stellen von Felsen gesäumt. Mit Aspronisi bildet sie den Westrand des Kraters; südlich von ihr führt die westliche, nördlich die nördliche Zufahrt ins Becken. Ein Feuer ist für die Insel nicht verzeichnet. Hauptort ist Manolas auf dem Kraterrand. Nach Angaben des Hafenfonds Thira liegt der Hafen Riva am Nordende, gegenüber Ammoudi auf Thira, und Korfos unterhalb von Manolas; Tiefen und Liegeplätze beider Häfen sind nicht belegt (Stand 12/2026). Fahrtensegler berichten, ohne amtliche Bestätigung, dass die Bucht von Korfos größtenteils mit Festmachern belegt und zum Ankern zu tief ist. Zwischen Thirasia und Thira ist wegen des Seekabels das Ankern verboten (siehe Kraterbecken).
 
 ### Aspronisi
 
