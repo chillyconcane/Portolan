@@ -7,8 +7,10 @@ befunde:
   befund: Wie viele Tage im Sommer Mistral weht, war für Sardinien nicht zu ermitteln; die oft genannte Zahl von rund 110
     Tagen im Jahr gilt für Marseille, nicht für die Insel (ilmeteo.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.1: Häufigkeit des Maestrale auf Sardinien im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet
+    (Peters Regel vom 25.12.2026); die 110 Tage als Marseille-Wert eingeordnet. Vorher: Q7/E12 24.12.2026: Nicht ermittelt:
+    In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-002
   abschnitt: sec-05-04-von-korsika-nach-sardinien
   art: fakt
@@ -17,7 +19,9 @@ befunde:
     zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: erledigt
-  quelle: 'Q7/E12 24.12.2026: Ergebnis: keine besondere Regel für Yachtcrews; allgemeine Regeln des Schengener Grenzkodex (VO (EU) 2016/399, Anhang VI Nr. 3.2.4 bis 3.2.6 für Sportboote; 90 Tage in 180 Tagen), nach Formular der französischen Zollverwaltung douane.gouv.fr und ialacolreg.com. Text ergänzt.'
+  quelle: 'Q7/E12 24.12.2026: Ergebnis: keine besondere Regel für Yachtcrews; allgemeine Regeln des Schengener Grenzkodex
+    (VO (EU) 2016/399, Anhang VI Nr. 3.2.4 bis 3.2.6 für Sportboote; 90 Tage in 180 Tagen), nach Formular der französischen
+    Zollverwaltung douane.gouv.fr und ialacolreg.com. Text ergänzt.'
 - id: b-003
   abschnitt: sec-05-05-nationalpark-la-maddalena
   art: fakt
@@ -25,23 +29,29 @@ befunde:
   befund: Die Gebühren für 2026 waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: erledigt
-  quelle: 'Q7/E12 24.12.2026: Tarife 2026 nach Tarifportal des Parks (autorizzazioni.lamaddalenapark.it, Abruf 24.12.2026): Tagesgebühr 3,00 € je Meter (10,01 bis 24 m), 4,50 € (24,01 bis 35 m), 5,00 € (über 35 m); Mehrtagespauschalen je Längenklasse. Tabelle für Natanti bis 10 m nicht gelesen.'
+  quelle: 'Q7/E12 24.12.2026: Tarife 2026 nach Tarifportal des Parks (autorizzazioni.lamaddalenapark.it, Abruf 24.12.2026):
+    Tagesgebühr 3,00 € je Meter (10,01 bis 24 m), 4,50 € (24,01 bis 35 m), 5,00 € (über 35 m); Mehrtagespauschalen je Längenklasse.
+    Tabelle für Natanti bis 10 m nicht gelesen.'
 - id: b-004
   abschnitt: sec-06-01-schutzgebiete
   art: fakt
   schweregrad: mittel
   befund: Wie das Hauptverfahren ausging, war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 6.1: Ausgang des Hauptverfahrens im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters
+    Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt;
+    der Text bleibt unverändert.'
 - id: b-005
   abschnitt: sec-06-04-fischerei
   art: fakt
   schweregrad: mittel
   befund: Genaue Zeiten, in denen die Netze stehen, waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 6.4: Stellzeiten und Betrieb der Anlagen Porto Paglia und Cala Vinagra im Text als „nicht belegt
+    (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem
+    Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-006
   abschnitt: sec-02-03-sued-und-ostkueste
   art: fakt
@@ -49,23 +59,33 @@ befunde:
   befund: Für die Ostküste zwischen Olbia und Arbatax fehlen Angaben zu Windverhältnissen, Fallwinden im Golf von Orosei und
     Gewitterneigung im Spätsommer.
   richtung: Mit Revierführer, Wetterdienst (ARPAS) oder Ortskenntnis ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.3 ist seit 23.12.2026 um Ogliastra, Capo Figari, Scirocco, Libeccio und Gewitter ergänzt (Pub.
+    131, Pub. 140); eigene Fallwinde im Golf von Orosei im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters
+    Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche
+    Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-007
   abschnitt: sec-04-02-leuchtfeuer
   art: fakt
   schweregrad: gering
   befund: Capo Sandalo nach Pub. 113 (Nov. 2025) auf Fl W 6s berichtigt; Tabelle nur vier Landfallfeuer.
-  richtung: 'Gegen das italienische Elenco fari (IIM) und die Seekarte prüfen, Tabelle ggf. um Capo Ferro, Capo Spartivento und Capo Bellavista erweitern. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Tabelle bereits am 23.12.2026 um Capo Ferro, Capo Spartivento und Capo Bellavista nach Pub. 113 (Nov. 2025, Nr. 8724, 8448, 8564) ergänzt. Capo Sandalo bleibt offen: Pub. 113 nennt Fl W 6s, die italienischen Quellen Fl(4)W 20s; der Volltext des Elenco Fari 2026 liegt nicht vor.'
+  richtung: 'Gegen das italienische Elenco fari (IIM) und die Seekarte prüfen, Tabelle ggf. um Capo Ferro, Capo Spartivento
+    und Capo Bellavista erweitern. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht
+    belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Tabelle bereits am 23.12.2026 um Capo Ferro, Capo Spartivento und Capo Bellavista
+    nach Pub. 113 (Nov. 2025, Nr. 8724, 8448, 8564) ergänzt. Capo Sandalo bleibt offen: Pub. 113 nennt Fl W 6s, die italienischen
+    Quellen Fl(4)W 20s; der Volltext des Elenco Fari 2026 liegt nicht vor.'
   status: entschieden
 - id: b-008
   abschnitt: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
   art: fakt
   schweregrad: gering
   befund: VTS Olbia ergänzt; Pub. 140 nennt nur Cagliari.
-  richtung: 'Bestand und Funkkanäle der VTS Olbia und Cagliari bei der Guardia Costiera prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): VTS Olbia (Pflicht ab 50 BRZ) und Cagliari sind belegt (Pub. 131, 2025, 12.18 und 12.28); als Kanal nennt Pub. 131 für Cagliari UKW 14 oder 16 für das Melden an den Annäherungspunkten (jetzt im Text). Der Arbeitskanal der VTS Olbia steht in keiner vorhandenen Quelle (nur Hafenkapitanat Olbia UKW 11 und 16).'
+  richtung: 'Bestand und Funkkanäle der VTS Olbia und Cagliari bei der Guardia Costiera prüfen. Entschieden 24.12.2026 (Peter,
+    Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): VTS Olbia (Pflicht ab 50 BRZ) und Cagliari sind belegt (Pub. 131, 2025, 12.18 und
+    12.28); als Kanal nennt Pub. 131 für Cagliari UKW 14 oder 16 für das Melden an den Annäherungspunkten (jetzt im Text).
+    Der Arbeitskanal der VTS Olbia steht in keiner vorhandenen Quelle (nur Hafenkapitanat Olbia UKW 11 und 16).'
   status: entschieden
 - id: b-009
   abschnitt: sec-06-01-schutzgebiete
@@ -74,13 +94,18 @@ befunde:
   befund: Regeln der Meeresschutzgebiete ändern sich jährlich (Disciplinare); Sinis 2026 und Asinara nach 2024 nicht zugänglich,
     Sperrzonen um Budelli, Razzoli, Santa Maria ungeklärt.
   richtung: Vor Abschluss aktuelle Disciplinare der AMP und den Plan zur Verordnung 33/2026 einsehen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 6.1: Asinara auf das Disciplinare 2026 (Beschluss Nr. 4 vom 19.02.2026) umgestellt; Sinis 2026,
+    Bojengebühren Asinara 2026 und Sperrzonen um Budelli, Razzoli und Santa Maria im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026); Verordnung 33/2026 eingearbeitet. Vorher: Q7/E12 24.12.2026: Nicht ermittelt:
+    Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für
+    Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-010
   abschnitt: sec-04-01-betonnung
   art: fakt
   schweregrad: mittel
   befund: Abschnitte 4.1, 5.1 und 6.3 sind sehr knapp (26 bis 44 Wörter).
   richtung: Im Lektorat ausbauen (Betonnungssystem A, Seekabel aus Seekarte und Pub. 131).
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.1, 5.1 und 6.3 am 23.12.2026 ausgebaut (#2798), 4.1 und 6.3 seitdem geschlossen. Vorher: Q7/E12
+    24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'

@@ -29,4 +29,4 @@ Der wichtigste Wind Sardiniens ist der Nordwest, italienisch Maestrale, französ
 
 Der Maestrale entsteht, wenn kalte Luft von Norden durch das Rhônetal ins Mittelmeer strömt; meist folgt er auf eine Kaltfront, mit einem Hoch im Westen und einem Tief über dem Golf von Genua oder dem nördlichen Tyrrhenischen Meer. Er kann mehrere Tage anhalten. Bei kräftigen Lagen erreicht er an der Westküste Sardiniens 7 bis 8 Bft und baut 5 bis 6 m hohe See auf; im Sommer weht er dagegen oft nur mäßig. Ein Druckunterschied von etwa 8 hPa zwischen Bastia und Cagliari genügt für Maestrale über Sardinien. Als Vorzeichen eines neuen Maestrale gelten eine sehr lange Dünung aus West und auffallend klare Sicht.
 
-Wie oft der Maestrale auf Sardinien weht, war nicht zu ermitteln; die oft genannte Zahl von rund 110 Tagen im Jahr gilt für Marseille, nicht für die Insel.
+Die oft genannte Zahl von rund 110 Maestrale-Tagen im Jahr gilt für Marseille, nicht für Sardinien; wie oft er auf der Insel weht, ist nicht belegt (Stand 12/2026).
