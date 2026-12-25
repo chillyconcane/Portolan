@@ -2,11 +2,11 @@
 id: sec-07-01-ueberblick
 number: '7.1'
 title: Capo Passero und Portopalo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 7.1 Capo Passero und Portopalo
 

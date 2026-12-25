@@ -2,11 +2,11 @@
 id: sec-06-01-ueberblick
 number: '6.1'
 title: Ragusa und Pozzallo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.1 Ragusa und Pozzallo
 
