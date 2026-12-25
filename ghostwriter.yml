@@ -155,3 +155,6 @@ cover:
   image: cover/front.png
   front: cover/front.png
   image_mode: finished
+
+plugins:
+  guide: {}
