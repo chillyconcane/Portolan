@@ -2,11 +2,11 @@
 id: sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
 number: '3.2'
 title: Wind, Lotsen und Reeden vor Barcelona
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Wind, Lotsen und Reeden vor Barcelona
 

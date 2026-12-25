@@ -2,11 +2,11 @@
 id: sec-04-02-el-balis-caldetes-und-arenys
 number: '4.2'
 title: El Balís bis Calella
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 El Balís bis Calella
 

@@ -84,7 +84,7 @@ structure:
     public: true
     title: Tarragona
     path: chapters/01-tarragona
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Vilanova i la Geltrú und Sitges
     path: chapters/02-vilanova-i-la-geltru-und-sitges
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Barcelona
     path: chapters/03-barcelona
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Der Maresme von El Masnou bis Arenys de Mar
     path: chapters/04-der-maresme-von-el-masnou-bis-arenys-de-mar
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

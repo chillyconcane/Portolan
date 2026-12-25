@@ -2,11 +2,11 @@
 id: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
 number: '2.2'
 title: Sitges, Garraf und die Küste zum Llobregat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Sitges, Garraf und die Küste zum Llobregat
 
