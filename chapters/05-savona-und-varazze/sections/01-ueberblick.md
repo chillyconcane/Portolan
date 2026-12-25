@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Noli, Bergeggi und Vado
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Noli, Bergeggi und Vado
 
@@ -40,13 +40,13 @@ Die Stadt liegt 2 sm nördlich von Capo di Noli; der gelbe Glockenturm ihrer Kir
 
 ### Isola di Bergeggi
 
-Zwischen Spotorno und Vado liegt die Isola di Bergeggi, ein 64 m hohes Inselchen mit einer Fortruine, 1,2 sm südöstlich der Punta del Maiolo. Von Süden und Südosten ist es vor der Küste kaum auszumachen. Um die Insel und die anschließende Küste liegt das Meeresschutzgebiet Isola di Bergeggi, 2007 eingerichtet und in drei Zonen mit unterschiedlichem Schutz gegliedert. In den Kernbereich etwa 0,3 sm nordöstlich der Insel darf man nicht einfahren (Stand August 2026). Fahrzeugen über 500 BRZ ist der Zugang bis 2 sm um das Schutzgebiet verboten; Sportboote unter dieser Größe betrifft das nicht. Was in den äußeren Zonen beim Fahren, Ankern und Festmachen gilt, regelt die Verordnung des Schutzgebiets; Grenzen und Bojen zeigt die Seekarte.
+Zwischen Spotorno und Vado liegt die Isola di Bergeggi, ein 64 m hohes Inselchen mit einer Fortruine, 1,2 sm südöstlich der Punta del Maiolo. Von Süden und Südosten ist es vor der Küste kaum auszumachen. Um die Insel und die anschließende Küste liegt das Meeresschutzgebiet Isola di Bergeggi, 2007 eingerichtet und in drei Zonen mit unterschiedlichem Schutz gegliedert. In den Kernbereich etwa 0,3 sm nordöstlich der Insel darf man nicht einfahren (Stand August 2026). Fahrzeugen ab 500 BRZ ist der Zugang bis 2 sm um das Schutzgebiet verboten; Sportboote unter dieser Größe betrifft das nicht. Was in den äußeren Zonen beim Fahren, Ankern und Festmachen gilt, regelt die Verordnung des Schutzgebiets; Grenzen und Bojen zeigt die Seekarte.
 
 ### Capo di Vado
 
 Das Kap liegt 1,2 sm nordnordöstlich der Punta del Maiolo. Steinbrüche an seiner Ostseite lassen es weißlich erscheinen; auf dem 161 m hohen Gipfel stehen die Ruinen des Forte di Stefano. Südwestlich des Kaps reicht eine Leitung mit Anker- und Fischereiverbot etwa 0,8 sm nach Südost.
 
-Feuer Capo di Vado: Fl(4) W 15s, Feuerhöhe 43 m, Tragweite 14 sm, Turm mit Wohnhaus (Stand 2025).
+Feuer Capo di Vado: Fl(4)W 15 s, Feuerhöhe 43 m, Tragweite 14 sm, Turm mit Wohnhaus (Stand 2025).
 
 ### Rada di Vado
 

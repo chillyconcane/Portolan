@@ -2,11 +2,11 @@
 id: sec-05-02-ergaenzende-amtliche-einordnung
 number: '5.2'
 title: Savona und Varazze
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Savona und Varazze
 
@@ -40,11 +40,11 @@ Im Hafen gilt 6 kn Höchstgeschwindigkeit. Die Verkehrszentrale Savona, Rufname 
 
 Das Hydrographische Institut der italienischen Marine führt für Savona–Vado eine eigene amtliche Hafenkarte. Sie trennt die beiden Hafenbereiche räumlich und zeigt Zufahrten und Verbotsflächen; eine zusätzlich bestätigte aktuelle Baggertiefe nennt die Katalogseite nicht (Abruf 04.12.2026).
 
-Feuer (Stand 2025): Verlängerung des Wellenbrechers Fl R 2s, Feuerhöhe 12 m, Tragweite 8 sm; Mole Sottoflutto Fl G 2s, Feuerhöhe 9 m, Tragweite 7 sm.
+Feuer (Stand 2025): Verlängerung des Wellenbrechers Fl.R 2 s, Feuerhöhe 12 m, Tragweite 8 sm; Mole Sottoflutto Fl.G 2 s, Feuerhöhe 9 m, Tragweite 7 sm.
 
 ### Albisola Marina
 
-Das Städtchen (44°20′N 8°30′E) liegt 1,5 sm nordöstlich von Savona und ist an Bahnhof, Eisenbahnbrücke und einer Kirche mit Statue zu erkennen. Bis Capo d’Albisola reicht das Lotsengebiet von Savona; Lotsenpflicht haben dort nur Schiffe über 500 BRZ. Einen eigenen Yachthafen und ein eigenes Feuer verzeichnen die amtlichen Quellen für Albisola nicht; der nächste Hafen ist Savona.
+Das Städtchen (44°20′N 8°30′E) liegt 1,5 sm nordöstlich von Savona und ist an Bahnhof, Eisenbahnbrücke und einer Kirche mit Statue zu erkennen. Bis Capo d’Albisola reicht das Lotsengebiet von Savona; Lotsenpflicht haben dort nur Schiffe ab 500 BRZ. Einen eigenen Yachthafen und ein eigenes Feuer verzeichnen die amtlichen Quellen für Albisola nicht; der nächste Hafen ist Savona.
 
 ### Celle Ligure
 
@@ -54,4 +54,4 @@ Punta Celle, 1,4 sm ostnordöstlich von Albisola Marina, endet in einer sehr ste
 
 Die Stadt liegt 0,9 sm nordöstlich der Punta dell’Omo. Über ihr steht das gelbe, vierstöckige Collegio Don Bosco, am Westende eine weiße Werfthalle. 1 sm nordöstlich steht der dunkel bewachsene, 402 m hohe Monte Grosso; die kleine Kapelle Guardia di Varazze erscheint bei klarem Wetter als weißer Punkt auf dem Gipfel. Dicht nördlich der Punta dell’Aspera und westlich der Stadt liegt ein Kleinhafen hinter einem Wellenbrecher. Bei starkem Nordost entlang der ganzen Küste ist es unmittelbar vor Varazze oft fast windstill. Mit Ortskenntnis ankert man vor der Stadt auf 11 m über Sand. 0,7 sm südöstlich der Punta dell’Aspera liegt ein historisches Wrack mit kreisförmigem Verbotsgebiet. Die Verkehrszentrale Savona betreut auch Varazze.
 
-Feuer Varazze, Molo Frangiflutti: F R, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025).
+Feuer Varazze, Molo Frangiflutti: F.R, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025).
