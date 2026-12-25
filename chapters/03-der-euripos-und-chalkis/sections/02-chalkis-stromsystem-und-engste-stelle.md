@@ -2,11 +2,11 @@
 id: sec-03-02-chalkis-stromsystem-und-engste-stelle
 number: '3.2'
 title: 'Chalkis: Stromsystem und engste Stelle'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Chalkis: Stromsystem und engste Stelle
 
@@ -46,4 +46,4 @@ Die Gezeiten steigen in der Enge um rund 0,8 m bei Springzeit und 0,5 m bei Nipp
 
 An ihrem Südende, unter der Brücke, ist die Enge nur 39 m breit. Durchfahren dürfen Fahrzeuge bis 110 m Länge und 5,5 m Tiefgang; man fährt nur bei Stillwasser oder mit dem Strom. **Das Stillwasser dauert oft nur etwa 10 Minuten und kann bis 15 Minuten früher oder später als vorhergesagt eintreten. Wegen Seekabeln und Leitungen ist Ankern in der Enge verboten. In der Enge und ihren Zufahrten gibt es geringere Tiefen als in der Seekarte angegeben (Stand 2016).**
 
-Für ausländische Berufsschiffe und griechische Schiffe über 1.000 BRZ besteht Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 erreichbar.
+Für ausländische Berufsschiffe und griechische Schiffe ab 1.000 BRZ besteht Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 erreichbar.

@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Südliche Euripos-Zugänge
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Südliche Euripos-Zugänge
 
@@ -28,7 +28,7 @@ Euripos-Zugang über Avlida-Straße, Steno-Kanal und Notios Limin; Strom meist s
 
 Der Euripos (Dhiavlos Evripou, 38°26′N 23°36′E) ist die enge Durchfahrt am Nordwestende des südlichen Euböischen Golfs. Er führt über die Avlida-Straße, den Steno-Kanal und das Becken Notios Limin zur Enge von Chalkis. In der Avlida-Straße erreicht der Gezeitenstrom gelegentlich 2 kn, meist ist er viel schwächer. Im Steno-Kanal kentert er etwa gleichzeitig mit dem Strom in der Enge von Chalkis; er läuft meist mit weniger als 1 kn, zeitweise wurden 3 kn beobachtet.
 
-Für ausländische Berufsschiffe und griechische Schiffe über 1.000 BRZ besteht im ganzen Gebiet Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 erreichbar. Der Lotsenbezirk reicht von rund 2,5 sm südöstlich von Kap Avlis bis 0,8 sm nordwestlich von Kap Kakokefali.
+Für ausländische Berufsschiffe und griechische Schiffe ab 1.000 BRZ besteht im ganzen Gebiet Lotsenpflicht; die Lotsen sind auf UKW-Kanal 12 erreichbar. Der Lotsenbezirk reicht von rund 2,5 sm südöstlich von Kap Avlis bis 0,8 sm nordwestlich von Kap Kakokefali.
 
 ### Avlida-Straße
 
@@ -48,7 +48,7 @@ Kap Bourtzi ist eine sandige Nehrung, dicht dahinter steht eine auffällige Burg
 
 ### Megalo Vathi
 
-Die Bucht Megalo Vathi (Ormos Megalo Vathi, 38°25′N 23°36′E) schneidet 1,5 sm westnordwestlich von Kap Avlis in die Westseite der Straße ein. An ihren Ufern liegen die Werft von Chalkis mit zwei Schwimmdocks und eine Chemiefabrik. Außerhalb der betonnten Rinne mit 5,4 bis 6 m ist die Bucht meist flacher als 5 m.
+Die Bucht Megalo Vathi (Ormos Megalo Vathi, 38°25′N 23°36′E) schneidet 1,5 sm westnordwestlich von Kap Avlis in die Westseite der Straße ein. An ihren Ufern liegen die Werft von Chalkis mit zwei Schwimmdocks und eine Chemiefabrik. Außerhalb der betonnten Rinne mit 5,4 bis 6 m ist die Bucht meist flacher als 5 m. Der Kopf einer Pier in der Bucht zeigt 2 F.R senkrecht, 6 m, der Kopf der Werftpier 3 F.R senkrecht, 7 m, 3 sm; beide Feuer sind privat (Stand 2025).
 
 ### Kap Perama
 

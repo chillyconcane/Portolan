@@ -2,11 +2,11 @@
 id: sec-03-03-bruecke-wartebecken-und-quellenstand
 number: '3.3'
 title: Brücke von Chalkis
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Brücke von Chalkis
 
@@ -28,7 +28,7 @@ Schiebebrücke mit zwei Teilen; Öffnung auf Anforderung zwischen 22 und 5 Uhr, 
 
 ### Brücke von Chalkis
 
-Die Brücke von Chalkis (38°28′N 23°35′E) ist eine Schiebebrücke aus zwei Teilen, die beim Öffnen in Tunnel an beiden Ufern gezogen werden. Sie öffnet auf Anforderung zwischen 22 und 5 Uhr, in besonderen Fällen, etwa für Marine- und Behördenfahrzeuge, auch zwischen 10 und 17 Uhr. Am 5. und 20. jedes Monats bleibt sie zur Wartung den ganzen Tag geschlossen (Stand 2026). Die Brückenleitstelle ist auf UKW-Kanal 12 erreichbar. Der Betreiber OLNE verweist für die Öffnungstermine auf das Hafenamt Chalkida (Telefon +30 2221 028888) und meldet Ausfälle einzeln, 2026 etwa zu Karneval, Ostern, am 1. Mai und am 25. März sowie bei Hitze oder Unwetter; vom 1. Juni bis 30. September öffnete sie 2025 täglich außer mittwochs (`src-web-olne-evripos-bridge`). Der gültige Winterplan und die Warnung HNHS 966/2025 sind nicht belegt (Stand 12/2026).
+Die Brücke von Chalkis (38°28′N 23°35′E) ist eine Schiebebrücke aus zwei Teilen, die beim Öffnen in Tunnel an beiden Ufern gezogen werden. Sie öffnet auf Anforderung zwischen 22 und 5 Uhr, in besonderen Fällen, etwa für Marine- und Behördenfahrzeuge, auch zwischen 10 und 17 Uhr. Am 5. und 20. jedes Monats bleibt sie zur Wartung den ganzen Tag geschlossen (Stand 2026). Die Brückenleitstelle ist auf UKW-Kanal 12 erreichbar. Der Betreiber OLNE verweist für die Öffnungstermine auf das Hafenamt Chalkida (Telefon +30 2221 028888) und meldet Ausfälle einzeln, 2026 etwa zu Karneval, Ostern, am 1. Mai und am 25. März sowie bei Hitze oder Unwetter; vom 1. Juni bis 30. September öffnete sie 2025 täglich außer mittwochs (`src-web-olne-evripos-bridge`); die Uhrzeiten dieser Sommerregel sind nicht belegt (Stand 12/2026). Der gültige Winterplan und die Warnung HNHS 966/2025 sind nicht belegt (Stand 12/2026).
 
 Geöffnet wird meist, wenn zwei oder mehr Fahrzeuge warten und der Strom günstig ist oder Stillwasser herrscht. Ist die Brücke für Maschinenfahrzeuge geöffnet, dürfen Segelfahrzeuge mit Hilfsmotor nachts unter Motor folgen, wenn der Strom passt. Bei den meisten Wetterlagen ist die Durchfahrt mit Sorgfalt ohne Schwierigkeit möglich. **Bei schlechtem Wetter oder starkem Wind öffnet die Brücke auch bei günstigem Strom nicht, wenn die Behörden eine sichere Durchfahrt nicht für gewährleistet halten.**
 

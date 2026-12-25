@@ -65,3 +65,63 @@ checks:
     mat-vorwort: sha256:2af30298198d83fb
   report: editorial/lektorat-athen-euboea-sued-2026-12-24.md
   notes: 6
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+  - sec-03-03-bruecke-wartebecken-und-quellenstand
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: bae80a09838643a5e5110605366ecfc6101904e9
+  digests:
+    sec-01-01-ueberblick: sha256:1828faabafcd3b71
+    sec-02-01-ueberblick: sha256:007f064780db8971
+    sec-03-01-ueberblick: sha256:ca48f1299f93e1c1
+    sec-03-02-chalkis-stromsystem-und-engste-stelle: sha256:29b90d06922a484b
+    sec-03-03-bruecke-wartebecken-und-quellenstand: sha256:86c0565ec4acabfc
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+  - sec-03-03-bruecke-wartebecken-und-quellenstand
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: bae80a09838643a5e5110605366ecfc6101904e9
+  digests:
+    sec-01-01-ueberblick: sha256:1828faabafcd3b71
+    sec-02-01-ueberblick: sha256:007f064780db8971
+    sec-03-01-ueberblick: sha256:ca48f1299f93e1c1
+    sec-03-02-chalkis-stromsystem-und-engste-stelle: sha256:29b90d06922a484b
+    sec-03-03-bruecke-wartebecken-und-quellenstand: sha256:86c0565ec4acabfc
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-chalkis-stromsystem-und-engste-stelle
+  - sec-03-03-bruecke-wartebecken-und-quellenstand
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: bae80a09838643a5e5110605366ecfc6101904e9
+  digests:
+    sec-01-01-ueberblick: sha256:1828faabafcd3b71
+    sec-02-01-ueberblick: sha256:007f064780db8971
+    sec-03-01-ueberblick: sha256:ca48f1299f93e1c1
+    sec-03-02-chalkis-stromsystem-und-engste-stelle: sha256:29b90d06922a484b
+    sec-03-03-bruecke-wartebecken-und-quellenstand: sha256:86c0565ec4acabfc
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
