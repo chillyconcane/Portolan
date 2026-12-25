@@ -89,7 +89,7 @@ structure:
     public: true
     title: Oropos und Eretria
     path: chapters/01-eretria-und-oropos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -99,7 +99,7 @@ structure:
     public: true
     title: Aliveri und Karavos
     path: chapters/02-aliveri-und-karavos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -109,7 +109,7 @@ structure:
     public: true
     title: Der Euripos und Chalkis
     path: chapters/03-der-euripos-und-chalkis
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

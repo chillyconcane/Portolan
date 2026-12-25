@@ -2,11 +2,11 @@
 id: sec-03-02-chalkis-stromsystem-und-engste-stelle
 number: '3.2'
 title: 'Chalkis: Stromsystem und engste Stelle'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Chalkis: Stromsystem und engste Stelle
 
