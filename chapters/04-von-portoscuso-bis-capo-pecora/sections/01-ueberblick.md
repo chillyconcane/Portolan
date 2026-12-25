@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Portoscuso, Portovesme und Pecora
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Portoscuso, Portovesme und Pecora
 
@@ -32,7 +32,7 @@ Der Hafen Portovesme liegt 4,5 sm nordöstlich von Carloforte und dient vor alle
 
 Wellenbrecher schützen den Hafen. Ein 200 m breites, durch Leuchttonnen bezeichnetes Fahrwasser, auf 14 m gebaggert, führt zur 134 m breiten Einfahrt zwischen den Wellenbrecherköpfen; das Fahrwasser versandet. Die Banchina Commerciale hat 280 m mit 8,2 m, der Pontile Euroallumina 400 m mit 13 m, der Pontile Samin 40 m mit 8,5 m. Der Hafen nimmt nach Meldungen Fahrzeuge bis 92.000 tdw und 12 m Tiefgang auf. Auffällig sind die Kohleverladeanlage und zwei Schornsteine eines Kraftwerks.
 
-Die Hafenbehörde behandelt Portovesme im strategischen Plan 2026 als eigenen industriellen Funktionsbereich. Die räumliche Trennung von Fischerei-, Fähr- und Industrieanlagen bleibt für Liegeplatzanfragen wesentlich.
+Die Hafenbehörde behandelt Portovesme im strategischen Plan 2026 als eigenen Industriebereich; Liegeplätze für Yachten gibt es dort nicht.
 
 
 #### Ansteuerung und Gefahren
@@ -41,11 +41,11 @@ Der Scoglio La Ghinghetta, 1 sm nordwestlich der Hafeneinfahrt, ist von Klippen 
 
 #### Lotsen, Funk und Ankergebiete
 
-Für Fahrzeuge über 500 BRZ ist das Lotsen Pflicht; die Lotsen kommen aus Sant'Antioco. Von Norden steigt der Lotse meist etwa 2 sm nördlich der Isola Piana über, von Süden und für alle Fahrzeuge mit weniger als 5,2 m Tiefgang etwa 1 sm nördlich von Calasetta. Lotsen und Hafen sind über UKW-Kanal 12 erreichbar. Die Ankergebiete vor Portovesme dürfen nur mit Genehmigung benutzt werden; einige sind während der Thunfischsaison gesperrt, für einzelne gelten ein Höchsttiefgang von 9 m, eine Liegezeit von höchstens 24 Stunden oder ein Verbot für Tanker. Bei mäßigem oder starkem Wind warten Fahrzeuge auf See oder ankern im Golf von Palmas.
+Für Fahrzeuge ab 500 BRZ ist das Lotsen Pflicht; die Lotsen kommen aus Sant'Antioco. Von Norden steigt der Lotse meist etwa 2 sm nördlich der Isola Piana über, von Süden und für alle Fahrzeuge mit weniger als 5,2 m Tiefgang etwa 1 sm nördlich von Calasetta. Lotsen und Hafen sind über UKW-Kanal 12 erreichbar. Die Ankergebiete vor Portovesme dürfen nur mit Genehmigung benutzt werden; einige sind während der Thunfischsaison gesperrt, für einzelne gelten ein Höchsttiefgang von 9 m, eine Liegezeit von höchstens 24 Stunden oder ein Verbot für Tanker. Bei mäßigem oder starkem Wind warten Fahrzeuge auf See oder ankern im Golf von Palmas. Lage und Grenzen der einzelnen Ankergebiete (P1 bis P8) sind nicht belegt (Stand 12/2026); sie stehen in der Seekarte und der Hafenverordnung.
 
 ### Portoscuso
 
-Portoscuso, ein Hafen für kleine Fahrzeuge, liegt dicht nordwestlich von Portovesme hinter Wellenbrechern. Der große Bau der Torre Portoscuso steht dicht westlich eines Dorfes, 0,2 sm nordwestlich des Hafens.
+Portoscuso, ein Hafen für kleine Fahrzeuge, liegt dicht nordwestlich von Portovesme hinter Wellenbrechern; OpenStreetMap verzeichnet ihn als Portoscuso Marina (um 39°12,0′N 8°22,9′E, Übersichtspunkt). Der große Bau der Torre Portoscuso steht dicht westlich eines Dorfes, 0,2 sm nordwestlich des Hafens.
 
 ### Capo Altano
 

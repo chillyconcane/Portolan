@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Carloforte und San Pietro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Carloforte und San Pietro
 
@@ -38,7 +38,7 @@ La Punta, die Nordostspitze, ist das Ende eines 20 m hohen, ebenen Vorgebirges m
 
 ### Carloforte
 
-Carloforte, der einzige Ort der Insel, liegt an ihrer Ostseite. Den kleinen Hafen schützen zwei Wellenbrecher; ihn nutzen vor allem Fähren und Fischer. Jeder Wind erzeugt Schwell im Hafen, besonders Nord und Südost; Wind aus dem Nordost- und Südostquadranten bringt schwere See hinein. Der Hauptkai hat 5,4 m, der Hafen nimmt Fahrzeuge bis 3000 tdw und 4,6 m Tiefgang auf; zwischen den Wellenbrecherköpfen liegen mindestens 4,7 m.
+Carloforte, der einzige Ort der Insel, liegt an ihrer Ostseite. Den kleinen Hafen schützen zwei Wellenbrecher; ihn nutzen vor allem Fähren und Fischer. Jeder Wind erzeugt Schwell im Hafen, besonders Nord und Südost; Wind aus dem Nordost- und Südostquadranten bringt schwere See hinein. Der Hauptkai hat 5,4 m, der Hafen nimmt Fahrzeuge bis 3000 tdw und 4,6 m Tiefgang auf; zwischen den Wellenbrecherköpfen liegen mindestens 4,7 m. Yachten liegen nach OpenStreetMap in der Marina Sifredi und der Marinatour Marina im Nordteil des Hafens (um 39°08,8′N 8°18,5′E, Übersichtspunkt).
 
 In der Zufahrt liegen mehrere Untiefen. Zwei schmale Kanäle führen zur Einfahrt; Leuchttonnen und teils befeuerte Richtbaken bezeichnen sie. Auffällig sind die Torre San Vittorio dicht südöstlich des Ortes, der Turm des Doms und ein großes rötliches Gebäude dicht nordwestlich des Ortes.
 
@@ -60,4 +60,4 @@ Der Südteil ist wegen der leichteren Zufahrt dem Nordteil vorzuziehen. Er ist S
 
 #### Feuer
 
-Feuer (alle Stand 2025): Capo Sandalo Fl W 6s, Feuerhöhe 134 m, Tragweite 24 sm; Isola Piana, Nordspitze Fl(2) WR 8s, Feuerhöhe 18 m, Tragweite 7 sm; Ansteuerungsbake LFl W 10s, Feuerhöhe 6 m, Tragweite 6 sm; Carloforte, Molo della Sanità Fl G 3s, Feuerhöhe 8 m, Tragweite 6 sm; Molo San Vittorio Fl R 3s, Feuerhöhe 7 m, Tragweite 8 sm; Molo Centrale Fl Y 3s, Feuerhöhe 7 m, Tragweite 3 sm; Richtfeuer Einfahrt, Unterfeuer F R, Feuerhöhe 23 m, Oberfeuer 380 m in 273,5° F R, Feuerhöhe 40 m, je Tragweite 3 sm; Leitfeuerlinie, Unterfeuer F R, Feuerhöhe 11 m, Tragweite 6 sm, Oberfeuer 1650 m in 241,9° Fl R 3s, Feuerhöhe 75 m, Tragweite 9 sm.
+Feuer (alle Stand 2025): Capo Sandalo Fl(4) W 20s nach den italienischen Angaben (Pub. 113: Fl W 6s, siehe Grundlagenband 4.2), Feuerhöhe 134 m, Tragweite 24 sm; Isola Piana, Nordspitze Fl(2) WR 8s, Feuerhöhe 18 m, Tragweite 7 sm; Ansteuerungsbake LFl W 10s, Feuerhöhe 6 m, Tragweite 6 sm; Carloforte, Molo della Sanità Fl G 3s, Feuerhöhe 8 m, Tragweite 6 sm; Molo San Vittorio Fl R 3s, Feuerhöhe 7 m, Tragweite 8 sm; Molo Centrale Fl Y 3s, Feuerhöhe 7 m, Tragweite 3 sm; Richtfeuer Einfahrt, Unterfeuer F R, Feuerhöhe 23 m, Oberfeuer 380 m in 273,5° F R, Feuerhöhe 40 m, je Tragweite 3 sm; Leitfeuerlinie, Unterfeuer F R, Feuerhöhe 11 m, Tragweite 6 sm, Oberfeuer 1650 m in 241,9° Fl R 3s, Feuerhöhe 75 m, Tragweite 9 sm.

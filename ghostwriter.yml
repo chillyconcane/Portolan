@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Sant''Antioco und San Pietro: Kapitel 1 – Golf von Palmas; Kapitel 2 – Sant''Antioco und Calasetta; Kapitel 3 – Carloforte und San Pietro; Kapitel 4 – Von Portoscuso bis Capo Pecora. Der Band begleitet.'
-  description: 'Sant''Antioco und San Pietro: Kapitel 1 – Golf von Palmas; Kapitel 2 – Sant''Antioco und Calasetta; Kapitel 3 – Carloforte und San Pietro; Kapitel 4 – Von Portoscuso bis Capo Pecora. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Südwesten Sardiniens: Golf von Palmas, Sant''Antioco und Calasetta, Carloforte auf San Pietro, Canale di San Pietro, Portovesme und Portoscuso bis Capo Pecora.'
+  description: 'Der Band beschreibt den Südwesten Sardiniens mit den Inseln Sant''Antioco und San Pietro. Er führt durch den Golf von Palmas mit seinen Ankerplätzen und den Vorschriften um Capo Teulada, Porto Ponte Romano und Calasetta, Carloforte mit Zufahrtskanälen, Richtfeuern und Ankerverboten, den flachen Canale di San Pietro sowie die Industriehäfen Portovesme und Portoscuso und die Steilküste bis Capo Pecora mit Pan di Zucchero und Porto Flavia. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Golf von Palmas
     path: chapters/01-golf-von-palmas
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Sant'Antioco und Calasetta
     path: chapters/02-sant-antioco-und-calasetta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Carloforte und San Pietro
     path: chapters/03-carloforte-und-san-pietro
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Von Portoscuso bis Capo Pecora
     path: chapters/04-von-portoscuso-bis-capo-pecora
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

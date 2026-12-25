@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Golf von Palmas
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Golf von Palmas
 
@@ -29,6 +29,10 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 ### Golf von Palmas
 
 Der Golfo di Palmas öffnet sich zwischen Capo Teulada und Capo Sperone, 11,5 sm nordwestlich. Er bietet gute Ankerplätze, den besten Haltegrund an der Ostseite. Der Golf ist nach Süden offen, doch die See aus dieser Richtung ist bis zu den inneren Reedeplätzen deutlich abgeschwächt. Beide Küsten sind hügelig, nahe dem Golfkopf liegen ausgedehnte Salzlagunen. Den Kopf bildet eine niedrige, sandige Landenge, die die Isola di Sant'Antioco mit dem Festland verbindet. Einzige abgesetzte Gefahren sind die Secca di Cala Piombo und die Secca della Vacca.
+
+#### Capo Teulada und Vorschriften im Golf
+
+Die Halbinsel von Capo Teulada an der Ostseite des Golfs ist militärisches Übungsgebiet. Westlich des Kaps bis zur Punta di Cala Piombo sind Ankern, Tauchen und Fischen nach der Ordinanza 42/2021 des Hafenamts Sant'Antioco dauerhaft verboten; bei Schießübungen sperren die Capitanerie das Seegebiet zusätzlich. Für Freizeitboote zwischen Punta Trettu und Capo Teulada gilt die Ordinanza 25/2020 des Hafenamts Sant'Antioco: bis 500 m vor Felsküsten und 1000 m vor Stränden höchstens 10 kn in Verdrängerfahrt, in Häfen höchstens 3 kn; in den Ankerzonen der Handelsschiffe sind Ankern, Halten und Fischen verboten. Koordinaten, Sperrzeiten und Abstände stehen im Band Golf von Cagliari und Südküste (3.1). Den Kanal von Porto Pino bei Sant'Anna Arresi hat eine Ordinanza vom 21.04.2026 ohne Enddatum gesperrt; ob die Sperre aufgehoben ist, ist nicht belegt (Stand 12/2026).
 
 #### Cala Piombo
 
