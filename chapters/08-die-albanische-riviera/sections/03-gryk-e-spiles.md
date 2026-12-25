@@ -2,11 +2,11 @@
 id: sec-08-03-gryk-e-spiles
 number: '8.3'
 title: Himarë und Gryk e Spiles
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.3 Himarë und Gryk e Spiles
@@ -39,4 +39,4 @@ Die Gryk e Spiles öffnet sich 2,5 sm NW von Porto Palermo. Die kleine Einbuchtu
 
 ### Hafen Himarë
 
-An der Bucht liegt die Stadt Himarë, ihr Hafen am Nordende des Strands von Spile. Der kleine Hafen hat eine Zollstelle und dient im Sommer, von Juni bis September, auch einer Fährlinie nach Korfu. Die amtliche Liste der Seegrenzübergänge führt Himarë ohne Einschränkung und rund um die Uhr (siehe 1.1); abgefertigt wird dort nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) derzeit aber nicht. Zum Einklarieren Sarandë oder Vlorë anlaufen und die Auskunft vorher beim Agenten einholen. Zuständig ist das Hafenkapitanat Vlorë. Tiefen, Liegeplätze für Yachten und Seezeichen des Hafens sind in den ausgewerteten Quellen nicht beschrieben; vor dem Anlaufen beim Agenten erfragen.
+An der Bucht liegt die Stadt Himarë, ihr Hafen am Nordende des Strands von Spile. Der kleine Hafen hat eine Zollstelle und dient im Sommer, von Juni bis September, auch einer Fährlinie nach Korfu. Die amtliche Liste der Seegrenzübergänge führt Himarë ohne Einschränkung und rund um die Uhr (siehe 1.1); abgefertigt wird dort nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) derzeit aber nicht. Zum Einklarieren Sarandë oder Vlorë anlaufen und die Auskunft vorher beim Agenten einholen. Zuständig ist das Hafenkapitanat Vlorë. Tiefen, Liegeplätze für Yachten und Seezeichen des Hafens sind nicht belegt (Stand 12/2026); vor dem Anlaufen beim Agenten erfragen.

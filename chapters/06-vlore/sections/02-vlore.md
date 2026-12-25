@@ -39,7 +39,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Stadt Vlorë (40°28'N, 19°30'E) liegt an der Nordostseite der Bucht, mit einem kleinen, von zwei Molen geschützten Hafen. Im Westen liegt eine Mole mit 5 bis 7 m, an der die Fähren festmachen, dicht nördlich davon ein neuer Kai. Im Osten reicht ein 300 m langer Steg ins Wasser, mit etwa 80 m Liegelänge und 6 bis 9 m; dort werden Schüttgut und Salz umgeschlagen. Der Hafen nimmt Schiffe bis etwa 93 m Länge und 7,4 m Tiefgang auf. Am Molenkopf steht ein Feuer Fl.G 3 s, 8 m, 5 sm, an der Westmole Fl.R 3 s, 10 m, 5 sm.
 
-Auffällig sind die Burgruine auf einem 379 m hohen Gipfel 1,8 sm OSO des Hafens und eine Ölraffinerie dicht nördlich von Kep i Kalasë, 2,2 sm südlich des Hafens. Dort liegt auch das Ölterminal Krionero mit einer auf 10 m gebaggerten Zufahrt. Kep i Kalasë trägt ein Feuer L.Fl.W 10 s, 44 m, 10 sm. Etwa 4 sm NW des Hafens liegt auf 12 m eine Tankerladestelle aus einem Bauwerk auf Pfählen und mehreren Festmachetonnen; freihalten.
+Auffällig sind die Burgruine auf einem 379 m hohen Gipfel 1,8 sm OSO des Hafens und eine Ölraffinerie dicht nördlich von Kep i Kalasë, 2,2 sm südlich des Hafens. Dort liegt auch das Ölterminal Krionero mit einer auf 10 m gebaggerten Zufahrt. Kep i Kalasë trägt ein Feuer L.Fl.W 10 s, 44 m, 10 sm. Etwa 4 sm NW des Hafens liegt auf 12 m eine Tankerladestelle aus einem Bauwerk auf Pfählen und mehreren Festmachertonnen; freihalten.
 
 ### Behörden, Lotsen und Einklarieren
 

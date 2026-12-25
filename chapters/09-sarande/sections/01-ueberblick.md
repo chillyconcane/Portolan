@@ -43,6 +43,6 @@ Südlich der Grenze erstreckt sich entlang der griechischen Küste zwischen Nisi
 
 ### Kerkira VTS
 
-Für Korfu besteht ein Verkehrsdienst (Rufname Kerkira Traffic, UKW-Kanal 13). Teilnahmepflichtig sind unter anderem Berufsfahrzeuge über 300 BRZ, Fahrzeuge über 40 m Länge und Fahrzeuge mit mehr als 50 Fahrgästen.
+Für Korfu besteht ein Verkehrsdienst (Rufname Kerkira Traffic, UKW-Kanal 13). Teilnahmepflichtig sind unter anderem Berufsfahrzeuge ab 300 BRZ, Fahrzeuge über 40 m Länge und Fahrzeuge mit mehr als 50 Fahrgästen.
 
 ![](bild:img-08-09-kerkira-vts-karte)

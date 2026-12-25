@@ -2,11 +2,11 @@
 id: sec-03-01-kep-i-rodonit
 number: '3.1'
 title: Kep i Rodonit
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.1 Kep i Rodonit
@@ -35,7 +35,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Kep i Rodonit (41°35'N, 19°27'E) ist ein schmaler, auffälliger Rücken von 30 m Höhe, das steile Ende eines bewaldeten Vorgebirges. Von Durrës bis hierher ist die Küste hoch und felsig (siehe 3.4). Das Feuer (41°35,3'N, 19°26,9'E) auf einer weißen, rot gebänderten Säule zeigt Fl(2)W 10 s in 44 m Höhe, 9 sm Tragweite (Stand 2025).
 
-Vor dem Kap liegt eine Bank mit ungleichmäßigen Tiefen; mindestens 3 sm Abstand halten. Wie tief es über der Bank ist, sagen die Unterlagen nicht.
+Vor dem Kap liegt eine Bank mit ungleichmäßigen Tiefen; mindestens 3 sm Abstand halten. Die Tiefen über der Bank sind nicht belegt (Stand 12/2026).
 
 Das Kap begrenzt die Drin-Bucht im Süden und den Gji i Lalzit im Norden. Ankergrund findet man nördlich im Südostteil der Drin-Bucht (siehe 2.1) und südlich im Gji i Lalzit (siehe 3.2), beide auf Schlick.
 

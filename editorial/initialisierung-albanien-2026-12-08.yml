@@ -30,7 +30,7 @@ befunde:
     durch Agentur bestätigt; Shëngjin weiter ohne Angabe, amtliche Bestätigung fehlt.'
   richtung: Liegeplätze Shëngjin und Lage in Durrës und Vlorë beim Hafenkapitanat bestätigen lassen. Antwort Agent Sarandë
     am 08.12.2026 eingegangen und eingearbeitet; Antworten Marina Orikum, Hafenkapitanat Vlorë und AKZM ausstehend.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: amtliche Bestätigung der Yachtliegeplätze in Shëngjin, Durrës und Vlorë steht aus (Anfragen vom 08.12.2026 an Hafenkapitanat Vlorë, Marina Orikum, AKZM unbeantwortet); Text kennzeichnet Seglerberichte und Lücke."
 - id: b-003
   abschnitt: sec-02-03-shengjin
@@ -54,7 +54,7 @@ befunde:
     Hafendaten (Tiefen, Liegeplätze, Seezeichen) weiter offen.'
   richtung: Hafenkapitanat Vlorë nach Hafendaten Himarë fragen; aktuelle Seekarte für Tiefen. Antwort Agent Sarandë eingegangen
     (kein Einklarieren); Antwort Hafenkapitanat Vlorë ausstehend.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: keine amtliche oder Betreiberquelle zu Tiefen, Liegeplätzen und Seezeichen in Himarë; Antwort des Hafenkapitanats Vlorë ausstehend."
 - id: b-005
   abschnitt: sec-01-01-bojana
@@ -92,7 +92,7 @@ befunde:
     die 27 € der Agentur (Zeitraum und Grund unklar) und die Frage, ob eine Leuchtfeuerabgabe örtlich erhoben wird.'
   richtung: Nur noch örtlich klären, ob eine Leuchtfeuer- oder Navigationsabgabe erhoben wird, und die 27 € der Agentur Sarandë
     nach Zeitraum und Grund aufschlüsseln. Der amtliche Gebührenrahmen ist belegt.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: ob eine Leuchtfeuer- oder Navigationsabgabe örtlich erhoben wird und wofür die 27 € der Agentur Sarandë gelten, ist nur beim Hafenkapitanat oder Agenten zu klären; Gebührenrahmen (Erlass 3069/2016) bleibt belegt."
 - id: b-008
   abschnitt: sec-07-01-karaburun
@@ -109,7 +109,7 @@ befunde:
     bleibt. Lage der Kernzone weiter offen.'
   richtung: Schutzgebietsverwaltung Vlorë oder AKZM nach Zonenkarte fragen; Verwaltungsplan auswerten. Anfrage am 08.12.2026
     verschickt (Marina Orikum, Hafenkapitanat Vlorë, Agent Sarandë, Nationale Agentur für Schutzgebiete); Antwort ausstehend.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Zonenkarte und Geltung der Zonenregeln: Verwaltungsplan (mcpa.iwlearn.org, Entwurf) und Webportale liefern nur allgemeine Beschränkungen (Ankern, Verkehr zonenabhängig); Lage der Kernzone nicht ermittelt, Antwort der Schutzgebietsverwaltung ausstehend. Text kennzeichnet den Entwurfsstand."
 - id: b-009
   abschnitt: sec-05-04-seman-und-shkumbin
@@ -122,7 +122,7 @@ befunde:
     der Schutzgebiete weiter offen.'
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen. Anfrage am 08.12.2026
     verschickt (Marina Orikum, Hafenkapitanat Vlorë, Agent Sarandë, Nationale Agentur für Schutzgebiete); Antwort ausstehend.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Fahrzeugregeln der Schutzgebiete Divjakë-Karavasta, Vjosë-Nartë, Butrint: keine amtliche Fassung gefunden, Antwort der Nationalen Agentur ausstehend."
 - id: b-010
   abschnitt: sec-01-01-bojana
@@ -137,7 +137,7 @@ befunde:
     Mündung aus aktueller Seekarte und die Frage, ob Sportboote den Grenzfluss befahren dürfen. Bericht: editorial/einreise-gebuehren-bojana-2026-12-22.md.'
   richtung: Position der Mündung aus aktueller Seekarte im Korrekturlauf; Befahrbarkeit der Bojana für Sportboote bei Hafenkapitanat
     Shëngjin erfragen. Grenzverfahren ist belegt.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Mündungsposition: Die Angabe 41°35'N, 19°27'E in Pub. 132 (Abschn. 9.11, 2026) ist mit ihrer eigenen Lagebeschreibung (10 sm WNW von Shëngjin) unvereinbar, Quellfehler bestätigt, nicht übernommen. Aktuelle Seekarte und Befahrbarkeit für Sportboote (Hafenkapitanat Shëngjin) nicht ermittelt."
 - id: b-011
   abschnitt: sec-05-04-seman-und-shkumbin
@@ -146,7 +146,7 @@ befunde:
   befund: 'Seman- und Shkumbinmündung: Abstände 9 sm N bzw. 13,5 sm NNE von Kep i Semanit (Pub. 132) geographisch zweifelhaft;
     im Text als Angabe des Seehandbuchs mit Verweis auf die Seekarte geführt.'
   richtung: Aktuelle Seekarte oder OSM abgleichen.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Abgleich mit aktueller Seekarte oder OSM nicht möglich (OSM aus der Cloud gesperrt); Text führt die Abstände als Seehandbuchangabe mit Kartenverweis. Pub. 132 (2026) 9.7 nennt unverändert 9 und 13,5 sm."
 - id: b-012
   abschnitt: sec-03-01-kep-i-rodonit
@@ -199,7 +199,7 @@ befunde:
   befund: 'Sarandë: kein eigener Hafeneintrag im Feuerverzeichnis 2025; Nr. 14374 („SE. side“, Fl(4)W 12s) nur nach Lage der
     Bucht zugeordnet; das Feuer war 2011 Fl.W 9s.'
   richtung: Aktuelle Seekarte/Hafenplan prüfen.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Zuordnung des Feuers Nr. 14374 (39°50,7'N, 20°01,3'E, Fl(4)W 12s) zur Bucht von Sarandë braucht Seekarte oder Hafenplan; Text kennzeichnet die Zuordnung als Lageschluss."
 - id: b-018
   abschnitt: sec-09-04-ksamil-und-butrint
@@ -264,7 +264,7 @@ befunde:
     Anleitung der Seeverwaltung zum Meldesystem für ausländische Yachten.'
   richtung: Liste und Rechtsgrundlage sind belegt; offen bleibt allein der Durchführungsbeschluss nach Art. 13 Abs. 4. Beim
     Hafenkapitanat oder über den Agenten nach dem aktuellen Stand fragen; Fletorja Zyrtare weiter beobachten.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Durchführungsbeschluss nach Art. 13 Abs. 4 Gesetz 43/2020 weder im Gesetzblatt noch bei der Seeverwaltung auffindbar (Stand 22.12.2026); Liste und Rechtsgrundlage bleiben belegt."
 - id: b-024
   abschnitt: sec-08-02-porto-palermo
@@ -279,7 +279,7 @@ befunde:
     dem Kai; in 8.2 eingearbeitet. Grenzen der Sperrzone weiter nicht amtlich belegt.'
   richtung: Grenzen der Sperrgebiete aus aktueller Seekarte oder Nachrichten für Seefahrer belegen. Antwort Agent Sarandë
     eingegangen; Antwort Hafenkapitanat Vlorë ausstehend.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Grenzen der Sperrgebiete (Porto Palermo, Kep i Palit, Vlorë-Bucht, Sazan) weder in Nachrichten für Seefahrer noch in amtlicher Karte gefunden; Text rät, vor dem Ankern nachzufragen."
 - id: b-025
   abschnitt: sec-02-03-shengjin

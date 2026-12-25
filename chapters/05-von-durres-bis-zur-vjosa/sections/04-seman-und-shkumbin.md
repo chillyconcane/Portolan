@@ -2,11 +2,11 @@
 id: sec-05-04-seman-und-shkumbin
 number: '5.4'
 title: Seman und Shkumbin
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Seman und Shkumbin
@@ -33,6 +33,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Die Mündungen von Seman (Gryka e Semanit) und Shkumbin (Gryka e Shkumbinit) liegen nach dem Seehandbuch 9 sm N bzw. 13,5 sm NNE von Kep i Semanit. Flussmündungen verlagern sich; maßgeblich ist die aktuelle Seekarte. Etwa 2 sm westlich der Semanmündung soll ein Wrack auf 8,5 m liegen.
 
-Zwischen beiden Mündungen zeigt Karavasta (40°52,9'N, 19°25,5'E) ein Feuer Fl.W 3 s in 16 m Höhe, 10 sm Tragweite. Die Lagune von Karavasta liegt im Nationalpark Divjakë-Karavasta; Regeln für die Seeseite sind in den ausgewerteten Quellen nicht genannt.
+Zwischen beiden Mündungen zeigt Karavasta (40°52,9'N, 19°25,5'E) ein Feuer Fl.W 3 s in 16 m Höhe, 10 sm Tragweite. Die Lagune von Karavasta liegt im Nationalpark Divjakë-Karavasta; Regeln für die Seeseite sind nicht belegt (Stand 12/2026).
 
 Die Semanmündung trennt die Zuständigkeiten der Hafenkapitanate Durrës und Vlorë (siehe 1.1).

@@ -2,11 +2,11 @@
 id: sec-04-02-durres
 number: '4.2'
 title: Durrës
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Durrës
@@ -45,11 +45,11 @@ Die Durrës-Bank und die Talbot-Untiefe mit weniger als 4 m reichen bis etwa 2 s
 
 ### Hafen
 
-Der Handelshafen hat zehn Liegeplätze mit 7 bis 8,8 m, Anlagen für Stückgut, Schüttgut und Fähren sowie einen Dalbenliegeplatz für Tanker. Am Kopf der Südmole steht ein Feuer Fl.R 5 s, 8 m, 6 sm, am Kopf des Ostwellenbrechers Fl.G 5 s, 8 m, 6 sm. Der Hafenkapitän hört UKW-Kanal 15 und 16; Lotsen sind über Kanal 11, 13 oder 17 erreichbar; drei Lotsengesellschaften teilen sich die Kanäle. Sie steigen bei 41°16,2'N, 19°26,7'E über (Seehandbuch 2026). Lotsenpflichtig sind Schiffe unter fremder Flagge über 500 BRZ und kleinere beim ersten Anlaufen des Lotsengebiets; Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
+Der Handelshafen hat zehn Liegeplätze mit 7 bis 8,8 m, Anlagen für Stückgut, Schüttgut und Fähren sowie einen Dalbenliegeplatz für Tanker. Am Kopf der Südmole steht ein Feuer Fl.R 5 s, 8 m, 6 sm, am Kopf des Ostwellenbrechers Fl.G 5 s, 8 m, 6 sm. Der Hafenkapitän hört UKW-Kanal 15 und 16; Lotsen sind über Kanal 11, 13 oder 17 erreichbar; drei Lotsengesellschaften teilen sich die Kanäle. Sie steigen bei 41°16,2'N, 19°26,7'E über (Seehandbuch 2026). Lotsenpflichtig sind Schiffe unter fremder Flagge ab 500 BRZ und kleinere beim ersten Anlaufen des Lotsengebiets; Vergnügungsfahrzeuge bis 30 m sind befreit, melden ihre Bewegungen aber der Seeverkehrsüberwachung (siehe 1.1).
 
 ### Yachten
 
-Der Stadthafen soll nach den Plänen der Hafenbehörde zur Marina „Durrës Yachts & Marina“ umgebaut werden; der Güterumschlag soll nach Porto Romano wandern (Absichtserklärung vom 10.08.2022). Die Projektgesellschaft stellt Marina und Yachtclub im Dezember 2026 weiter als geplant dar, ohne Termin. Der Hafentarif von 2021 kennt keine eigene Liegeplatzklasse für Yachten; Yachten und Segelfahrzeuge sind von der Hafen- und Kanalgebühr befreit. Einklariert wird mit Agent; Seglerberichte beschreiben das als unkompliziert. Für Yachten gibt es nach Seglerberichten bisher nur die „Cristian Marina“, einen Abschnitt des Fährhafens im Ostteil, an dem man mit Leinen festmacht; Strom, Wasser, Toiletten und Duschen sind einfach, das Wasser nicht als Trinkwasser ausgewiesen (Blauwasser, Oktober 2025; Seglerführer noforeignland, Juni 2026). Einen Platz über den Agenten anfragen. Zuständig ist das Hafenkapitanat Durrës (kapiteneria.durres@dpdetare.gov.al).
+Der Stadthafen soll nach den Plänen der Hafenbehörde zur Marina „Durrës Yachts & Marina“ umgebaut werden; der Güterumschlag soll nach Porto Romano wandern (Absichtserklärung vom 10.08.2022). Die Projektgesellschaft stellt Marina und Yachtclub im Dezember 2026 weiter als geplant dar, ohne Termin. Der Hafentarif von 2021 kennt keine eigene Liegeplatzklasse für Yachten; Yachten und Segelfahrzeuge sind von der Hafen- und Kanalgebühr befreit. Einklariert wird mit Agent; Seglerberichte beschreiben das als unkompliziert. Für Yachten gibt es nach Seglerberichten bisher nur die „Cristian Marina“, einen Abschnitt des Fährhafens im Ostteil, an dem man mit Leinen festmacht; Strom, Wasser, Toiletten und Duschen sind einfach, das Wasser nicht als Trinkwasser ausgewiesen (Blauwasser, Oktober 2025; Seglerführer noforeignland, Juni 2026); amtlich sind Liegeplätze für Gastyachten nicht belegt (Stand 12/2026). Einen Platz über den Agenten anfragen. Zuständig ist das Hafenkapitanat Durrës (kapiteneria.durres@dpdetare.gov.al).
 
 ### Reede
 

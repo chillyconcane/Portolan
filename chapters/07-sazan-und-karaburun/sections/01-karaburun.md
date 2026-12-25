@@ -2,11 +2,11 @@
 id: sec-07-01-karaburun
 number: '7.1'
 title: Karaburun
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.1 Karaburun
@@ -17,7 +17,7 @@ Die Halbinsel Karaburun mit ihren Kaps, dem Meeresnationalpark und dem Strom vor
 
 ## Kurzbeschreibung
 
-Kep i Gjuhëzës und Kep i Karlovecit mit Feuern, Meeresnationalpark Karaburun-Sazan mit Zonen, Festmachebojen, Strom.
+Kep i Gjuhëzës und Kep i Karlovecit mit Feuern, Meeresnationalpark Karaburun-Sazan mit Zonen, Festmacherbojen, Strom.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -49,7 +49,7 @@ Die Gewässer vor Karaburun und um Sazan bilden Albaniens einzigen Meeresnationa
 
 Für das Schutzgebiet um Kep i Gjuhëzës und Kep i Karlovecit gilt nach den nautischen Unterlagen ein Einfahrverbot; die Grenzen zeigt die Seekarte. Vor dem Befahren die örtlichen Behörden fragen.
 
-Der Park ist in drei Zonen geteilt. Nach dem Entwurf des Umweltministeriums zur Neufassung des Parks (öffentliche Konsultation 2021) sind in der Kernzone, rund 2.230 ha, Befahren, Ankern und Festmachen ebenso verboten wie Baden, Schnorcheln, Tauchen und Fischen. In der Zone für traditionelle Nutzung und in der Erholungszone sind Befahren, Ankern und Festmachen ohne vorherige Genehmigung erlaubt; in der Erholungszone ist Wasserski verboten. Der verabschiedete Beschluss Nr. 59/2022 regelt nur Fläche und Grenzen des Parks; ob die Zonenregeln so gelten, ist nicht bestätigt. Wo die Kernzone liegt, beschreiben die gelesenen Unterlagen nicht; vor dem Befahren bei der Schutzgebietsverwaltung in Vlorë erfragen. Das Umweltministerium hat im Meeresnationalpark Festmachebojen für Ausflugsboote und private Yachten ausgelegt, zunächst fünf als Versuch, und später mit dem Auslegen von 50 Bojen vom Park bis Sarandë begonnen. Beide Meldungen sind undatiert; ob und wo die Bojen heute liegen, ist nicht bestätigt. Vor einem Besuch beim Agenten oder bei der Nationalen Agentur für Schutzgebiete nachfragen.
+Der Park ist in drei Zonen geteilt. Nach dem Entwurf des Umweltministeriums zur Neufassung des Parks (öffentliche Konsultation 2021) sind in der Kernzone, rund 2.230 ha, Befahren, Ankern und Festmachen ebenso verboten wie Baden, Schnorcheln, Tauchen und Fischen. In der Zone für traditionelle Nutzung und in der Erholungszone sind Befahren, Ankern und Festmachen ohne vorherige Genehmigung erlaubt; in der Erholungszone ist Wasserski verboten. Der verabschiedete Beschluss Nr. 59/2022 regelt nur Fläche und Grenzen des Parks; ob die Zonenregeln so gelten, ist nicht belegt (Stand 12/2026). Auch die Lage der Kernzone ist nicht belegt; vor dem Befahren bei der Schutzgebietsverwaltung in Vlorë erfragen. Das Umweltministerium hat im Meeresnationalpark Festmacherbojen für Ausflugsboote und private Yachten ausgelegt, zunächst fünf als Versuch, und später mit dem Auslegen von 50 Bojen vom Park bis Sarandë begonnen. Beide Meldungen sind undatiert; ob und wo die Bojen heute liegen, ist nicht belegt (Stand 12/2026). Vor einem Besuch beim Agenten oder bei der Nationalen Agentur für Schutzgebiete nachfragen.
 
 ### Strom
 
