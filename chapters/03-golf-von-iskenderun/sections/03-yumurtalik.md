@@ -28,7 +28,7 @@ Bucht zwischen Yumurtalık und Devegeçeği Burnu, gegen alle Winde außer Ost u
 
 Yumurtalık Limanı (36°45′N 35°43′E) wird zwischen dem Ort Yumurtalık und dem Devegeçeği Burnu, 4,5 sm südwestlich, eingefahren. Die Bucht reicht nach Westen und ist gegen alle Winde außer Ost und Südost geschützt. Ihre inneren Teile sind sehr flach, an den West- und Südufern liegen zahlreiche Lagunen.
 
-Nordöstlich des Ortes steht ein 10 m hohes Feuerbauwerk mit Fl(2) W 10s, 40 m, 10 sm (Stand 2025); dicht östlich liegt eine 8 m hohe Insel mit einem massiven Gebäude. Der Bootshafen vor dem Ort ist versandet (Stand 2026); sein Wellenbrecher zeigt Fl R 5s, 8 m, 5 sm (Stand 2025).
+Nordöstlich des Ortes steht ein 10 m hohes Feuerbauwerk mit Fl(2) W 10s, 40 m, 10 sm (Stand 2025); dicht östlich liegt eine 8 m hohe Insel mit einem massiven Gebäude. Der Bootshafen vor dem Ort ist versandet (Stand 2026); sein Wellenbrecher zeigt Fl R 5s, 8 m, 5 sm; am Devegeçeği Burnu steht Fl W 3s, 7 m, 7 sm (Stand 2025).
 
 ### Ölterminal Yumurtalık
 

@@ -26,13 +26,13 @@ Hafen für Silifke mit Fähr- und Frachtbecken; Lotsenpflicht, UKW 16; Ankerplä
 
 ### Taşucu
 
-Taşucu (36°19′N 33°53′E) liegt am Kopf der Bucht und ist der Hafen von Silifke, das 4 sm nördlich liegt. Eine Moschee und ein Schornstein sind gute Landmarken. Der Westhafen hat 1 bis 6 m Wassertiefe und dient den Fähren; an seinem 140 m langen Anleger stehen am Kopf 8 m. Im Osthafen hat die Kaimauer 163 m Länge und 5 bis 7 m Tiefe, für Schiffe bis 8.000 tdw. Der Wellenbrecher zeigt Fl(2) R 10s, 12 m, 2 sm (Stand 2025).
+Taşucu (36°19′N 33°53′E) liegt am Kopf der Bucht und ist der Hafen von Silifke, das 4 sm nördlich liegt. Eine Moschee und ein Schornstein sind gute Landmarken. Der Westhafen hat 1 bis 6 m Wassertiefe und dient den Fähren; an seinem 140 m langen Anleger stehen am Kopf 8 m. Im Osthafen hat die Kaimauer 163 m Länge und 5 bis 7 m Tiefe, für Schiffe bis 8.000 tdw. Der Wellenbrecher zeigt Fl(2) R 10s, 12 m, 2 sm, der innere Wellenbrecher Fl(2) G 10s, 12 m, 5 sm; am Hauptwellenbrecher des Seka-Hafens steht Fl G 3s, 7 m, 5 sm, am Wellenbrecher des Küçük-Hafens Fl R 3s, 8 m, 5 sm (Stand 2025).
 
 Ein Lotse ist vorgeschrieben (Stand 2026); Hafenamt und Lotsen hören auf UKW 16. Geankert wird im Nordteil der Bucht beiderseits des Fahrwassers. Südlich des Hafens liegen zwei weitere Ankerplätze, der östliche für Sprengstoff.
 
 ### Dana Adası
 
-Dana Adası (36°11′N 33°47′E) ist eine 274 m hohe Insel mit Ruinen im Südwestteil des Golfs von Taşucu. An ihrer Nordostspitze steht ein 4 m hohes Feuerbauwerk mit Fl(2) W 10s, 70 m, 10 sm (Stand 2025). 0,5 sm westsüdwestlich der Insel liegt ein Fels, der bei Niedrigwasser trockenfällt. 3,3 sm nordöstlich liegen Fischfarmen.
+Dana Adası (36°11′N 33°47′E) ist eine 274 m hohe Insel mit Ruinen im Südwestteil des Golfs von Taşucu. An ihrer Nordostspitze steht ein 4 m hohes Feuerbauwerk mit Fl(2) W 10s, 70 m, 10 sm (Stand 2025). 0,5 sm westsüdwestlich der Insel liegt ein Fels, der bei Niedrigwasser trockenfällt. Auf der Südwestspitze zeigt ein weißer Rundturm Fl W 5s, 9 m, 3 sm (Stand 2025). 3,3 sm nordöstlich liegen Fischfarmen.
 
 ### İncekum Burnu
 

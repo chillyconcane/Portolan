@@ -28,13 +28,13 @@ Großer Hafen am Kopf der Bucht von Mersin; VTS-Pflicht und Meldung 24 Stunden v
 
 ### Mersin
 
-Mersin (36°48′N 34°38′E) ist ein großer Hafen am Kopf der Bucht von Mersin, 2 sm westlich von Karaduvar. Die Molenköpfe zeigen Fl R 3s, 10 m, 7 sm am Südwellenbrecher und Fl G 3s, 9 m, 7 sm am Nordwellenbrecher (Stand 2025).
+Mersin (36°48′N 34°38′E) ist ein großer Hafen am Kopf der Bucht von Mersin, 2 sm westlich von Karaduvar. Die Molenköpfe zeigen Fl R 3s, 10 m, 7 sm am Südwellenbrecher und Fl G 3s, 9 m, 7 sm am Nordwellenbrecher; am Knick des Südwestwellenbrechers steht Fl W 5s, 11 m, 3 sm, und der Leuchtturm von Mersin zeigt Fl(3) W 10s, 14 m, 15 sm (Stand 2025).
 
 Die Teilnahme an Mersin VTS ist für Fahrzeuge über 20 m Länge und für Fahrzeuge mit gefährlicher Ladung vorgeschrieben; ein Fahrtplan (MERSINRAP) geht 24 Stunden vorher ein (Stand 2026). Ein Lotse ist für ausländische Fahrzeuge ab 150 BRZ und türkische ab 1.000 BRZ vorgeschrieben; die Ankunft wird 24 Stunden vorher gemeldet, mit gefährlicher Ladung 48 Stunden.
 
 Vor dem Hafen liegen drei Ankerplätze, darunter einer für Sprengstoff und einer für Quarantäne. Im Nordostteil des Innenhafens liegt ein Marinestützpunkt mit Sperrgebiet. 0,5 sm südsüdöstlich des Knicks im Südwestwellenbrecher endet eine Abwasserleitung, markiert mit einer Leuchttonne; westlich des Knicks liegt ein Unterwasserwellenbrecher. 2,3 sm südöstlich liegt eine Tankerboje mit einem Wrack in der Nähe.
 
-Im Winter wehen Stürme, im Sommer gibt es morgens Nebel. Der Springtidenhub beträgt 0,3 m; der Wind ändert den Wasserstand um bis zu 0,6 m. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Im Winter wehen Stürme, im Sommer gibt es morgens Nebel. Der Springtidenhub beträgt 0,3 m; der Wind ändert den Wasserstand um bis zu 0,6 m. Yachtliegeplätze und die Abfertigung für Yachten sind nicht belegt (Stand 12/2026).
 
 ### Karaduvar
 

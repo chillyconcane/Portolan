@@ -26,11 +26,11 @@ Kleiner geschützter Einschnitt mit 2 bis 7 m; Feuer an der Ostseite der Einfahr
 
 ### Soğuksu Limanı
 
-Soğuksu Limanı (36°08′N 33°19′E), der Hafen von Aydıncık, liegt 19 sm westlich des Ovacık Burnu. Der kleine Einschnitt hat 2 bis 7 m Wassertiefe und ist gut geschützt; an seiner Nordwestseite liegt ein Dorf mit Anleger. Kleine Fahrzeuge mit Ortskenntnis finden hier Schutz. An der Ostseite der Einfahrt steht ein Feuer mit Fl W 5s, 23 m, 10 sm (Stand 2025).
+Soğuksu Limanı (36°08′N 33°19′E), der Hafen von Aydıncık, liegt 19 sm westlich des Ovacık Burnu. Der kleine Einschnitt hat 2 bis 7 m Wassertiefe und ist gut geschützt; an seiner Nordwestseite liegt ein Dorf mit Anleger. Kleine Fahrzeuge mit Ortskenntnis finden hier Schutz. Liegeplätze und Versorgung in Aydıncık sind nicht belegt (Stand 12/2026). An der Ostseite der Einfahrt steht ein Feuer mit Fl W 5s, 23 m, 10 sm (Stand 2025).
 
 ### Ovacık
 
-Vor Ovacık ankert man 0,7 sm vor der Küste auf 20 m, offen von Südsüdost bis Westsüdwest. Der Platz liegt zwischen dem Ada Burnu und dem Sancak Burnu. Der Wellenbrecher zeigt am Westkopf Fl G 5s, 12 m, 5 sm (Stand 2025).
+Vor Ovacık ankert man 0,7 sm vor der Küste auf 20 m, offen von Südsüdost bis Westsüdwest. Der Platz liegt zwischen dem Ada Burnu und dem Sancak Burnu. Der Wellenbrecher zeigt am Westkopf Fl G 5s, 12 m, 5 sm, am Ostkopf Fl R 5s, 12 m, 5 sm (Stand 2025).
 
 ### Ovacık Burnu
 

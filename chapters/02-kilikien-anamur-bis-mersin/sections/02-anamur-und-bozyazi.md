@@ -32,4 +32,8 @@ Am Kap endet eine Wasserleitung. Westlich liegen Fischfarmen auf 35°58,5′N 32
 
 ### Kızıl Burnu
 
-Der Kızıl Burnu (36°04′N 33°05′E) ist 193 m hoch. 5 sm westnordwestlich steht ein Burghügel über einem verfallenen Anleger und einem Dorf. Die Fischerhäfen von Anamur und Bozyazı mit Tiefen und Liegeplätzen sind hier noch nicht beschrieben.
+Der Kızıl Burnu (36°04′N 33°05′E) ist 193 m hoch. 5 sm westnordwestlich steht ein Burghügel über einem verfallenen Anleger und einem Dorf. 
+
+### Anamur und Bozyazı
+
+Die Fischerhäfen von Anamur und Bozyazı mit Tiefen und Liegeplätzen sind nicht belegt (Stand 12/2026).

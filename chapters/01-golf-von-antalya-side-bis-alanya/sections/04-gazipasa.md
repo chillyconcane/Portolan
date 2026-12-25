@@ -32,4 +32,8 @@ Der Selinti Burnu (36°14′N 32°19′E) liegt 28 sm westnordwestlich des Anamu
 
 2 sm nördlich des Feuers, nahe einer bis 175 m hohen Steilküste, liegen die Ruinen einer antiken Stadt. Ein großes Mausoleum, von 110 Säulen umgeben, steht nahe der Mündung eines kleinen Baches und dient als Landmarke. Die Ruinen von Antiochia liegen 19 sm westnordwestlich des Anamur Burnu.
 
-Etwa 9,5 sm westlich des Anamur Burnu liegt 1,5 sm vor der Küste ein gefährliches Wrack. Hafen und Marina Gazipaşa mit Tiefen, Liegeplätzen und Versorgung sind hier noch nicht beschrieben.
+Etwa 9,5 sm westlich des Anamur Burnu liegt 1,5 sm vor der Küste ein gefährliches Wrack. 
+
+### Hafen und Marina
+
+Hafen und Marina Gazipaşa mit Tiefen, Liegeplätzen und Versorgung sind nicht belegt (Stand 12/2026).

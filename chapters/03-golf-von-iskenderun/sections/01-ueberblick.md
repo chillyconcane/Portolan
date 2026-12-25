@@ -30,4 +30,4 @@ Für ausländische Fahrzeuge über 500 BRZ ist im Golf ein Lotse vorgeschrieben 
 
 Stürme setzen hier heftig und schwer vorhersehbar ein. Von den Bergen fallen plötzlich Winde bis 100 kn herab. Im Frühwinter sind die Winde meist schwach, mit Böen und Nordstürmen; ab März nehmen Süd- und Südostwinde zu.
 
-Im Nordostteil des Golfs liegen der Werkshafen Isdemir, 2 sm südlich von Yakacık, das Ölterminal Dörtyol 8 sm nördlich davon und an der Nordspitze der Hafen Ceyhan. Auf der Westspitze der Reede von İskenderun steht ein weißer Betonturm mit Fl W 3s, 45 m, 15 sm (Stand 2025).
+Im Nordostteil des Golfs liegen der Werkshafen Isdemir, 2 sm südlich von Yakacık, das Ölterminal Dörtyol 8 sm nördlich davon und an der Nordspitze der Hafen Ceyhan. Auf der Westspitze der Reede von İskenderun steht ein weißer, schwarz gebänderter Betonturm mit Fl W 3s, 45 m, 15 sm (Stand 2025).
