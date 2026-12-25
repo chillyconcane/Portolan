@@ -1,5 +1,3 @@
-# Assistenten-Profil (#136): gilt für alle Bücher dieses Repositorys; daraus entsteht
-# .claude/skills/<skill>/SKILL.md (python scripts/assistant.py . skill). Keine Secrets, keine Manuskripttexte.
 format: 1
 repo: chillyconcane/Portolan
 skill: peter-loeffler-auf-portolan
@@ -7,8 +5,7 @@ display: erweitert
 answers: einfach
 author: Peter Löffler
 voice:
-  text: Dritte Person, Imperfekt, sachlicher Ton mit leichter Spitze über menschliche Unzulänglichkeiten.
-    Seefahrtsbegriffe fachlich korrekt verwenden.
+  text: Dritte Person, Imperfekt, sachlicher Ton mit leichter Spitze über menschliche Unzulänglichkeiten. Seefahrtsbegriffe fachlich korrekt verwenden.
   perspective: dritte Person
   tense: Imperfekt
   register: sachlich
@@ -17,3 +14,6 @@ voice:
   features:
   - fachlich korrekte Seefahrtsbegriffe
 answer_style: kurz-und-klar
+plugins:
+  sammelband:
+    enabled: true
