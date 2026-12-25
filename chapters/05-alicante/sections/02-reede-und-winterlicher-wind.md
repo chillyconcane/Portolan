@@ -2,11 +2,11 @@
 id: sec-05-02-reede-und-winterlicher-wind
 number: '5.2'
 title: Reede, Lotsen und Funk in Alicante
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Reede, Lotsen und Funk in Alicante
 

@@ -84,7 +84,7 @@ structure:
     public: true
     title: Cabo de Palos und Islas Hormigas
     path: chapters/01-cabo-de-palos-und-islas-hormigas
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Mar Menor und San Pedro del Pinatar
     path: chapters/02-mar-menor-und-san-pedro-del-pinatar
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Torrevieja
     path: chapters/03-torrevieja
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Santa Pola und Tabarca
     path: chapters/04-santa-pola-und-tabarca
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Alicante
     path: chapters/05-alicante
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-03-02-cervera-und-guardamar
 number: '3.2'
 title: Cabo Cervera und Guardamar
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Cabo Cervera und Guardamar
 

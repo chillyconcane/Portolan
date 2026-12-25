@@ -2,11 +2,11 @@
 id: sec-01-02-getrennte-schutzgebietsregelungen
 number: '1.2'
 title: Meeresschutzgebiet und Strom vor dem Kap
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Meeresschutzgebiet und Strom vor dem Kap
 
