@@ -2,11 +2,11 @@
 id: sec-07-03-fano
 number: '7.3'
 title: Fano
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.3 Fano
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Wrack. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.22, PDF-S. 466; Abstand aus der Wrackposition und Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 11284, 11288 abgeleitet (Feuerpositionen auf 0,1′ gerundet). Keine Freigabe.
+
 ## Manuskript
 
 ### Stadt und Landmarken
@@ -45,7 +47,7 @@ Die Marina dei Cesari ist durch eine Außenschüttung und die Lage ihrer Einfahr
 
 ### Wrack
 
-Bei 43°51'18,6"N, 13°01'12,0"E liegt ein Wrack auf 5 m; im Umkreis von 200 m sind Ankern, Fischen und Tauchen verboten.
+Bei 43°51'18,6"N, 13°01'12,0"E liegt ein Wrack auf 5 m; im Umkreis von 200 m sind Ankern, Fischen und Tauchen verboten. Es liegt nur rund 0,15 sm NO der Molenköpfe; der Sperrkreis reicht also fast bis an die Einfahrt.
 
 ### Küste bis Pesaro
 

@@ -2,11 +2,11 @@
 id: sec-06-02-porto-nuovo
 number: '6.2'
 title: Porto Nuovo
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.2 Porto Nuovo
@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11214. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Ankern. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.18, PDF-S. 462. Keine Freigabe.
+
 ## Manuskript
 
 ### Bucht Porto Nuovo
@@ -39,4 +41,4 @@ Das Felsband Scogliera I Travi bildet das Nordwesteinfahrtskap und reicht etwa 0
 
 ### Ankern
 
-Im Südostteil der Bucht ankert man gut, geschützt gegen Südwind; Ortskenntnis ist ratsam.
+Im Südostteil der Bucht ankert man gut, geschützt gegen Südwind; Ortskenntnis ist ratsam. Dabei hält man sich von den befeuerten Tonnen frei, die bis 0,5 sm NO des Turms am Südosteinfahrtskap eine Fischzucht mit Hindernissen bezeichnen. Wegen Erdrutschgefahr kann an dieser Küste ein Sperrstreifen bis 100 m vor dem Ufer eingerichtet werden (6.1).

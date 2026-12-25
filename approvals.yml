@@ -2358,3 +2358,94 @@ entries:
   by: chillyconcane
   commit: bbcfb75d5891e434de1f1dce5cf1f4a1832428f5
   note: 'content_sha256=2e4f61293a1657ac5f1a0e118d3d858ac049da84957e0f0bad93c7b503c35c9d'
+- kind: section
+  id: sec-03-02-termoli
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-03-03-vasto-und-punta-della-penna
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-05-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-05-05-porto-recanati
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-06-02-porto-nuovo
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-06-04-falconara-marittima
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-07-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-07-03-fano
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-07-04-pesaro
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-08-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-08-04-rimini
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-08-06-cervia
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.
+- kind: section
+  id: sec-09-01-cervia-bis-porto-corsini
+  action: revoked
+  at: '2026-12-25T13:36:30+00:00'
+  by: ploeffler
+  commit: 91e4aef5902a17d021714d2b8df8ca63f61e7e5d
+  note: Zum Ausbau geöffnet (A12.3, Quellenaussagen eingepflegt, 25.12.2026); bleibt offen bis zu den Lektoraten.

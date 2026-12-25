@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052, 11056. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Orte Galijula, Schutzgebiet. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.3, PDF-S. 457; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 11052, 11056 (kein Eintrag für Galijula, Feuerliste im Umkreis geprüft). Keine Freigabe.
+
 ## Manuskript
 
 ### Palagruža
@@ -37,11 +39,11 @@ Palagruža (42°24'N, 16°16'E), eine kroatische Insel, ist hoch und felsig und 
 
 ### Galijula
 
-Galijula, 8 m hoch, liegt 3 sm OSO von Palagruža und ist von Riffen bis etwa 0,5 sm umgeben.
+Galijula, 8 m hoch, liegt 3 sm OSO von Palagruža und ist von Riffen bis etwa 0,5 sm umgeben. Ein eigenes Feuer ist für das Inselchen nicht verzeichnet.
 
 ### Schutzgebiet und Fahrverbot
 
-Palagruža und Galijula sind ein kroatisches Meeresschutzgebiet. Nach dem Seehandbuch ist die Fahrt innerhalb von 300 m vor Palagruža verboten.
+Palagruža und Galijula sind ein kroatisches Meeresschutzgebiet. Nach dem Seehandbuch ist die Fahrt innerhalb von 300 m vor Palagruža verboten. Grenzen des Schutzgebiets und Regeln für das Anlanden beschreiben die amtlichen Seehandbücher nicht; Auskunft geben die örtlichen kroatischen Behörden.
 
 ### Verkehrstrennungsgebiet
 

@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Ankern. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.10, PDF-S. 460; Abstand aus den amtlichen Positionen abgeleitet (Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 11132, 11140). Keine Freigabe.
+
 ## Manuskript
 
 ### Punta di Acquabella
@@ -53,4 +55,4 @@ Die Molenköpfe weiträumig umfahren, dort ist es flacher. Einfahrt und Zufahrt 
 
 ### Ankern
 
-Ankern im Radius von 0,7 sm um 42°22,5'N, 14°26,5'E, guter Haltegrund, bei Westwind gefährlich.
+Ankern im Radius von 0,7 sm um 42°22,5'N, 14°26,5'E, guter Haltegrund, bei Westwind gefährlich. Die Mitte liegt etwa 1,7 sm NNO der Einfahrt. Schiffe mit gefährlicher Ladung dürfen hier nur ankern, wenn sie anschließend im Hafen Ortona laden oder löschen.

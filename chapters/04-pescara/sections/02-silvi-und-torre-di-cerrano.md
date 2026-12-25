@@ -27,11 +27,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Regelung des Meeresschutzgebiets: D.M. 218/2009 (G.U. 80/2010), am 08.12.2026 mit Peters Zustimmung heruntergeladen und als Bild gelesen (Art. 4 und 5); Zonen- und Ordinanzhinweise von der Seite des Schutzgebiets. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Silvi. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.12–18.13, PDF-S. 461; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) (kein Eintrag für Silvi); Abstände aus den amtlichen Positionen abgeleitet. Keine Freigabe.
+
 ## Manuskript
 
 ### Silvi
 
-Silvi (42°34'N, 14°06'E) steht auffällig auf einem 240 m hohen Hügelkamm. Etwa 3 sm NO liegt eine Fischzucht mit befeuerter Tonne.
+Silvi (42°34'N, 14°06'E) steht auffällig auf einem 240 m hohen Hügelkamm. Etwa 3 sm NO liegt eine Fischzucht mit befeuerter Tonne. Ein Hafen ist hier nicht verzeichnet, ebenso wenig ein Leuchtfeuer. Die nächsten Häfen sind Pescara, rund 8 sm SO (4.1), und Giulianova, rund 12 sm NNW (4.3).
 
 ### Torre di Cerrano und Meeresschutzgebiet
 
