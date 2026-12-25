@@ -22,6 +22,8 @@ Kap Tigani mit Inselchen, Felsen und 1,4-m-Stelle, weit runden; Diavates auf Rif
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.18 und 20.19, S. 301. Feuer Pub. 113 (Nov. 2025) Nr. 16904, 16907, 16908, 16912, 16916. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Diavates und Sideritis gegen die Aussagenliste geprüft. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.19. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 16904, 16916 geprüft; für Diavates und Sideritis kein Eintrag (geprüft). Abstand Diavates–Myrina aus den Koordinaten abgeleitet (die Aussagenliste nannte Mourtzeflos als nächstes Feuer; das Feuer von Myrina liegt näher). Position, Passierabstand und Tiefen nicht belegt; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Tigani
@@ -30,7 +32,7 @@ Kap Tigani (39°50′N 25°03′E), das Südwestende von Limnos, ist von einem k
 
 ### Diavates
 
-Die beiden Inselchen Diavates liegen auf einem Riff vor einer Spitze 1,4 sm nördlich von Kap Tigani.
+Die beiden Inselchen Diavates liegen auf einem Riff vor einer Spitze 1,4 sm nördlich von Kap Tigani. Sie sind nicht befeuert; das nächste Feuer steht gut 1 sm nördlich auf der Burg von Myrina.
 
 ### Myrina
 
@@ -44,7 +46,7 @@ Kap Mourtzeflos (39°59′N 25°02′E), das Nordwestende der Insel, ist eine kl
 
 ### Sideritis
 
-Das 142 m hohe Inselchen Sideritis liegt etwa 1 sm vor der Küste, 5 sm ostnordöstlich des Feuers von Kap Mourtzeflos.
+Das 142 m hohe Inselchen Sideritis liegt etwa 1 sm vor der Küste, 5 sm ostnordöstlich des Feuers von Kap Mourtzeflos. Es ist nicht befeuert.
 
 ### Bucht Pournia
 
