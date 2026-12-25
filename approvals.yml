@@ -265,3 +265,45 @@ entries:
   by: chillyconcane
   commit: 6d9e1fa1c4b61f4236b6165c04c51046d1e2a1cf
   note: content_sha256=42d2897b7b7e65bed716ef2f7fb96316aa5751d16a9aa1fe8e9cf3acfa816010
+- kind: section
+  id: sec-01-05-was-das-buch-nicht-beschreibt
+  action: revoked
+  at: '2026-12-25T13:49:06Z'
+  by: chat
+  commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder geschlossen.'
+- kind: section
+  id: sec-01-06-nicht-zur-navigation
+  action: revoked
+  at: '2026-12-25T13:49:06Z'
+  by: chat
+  commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder geschlossen.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:49:06Z'
+  by: chat
+  commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder geschlossen.'
+- kind: section
+  id: sec-03-06-seegang
+  action: revoked
+  at: '2026-12-25T13:49:06Z'
+  by: chat
+  commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder geschlossen.'
+- kind: chapter
+  id: ch-01-zum-gebrauch-des-buchs
+  action: revoked
+  at: '2026-12-25T13:49:06Z'
+  by: chat
+  commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt geöffnet; Kapitelfreigabe zurückgenommen.'
+- kind: chapter
+  id: ch-03-stroemung-und-seegang
+  action: revoked
+  at: '2026-12-25T13:49:07Z'
+  by: chat
+  commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt geöffnet; Kapitelfreigabe zurückgenommen.'
