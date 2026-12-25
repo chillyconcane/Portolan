@@ -13,7 +13,7 @@ Das Kapitel beschreibt Castiglione della Pescaia so, dass der Skipper die Beding
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 2.1 | Castiglione und die Ombrone-Küste | `revision` |
-| 2.2 | Ergänzende amtliche Einordnung | `revision` |
+| 2.2 | Uccellina-Küste und Cala di Forno | `revision` |
 
 ## Kapitelstatus
 

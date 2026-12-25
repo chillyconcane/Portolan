@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Maremma und Monte Argentario
-  description: 'Der Band beschreibt die Maremma und den Monte Argentario von Follonica und Punta Ala über Castiglione della Pescaia und Talamone bis Porto Santo Stefano, Porto Ercole und Ansedonia.'
+  description_short: 'Maremma-Küste vom Golf von Follonica über Castiglione, Uccellina und Talamone bis Argentario mit Porto Santo Stefano und Porto Ercole.'
+  description: 'Der Band beschreibt die Küste der Maremma vom Golf von Follonica bis Ansedonia. Er beginnt mit Torre del Sale, Follonica und den zugewiesenen Reeden im Golf, Punta Portiglione und Punta Ala mit Scogli Porchetti und Sparviero. Es folgen die Sandküste mit Castiglione della Pescaia, Marina di Grosseto, Ombrone-Mündung und Formiche di Grosseto, die Uccellina-Küste mit Cala di Forno und dem Anker- und Fischereiverbot wegen Kampfmitteln, die Bucht von Talamone, das Vorgebirge Argentario mit Punta Lividonia und Porto Santo Stefano sowie Porto Ercole, Cala Galera und Punta Ansedonia. Feuer stehen mit Kennung, Feuerhöhe und Tragweite beim jeweiligen Ort.'
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Follonica und Punta Ala
+      title: Golf von Follonica und Punta Ala
       path: chapters/01-follonica-und-punta-ala/sections/01-ueberblick.md
   - id: ch-02-castiglione-della-pescaia
     public: true
@@ -102,7 +102,7 @@ structure:
       path: chapters/02-castiglione-della-pescaia/sections/01-ueberblick.md
     - id: sec-02-02-ergaenzende-amtliche-einordnung
       public: false
-      title: Ergänzende amtliche Einordnung
+      title: Uccellina-Küste und Cala di Forno
       path: chapters/02-castiglione-della-pescaia/sections/02-ergaenzende-amtliche-einordnung.md
   - id: ch-03-talamone
     public: true
@@ -135,7 +135,7 @@ structure:
       title: Porto Ercole und Ansedonia
       path: chapters/05-porto-ercole-und-ansedonia/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens

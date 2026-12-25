@@ -1,0 +1,224 @@
+places:
+- id: pl-follonica
+  name: Follonica
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.9263
+    lon: 10.7616
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-punta-ala
+  name: Punta Ala
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.8013
+    lon: 10.7511
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-castiglione-della-pescaia
+  name: Castiglione della Pescaia
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.7639
+    lon: 10.8791
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-talamone
+  name: Talamone
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.555
+    lon: 11.1335
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-porto-santo-stefano
+  name: Porto Santo Stefano
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.4338
+    lon: 11.1237
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-argentario
+  name: Argentario
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.4074
+    lon: 11.1504
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-porto-ercole
+  name: Porto Ercole
+  kind: Hafen
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.396
+    lon: 11.2025
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-ansedonia
+  name: Ansedonia
+  kind: Bucht
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.4073
+    lon: 11.2895
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-golf-von-follonica
+  name: Golf von Follonica
+  kind: Golf
+  sections:
+  - sec-01-01-ueberblick
+- id: pl-punta-portiglione
+  name: Punta Portiglione
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 42.88333
+    lon: 10.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.5, S. 297, PDF-S. 304: 42°53''N., 10°47''E. Punktzweck: Übersichtspunkt (Punta Portiglione);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-forte-rocchetta
+  name: Forte Rocchetta
+  kind: Landmarke
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.76667
+    lon: 10.8
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.6, S. 297, PDF-S. 304: 42°46''N., 10°48''E. Punktzweck: Übersichtspunkt (Forte Rocchetta);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-marina-di-grosseto
+  name: Marina di Grosseto
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.71667
+    lon: 10.98333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9052, S. 158, PDF-S. -: 42° 43.0'' N, 10° 59.0'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ombrone-muendung
+  name: Ombrone-Mündung
+  kind: Flussmündung
+  sections:
+  - sec-02-01-ueberblick
+- id: pl-formiche-di-grosseto
+  name: Formiche di Grosseto
+  kind: Felsen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.57667
+    lon: 10.88167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9056, S. 158, PDF-S. -: 42° 34.6'' N, 10° 52.9'' E. Punktzweck: Feuer (Formica
+      Maggiore); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-torre-collelungo
+  name: Torre Collelungo
+  kind: Küstenabschnitt
+  sections:
+  - sec-02-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 42.6394
+    lon: 11.06886
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-cala-di-forno
+  name: Cala di Forno
+  kind: Bucht
+  sections:
+  - sec-02-02-ergaenzende-amtliche-einordnung
+- id: pl-capo-d-uomo
+  name: Capo d'Uomo
+  kind: Kap
+  sections:
+  - sec-02-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 42.39376
+    lon: 11.10015
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-punta-lividonia
+  name: Punta Lividonia
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.445
+    lon: 11.105
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 9076, S. 158, PDF-S. -: 42° 26.7'' N, 11° 06.3'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-westkueste-argentarios
+  name: Westküste Argentarios
+  kind: Küstenabschnitt
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-punta-di-torre-ciana-und-punta-avoltore
+  name: Punta di Torre Ciana und Punta Avoltore
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+- id: pl-bucht-von-talamone
+  name: Bucht von Talamone
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 42.55
+    lon: 11.15
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.7, S. 298, PDF-S. 305: 42°33''N., 11°09''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'

@@ -12,7 +12,7 @@ Das Kapitel beschreibt Follonica und Punta Ala so, dass der Skipper die Bedingun
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Follonica und Punta Ala | `revision` |
+| 1.1 | Golf von Follonica und Punta Ala | `revision` |
 
 ## Kapitelstatus
 
