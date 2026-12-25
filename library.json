@@ -914,6 +914,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-25T13:51:06+01:00",
       "last_commit": "Merge pull request #3613 from chillyconcane/claude/project-thread-bjjmt3-ibiza",
       "editions": [],
@@ -1300,9 +1307,9 @@
       "work_branch": "ghostwriter/buch/revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 6,
       "sections_total": 12,
-      "sections_approved": 0,
+      "sections_approved": 12,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -1312,12 +1319,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3037,
+        "words": 3544,
         "sections": {
           "total": 12,
           "open": 0,
           "written": 12,
-          "approved": 0
+          "approved": 12
         },
         "history": [
           {
@@ -1362,20 +1369,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3037,
+            "words": 3544,
             "sections": {
               "total": 12,
               "open": 0,
               "written": 12,
-              "approved": 0
+              "approved": 12
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:15:04+01:00",
-      "last_commit": "Merge pull request #3605 from chillyconcane/claude/project-thread-yozdqx",
+      "updated_at": "2026-12-25T15:24:28+01:00",
+      "last_commit": "Merge pull request #3696 from chillyconcane/claude/a4-gata",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1466,6 +1473,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-25T13:27:26+01:00",
       "last_commit": "Merge pull request #3607 from chillyconcane/claude/project-thread-q7y3dt-sol",
       "editions": [],
@@ -1484,9 +1498,9 @@
       "work_branch": "ghostwriter/buch/revier-costa-del-sol-costa-tropical-und-almeria",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -1496,12 +1510,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1430,
+        "words": 1893,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -1546,20 +1560,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1430,
+            "words": 1893,
             "sections": {
               "total": 8,
               "open": 0,
               "written": 8,
-              "approved": 0
+              "approved": 8
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:27:29+01:00",
-      "last_commit": "Merge pull request #3608 from chillyconcane/claude/project-thread-q7y3dt-trop",
+      "updated_at": "2026-12-25T15:30:43+01:00",
+      "last_commit": "Merge pull request #3699 from chillyconcane/claude/a4-trop",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1678,9 +1692,9 @@
       "work_branch": "ghostwriter/buch/revier-costa-del-sol-strasse-von-gibraltar-nordseite",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -1690,12 +1704,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2087,
+        "words": 2499,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -1750,20 +1764,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2087,
+            "words": 2499,
             "sections": {
               "total": 8,
               "open": 0,
               "written": 8,
-              "approved": 0
+              "approved": 8
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:27:31+01:00",
-      "last_commit": "Merge pull request #3609 from chillyconcane/claude/project-thread-q7y3dt-gib",
+      "updated_at": "2026-12-25T15:27:00+01:00",
+      "last_commit": "Merge pull request #3697 from chillyconcane/claude/a4-gib",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
