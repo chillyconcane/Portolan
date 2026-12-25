@@ -22,11 +22,13 @@ Steinige Strände unter hohen Bergen, Leitungen mit Ankerverbot bei Sant'Agata, 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen, Küste von Capo d'Orlando bis Cefalù ergänzt (Anschluss an Band 2). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.16, S. 398 (Capo Cefalù bis Torrenova), 15.17, S. 398–399 (Sant'Agata di Militello, Kabel, Leitungen, Wracks). Feuer Pub. 113 (Nov. 2025) Nr. 9860 Capo Cefalù. Yachtliegeplätze Cefalù, Sant'Agata und Santo Stefano nicht belegt, Befund. Keine Freigabe.
 
+**A.4 25.12.2026:** Hafen Presidiana nach touringclub.it und predictwind.com (Plätze, Tiefen, UKW 9 des Stegbetreibers), abgerufen 25.12.2026; Sant’Agata ohne Hafenangabe.
+
 ## Manuskript
 
 ### Sant'Agata di Militello
 
-Zwischen Capo d'Orlando und Torrenova, 5,5 sm südwestlich, säumt ein Sandstrand die Küste unter hohen Bergen. Sant'Agata di Militello (38°04′N 14°39′E) ist an einer Kirche mit spitzem, rötlichem Glockenturm und einem langen Gebäude mit schlankem Schornstein westlich des Ortes zu erkennen; dicht ostsüdöstlich ragt ein kegelförmiger Felsgipfel auf, 3 sm östlich das Bergdorf San Marco d'Alunzio mit mehreren Glockentürmen. Etwa 1 sm vor dem Ort liegt ein gefährliches Wrack, ein weiteres auf 38°05,0′N 14°38,1′E. Von hier führen Seekabel hinaus. Westlich, zwischen Torrenova und der Mündung des Torrente Furiano, ziehen sich Kiesstrände unter schmalen Tälern; dahinter steht der Monte San Fratello (718 m), der wie ein großer runder Turm aussieht. Liegeplätze sind hier noch nicht beschrieben.
+Zwischen Capo d'Orlando und Torrenova, 5,5 sm südwestlich, säumt ein Sandstrand die Küste unter hohen Bergen. Sant'Agata di Militello (38°04′N 14°39′E) ist an einer Kirche mit spitzem, rötlichem Glockenturm und einem langen Gebäude mit schlankem Schornstein westlich des Ortes zu erkennen; dicht ostsüdöstlich ragt ein kegelförmiger Felsgipfel auf, 3 sm östlich das Bergdorf San Marco d'Alunzio mit mehreren Glockentürmen. Etwa 1 sm vor dem Ort liegt ein gefährliches Wrack, ein weiteres auf 38°05,0′N 14°38,1′E. Von hier führen Seekabel hinaus. Westlich, zwischen Torrenova und der Mündung des Torrente Furiano, ziehen sich Kiesstrände unter schmalen Tälern; dahinter steht der Monte San Fratello (718 m), der wie ein großer runder Turm aussieht.
 
 ### Caronia
 
@@ -40,6 +42,6 @@ Castel di Tusa (38°00′N 14°15′E) steht mit einer Burgruine auf einem felsi
 
 Capo Cefalù (38°02′N 14°02′E) ist das niedrige, felsige Ende eines kleinen Vorsprungs, der zu einem 269 m hohen, kegelförmigen Burgberg ansteigt. Die Stadt Cefalù liegt an der Westseite des Berges; den Ort beherrscht der Dom mit zwei Türmen mit Pyramidendächern. Das Feuer steht auf einem weißen achteckigen Turm auf einem weißen Haus.
 
-Ein kleiner Hafen liegt an der Ostseite des Kaps, mit einer Pier für Tragflügelboote. Vom Kap führt eine 0,8 sm lange Leitung nach NE hinaus, an ihrem Ende eine befeuerte Tonne. Zwischen dem Kap und einem verfallenen Turm 0,5 sm südöstlich bietet eine kleine Einbuchtung kleinen Fahrzeugen Schutz bei Südwestwind. Die Bucht östlich bis Punta Finale liegt offen; aus den Bergen dahinter fallen schwere Böen. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Ein kleiner Hafen liegt an der Ostseite des Kaps, mit einer Pier für Tragflügelboote. Vom Kap führt eine 0,8 sm lange Leitung nach NE hinaus, an ihrem Ende eine befeuerte Tonne. Zwischen dem Kap und einem verfallenen Turm 0,5 sm südöstlich bietet eine kleine Einbuchtung kleinen Fahrzeugen Schutz bei Südwestwind. Die Bucht östlich bis Punta Finale liegt offen; aus den Bergen dahinter fallen schwere Böen. Der Hafen Presidiana hat nach Hafenführerangaben rund 300 Plätze für Boote bis etwa 25 m, teils an Schwimmstegen, bei 2 bis 6 m Wasser; ein Stegbetreiber ist auf UKW-Kanal 9 zu erreichen (Hafenführer touringclub.it und predictwind.com, Stand 12/2026).
 
 Capo Cefalù Feuer: Fl W 5s, 80 m, 25 sm (Stand 2025).

@@ -28,7 +28,7 @@ Golf zwischen Capo Mongerbino und Punta Priola unter dem Monte Pellegrino; Anker
 
 Der Golf von Palermo (38°08′N 13°25′E) öffnet sich zwischen Punta Priola im NW und Capo Mongerbino, 8,3 sm südöstlich. Schroffe Berge mit fruchtbaren Tälern umrahmen ihn. Über dem Nordwestufer erhebt sich der Monte Pellegrino (600 m), steil, kahl und dunkelrot, mit einer stillgelegten Signalstation. Capo Mongerbino ist die Nordwestspitze des Monte Catalfano (376 m), mit zwei Felsen davor.
 
-Im Winter wehen im Golf vor allem Winde aus SW und NW, gelegentlich Stürme aus NE; im Frühjahr kommen ab und zu Böen aus SE und vereinzelt Nebel. Der Tidenhub beträgt bei Springzeit 0,3 m; im Februar, März und April kann der mittlere Wasserstand bis 0,5 m unter normal fallen. Die Ströme sind schwach und windabhängig.
+Im Winter wehen im Golf vor allem Winde aus SW und NW, gelegentlich Stürme aus NE; im Frühjahr kommen ab und zu Böen aus SE und vereinzelt Nebel. Der Tidenhub beträgt bei Springtide 0,3 m; im Februar, März und April kann der mittlere Wasserstand bis 0,5 m unter normal fallen. Die Ströme sind schwach und windabhängig.
 
 ### Aspra
 
@@ -40,13 +40,13 @@ Punta del Corsaro (38°06′N 13°26′E), 3,2 sm südöstlich von Palermo, trä
 
 Der Hafen von Palermo (38°08′N 13°22′E) liegt im Südwestwinkel des Golfs, 1 sm südlich von Punta Arenella; nördlich schließt der Industriehafen mit Werft und Docks an. Landmarken sind die dunkle Theaterkuppel in der Stadtmitte, die Kathedrale mit schwarzer Kuppel dicht südlich davon und ein roter Turm über der Feuerwache. Nachts markiert eine senkrechte Lichterreihe einen Aquädukt in den Hügeln im Südosten. Das Feuer steht auf einem weißen runden Turm am Knick der Außenmole.
 
-Palermo hat einen Verkehrsdienst (Palermo VTS); für Sportboote unter 45 m ist die Teilnahme freiwillig. In den 30 Minuten vor Ankunft und Abfahrt der Linienfähren darf kein Fahrzeug ein- oder auslaufen oder sich im Hafen bewegen; üblich ist das um 06:45, 08:30 und 20:30 Uhr, die Zeiten können abweichen (Stand 2025). Geankert wird 0,5 bis 1 sm vor der Einfahrt auf 46 bis 64 m mit gutem Halt; die Reede ist offen gegen Wind aus N und E. Ankernde halten Hörwache auf UKW-Kanal 10. Liegeplätze für Yachten im Hafen sind hier noch nicht beschrieben.
+Palermo hat einen Verkehrsdienst (Palermo VTS); für Sportboote unter 45 m ist die Teilnahme freiwillig. In den 30 Minuten vor Ankunft und Abfahrt der Linienfähren darf kein Fahrzeug ein- oder auslaufen oder sich im Hafen bewegen; üblich ist das um 06:45, 08:30 und 20:30 Uhr, die Zeiten können abweichen (Stand 2025). Geankert wird 0,5 bis 1 sm vor der Einfahrt auf 46 bis 64 m mit gutem Halt; die Reede ist offen gegen Wind aus N und E. Ankernde halten Hörwache auf UKW-Kanal 10. Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026).
 
 Diga Foranea, Knick Feuer: Fl(4) W 15s, 15 m, 15 sm (Stand 2025).
 
 ### Arenella
 
-Punta Arenella (38°09′N 13°23′E) ist eine felsige Spitze mit einem runden, orangefarbenen Turm, dahinter eine auffällige Häusergruppe; 1 sm westlich steht am Hang das rote Castello Utveggio. Dicht südsüdwestlich der Spitze liegt ein Sportboothafen hinter einer Mole, 0,6 sm südlich ein großer Yachthafen. Liegeplätze, Tiefen und Kanäle beider Häfen sind hier noch nicht beschrieben.
+Punta Arenella (38°09′N 13°23′E) ist eine felsige Spitze mit einem runden, orangefarbenen Turm, dahinter eine auffällige Häusergruppe; 1 sm westlich steht am Hang das rote Castello Utveggio. Dicht südsüdwestlich der Spitze liegt ein Sportboothafen hinter einer Mole, 0,6 sm südlich ein großer Yachthafen. Liegeplätze, Tiefen und UKW-Kanäle beider Häfen sind nicht belegt (Stand 12/2026).
 
 ### Mondello
 
