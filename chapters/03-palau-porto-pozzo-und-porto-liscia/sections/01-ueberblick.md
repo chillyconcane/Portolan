@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Geringe Befunde 23.12.2026:** Feuer Punta Sardegna: Pub. 113 (Nov. 2025) Nr. 8836 führt „Punta Coda Sardegna, island, N. coast“ auf 41°12,4′N 9°21,8′E; Pub. 131 (2025, 12.3, S. 273) setzt Punta Sardegna auf 41°12′N 9°22′E mit einem Feuer auf der Spitze. Zuordnung nach Name und Position, Kennung Fl W 5s, Feuerhöhe 38 m, Tragweite 11 sm in den Text übernommen. Ein Abgleich mit dem italienischen Elenco dei Fari blieb aus, weil er nicht vorliegt. Befund b-002 (Bericht 15.12.) erledigt. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A18.3):** Porto Puddu knapp ergänzt, Quellen ausgeschöpft. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 12.2, PDF-S. 282–283; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`): kein Eintrag für Porto Pollo, Puddu oder Cavalli. Yachtführerangaben (Schutz, Bojenfeld, Steg) nicht übernommen, weil nicht amtlich bestätigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Porto Pozzo
@@ -40,7 +42,7 @@ Porto Liscia ist der beste Ankerplatz dieses Küstenabschnitts. Die Einfahrt lie
 
 ### Porto Puddu
 
-Porto Puddu, auch Porto Pollo, öffnet sich dicht östlich der Penisola Cavalli. Geankert wird auf 8 m über Seegras.
+Porto Puddu, auch Porto Pollo, öffnet sich dicht östlich der Penisola Cavalli, die mit ihrem vorgelagerten Inselchen und den Klippen zugleich die Einfahrt von Porto Liscia im Osten begrenzt. Geankert wird auf 8 m über Seegras. Ein Feuer ist für die Bucht nicht verzeichnet.
 
 ### Punta Sardegna
 
