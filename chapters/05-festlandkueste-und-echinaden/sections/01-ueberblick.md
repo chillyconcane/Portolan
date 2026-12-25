@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Acheloos-Mündung und Echinaden
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Acheloos-Mündung und Echinaden
 

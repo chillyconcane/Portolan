@@ -2,11 +2,11 @@
 id: sec-02-02-nidri-und-syvota-grenzen-der-quelle
 number: '2.2'
 title: Nidri, Syvota und Vasiliki
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Nidri, Syvota und Vasiliki
 

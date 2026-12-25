@@ -2,11 +2,11 @@
 id: sec-04-02-formikoula-und-kabel
 number: '4.2'
 title: Formikoula und Kabel
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Formikoula und Kabel
 

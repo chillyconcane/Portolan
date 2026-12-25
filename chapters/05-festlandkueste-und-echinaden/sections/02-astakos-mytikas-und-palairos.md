@@ -2,11 +2,11 @@
 id: sec-05-02-astakos-mytikas-und-palairos
 number: '5.2'
 title: Astakos, Mytikas und Palairos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Astakos, Mytikas und Palairos
 
