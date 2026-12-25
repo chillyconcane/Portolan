@@ -38,12 +38,12 @@ Am Knick des Nordwellenbrechers steht ein auffälliger, 22 m hoher Turm; das Feu
 
 #### Lotsen und Reeden
 
-Für Fahrzeuge über 500 BRZ ist das Lotsen Pflicht. Die Lotsen sind über UKW-Kanal 14 oder 16 erreichbar und steigen bei 39°25,2′ N 0°15,9′ W über. Die Ankerplätze vor der Einfahrt stehen in der Seekarte: Die Nordreede liegt etwa 3,5 sm ostnordöstlich, die Südreede etwa 3,5 sm südöstlich des Wellenbrechers.
+Für Fahrzeuge ab 500 BRZ ist das Lotsen Pflicht. Die Lotsen sind über UKW-Kanal 14 oder 16 erreichbar und steigen bei 39°25,2′ N 0°15,9′ W über. Die Ankerplätze vor der Einfahrt stehen in der Seekarte: Die Nordreede liegt etwa 3,5 sm ostnordöstlich, die Südreede etwa 3,5 sm südöstlich des Wellenbrechers.
 
 #### Vorsicht
 
-Hafen und Zufahrtskanal versanden. Wind aus NE setzt meist schwere Dünung nach WSW quer über die Einfahrt. Von einem Punkt dicht nördlich des Hafens reicht wegen Seekabeln ein Gebiet mit Anker- und Schleppnetzverbot bis 13 sm seewärts; seine Grenzen stehen in der Seekarte. Von der Mündung des Turia führen Abwasserleitungen bis 2 sm nach OSO.
+Hafen und Zufahrtskanal versanden. Wind aus NO setzt meist schwere Dünung nach WSW quer über die Einfahrt. Von einem Punkt dicht nördlich des Hafens reicht wegen Seekabeln ein Gebiet mit Anker- und Schleppnetzverbot bis 13 sm seewärts; seine Grenzen stehen in der Seekarte. Von der Mündung des Turia führen Abwasserleitungen bis 2 sm nach OSO.
 
 ### Marina Real Juan Carlos I
 
-Die Marina Real Juan Carlos I hat nach Betreiberangaben rund 890 Liegeplätze, davon 818 am Außensteg und 80 im Innenhafen, für Fahrzeuge bis 150 m. Sie meldet sich auf UKW-Kanal 9. Zum Real Club Náutico und zum Hafen für kleine Fahrzeuge im Norden hat das Buch keine Angaben ermittelt.
+Die Marina Real Juan Carlos I hat nach Betreiberangaben rund 890 Liegeplätze, davon 818 am Außensteg und 80 im Innenhafen, für Fahrzeuge bis 150 m. Sie meldet sich auf UKW-Kanal 9. Angaben zum Real Club Náutico und zum Hafen für kleine Fahrzeuge im Norden sind nicht belegt (Stand 12/2026).

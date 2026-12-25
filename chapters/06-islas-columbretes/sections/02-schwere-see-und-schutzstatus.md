@@ -32,7 +32,7 @@ Die kleine, felsige Untiefe liegt etwa 8 sm südwestlich des Feuers auf der Illa
 
 #### Seegang
 
-Wind aus NE wirft in der Umgebung der Columbretes häufig schwere See auf. Vor diesem Küstenabschnitt üben häufig U-Boote.
+Wind aus NO wirft in der Umgebung der Columbretes häufig schwere See auf. Vor diesem Küstenabschnitt üben häufig U-Boote.
 
 #### Meeresschutzgebiet
 
@@ -40,4 +40,4 @@ Um die Columbretes liegt ein Meeresschutzgebiet, in dem Fischen und Ankern verbo
 
 ### Besuchsregeln der Reserve
 
-Die Inseln bilden eine Reserva Natural, die die Generalitat Valenciana verwaltet; die umgebende Reserva Marina von 5.543 ha untersteht dem spanischen Landwirtschafts- und Fischereiministerium. Die freie Fahrt ist in der Reserva Marina erlaubt. Ankern mit dem Anker ist verboten, festgemacht wird nur an den Bojen der Reserve. Bei Illa Grossa liegen nach Angabe eines Veranstalters zehn Bojen für Übernachtungen, dazu drei äußere Bojen bei Illa Grossa, zwei bei La Ferrera und eine bei La Foradada, die nur tagsüber genutzt werden dürfen. Die Bojen lassen sich nicht reservieren, Fahrzeuge der Verwaltung und angemeldete Tauchboote haben Vorrang. Betreten darf man nur Illa Grossa, und zwar von zwei Stunden nach Sonnenaufgang bis zwei Stunden vor Sonnenuntergang und in Begleitung des Reservepersonals. Von Dezember bis Februar ist die Insel für Besucher gesperrt. Tauchen und Sportfischen sind genehmigungspflichtig (Orden ARM/3841/2008).
+Die Inseln bilden eine Reserva Natural, die die Generalitat Valenciana verwaltet; die umgebende Reserva Marina von 5.543 ha untersteht dem spanischen Landwirtschafts- und Fischereiministerium. Die freie Fahrt ist in der Reserva Marina erlaubt. Ankern ist verboten, festgemacht wird nur an den Bojen der Reserve. Nach dem Ministerium (MAPA, Stand Juni 2025) liegen 16 Bojen aus: zehn im Puerto Tofiño an der Illa Grossa, drei westlich der Illa Grossa, eine an La Ferrera und zwei an La Foradada. An La Ferrera und La Foradada darf nicht übernachtet werden (Band Grundlagen, Abschnitt 6.1). Die Bojen lassen sich nicht reservieren, Fahrzeuge der Verwaltung und angemeldete Tauchboote haben Vorrang. Betreten darf man nur Illa Grossa, und zwar von zwei Stunden nach Sonnenaufgang bis zwei Stunden vor Sonnenuntergang und in Begleitung des Reservepersonals. Von Dezember bis Februar ist die Insel für Besucher gesperrt. Tauchen und Sportfischen sind genehmigungspflichtig (Orden ARM/3841/2008).

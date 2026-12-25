@@ -44,4 +44,4 @@ Auf dem Kopf des Ostwellenbrechers steht ein 27 m hohes Bauwerk; das Feuer zeigt
 
 #### Lotsen und Reede
 
-Für Fahrzeuge über 500 BRZ ist das Lotsen Pflicht; die Lotsen sind über UKW-Kanal 16 oder 74 erreichbar. Östlich des Kopfs des Ostwellenbrechers ankert man auf 11 bis 13 m bei mäßigem Haltegrund. Die Reede ist völlig offen; bei aufkommendem Schlechtwetter geht man besser in See.
+Für Fahrzeuge ab 500 BRZ ist das Lotsen Pflicht; die Lotsen sind über UKW-Kanal 16 oder 74 erreichbar. Östlich des Kopfs des Ostwellenbrechers ankert man auf 11 bis 13 m bei mäßigem Haltegrund. Die Reede ist völlig offen; bei aufkommendem Schlechtwetter geht man besser in See.
