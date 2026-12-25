@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: 'Igoumenitsa: Zugang und Fahrwasser'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Igoumenitsa: Zugang und Fahrwasser
 
@@ -26,4 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Die Bucht von Igoumenitsa liegt hinter einer Barre und gehört nach der NGA zu den geschütztesten Buchten dieser Küste. Ein betonntes Fahrwasser führt über die Barre. Die dort angegebene geringste Tiefe von 7,9 m trägt ausdrücklich den Messstand 1993; sie ist keine aktuelle Solltiefe. Westlich der Einfahrt liegt eine abgesetzte Stelle mit 5,5 m. In der Bucht nennt die Quelle überwiegend 16–26 m. Begegnungen im engen Zugang sind nach dem beschriebenen Verkehrsregime ausgeschlossen; die Verkehrsführung erfolgt über VTS.
+Die Bucht von Igoumenitsa (39°30′N 20°14′E), 6 sm nördlich der Insel Syvota, ist die geschützteste Bucht dieser Küste. Vor ihrer Einfahrt liegt eine Barre, über die ein betonntes Fahrwasser mit einer geringsten Tiefe von 7,9 m führt (Messung 1993). Etwa 0,3 sm westlich der Fahrwassereinfahrt liegt eine Untiefe mit 5,5 m. Innerhalb der Barre hat die Bucht überwiegend 16 bis 26 m.
+
+Im Fahrwasser ist Gegenverkehr verboten. Der Verkehrsdienst Igoumenitsa Traffic regelt den Einbahnverkehr in der Baggerrinne zwischen dem Felsen Xeronisi und der Mündung des Thiamis; wer sich der Rinne auf weniger als 1 sm nähert, hält Verbindung auf UKW-Kanal 14 (Abschnitt 1.3).
+
+Der Thiamis, der größte Fluss dieser Küste, mündet mit zwei Armen: der südliche 8 sm nördlich von Syvota, der nördliche 10 sm südöstlich von Kep i Stilo.

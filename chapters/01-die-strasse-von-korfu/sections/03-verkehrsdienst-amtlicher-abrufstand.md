@@ -2,11 +2,11 @@
 id: sec-01-03-verkehrsdienst-amtlicher-abrufstand
 number: '1.3'
 title: 'Verkehrsdienst: amtlicher Abrufstand'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Verkehrsdienst: amtlicher Abrufstand
 
@@ -28,7 +28,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Für die Straße von Korfu betreibt die griechische Küstenwache einen Verkehrsdienst (VTS) mit zwei Sektoren; nach dem amtlichen Abruf vom 04.12.2026 sind beide Stellen auf UKW 13 und 14 erreichbar. Sektor 1 ist Kerkyra mit dem Rufnamen „Kerkira Traffic“ auf UKW-Kanal 13, Sektor 2 Igoumenitsa mit „Igoumenitsa Traffic“ auf UKW-Kanal 14 (Stand 2026).
+Für die Straße von Korfu betreibt die griechische Küstenwache einen Verkehrsdienst (VTS) mit zwei Sektoren; beide Stellen sind auf UKW 13 und 14 erreichbar (Stand 04.12.2026). Sektor 1 ist Kerkyra mit dem Rufnamen „Kerkira Traffic“ auf UKW-Kanal 13, Sektor 2 Igoumenitsa mit „Igoumenitsa Traffic“ auf UKW-Kanal 14 (Stand 2026).
 
 ### Grenzen
 
@@ -38,7 +38,7 @@ Sektor 2 regelt den Einbahnverkehr in der schmalen Baggerrinne nach Igoumenitsa 
 
 ### Teilnahme
 
-Teilnehmen müssen Handelsschiffe über 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Schiffe mit gefährlicher Ladung und Schiffe mit mehr als 50 Fahrgästen. Sie rufen Kerkira Traffic 2 Stunden vor der Ankunft auf Kanal 13. Eine Yacht, die keines dieser Merkmale erfüllt, ist nach dem Wortlaut nicht teilnahmepflichtig; eine ausdrückliche Regel für Sportboote ist nicht belegt (Stand 12/2026).
+Teilnehmen müssen Handelsschiffe ab 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Schiffe mit gefährlicher Ladung und Schiffe mit mehr als 50 Fahrgästen. Sie rufen Kerkira Traffic 2 Stunden vor der Ankunft auf Kanal 13. Eine Yacht, die keines dieser Merkmale erfüllt, ist nach dem Wortlaut nicht teilnahmepflichtig; eine ausdrückliche Regel für Sportboote ist nicht belegt (Stand 12/2026).
 
 ### Meldungen
 

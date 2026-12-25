@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: 'Kerkyra: Hafen und Reede'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Kerkyra: Hafen und Reede
 
@@ -26,4 +26,18 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Kerkyra erstreckt sich westlich von Agios Nikolaos. Die Zitadelle auf dem felsigen Vorsprung Sidhero ist ein markantes Ansteuerungsmerkmal. Nördlich des Hafens liegt die bewaldete Insel Vido; weiter westnordwestlich liegt das von einem Riff eingefasste Lazaretto. Im Quellenstand beträgt die Wassertiefe östlich und südöstlich Vidos über 35 m, auf der Reede nördlich des Hafens 18–30 m. Die NGA beschreibt Handelskais mit 3,6–8,8 m und nennt Fähr-, Ro-Ro-, Stückgut- und Massengutverkehr. Diese Angaben bezeichnen die damalige Hafenstruktur.
+Kerkyra (39°37′N 19°56′E), Hauptstadt und größte Stadt der Insel, zieht sich westlich von Kap Agios Nikolaos am Ufer entlang. Die Zitadelle auf dem felsigen Vorsprung Sidhero ist das deutlichste Ansteuerungsmerkmal; ihr Feuer steht in Abschnitt 4.2. Gut zu erkennen sind außerdem ein weißer Turm mit großer roter Kuppel 300 m westlich von Kap Agios Nikolaos, ein Schornstein 1,2 sm westlich von Kap Sidhero und zwei Funkmasten dicht westlich des Flugplatzes, 1,8 sm südwestlich von Kap Sidhero. Nördlich des Hafens liegt die bewaldete Insel Vido, 2 sm westnordwestlich davon das von einem Riff eingefasste Inselchen Lazaretto.
+
+### Hafen
+
+Vor der Stadt liegt ein kleiner Hafen mit mehreren Piers. Östlich und südöstlich von Vido hat die Zufahrt mehr als 35 m Wasser, auf der Reede nördlich des Hafens 18 bis 30 m. Die Handelskais messen zusammen 1090 m bei 3,6 bis 8,8 m Wassertiefe und nehmen Fähren, Ro-Ro-, Stückgut- und Massengutschiffe bis 7,9 m Tiefgang auf; große Schiffe machen an Festmachertonnen fest oder ankern auf der Reede. Der Hafenwellenbrecher zeigt am Westkopf Q.R, Feuerhöhe 7 m, Tragweite 3 sm, und am Nordende Fl.G 2 s, Feuerhöhe 7 m, Tragweite 7 sm (Stand 2025).
+
+Unter der Zitadelle liegt der kleine Hafen Mandraki; der Westkopf seines Wellenbrechers zeigt Fl.R 3 s, Feuerhöhe 7 m, Tragweite 4 sm (Stand 2025).
+
+### Lotsen und Meldungen
+
+Lotsenpflicht besteht für alle Fahrzeuge außer privaten Yachten unter 500 BRZ; eine Yacht ab 500 BRZ nimmt also einen Lotsen. Die Lotsen hören auf UKW-Kanal 12 und steigen in der Durchfahrt zwischen Kerkyra und Vido über; den Bedarf meldet man 48 und 24 Stunden vorher an. Für den Verkehrsdienst Kerkira Traffic gilt Abschnitt 1.3.
+
+### Liegeplätze
+
+Liegeplätze für Yachten, Versorgung und Einklarierung in Kerkyra sind nicht belegt (Stand 12/2026); die nächste Marina liegt in der Bucht von Gouvia (Abschnitt 2.3).

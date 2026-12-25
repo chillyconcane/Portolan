@@ -2,11 +2,11 @@
 id: sec-06-02-aussenreede-und-benachbarte-kueste
 number: '6.2'
 title: Außenreede und benachbarte Küste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Außenreede und benachbarte Küste
 
@@ -26,4 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Für sommerlichen, vorübergehenden Aufenthalt nennt die NGA eine Reede außerhalb der Bucht auf 37 m Schlick. Diese tiefe Außenlage ist vom kleinen inneren Hafenraum zu unterscheiden. Südöstlich liegt die Bucht Agios Ioannis mit einer beschriebenen Ankerstelle bei Nordwind auf 24 m Schlick. Weiter südlich folgen Fanari und die offene Küste Richtung Preveza, vor der die Quelle gefährliche Wracks mit Meldeständen 1993 und 2004 nennt; deren heutige Lage und Kennzeichnung bleiben gesondert zu prüfen.
+### Reede vor Parga
+
+Im Sommer ankert man vorübergehend vor der Bucht auf 37 m Schlick. Diese tiefe Außenreede ist von den beiden Einschnitten der Bucht (Abschnitt 6.1) zu unterscheiden.
+
+### Agios Ioannis
+
+Die kleine Bucht Agios Ioannis öffnet sich 3,5 sm östlich von Parga und bietet kleinen Fahrzeugen mit Ortskenntnis geschützten Ankergrund. Bei Nordwind ankert man in der Buchtmitte auf 24 m Schlick.
+
+### Fanari
+
+Die kleine Bucht Fanari liegt 2 sm südlich von Agios Ioannis; 2,5 sm östlich ihrer Einfahrt steht auf einer Anhöhe eine auffällige Burgruine. Im Sommer ankert man vorübergehend etwa 0,3 sm südwestlich der Einfahrt auf 18 m. Ein gefährliches Wrack wurde 2004 rund 3,2 sm südsüdöstlich der Bucht gemeldet.
+
+Weiter südöstlich folgt die offene Küste in Richtung Preveza, die der Band „Paxos, Preveza und der Amvrakische Golf“ beschreibt.

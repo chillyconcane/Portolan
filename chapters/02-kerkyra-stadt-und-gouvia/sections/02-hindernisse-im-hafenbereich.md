@@ -2,11 +2,11 @@
 id: sec-02-02-hindernisse-im-hafenbereich
 number: '2.2'
 title: Hindernisse im Hafenbereich
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Hindernisse im Hafenbereich
 

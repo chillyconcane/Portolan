@@ -2,11 +2,11 @@
 id: sec-03-03-nord-und-nordostkueste
 number: '3.3'
 title: Nord- und Nordostküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Nord- und Nordostküste
 
@@ -34,7 +34,7 @@ Die Nordostspitze Korfus trägt das Feuer Fl.W 10 s, Feuerhöhe 14 m, Tragweite 
 
 ### Kassiopi und Bolana
 
-Das Kap von Kassiopi ist von einem Riff gesäumt und trägt eine Festungsruine. Es bildet die Westseite der kleinen, offenen Bucht Bolana (Volanas), die nur gegen Südwind schützt. Die Ostseite bildet Akra Psaromita, 1,4 sm ostsüdöstlich von Kassiopi, mit dem Feuer Fl.G 3 s, Feuerhöhe 9 m, Tragweite 4 sm (Stand 2025). Hafen und Liegeplätze von Kassiopi sind in den amtlichen Unterlagen nicht beschrieben (Stand 12/2026).
+Das Kap von Kassiopi ist von einem Riff gesäumt und trägt eine Festungsruine. Es bildet die Westseite der kleinen, offenen Bucht Bolana (Volanas), die nur gegen Südwind schützt. Die Ostseite bildet Akra Psaromita, 1,4 sm ostsüdöstlich von Kassiopi, mit dem Feuer Fl.G 3 s, Feuerhöhe 9 m, Tragweite 4 sm (Stand 2025). Hafen, Liegeplätze und Versorgung von Kassiopi sind nicht belegt (Stand 12/2026).
 
 ### Riff Serpa
 

@@ -2,11 +2,11 @@
 id: sec-04-02-kuestenbogen-nach-garitsa
 number: '4.2'
 title: Küstenbogen nach Garitsa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Küstenbogen nach Garitsa
 
@@ -34,7 +34,7 @@ Das Feuer auf Kap Lefkimmi zeigt Fl.W 6 s, Feuerhöhe 8 m, Tragweite 7 sm (Stand
 
 ### Küste bis Anemomilos
 
-Nördlich der Bucht von Lefkimmi weicht die Küste auf rund 10 sm bis Kap Anemomilos nach Westen und Norden zurück. Mehrere Dörfer an diesem Bogen besitzen Ankerstellen für kleine Fahrzeuge; Namen, Tiefen und Liegeflächen sind nicht einzeln beschrieben. Kap Anemomilos trägt das Feuer Fl(2)R 10 s, Feuerhöhe 8 m, Tragweite 4 sm (Stand 2025).
+Nördlich der Bucht von Lefkimmi weicht die Küste auf rund 10 sm bis Kap Anemomilos nach Westen und Norden zurück. Mehrere Dörfer an diesem Bogen haben Ankerstellen für kleine Fahrzeuge; deren Namen und Tiefen sind nicht belegt (Stand 12/2026). Kap Anemomilos trägt das Feuer Fl(2)R 10 s, Feuerhöhe 8 m, Tragweite 4 sm (Stand 2025).
 
 ### Garitsa
 

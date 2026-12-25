@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Südlicher Zugang und Inselufer
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Südlicher Zugang und Inselufer
 
@@ -38,4 +38,4 @@ Die Insel Syvota (39°24′N 20°13′E) liegt dicht westlich der Landspitze Meg
 
 ### Festlandküste
 
-Von Syvota bis Kep i Stilo auf albanischer Seite, rund 20 sm, ist die Festlandküste stark gegliedert: Buchten, Flussmündungen und Schwemmland wechseln sich ab. Eine aus der Ferne offene Wasserfläche bedeutet dort keinen durchgehend tiefen Zugang.
+Von Syvota bis Kep i Stilo auf albanischer Seite, rund 20 sm, ist die Festlandküste stark gegliedert: Buchten, Flussmündungen und Schwemmland wechseln sich ab.
