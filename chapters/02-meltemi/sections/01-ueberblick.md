@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Überblick
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.1 Überblick
@@ -21,6 +21,8 @@ Bedeutung für die Sommerplanung, Unterschied zu den Kykladen, Fallböen an hohe
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Ausbau 25.12.2026 (A14.3):** Abschnitt zum Ausbau wieder geöffnet; Aussagen eigenständig formuliert eingearbeitet (Einordnung als Etesien, Namen, mittlere Stärke, Beständigkeit, Wetter, Düsenwirkung mit Verweisen auf 2.2 bis 2.4). Belege: NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), Mittelmeer, Regionalwinde Nr. 10 „Etesians“, PDF-S. 452 (gedruckt S. 440); Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) 17.6. Nicht übernommen: antike 40-Tage-Überlieferung, allgemeiner Tagesgang der Seebrise (steht in 2.2). Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Quellenreferat aus dem Text genommen. Keine Freigabe.
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-nordaegaeis-grundlagen.yml.
@@ -29,4 +31,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Auch in der Nordägäis ist der Meltemi der Wind, nach dem sich die Sommerplanung richtet. Er weht hier oft etwas weniger regelmäßig als in den Kykladen, kann aber ebenso kräftig werden, und an den hohen Inseln und Halbinseln fällt er in heftigen Böen herab. Sein alter Name ist Etesien.
+Auch in der Nordägäis ist der Meltemi der Wind, nach dem sich die Sommerplanung richtet. Er gehört zu den Etesien, den vorherrschenden Sommerwinden des östlichen Mittelmeers, die vor allem über der Ägäis aus Nord bis Nordwest wehen. Etesien ist der griechische Name, Meltem der türkische; in der Adria entspricht ihm der Maestro.
+
+Im Sommer weht er sehr beständig. Über das östliche Mittelmeer gemittelt erreicht er 3 bis 4 Bft, gemeldet wurden gelegentlich 5 bis 6; in der Ägäis wird er oft kräftiger, Werte zu Stärke und Tagesgang im Revier stehen in 2.2. Die Luft ist trocken und eher kühl, der Himmel klar und die Sicht gut. Quellwolken bilden sich erst, wenn der Wind eine längere Strecke über See zurückgelegt hat.
+
+In der Nordägäis weht er oft etwas weniger regelmäßig als in den Kykladen, kann aber ebenso kräftig werden. In schmalen Durchfahrten zwischen Inseln und Küsten nimmt er durch die Düsenwirkung deutlich zu (siehe 2.3), und an den hohen Inseln und Halbinseln fällt er in heftigen Böen herab (siehe 2.4).
