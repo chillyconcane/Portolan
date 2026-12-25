@@ -24,10 +24,18 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 4.26, S. 90 geprüft: Cabo Vermey rötlich und kahl, Punta de Amer niedrig mit altem Kastell, Bahia de Artà mit Ankermöglichkeit für Ortskundige bei SW bis NW, Porto Cristo für kleine Fahrzeuge und Yachten; stimmt überein. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
 
+**Lektorat A.4 (Ausführlichkeit) 25.12.2026:** Quellennennungen („Die NGA nennt“, „nach den NGA-Unterlagen“) und interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Orte als Unterabschnitte; Bucht von Artà und Porto Cristo (Feuer Nr. 5136, 5140) ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 4.26, PDF-S. 105; Feuer Pub. 113 (Nov. 2025). Keine Freigabe.
+
 ## Manuskript
 
-Südlich des Kaps folgen das kahle, rötliche Cap Vermell und die niedrige Punta de n’Amer mit einem alten Kastell. Für die Bucht von Artà nennt die NGA bei Winden zwischen Südwest und Nordwest Ankermöglichkeiten für ortskundige Fahrzeuge. Porto Cristo liegt in einer eingeschnittenen Bucht und dient nach den NGA-Unterlagen vorwiegend kleinen Fahrzeugen und Yachten. Diese knappe Nennung trägt keine heutigen Tiefen- oder Versorgungsangaben.
+### Cabo Vermey und Punta de n’Amer
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Cabo Vermey, 3,8 sm südsüdwestlich von Cabo Pera, ist rötlich, hoch, kahl und klippig und von zwei Turmruinen überragt. Die Punta de n’Amer, 5 sm südwestlich davon, ist niedrig und trägt ein altes Kastell.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Bucht von Artà
+
+Die Bucht von Artà liegt zwischen der Punta de n’Amer und dem 3,5 sm nordnordöstlich gelegenen Cap des Pinar, einem dunklen Ausläufer der Sierra de Son Jordi. Bei Winden zwischen Südwest und Nordwest ankern ortskundige Fahrzeuge dort: Der beste Platz liegt auf 16 bis 25 m über Sand und Seegras im Nordteil der Bucht, ein weiterer auf 10 bis 15 m im Nordwestteil.
+
+### Porto Cristo
+
+Porto Cristo, 3,7 sm südwestlich der Punta de n’Amer, liegt in einer eingeschnittenen Bucht und dient vorwiegend kleinen Fahrzeugen und Yachten. Das Feuer am Eingang zeigt Fl.W 5 s, 20 m, 7 sm, der Kopf der Mole Fl.(3)R 10 s, 5 m, 3 sm (Stand 2025). Heutige Tiefen- oder Versorgungsangaben liegen nicht vor.
