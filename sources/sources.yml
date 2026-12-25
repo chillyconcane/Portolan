@@ -492,3 +492,17 @@ references:
   note: Nicht amtlich; Strom- und Wasserpreise Hafenfonds Chania, Stand November 2026, nur als Hinweis.
   gw:
     kind: web
+- id: src-web-gyaros-story
+  type: webpage
+  title: Gyaros – Präsidialdekret Meeresschutzgebiet
+  author:
+  - literal: Gyaros Story
+  URL: https://gyaros-story.gr/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Projektseite zum Dekret; Zonen und Auflagen, nicht der Dekrettext.
+  gw:
+    kind: web

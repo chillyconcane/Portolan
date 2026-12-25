@@ -17,7 +17,7 @@ Die Einreise der Besatzung im Schengen-Raum und das Ein- und Ausreisesystem EES 
 
 ## Kurzbeschreibung
 
-Schengen-Raum ohne Grenzkontrolle innerhalb; Drittstaatler reisen in Häfen mit Grenzkontrollstelle ein; EES seit 10. April 2026 mit Fingerabdruck und Gesichtsbild statt Stempel; Ablauf in Dodekanes-Häfen hier noch nicht beschrieben.
+Schengen-Raum ohne Grenzkontrolle innerhalb; Drittstaatler reisen in Häfen mit Grenzkontrollstelle ein; EES seit 10. April 2026 mit Fingerabdruck und Gesichtsbild statt Stempel; Ablauf in Dodekanes-Häfen nicht belegt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,4 +31,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Griechenland gehört zum Schengen-Raum. Wer aus einem anderen Schengen-Staat kommt, durchläuft keine Grenzkontrolle. Besatzungsmitglieder aus Staaten außerhalb des Schengen-Raums reisen in einem Hafen mit Grenzkontrollstelle ein und brauchen gegebenenfalls ein Visum.
 
-Seit dem 10. April 2026 arbeitet das Ein- und Ausreisesystem der EU (EES) im gesamten Schengen-Raum ohne Einschränkung. Reisende mit Pass eines Drittstaats werden an der Außengrenze elektronisch mit Fingerabdrücken und Gesichtsbild erfasst, der Passstempel entfällt. Vorab anmelden muss man sich nicht, eine Gebühr gibt es nicht; wer die Erfassung ablehnt, kann zurückgewiesen werden. Im Revier betrifft das vor allem Besatzungen, die aus der Türkei kommen oder dorthin fahren. Wie die Erfassung in den Häfen des Dodekanes für Yachtbesatzungen abläuft, ist hier noch nicht beschrieben.
+Seit dem 10. April 2026 arbeitet das Ein- und Ausreisesystem der EU (EES) im gesamten Schengen-Raum ohne Einschränkung. Reisende mit Pass eines Drittstaats werden an der Außengrenze elektronisch mit Fingerabdrücken und Gesichtsbild erfasst, der Passstempel entfällt. Vorab anmelden muss man sich nicht, eine Gebühr gibt es nicht; wer die Erfassung ablehnt, kann zurückgewiesen werden. Im Revier betrifft das vor allem Besatzungen, die aus der Türkei kommen oder dorthin fahren. Wie die Erfassung in den Häfen des Dodekanes für Yachtbesatzungen abläuft, ist nicht belegt (Stand 12/2026).

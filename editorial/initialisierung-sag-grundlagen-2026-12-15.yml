@@ -4,8 +4,7 @@ befunde:
   abschnitt: sec-02-02-zeit-und-richtung
   art: fakt
   schweregrad: gering
-  befund: Windangaben (Stärke, Tagesgang, Monate) nur gegen die Seehandbuchausgabe 2020 und Revierportale abgeglichen, nicht
-    gegen die Ausgabe 2026.
+  befund: Windangaben (Stärke, Tagesgang, Monate) nur gegen die Seehandbuchausgabe 2020 und Revierportale abgeglichen, nicht gegen die Ausgabe 2026.
   richtung: Abschnitte 2 bis 4 gegen Pub. 132 (2026) prüfen und Stellen belegen.
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132, 17. Aufl. 2026, bestätigt nur Teile des Abschnitts: stetiger Nordwest im Sommer um Rhodos (Abschn. 6.2), Nordwind im Kafireas-Kanal besonders von Mai bis September und auch von November bis März (14.27), Nordwest als fast einziger sommerlicher Störwind an Kretas Nordküste, nach Westen schwächer, aber nie ganz verschwindend (6.16). Die Stärkeangaben (20 bis 25 kn, 7 bis 8 Bft, See bis 4 m), der Tagesgang und die Dauer bis zu zehn Tagen stehen in keiner vorhandenen amtlichen Quelle. Entschieden 24.12.2026 (Peter, Variante A): Bezug auf die Seehandbuchausgabe 2020 auf Pub. 132 (17. Aufl. 2026) umgestellt, ebenso der Kapitelvermerk. Stärke, Tagesgang und Dauer stützen sich weiter nur auf Revierportale; das steht im Recherchevermerk des Abschnitts.'
   status: erledigt
@@ -46,16 +45,16 @@ befunde:
   schweregrad: wesentlich
   befund: Kosten und Ausstellung des DEKPA nicht belegt; Bußgeldangaben zum Transit Log nur aus Berichten.
   richtung: Amtliche Angaben der Zollverwaltung zu DEKPA und Transit Log mit Datum einarbeiten.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis: AADE-Broschüre eTEPAI (aade.gr): Bußgeld bei Nichtzahlung der TEPAI 190 € (7 bis 8 m), 300 € (8 bis 10 m), 400 € (10 bis 12 m), 1.100 € (über 12 m); DEKPA und Transit Log setzen die Zahlung der TEPAI voraus. Nicht ermittelt: amtliche DEKPA-Gebühr und Bußgelder zum Transit Log."
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Teilergebnis: AADE-Broschüre eTEPAI (aade.gr): Bußgeld bei Nichtzahlung der TEPAI 190 € (7 bis 8 m), 300 € (8 bis 10 m), 400 € (10 bis 12 m), 1.100 € (über 12 m); DEKPA und Transit Log setzen die Zahlung der TEPAI voraus. Nicht ermittelt: amtliche DEKPA-Gebühr und Bußgelder zum Transit Log. | A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-007
   abschnitt: sec-06-07-wechsel-zwischen-griechenland-und-der-tuerkei
   art: fakt
   schweregrad: wesentlich
-  befund: Amtliche Liste der Einreisehäfen mit Grenzkontrolle im Dodekanes fehlt; Folgen eines kurzen Türkei-Abstechers für
-    TEPAI, DEKPA und Transit Log ungeklärt.
+  befund: Amtliche Liste der Einreisehäfen mit Grenzkontrolle im Dodekanes fehlt; Folgen eines kurzen Türkei-Abstechers für TEPAI, DEKPA und Transit Log ungeklärt.
   richtung: Bei Hafenpolizei oder amtlicher Stelle klären und mit Datum eintragen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-008
   abschnitt: sec-07-03-archaeologische-schutzzone-delos
   art: fakt
@@ -70,5 +69,5 @@ befunde:
   schweregrad: wesentlich
   befund: Auflagen für Yachten im Meeresschutzgebiet Gyaros und Stand des Meeresnationalparks Südägäis nicht belegt.
   richtung: Dekret Gyaros und Stand des Nationalparks prüfen, Zonen und Ankerregeln eintragen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis: Gyaros (Projektseite gyaros-story.gr zum Präsidialdekret, eKathimerini): strenge Schutzzone bis 0,25 sm vom Ufer, Durchfahrt von Sportbooten nicht erlaubt; Zone bis 3 sm: Fischen verboten, Durchfahrt motorisierter Fahrzeuge erlaubt, Ankern nur an Ökomooringen. Dekrettext (FEK) nicht gelesen. Nicht ermittelt: Stand des Meeresnationalparks Südägäis."
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Teilergebnis: Gyaros (Projektseite gyaros-story.gr zum Präsidialdekret, eKathimerini): strenge Schutzzone bis 0,25 sm vom Ufer, Durchfahrt von Sportbooten nicht erlaubt; Zone bis 3 sm: Fischen verboten, Durchfahrt motorisierter Fahrzeuge erlaubt, Ankern nur an Ökomooringen. Dekrettext (FEK) nicht gelesen. Nicht ermittelt: Stand des Meeresnationalparks Südägäis. | A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'

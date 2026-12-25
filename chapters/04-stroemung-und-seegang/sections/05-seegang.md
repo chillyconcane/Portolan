@@ -17,7 +17,7 @@ Die typische See bei Meltemi und im Winter beschreiben.
 
 ## Kurzbeschreibung
 
-Kurze steile See bei Meltemi, am stärksten bei Wind gegen Strom und in Düsen; Tristoma im Sommer kaum anzulaufen; Schwell bei Kap Mavromouri; im Winter schwerste See an der Südküste Kretas und der Westseite von Rhodos.
+Kurze steile See bei Meltemi, am stärksten bei Wind gegen Strom und in Düsen; Tristomo im Sommer kaum anzulaufen; Schwell bei Kap Mavromouri; im Winter schwerste See an der Südküste Kretas und der Westseite von Rhodos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der Meltemi baut zwischen den Inseln eine kurze, steile See auf, die gegenan mühsam und für kleine Yachten zermürbend ist. Am stärksten ist sie, wo Wind und Strom gegeneinander laufen, und in Düsen zwischen hohen Inseln. Selbst der sonst ausgezeichnet geschützte Naturhafen von Tristoma im Nordwesten von Karpathos ist von Juni bis Mitte September meist nicht anzulaufen, weil der Nordwest vor seiner Einfahrt ständig schwere See und starken Strom erzeugt. An der Nordwestseite der Akrotiri-Halbinsel bei Kap Mavromouri, nordöstlich von Chania, steht bei starkem Nordwind schwerer Schwell.
+Der Meltemi baut zwischen den Inseln eine kurze, steile See auf, die gegenan mühsam und für kleine Yachten zermürbend ist. Am stärksten ist sie, wo Wind und Strom gegeneinander laufen, und in Düsen zwischen hohen Inseln. Selbst der sonst ausgezeichnet geschützte Naturhafen von Tristomo im Nordwesten von Karpathos ist von Juni bis Mitte September meist nicht anzulaufen, weil der Nordwest vor seiner Einfahrt ständig schwere See und starken Strom erzeugt. An der Nordwestseite der Akrotiri-Halbinsel bei Kap Mavromouri, nordöstlich von Chania, steht bei starkem Nordwind schwerer Schwell.
 
 Im Winter bringt Wetter aus Süd und West die schwerste See an die Südküste Kretas und die Westseite von Rhodos (siehe Kapitel 3). Die Westseite von Rhodos ist im Sommer bei Westwind und im Winter bei Wind zwischen Nordwest und Südost kaum anzulaufen.
