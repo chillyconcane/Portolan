@@ -28,7 +28,7 @@ Der Golf von Fethiye (Fethiye Körfezi, 36°40′N 29°00′E) öffnet sich zwis
 
 ### İblis Burnu
 
-Der hohe İblis Burnu (Ilbız Burnu, 36°33′N 29°01′E), das Westende einer unregelmäßig geformten Halbinsel, ist die östliche Eingangsspitze; sein Gittermast zeigt Fl(2) W 5s, 23 m, 10 sm (Stand 2025). Südlich davor liegt der Karacaören-Felsen, bezeichnet durch ein südliches Kardinalzeichen mit VQ(6)+LFl W 10s (Stand 2025). Zwischen dem İblis Burnu und dem Şahin Burnu, 5 sm nordnordöstlich, schneiden zwei kleine offene Buchten vor hohen Kliffs ein; der Vorsprung zwischen ihnen steigt zu einem auffälligen, 529 m hohen Gipfel an.
+Der hohe İblis Burnu (Ilbız Burnu, 36°33′N 29°01′E), das Westende einer unregelmäßig geformten Halbinsel, ist die östliche Eingangsspitze; sein Gittermast zeigt Fl(2) W 5s, 23 m, 10 sm (Stand 2025). Etwa 2,3 sm ostsüdöstlich liegt der Karacaören-Felsen, bezeichnet durch ein südliches Kardinalzeichen mit VQ(6)+LFl W 10s (Stand 2025). Zwischen dem İblis Burnu und dem Şahin Burnu, 5 sm nordnordöstlich, schneiden zwei kleine offene Buchten vor hohen Kliffs ein; der Vorsprung zwischen ihnen steigt zu einem auffälligen, 529 m hohen Gipfel an.
 
 ### Kurdoğlu Burnu
 
@@ -36,4 +36,4 @@ Der Kurdoğlu Burnu, die westliche Eingangsspitze, hat vorgelagerte Felsen; er i
 
 ### Peksimet Adası
 
-Das 26 m hohe, steile Inselchen Peksimet Adası (36°34′N 28°50′E) liegt 1,7 sm südwestlich des Kurdoğlu Burnu; zwischen ihm und dem Festland sind die Tiefen unregelmäßig. Ein weißer Betonturm zeigt Fl W 10s, 35 m, 12 sm (Stand 2025).
+Das 26 m hohe, steile Inselchen Peksimet Adası (36°34′N 28°50′E) liegt 1,7 sm südwestlich des Kurdoğlu Burnu; zwischen ihm und dem Festland sind die Tiefen unregelmäßig. Ein Gittermast zeigt Fl W 10s, 35 m, 12 sm (Stand 2025).

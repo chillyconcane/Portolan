@@ -26,8 +26,14 @@ Stadt auf felsiger Anhöhe mit Minarett und rotem Hügel; 305-m-Kai für Kreuzfa
 
 ### Marmaris
 
-Marmaris (36°51′N 28°16′E) steht auf einer felsigen Anhöhe am Kopf der Bucht, mit einem auffälligen Minarett im Nordteil und dicht nördlich davon einem roten, 66 m hohen Hügel. 1,7 sm südwestlich der Stadt fällt ein Hotel auf. Vor der Stadt liegt ein kleiner Hafen; ein 305 m langer Kai mit 11 m Wassertiefe dient großen Fahrgastschiffen. Die Wellenbrecher der Häfen an der Nordseite der Bucht sind befeuert, unter anderem Fl G 4s und Fl(2) R 6s am Stadthafen und Fl(2) G am äußeren Wellenbrecher von Delihurma (Stand 2025).
+Marmaris (36°51′N 28°16′E) steht auf einer felsigen Anhöhe am Kopf der Bucht, mit einem auffälligen Minarett im Nordteil und dicht nördlich davon einem roten, 66 m hohen Hügel. 1,7 sm südwestlich der Stadt fällt ein Hotel auf. Vor der Stadt liegt ein kleiner Hafen; ein 305 m langer Kai mit 11 m Wassertiefe dient großen Fahrgastschiffen. Am Stadthafen zeigt der Westwellenbrecher Fl R 4s, 7 m, 3 sm, der Südwellenbrecher Fl G 4s, 9 m, 3 sm und der Nordwellenbrecher Fl(2) R 6s, 6 m, 3 sm; an der West- und der Ostseite der Stadt stehen gelbe Feuer Fl(4) Y 12s und Fl(4) Y 10s, 7 m, 3 sm. Der äußere Wellenbrecher von Delihurma trägt Fl(2) G 4s, der innere Fl(2) R 4s, je 6 m, 3 sm (Stand 2025).
+
+### Lotsen, Funk und Ankerplätze
 
 Für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) und türkische ab 1.000 BRZ besteht Lotsenpflicht. Der Lotse steigt außen bei 36°47,0′N 28°16,6′E oder innen bei 36°49,5′N 28°15,9′E über; man ruft ihn eine Stunde vor Ankunft als „Marmaris Pilot“ auf UKW 14 oder 16, die Ankunftszeit geht 24 Stunden vorher an den Hafen. Der Hafen hört auf UKW 16.
 
 Südöstlich des Kais liegen drei frei nutzbare Ankerplätze: 36°50,1′N 28°17,1′E, 36°49,7′N 28°17,1′E und 36°50,7′N 28°16,0′E.
+
+### Marinas
+
+Nach Angaben von Fremdseiten (nicht amtlich) bietet die Netsel Marina (Setur) 701 Liegeplätze mit 3,5 bis 18 m Wassertiefe für Yachten bis 90 m Länge und hört auf UKW 72 „Port Marmaris“; die Albatros Marina hat 44 Plätze und hört auf UKW 73. Angaben zur Marmaris Yacht Marina und zu den übrigen Marinas sind nicht belegt (Stand 12/2026).

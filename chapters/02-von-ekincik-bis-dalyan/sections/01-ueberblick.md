@@ -36,7 +36,7 @@ Die 100 m hohe, steile Insel Yılancık Adası liegt 1,8 sm südöstlich des Tur
 
 ### Köyceğiz Limanı
 
-Der Köyceğiz Limanı (36°48′N 28°35′E) ist eine offene Bucht mit großen Tiefen, die kleinen Fahrzeugen im oberen Teil sicheren Ankergrund bietet. Er öffnet sich zwischen der Insel Delikada dicht südlich einer Spitze und dem Kızıl Burun, 2,7 sm westsüdwestlich; der Kukuç Burnu liegt 1,9 sm westlich des Kızıl Burun. Auf Delikada zeigt ein 6 m hoher weißer Turm Fl(2) W 5s, 35 m, 8 sm (Stand 2025). Im Sommer ankert man gut vor Delikada auf 5 bis 16 m über Sand und Schlamm.
+Der Köyceğiz Limanı (36°48′N 28°35′E) ist eine offene Bucht mit großen Tiefen, die kleinen Fahrzeugen im oberen Teil sicheren Ankergrund bietet. Er öffnet sich zwischen der Insel Delikada dicht südlich einer Spitze und dem Kızıl Burun, 2,7 sm westsüdwestlich; der Kukuç Burnu liegt 1,9 sm westlich des Kızıl Burun. Auf Delikada zeigt ein 6 m hoher weißer Turm Fl(2) W 5s, 35 m, 10 sm (Stand 2025). Im Sommer ankert man gut vor Delikada auf 5 bis 16 m über Sand und Schlamm.
 
 ### Disbilmez Burnu
 

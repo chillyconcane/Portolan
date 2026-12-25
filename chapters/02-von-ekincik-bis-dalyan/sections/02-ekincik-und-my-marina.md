@@ -34,6 +34,6 @@ Von Ekincik fahren die Boote der örtlichen Kooperative ins Dalyan-Delta. Mit de
 
 ### My Marina
 
-In der Liste der Yachthäfen des Verkehrsministeriums steht My Marina als Yachtanlegestelle (Yat Yanaşma Yeri) mit 48 Liegeplätzen für Boote bis 15 m. Nach Betreiber- und Hafenportalangaben (nicht amtlich) liegt sie auf der Ostseite der Buchteinfahrt. Festgemacht wird mit Muringleine am Kai, Mitarbeiter weisen vom Beiboot aus ein; Wasser und Strom liegen am Kai. Andere Verzeichnisse nennen andere Platzzahlen, Tiefen am Kai sind amtlich nicht verzeichnet.
+In der Liste der Yachthäfen des Verkehrsministeriums steht My Marina als Yachtanlegestelle (Yat Yanaşma Yeri) mit 48 Liegeplätzen für Boote bis 15 m. Nach Betreiber- und Hafenportalangaben (nicht amtlich) liegt sie auf der Ostseite der Buchteinfahrt. Festgemacht wird mit Muringleine am Kai, Mitarbeiter weisen vom Beiboot aus ein; Wasser und Strom liegen am Kai. Andere Verzeichnisse nennen andere Platzzahlen, Tiefen am Kai sind nicht belegt (Stand 12/2026).
 
 Am Westende des Strands liegt ein zweiter Betonkai hinter einem Wellenbrecher. Ihn nutzen die Ausflugsboote nach Dalyan; Yachten bleiben nach örtlichen Angaben auf dem linken Teil.

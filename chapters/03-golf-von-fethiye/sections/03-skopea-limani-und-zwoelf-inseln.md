@@ -26,7 +26,7 @@ Skopea Limanı zu tief zum Ankern; Inseln und Untiefen mit tiefen Passagen; Kız
 
 ### Skopea Limanı
 
-Der Skopea Limanı, eine kleine Bucht an der Westseite des Golfs, liegt 5,3 sm nordnordöstlich des Kurdoğlu Burnu; zum Ankern ist er zu tief. Davor liegen die Inseln und Untiefen der Westseite mit tiefen Passagen dazwischen, darunter die Zwölf Inseln mit Yassıca, Tersane und Boynuz Bükü. Ankergründe und Tiefen dieser Buchten sind hier noch nicht einzeln beschrieben.
+Der Skopea Limanı, eine kleine Bucht an der Westseite des Golfs, liegt 5,3 sm nordnordöstlich des Kurdoğlu Burnu; zum Ankern ist er zu tief. Davor liegen die Inseln und Untiefen der Westseite mit tiefen Passagen dazwischen, darunter die Zwölf Inseln mit Yassıca, Tersane und Boynuz Bükü. Ankergründe, Tiefen und Bojenfelder dieser Buchten sind nicht belegt (Stand 12/2026).
 
 ### Kızıl Adalar
 
