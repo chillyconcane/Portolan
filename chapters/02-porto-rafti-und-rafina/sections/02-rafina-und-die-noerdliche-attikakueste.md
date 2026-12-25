@@ -2,11 +2,11 @@
 id: sec-02-02-rafina-und-die-noerdliche-attikakueste
 number: '2.2'
 title: Rafina und die nördliche Attikaküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Rafina und die nördliche Attikaküste
 

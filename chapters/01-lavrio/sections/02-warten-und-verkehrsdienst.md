@@ -2,11 +2,11 @@
 id: sec-01-02-warten-und-verkehrsdienst
 number: '1.2'
 title: 'Lavrio: Hafenamt, Verkehrsdienst und Ankerbuchten'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Lavrio: Hafenamt, Verkehrsdienst und Ankerbuchten
 

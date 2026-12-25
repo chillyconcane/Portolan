@@ -89,7 +89,7 @@ structure:
     public: true
     title: Lavrio
     path: chapters/01-lavrio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Porto Rafti und Rafina
     path: chapters/02-porto-rafti-und-rafina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Karystos und Marmari
     path: chapters/03-karystos-und-marmari
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Petalii-Inseln
     path: chapters/04-petalii-inseln
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

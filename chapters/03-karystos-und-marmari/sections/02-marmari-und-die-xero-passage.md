@@ -2,11 +2,11 @@
 id: sec-03-02-marmari-und-die-xero-passage
 number: '3.2'
 title: Marmari und die Xero-Passage
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Marmari und die Xero-Passage
 

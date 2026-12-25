@@ -2,11 +2,11 @@
 id: sec-04-02-verdougi-und-agia-marina
 number: '4.2'
 title: Verdougi und Agia Marina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Verdougi und Agia Marina
 
