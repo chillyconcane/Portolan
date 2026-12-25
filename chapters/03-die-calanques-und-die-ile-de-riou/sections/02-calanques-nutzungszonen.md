@@ -2,11 +2,11 @@
 id: sec-03-02-calanques-nutzungszonen
 number: '3.2'
 title: Die Calanques
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Die Calanques
 
@@ -50,7 +50,7 @@ Im 300-m-Streifen vor dem Festland und um Inseln und Inselchen gilt höchstens 5
 
 Für Fahrzeuge unter 24 m gilt: Ankern auf Posidonia-Wiesen und auf Korallenriffen ist verboten, geankert wird auf Sand. Gelbe Bojen bezeichnen Zonen und sind keine Festmacherbojen; das Festmachen an ihnen ist verboten. Zonen, in denen das Ankern ganz untersagt ist, markieren gelbe Bojen mit einem durchgestrichenen Anker. Bei der Insel Riou und in der Bucht von Cassis ist das Ankern nur innerhalb der Zone erlaubt, die Bojen mit blauem Ankersymbol abgrenzen. Taucherbojen dürfen frei genutzt werden, sind aber zu räumen, sobald Tauchboote kommen. Koordinaten der Zonen stehen in den Anlagen der Anordnungen und sind in diesem Buch nicht ausgewertet (nicht belegt, Stand 12/2026).
 
-Fahrzeuge über 45 m ankern in den Buchten von Cassis, La Ciotat und Saint-Cyr nur in den dafür ausgewiesenen Zonen und melden sich vorher beim Sémaphore du Bec de l'Aigle an. Für alle Fahrzeuge ab 24 m gelten zusätzlich die Anordnungen im folgenden Unterabschnitt.
+Fahrzeuge ab 45 m ankern in den Buchten von Cassis, La Ciotat und Saint-Cyr nur in den dafür ausgewiesenen Zonen und melden sich vorher beim Sémaphore du Bec de l'Aigle an. Für alle Fahrzeuge ab 24 m gelten zusätzlich die Anordnungen im folgenden Unterabschnitt.
 
 An Bord gilt: keine Fische füttern, keine Abfälle ins Wasser, auch keine Speisereste, und innerhalb von 12 sm kein Grau- oder Schwarzwasser; Absaugstationen haben die als „Ports propres“ ausgezeichneten Häfen. Geschleppte Bojen sind im Kerngebiet auf See verboten. Wer Wale oder Delfine sichtet, geht auf 5 kn, hält mindestens 100 m Abstand und fährt parallel zu ihrem Weg, nie quer davor oder im Kreis um sie.
 

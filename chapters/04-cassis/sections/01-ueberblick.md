@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Cassis
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Cassis
 
@@ -36,11 +36,17 @@ Der kleine Hafen liegt am Ende der Baie de Cassis, 7 sm ostnordöstlich der Île
 
 #### Ankern
 
-In der Bucht kann auf 10 bis 12 m über Sand und Seegras mit gutem Halt geankert werden; Ortskenntnis ist ratsam. Die Reede ist gegen Süd offen, und starker Südwind bringt schwere See herein. Fahrzeuge unter 24 m dürfen in der Bucht nur innerhalb der Zone ankern, die Bojen mit blauem Ankersymbol abgrenzen; Fahrzeuge über 45 m nur in der für sie ausgewiesenen Zone nach Voranmeldung beim Sémaphore du Bec de l'Aigle (Parc national des Calanques, Abruf 24.12.2026; weitere Regeln in Abschnitt 3.2).
+In der Bucht kann auf 10 bis 12 m über Sand und Seegras mit gutem Halt geankert werden; Ortskenntnis ist ratsam. Die Reede ist gegen Süd offen, und starker Südwind bringt schwere See herein. Fahrzeuge unter 24 m dürfen in der Bucht nur innerhalb der Zone ankern, die Bojen mit blauem Ankersymbol abgrenzen; Fahrzeuge ab 45 m nur in der für sie ausgewiesenen Zone nach Voranmeldung beim Sémaphore du Bec de l'Aigle (Parc national des Calanques, Abruf 24.12.2026; weitere Regeln in Abschnitt 3.2).
 
 #### Feuer
 
 Feuer (alle Stand 2025): Einfahrt West, südlich Fort des Lèques Fl.R 4 s, Feuerhöhe 11 m, Tragweite 6 sm, sichtbar 248°–068°; Mole, Kopf Oc(2)G 6 s, Feuerhöhe 17 m, Tragweite 6 sm, weißer Turm mit grünem Kopf.
+
+#### Hafen Cassis (Stand 12/2026)
+
+Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
+
+Der Hafen hat 396 Liegeplätze, davon 20 für Gäste. Die Wassertiefe beträgt im Vorhafen 4 m, in den Becken 3,5 m und am Quai Carnot 1,7 m. Die Capitainerie ist unter Tel. +33 4 42 18 35 90 (Hafenführer) bzw. +33 4 42 32 91 65 (Parc national) erreichbar; die Nummern weichen ab. Tankstelle an Steuerbord bei der Einfahrt. In der 300-m-Zone vor dem Hafen ist Ankern verboten; geankert wird auf der Reede, für Fahrzeuge unter 24 m nur in der mit blauen Ankerbojen abgegrenzten Zone.
 
 ### Banc de la Cassidaigne
 
@@ -49,9 +55,3 @@ Etwa 4 sm südsüdöstlich von Port-Miou liegt ein Riff, dessen Nordende trocken
 #### Feuer
 
 Banc de la Cassidaigne Fl(2)W 6 s, Feuerhöhe 18 m, Tragweite 7 sm, Einzelgefahrzeichen (Stand 2025).
-
-#### Hafen Cassis (Stand 12/2026)
-
-Die Angaben stammen aus Hafenführern, Betreiberseiten und der Kontaktliste des Parc national des Calanques, nicht aus amtlichen Hafenvorschriften; alle Capitainerien führen UKW-Kanal 9.
-
-Der Hafen hat 396 Liegeplätze, davon 20 für Gäste. Die Wassertiefe beträgt im Vorhafen 4 m, in den Becken 3,5 m und am Quai Carnot 1,7 m. Die Capitainerie ist unter Tel. +33 4 42 18 35 90 (Hafenführer) bzw. +33 4 42 32 91 65 (Parc national) erreichbar; die Nummern weichen ab. Tankstelle an Steuerbord bei der Einfahrt. In der 300-m-Zone vor dem Hafen ist Ankern verboten; geankert wird auf der Reede, für Fahrzeuge unter 24 m nur in der mit blauen Ankerbojen abgegrenzten Zone.
