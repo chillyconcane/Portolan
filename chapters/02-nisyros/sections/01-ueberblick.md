@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Nisyros und Giali
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Nisyros und Giali
 
@@ -32,7 +32,7 @@ Nisyros (36°35′N 27°10′E) liegt mit zwei vorgelagerten Inselchen vor der t
 
 ### Mandraki
 
-Das Dorf Mandraki steht an der Nordwestspitze von Nisyros und ist gut zu erkennen. Liegeplätze und Tiefen am Hafen sind hier noch nicht beschrieben.
+Das Dorf Mandraki steht an der Nordwestspitze von Nisyros und ist gut zu erkennen. Liegeplätze und Tiefen am Hafen sind nicht belegt (Stand 12/2026).
 
 Mandraki, kleiner Molenkopf Feuer: Q G, 6 m, 3 sm (Stand 2025).
 

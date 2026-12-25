@@ -2,11 +2,11 @@
 id: sec-04-02-panormitis-und-nimos
 number: '4.2'
 title: Panormitis und Nimos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Panormitis und Nimos
 
@@ -28,7 +28,7 @@ Panormitis für ortskundige Kleinfahrzeuge mit Windmühle und Kloster; Nimos nö
 
 ### Panormitis
 
-Die Bucht Panormitis schneidet in den Südteil der Westseite von Symi ein und gibt Kleinfahrzeugen mit Ortskenntnis Schutz. An der Ostseite der Einfahrt steht eine auffällige Windmühle, nahe dem Scheitel der kleinen Bucht ein auffälliges Kloster. Liegeplätze und Tiefen sind hier noch nicht beschrieben.
+Die Bucht Panormitis schneidet in den Südteil der Westseite von Symi ein und gibt Kleinfahrzeugen mit Ortskenntnis Schutz. An der Ostseite der Einfahrt steht eine auffällige Windmühle, nahe dem Scheitel der kleinen Bucht ein auffälliges Kloster. Liegeplätze und Tiefen sind nicht belegt (Stand 12/2026).
 
 Panormitis Feuer: Fl R 2s, 14 m, 3 sm (Stand 2025).
 

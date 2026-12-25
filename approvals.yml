@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: cdb678d4e7e086680f51602245c69fd80609880d
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=691f832f15e80a39d04c1953cad5231c5e9632ab731521c4c832bdc63271a310
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: content_sha256=04fdd2fccade5e25137735e3f7be60a295bb74134d7954beb5e0d84f336d42cc
+- kind: section
+  id: sec-01-02-reeden-kefalos-und-kardamena
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: content_sha256=b83b173e7b27332406b3bcc3d4986407d1946210bd3f8d0b4c2b784f1035c323
+- kind: chapter
+  id: ch-01-kos
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: content_sha256=3fd54940f6118187816b4dadc3ca5c8289ea7f97d36c6335c15f9d2500df4fec
+- kind: chapter
+  id: ch-02-nisyros
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: content_sha256=5914cdb01abf96d05eae7dc4b9574a44908ba06ae94309574cf4042dd6d845ee
+- kind: chapter
+  id: ch-03-tilos
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: content_sha256=c8b679d051c7c418abda7e9eb915068a17f1b813efec0d78f89122eb822a34fa
+- kind: section
+  id: sec-04-02-panormitis-und-nimos
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: content_sha256=3b2a54a5d6d6aa4071c66b444d20a15858e12b5847a56192ab66e0bdc3a01621
+- kind: chapter
+  id: ch-04-symi
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: content_sha256=9d8ae0abe06f8f959a839972d680794b3dd92102d8acc4791825641b6c9fd9e4
+- kind: chapter
+  id: ch-05-chalki
+  action: granted
+  at: '2026-12-25T16:56:22+00:00'
+  by: chat
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

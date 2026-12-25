@@ -1,0 +1,75 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reeden-kefalos-und-kardamena
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-panormitis-und-nimos
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  digests:
+    sec-01-01-ueberblick: sha256:04fdd2fccade5e25
+    sec-01-02-reeden-kefalos-und-kardamena: sha256:b83b173e7b273324
+    sec-02-01-ueberblick: sha256:3fd54940f6118187
+    sec-03-01-ueberblick: sha256:5914cdb01abf96d0
+    sec-04-01-ueberblick: sha256:c8b679d051c7c418
+    sec-04-02-panormitis-und-nimos: sha256:3b2a54a5d6d6aa40
+    sec-05-01-ueberblick: sha256:9d8ae0abe06f8f95
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reeden-kefalos-und-kardamena
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-panormitis-und-nimos
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  digests:
+    sec-01-01-ueberblick: sha256:04fdd2fccade5e25
+    sec-01-02-reeden-kefalos-und-kardamena: sha256:b83b173e7b273324
+    sec-02-01-ueberblick: sha256:3fd54940f6118187
+    sec-03-01-ueberblick: sha256:5914cdb01abf96d0
+    sec-04-01-ueberblick: sha256:c8b679d051c7c418
+    sec-04-02-panormitis-und-nimos: sha256:3b2a54a5d6d6aa40
+    sec-05-01-ueberblick: sha256:9d8ae0abe06f8f95
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reeden-kefalos-und-kardamena
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-panormitis-und-nimos
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 77b62093b56dfeb56340234f3ada651df8d612b3
+  digests:
+    sec-01-01-ueberblick: sha256:04fdd2fccade5e25
+    sec-01-02-reeden-kefalos-und-kardamena: sha256:b83b173e7b273324
+    sec-02-01-ueberblick: sha256:3fd54940f6118187
+    sec-03-01-ueberblick: sha256:5914cdb01abf96d0
+    sec-04-01-ueberblick: sha256:c8b679d051c7c418
+    sec-04-02-panormitis-und-nimos: sha256:3b2a54a5d6d6aa40
+    sec-05-01-ueberblick: sha256:9d8ae0abe06f8f95
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

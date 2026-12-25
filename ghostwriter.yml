@@ -89,7 +89,7 @@ structure:
     public: true
     title: Kos
     path: chapters/01-kos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Nisyros
     path: chapters/02-nisyros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -113,7 +113,7 @@ structure:
     public: true
     title: Tilos
     path: chapters/03-tilos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -123,7 +123,7 @@ structure:
     public: true
     title: Symi
     path: chapters/04-symi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -137,7 +137,7 @@ structure:
     public: true
     title: Chalki
     path: chapters/05-chalki
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: 'Tilos: Livadia und Agios Antonios'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Tilos: Livadia und Agios Antonios
 
@@ -32,13 +32,13 @@ Tilos (36°27′N 27°21′E) ist meist zerklüftet, steil und gebirgig, nur am 
 
 ### Livadia
 
-Die Bucht Livadia schneidet in die Ostseite von Tilos ein und gilt als sicherster Ankerplatz der Insel, ist aber dem Nordostwind ausgesetzt. Eine auffällige Kathedrale steht 1 sm WSW der östlichen Einfahrtsspitze. Im Südostteil der Bucht wird auf 20 bis 26 m mit gutem Halt geankert. Liegeplätze im Hafen sind hier noch nicht beschrieben.
+Die Bucht Livadia schneidet in die Ostseite von Tilos ein und gilt als sicherster Ankerplatz der Insel, ist aber dem Nordostwind ausgesetzt. Eine auffällige Kathedrale steht 1 sm WSW der östlichen Einfahrtsspitze. Im Südostteil der Bucht wird auf 20 bis 26 m mit gutem Halt geankert. Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
 
 Livadia Feuer: Fl R 3s, 26 m, 3 sm (Stand 2025).
 
 ### Agios Antonios
 
-Die Bucht Plagio schneidet in das Nordende von Tilos ein und ist nach N offen; in ihrem Scheitel steht der Ort Agios Antonios. Davor liegt ein kleiner Hafen für Kleinfahrzeuge zwischen zwei Wellenbrechern; 0,3 sm westlich des Hafens steht eine einzelne Windmühle an der Küste. Vor dem Hafen wird auf 14 bis 18 m über Sand geankert, der schlecht hält; kleine Fahrzeuge ankern auf 10 m etwa 0,2 sm NNW des östlichen Wellenbrechers. Liegeplätze im Hafen sind hier noch nicht beschrieben.
+Die Bucht Plagio schneidet in das Nordende von Tilos ein und ist nach N offen; in ihrem Scheitel steht der Ort Agios Antonios. Davor liegt ein kleiner Hafen für Kleinfahrzeuge zwischen zwei Wellenbrechern; 0,3 sm westlich des Hafens steht eine einzelne Windmühle an der Küste. Vor dem Hafen wird auf 14 bis 18 m über Sand geankert, der schlecht hält; kleine Fahrzeuge ankern auf 10 m etwa 0,2 sm NNW des östlichen Wellenbrechers. Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
 
 Agios Antonios, Nordmolenkopf Feuer: Fl R 3s, 8 m, 3 sm. Südmolenkopf Feuer: Fl G 3s, 8 m, 3 sm (Stand 2025).
 

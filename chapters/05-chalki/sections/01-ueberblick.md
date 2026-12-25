@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Chalki und Alimia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Chalki und Alimia
 
@@ -28,11 +28,11 @@ Chalki gebirgig, Turm bei Kap Kefalos, Burg über dem Isthmus; Emborio mit Feuer
 
 ### Chalki
 
-Chalki (36°13′N 27°34′E) ist die westliche Insel einer Gruppe vor der Südwestküste von Rhodos; ihre Südwestspitze, Kap Mirtos, liegt 8,5 sm NW von Kap Armenistis. Der Gipfel der gebirgigen Insel, 600 m, steht im Ostteil. 0,5 sm SE von Kap Kefalos, der Nordwestspitze, steht ein Turm. Kap Trachra ist die Südspitze einer kleinen Halbinsel, die über einen schmalen Isthmus mit der Südküste verbunden ist; dicht nördlich des Isthmus steht eine Burg auf einem 305 m hohen Hügel.
+Chalki (36°13′N 27°34′E) ist die westliche Insel einer Gruppe vor der Südwestküste von Rhodos; ihre Südwestspitze, Kap Mirtos, liegt 8,5 sm NW von Kap Armenistis an der Westküste von Rhodos. Der Gipfel der gebirgigen Insel, 600 m, steht im Ostteil. 0,5 sm SE von Kap Kefalos, der Nordwestspitze, steht ein Turm. Kap Trachra ist die Südspitze einer kleinen Halbinsel, die über einen schmalen Isthmus mit der Südküste verbunden ist; dicht nördlich des Isthmus steht eine Burg auf einem 305 m hohen Hügel.
 
 ### Emborio
 
-Die kleine Bucht Emborio liegt am Südostende von Chalki und ist durch ein 78 m hohes Inselchen dicht vor der Einfahrt gegen E geschützt; es trägt ein Feuer. Kleine Fahrzeuge mit Ortskenntnis finden im Sommer im Buchtscheitel Schutz, der Grund hält aber nicht gut. Das Dorf Chalki steht an den Hängen um die Bucht, davor ein kleiner Wellenbrecher. Auf der Landspitze an der Nordseite der Bucht steht ein Feuer. Liegeplätze im Hafen sind hier noch nicht beschrieben.
+Die kleine Bucht Emborio liegt am Südostende von Chalki und ist durch ein 78 m hohes Inselchen dicht vor der Einfahrt gegen E geschützt; es trägt ein Feuer. Kleine Fahrzeuge mit Ortskenntnis finden im Sommer im Buchtscheitel Schutz, der Grund hält aber nicht gut. Das Dorf Chalki steht an den Hängen um die Bucht, davor ein kleiner Wellenbrecher. Auf der Landspitze an der Nordseite der Bucht steht ein Feuer. Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
 
 Emborio, Inselchen Feuer: Fl WR 6s, 75 m. Nordspitze der Bucht Feuer: Fl W 3s, 12 m, 6 sm (Stand 2025).
 
