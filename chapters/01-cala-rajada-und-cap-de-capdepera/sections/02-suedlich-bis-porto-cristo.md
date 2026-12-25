@@ -2,11 +2,11 @@
 id: sec-01-02-suedlich-bis-porto-cristo
 number: '1.2'
 title: Südlich bis Porto Cristo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Südlich bis Porto Cristo
 

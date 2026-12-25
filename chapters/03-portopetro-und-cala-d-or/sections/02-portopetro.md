@@ -2,11 +2,11 @@
 id: sec-03-02-portopetro
 number: '3.2'
 title: Portopetro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Portopetro
 

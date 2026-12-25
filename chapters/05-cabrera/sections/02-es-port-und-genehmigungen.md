@@ -2,11 +2,11 @@
 id: sec-05-02-es-port-und-genehmigungen
 number: '5.2'
 title: Es Port und Genehmigungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Es Port und Genehmigungen
 
