@@ -2,11 +2,11 @@
 id: sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
 number: '2.2'
 title: 'Ras Lanuf: Hafen und Außenliegeplätze'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Ras Lanuf: Hafen und Außenliegeplätze
 

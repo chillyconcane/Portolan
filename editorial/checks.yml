@@ -1,0 +1,90 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-al-buwairat-und-sirte
+  - sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+  - sec-02-01-ueberblick
+  - sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
+  - sec-02-03-betreiberbeschreibung-ras-lanuf
+  - sec-02-04-brega-und-die-flache-innere-golfkueste
+  - sec-02-05-zueitina-und-die-ostseite
+  date: '2026-12-25'
+  result: passed
+  time: '16:03'
+  commit: 005cdb2880fb77742860b196262d59006296bc82
+  digests:
+    sec-01-01-ueberblick: sha256:bc73afd70145d5d9
+    sec-01-02-al-buwairat-und-sirte: sha256:998a4347450e6c7c
+    sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen: sha256:675214618b5f867e
+    sec-01-04-laenderhinweis-vom-04-12-2026: sha256:db0df945afd7c660
+    sec-02-01-ueberblick: sha256:53a1c307f4f159cc
+    sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze: sha256:14fbf5a2f6d9acf5
+    sec-02-03-betreiberbeschreibung-ras-lanuf: sha256:c67d590dfeb3f95d
+    sec-02-04-brega-und-die-flache-innere-golfkueste: sha256:b9d79fa4a1a7b225
+    sec-02-05-zueitina-und-die-ostseite: sha256:5e49cb2546bec38c
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-al-buwairat-und-sirte
+  - sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+  - sec-02-01-ueberblick
+  - sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
+  - sec-02-03-betreiberbeschreibung-ras-lanuf
+  - sec-02-04-brega-und-die-flache-innere-golfkueste
+  - sec-02-05-zueitina-und-die-ostseite
+  date: '2026-12-25'
+  result: passed
+  time: '16:03'
+  commit: 005cdb2880fb77742860b196262d59006296bc82
+  digests:
+    sec-01-01-ueberblick: sha256:bc73afd70145d5d9
+    sec-01-02-al-buwairat-und-sirte: sha256:998a4347450e6c7c
+    sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen: sha256:675214618b5f867e
+    sec-01-04-laenderhinweis-vom-04-12-2026: sha256:db0df945afd7c660
+    sec-02-01-ueberblick: sha256:53a1c307f4f159cc
+    sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze: sha256:14fbf5a2f6d9acf5
+    sec-02-03-betreiberbeschreibung-ras-lanuf: sha256:c67d590dfeb3f95d
+    sec-02-04-brega-und-die-flache-innere-golfkueste: sha256:b9d79fa4a1a7b225
+    sec-02-05-zueitina-und-die-ostseite: sha256:5e49cb2546bec38c
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-al-buwairat-und-sirte
+  - sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+  - sec-02-01-ueberblick
+  - sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze
+  - sec-02-03-betreiberbeschreibung-ras-lanuf
+  - sec-02-04-brega-und-die-flache-innere-golfkueste
+  - sec-02-05-zueitina-und-die-ostseite
+  date: '2026-12-25'
+  result: passed
+  time: '16:03'
+  commit: 005cdb2880fb77742860b196262d59006296bc82
+  digests:
+    sec-01-01-ueberblick: sha256:bc73afd70145d5d9
+    sec-01-02-al-buwairat-und-sirte: sha256:998a4347450e6c7c
+    sec-01-03-ras-as-sultan-und-die-westlichen-oelanlagen: sha256:675214618b5f867e
+    sec-01-04-laenderhinweis-vom-04-12-2026: sha256:db0df945afd7c660
+    sec-02-01-ueberblick: sha256:53a1c307f4f159cc
+    sec-02-02-ras-lanuf-hafen-und-aussenliegeplaetze: sha256:14fbf5a2f6d9acf5
+    sec-02-03-betreiberbeschreibung-ras-lanuf: sha256:c67d590dfeb3f95d
+    sec-02-04-brega-und-die-flache-innere-golfkueste: sha256:b9d79fa4a1a7b225
+    sec-02-05-zueitina-und-die-ostseite: sha256:5e49cb2546bec38c
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

@@ -84,7 +84,7 @@ structure:
     public: true
     title: Al-Buwairat und Sirte
     path: chapters/01-al-buwairat-und-sirte
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -106,7 +106,7 @@ structure:
     public: true
     title: Die Ölhäfen der Syrte
     path: chapters/02-die-oelhaefen-der-syrte
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false

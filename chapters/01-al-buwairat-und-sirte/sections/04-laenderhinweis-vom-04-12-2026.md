@@ -2,11 +2,11 @@
 id: sec-01-04-laenderhinweis-vom-04-12-2026
 number: '1.4'
 title: Sicherheitslage an der Syrte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Sicherheitslage an der Syrte
 

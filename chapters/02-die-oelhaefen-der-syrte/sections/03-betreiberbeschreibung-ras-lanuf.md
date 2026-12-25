@@ -2,11 +2,11 @@
 id: sec-02-03-betreiberbeschreibung-ras-lanuf
 number: '2.3'
 title: Ras Lanuf nach Betreiberangaben
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Ras Lanuf nach Betreiberangaben
 

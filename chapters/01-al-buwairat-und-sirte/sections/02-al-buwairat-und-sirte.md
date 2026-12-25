@@ -2,11 +2,11 @@
 id: sec-01-02-al-buwairat-und-sirte
 number: '1.2'
 title: Bu'ayrat al Hasun und Sirte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Bu'ayrat al Hasun und Sirte
 

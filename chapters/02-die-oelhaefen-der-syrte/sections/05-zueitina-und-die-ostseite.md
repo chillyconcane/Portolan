@@ -2,11 +2,11 @@
 id: sec-02-05-zueitina-und-die-ostseite
 number: '2.5'
 title: Von Jabal Lamaresc bis Zueitina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Von Jabal Lamaresc bis Zueitina
 
