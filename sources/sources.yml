@@ -83,3 +83,37 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-regione-sicilia-marinella-posidonia-2026
+  type: webpage
+  title: Infrastrutture, consegnati lavori a Marinella di Selinunte per eliminare la posidonia
+  author:
+  - literal: Regione Siciliana
+  issued:
+    date-parts:
+    - - 2026
+      - 4
+      - 30
+  URL: https://www.regione.sicilia.it/la-regione-informa/infrastrutture-consegnati-lavori-marinella-selinunte-eliminare-posidonia
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Abgerufen 25.12.2026; amtliche Pressemitteilung zur Versandung des Hafens durch Posidonia, keine Tiefen- oder Liegeplatzangaben.
+- id: src-regione-sicilia-gara-4007-dragaggio-2026
+  type: webpage
+  title: Lavori di dragaggio dell'area portuale dalla sabbia e dalla posidonia nel porto di Marinella di Selinunte (Gara 4007)
+  author:
+  - literal: Regione Siciliana, Dipartimento Regionale tecnico
+  issued:
+    date-parts:
+    - - 2026
+      - 8
+      - 17
+  URL: https://appalti.regionesiciliana.lavoripubblici.sicilia.it/gare/dettaglio.php?codice=4224
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Abgerufen 25.12.2026; amtliche Ausschreibung, Zuschlag 13.11.2026; kein Nachweis zum Abschluss der Arbeiten.
