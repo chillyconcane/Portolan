@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.33, 8.34, 8.35, S. 151, 152, PDF-S. 160, 161; Feuer Pub. 113 (Nov. 2025) Nr. 21760, 21764, 21776, 21780. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Ort Rass Marmour um Peilhinweis und Offshore-Anlagen ergänzt, eigenständig formuliert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.36, PDF-S. 165; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), S. 735, PDF-S. 747; Feuerverzeichnis Pub. 113 (Nov. 2025) ohne Eintrag für Rass Marmour geprüft. Keine Freigabe.
+
 **Geringe Befunde 23.12.2026:** b-005: Zustand des Feuers Hawmat as Sug (Nr. 21776): Pub. 113 (Nov. 2025) führt es weiter „Temporarily Extinguished (2024)“; Satz im Text entsprechend präzisiert. Nicht ermittelt: Yachtnutzung und Gastplätze in Houmt Souk; Pub. 131 (2026) Abschn. 8.35, S. 155, nennt nur Küstenschiffe. Befund bleibt offen. Keine Freigabe.
 
 ## Manuskript
@@ -62,4 +64,8 @@ Das auffällige Kastell (Bordj Castille) steht 5 sm südsüdwestlich von Aghir a
 
 ### Rass Marmour
 
-Rass Marmour (33°37' N, 11°03' O) liegt 5,5 sm südöstlich von Bordj Kastil am Nordende einer Hügelkette mit Klippen.
+Rass Marmour (33°37' N, 11°03' O) liegt 5,5 sm südöstlich von Bordj Kastil am Nordende einer Hügelkette mit Klippen, die hinter diesem Küstenstück aufsteigt. Ein eigenes Feuer hat die Spitze nicht; bei Nacht peilt man im Norden Aghir und im Süden das Hauptfeuer von Zarzis, 8 sm südsüdöstlich (Abschnitt 5.1).
+
+#### Offshore-Anlagen
+
+Vor der Küste vom Cap Afrique bis Ras Ajdir, den Golf von Gabès eingeschlossen, stehen zahlreiche Erkundungsbauwerke der Öl- und Gasförderung, über und unter Wasser. Nur ein Teil ist betonnt, und weil sie oft wechseln, sind nicht alle in der Seekarte. Rund 45 sm östlich von Djerba liegt der Ölterminal Didon (33°47' N, 11°53' O), eine Einpunkt-Tankerboje mit Lotsenpflicht.

@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-006 bleibt offen: Pub. 131 (2026) Abschn. 8.37 beschreibt Zarzis nur als Handels-, Tanker- und Fischereihafen; Yachtangaben nicht belegt. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Hafenkontakt berichtigt: die bisher genannte Nummer ist laut Kontakttabelle die Faxnummer; Telefonnummer ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.37. Keine Freigabe.
+
 ## Manuskript
 
 ### Zarzis
@@ -38,4 +40,4 @@ Das Hauptfeuer zeigt Oc(2+1) W 12s, 15 m, 15 sm, der Wellenbrecherkopf Fl(2+1) W
 
 #### Hafenbetrieb
 
-Für Zarzis ist ein Lotse vorgeschrieben. Er ist auf UKW-Kanal 16 erreichbar und steigt auf dem Ankerplatz über. Die Hafenverwaltung (OMMP) erreicht man unter +216 75 694 485 (Stand 2025).
+Für Zarzis ist ein Lotse vorgeschrieben. Er ist auf UKW-Kanal 16 erreichbar und steigt auf dem Ankerplatz über. Die Hafenverwaltung (OMMP) erreicht man unter +216 75 694 790, per Fax unter +216 75 694 485 (Stand 2025).
