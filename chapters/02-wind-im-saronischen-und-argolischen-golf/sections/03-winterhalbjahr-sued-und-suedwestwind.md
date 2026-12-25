@@ -2,11 +2,11 @@
 id: sec-02-03-winterhalbjahr-sued-und-suedwestwind
 number: '2.3'
 title: 'Winterhalbjahr: Süd- und Südwestwind'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.3 Winterhalbjahr: Süd- und Südwestwind
@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Von November bis März ziehen Tiefs über das Revier. Der Saronische Golf erlebt dann starke Winde aus Süd und Südwest, die das Einlaufen in den Golf sehr erschweren können. Der Südwind ist dabei meist der heftigste; nach Regen kann er rasch auf West und Nordwest drehen.
+Von November bis März ziehen Tiefs über das Revier. Der Saronische Golf erlebt dann starke Winde aus Süd und Südwest, die das Einlaufen in den Golf sehr erschweren können. Der Südwind ist dabei meist der heftigste; nach Regen kann er rasch auf West und Nordwest drehen. Für den Argolischen Golf, Kythira und die Euböa-Golfe sind die Winterlagen nicht eigens beschrieben.
 
 Gewitter bringt in Griechenland vor allem der Herbst; der Oktober ist der Monat mit den meisten Blitzen. Im Sommer entstehen sie über dem Land und den Bergen, auch über Attika; im Herbst und Winter liegen sie vorwiegend über der See. Wintergewitter sind seltener und schwächer als die sommerlichen, halten aber länger an, sind ausgedehnter und ziehen schneller. Zu Seegang und Schwell in den nach Süden offenen Buchten siehe 3.6.

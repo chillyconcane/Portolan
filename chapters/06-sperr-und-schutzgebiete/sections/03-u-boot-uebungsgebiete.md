@@ -2,11 +2,11 @@
 id: sec-06-03-u-boot-uebungsgebiete
 number: '6.3'
 title: U-Boot-Übungsgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 U-Boot-Übungsgebiete

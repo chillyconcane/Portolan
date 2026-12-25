@@ -223,3 +223,105 @@ checks:
     sec-06-06-schutzgebiete: sha256:597e4de34345f545
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   note: 'Q6.3: 1 Befund behoben'
+- id: pr-012
+  kind: structure
+  scope:
+  - sec-02-02-sommer-nordwind
+  - sec-02-03-winterhalbjahr-sued-und-suedwestwind
+  - sec-03-06-seegang
+  - sec-04-03-seekarten
+  - sec-04-04-wetterberichte
+  - sec-05-03-kreuzfahrtsteuer-tepai
+  - sec-05-04-bootsdokumente-dekpa-und-transit-log
+  - sec-05-05-versicherung-und-fuehrerschein
+  - sec-05-06-einreise-der-besatzung
+  - sec-06-01-ueberblick
+  - sec-06-03-u-boot-uebungsgebiete
+  - sec-06-06-schutzgebiete
+  date: '2026-12-25'
+  result: passed
+  time: '20:48'
+  commit: ac1d347039edf5b0ff75ede49b22fd3963b5af27
+  digests:
+    sec-02-02-sommer-nordwind: sha256:2d47c78ac7f60d5d
+    sec-02-03-winterhalbjahr-sued-und-suedwestwind: sha256:b454fe898dfcf460
+    sec-03-06-seegang: sha256:cd7282fe86d9a5aa
+    sec-04-03-seekarten: sha256:95cef547d5e8f989
+    sec-04-04-wetterberichte: sha256:9f79aeb5cb7ea752
+    sec-05-03-kreuzfahrtsteuer-tepai: sha256:4b9d9bb0d9c67f67
+    sec-05-04-bootsdokumente-dekpa-und-transit-log: sha256:49a8347bfa7a60e5
+    sec-05-05-versicherung-und-fuehrerschein: sha256:9a7e1d43c1fe86bf
+    sec-05-06-einreise-der-besatzung: sha256:1aba694a6af5e203
+    sec-06-01-ueberblick: sha256:0efe99b631ec786d
+    sec-06-03-u-boot-uebungsgebiete: sha256:f9c3301380c04257
+    sec-06-06-schutzgebiete: sha256:597e4de34345f545
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-013
+  kind: language
+  scope:
+  - sec-02-02-sommer-nordwind
+  - sec-02-03-winterhalbjahr-sued-und-suedwestwind
+  - sec-03-06-seegang
+  - sec-04-03-seekarten
+  - sec-04-04-wetterberichte
+  - sec-05-03-kreuzfahrtsteuer-tepai
+  - sec-05-04-bootsdokumente-dekpa-und-transit-log
+  - sec-05-05-versicherung-und-fuehrerschein
+  - sec-05-06-einreise-der-besatzung
+  - sec-06-01-ueberblick
+  - sec-06-03-u-boot-uebungsgebiete
+  - sec-06-06-schutzgebiete
+  date: '2026-12-25'
+  result: passed
+  time: '20:48'
+  commit: ac1d347039edf5b0ff75ede49b22fd3963b5af27
+  digests:
+    sec-02-02-sommer-nordwind: sha256:2d47c78ac7f60d5d
+    sec-02-03-winterhalbjahr-sued-und-suedwestwind: sha256:b454fe898dfcf460
+    sec-03-06-seegang: sha256:cd7282fe86d9a5aa
+    sec-04-03-seekarten: sha256:95cef547d5e8f989
+    sec-04-04-wetterberichte: sha256:9f79aeb5cb7ea752
+    sec-05-03-kreuzfahrtsteuer-tepai: sha256:4b9d9bb0d9c67f67
+    sec-05-04-bootsdokumente-dekpa-und-transit-log: sha256:49a8347bfa7a60e5
+    sec-05-05-versicherung-und-fuehrerschein: sha256:9a7e1d43c1fe86bf
+    sec-05-06-einreise-der-besatzung: sha256:1aba694a6af5e203
+    sec-06-01-ueberblick: sha256:0efe99b631ec786d
+    sec-06-03-u-boot-uebungsgebiete: sha256:f9c3301380c04257
+    sec-06-06-schutzgebiete: sha256:597e4de34345f545
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-014
+  kind: proofreading
+  scope:
+  - sec-02-02-sommer-nordwind
+  - sec-02-03-winterhalbjahr-sued-und-suedwestwind
+  - sec-03-06-seegang
+  - sec-04-03-seekarten
+  - sec-04-04-wetterberichte
+  - sec-05-03-kreuzfahrtsteuer-tepai
+  - sec-05-04-bootsdokumente-dekpa-und-transit-log
+  - sec-05-05-versicherung-und-fuehrerschein
+  - sec-05-06-einreise-der-besatzung
+  - sec-06-01-ueberblick
+  - sec-06-03-u-boot-uebungsgebiete
+  - sec-06-06-schutzgebiete
+  date: '2026-12-25'
+  result: passed
+  time: '20:48'
+  commit: ac1d347039edf5b0ff75ede49b22fd3963b5af27
+  digests:
+    sec-02-02-sommer-nordwind: sha256:2d47c78ac7f60d5d
+    sec-02-03-winterhalbjahr-sued-und-suedwestwind: sha256:b454fe898dfcf460
+    sec-03-06-seegang: sha256:cd7282fe86d9a5aa
+    sec-04-03-seekarten: sha256:95cef547d5e8f989
+    sec-04-04-wetterberichte: sha256:9f79aeb5cb7ea752
+    sec-05-03-kreuzfahrtsteuer-tepai: sha256:4b9d9bb0d9c67f67
+    sec-05-04-bootsdokumente-dekpa-und-transit-log: sha256:49a8347bfa7a60e5
+    sec-05-05-versicherung-und-fuehrerschein: sha256:9a7e1d43c1fe86bf
+    sec-05-06-einreise-der-besatzung: sha256:1aba694a6af5e203
+    sec-06-01-ueberblick: sha256:0efe99b631ec786d
+    sec-06-03-u-boot-uebungsgebiete: sha256:f9c3301380c04257
+    sec-06-06-schutzgebiete: sha256:597e4de34345f545
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

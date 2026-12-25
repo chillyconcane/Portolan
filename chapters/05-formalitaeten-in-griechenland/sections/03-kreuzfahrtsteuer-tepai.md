@@ -2,11 +2,11 @@
 id: sec-05-03-kreuzfahrtsteuer-tepai
 number: '5.3'
 title: Kreuzfahrtsteuer (TEPAI)
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.3 Kreuzfahrtsteuer (TEPAI)
