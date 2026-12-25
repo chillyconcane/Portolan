@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Golf und Ansteuerungsbild | `revision` |
-| 3.2 | Almería: Hafen und Quellenfehler | `revision` |
+| 3.2 | Almería: Hafen und Lotsen | `revision` |
 
 ## Kapitelstatus
 
