@@ -75,3 +75,53 @@ checks:
     sec-01-08-ugento-und-leuca: sha256:7a4f2b188ce43905
   report: editorial/sprachlektorat-schlusskorrektur-golf-von-tarent-2026-12-24.md
   notes: 0
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-07-porto-cesareo-und-gallipoli
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  digests:
+    sec-01-07-porto-cesareo-und-gallipoli: sha256:4428ee357f935e3d
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-07-porto-cesareo-und-gallipoli
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  digests:
+    sec-01-07-porto-cesareo-und-gallipoli: sha256:4428ee357f935e3d
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-07-porto-cesareo-und-gallipoli
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  digests:
+    sec-01-07-porto-cesareo-und-gallipoli: sha256:4428ee357f935e3d
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: proofreading
+  scope:
+  - sec-01-02-punta-alice-und-die-westliche-golfkueste
+  - sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  digests:
+    sec-01-02-punta-alice-und-die-westliche-golfkueste: sha256:35de46486f5e964a
+    sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent: sha256:78abdb5f3dc432c9
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
