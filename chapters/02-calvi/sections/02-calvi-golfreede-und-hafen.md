@@ -2,11 +2,11 @@
 id: sec-02-02-calvi-golfreede-und-hafen
 number: '2.2'
 title: Calvi, Golfreede und Hafen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Calvi, Golfreede und Hafen
 

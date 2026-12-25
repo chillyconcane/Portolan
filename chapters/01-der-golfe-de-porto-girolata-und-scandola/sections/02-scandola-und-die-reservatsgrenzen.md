@@ -2,11 +2,11 @@
 id: sec-01-02-scandola-und-die-reservatsgrenzen
 number: '1.2'
 title: Scandola und die Reservatsgrenzen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Scandola und die Reservatsgrenzen
 
@@ -16,7 +16,7 @@ Das Naturreservat Scandola mit seinen Regeln, das Sperrgebiet für größere Sch
 
 ## Kurzbeschreibung
 
-Geschützte vulkanische Küste vom Nordufer des Golfe de Girolata bis Elbo, Girolata am Südrand außerhalb; nachts kein Ankern, in der Vollreserve gar nicht; Verbot für Schiffe über 500 BRZ zwischen Cap Rosso und Pointe Stollo; Gargalu mit Turm, Le Casque und Feuer; Baie d'Elbo mit Marine d'Elbo, Baie de Focolara und Les Scoglietti.
+Geschützte vulkanische Küste vom Nordufer des Golfe de Girolata bis Elbo, Girolata am Südrand außerhalb; nachts kein Ankern, in der Vollreserve gar nicht; Verbot für Schiffe ab 500 BRZ zwischen Cap Rosso und Pointe Stollo; Gargalu mit Turm, Le Casque und Feuer; Baie d'Elbo mit Marine d'Elbo, Baie de Focolara und Les Scoglietti.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -32,7 +32,7 @@ Die vulkanische Küste von Scandola ist als Naturreservat geschützt; verwaltet 
 
 Maßgeblich ist die Verordnung des Seepräfekten für das Mittelmeer Nr. 017/2000, die die Verordnung 15/99 ersetzt. Danach ist das Ankern im gesamten Meeresteil des Reservats zwischen Sonnenuntergang und Sonnenaufgang verboten; tagsüber ist es außerhalb der Vollreserve erlaubt. In der Vollreserve, die von der Île de Gargalu bis zur Pointe Palazzo reicht, und im Goulet de Gargalu gilt das Verbot Tag und Nacht. Das Anlanden ist im ganzen Reservat untersagt. Um die Nistplätze des Fischadlers ist die Fahrt vom 1. Mai bis 31. Juli in einem Umkreis von 250 m verboten. Tafeln an der Küste kennzeichnen die Zonen. Die Koordinaten der Sperrfläche stehen in der Anlage der Verordnung; das Buch gibt sie nicht wieder.
 
-Von dicht südlich des Cap Rosso bis zur Pointe Stollo (42°25,2′N 8°37,5′E) gilt zudem ein Sperrgebiet: Schiffe über 500 BRZ (Bruttoraumzahl) dürfen dort weder fahren noch ankern oder anhalten.
+Von dicht südlich des Cap Rosso bis zur Pointe Stollo (42°25,2′N 8°37,5′E) gilt zudem ein Sperrgebiet: Schiffe ab 500 BRZ (Bruttoraumzahl) dürfen dort weder fahren noch ankern oder anhalten.
 
 ### Gargalu
 
