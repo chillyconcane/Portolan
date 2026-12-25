@@ -2,11 +2,11 @@
 id: sec-05-04-zypern-eine-geteilte-insel
 number: '5.4'
 title: 'Zypern: eine geteilte Insel'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.4 Zypern: eine geteilte Insel
@@ -35,8 +35,8 @@ Fachabgleich gegen noonsite (Zypern, Formalitäten Stand 2019, Nordzypern 7/2023
 
 ## Manuskript
 
-Zypern ist seit 1974 geteilt. Die Republik Zypern ist Mitglied der EU; der Norden wird von der Türkischen Republik Nordzypern verwaltet, die nur die Türkei anerkennt. Die Republik Zypern betrachtet die Häfen im Norden als geschlossen und die Einreise über einen Hafen oder Flughafen im Norden als illegal. Skippern, die vorher im Norden waren, drohen hohe Geldstrafen und unter Umständen Haft; die genaue Rechtsgrundlage ist nicht geklärt. Zwischen Nord und Süd fährt man deshalb über die Türkei oder eine griechische Insel.
+Zypern ist seit 1974 geteilt. Die Republik Zypern ist Mitglied der EU; der Norden wird von der Türkischen Republik Nordzypern verwaltet, die nur die Türkei anerkennt. Die Republik Zypern betrachtet die Häfen im Norden als geschlossen und die Einreise über einen Hafen oder Flughafen im Norden als illegal. Skippern, die vorher im Norden waren, drohen hohe Geldstrafen und unter Umständen Haft; die genaue Rechtsgrundlage ist nicht belegt (Stand 12/2026). Zwischen Nord und Süd fährt man deshalb über die Türkei oder eine griechische Insel.
 
 Als Ein- und Ausreisehäfen der Republik Zypern sind für die Schifffahrt nur Limassol, Larnaka und Paphos zugelassen (Stand 2026). Revierangaben für Yachten nennen daneben Latsi und die Marinas von Limassol und Larnaka; ob auch die Marina Agia Napa und die Saint-Raphael-Marina bei Limassol dazugehören, ist nicht einheitlich belegt. Schiffe aus der Türkei dürfen jeden Ankunftshafen der Republik anlaufen und vom Norden aus in die Türkei fahren, aber nicht vom Norden in einen Hafen im Süden; von einer Fahrt aus dem Süden in den Norden wird abgeraten. Wie diese Regeln auf eine Sportyacht angewendet werden, ist nicht belegt. Einreisehafen und Abfertigung sind deshalb vor der Überfahrt mit der Hafenbehörde oder einem dort zugelassenen Agenten zu klären.
 
-Im Norden klarieren die Marinas gegen Gebühr ein und aus, wenn sie einige Tage vorher mit den Passdaten der Crew benachrichtigt werden; Pässe werden dort nicht gestempelt. Yachten unter russischer Flagge dürfen seit dem 16. April 2022 keinen Hafen der Republik Zypern anlaufen; Grundlage ist das EU-Hafenzugangsverbot für Schiffe unter russischer Flagge (Art. 3ea der Verordnung (EU) Nr. 833/2014), das ausdrücklich auch Yachten und Sportboote erfasst.
+Nach Revierangaben (nicht amtlich, nicht belegt, Stand 12/2026) klarieren im Norden die Marinas gegen Gebühr ein und aus, wenn sie einige Tage vorher mit den Passdaten der Crew benachrichtigt werden; Pässe werden dort nicht gestempelt. Nach einer Fremdseite (nicht amtlich, nicht belegt) verweigert die Türkei die Einreise, wenn der letzte Hafen in der Republik Zypern lag; die Abfolge der Häfen ist deshalb vor der Fahrt mit der Hafenbehörde oder einem Agenten zu klären. Yachten unter russischer Flagge dürfen seit dem 16. April 2022 keinen Hafen der Republik Zypern anlaufen; Grundlage ist das EU-Hafenzugangsverbot für Schiffe unter russischer Flagge (Art. 3ea der Verordnung (EU) Nr. 833/2014), das ausdrücklich auch Yachten und Sportboote erfasst.

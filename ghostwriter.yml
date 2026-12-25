@@ -181,7 +181,7 @@ structure:
     public: true
     title: Formalitäten in der Türkei und auf Zypern
     path: chapters/05-formalitaeten-in-der-tuerkei-und-auf-zypern
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-einreise-in-die-tuerkei
       public: false

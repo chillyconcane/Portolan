@@ -217,3 +217,42 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: 'A.4 Lektorat 25.12.2026: Abschnitt bleibt offen wegen offenem Befund'
   notes: 1
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-05-04-zypern-eine-geteilte-insel
+  date: '2026-12-25'
+  result: passed
+  time: '16:00'
+  commit: bfca6b21771b060682e83a8ea3ae9a23defd8e0d
+  digests:
+    sec-05-04-zypern-eine-geteilte-insel: sha256:63d84fbbec47be90
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 25.12.2026 nach Kennzeichnung bestanden
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - sec-05-04-zypern-eine-geteilte-insel
+  date: '2026-12-25'
+  result: passed
+  time: '16:00'
+  commit: bfca6b21771b060682e83a8ea3ae9a23defd8e0d
+  digests:
+    sec-05-04-zypern-eine-geteilte-insel: sha256:63d84fbbec47be90
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 25.12.2026 nach Kennzeichnung bestanden
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-05-04-zypern-eine-geteilte-insel
+  date: '2026-12-25'
+  result: passed
+  time: '16:00'
+  commit: bfca6b21771b060682e83a8ea3ae9a23defd8e0d
+  digests:
+    sec-05-04-zypern-eine-geteilte-insel: sha256:63d84fbbec47be90
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 25.12.2026 nach Kennzeichnung bestanden
+  notes: 0

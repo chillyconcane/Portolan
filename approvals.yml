@@ -195,3 +195,17 @@ entries:
   by: chat
   commit: 74ae28b1fa04ac75a0808fd6095a3581a394eb57
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-04-zypern-eine-geteilte-insel
+  action: granted
+  at: '2026-12-25T16:00:13+00:00'
+  by: chat
+  commit: bfca6b21771b060682e83a8ea3ae9a23defd8e0d
+  note: content_sha256=63d84fbbec47be907f6d8cc22674c63d6032dc404502cba96003402841ebadbe
+- kind: chapter
+  id: ch-05-formalitaeten-in-der-tuerkei-und-auf-zypern
+  action: granted
+  at: '2026-12-25T16:00:13+00:00'
+  by: chat
+  commit: bfca6b21771b060682e83a8ea3ae9a23defd8e0d
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026; offen als nicht belegt gekennzeichnete Punkte gelten nach Peter (25.12.2026) als erledigt.'
