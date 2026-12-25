@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.4, S. 49, PDF-S. 59; Feuer Pub. 113 (Nov. 2025) Nr. 4636, 4639, 4639.1. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A7.3):** Cabo Roig um Position und gekennzeichnete Betreiberangaben ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 3.4, PDF-S. 61; Hafenname und Liegeplätze nur nach Betreiberangaben (Abruf 25.12.2026, nicht amtlich), Gleichsetzung mit dem Yachtclub-Eintrag Campoamor in Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 4639 nicht belegt; Tiefen offen. Punta Prima: knapp, Quellen ausgeschöpft (kein Feuer in Pub. 113). Keine Freigabe.
+
 ## Manuskript
 
 ### San Pedro del Pinatar
@@ -40,7 +42,7 @@ Etwa 1,4 sm westlich von Cabo Roig liegt der Hafen des Yachtclubs von Campoamor.
 
 ### Cabo Roig
 
-Cabo Roig ist eine auffällige, rötliche Landspitze mit einem Turm und einer Hütte der Küstenwache. Dicht westlich des Kaps liegt ein Yachthafen.
+Cabo Roig (37°54′N 0°43′W) ist eine auffällige, rötliche Landspitze mit einem Turm und einer Hütte der Küstenwache. Dicht westlich des Kaps liegt ein Yachthafen. Nach Angaben des Betreibers ist es der Hafen des Club Náutico Cabo Roig mit etwa 207 Liegeplätzen für Boote bis 12 m (Stand 25.12.2026, nicht amtlich); Tiefen nennt keine amtliche Quelle. Ein eigenes Feuer ist für das Kap nicht verzeichnet.
 
 ### Punta Prima
 
