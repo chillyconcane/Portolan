@@ -34,3 +34,66 @@ entries:
   by: chillyconcane
   commit: 5ad744820181b78668440e109da37ef715f79e65
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: content_sha256=a1df9e1d982c5f9cf2d2889f051d221b770f8de678001ab8494c9d96bb6d1b80
+- kind: chapter
+  id: ch-01-san-felice-circeo-und-terracina
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: content_sha256=8b91c9fba1c36545bc9af46754f3c5f0a30d27d367161c44d05150ef2eae2e84
+- kind: chapter
+  id: ch-02-ponza-und-palmarola
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: content_sha256=bd0d8a5b5740b2810955095109facd4455439f46bbb905c747349fc9cc0d15c7
+- kind: chapter
+  id: ch-03-ventotene-und-santo-stefano
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: content_sha256=1a78aeeb8f8adf43605b7752e0a661be9b7b4cd33ef164deca241ff0541fcd08
+- kind: section
+  id: sec-04-02-reedeplaetze-und-schutzflaechen
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: content_sha256=23e594006517f5a5b631de89e16f7a4cf4eae8ff446cd65668404cd21b85db71
+- kind: chapter
+  id: ch-04-gaeta-und-formia
+  action: granted
+  at: '2026-12-25T16:55:37+00:00'
+  by: chat
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

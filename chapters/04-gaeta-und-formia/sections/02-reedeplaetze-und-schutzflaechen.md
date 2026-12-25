@@ -2,11 +2,11 @@
 id: sec-04-02-reedeplaetze-und-schutzflaechen
 number: '4.2'
 title: Reede von Gaeta und Schutzgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Reede von Gaeta und Schutzgebiete
 

@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Gaeta, Formia und die große Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Gaeta, Formia und die große Reede
 
@@ -48,8 +48,8 @@ Das hohe, felsige Vorgebirge Monte Orlando an der Südwestseite der Reede trägt
 
 #### Lotsen
 
-Für Schiffe über 500 t ist ein Lotse vorgeschrieben; er steigt meist innerhalb von 2 sm ostnordöstlich von Punta dello Stendardo zu. Die Ankunft meldet man 72, 48 und 24 Stunden vorher und ruft den Lotsen 1 Stunde vor der Ankunft.
+Für Schiffe ab 500 t ist ein Lotse vorgeschrieben; er steigt meist innerhalb von 2 sm ostnordöstlich von Punta dello Stendardo zu. Die Ankunft meldet man 72, 48 und 24 Stunden vorher und ruft den Lotsen 1 Stunde vor der Ankunft.
 
 ### Formia
 
-Die Industriestadt Formia im Nordwesten der Reede erkennt man am Castello Baldoni, das allein auf einem grünen Hügel hinter der Stadt steht; dicht nordöstlich steht ein hoher Schornstein. Vor der Stadt liegen zwei kleine Häfen hinter Wellenbrechern. Der Kopf des Ostwellenbrechers zeigt Fl G 3s, Feuerhöhe 9 m, Tragweite 7 sm (Stand 2025).
+Die Industriestadt Formia im Nordwesten der Reede erkennt man am Castello Baldoni, das allein auf einem grünen Hügel hinter der Stadt steht; dicht nordöstlich steht ein hoher Schornstein. Vor der Stadt liegen zwei kleine Häfen hinter Wellenbrechern. Der Kopf des Ostwellenbrechers zeigt Fl G 3s, Feuerhöhe 9 m, Tragweite 7 sm (Stand 2025). Marinas und Gastliegeplätze in Gaeta und Formia: nicht belegt (Stand 12/2026).
