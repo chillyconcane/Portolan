@@ -24,22 +24,22 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Ausbau 25.12.2026 (A1.3):** Aussagen eigenständig formuliert eingearbeitet und Abschnitt nach Orten gegliedert; Quellennennungen aus dem Manuskript genommen (Herausgebersprache). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 2.35, PDF-S. 54–57. Keine Feuer im Abschnitt. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Abschnitt an den Titel angepasst (Lotsen, Ansteuerung, Tiefenvorbehalt ergänzt). Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 2.35–2.36, PDF-S. 54–57. Keine Freigabe.
+
 ## Manuskript
 
-### Wasserstand
+### Lotsen und Ansteuerung
 
-Die Gezeiten sind im Hafen meist zu vernachlässigen. Südwind kann den Wasserstand um bis zu 0,5 m anheben, Nordwind ihn um ebenso viel absenken.
+Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht. Sie melden ihre Ankunftszeit 24 und 12 Stunden vorher; die Lotsen sind auf UKW-Kanal 12 und 16 erreichbar und übernehmen etwa 1,2 sm westnordwestlich von Islote de Escombreras (37°34,0′N 0°59,5′W). Alle Fahrzeuge nach Cartagena steuern den Landfall Point (37°32′N 1°00′W) an. Ist im Hafen kein Liegeplatz frei, weist Port Control einen Ankerplatz zu (Stand 2025).
 
 ### Melden und Funk
 
 Fahrzeuge unter 500 BRZ, also auch Yachten, melden sich vor dem Ein- und Auslaufen bei Cartagena Port Control auf UKW-Kanal 12 und 16 und geben ihr beabsichtigtes Manöver an. Port Control ist außerdem auf Kanal 10, 13 und 14 erreichbar; Militärfahrzeuge melden sich auf Kanal 14 und 16 (Stand 2025).
 
-Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht, mit Ankunftsmeldung 24 und 12 Stunden vorab. Die Lotsen sind auf UKW 12 und 16 erreichbar und steigen gewöhnlich etwa 1,2 sm westnordwestlich des Islote de Escombreras über. Einlaufende Berufsschiffe melden sich 2 Stunden vor dem Landfall Point, auslaufende 2 Stunden vor der Abfahrt; beide halten Hörwache auf UKW 12 und 16.
+### Wasserstand
 
-### Zugewiesene Reeden
-
-Ist kein Liegeplatz frei, weist Port Control eine Reede zu. Für Fahrzeuge bis 100 m Länge gelten die Reeden A (37°34,7′N 0°59,3′W), B (37°34,6′N 0°59,7′W), C (37°34,0′N 0°58,2′W), L (37°34,3′N 1°07,0′W) und M (37°33,0′N 1°07,1′W). D und E sind für Schiffe von 100 bis 200 m bestimmt, F bis K für sehr große Tanker und Flüssiggasschiffe. Diese Reeden werden zugewiesen und sind keine freien Ankerplätze.
+Die Gezeiten sind im Hafen meist zu vernachlässigen. Südwind kann den Wasserstand um bis zu 0,5 m anheben, Nordwind ihn um ebenso viel absenken.
 
 ### Tiefenvorbehalt
 
-In der Dársena de Cartagena, der Dársena Militar und an vielen Kais können die Tiefen geringer sein als in der Karte angegeben; den aktuellen Stand gibt die Hafenbehörde. Dicht nördlich des Dique de la Curra liegen zahlreiche Hindernisse.
+Die Wassertiefen können im Hafen geringer sein als in der Karte angegeben, besonders in der Darsena de Cartagena, der Darsena Militar und an vielen Kais. Das gilt auch für Escombreras einschließlich der ausgebaggerten Fläche und für Boca Chica. Nördlich des Dique de la Curra liegen zahlreiche Hindernisse. Aktuelle Angaben erteilt die Hafenbehörde (Stand 2025).
