@@ -38,4 +38,4 @@ Yedi Adalar, die „Sieben Inseln“, liegen an der Südseite des Golfs. Revierf
 
 Die Bucht Mersincik liegt an der Südseite des Golfs bei Mersincik Burnu (36°50′N 28°00′E), auf dem ein Feuer auf einem weißen Gittermast steht. Weiß zeigt es von 270° bis 154°, rot von 154° bis 270°. Revierführer nennen die Bucht ohne Einrichtungen; bei starkem Nordwind liegt man in einem kleinen Nebenarm im Nordwesten geschützter. Tiefen und Ankergrund sind amtlich nicht belegt.
 
-Mersincik Burnu Feuer: Fl WR 3s, 30 m, W 7 sm, R 5 sm (Stand 2025).
+Mersincik Burnu Feuer: Fl.WR 3 s, 30 m, W 7 sm, R 5 sm (Stand 2025).

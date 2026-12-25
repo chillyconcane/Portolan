@@ -16,7 +16,7 @@ Den Golfkopf mit seinen Ankerbuchten und den Ort Ören mit seiner Marina beschre
 
 ## Kurzbeschreibung
 
-Golfkopf zwischen Ören Burnu und Longoz Burnu; Ankerplätze Çamaltı Bükü 31 m Schlick, Akbük 26 m Sand und Seegras, Gelibolu Limanı 22 m Schlick; Ören mit Marina und Feuern; Marina noch nicht beschrieben.
+Golfkopf zwischen Ören Burnu und Longoz Burnu; Ankerplätze Çamaltı Bükü 31 m Schlick, Akbük 26 m Sand und Seegras, Gelibolu Limanı 22 m Schlick; Ören mit Marina und Feuern; Marina nicht belegt (Stand 12/2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,9 +26,9 @@ Golfkopf zwischen Ören Burnu und Longoz Burnu; Ankerplätze Çamaltı Bükü 31
 
 ### Ören
 
-Der Ort Ören liegt an der Nordküste nahe Ören Burnu, an der Einfahrt zum Golfkopf. An der Marina und auf dem nahen Sancak Burnu stehen Feuer. Tiefen, Liegeplätze und Betrieb der Marina sind hier noch nicht beschrieben.
+Der Ort Ören liegt an der Nordküste nahe Ören Burnu, an der Einfahrt zum Golfkopf. An der Marina und auf dem nahen Sanacak Burnu stehen Feuer. Tiefen, Liegeplätze und Betrieb der Marina sind nicht belegt (Stand 12/2026).
 
-Ören Marina Feuer: Fl(2) G 8s, 9 m, 5 sm. Sancak Burnu Feuer: Fl W 3s, 8 m, 8 sm (Stand 2025).
+Ören Marina Feuer: Fl(2)G 8 s, 9 m, 5 sm. Sanacak Burnu Feuer: Fl.W 3 s, 8 m, 8 sm (Stand 2025).
 
 ### Golfkopf
 

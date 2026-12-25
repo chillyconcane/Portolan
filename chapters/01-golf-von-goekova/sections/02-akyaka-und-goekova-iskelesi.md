@@ -16,7 +16,7 @@ Das Erzterminal Gökova İskelesi und den Ort Akyaka am Golfkopf beschreiben.
 
 ## Kurzbeschreibung
 
-Kleines Erzterminal an der Nordseite des Golfkopfs; zwei Stege mit 3,7 m für Fahrzeuge bis 60 m; große Schiffe mit Heckleinen auf 10 m; Hafenfeuer Akyaka; Liegeplätze für Yachten noch nicht beschrieben.
+Kleines Erzterminal an der Nordseite des Golfkopfs; zwei Stege mit 3,7 m für Fahrzeuge bis 60 m; große Schiffe mit Heckleinen auf 10 m; Hafenfeuer Akyaka; Liegeplätze für Yachten nicht belegt (Stand 12/2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -28,8 +28,8 @@ Kleines Erzterminal an der Nordseite des Golfkopfs; zwei Stege mit 3,7 m für Fa
 
 Gökova İskelesi (37°03′N 28°19′E) an der Nordseite des Golfkopfs ist ein kleines Erzterminal. Vor dem Ufer liegen zwei kleine Stege mit 3,7 m Wasser; Fahrzeuge bis 60 m Länge und Leichter machen dort ohne größere Mühe fest, weil das Ufer steil abfällt. Große Schiffe machen dicht vor den Stegen auf 10 m mit Heckleinen an Land fest.
 
-Akyaka, Gökova Limanı Feuer: Fl(2) R 6s, 8 m, 5 sm (Stand 2025).
+Akyaka, Gökova Limanı Feuer: Fl(2)R 6 s, 8 m, 5 sm (Stand 2025).
 
 ### Akyaka
 
-Der Ort Akyaka liegt am Ostende des Golfs etwa 2 sm westlich des Erzterminals. Hafen, Liegeplätze und Versorgung für Yachten sind hier noch nicht beschrieben.
+Der Ort Akyaka liegt am Ostende des Golfs. Das Hafenfeuer Akyaka (Gökova Limanı) steht nach dem Leuchtfeuerverzeichnis an derselben Stelle wie das Erzterminal. Hafen, Liegeplätze und Versorgung für Yachten sind nicht belegt (Stand 12/2026).
