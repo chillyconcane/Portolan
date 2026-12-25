@@ -2362,9 +2362,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 2,
+      "chapters_approved": 1,
       "sections_total": 33,
-      "sections_approved": 18,
+      "sections_approved": 16,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -2374,12 +2374,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 6169,
+        "words": 6580,
         "sections": {
           "total": 33,
           "open": 0,
           "written": 33,
-          "approved": 18
+          "approved": 16
         },
         "history": [
           {
@@ -2471,13 +2471,23 @@
               "written": 33,
               "approved": 18
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 6580,
+            "sections": {
+              "total": 33,
+              "open": 0,
+              "written": 33,
+              "approved": 16
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:24:36Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:17:14+01:00",
+      "last_commit": "Merge pull request #3637 from chillyconcane/claude/ionisch-grundlagen-a63",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2506,7 +2516,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2032,
+        "words": 2143,
         "sections": {
           "total": 8,
           "open": 0,
@@ -2583,13 +2593,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2143,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:24:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:20:31+01:00",
+      "last_commit": "Merge pull request #3641 from chillyconcane/claude/project-thread-4uyzfh-kor",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2618,7 +2638,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2066,
+        "words": 2103,
         "sections": {
           "total": 9,
           "open": 0,
@@ -2705,13 +2725,23 @@
               "written": 9,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2103,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:24:52Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:20:28+01:00",
+      "last_commit": "Merge pull request #3640 from chillyconcane/claude/project-thread-4uyzfh-kef",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2740,7 +2770,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 1226,
+        "words": 2385,
         "sections": {
           "total": 15,
           "open": 0,
@@ -2807,13 +2837,23 @@
               "written": 15,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2385,
+            "sections": {
+              "total": 15,
+              "open": 0,
+              "written": 15,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:25:00Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:20:21+01:00",
+      "last_commit": "Merge pull request #3638 from chillyconcane/claude/project-thread-4uyzfh-korfu",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3128,7 +3168,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 1398,
+        "words": 1497,
         "sections": {
           "total": 9,
           "open": 0,
@@ -3195,6 +3235,16 @@
               "written": 9,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1497,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
@@ -3207,8 +3257,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T08:25:32Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:20:24+01:00",
+      "last_commit": "Merge pull request #3639 from chillyconcane/claude/project-thread-4uyzfh-zak",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3675,9 +3725,9 @@
       "work_branch": "ghostwriter/buch/revier-korsika-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 4,
+      "chapters_approved": 3,
       "sections_total": 33,
-      "sections_approved": 31,
+      "sections_approved": 29,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -3687,12 +3737,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5317,
+        "words": 5562,
         "sections": {
           "total": 33,
           "open": 0,
           "written": 33,
-          "approved": 31
+          "approved": 29
         },
         "history": [
           {
@@ -3744,13 +3794,23 @@
               "written": 33,
               "approved": 31
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 5562,
+            "sections": {
+              "total": 33,
+              "open": 0,
+              "written": 33,
+              "approved": 29
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:26:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:13:01+01:00",
+      "last_commit": "Merge pull request #3635 from chillyconcane/claude/korsika-a10-3",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -9873,7 +9933,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2423,
+        "words": 2498,
         "sections": {
           "total": 10,
           "open": 0,
@@ -9930,13 +9990,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2498,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:35:06Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:21:04+01:00",
+      "last_commit": "Merge pull request #3644 from chillyconcane/claude/a7.3-cabo-de-palos-bis-alicante",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -9965,7 +10035,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1848,
+        "words": 1927,
         "sections": {
           "total": 8,
           "open": 0,
@@ -10012,13 +10082,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1927,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:35:14Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:21:07+01:00",
+      "last_commit": "Merge pull request #3645 from chillyconcane/claude/a7.3-costa-blanca",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10047,7 +10127,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3449,
+        "words": 3527,
         "sections": {
           "total": 10,
           "open": 0,
@@ -10104,13 +10184,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3527,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:35:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:22:48+01:00",
+      "last_commit": "Merge pull request #3646 from chillyconcane/claude/a7.3-costa-brava",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10323,7 +10413,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2720,
+        "words": 2742,
         "sections": {
           "total": 12,
           "open": 0,
@@ -10380,13 +10470,23 @@
               "written": 12,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2742,
+            "sections": {
+              "total": 12,
+              "open": 0,
+              "written": 12,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:35:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:22:51+01:00",
+      "last_commit": "Merge pull request #3647 from chillyconcane/claude/a7.3-golf-von-valencia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10415,7 +10515,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2863,
+        "words": 3312,
         "sections": {
           "total": 26,
           "open": 0,
@@ -10482,6 +10582,16 @@
               "written": 26,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3312,
+            "sections": {
+              "total": 26,
+              "open": 0,
+              "written": 26,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
@@ -10494,8 +10604,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T08:35:51Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:21:02+01:00",
+      "last_commit": "Merge pull request #3643 from chillyconcane/claude/a7.3-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10524,7 +10634,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4483,
+        "words": 5953,
         "sections": {
           "total": 37,
           "open": 0,
@@ -10591,13 +10701,23 @@
               "written": 37,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 5953,
+            "sections": {
+              "total": 37,
+              "open": 0,
+              "written": 37,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:36:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:23:21+01:00",
+      "last_commit": "Merge pull request #3649 from chillyconcane/claude/a9-3-suedaegaeis-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11076,7 +11196,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2800,
+        "words": 2870,
         "sections": {
           "total": 10,
           "open": 0,
@@ -11133,13 +11253,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2870,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:36:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:23:24+01:00",
+      "last_commit": "Merge pull request #3650 from chillyconcane/claude/a9-3-suedaegaeis-noerdlicher-dodekanes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11168,7 +11298,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1956,
+        "words": 2059,
         "sections": {
           "total": 6,
           "open": 0,
@@ -11225,13 +11355,23 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2059,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:36:57Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:23:26+01:00",
+      "last_commit": "Merge pull request #3651 from chillyconcane/claude/a9-3-suedaegaeis-rhodos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11260,7 +11400,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1854,
+        "words": 1960,
         "sections": {
           "total": 7,
           "open": 0,
@@ -11307,13 +11447,23 @@
               "written": 7,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1960,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:37:05Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:23:28+01:00",
+      "last_commit": "Merge pull request #3652 from chillyconcane/claude/a9-3-suedaegaeis-suedkykladen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -13018,7 +13168,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 5071,
+        "words": 5746,
         "sections": {
           "total": 10,
           "open": 0,
@@ -13085,13 +13235,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 5746,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:39:25Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:20:18+01:00",
+      "last_commit": "Merge pull request #3642 from chillyconcane/claude/project-thread-12hvra-neapel",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -13212,7 +13372,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 3900,
+        "words": 4874,
         "sections": {
           "total": 30,
           "open": 0,
@@ -13299,13 +13459,23 @@
               "written": 30,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 4874,
+            "sections": {
+              "total": 30,
+              "open": 0,
+              "written": 30,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:39:41Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:18:38+01:00",
+      "last_commit": "Merge pull request #3636 from chillyconcane/claude/project-thread-12hvra",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -13334,7 +13504,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2662,
+        "words": 2770,
         "sections": {
           "total": 5,
           "open": 0,
@@ -13391,13 +13561,23 @@
               "written": 5,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2770,
+            "sections": {
+              "total": 5,
+              "open": 0,
+              "written": 5,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:39:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:21:29+01:00",
+      "last_commit": "Merge pull request #3648 from chillyconcane/claude/project-thread-12hvra-messina",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
