@@ -2,4 +2,32 @@
 # Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
 #   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
 #   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:23:45+00:00'
+  by: chat
+  commit: 4b6145cddda0921748b966e595e8eb4da05b21d4
+  note: content_sha256=a09af760136bc2b16ba8ca26624185b91358470a3f8a779c7be7bf448bd0373c
+- kind: section
+  id: sec-01-05-einfahrt-und-cilazman-burnu
+  action: granted
+  at: '2026-12-25T15:23:45+00:00'
+  by: chat
+  commit: 4b6145cddda0921748b966e595e8eb4da05b21d4
+  note: content_sha256=e1c4fcf9da4903312f7df270a9ce19e3147f7fb3bdcbda551627f90a831a1ac4
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:23:45+00:00'
+  by: chat
+  commit: 4b6145cddda0921748b966e595e8eb4da05b21d4
+  note: content_sha256=b81532f609e3c2a2a44f2bc0e16a38d7707f0841a75d0ec4f8b57e13652579a7
+- kind: section
+  id: sec-02-03-aliaga
+  action: granted
+  at: '2026-12-25T15:23:45+00:00'
+  by: chat
+  commit: 4b6145cddda0921748b966e595e8eb4da05b21d4
+  note: content_sha256=767ff376064324f9576600184578f9860dac38c1a65be1ebb149dda3ddeb2f2f

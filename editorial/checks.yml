@@ -1,0 +1,60 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-05-einfahrt-und-cilazman-burnu
+  - sec-02-01-ueberblick
+  - sec-02-03-aliaga
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 4b6145cddda0921748b966e595e8eb4da05b21d4
+  digests:
+    sec-01-01-ueberblick: sha256:a09af760136bc2b1
+    sec-01-05-einfahrt-und-cilazman-burnu: sha256:e1c4fcf9da490331
+    sec-02-01-ueberblick: sha256:b81532f609e3c2a2
+    sec-02-03-aliaga: sha256:767ff376064324f9
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-05-einfahrt-und-cilazman-burnu
+  - sec-02-01-ueberblick
+  - sec-02-03-aliaga
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 4b6145cddda0921748b966e595e8eb4da05b21d4
+  digests:
+    sec-01-01-ueberblick: sha256:a09af760136bc2b1
+    sec-01-05-einfahrt-und-cilazman-burnu: sha256:e1c4fcf9da490331
+    sec-02-01-ueberblick: sha256:b81532f609e3c2a2
+    sec-02-03-aliaga: sha256:767ff376064324f9
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-05-einfahrt-und-cilazman-burnu
+  - sec-02-01-ueberblick
+  - sec-02-03-aliaga
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 4b6145cddda0921748b966e595e8eb4da05b21d4
+  digests:
+    sec-01-01-ueberblick: sha256:a09af760136bc2b1
+    sec-01-05-einfahrt-und-cilazman-burnu: sha256:e1c4fcf9da490331
+    sec-02-01-ueberblick: sha256:b81532f609e3c2a2
+    sec-02-03-aliaga: sha256:767ff376064324f9
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0
