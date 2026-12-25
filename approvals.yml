@@ -420,3 +420,59 @@ entries:
   by: claude
   commit: 66240c07132698e96caf0d5c890a2424d90cd06c
   note: 'A15.3 Côte d’Azur: Abschnitt 2.1 ausgebaut, Kapitelfreigabe zurückgenommen'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:26:37+00:00'
+  by: chat
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  note: content_sha256=086572405b1a37c4f71541515334ca30ac0d5b4a03c3c5cb7da254266593552c
+- kind: chapter
+  id: ch-02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
+  action: granted
+  at: '2026-12-25T20:26:37+00:00'
+  by: chat
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:26:37+00:00'
+  by: chat
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  note: content_sha256=fe2f18692b4a70a1557b502c52ddd94cd96d791259440b800558f41989975917
+- kind: section
+  id: sec-05-02-frankreich
+  action: granted
+  at: '2026-12-25T20:26:37+00:00'
+  by: chat
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  note: content_sha256=6e73c331ad6b2a57c30b5b95ea2d9167b68225e4104ae3c459e32eefc9c299f6
+- kind: section
+  id: sec-05-03-monaco
+  action: granted
+  at: '2026-12-25T20:26:37+00:00'
+  by: chat
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  note: content_sha256=9075feffddb775e49e532d5564d593955328b5e79930419b5ff00b2b6db9af2d
+- kind: chapter
+  id: ch-05-formalitaeten-in-frankreich-und-monaco
+  action: granted
+  at: '2026-12-25T20:26:37+00:00'
+  by: chat
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-06-05-ankern-ueber-seegraswiesen
+  action: granted
+  at: '2026-12-25T20:26:37+00:00'
+  by: chat
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  note: content_sha256=56deb1e799f5c54fc852efdf5c15b677e1f5c7b482659c2ef0d333ea9f595341
+- kind: chapter
+  id: ch-06-sperr-und-schutzgebiete
+  action: granted
+  at: '2026-12-25T20:26:37+00:00'
+  by: chat
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

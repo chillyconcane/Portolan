@@ -281,3 +281,45 @@ checks:
     sec-06-01-ueberblick: sha256:81e9800e65e2993b
   report: editorial/lektorat-umsetzung-q1-4-2026-12-24.md
   notes: 0
+- id: pr-020
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:26'
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  digests:
+    sec-02-01-ueberblick: sha256:086572405b1a37c4
+    sec-05-01-ueberblick: sha256:fe2f18692b4a70a1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-021
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:26'
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  digests:
+    sec-02-01-ueberblick: sha256:086572405b1a37c4
+    sec-05-01-ueberblick: sha256:fe2f18692b4a70a1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-022
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:26'
+  commit: a1860185b24d3619c9624fe4f1ae2264155e4a69
+  digests:
+    sec-02-01-ueberblick: sha256:086572405b1a37c4
+    sec-05-01-ueberblick: sha256:fe2f18692b4a70a1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

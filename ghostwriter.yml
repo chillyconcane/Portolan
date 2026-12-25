@@ -119,7 +119,7 @@ structure:
     public: true
     title: 'Wind an der Côte d’Azur: Mistral, Ostwind und Gewitter'
     path: chapters/02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: true
@@ -189,7 +189,7 @@ structure:
     public: true
     title: Formalitäten in Frankreich und Monaco
     path: chapters/05-formalitaeten-in-frankreich-und-monaco
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: true
@@ -207,7 +207,7 @@ structure:
     public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: true
