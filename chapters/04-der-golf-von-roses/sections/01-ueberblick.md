@@ -26,11 +26,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Empuriabrava und Santa Margarida nach Betreiberseiten Ports de la Generalitat (`src-ports-generalitat-2026`, Abruf 23.12.2026) im Text ergänzt. L’Escala, UKW-Kanal Santa Margarida und Roses unvollständig, Befund b-003 bleibt offen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A7.3):** Golf de Roses um Position, Gliederung und Windhinweis ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 3.39, PDF-S. 91; Tramontana nach Band Grundlagen, Abschnitt 2.3. Ankertiefen und Seegang des Golfs nicht in den Quellen (offen). Keine Freigabe.
+
 ## Manuskript
 
 ### Golf de Roses
 
-Der Golf liegt zwischen Punta Trenca Braços, 3,5 sm nordnordwestlich von Punta Guixeras, und Cap Norfeu 9 sm nordöstlich davon.
+Der Golf (42°11′N 3°11′E) liegt zwischen Punta Trenca Braços, 3,5 sm nordnordwestlich von Punta Guixeras, und Cap Norfeu 9 sm nordöstlich davon. An seiner Südwestseite liegen die Buchten Cala de Montgó und Cala de la Clota, im Nordwesten die Muga-Mündung und die Kanalhäfen Empuriabrava und Santa Margarida, im Nordosten liegt Roses (Abschnitt 4.2). Die Tramontana weht hier besonders heftig und oft ohne Vorwarnung (Band Grundlagen, Abschnitt 2.3).
 
 ### Cala de Montgó
 
