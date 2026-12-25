@@ -84,7 +84,7 @@ structure:
     public: true
     title: Genua
     path: chapters/01-genua
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Camogli und Portofino
     path: chapters/02-camogli-und-portofino
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Santa Margherita Ligure und Rapallo
     path: chapters/03-santa-margherita-ligure-und-rapallo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -118,7 +118,7 @@ structure:
     public: true
     title: Chiavari, Lavagna und Sestri Levante
     path: chapters/04-chiavari-lavagna-und-sestri-levante
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -128,7 +128,7 @@ structure:
     public: true
     title: Cinque Terre und Levanto
     path: chapters/05-cinque-terre-und-levanto
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

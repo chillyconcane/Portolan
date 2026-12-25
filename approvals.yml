@@ -41,3 +41,80 @@ entries:
   by: chillyconcane
   commit: add8e9289a5f23b46a1c03dc971272d6fc349601
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: content_sha256=f9aec55e586acdd449862031ab19efd2e910f967c792b90448aeb46c8b637ce4
+- kind: chapter
+  id: ch-01-genua
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: content_sha256=d950cfdf2f45e1388a3f5009d174941e145c423ae66558895d71250aa1c67bc8
+- kind: section
+  id: sec-02-02-schutzgebiet-und-festmachefelder
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: content_sha256=fdcc5732989d7dcdda59c3efa5e77fd3830859e53b9e50673c93305f0e774da7
+- kind: chapter
+  id: ch-02-camogli-und-portofino
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: content_sha256=808b00940352820a61457351fceddbeaab00e7478d118600878764bedbf6d8bc
+- kind: chapter
+  id: ch-03-santa-margherita-ligure-und-rapallo
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: content_sha256=1a9186c3b82086674580e359c69e92e4721427f76d6710f7a0e5283c60f0f1e8
+- kind: chapter
+  id: ch-04-chiavari-lavagna-und-sestri-levante
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: content_sha256=57627bb44cb76f7feaa549f1bf1049d88f127377c22b92b0e3a115d4d731024b
+- kind: chapter
+  id: ch-05-cinque-terre-und-levanto
+  action: granted
+  at: '2026-12-25T20:33:22+00:00'
+  by: chat
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

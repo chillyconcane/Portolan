@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Chiavari, Lavagna und Sestri Levante
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Chiavari, Lavagna und Sestri Levante
 
@@ -32,13 +32,13 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Die Industrie- und Badestadt liegt an der Nordwestseite der Mündung des Torrente Entella. Vor ihr liegt ein von Molen umschlossener Kleinhafen. In der Stadtmitte steht eine alte Festung, dicht östlich des Hafens ein Kloster mit schwarzer Kuppel. Nahe der Küste steht die rot-weiß waagerecht gestreifte Colonia Marina di Chiavari.
 
-Feuer Chiavari (im Feuerverzeichnis privat; Stand 2025): Außenmole Fl G 3s, Feuerhöhe 8 m, Tragweite 8 sm; Mole F G, Feuerhöhe 4 m, Tragweite 3 sm; Molo sottoflutto F R, Feuerhöhe 4 m, Tragweite 3 sm.
+Feuer Chiavari (im Feuerverzeichnis privat; Stand 2025): Außenmole Fl.G 3 s, Feuerhöhe 8 m, Tragweite 8 sm; Mole F.G, Feuerhöhe 4 m, Tragweite 3 sm; Molo sottoflutto F.R, Feuerhöhe 4 m, Tragweite 3 sm.
 
 ### Lavagna
 
 Das Städtchen liegt an der Südostseite der Entella-Mündung und wirkt von See aus wie ein Teil von Chiavari. Die Kirche San Stefano mit schwarzer Kuppel, weißer Fassade und zwei Glockentürmen beherrscht es. Vor dem Ort liegt ein großer Yachthafen hinter zwei Molen; nahe dem Hafen steht ein 19 m hoher Kontrollturm mit gläserner Spitze. 0,5 sm südsüdöstlich von Lavagna liegt eine mit Tonnen markierte Aquakulturanlage.
 
-Feuer Lavagna, Außenmole: LFl R 6s, Feuerhöhe 12 m, Tragweite 6 sm (Stand 2025).
+Feuer Lavagna, Außenmole: LFl.R 6 s, Feuerhöhe 12 m, Tragweite 6 sm (Stand 2025).
 
 ### Sestri Levante
 
@@ -46,7 +46,7 @@ Die Punta di Sestri, 3,2 sm südöstlich von Chiavari, ist das Nordwestende eine
 
 Eine Mole reicht 265 m von der Punta di Sestri nach Nordnordwest und Nord und bildet einen Hafen für Kleinfahrzeuge. Dicht nordwestlich des Molenkopfs ankert man auf 11 bis 13 m über Schlick, kleine Fahrzeuge östlich der Mole näher am Ufer auf 9 m. Der Gromolo verändert die Tiefen laufend; Ortskenntnis ist ratsam. Die Verkehrszentrale La Spezia betreut Sestri Levante.
 
-Feuer Sestri Levante: F G, Feuerhöhe 13 m, Tragweite 3 sm (Stand 2025).
+Feuer Sestri Levante: F.G, Feuerhöhe 13 m, Tragweite 3 sm (Stand 2025).
 
 ### Punta Manara
 

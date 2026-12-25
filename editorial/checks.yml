@@ -106,3 +106,54 @@ checks:
     sec-05-01-ueberblick: sha256:3a8bc94895299d2c
   report: editorial/lektorat-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-11.md
   notes: 1
+- id: pr-007
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  digests:
+    sec-01-01-ueberblick: sha256:f9aec55e586acdd4
+    sec-02-01-ueberblick: sha256:d950cfdf2f45e138
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:fdcc5732989d7dcd
+    sec-03-01-ueberblick: sha256:808b00940352820a
+    sec-04-01-ueberblick: sha256:1a9186c3b8208667
+    sec-05-01-ueberblick: sha256:57627bb44cb76f7f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  digests:
+    sec-01-01-ueberblick: sha256:f9aec55e586acdd4
+    sec-02-01-ueberblick: sha256:d950cfdf2f45e138
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:fdcc5732989d7dcd
+    sec-03-01-ueberblick: sha256:808b00940352820a
+    sec-04-01-ueberblick: sha256:1a9186c3b8208667
+    sec-05-01-ueberblick: sha256:57627bb44cb76f7f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: 83ef372869ce4572ae0e792427d50d2db7912308
+  digests:
+    sec-01-01-ueberblick: sha256:f9aec55e586acdd4
+    sec-02-01-ueberblick: sha256:d950cfdf2f45e138
+    sec-02-02-schutzgebiet-und-festmachefelder: sha256:fdcc5732989d7dcd
+    sec-03-01-ueberblick: sha256:808b00940352820a
+    sec-04-01-ueberblick: sha256:1a9186c3b8208667
+    sec-05-01-ueberblick: sha256:57627bb44cb76f7f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
