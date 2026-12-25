@@ -8,7 +8,8 @@ befunde:
     nicht den Inhalt.'
   richtung: 'Titel „Stylida: Hafen, Erzterminal und Rohrleitung“; Frontmatter, H1,
     Kapitel-README und Index ändern.'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel 4.2 jetzt „Stylida: Hafen, Erzterminal und Rohrleitung“ (Frontmatter, H1, ghostwriter.yml, Kapitel-README, Belege).'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   schweregrad: mittel
@@ -18,8 +19,9 @@ befunde:
     (3.1).
   richtung: Namen gegen Pub. 132 Abschn. 15.18 und 15.19 abgleichen; Zweitname Ktiponisi
     streichen, falls nicht gedeckt.
-  status: offen
+  status: erledigt
   frage: Stimmt der Zweitname Ktiponisi (Nisis Gaidharos) mit Pub. 132?
+  quelle: 'A.4 25.12.2026: Pub. 132 (2026) 15.17 bestätigt „Ktiponision (Nisos Gaidharos)“; 1.1 und 3.1 trennen Kap, Ktiponisi und Inselchen Gaidharos ausdrücklich.'
 - id: b-003
   abschnitt: sec-04-02-stylida-altes-fahrwasser-und-quelle
   schweregrad: gering
@@ -27,22 +29,25 @@ befunde:
   befund: '„die Rinne ist rund 1 km davon … bezeichnet“: Bezugspunkt unklar, einzige
     Entfernung in km statt sm.'
   richtung: Quelle prüfen, Bezug klären, in sm angeben.
-  status: offen
+  status: erledigt
   frage: Wovon ist die Rinne rund 1 km entfernt bezeichnet?
+  quelle: 'A.4 25.12.2026: Pub. 113 Nr. 16396/16400: Feuer 1 km 137°/134° vom Pierfeuer; Satz auf „rund 1 km südöstlich davon“ gefasst.'
 - id: b-004
   abschnitt: sec-05-01-ueberblick
   schweregrad: gering
   art: aufbau
   befund: Kap Nisiotissa erscheint bei Ifalos Oreon, bevor 5.2 es einordnet.
   richtung: Lage (Südseite des Kanals) bei der ersten Nennung.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Kap Nisiotissa in 5.1 als Westspitze der Bucht Oreoi mit Verweis auf 5.2 eingeführt.'
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   schweregrad: gering
   art: sprache
   befund: „Der Agronivest-Kai“ steht ohne Anschluss an den 200 m langen Kai davor.
   richtung: „Dieser Kai (Agronivest)“, wenn Pub. 132 es deckt.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Satz angeschlossen: „Der Kai heißt Agronivest-Kai und zeigt …“.'
 - id: b-006
   abschnitt: sec-03-01-ueberblick
   schweregrad: gering
@@ -50,7 +55,8 @@ befunde:
   befund: Erzverladepiers am „Inselchen Gaidharos“ stehen vor dessen Einführung; „5
     sm westnordwestlich“ lässt den Bezug offen.
   richtung: Reihenfolge und Bezug klären, Quelle prüfen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Bezug „5 sm westnordwestlich von Kap Kerata“; Inselchen Gaidharos mit Verweis „(unten)“.'
 - id: b-007
   abschnitt: book
   schweregrad: gering

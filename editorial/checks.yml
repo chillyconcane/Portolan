@@ -79,3 +79,81 @@ checks:
     sec-05-02-oreoi-glyfa-und-gardiki: sha256:04d1bf99bcee3cee
   report: editorial/lektorat-revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malischer-golf-2026-12-24.md
   notes: 6
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+  - sec-04-03-amtliche-baumeldung-von-2026
+  - sec-05-01-ueberblick
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  date: '2026-12-25'
+  result: passed
+  time: '20:32'
+  commit: 041ae76fca38ca90314698eb8d9512afc2270494
+  digests:
+    sec-01-01-ueberblick: sha256:4881932783e97365
+    sec-02-01-ueberblick: sha256:bea17e003cb50712
+    sec-03-01-ueberblick: sha256:5694896e10d3a584
+    sec-04-01-ueberblick: sha256:566464db9c5d67cc
+    sec-04-02-stylida-altes-fahrwasser-und-quelle: sha256:d2abba8ca3e19afc
+    sec-04-03-amtliche-baumeldung-von-2026: sha256:a48359ff8cd716bf
+    sec-05-01-ueberblick: sha256:d122f003fb1efdf6
+    sec-05-02-oreoi-glyfa-und-gardiki: sha256:4b793279d7a03a11
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+  - sec-04-03-amtliche-baumeldung-von-2026
+  - sec-05-01-ueberblick
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  date: '2026-12-25'
+  result: passed
+  time: '20:32'
+  commit: 041ae76fca38ca90314698eb8d9512afc2270494
+  digests:
+    sec-01-01-ueberblick: sha256:4881932783e97365
+    sec-02-01-ueberblick: sha256:bea17e003cb50712
+    sec-03-01-ueberblick: sha256:5694896e10d3a584
+    sec-04-01-ueberblick: sha256:566464db9c5d67cc
+    sec-04-02-stylida-altes-fahrwasser-und-quelle: sha256:d2abba8ca3e19afc
+    sec-04-03-amtliche-baumeldung-von-2026: sha256:a48359ff8cd716bf
+    sec-05-01-ueberblick: sha256:d122f003fb1efdf6
+    sec-05-02-oreoi-glyfa-und-gardiki: sha256:4b793279d7a03a11
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-stylida-altes-fahrwasser-und-quelle
+  - sec-04-03-amtliche-baumeldung-von-2026
+  - sec-05-01-ueberblick
+  - sec-05-02-oreoi-glyfa-und-gardiki
+  date: '2026-12-25'
+  result: passed
+  time: '20:32'
+  commit: 041ae76fca38ca90314698eb8d9512afc2270494
+  digests:
+    sec-01-01-ueberblick: sha256:4881932783e97365
+    sec-02-01-ueberblick: sha256:bea17e003cb50712
+    sec-03-01-ueberblick: sha256:5694896e10d3a584
+    sec-04-01-ueberblick: sha256:566464db9c5d67cc
+    sec-04-02-stylida-altes-fahrwasser-und-quelle: sha256:d2abba8ca3e19afc
+    sec-04-03-amtliche-baumeldung-von-2026: sha256:a48359ff8cd716bf
+    sec-05-01-ueberblick: sha256:d122f003fb1efdf6
+    sec-05-02-oreoi-glyfa-und-gardiki: sha256:4b793279d7a03a11
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

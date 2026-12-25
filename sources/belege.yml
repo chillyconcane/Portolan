@@ -53,14 +53,14 @@ belege:
   - sec-04-01-ueberblick
 - id: bel-0009
   src: src-nga-pub113-2025-11
-  claim: 'Stylida: altes Fahrwasser und Quelle: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Stylida: Hafen, Erzterminal und Rohrleitung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 16392
   certainty: confirmed
   sections:
   - sec-04-02-stylida-altes-fahrwasser-und-quelle
 - id: bel-0010
   src: src-nga-pub132-2026
-  claim: 'Stylida: altes Fahrwasser und Quelle: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Stylida: Hafen, Erzterminal und Rohrleitung: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-04-02-stylida-altes-fahrwasser-und-quelle

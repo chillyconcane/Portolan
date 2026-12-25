@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Oreoi-Kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Oreoi-Kanal
 
@@ -34,15 +34,15 @@ Kap Vasilina (38°52′N 22°51′E), 2,9 sm nordnordöstlich der Westspitze von
 
 ### Achladi
 
-Der kleine Ort Achladi liegt an der Nordseite des Kanals, 2 sm nordwestlich von Kap Vasilina. Vor ihm liegt ein 200 m langer Kai mit 18,3 m Tiefe (Stand 1994); nahe seiner Wurzel steht ein auffälliges Silo. Der Agronivest-Kai zeigt an beiden Köpfen je drei feste Lichter in Form eines umgekehrten L, am Südostkopf grün, am Nordwestkopf rot, 11 m, 3 sm (Stand 2025).
+Der kleine Ort Achladi liegt an der Nordseite des Kanals, 2 sm nordwestlich von Kap Vasilina. Vor ihm liegt ein 200 m langer Kai mit 18,3 m Tiefe (Stand 1994); nahe seiner Wurzel steht ein auffälliges Silo. Der Kai heißt Agronivest-Kai und zeigt an beiden Köpfen je drei feste Lichter in Form eines umgekehrten L, am Südostkopf grün, am Nordwestkopf rot, 11 m, 3 sm (Stand 2025).
 
 ### Kap Agios Sostis
 
-Kap Agios Sostis (38°59′N 22°57′E), eine vorspringende Spitze an der Nordseite des Kanals 7,8 sm nordöstlich von Kap Vasilina, hat an der Ostseite auffällige weiße Kliffs und zeigt Fl.W 8 s, 16 m, 6 sm (Stand 2025).
+Kap Agios Sostis, eine vorspringende Spitze an der Nordseite des Kanals 7,8 sm nordöstlich von Kap Vasilina, hat an der Ostseite auffällige weiße Kliffs. Das Feuer auf einem weißen, runden Gebäude (38°56,7′N 22°59,2′E) zeigt Fl.W 8 s, 16 m, 6 sm (Stand 2025).
 
 ### Ifalos Oreon
 
-**Ifalos Oreon (38°57′N 23°03′E), ein felsiges, gefährliches Riff, liegt an der Südseite des Kanals, 0,6 sm nördlich von Kap Nisiotissa.** Es ist durch eine befeuerte Einzelgefahrenbake bezeichnet: Fl(2)W 12 s, 5 m, 9 sm (Stand 2025).
+**Ifalos Oreon (38°57′N 23°03′E), ein felsiges, gefährliches Riff, liegt an der Südseite des Kanals, 0,6 sm nördlich von Kap Nisiotissa, der Westspitze der Bucht Oreoi (Abschnitt 5.2).** Es ist durch eine befeuerte Einzelgefahrenbake bezeichnet: Fl(2)W 12 s, 5 m, 9 sm (Stand 2025).
 
 ### Argyronisos
 
