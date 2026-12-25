@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: 'Kea: Agios Nikolaos und Korissia'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Kea: Agios Nikolaos und Korissia
 
@@ -36,10 +36,10 @@ Kap Tamelos Feuer: Fl(2) W 15s, 61 m, 17 sm (Stand 2025).
 
 Die kleine Bucht Agios Nikolaos (37°40′N 24°19′E) schneidet in die Nordwestseite der Insel ein und ist ihr bester Naturhafen. Den Nordrand der Einfahrt bildet Kap Agios Nikolaos, das Südwestende einer schmalen Landzunge, mit Felsen davor und einem Feuer auf einem auffälligen Bau. Große Fahrzeuge ankern im Nordwestteil der Bucht auf 25 bis 30 m über Schlick, empfohlen etwa 0,3 sm ENE von Kap Agios Nikolaos.
 
-Kap Agios Nikolaos Feuer: Fl(2) W 10s, 32 m, 15 sm. Kap Agios Savvas, Südseite der Einfahrt Feuer: Fl W 1.5s, 21 m, 5 sm (Stand 2025).
+Kap Agios Nikolaos Feuer: Fl(2) W 10s, 32 m, 15 sm. Kap Agios Savvas, Südseite der Einfahrt Feuer: Fl W 1,5s, 21 m, 5 sm (Stand 2025).
 
 ### Korissia
 
-Korissia liegt an der Westseite eines Innenarms im Südteil der Bucht, mit mehreren gut sichtbaren Gebäuden. Ein kleiner Hafen mit Kais ist durch eine Mole geschützt; der Hauptliegeplatz ist 80 m lang und hat 6,5 m Wasser und dient kleinen Fahrzeugen und Fähren. An mehreren anderen Stellen der Bucht gibt es Liegeplätze für kleine Fahrzeuge und Yachten. In der kleinen Bucht Livadi vor dem Ort ist Ankern verboten; die Fläche steht in der Seekarte. Gastplätze, Betreiber und Tiefen der Yachtliegeplätze sind hier noch nicht beschrieben.
+Korissia liegt an der Westseite eines Innenarms im Südteil der Bucht, mit mehreren gut sichtbaren Gebäuden. Ein kleiner Hafen mit Kais ist durch eine Mole geschützt; der Hauptliegeplatz ist 80 m lang und hat 6,5 m Wasser und dient kleinen Fahrzeugen und Fähren. An mehreren anderen Stellen der Bucht gibt es Liegeplätze für kleine Fahrzeuge und Yachten. In der kleinen Bucht Livadi vor dem Ort ist Ankern verboten; die Fläche steht in der Seekarte. Gastplätze, Betreiber und Tiefen der Yachtliegeplätze sind nicht belegt (Stand 12/2026).
 
 Livadi, Pierkopf Feuer: Fl G 3s, 8 m, 3 sm (Stand 2025).

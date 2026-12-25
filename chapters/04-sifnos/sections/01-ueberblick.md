@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: 'Sifnos: Vathi und Kamares'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Sifnos: Vathi und Kamares
 
@@ -40,6 +40,6 @@ Kap Maistros Feuer: Fl W 2s, 33 m, 7 sm (Stand 2025).
 
 ### Kamares
 
-Die Bucht Kamares öffnet sich 4 sm NNW von Vathi und schützt gut vor Nordwind. Vor dem Dorf im Scheitel liegt ein kleiner Hafen zwischen zwei Molen. In der Buchtmitte wird auf 25 bis 35 m geankert. Kap Kokkala, der Nordrand der Einfahrt, trägt ein Feuer; 0,3 sm SSE davon liegt ein Riff mit 15 m, 0,5 sm SSE eines mit 31 m. Beim Anlaufen aus SSE ist deshalb Vorsicht geboten. Liegeplätze für Yachten im Hafen sind hier noch nicht beschrieben.
+Die Bucht Kamares öffnet sich 4 sm NNW von Vathi und schützt gut vor Nordwind. Vor dem Dorf im Scheitel liegt ein kleiner Hafen zwischen zwei Molen. In der Buchtmitte wird auf 25 bis 35 m geankert. Kap Kokkala, der Nordrand der Einfahrt, trägt ein Feuer; 0,3 sm SSE davon liegt ein Riff mit 15 m, 0,5 sm SSE eines mit 31 m. Beim Anlaufen aus SSE ist deshalb Vorsicht geboten. Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026).
 
-Kap Kokkala Feuer: Fl(2) W 10s, 47 m, 9 sm. Hafen Kamares Feuer: Fl G 1.5s, 8 m, 3 sm (Stand 2025).
+Kap Kokkala Feuer: Fl(2) W 10s, 47 m, 9 sm. Hafen Kamares Feuer: Fl G 1,5s, 8 m, 3 sm (Stand 2025).

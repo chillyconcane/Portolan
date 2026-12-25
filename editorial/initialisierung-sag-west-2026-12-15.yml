@@ -6,14 +6,16 @@ befunde:
   schweregrad: wesentlich
   befund: 'Korissia: Gastplätze, Betreiber und Tiefen der Yachtliegeplätze nicht belegt.'
   richtung: Liegeplätze für Yachten in Korissia und in der Bucht Agios Nikolaos mit Datum ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Merichas und Loutra: Gastplätze für Yachten nicht belegt.'
   richtung: Liegeplätze, Tiefen und Versorgung in Merichas und Loutra ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -29,14 +31,16 @@ befunde:
   befund: 'Kamares (Sifnos): Liegeplätze im Hafen nicht belegt; Feuer auf Kap Stavros im Verzeichnis 2025 nicht gefunden.'
   richtung: Liegeplätze Kamares ergänzen und Feuer Kap Stavros prüfen.
   frage: 'Teilbefund erledigt: Das Feuer Kap Stavros steht im Feuerverzeichnis als „Akra Stavros“ (Pub. 113, Nov. 2025, Nr. 15792, 36°56,3′N 24°45,1′E, Fl W 1,5s, 26 m, 5 sm, weißes sechseckiges Gebäude); Feuerzeile im Abschnitt 4.2 ergänzt. Nicht ermittelt (23.12.2026): Liegeplätze Kamares: Pub. 132 (2026, Abschn. 14.7) nennt den Hafen zwischen zwei Molen (steht im Text). Revierportale nennen 3 bis 6, 6 bis 8 und 10 bis 15 Plätze für Gastyachten und widersprechen sich; der Hafenplan 415/1 „Kamares Bay and Harbour (Sifnos Island)“ des Hydrographischen Dienstes liegt hier nicht vor.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Marina Adamas: Liegeplätze, Tiefen und Betreiber nicht belegt; Kimolos ohne Liegeplatzangaben.'
   richtung: Angaben zur Marina Adamas und zum Hafen Psathi auf Kimolos mit Datum ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-006
   abschnitt: sec-01-01-ueberblick
   art: fakt

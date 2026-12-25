@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: 'Serifos: Livadi und Koutalas'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Serifos: Livadi und Koutalas
 
@@ -38,7 +38,7 @@ Die Bucht Koutalas öffnet sich 1,9 sm ENE von Kap Kyklops. Kleine Fahrzeuge mit
 
 ### Livadi
 
-Die tiefe Bucht Livadi (Livadion) öffnet sich 1,3 sm NE von Kap Spathi und ist gut geschützt. Vor dem Dorf im Scheitel liegt ein kleiner Hafen. Kleine Fahrzeuge ankern in der Bucht auf 15 bis 20 m über festem Sand; Ortskenntnis ist nötig. Liegeplätze für Yachten im Hafen sind hier noch nicht beschrieben.
+Die tiefe Bucht Livadi (Livadion) öffnet sich 1,3 sm NE von Kap Spathi und ist gut geschützt. Vor dem Dorf im Scheitel liegt ein kleiner Hafen. Kleine Fahrzeuge ankern in der Bucht auf 15 bis 20 m über festem Sand; Ortskenntnis ist nötig. Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026).
 
 Kap Pounda, Molenkopf Feuer: Fl R 2s, 7 m, 3 sm. Pierkopf Feuer: F R (senkrecht), 7 m, 3 sm (Stand 2025).
 

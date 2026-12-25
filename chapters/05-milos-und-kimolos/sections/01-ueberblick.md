@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: 'Milos: große Bucht und Adamas'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Milos: große Bucht und Adamas
 
@@ -32,7 +32,7 @@ Milos (36°41′N 24°27′E) ist bergig und wird von der großen Bucht von Milo
 
 Antimilos (36°48′N 24°14′E), zerklüftet und steil und 686 m hoch, liegt 6 sm NW von Kap Vani, ist von großen Tiefen umgeben und weithin zu sehen; das Feuer steht an der Westseite. Die Durchfahrt zwischen Antimilos und Milos ist tief und frei. Wegen des hohen Landes fallen auf beiden Seiten oft plötzliche Böen, und dicht an der Westküste von Antimilos setzt ein Strom nach S.
 
-Feuer: Fl W 2s, 60 m, 8 sm (Stand 2025).
+Antimilos Feuer: Fl W 2s, 60 m, 8 sm (Stand 2025).
 
 ### Bucht von Milos
 
@@ -44,6 +44,6 @@ Akradia Feuer: Fl W 10s, 88 m, 10 sm (Stand 2025).
 
 ### Adamas
 
-Adamas liegt an der Nordseite des Buchtscheitels, 0,5 sm ENE von Kap Bombarda, einem hellen Steilufer mit Feuer und einem auffälligen Kriegsdenkmal 0,2 sm NE davon. Mole und Steg bilden den Hafen mit 200 m Kai und bis 5,5 m Wasser; ihn nutzen kleine Fahrzeuge, Fähren und Küstenschiffe bis 4,9 m Tiefgang. Der Hafen hört UKW-Kanal 12 und 19 (Stand 2026). Der Ort Milos, früher Plaka, steht auf einer felsigen Höhe 1,3 sm SE von Kap Fourkovouni. Am Ostufer liegen der Titan-Steg für Zementfrachter, 1,2 sm östlich von Kap Bombarda, mit bis 3,7 m am Kopf, und der Mikobar-Steg für Erzfrachter, 1,7 sm ESE, mit Muringtonnen davor. Liegeplätze und Tiefen der Marina sind hier noch nicht beschrieben.
+Adamas liegt an der Nordseite des Buchtscheitels, 0,5 sm ENE von Kap Bombarda, einem hellen Steilufer mit Feuer und einem auffälligen Kriegsdenkmal 0,2 sm NE davon. Mole und Steg bilden den Hafen mit 200 m Kai und bis 5,5 m Wasser; ihn nutzen kleine Fahrzeuge, Fähren und Küstenschiffe bis 4,9 m Tiefgang. Der Hafen hört UKW-Kanal 12 und 19 (Stand 2026). Der Ort Milos, früher Plaka, steht auf einer felsigen Höhe 1,3 sm SE von Kap Fourkovouni. Am Ostufer liegen der Titan-Steg für Zementfrachter, 1,2 sm östlich von Kap Bombarda, mit bis 3,7 m am Kopf, und der Mikobar-Steg für Erzfrachter, 1,7 sm ESE, mit Muringtonnen davor. Am Hafen liegt eine kleine Marina, deren Molenkopf ein Feuer trägt; ihre Liegeplätze und Tiefen sind nicht belegt (Stand 12/2026).
 
 Kap Bombarda Feuer: Fl W 5s, 36 m, 12 sm. Marina, Molenkopf Feuer: Fl R 3s, 7 m, 3 sm. Mikobar-Steg Feuer: F R, 18 m, 3 sm (Stand 2025).

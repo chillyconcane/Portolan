@@ -1,0 +1,87 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kea-strasse-und-strom
+  - sec-02-01-ueberblick
+  - sec-02-02-loutra-und-agios-stefanos
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-faros-und-platy-gialos
+  - sec-05-01-ueberblick
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: e67c45655403b9403638f6f17fe298c4c2607305
+  digests:
+    sec-01-01-ueberblick: sha256:5a987f42125c3877
+    sec-01-02-kea-strasse-und-strom: sha256:b56fd52b4ec8bd08
+    sec-02-01-ueberblick: sha256:8a401c4fb57c7c3c
+    sec-02-02-loutra-und-agios-stefanos: sha256:925ed38b9941d811
+    sec-03-01-ueberblick: sha256:38008cda2ab39d38
+    sec-04-01-ueberblick: sha256:9b15362c166345c5
+    sec-04-02-faros-und-platy-gialos: sha256:fc3460f51c4aecea
+    sec-05-01-ueberblick: sha256:c09994ca165807e2
+    sec-05-02-suedkueste-kimolos-und-polyaigos: sha256:4cd7edd5ad7ebac1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kea-strasse-und-strom
+  - sec-02-01-ueberblick
+  - sec-02-02-loutra-und-agios-stefanos
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-faros-und-platy-gialos
+  - sec-05-01-ueberblick
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: e67c45655403b9403638f6f17fe298c4c2607305
+  digests:
+    sec-01-01-ueberblick: sha256:5a987f42125c3877
+    sec-01-02-kea-strasse-und-strom: sha256:b56fd52b4ec8bd08
+    sec-02-01-ueberblick: sha256:8a401c4fb57c7c3c
+    sec-02-02-loutra-und-agios-stefanos: sha256:925ed38b9941d811
+    sec-03-01-ueberblick: sha256:38008cda2ab39d38
+    sec-04-01-ueberblick: sha256:9b15362c166345c5
+    sec-04-02-faros-und-platy-gialos: sha256:fc3460f51c4aecea
+    sec-05-01-ueberblick: sha256:c09994ca165807e2
+    sec-05-02-suedkueste-kimolos-und-polyaigos: sha256:4cd7edd5ad7ebac1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kea-strasse-und-strom
+  - sec-02-01-ueberblick
+  - sec-02-02-loutra-und-agios-stefanos
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-faros-und-platy-gialos
+  - sec-05-01-ueberblick
+  - sec-05-02-suedkueste-kimolos-und-polyaigos
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: e67c45655403b9403638f6f17fe298c4c2607305
+  digests:
+    sec-01-01-ueberblick: sha256:5a987f42125c3877
+    sec-01-02-kea-strasse-und-strom: sha256:b56fd52b4ec8bd08
+    sec-02-01-ueberblick: sha256:8a401c4fb57c7c3c
+    sec-02-02-loutra-und-agios-stefanos: sha256:925ed38b9941d811
+    sec-03-01-ueberblick: sha256:38008cda2ab39d38
+    sec-04-01-ueberblick: sha256:9b15362c166345c5
+    sec-04-02-faros-und-platy-gialos: sha256:fc3460f51c4aecea
+    sec-05-01-ueberblick: sha256:c09994ca165807e2
+    sec-05-02-suedkueste-kimolos-und-polyaigos: sha256:4cd7edd5ad7ebac1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

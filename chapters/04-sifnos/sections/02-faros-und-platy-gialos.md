@@ -2,11 +2,11 @@
 id: sec-04-02-faros-und-platy-gialos
 number: '4.2'
 title: Faros und Platy Gialos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Faros und Platy Gialos
 
@@ -36,7 +36,7 @@ Kap Stavros Feuer (im Feuerverzeichnis „Akra Stavros“): Fl W 1,5s, 26 m, 5 s
 
 Die Bucht Platy Gialos öffnet sich 1,3 sm SW von Kap Stavros und liegt nach SE offen. Etwa 300 m vor dem Scheitel wird auf 12 m über Sand und Kraut geankert; Ortskenntnis ist nötig. Bei starkem Nordwind ist die Bucht unsicher, weil heftige Böen vom hohen Land fallen. Der kleine Hafen hat Feuer an beiden Molenköpfen.
 
-Molenköpfe Feuer: Fl G 3s und Fl R 3s, je 8 m, 3 sm (Stand 2025).
+Platy Gialos, Molenköpfe Feuer: Fl G 3s und Fl R 3s, je 8 m, 3 sm (Stand 2025).
 
 ### Kitriani
 

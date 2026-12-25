@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: 'Kythnos: Merichas und Apokrousi'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Kythnos: Merichas und Apokrousi
 
@@ -32,7 +32,7 @@ Kap Agios Dimitrios Feuer: Fl W 10s, 23 m, 12 sm (Stand 2025).
 
 ### Merichas
 
-Merichas (37°23′N 24°23′E), der kleine Hafen der Insel, liegt im Scheitel der Bucht Merichas an der Westküste, 6 sm NNE von Kap Agios Dimitrios. Die Einfahrt liegt zwischen Kap Merichas, einem Vorsprung mit 60 m hohem Hügel und Feuer, und dem niedrigen Inselchen Merikou etwa 0,2 sm SW davon; das Fahrwasser zwischen Merikou und Kap Kolias weiter südlich ist unrein. Dicht nördlich von Merikou liegt ein gefährliches Wrack mit nur 1 m Wasser darüber, weitere Wracks liegen etwa 500 m SSE von Kap Merichas und 150 m SW von Kap Baka. Der Hafen ist durch eine Mole geschützt und hat 173 m Kai mit bis 6 m Wasser; ihn nutzen kleine Fahrzeuge, Küstenschiffe und Fähren, Ortskenntnis ist nötig. In der Buchtmitte wird auf 20 bis 29 m über gut haltendem Schlick und Kraut geankert. Gastplätze für Yachten sind hier noch nicht beschrieben.
+Merichas (37°23′N 24°23′E), der kleine Hafen der Insel, liegt im Scheitel der Bucht Merichas an der Westküste, 6 sm NNE von Kap Agios Dimitrios. Die Einfahrt liegt zwischen Kap Merichas, einem Vorsprung mit 60 m hohem Hügel und Feuer, und dem niedrigen Inselchen Merikou etwa 0,2 sm SW davon; das Fahrwasser zwischen Merikou und Kap Kolias weiter südlich ist unrein. Dicht nördlich von Merikou liegt ein gefährliches Wrack mit nur 1 m Wasser darüber, weitere Wracks liegen etwa 500 m SSE von Kap Merichas und 150 m SW von Kap Baka. Der Hafen ist durch eine Mole geschützt und hat 173 m Kai mit bis 6 m Wasser; ihn nutzen kleine Fahrzeuge, Küstenschiffe und Fähren, Ortskenntnis ist nötig. In der Buchtmitte wird auf 20 bis 29 m über gut haltendem Schlick und Kraut geankert. Gastplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Kap Merichas Feuer: Fl WR 5s, 23 m. Molenkopf Feuer: Fl R 3s, 6 m, 3 sm (Stand 2025).
 
