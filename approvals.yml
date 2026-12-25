@@ -48,3 +48,66 @@ entries:
   by: chillyconcane
   commit: 5883e7fcb6539038720ff47828a8d8f765df3cf9
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=9b53deda4f5ae027a35f9f354d4f853f7174214b5de1ea36cd6604a61eaadf9f
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: content_sha256=d80e4b426c145363e0bc0687cb4227dd2ca4668e762f03b689bf1e475b736a81
+- kind: section
+  id: sec-01-02-aussenreede-und-nordkap
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: content_sha256=55cf27b1ee28fbf7c53c86a7c35b62c91b63788ad03fbee5a068cfc55ba3c693
+- kind: chapter
+  id: ch-01-rhodos-stadt
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: content_sha256=3d507bda03f5ba59337792f43c2a6f538b4a64028d84feea091e6464fc8108ab
+- kind: section
+  id: sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: content_sha256=7df5b7725c789f37d4e9eec32e501227b0aa7ac33cb3ea8e9e5e28788e5d087b
+- kind: chapter
+  id: ch-02-ostkueste-und-lindos
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: content_sha256=44d3ab0417c4dbcd6bad3bcc6f02c0bcfddbb5b0cb5e431da2050fca0570d7ca
+- kind: section
+  id: sec-03-02-prasonisi-und-die-suedliche-bank
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: content_sha256=c7cc792155eec006124cca403464dceab16dbfcf66bb0cd9a215f7b4836655d3
+- kind: chapter
+  id: ch-03-westkueste-und-suedkap
+  action: granted
+  at: '2026-12-25T16:55:23+00:00'
+  by: chat
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
