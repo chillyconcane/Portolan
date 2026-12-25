@@ -2,11 +2,11 @@
 id: sec-05-02-korseon-und-enger-innerer-weg
 number: '5.2'
 title: Korseon und enger innerer Weg
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Korseon und enger innerer Weg
 

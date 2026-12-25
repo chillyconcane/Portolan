@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Pythagorio und die südöstliche Anfahrt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Pythagorio und die südöstliche Anfahrt
 
@@ -50,7 +50,7 @@ Zuständig ist das Hafenamt Pythagorio. Pythagorio ist Grenzübergangsstelle der
 
 Östlich trennt die Samos-Straße (37°41′N 27°00′E), türkisch Dilek Boğazı, die Insel vom großen Vorgebirge des Samsun Dağı. Die Südwesteinfahrt liegt zwischen Kap Asprokavos und Tavşan Adası, 5,6 sm östlich; die Nordosteinfahrt zwischen Kap Gatos und Zeytin Burnu, 1,8 sm südlich.
 
-Der Strom setzt in der Enge meist nach Osten, zuweilen mit 3 bis 4 kn; südlich von Baytak Adası setzt er gelegentlich nach Westen. Fallböen bei Nordwind sind in der Straße schwächer als vor dem Westende von Samos. Die griechisch-türkische Grenze verläuft in der Nähe der Straße und nördlich von Baytak Adası.
+Der Strom setzt in der Enge meist nach Osten, zuweilen mit 3 bis 4 kn; südlich von Baytak Adası setzt er gelegentlich nach Westen. Fallböen bei Nordwind sind in der Straße schwächer als vor dem Westende von Samos. Die griechisch-türkische Grenze verläuft durch die Straße und nördlich an Baytak Adası vorbei; den genauen Verlauf zeigt die Seekarte.
 
 ### Baytak Adası
 

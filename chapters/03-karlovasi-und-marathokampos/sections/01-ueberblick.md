@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Karlovasi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Karlovasi
 
@@ -28,7 +28,7 @@ Hafen mit Wellenbrechern, Stadt 1 sm östlich; bis 4 m im Hafen, Hauptkai 80 m m
 
 ### Karlovasi
 
-Der Hafen von Karlovasi (37°48′N 26°41′E) liegt an der Nordwestküste von Samos und ist durch Wellenbrecher geschützt; die Stadt steht 1 sm östlich davon. Im Hafen stehen allgemein bis 4 m, am 80 m langen Hauptkai 3,6 bis 5,6 m. Kleine Schiffe bis 5,5 m Tiefgang finden Platz. Bauarbeiten im Hafen sind gemeldet (Stand 2007).
+Der Hafen von Karlovasi (37°48′N 26°41′E) liegt an der Nordwestküste von Samos und ist durch Wellenbrecher geschützt; die Stadt steht 1 sm östlich davon. Im Hafen stehen allgemein bis 4 m, am 80 m langen Hauptkai 3,6 bis 5,6 m; dort können kleine Schiffe bis 5,5 m Tiefgang festmachen.
 
 Die Einfahrt ist 145 m breit, das für den größten Tiefgang sichere Fahrwasser aber nur 55 m. Lotsen sind nicht vorgeschrieben, aber verfügbar; Ortskenntnis ist zu empfehlen. Ankern kann man etwa 0,2 sm nordwestlich des Kopfs des Westwellenbrechers auf 27 bis 37 m, Sand und Seegras.
 

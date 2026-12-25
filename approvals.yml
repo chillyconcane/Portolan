@@ -55,3 +55,94 @@ entries:
   by: chillyconcane
   commit: c16095f1a58cbcf3e1b3d2409823de9108d1ee5b
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: content_sha256=98c67ba5dc0b2ae19e34defb622304730df6e987ebc94924fc3e2fe8f18c92a2
+- kind: chapter
+  id: ch-01-vathy
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: content_sha256=85a23760af07fb4cdf5d801a41c754cb254928a027799e3ad6754575039f92b6
+- kind: chapter
+  id: ch-02-pythagorio
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: content_sha256=a575ad9ee24f16b59a8218b01bb76b39fae4da0d28a9c825a8c8cd0262e803e4
+- kind: section
+  id: sec-03-02-marathokampos-und-fallboeen
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: content_sha256=19eb661728ecf7f66369f041d5ae81007e86b099d88d9ae2fa3fe1869545f7bc
+- kind: chapter
+  id: ch-03-karlovasi-und-marathokampos
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: content_sha256=5b4d6d7671886b9f0aec120b6dcd5859bdebbd4b4b0ccb10e0c6ad9671b2ed9c
+- kind: section
+  id: sec-04-02-agios-kirykos
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: content_sha256=6fa7df80339206cff1db8d4071225c1f5be8027cd03b2be48fecaede48e9e233
+- kind: chapter
+  id: ch-04-ikaria
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: content_sha256=20c6aeda879270493dccf037a273817d742e9e07ce8d00924aeec5bc0fdb5c0e
+- kind: section
+  id: sec-05-02-korseon-und-enger-innerer-weg
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: content_sha256=94f1f0e8d88e283b00eadd894557192203adbfabe39ae60c5b54c337fe174b0d
+- kind: chapter
+  id: ch-05-fourni
+  action: granted
+  at: '2026-12-25T20:42:13+00:00'
+  by: chat
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

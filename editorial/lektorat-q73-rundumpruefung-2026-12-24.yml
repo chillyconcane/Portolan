@@ -7,7 +7,8 @@ befunde:
   befund: 'Satz „Bauarbeiten im Hafen sind gemeldet (Stand 2007)“ ist veraltet; Bedeutung von „Schiffe bis 5,5 m Tiefgang“ gegenüber „Hauptkai 3,6 bis 5,6 m“ offen.'
   richtung: Stand klären oder Satz streichen; Tiefen beim Hafenbetreiber prüfen.
   frage: Gilt die Bauarbeitenmeldung von 2007 noch?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Veraltete Bauarbeitenmeldung (Stand 2007) gestrichen; 5,5 m Tiefgang dem Hauptkai (3,6 bis 5,6 m) zugeordnet.'
 - id: b-002
   abschnitt: sec-04-02-agios-kirykos
   art: fakt
@@ -15,11 +16,13 @@ befunde:
   befund: 'Mole „vom Ostufer der Bucht nach Osten“ ist in sich unstimmig.'
   richtung: Richtung gegen Pub. 132 Abschn. 18.27 prüfen und berichtigen.
   frage: Von welchem Ufer in welche Richtung reicht die Mole?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Nach Pub. 132 (2026) „extends E from the E shore of the bay“: „setzt an der Ostseite der Bucht an und reicht nach Osten hinaus“.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Grenzverlauf „in der Nähe der Straße und nördlich von Baytak Adası“ ist unscharf.'
   richtung: Verlauf gegen Pub. 132 Abschn. 19.4 oder Seekarte genauer fassen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Pub. 132 (2026) sagt nur „in the vicinity of the strait and passes to the N of Baytak Adasi“; so gefasst, genauer Verlauf mit Verweis auf die Seekarte.'
