@@ -25,7 +25,7 @@ Die Verkehrsregeln für die Berufsschifffahrt um Korsika beschreiben, die Yachte
 
 ## Manuskript
 
-- Tanker mit Kohlenwasserstoffen und Schiffe mit gefährlicher Ladung über 1600 BRZ halten mindestens 7 sm Abstand von der korsischen Küste; ausgenommen ist die Straße von Bonifacio.
+- Tanker mit Kohlenwasserstoffen und Schiffe mit gefährlicher Ladung ab 1600 BRZ halten mindestens 7 sm Abstand von der korsischen Küste; ausgenommen ist die Straße von Bonifacio.
 - Vor mehreren Häfen, unter anderem Bastia, Porto-Vecchio und Ajaccio, gibt es Pflichtfahrwasser und Wartegebiete für solche Schiffe. Sie sind in den Seekarten eingetragen. Eine Yacht kreuzt sie zügig und hält sich von Tankern fern, die darin manövrieren.
 - Schiffe, die einen Hafen im Gebiet des Paris Memorandum of Understanding anlaufen oder verlassen, melden sich vorab an.
 - Bastia: Innerhalb von 1 sm um den Hafen gilt eine Höchstgeschwindigkeit von 20 kn. Schiffe ohne Gefahrgut laufen südlich des Pflichtfahrwassers an.
