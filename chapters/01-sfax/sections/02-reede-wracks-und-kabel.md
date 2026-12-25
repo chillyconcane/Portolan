@@ -2,11 +2,11 @@
 id: sec-01-02-reede-wracks-und-kabel
 number: '1.2'
 title: Reede und Hafenbetrieb von Sfax
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Reede und Hafenbetrieb von Sfax
 

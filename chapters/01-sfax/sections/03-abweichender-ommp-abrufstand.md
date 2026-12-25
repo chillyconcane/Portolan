@@ -2,11 +2,11 @@
 id: sec-01-03-abweichender-ommp-abrufstand
 number: '1.3'
 title: Von Ras Tina bis Rass Yonga
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Von Ras Tina bis Rass Yonga
 

@@ -2,11 +2,11 @@
 id: sec-02-02-kleine-haefen-und-offshore-anlagen
 number: '2.2'
 title: Häfen auf Kerkennah und Terminal Ashtart
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Häfen auf Kerkennah und Terminal Ashtart
 

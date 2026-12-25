@@ -2,11 +2,11 @@
 id: sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
 number: '3.3'
 title: Lotsen und Reede von Gabès
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Lotsen und Reede von Gabès
 

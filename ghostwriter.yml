@@ -84,7 +84,7 @@ structure:
     public: true
     title: Sfax
     path: chapters/01-sfax
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -102,7 +102,7 @@ structure:
     public: true
     title: Kerkennah-Inseln
     path: chapters/02-kerkennah-inseln
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -116,7 +116,7 @@ structure:
     public: true
     title: Gabès und La Skhira
     path: chapters/03-gabes-und-la-skhira
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -134,7 +134,7 @@ structure:
     public: true
     title: Djerba
     path: chapters/04-djerba
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -148,7 +148,7 @@ structure:
     public: true
     title: Zarzis und Ras Ajdir
     path: chapters/05-zarzis-und-ras-ajdir
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
