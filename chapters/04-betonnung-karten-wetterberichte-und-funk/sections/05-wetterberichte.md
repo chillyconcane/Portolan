@@ -2,11 +2,11 @@
 id: sec-04-05-wetterberichte
 number: '4.5'
 title: Wetterberichte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.5 Wetterberichte
@@ -25,7 +25,7 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 ## Manuskript
 
-**Italien.** Den Seewetterbericht Meteomar gibt der Wetterdienst der Luftwaffe (Aeronautica Militare) heraus; im Internet steht er auf meteoam.it. Nach Seglerquellen läuft er auf UKW-Kanal 68 ständig als Bandansage; eine amtliche Bestätigung der Kanäle und Sendezeiten war nicht zu finden (Round Robin, 2026; iz0kba, 2026).
+**Italien.** Den Seewetterbericht Meteomar gibt der Wetterdienst der Luftwaffe (Aeronautica Militare) heraus; im Internet steht er auf meteoam.it. Nach Seglerquellen läuft er auf UKW-Kanal 68 ständig als Bandansage; eine amtliche Bestätigung der Kanäle und Sendezeiten ist nicht belegt (Stand 12/2026) (Round Robin, 2026; iz0kba, 2026).
 
 Navtex für das Revier sendet die Station La Maddalena auf 518 kHz unter der Kennung R auf Englisch, mit Wetterberichten um 06:50 und 18:50 UTC; auf 490 kHz sendet Piombino unter der Kennung N, Wetterberichte um 06:10 und 18:10 UTC. Diese Zeiten stammen aus einer Änderung des italienischen Funkdienstverzeichnisses von 2015 und gelten nach dessen Stand 2026 weiter (IIM, Radioservizi per la navigazione, Teil II, Stand Nachtrag 13/2026). Eine französische Quelle von 2022 führt die Kennung R noch unter dem Namen Rom; das ist durch die italienische Liste überholt.
 

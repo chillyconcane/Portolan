@@ -7,8 +7,9 @@ befunde:
   befund: Seekartennummern und Maßstäbe (IIM-Katalog 2025) wurden ursprünglich maschinell ausgewertet und sind nicht von Hand
     bestätigt.
   richtung: 'Nachlauf: Nummern, Gebiete und Maßstäbe im IIM-Katalog prüfen.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.4: Nummern und Maßstäbe s „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026).
+    Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-06-02-schutzgebiete-an-der-kueste
   art: fakt
@@ -16,24 +17,30 @@ befunde:
   befund: Fahr- und Ankerregeln der Zonen A bis C im Schutzgebiet Secche della Meloria (DM vom 18.4.2014) nicht aus dem Dekret
     bestätigt; Text verweist nur auf das Dekret.
   richtung: 'Nachlauf: Dekret und aktuelles Reglement lesen, Regeln für Sportboote ergänzen.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 6.2 Meloria: übrige Zonenregeln s „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom
+    25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht
+    im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter
+    auf Zonenplan und Reglement.'
 - id: b-003
   abschnitt: sec-04-03-pflichtwege-im-golf-von-la-spezia
   art: fakt
   schweregrad: mittel
   befund: Geltung der drei Pflichtwege und der Meldung bei Isola Palmaria für Sportboote ungeklärt.
   richtung: 'Nachlauf: Ordinanza der Capitaneria La Spezia prüfen.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.3: Geltung für Sportboote s „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026).
+    Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-004
   abschnitt: sec-04-05-wetterberichte
   art: fakt
   schweregrad: gering
   befund: Meteomar auf UKW-Kanal 68 nur aus Seglerquellen; Navtex-Zeiten aus IIM Radioservizi (Nachtrag 13/2026) nicht gegen
     Pub. 117 oder ALRS geprüft.
-  richtung: 'Nachlauf: amtliche Funkdienstliste prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 117 und ALRS liegen im Projekt nicht vor; Meteomar (UKW 68) und Navtex-Zeiten konnten nicht gegen eine amtliche Funkdienstliste geprüft werden.'
+  richtung: 'Nachlauf: amtliche Funkdienstliste prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt
+    im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 117 und ALRS liegen im Projekt nicht vor; Meteomar (UKW 68) und Navtex-Zeiten
+    konnten nicht gegen eine amtliche Funkdienstliste geprüft werden.'
   status: entschieden
 - id: b-005
   abschnitt: book
@@ -43,13 +50,18 @@ befunde:
     in sources/sources.yml; 15 Ausführlichkeitshinweise (kurze Abschnitte gemessen am Bandauszug). Recherchevermerke nennen
     noch Pub. 113 (2011).
   richtung: 'Nacharbeit: Quellen ins Verzeichnis übernehmen, kurze Abschnitte im Lektorat prüfen.'
-  frage: 'Nicht ermittelt (23.12.2026): Das Quellenverzeichnis (sources/sources.yml) und die Ausführlichkeit der kurzen Abschnitte sind Nacharbeit im Lektorat, kein Einzelbeleg; unverändert offen. Entschieden 24.12.2026 (Peter, Variante A): Verweise auf Pub. 113 (2011) in den Recherchevermerken auf Ausgabe November 2025 umgestellt; Pub. 131 steht auf 2025. Quellenverzeichnis und Ausführlichkeit der kurzen Abschnitte bleiben Lektoratsarbeit (NACHARBEIT).'
+  frage: 'Nicht ermittelt (23.12.2026): Das Quellenverzeichnis (sources/sources.yml) und die Ausführlichkeit der kurzen Abschnitte
+    sind Nacharbeit im Lektorat, kein Einzelbeleg; unverändert offen. Entschieden 24.12.2026 (Peter, Variante A): Verweise
+    auf Pub. 113 (2011) in den Recherchevermerken auf Ausgabe November 2025 umgestellt; Pub. 131 steht auf 2025. Quellenverzeichnis
+    und Ausführlichkeit der kurzen Abschnitte bleiben Lektoratsarbeit (NACHARBEIT).'
   status: erledigt
 - id: b-006
   abschnitt: sec-05-04-von-frankreich-nach-italien
   art: fakt
   schweregrad: gering
   befund: Zollregeln nach ADM-Rundschreiben 11/2026 und Libera pratica für Sportboote nicht gegen die Primärquelle geprüft.
-  richtung: 'Nachlauf: Rundschreiben und USMAF-Seite lesen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): ADM-Rundschreiben 11/2026 und die USMAF-Seite sind in den vorhandenen Projektquellen nicht enthalten; Zollregeln und Libera pratica nicht gegen die Primärquelle geprüft.'
+  richtung: 'Nachlauf: Rundschreiben und USMAF-Seite lesen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt
+    im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): ADM-Rundschreiben 11/2026 und die USMAF-Seite sind in den vorhandenen Projektquellen
+    nicht enthalten; Zollregeln und Libera pratica nicht gegen die Primärquelle geprüft.'
   status: entschieden

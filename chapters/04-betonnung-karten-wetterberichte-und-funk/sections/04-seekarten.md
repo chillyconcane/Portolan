@@ -2,11 +2,11 @@
 id: sec-04-04-seekarten
 number: '4.4'
 title: Seekarten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.4 Seekarten
@@ -39,4 +39,4 @@ Amtliche Seekarten der italienischen Gewässer gibt das Istituto Idrografico del
 | 117 | Isola d'Elba | 1:40 000 |
 | 119 | Isola del Giglio | 1:20 000 |
 
-Dazu kommen Hafenpläne, etwa für Genua, La Spezia, Livorno, Piombino und Portoferraio. Die Nummern sind vor dem Kauf im aktuellen Katalog zu prüfen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen. Elektronische Seekarten (ENC) des IIM, rund 250 Zellen, gibt es nur über zugelassene Händler; amtlicher Vertrieb ist IC-ENC (IIM, Catalogo generale; IIM, ENC). Eine eigene Kartenserie für Sportboote war im Katalog nicht zu finden.
+Dazu kommen Hafenpläne, etwa für Genua, La Spezia, Livorno, Piombino und Portoferraio. Nummern und Maßstäbe der Tabelle sind nicht von Hand gegen den Katalog bestätigt (nicht belegt, Stand 12/2026) und vor dem Kauf im aktuellen Katalog zu prüfen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen. Elektronische Seekarten (ENC) des IIM, rund 250 Zellen, gibt es nur über zugelassene Händler; amtlicher Vertrieb ist IC-ENC (IIM, Catalogo generale; IIM, ENC). Eine eigene Kartenserie für Sportboote war im Katalog nicht zu finden.

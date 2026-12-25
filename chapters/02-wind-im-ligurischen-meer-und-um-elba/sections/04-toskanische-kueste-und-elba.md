@@ -2,18 +2,18 @@
 id: sec-02-04-toskanische-kueste-und-elba
 number: '2.4'
 title: Toskanische Küste und Elba
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.4 Toskanische Küste und Elba
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Windverhältnisse bei Toskanische Küste und Elba und ihre Wirkung auf Ansteuerung und Liegeplatz.
+Der Abschnitt beschreibt die Windverhältnisse an der toskanischen Küste und um Elba und ihre Wirkung auf Ansteuerung und Liegeplatz.
 
 ## Kurzbeschreibung
 

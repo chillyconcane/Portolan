@@ -2,11 +2,11 @@
 id: sec-04-03-pflichtwege-im-golf-von-la-spezia
 number: '4.3'
 title: Pflichtwege im Golf von La Spezia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.3 Pflichtwege im Golf von La Spezia
@@ -27,4 +27,4 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 Wegen Gefahrengebieten, U-Boot-Übungsgebieten, Übungsminen und Torpedostrecken gibt es für die Zufahrt zur Reede von La Spezia und den inneren Golf drei vorgeschriebene Fahrwege, die in der Seekarte eingetragen sind. Beim Einlaufen in den Golf meldet sich die Berufsschifffahrt bei der Signalstation auf Isola Palmaria.
 
-Ob die Pflichtwege und die Meldung auch für Sportboote gelten, ließ sich in den zugänglichen Quellen nicht klären. Maßgeblich sind die Verordnungen der Capitaneria di Porto La Spezia und der aktuelle Plan der Seekarte.
+Ob die Pflichtwege und die Meldung auch für Sportboote gelten, ist nicht belegt (Stand 12/2026). Maßgeblich sind die Verordnungen der Capitaneria di Porto La Spezia und der aktuelle Plan der Seekarte.

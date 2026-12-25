@@ -2,11 +2,11 @@
 id: sec-04-02-leuchtfeuer
 number: '4.2'
 title: Leuchtfeuer
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Leuchtfeuer
@@ -17,7 +17,7 @@ Der Abschnitt erklärt Leuchtfeuer und die daraus folgenden Regeln für die Navi
 
 ## Kurzbeschreibung
 
-Das Leuchtfeuerverzeichnis Pub. 113 führt die Feuer bis Piombino in Sektion 6, die südlich anschließende Küste in Sektion 7.
+Die Feuer La Lanterna, Isola del Tino und Scoglietto prägen die Ansteuerung; alle übrigen stehen im Leuchtfeuerverzeichnis und in den Ortsbänden.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -29,9 +29,9 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 
 Zwei Feuer prägen die Ansteuerung besonders:
 
-- **La Lanterna**, der alte Leuchtturm von Genua: Fl(2) W 20s, Feuerhöhe 117 m, Tragweite 25 sm (Stand 2025).
-- **Isola del Tino** vor dem Golf von La Spezia: Fl(3) W 15s, Feuerhöhe 117 m, Tragweite 25 sm (Stand 2025), dazu eine Radarbake mit der Kennung T.
+- **La Lanterna**, der alte Leuchtturm von Genua: Fl(2)W 20 s, Feuerhöhe 117 m, Tragweite 25 sm (Stand 2025).
+- **Isola del Tino** vor dem Golf von La Spezia: Fl(3)W 15 s, Feuerhöhe 117 m, Tragweite 25 sm (Stand 2025), dazu eine Radarbake mit der Kennung T.
 
-In die Rada di Portoferraio führt das Feuer auf dem Scoglietto: Fl(2) W 6s, Feuerhöhe 24 m, Tragweite 7 sm (Stand 2025).
+In die Rada di Portoferraio führt das Feuer auf dem Scoglietto: Fl(2)W 6 s, Feuerhöhe 24 m, Tragweite 7 sm (Stand 2025).
 
 Die Angaben sind vor dem Törn mit dem aktuellen Leuchtfeuerverzeichnis abzugleichen.

@@ -2,18 +2,18 @@
 id: sec-02-05-genua-tief
 number: '2.5'
 title: Genua-Tief
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.5 Genua-Tief
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Windverhältnisse bei Genua-Tief und ihre Wirkung auf Ansteuerung und Liegeplatz.
+Der Abschnitt erklärt, wie das Genua-Tief entsteht und welches Wetter es dem Revier bringt.
 
 ## Kurzbeschreibung
 

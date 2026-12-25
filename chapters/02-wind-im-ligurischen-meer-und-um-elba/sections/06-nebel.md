@@ -2,11 +2,11 @@
 id: sec-02-06-nebel
 number: '2.6'
 title: Nebel
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.6 Nebel
@@ -32,5 +32,3 @@ Nebel ist an der ligurischen und toskanischen Küste selten. Wenn er auftritt, d
 Im Sommer ist die Sicht meist ausgezeichnet. Schlechte Sicht durch Nebel oder Niederschlag kommt am häufigsten im Winter vor, im Norden des Mittelmeers öfter als im Süden. Staub aus Afrika kann die Sicht so plötzlich verschlechtern wie dichter Nebel.
 
 In der Nähe großer Städte liegt morgens oft Dunst, weil sich Rauch mit der feuchten Luft mischt. Vor Livorno treibt der morgendliche Landwind den Rauch der Stadt häufig in Richtung der Secche della Meloria. Der Dunst kann dort so dicht werden, dass Landmarken nicht mehr auszumachen sind, ausgerechnet dort, wo man sie zum Freihalten der Untiefen braucht. Wer Livorno nachts bei schlechter Sicht von N, W oder SW ansteuert, sieht zuerst die festen Lichter des Industriegebiets nördlich des Hafens und erst danach die Seezeichen.
-
-Zahlen dazu, wie oft im Sommer Libeccio- oder Mistrallagen auftreten und wie häufig Gewitter an der Riviera sind, waren in den zugänglichen Quellen nicht zu ermitteln.

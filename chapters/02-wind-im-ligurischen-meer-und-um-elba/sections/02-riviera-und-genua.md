@@ -2,18 +2,18 @@
 id: sec-02-02-riviera-und-genua
 number: '2.2'
 title: Riviera und Genua
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Riviera und Genua
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Windverhältnisse bei Riviera und Genua und ihre Wirkung auf Ansteuerung und Liegeplatz.
+Der Abschnitt beschreibt die Windverhältnisse an der Riviera und in Genua und ihre Wirkung auf Ansteuerung und Liegeplatz.
 
 ## Kurzbeschreibung
 

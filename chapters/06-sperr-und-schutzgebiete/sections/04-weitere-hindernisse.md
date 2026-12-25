@@ -2,11 +2,11 @@
 id: sec-06-04-weitere-hindernisse
 number: '6.4'
 title: Weitere Hindernisse
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.4 Weitere Hindernisse
@@ -37,6 +37,6 @@ An der Riviera di Ponente gilt Ankerverbot über historischen Wracks 1,5 sm osts
 
 An der Riviera di Levante liegen mehrere gefährliche Wracks zwischen der Punta di Portofino und der Punta di Pedale; südlich des Feuers von Portofino soll außerdem Munition liegen. Vor Bonassola liegt 1 sm vor der Küste ein Wrack, und an der Küste bis Levanto folgen weitere, zum Teil gefährliche.
 
-Bei Elba ist im Umkreis von Porto Azzurro das Ankern auf weniger als 50 m Wassertiefe wegen nicht detonierter Minen gefährlich, bei den Isolotti Gemini auf weniger als 40 m. Um die Punta Capo Bianco (42°49,3′N 10°19,0′E) ist ein Kreis von 600 m Radius gesperrt. Westlich der Insel sind Ankern und Fischen im Umkreis von 5 sm um ein Wrack auf etwa 42°45,1′N 10°02,2′E verboten.
+Bei Elba ist im Umkreis von Porto Azzurro das Ankern auf weniger als 50 m Wassertiefe wegen nicht detonierter Minen gefährlich, bei den Isolotti Gemini auf weniger als 40 m. Um die Punta Capo Bianco westlich von Portoferraio (42°49,3′N 10°19,0′E) ist ein Kreis von 600 m Radius gesperrt. Westlich der Insel sind Ankern und Fischen im Umkreis von 5 sm um ein Wrack auf etwa 42°45,1′N 10°02,2′E verboten; der ungewöhnlich große Radius folgt Pub. 131, die Grenze zeigt die Seekarte.
 
 Fischzuchten, die als Hindernis gelten, verzeichnen die ausgewerteten Quellen für dieses Revier nicht.

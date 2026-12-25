@@ -2,11 +2,11 @@
 id: sec-01-03-darstellung
 number: '1.3'
 title: Darstellung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Darstellung
@@ -17,7 +17,7 @@ Der Abschnitt erklärt die Darstellungskonventionen des Bandes für Kurse, Wind,
 
 ## Kurzbeschreibung
 
-Kurse und Peilungen in Grad rechtweisend, dreistellig geschrieben. - Windrichtung nach der Herkunft, Stromrichtung nach dem Ziel.
+Kurse und Peilungen rechtweisend und dreistellig, Wind nach der Herkunft, Strom nach dem Ziel; Entfernungen in Seemeilen, Tiefen und Höhen in Metern.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,4 +33,4 @@ Ausgewertet sind NGA Pub. 131, *Sailing Directions (Enroute) Western Mediterrane
 - Positionen als Breite und Länge in Grad und Minuten.
 - Italienische Ortsnamen, beim ersten Auftreten mit gebräuchlichem deutschem Namen in Klammern, etwa Genova (Genua).
 
-Diese Konventionen gelten im ganzen Band. Kartenkurse und die im Buch genannten Peilungen beziehen sich auf rechtweisend Nord. Für die Umsetzung am Magnetkompass sind Missweisung und gegebenenfalls Deviation zu berücksichtigen.
+Diese Konventionen gelten im ganzen Band. Für die Umsetzung am Magnetkompass sind Missweisung und gegebenenfalls Deviation zu berücksichtigen.
