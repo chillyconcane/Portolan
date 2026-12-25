@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: 'Westlicher Golf: Nafpaktos bis Psaromita, Aigio'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Westlicher Golf: Nafpaktos bis Psaromita, Aigio
 
@@ -16,7 +16,7 @@ Der Abschnitt beschreibt den westlichen Golf von Korinth östlich der Brücke: d
 
 ## Kurzbeschreibung
 
-Wind im Golf, Kap Mornos, Nafpaktos mit Ankerplatz, Riff von Marathias, Trizonia, Kap Psaromita, Kap Drepano mit Untiefenzunge und Zementwerk, Aigio mit Pier, Kai und Ankerplatz, Feuer.
+Wind im Golf, Kap Mornos, Nafpaktos mit Ankerplatz, Riff von Marathias, Trizonia mit Marina, Kap Psaromita, Kap Drepano mit Untiefenzunge und Zementwerk, Aigio mit Pier, Kai und Ankerplatz, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -38,7 +38,7 @@ Feuer Kap Mornos: Fl(3)W 15 s, Feuerhöhe 7 m, Tragweite 7 sm (Stand 2025).
 
 ### Nafpaktos
 
-Das Städtchen liegt am Kopf einer Bucht 2,5 sm nordwestlich von Kap Mornos, mit einem kleinen Hafen für Kleinfahrzeuge. Etwa 0,4 sm südlich davon kann man auf 13 bis 24 m ankern. Liegeplätze und Versorgung für Yachten im Hafen sind nicht belegt (Stand 12/2026).
+Das Städtchen liegt am Kopf einer Bucht 2,5 sm nordwestlich von Kap Mornos, mit einem kleinen Hafen für Kleinfahrzeuge. Etwa 0,4 sm südlich davon kann man auf 13 bis 24 m ankern. Nach Angaben der Gemeinde ist der Hafen tief und bietet nur wenige Liegeplätze; Treibstoff ist erhältlich (Stand 12/2026).
 
 Feuer Nafpaktos: Fl.G 2 s, Feuerhöhe 13 m, Tragweite 3 sm (Stand 2025).
 
@@ -54,7 +54,7 @@ Die Insel liegt 0,3 sm vor der Küste, 3,5 sm südöstlich von Kap Marathias. Ma
 
 Feuer Trizonia, Ostseite: Fl.W 4 s, Feuerhöhe 9 m, Tragweite 4 sm (Stand 2025).
 
-Liegeplätze auf der Insel Trizonia sind nicht belegt (Stand 12/2026).
+An der Nordseite der Insel liegt eine Marina, in der Yachten längsseits an Seitenanlegern mit etwa 4 m Wassertiefe festmachen; das Anlegen ist frei, für Dauerlieger wird ein Jahresentgelt nach Länge erhoben (Angaben aus Revierberichten, Stand 12/2026).
 
 ### Kap Psaromita
 

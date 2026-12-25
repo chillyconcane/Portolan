@@ -2,11 +2,11 @@
 id: sec-04-03-betriebsstand-vom-04-12-2026
 number: '4.3'
 title: Sperrung seit November 2026
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.3 Sperrung seit November 2026
 
@@ -16,7 +16,7 @@ Der Abschnitt hält den Betriebsstand des Kanals nach der Sperrmitteilung des Be
 
 ## Kurzbeschreibung
 
-Sperrmitteilung vom 03.11.2026, Böschungssicherung, Wiedereröffnung offen, Stand des Abrufs.
+Sperrmitteilung vom 03.11.2026, Böschungssicherung, Wiedereröffnung offen, Ziel 2027 laut Betreiber ohne Datum, Stand des Abrufs.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,4 +30,4 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Betreiber hat die Schifffahrt im Kanal am 03.11.2026 um 06:00 Uhr ausgesetzt, um die Arbeiten der letzten Phase zur Wiederherstellung der Böschungen fortzusetzen. Den Termin der Wiedereröffnung will er in einer neuen Mitteilung bekanntgeben. Beim Abruf am 04.12.2026 und erneut am 24.12.2026 war die Sperrmitteilung auf der Betreiberseite weiter sichtbar; ein Wiedereröffnungstermin ist dort nicht genannt und damit nicht belegt (Stand 12/2026). Die Durchfahrt nach Abschnitt 4.2 ist bis auf Weiteres nicht möglich. Wer nach Osten will, muss in dieser Zeit um die Peloponnes fahren; für Brindisi–Piräus sind das rund 130 sm mehr (Abschnitt 4.1). Aktuelle Mitteilungen veröffentlicht der Betreiber auf corinthcanal.com.
+Der Betreiber hat die Schifffahrt im Kanal am 03.11.2026 um 06:00 Uhr ausgesetzt, um die Arbeiten der letzten Phase zur Wiederherstellung der Böschungen fortzusetzen. Den Termin der Wiedereröffnung will er in einer neuen Mitteilung bekanntgeben. Beim Abruf am 04.12.2026 und erneut am 24.12.2026 war die Sperrmitteilung auf der Betreiberseite weiter sichtbar; ein Wiedereröffnungstermin ist dort nicht genannt und damit nicht belegt (Stand 12/2026). In seinen Kanälen in den sozialen Medien nannte der Betreiber als Ziel eine dauerhafte Wiedereröffnung so bald wie möglich im Jahr 2027, ohne Datum. Die Durchfahrt nach Abschnitt 4.2 ist bis auf Weiteres nicht möglich. Wer nach Osten will, muss in dieser Zeit um die Peloponnes fahren; für Brindisi–Piräus sind das rund 130 sm mehr (Abschnitt 4.1). Aktuelle Mitteilungen veröffentlicht der Betreiber auf corinthcanal.com.

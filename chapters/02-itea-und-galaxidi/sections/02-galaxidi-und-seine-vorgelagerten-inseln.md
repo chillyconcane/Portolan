@@ -2,11 +2,11 @@
 id: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
 number: '2.2'
 title: Galaxidi und Antikyra
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Galaxidi und Antikyra
 
@@ -16,7 +16,7 @@ Der Abschnitt beschreibt die Bucht von Galaxidi mit ihren vorgelagerten Inseln u
 
 ## Kurzbeschreibung
 
-Bucht von Galaxidi mit Inselkette und Ankerplatz, Feuer Apsifia und Einfahrt, Golf von Antikyra mit tiefer Mitte, Lotsenpflicht, Erzverladung Aspra Spitia, Ankerplatz vor Antikyra, Ankerverbot.
+Bucht von Galaxidi mit Inselkette und Ankerplatz, Feuer Apsifia und Einfahrt, Stadthafen mit Betonpier, Golf von Antikyra mit tiefer Mitte, Lotsenpflicht, Erzverladung Aspra Spitia, Ankerplatz vor Antikyra, Ankerverbot.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,7 +30,9 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Galaxidi
 
-Die Bucht von Galaxidi liegt an der Westseite des Golfs von Itea. Eine Kette von Inselchen und Riffen zieht quer über ihre Einfahrt nach Nordost und schützt sie. In der Bucht kann man auf 22 bis 26 m ankern. Liegeplätze im kleinen Stadthafen sind nicht belegt (Stand 12/2026).
+Die Bucht von Galaxidi liegt an der Westseite des Golfs von Itea. Eine Kette von Inselchen und Riffen zieht quer über ihre Einfahrt nach Nordost und schützt sie. In der Bucht kann man auf 22 bis 26 m ankern. Man läuft zwischen der Insel Apsifia und Agios Georgios mit 8 bis 10 m Wassertiefe ein, nicht südlich von Apsifia.
+
+Im kleinen Stadthafen machen Yachten an drei Seiten eines Betonpiers fest, einige längsseits, die übrigen mit Buganker; am Kai sind es etwa 3 m Wassertiefe. Der Wasserstand am Kai schwankt um bis zu 0,5 m. Strom und Wasser gibt es im Sommer gegen Entgelt (Angaben aus Revierberichten, Stand 12/2026).
 
 Feuer (Stand 2025): Insel Apsifia Fl.W 7 s, Feuerhöhe 13 m, Tragweite 5 sm; Bucht von Galaxidi Fl.RG 1,5 s, Feuerhöhe 11 m, Tragweite 3 sm.
 
