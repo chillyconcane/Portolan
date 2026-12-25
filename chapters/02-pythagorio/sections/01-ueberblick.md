@@ -22,15 +22,17 @@ Befeuerte Kaps Gatos und Fonias, Gefahren vor Kap Asprokavos; Pythagorio mit Kai
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und der Altname nach der Quelle aus dem Text genommen, wiederholte Stand- und Positionsabsätze entfernt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.3 und 19.4, S. 275. Feuer Pub. 113 (Nov. 2025) Nr. 20016, 20018, 20036, 20037, 20038, 20040, 20044, 20048; Marinafeuer Nr. 20037 und 20038 neu im Text. Ankerhinweis Pythagorio gegen ein gemeldetes Ankerverbot vor dem Hafen offen, Samos Marina amtlich nicht aufgenommen (#556, Befunde). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Kap Gatos, Kap Fonias, Tavşan Adası). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.31, 19.3, 19.4. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 20018, 20036, 20040 geprüft (Pub. 113 schreibt „Tarsan Adasi“). Gestalt der Kaps nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Gatos
 
-Kap Gatos, die Südostspitze von Samos, zeigt Fl(3)W 14 s, 16 m, 7 sm (Stand 2025).
+Kap Gatos (37°43′N 27°04′E), die Südostspitze von Samos, trägt auf einem Gittergerüst Fl(3)W 14 s, 16 m, 7 sm (Stand 2025). Mit Zeytin Burnu, 1,8 sm südlich, bildet es die Nordosteinfahrt der Samos-Straße. Rund 3,5 sm nördlich liegt Kap Prason (Abschnitt 1.1).
 
 ### Kap Fonias
 
-Kap Fonias liegt 5,7 sm westsüdwestlich von Kap Gatos und zeigt Fl.W 4 s, 15 m, 5 sm (Stand 2025).
+Kap Fonias (37°41,3′N 26°57,2′E) liegt 5,7 sm westsüdwestlich von Kap Gatos, dicht östlich von Pythagorio, und trägt auf einem Gittergerüst Fl.W 4 s, 15 m, 5 sm (Stand 2025). 3 sm östlich liegt in der Samos-Straße Baytak Adası.
 
 ### Kap Asprokavos
 
@@ -56,4 +58,4 @@ Der Strom setzt in der Enge meist nach Osten, zuweilen mit 3 bis 4 kn; südlich 
 
 ### Tavşan Adası
 
-Tavşan Adası an der Südwesteinfahrt der Straße zeigt Fl(2)W 10 s, 30 m, 9 sm (Stand 2025).
+Tavşan Adası (37°39′N 27°00′E), ein kleines Inselchen dicht vor dem Südwestende des Samsun Dağı, bildet den südöstlichen Eckpunkt der Südwesteinfahrt der Straße. Auf einem weißen Gittergerüst zeigt es Fl(2)W 10 s, 30 m, 9 sm (Stand 2025). In der Umgebung liegen zahlreiche Fischfarmen, einige mit eigenen Leuchttonnen; ihre Lage zeigt die Seekarte.
