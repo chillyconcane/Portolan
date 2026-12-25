@@ -2,11 +2,11 @@
 id: sec-02-02-toroni-und-die-westlichen-aussengefahren
 number: '2.2'
 title: Toroni und die westlichen Außengefahren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Toroni und die westlichen Außengefahren
 

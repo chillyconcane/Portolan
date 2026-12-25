@@ -6,21 +6,24 @@ befunde:
   schweregrad: wesentlich
   befund: '1.1 Potidea-Kanal und Kassandra: Ausführlichkeit „strecken“: Nea Moudania und Sani Marina ohne Liegeplätze, Tiefen und Versorgung, Kanal ohne Hinweis zur Befahrbarkeit und Formalitäten; Text 302 Wörter gegenüber rund 820 Wörtern Quellstellen im Bandauszug (Vorprüfung).'
   richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie Fülltext; danach erneut Strukturlektorat.'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Sani Marina nach Marinaverzeichnis (allovergreece.com, 2026) ergänzt (215 Plätze bis 33 m, 3 m, UKW 9, Strom und Wasser). Nea Moudania (Tiefen, Liegeplätze) und Anmeldung für den Kanal im Text als „nicht belegt (Stand 12/2026)“; Ausführlichkeit jetzt „knapp, Quellen ausgeschöpft“.'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: aufbau
   schweregrad: wesentlich
   befund: '3.1 Porto Koufo: Ausführlichkeit „strecken“: ein einziger Absatz (199 Wörter) für den Hauptort des Kapitels; Ankertiefen, Liegeplätze, Versorgung und Formalitäten fehlen (nur gekennzeichnet).'
   richtung: 'Für Q7.4 (Opus): belegbare Angaben ergänzen (Ansteuerung, Ankergrund, Kaianlagen, Versorgung), nie Fülltext; danach erneut Strukturlektorat.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“. Pub. 132 (2026) und Pub. 113 (2025) ausgewertet; Betreiber- und Hafenamtsangaben fand Q7.2 (24.12.2026) nicht. Lücken im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-003
   abschnitt: sec-05-02-ammouliani-und-provlakas
   art: aufbau
   schweregrad: mittel
   befund: '5.2 Ammouliani und Ouranoupoli: Ausführlichkeit „strecken“: beide Häfen nur mit Molenfeuer, Tiefen und Liegeplätze nicht belegt; Ouranoupoli ist Ausgangspunkt für den Athos.'
   richtung: 'Für Q7.4 (Opus): belegbare Hafen- und Liegeplatzangaben für Ouranoupoli und Ammouliani ergänzen, nie Fülltext; danach erneut Strukturlektorat.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“. Pub. 132 (2026) und Pub. 113 (2025) ausgewertet; Betreiber- und Hafenamtsangaben fand Q7.2 (24.12.2026) nicht. Lücken im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-004
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -62,7 +65,8 @@ befunde:
   schweregrad: gering
   befund: 'Kapitel 4: 4.1 (Diaporos bis Kap Arkouda, Golfkopf) steht vor 4.2 (Golfeingang bis Sykia, weiter südlich); die Reihenfolge läuft gegen den Küstenverlauf.'
   richtung: Reihenfolge 4.1/4.2 tauschen oder so lassen (Abschnitts-IDs und Nummern wären betroffen).
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Reihenfolge bleibt; ein Tausch änderte Abschnittsnummern und IDs ohne Gewinn für die Benutzung (4.1 Golfkopf, 4.2 Golfeingang sind je in sich geschlossen).'
   frage: Sollen 4.1 und 4.2 getauscht werden?
   varianten:
   - Tauschen (Süd nach Nord, Golfeingang zuerst)
@@ -73,7 +77,8 @@ befunde:
   schweregrad: gering
   befund: 'Reihenfolge der Unterabschnitte: Paliouri, Soulina und Nea Fokea (Golfwestseite), dann Kassandra und Pirgos (Seite des Thermaischen Golfs); das Hotel bei Soulina trägt „Stand 1994“ und ist als Landmarke fraglich.'
   richtung: Reihenfolge entlang der Küste prüfen; Hotel nur mit neuerem Beleg als Landmarke führen oder streichen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Hotel (Stand 1994) als Landmarke gestrichen. Reihenfolge bleibt: erst die Golfseite von Paliouri nach Norden, dann die Westseite Kassandras.'
   frage: Soll das Hotel von 1994 gestrichen werden?
 - id: b-011
   abschnitt: sec-04-02-sykia-und-adolo
@@ -81,7 +86,8 @@ befunde:
   schweregrad: gering
   befund: 'Psevdokavos „2,7 sm westnordwestlich von Kap Ambelos“ (so in Pub. 132 17.10) passt nicht zu den Koordinaten (Psevdokavos 24°00′E) und zu 1.2 (Ambelos 8 sm ENE von Paliouri).'
   richtung: Gegen Seekarte oder neuere Ausgabe prüfen; Text bis dahin wie die Quelle belassen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Widersprüchlicher Lagebezug zu Kap Ambelos gestrichen; Position 39°57′N 24°00′E bleibt.'
   frage: Wortlaut der Quelle belassen oder Lagebezug streichen?
 - id: b-012
   abschnitt: sec-05-01-ueberblick
@@ -89,7 +95,8 @@ befunde:
   schweregrad: gering
   befund: '„Dafni und Ivira“: Ivira ist im Buch nirgends eingeführt (Kloster Iviron oder Anleger?).'
   richtung: Ort kurz benennen (nur mit Quelle) oder streichen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Ivira als Anleger des Klosters Iviron an der Nordostküste eingeführt.'
 - id: b-013
   abschnitt: sec-01-02-aeusserer-golf-und-kaps
   art: aufbau

@@ -2,11 +2,11 @@
 id: sec-01-02-aeusserer-golf-und-kaps
 number: '1.2'
 title: Äußerer Golf und Kaps
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Äußerer Golf und Kaps
 
@@ -36,7 +36,7 @@ Kap Paliouri (39°55′N 23°45′E) ist die niedrige Südostspitze Kassandras, 
 
 ### Soulina
 
-Kap Soulina (40°06′N 23°26′E) an der Westseite des Golfs ist ein kleiner, sandiger und felsengesäumter Vorsprung. Dicht landeinwärts liegt Afitos, gut an zwei auffälligen Windmühlen zu erkennen, je eine zu beiden Seiten des Orts. 2,5 sm südsüdöstlich des Kaps steht ein auffälliges Hotel (Stand 1994).
+Kap Soulina (40°06′N 23°26′E) an der Westseite des Golfs ist ein kleiner, sandiger und felsengesäumter Vorsprung. Dicht landeinwärts liegt Afitos, gut an zwei auffälligen Windmühlen zu erkennen, je eine zu beiden Seiten des Orts.
 
 ### Nea Fokea
 

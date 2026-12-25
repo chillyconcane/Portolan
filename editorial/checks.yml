@@ -107,3 +107,99 @@ checks:
     sec-06-02-stratoni-und-erzverladung: sha256:0605491a9a25211f
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 7
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aeusserer-golf-und-kaps
+  - sec-02-01-ueberblick
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-sykia-und-adolo
+  - sec-05-01-ueberblick
+  - sec-05-02-ammouliani-und-provlakas
+  - sec-06-01-ueberblick
+  - sec-06-02-stratoni-und-erzverladung
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: f0b39118650523fb258f6786ca3cdef96df11a8b
+  digests:
+    sec-01-01-ueberblick: sha256:51f4cb85c250d056
+    sec-01-02-aeusserer-golf-und-kaps: sha256:ed52d26f7fd07bb0
+    sec-02-01-ueberblick: sha256:a062f075633f648f
+    sec-02-02-toroni-und-die-westlichen-aussengefahren: sha256:4702ca520c6a9ef2
+    sec-03-01-ueberblick: sha256:3092bfaa5ed05ad6
+    sec-04-01-ueberblick: sha256:43420009cc1d72b5
+    sec-04-02-sykia-und-adolo: sha256:ed44e10309f7f4f0
+    sec-05-01-ueberblick: sha256:8359720bc031742c
+    sec-05-02-ammouliani-und-provlakas: sha256:6efa0303957e08f0
+    sec-06-01-ueberblick: sha256:8c8b89cd4ffd1722
+    sec-06-02-stratoni-und-erzverladung: sha256:0605491a9a25211f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aeusserer-golf-und-kaps
+  - sec-02-01-ueberblick
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-sykia-und-adolo
+  - sec-05-01-ueberblick
+  - sec-05-02-ammouliani-und-provlakas
+  - sec-06-01-ueberblick
+  - sec-06-02-stratoni-und-erzverladung
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: f0b39118650523fb258f6786ca3cdef96df11a8b
+  digests:
+    sec-01-01-ueberblick: sha256:51f4cb85c250d056
+    sec-01-02-aeusserer-golf-und-kaps: sha256:ed52d26f7fd07bb0
+    sec-02-01-ueberblick: sha256:a062f075633f648f
+    sec-02-02-toroni-und-die-westlichen-aussengefahren: sha256:4702ca520c6a9ef2
+    sec-03-01-ueberblick: sha256:3092bfaa5ed05ad6
+    sec-04-01-ueberblick: sha256:43420009cc1d72b5
+    sec-04-02-sykia-und-adolo: sha256:ed44e10309f7f4f0
+    sec-05-01-ueberblick: sha256:8359720bc031742c
+    sec-05-02-ammouliani-und-provlakas: sha256:6efa0303957e08f0
+    sec-06-01-ueberblick: sha256:8c8b89cd4ffd1722
+    sec-06-02-stratoni-und-erzverladung: sha256:0605491a9a25211f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aeusserer-golf-und-kaps
+  - sec-02-01-ueberblick
+  - sec-02-02-toroni-und-die-westlichen-aussengefahren
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-sykia-und-adolo
+  - sec-05-01-ueberblick
+  - sec-05-02-ammouliani-und-provlakas
+  - sec-06-01-ueberblick
+  - sec-06-02-stratoni-und-erzverladung
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: f0b39118650523fb258f6786ca3cdef96df11a8b
+  digests:
+    sec-01-01-ueberblick: sha256:51f4cb85c250d056
+    sec-01-02-aeusserer-golf-und-kaps: sha256:ed52d26f7fd07bb0
+    sec-02-01-ueberblick: sha256:a062f075633f648f
+    sec-02-02-toroni-und-die-westlichen-aussengefahren: sha256:4702ca520c6a9ef2
+    sec-03-01-ueberblick: sha256:3092bfaa5ed05ad6
+    sec-04-01-ueberblick: sha256:43420009cc1d72b5
+    sec-04-02-sykia-und-adolo: sha256:ed44e10309f7f4f0
+    sec-05-01-ueberblick: sha256:8359720bc031742c
+    sec-05-02-ammouliani-und-provlakas: sha256:6efa0303957e08f0
+    sec-06-01-ueberblick: sha256:8c8b89cd4ffd1722
+    sec-06-02-stratoni-und-erzverladung: sha256:0605491a9a25211f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
