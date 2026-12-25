@@ -1,0 +1,10 @@
+format: 1
+plugins:
+  sammelband:
+    version: 0.2.0
+    tag: sammelband-v0.2.0
+    commit: 91a6532cc70212d04682547c48976320b4c28764
+    sha256: 0e5d106f6b4f52f3c98c6a49fed9ca776c1be2a63a3e88635110f07f0c0f8788
+repository: ploeffler/ghostwriter-plugins
+channel: release
+updated_at: '2026-12-25T17:56:42Z'
