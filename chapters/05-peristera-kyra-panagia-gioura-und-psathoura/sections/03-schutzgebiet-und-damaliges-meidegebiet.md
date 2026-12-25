@@ -2,11 +2,11 @@
 id: sec-05-03-schutzgebiet-und-damaliges-meidegebiet
 number: '5.3'
 title: Schutzgebiet und Meidegebiet
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.3 Schutzgebiet und Meidegebiet
 

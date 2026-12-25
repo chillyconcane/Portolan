@@ -117,3 +117,99 @@ checks:
     sec-06-01-ueberblick: sha256:8b776c1842e51904
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 5
+- id: pr-006
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-skiathos-strasse-und-lefteris
+  - sec-02-01-ueberblick
+  - sec-02-02-westkueste-und-inselpassagen
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-patitiri-und-nationalpark
+  - sec-05-01-ueberblick
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  - sec-06-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 31dac2d7723d3d0741a4011d5136bc0f50a30db8
+  digests:
+    sec-01-01-ueberblick: sha256:f8e0079a094f6e6a
+    sec-01-02-skiathos-strasse-und-lefteris: sha256:76382fbf90092087
+    sec-02-01-ueberblick: sha256:01d9180b810a7352
+    sec-02-02-westkueste-und-inselpassagen: sha256:30b720fd719d9484
+    sec-03-01-ueberblick: sha256:0a7592e77fab3619
+    sec-04-01-ueberblick: sha256:3994e7a8d2f38ff8
+    sec-04-02-patitiri-und-nationalpark: sha256:73058a1314733ebc
+    sec-05-01-ueberblick: sha256:8d2694dc219ca785
+    sec-05-02-kyra-panagia-gioura-und-psathoura: sha256:022c3ad6fe5849a6
+    sec-05-03-schutzgebiet-und-damaliges-meidegebiet: sha256:0f254b776cfba5c2
+    sec-06-01-ueberblick: sha256:8b776c1842e51904
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-skiathos-strasse-und-lefteris
+  - sec-02-01-ueberblick
+  - sec-02-02-westkueste-und-inselpassagen
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-patitiri-und-nationalpark
+  - sec-05-01-ueberblick
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  - sec-06-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 31dac2d7723d3d0741a4011d5136bc0f50a30db8
+  digests:
+    sec-01-01-ueberblick: sha256:f8e0079a094f6e6a
+    sec-01-02-skiathos-strasse-und-lefteris: sha256:76382fbf90092087
+    sec-02-01-ueberblick: sha256:01d9180b810a7352
+    sec-02-02-westkueste-und-inselpassagen: sha256:30b720fd719d9484
+    sec-03-01-ueberblick: sha256:0a7592e77fab3619
+    sec-04-01-ueberblick: sha256:3994e7a8d2f38ff8
+    sec-04-02-patitiri-und-nationalpark: sha256:73058a1314733ebc
+    sec-05-01-ueberblick: sha256:8d2694dc219ca785
+    sec-05-02-kyra-panagia-gioura-und-psathoura: sha256:022c3ad6fe5849a6
+    sec-05-03-schutzgebiet-und-damaliges-meidegebiet: sha256:0f254b776cfba5c2
+    sec-06-01-ueberblick: sha256:8b776c1842e51904
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-skiathos-strasse-und-lefteris
+  - sec-02-01-ueberblick
+  - sec-02-02-westkueste-und-inselpassagen
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-patitiri-und-nationalpark
+  - sec-05-01-ueberblick
+  - sec-05-02-kyra-panagia-gioura-und-psathoura
+  - sec-05-03-schutzgebiet-und-damaliges-meidegebiet
+  - sec-06-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 31dac2d7723d3d0741a4011d5136bc0f50a30db8
+  digests:
+    sec-01-01-ueberblick: sha256:f8e0079a094f6e6a
+    sec-01-02-skiathos-strasse-und-lefteris: sha256:76382fbf90092087
+    sec-02-01-ueberblick: sha256:01d9180b810a7352
+    sec-02-02-westkueste-und-inselpassagen: sha256:30b720fd719d9484
+    sec-03-01-ueberblick: sha256:0a7592e77fab3619
+    sec-04-01-ueberblick: sha256:3994e7a8d2f38ff8
+    sec-04-02-patitiri-und-nationalpark: sha256:73058a1314733ebc
+    sec-05-01-ueberblick: sha256:8d2694dc219ca785
+    sec-05-02-kyra-panagia-gioura-und-psathoura: sha256:022c3ad6fe5849a6
+    sec-05-03-schutzgebiet-und-damaliges-meidegebiet: sha256:0f254b776cfba5c2
+    sec-06-01-ueberblick: sha256:8b776c1842e51904
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
