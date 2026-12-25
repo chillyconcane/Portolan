@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Von Porto Brandinchi bis Capo Comino, 19 sm südsüdöstlich, ändert die Küste ihr Bild. Zwischen den Bergen und dem Ufer liegen ausgedehnte, teils sumpfige Küstenebenen; die Küste selbst ist niedrig, sandig und stellenweise auffallend weiß. Das Land ist bebaut, Höfe und verstreute Dörfer prägen es.
 
-San Teodoro d'Ovidde, 5 sm südsüdwestlich von Capo Coda Cavallo, ist an seinem weißen Glockenturm zu erkennen; von Osten verdeckt eine Baumgruppe den Ort teilweise. Der Küste nördlich davon und der Spitze östlich des Ortes bleibt man weit fern, da beide von Gefahren gesäumt sind.
+San Teodoro d'Ovidde, 5 sm südsüdwestlich von Capo Coda Cavallo, ist an seinem weißen Glockenturm zu erkennen; von Osten verdeckt eine Baumgruppe den Ort teilweise. Der Küste nördlich davon und der Spitze östlich des Ortes bleibt man weit fern, da beide von Gefahren gesäumt sind. Kleine Sportboothäfen verzeichnet OpenStreetMap bei Punta Aldia (um 40°49,0′N 9°41,2′E), bei San Teodoro (um 40°46,8′N 9°40,6′E) und in Porto Ottiolu (um 40°44,3′N 9°42,7′E); alle drei Positionen sind Übersichtspunkte.
 
 ### Punta d'Ottiolo
 

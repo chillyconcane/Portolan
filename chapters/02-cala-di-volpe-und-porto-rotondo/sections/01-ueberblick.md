@@ -50,12 +50,8 @@ Die kleine, niedrige, dunkle Isola Portisco liegt auf einer Bank nahe der Westse
 
 ### Porto Rotondo
 
-Porto Rotondo ist einer der Yachthäfen im Golfo di Congianus und liegt im Golfo di Cugnana. Seine Schutzmole trägt ein Sektorenfeuer, die beiden Wellenbrecherköpfe tragen rote und grüne Feuer.
+Porto Rotondo ist einer der Yachthäfen im Golfo di Congianus und liegt im Golfo di Cugnana. Seine Schutzmole trägt ein Sektorenfeuer, die beiden Wellenbrecherköpfe tragen rote und grüne Feuer. Weitere Yachthäfen im Golf sind nach OpenStreetMap die Marina di Portisco (um 41°02,0′N 9°31,4′E, dort mit 582 Plätzen verzeichnet) und die Marina di Porto Rotondo (um 41°01,8′N 9°32,6′E), weiter südöstlich die kleinen Häfen Porto Oro und Porto Marana; Gastplätze und Tiefen sind nicht belegt (Stand 12/2026).
 
 #### Feuer
 
 Feuer (alle Stand 2025): Porto Rotondo, Schutzmole Fl WR 5s, Feuerhöhe 7 m, Tragweite weiß 7 sm, rot 5 sm; Nordwellenbrecher Fl R 2s und Südwellenbrecher Fl G 2s, je Feuerhöhe 5 m, Tragweite 3 sm; Portisco, Marina di Sa Petra, Ostmole Fl G 4s, Feuerhöhe 6 m, Tragweite 3 sm; Punta Ligata Fl W 3s, Feuerhöhe 11 m, Tragweite 3 sm; Cala di Volpe Fl G 4s und Fl R 4s, Feuerhöhe 6 und 7 m, Tragweite 1 sm; Isola dei Poveri, Südinselchen Fl(2) W 6s, Feuerhöhe 6 m, Tragweite 4 sm, Untiefe nordöstlich Q(3) W 10s, Feuerhöhe 6 m, Tragweite 4 sm; Isole Mortoriotto Fl(2) W 6s, Feuerhöhe 10 m, Tragweite 4 sm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

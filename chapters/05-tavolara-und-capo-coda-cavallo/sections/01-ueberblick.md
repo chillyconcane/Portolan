@@ -16,7 +16,7 @@ Der Abschnitt beschreibt Golfo Spurlatta, Tavolara mit Spalmadore di Terra und P
 
 ## Kurzbeschreibung
 
-Golfo Spurlatta mit Ankerplatz und Kabelverbot; Tavolara mit Punta Cannone 564 m, Feuer Punta Timone, Cala del Faro, Spalmadore di Terra auf 20 m, Porto della Taverna auf 18 und 9 bis 11 m; Molara, Molarotto mit Sperrgebiet, Scogli Cerri; Capo Coda Cavallo, Cala Coda Cavallo allseits geschützt, Porto Brandinchi offen nach Südost; Meeresschutzgebiet mit Bojenfeldern und 2-sm-Verbot für Schiffe über 500 BRZ; Feuer.
+Golfo Spurlatta mit Ankerplatz und Kabelverbot; Tavolara mit Punta Cannone 564 m, Feuer Punta Timone, Cala del Faro, Spalmadore di Terra auf 20 m, Porto della Taverna auf 18 und 9 bis 11 m; Molara, Molarotto mit Sperrgebiet, Scogli Cerri; Capo Coda Cavallo, Cala Coda Cavallo allseits geschützt, Porto Brandinchi offen nach Südost; Meeresschutzgebiet mit Bojenfeldern und 2-sm-Verbot für Schiffe ab 500 BRZ; Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -56,14 +56,8 @@ Porto Brandinchi öffnet sich zwischen der Isola Rossa (Isola Ruia), 1,2 sm süd
 
 #### Meeresschutzgebiet
 
-Rund um Tavolara liegt ein Meeresschutzgebiet; Fahrzeuge über 500 BRZ mit Gütern oder Fahrgästen dürfen sich ihm nicht näher als 2 sm nähern.
-
-Im Meeresschutzgebiet Tavolara Punta Coda Cavallo gelten zonenabhängige Regeln. Das amtliche Reglement untersagt freies Ankern und freien Verkehr innerhalb der ausgewiesenen Bojenfelder; Festmachen erfolgt nur an passenden beziehungsweise zugewiesenen Tonnen. Die Ankerplätze dieses Abschnitts gelten nur, soweit die Zonenordnung sie zulässt.
+Rund um Tavolara liegt das Meeresschutzgebiet Tavolara Punta Coda Cavallo; Fahrzeuge ab 500 BRZ mit Gütern oder Fahrgästen dürfen sich ihm nicht näher als 2 sm nähern. Nach dem Reglement von 2014 darf in den Zonen B und C nur auf Sand oder Kies und in den eigens ausgewiesenen und ausgerüsteten Bereichen geankert werden. Auf Seegras und Korallengrund ist das Ankern überall im Schutzgebiet verboten, in Zone A auch die Fahrt. In den Bojenfeldern sind freies Ankern und Durchfahren verboten; festgemacht wird nur an der zugewiesenen Boje. Wasserfahrzeuge mit Schleppgeräten und Wassermotorräder sind nicht zugelassen. In welcher Zone die einzelnen Ankerplätze dieses Abschnitts liegen, ist nicht belegt (Stand 12/2026); maßgeblich ist die Zonenkarte der Verwaltung (amptavolara.com). Längenbeschränkungen nennt der Grundlagenband (6.1).
 
 #### Feuer
 
 Feuer (Stand 2025): Isola Tavolara, Punta Timone LFl(2) W 10s, Feuerhöhe 72 m, Tragweite 15 sm.
-
-### Ankern im Meeresschutzgebiet
-
-Nach dem Reglement von 2014 darf in den Zonen B und C nur auf Sand oder Kies und in den eigens ausgewiesenen und ausgerüsteten Bereichen geankert werden. Auf Seegras und Korallengrund ist das Ankern überall im Schutzgebiet verboten, in Zone A auch die Fahrt. Wasserfahrzeuge mit Schleppgeräten und Wassermotorräder sind nicht zugelassen. Ob ein Ankerplatz dieses Abschnitts erlaubt ist, hängt von seiner Zone ab und lässt sich nur mit der Zonenkarte der Verwaltung klären.
