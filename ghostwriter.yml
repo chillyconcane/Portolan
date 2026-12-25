@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Riviera di Ponente – Ventimiglia bis Savona
-  description: 'Der Band beschreibt die Riviera di Ponente von Ventimiglia über Bordighera, Sanremo, Imperia und Alassio bis Savona und Vado. Im Mittelpunkt stehen Ansteuerung, Liegeplätze, Wetterschutz und die Besonderheiten der italienischen Hafenformalitäten.'
+  description_short: 'Die Riviera di Ponente von der französischen Grenze über Sanremo, Imperia, Alassio und Finale Ligure bis Vado und Savona.'
+  description: 'Der Band beschreibt die Riviera di Ponente zwischen der französischen Grenze und Varazze. Er führt von Capo Mortola, Ventimiglia und Bordighera über Sanremo und Arma di Taggia nach Imperia und Diano Marina, weiter über Capo Mele, Alassio, Albenga, Loano und Finale Ligure nach Noli, zur Isola di Bergeggi mit ihrem Meeresschutzgebiet, nach Vado, Savona und Varazze. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -98,7 +98,7 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Sanremo und die Reeden
+      title: Ospedaletti, Sanremo und Arma di Taggia
       path: chapters/02-sanremo/sections/01-ueberblick.md
   - id: ch-03-imperia
     public: true
@@ -108,7 +108,7 @@ structure:
     sections:
     - id: sec-03-01-ueberblick
       public: false
-      title: Porto Maurizio und Oneglia
+      title: Imperia, Diano Marina und Cervo
       path: chapters/03-imperia/sections/01-ueberblick.md
   - id: ch-04-alassio-loano-und-finale-ligure
     public: true
@@ -118,7 +118,7 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Alassio, Loano und Finale Ligure
+      title: Von Capo Mele bis Finale Ligure
       path: chapters/04-alassio-loano-und-finale-ligure/sections/01-ueberblick.md
   - id: ch-05-savona-und-varazze
     public: true
@@ -128,14 +128,14 @@ structure:
     sections:
     - id: sec-05-01-ueberblick
       public: false
-      title: Savona, Vado und Varazze
+      title: Noli, Bergeggi und Vado
       path: chapters/05-savona-und-varazze/sections/01-ueberblick.md
     - id: sec-05-02-ergaenzende-amtliche-einordnung
       public: false
-      title: Ergänzende amtliche Einordnung
+      title: Savona und Varazze
       path: chapters/05-savona-und-varazze/sections/02-ergaenzende-amtliche-einordnung.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens

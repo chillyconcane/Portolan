@@ -4,10 +4,11 @@
 Befunde stehen maschinenlesbar neben dem Bericht in `editorial/<bericht>.yml` (Schema
 `schemas/findings.schema.json`). Die Hinweisdurchsicht liest nur diese Dateien, keinen Freitext.
 
-  python3 scripts/hinweise.py collect <buch> [--chapter kap-01 …] [--date JJJJ-MM-TT] [--merge | --new]
+  python3 scripts/hinweise.py collect <buch> [--chapter kap-01 …] [--date JJJJ-MM-TT] [--fortschreiben | --merge | --neu]
       sammelt alle offenen Befunde und schreibt editorial/durchsicht-<datum>.yml; gibt es die Datei schon,
-      bricht es ab (#438): --merge hängt neue Befunde an und lässt vorhandene Einträge samt Entscheidungen
-      unverändert, --new legt durchsicht-<datum>-2.yml (nächste freie Nummer) an
+      schreibt es die letzte offene Durchsicht fort (Vorgabe, #1608): gleiche Befunde erscheinen einmal,
+      entschiedene bleiben mit ihrer Entscheidung stehen. --neu beginnt eine neue Datei
+      (durchsicht-<datum>-2.yml, nächste freie Nummer), --merge hängt an die Durchsicht desselben Tages an (#438)
   python3 scripts/hinweise.py show <buch> [--file editorial/durchsicht-….yml] [--open]
       Textfassung des Dialogs: kapitelweise alt und neu, darunter die Autorenentscheidungen
   python3 scripts/hinweise.py decide <buch> <eintrag> --decision ja|nein|geändert [--new TEXT] [--answer TEXT] [--file …]
@@ -145,7 +146,8 @@ def editorial(base):
 
 
 def is_findings_file(path):
-    return path.suffix == '.yml' and path.name != 'checks.yml' and not path.name.startswith('durchsicht-')
+    return (path.suffix == '.yml' and path.name not in ('checks.yml', 'feedback-eingang.yml')
+            and not path.name.startswith('durchsicht-'))
 
 
 def findings_files(base):
@@ -197,6 +199,180 @@ def merge_dialog(old, new):
 
 def read_yaml(path):
     return yaml.safe_load(Path(path).read_text(encoding='utf-8')) or {}
+
+
+# ---------- Mehrere Durchsichten zusammenführen (#1576) ----------
+
+# Felder, die eine Entscheidung ausmachen; sie wandern von einer älteren Durchsicht
+# in die neuere, wenn dort noch nichts entschieden ist.
+DECISION_FIELDS = ('entscheidung', 'neu', 'antwort', 'variante', 'streichen', 'umgesetzt',
+                   'begruendung', 'ersatz_bestaetigt', 'notiz', 'weitere_ersetzungen', 'neu_befund')
+# Angaben, die die Gruppierung bestimmen; sie bleiben beim Zusammenführen erhalten.
+GROUP_FIELDS = ('muster', 'thema')
+
+
+def finding_keys(e):
+    """Quellen eines Eintrags: `befund` und `weitere_befunde` (#1071)."""
+    keys = [e['befund']] if e.get('befund') else []
+    return keys + [k for k in e.get('weitere_befunde') or [] if k not in keys]
+
+
+def decided(e):
+    """Ob ein Eintrag eine Entscheidung trägt (auch „umgesetzt“ zählt)."""
+    return e.get('entscheidung', 'offen') != 'offen' or bool(e.get('umgesetzt'))
+
+
+def combine_paths(base, files=None):
+    """Durchsichtsdateien von alt nach neu; Voreinstellung: alle im Buch."""
+    if not files:
+        return dialog_files(base)
+    paths = []
+    for name in files:
+        path = Path(name)
+        paths.append(path if path.is_absolute() else Path(base) / path)
+    return sorted(paths, key=dialog_order)
+
+
+def _next_entry_id(data):
+    used = [int(e['id'][2:]) for _, e in entries(data) if re.fullmatch(r'e-\d+', str(e.get('id', '')))]
+    return f'e-{max(used, default=0) + 1:03d}'
+
+
+def _carry(target, source):
+    """Entscheidung aus `source` in `target` übernehmen; Rückgabe der übernommenen Felder."""
+    taken = []
+    for field in DECISION_FIELDS:
+        if field not in source:
+            continue
+        value = source[field]
+        if field in ('umgesetzt', 'streichen', 'ersatz_bestaetigt') and not value:
+            continue
+        if target.get(field) == value:
+            continue
+        target[field] = value
+        taken.append(field)
+    return taken
+
+
+def combine(base, files=None, write=True):
+    """Mehrere Durchsichten in die neueste zusammenführen (#1576).
+
+    Gleiche Befunde (nach `befund` und `weitere_befunde`) erscheinen einmal, offene
+    Einträge übernehmen die Entscheidung einer älteren Durchsicht, bei Widerspruch gilt
+    die neuere. Ältere Dateien werden mit `zusammengefuehrt_in` gekennzeichnet und gesperrt.
+    `write=False` ist ein Trockenlauf.
+    """
+    paths = combine_paths(base, files)
+    if len(paths) < 2:
+        raise ValueError('Zum Zusammenführen braucht es mindestens zwei Durchsichten')
+    docs = [(path, read_yaml(path)) for path in paths]
+    target_path, target = docs[-1]
+    for group in ('ohne_autor', 'autorenentscheidung'):
+        target.setdefault(group, [])
+    known = {}
+    for _, e in entries(target):
+        for key in finding_keys(e):
+            known[key] = e
+
+    report = {'target': target_path, 'files': len(paths), 'carried': [], 'conflicts': [],
+              'superseded': [], 'added': [], 'grouped': [],
+              'groups_before': set(), 'groups_after': set(),
+              'distinct': 0, 'total': 0, 'written': bool(write)}
+    all_keys = set()
+    for _, data in docs:
+        for _, e in entries(data):
+            all_keys.update(finding_keys(e))
+            report['groups_before'].add(group_key(e))
+            report['total'] += 1
+    report['distinct'] = len(all_keys)
+
+    themes = list(target.get('themen') or [])
+    seen_themes = {t['id'] for t in themes}
+    for _, data in docs[:-1]:
+        for theme in data.get('themen') or []:
+            if theme['id'] not in seen_themes:
+                themes.append(theme)
+                seen_themes.add(theme['id'])
+    if themes:
+        target['themen'] = themes
+    target['quelle'] = list(dict.fromkeys(
+        [q for _, data in docs for q in data.get('quelle') or []]))
+
+    for path, data in docs[:-1]:
+        superseded = True
+        for group, e in entries(data):
+            keys = finding_keys(e)
+            hit = next((known[key] for key in keys if key in known), None)
+            if hit is None:
+                superseded = False
+                fresh = dict(e)
+                fresh['id'] = _next_entry_id(target)
+                target[group].append(fresh)
+                for key in keys:
+                    known[key] = fresh
+                report['added'].append((path.name, fresh['id']))
+                continue
+            for key in keys:
+                known[key] = hit
+            extra = [k for k in keys
+                     if k != hit.get('befund') and k not in (hit.get('weitere_befunde') or [])]
+            if extra:
+                hit['weitere_befunde'] = list(dict.fromkeys((hit.get('weitere_befunde') or []) + extra))
+            for field in GROUP_FIELDS:
+                if e.get(field) and not hit.get(field):
+                    hit[field] = e[field]
+                    report['grouped'].append((path.name, hit['id'], field))
+            if not decided(e):
+                continue
+            if not decided(hit):
+                taken = _carry(hit, e)
+                if taken:
+                    report['carried'].append((path.name, hit['id'], taken))
+                continue
+            if e.get('umgesetzt') and not hit.get('umgesetzt'):
+                hit['umgesetzt'] = True
+                report['carried'].append((path.name, hit['id'], ['umgesetzt']))
+            if e.get('entscheidung', 'offen') != hit.get('entscheidung', 'offen'):
+                report['conflicts'].append((path.name, hit['id'], e.get('entscheidung', 'offen'),
+                                            hit.get('entscheidung', 'offen')))
+        if superseded:
+            report['superseded'].append(path.name)
+        data['zusammengefuehrt_in'] = target_path.name
+        data['gesperrt'] = f'zusammengeführt in {target_path.name} (#1576)'
+
+    report['groups_after'] = {group_key(e) for _, e in entries(target)}
+    if write:
+        for path, data in docs[:-1]:
+            write_yaml(path, data)
+        write_yaml(target_path, target)
+    return report
+
+
+def combine_text(report):
+    """Bericht des Zusammenführens (#1576)."""
+    lines = [f'{report["files"]} Durchsichten, {report["distinct"]} verschiedene Befunde '
+             f'({report["total"]} Einträge) → {Path(report["target"]).name}']
+    if report['added']:
+        lines.append(f'{len(report["added"])} Befunde ergänzt: '
+                     + ', '.join(f'{name}:{entry}' for name, entry in report['added']))
+    if report['carried']:
+        lines.append(f'{len(report["carried"])} Entscheidungen übernommen: '
+                     + ', '.join(f'{name}:{entry} ({", ".join(fields)})'
+                                 for name, entry, fields in report['carried']))
+    if report['conflicts']:
+        lines.append(f'{len(report["conflicts"])} Widersprüche, es gilt die neuere Entscheidung: '
+                     + ', '.join(f'{name}:{entry} ({older} → {newer})'
+                                 for name, entry, older, newer in report['conflicts']))
+    if report['grouped']:
+        lines.append(f'{len(report["grouped"])} Angaben zur Gruppierung übernommen: '
+                     + ', '.join(f'{name}:{entry} ({field})' for name, entry, field in report['grouped']))
+    if report['superseded']:
+        lines.append('überholt, alle Befunde stehen schon in der neuesten Durchsicht: '
+                     + ', '.join(report['superseded']))
+    lines.append(f'Gruppen: {len(report["groups_before"])} vorher, {len(report["groups_after"])} nachher')
+    if not report['written']:
+        lines.append('Trockenlauf: nichts geschrieben.')
+    return '\n'.join(lines) + '\n'
 
 
 def head_comments(text):
@@ -474,11 +650,65 @@ def collect_themes(base, config=None):
     return [{'id': i, 'titel': titles[i]} for i in bookwide + rest], of
 
 
+def offene_durchsicht(base):
+    """Neueste Durchsicht ohne `zusammengefuehrt_in` (#1608); ältere offene bleiben unangetastet."""
+    offen = [path for path in dialog_files(base) if not read_yaml(path).get('zusammengefuehrt_in')]
+    return offen[-1] if offen else None
+
+
+def fortschreiben(old, new):
+    """`new` in die vorhandene Durchsicht `old` einsetzen (#1608).
+
+    Gleiche Befunde (nach `befund` und `weitere_befunde`) erscheinen einmal; vorhandene Einträge bleiben samt
+    Entscheidung stehen, auch wenn der Befund weiter offen gemeldet wird."""
+    known = {}
+    for group in ('ohne_autor', 'autorenentscheidung'):
+        old.setdefault(group, [])
+        for e in old[group]:
+            for key in finding_keys(e):
+                known[key] = e
+    added = 0
+    for group in ('ohne_autor', 'autorenentscheidung'):
+        for e in new.get(group) or []:
+            keys = finding_keys(e)
+            hit = next((known[key] for key in keys if key in known), None)
+            if hit is not None:
+                extra = [k for k in keys
+                         if k != hit.get('befund') and k not in (hit.get('weitere_befunde') or [])]
+                if extra:
+                    hit['weitere_befunde'] = list(dict.fromkeys((hit.get('weitere_befunde') or []) + extra))
+                continue
+            fresh = dict(e)
+            fresh['id'] = _next_entry_id(old)
+            old[group].append(fresh)
+            for key in keys:
+                known[key] = fresh
+            added += 1
+    quellen = list(dict.fromkeys((old.get('quelle') or []) + (new.get('quelle') or [])))
+    if quellen:
+        old['quelle'] = quellen
+    seen_themes = {t['id'] for t in old.get('themen') or []}
+    themes = list(old.get('themen') or [])
+    for theme in new.get('themen') or []:
+        if theme['id'] not in seen_themes:
+            themes.append(theme)
+            seen_themes.add(theme['id'])
+    if themes:
+        old['themen'] = themes
+    if new.get('ausgelassen'):
+        merged = list(old.get('ausgelassen') or []) + list(new['ausgelassen'])
+        old['ausgelassen'] = list({(s.get('befund'), s.get('grund')): s for s in merged}.values())
+
+    if new.get('fassung'):
+        old['fassung'] = new['fassung']
+    return old, added
+
+
 def collect(base, config, chapters=None, date=None, commit=None, mode=None):
     """Offene Befunde sammeln; Rückgabe (Pfad, Daten). Schreibt die Dialogdatei.
 
-    Gibt es die Dialogdatei des Tages schon, ohne `mode` Abbruch (#438); `mode='merge'` hängt an,
-    `mode='new'` schreibt durchsicht-<datum>-<n>.yml."""
+    Ohne `mode` wird die letzte offene Durchsicht fortgeschrieben (#1608); `mode='merge'` hängt an die Durchsicht
+    des Tages an, `mode='new'` schreibt durchsicht-<datum>-<n>.yml."""
     import checks
     base = Path(base)
     index = section_index(config)
@@ -561,18 +791,24 @@ def collect(base, config, chapters=None, date=None, commit=None, mode=None):
     if skipped:
         data['ausgelassen'] = skipped
     out = editorial(base) / f'durchsicht-{date}.yml'
-    if out.exists():
-        if mode == 'merge':
+    offen = offene_durchsicht(base)
+    if mode == 'merge':
+        if out.exists():
             data, _ = merge_dialog(read_yaml(out), data)
-        elif mode == 'new':
+    elif mode == 'new':
+        if out.exists():
             n = 2
             while (editorial(base) / f'durchsicht-{date}-{n}.yml').exists():
                 n += 1
             out = editorial(base) / f'durchsicht-{date}-{n}.yml'
-        else:
-            raise ValueError(f'{out.relative_to(base).as_posix()} gibt es schon, mit möglichen Entscheidungen. '
-                             'Mit --merge neue Befunde anhängen (Entscheidungen bleiben) oder mit --new eine '
-                             'weitere Durchsicht für heute anlegen.')
+    elif offen is not None:
+        out = offen
+        if locked(read_yaml(out)):
+            raise ValueError(f'{out.relative_to(base).as_posix()} ist gesperrt; mit --neu eine neue Durchsicht anlegen.')
+        data, _ = fortschreiben(read_yaml(out), data)
+    elif out.exists():
+        raise ValueError(f'{out.relative_to(base).as_posix()} wurde schon zusammengeführt; mit --neu eine neue '
+                         'Durchsicht für heute anlegen.')
     out.parent.mkdir(parents=True, exist_ok=True)
     write_yaml(out, data)
     return out, data
@@ -1348,8 +1584,15 @@ def main(argv=None):
     c.add_argument('--chapter', action='append', help='nur dieses Kapitel (mehrfach möglich)')
     c.add_argument('--date')
     how = c.add_mutually_exclusive_group()
+    how.add_argument('--fortschreiben', action='store_true',
+                     help='letzte offene Durchsicht fortschreiben, ohne zu fragen (#1608, Vorgabe)')
     how.add_argument('--merge', action='store_true', help='an die Durchsicht des Tages anhängen (#438)')
-    how.add_argument('--new', action='store_true', help='weitere Durchsicht für denselben Tag anlegen (#438)')
+    how.add_argument('--new', '--neu', dest='new', action='store_true',
+                     help='neue Durchsicht beginnen statt fortzuschreiben (#438, #1608)')
+    cb = sub.add_parser('combine', help='Durchsichten zusammenführen: gleiche Befunde einmal, Entscheidungen übernehmen (#1576)')
+    cb.add_argument('project')
+    cb.add_argument('--files', nargs='*', help='Durchsichtsdateien von alt nach neu (Voreinstellung: alle)')
+    cb.add_argument('--check', action='store_true', help='nur berichten, nichts schreiben')
     s = sub.add_parser('show', help='Dialog als Text zeigen')
     s.add_argument('project')
     s.add_argument('--file')
@@ -1419,13 +1662,26 @@ def main(argv=None):
     base = Path(base)
     try:
         if args.cmd == 'collect':
-            path, data = collect(base, config, args.chapter, args.date,
-                                 mode='merge' if args.merge else 'new' if args.new else None)
+            mode = 'merge' if args.merge else 'new' if args.new else None
+            if mode is None and not args.fortschreiben:
+                offen = offene_durchsicht(base)
+                if offen is not None:
+                    tag = dialog_order(offen)[0]
+                    frage = f'Letzte offene Durchsicht vom {tag} fortschreiben (j) oder neue Datei (n)? [j] '
+                    antwort = input(frage).strip().lower() if sys.stdin.isatty() else ''
+                    if antwort.startswith('n'):
+                        mode = 'new'
+                    else:
+                        print(f'Letzte offene Durchsicht vom {tag} wird fortgeschrieben (--neu beginnt eine neue Datei).')
+            path, data = collect(base, config, args.chapter, args.date, mode=mode)
             print(f'{path.relative_to(base).as_posix()}: {len(data["ohne_autor"])} ohne Autor lösbar, '
                   f'{len(data["autorenentscheidung"])} Autorenentscheidungen, {len(data.get("ausgelassen") or [])} nicht aufgenommen')
             for e, why in suspicious(data):   # #675: auffällige `neu` in vorhandenen Einträgen melden
                 print(f'⚠️ {e["id"]} ({e["abschnitt"]}): {why} – wird nicht automatisch umgesetzt; Antwort nach `antwort`, '
                       'Ersatztext nach `neu` (hinweise.py decide … --answer/--new)')
+            return 0
+        if args.cmd == 'combine':
+            print(combine_text(combine(base, args.files, write=not args.check)), end='')
             return 0
         if args.cmd == 'checkpoint':
             done, sha = checkpoint(base, args.message, args.push_to)

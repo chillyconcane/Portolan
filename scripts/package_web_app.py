@@ -14,10 +14,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / 'apps' / 'web'
 # Genau diese Dateien gehören zur veröffentlichten App; alles andere (Quellen, Tests, README, Bauskripte) nicht.
-FILES = ['index.html', 'sw.js', 'version.json', 'manifest.webmanifest', 'faehigkeiten.json', 'modelle.json', 'probelauf-aufgaben.json',
+FILES = ['index.html', 'sw.js', 'version.json', 'manifest.webmanifest', 'faehigkeiten.json', 'modelle.json', 'probelauf-aufgaben.json', 'probelauf-aufgaben-text.json',
          'vendor/easymde.min.js', 'vendor/easymde.min.css', 'vendor/easymde.LICENSE',
          'vendor/purify.min.js', 'vendor/purify.LICENSE',
+         'vendor/milkdown.min.js', 'vendor/milkdown.css', 'vendor/milkdown.LICENSE', 'vendor/milkdown.NOTICE',
          'vendor/gw-lite.js', 'vendor/icons.css', 'vendor/js-yaml.min.js', 'vendor/js-yaml.LICENSE',
+         'personal/personal.css', 'personal/personal.js',
          'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/icon-180.png', 'icons/icon.svg']
 
 

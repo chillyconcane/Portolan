@@ -12,8 +12,8 @@ Das Kapitel beschreibt Savona und Varazze so, dass der Skipper die Bedingungen i
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Savona, Vado und Varazze | `revision` |
-| 5.2 | Ergänzende amtliche Einordnung | `revision` |
+| 5.1 | Noli, Bergeggi und Vado | `revision` |
+| 5.2 | Savona und Varazze | `revision` |
 
 ## Kapitelstatus
 

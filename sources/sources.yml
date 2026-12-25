@@ -27,18 +27,6 @@ references:
   publisher: National Geospatial-Intelligence Agency
   URL: https://msi.nga.mil/Publications/SDEnroute
   note: Nutzer-Originalfassung, Erstellung April 2024; Berichtigungsstand laut Vorwort 6. April 2024. Nicht als heutiger Navigationsstand ausgeben.
-- id: src-regione-liguria-diga-2026
-  type: webpage
-  title: 'Nuova diga foranea di Genova: fase B, opere in mare'
-  author:
-  - literal: Regione Liguria
-  URL: https://www.regione.liguria.it/homepage-giunta/giunta-regionale/comunicati-stampa-della-giunta-regionale/item/46539-colonne-diga-foranea.html
-  accessed:
-    date-parts:
-    - - 2026
-      - 12
-      - 4
-  note: Amtliche Mitteilung 2026 über Arbeiten im Wasser; abgerufen 04.12.2026.
 - id: src-ihm-savona-vado
   type: webpage
   title: 'Porto di Savona–Vado: carta nautica ufficiale'
@@ -51,3 +39,64 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Recherche 04.12.2026. Keine pauschale Einlauf- oder Tiefengarantie.
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Am 15.12.2026 genutzt für Abschnitt 5.1 (Zugangsverbot über 500 BRZ um das Schutzgebiet Bergeggi, PDF-S. 398–399). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-mase-amp-bergeggi-2007
+  type: legislation
+  title: Regolamento di disciplina delle attività consentite nelle diverse zone dell'area marina protetta Isola di Bergeggi (DM 7. Mai 2007)
+  author:
+  - literal: Ministero dell'Ambiente e della Sicurezza Energetica
+  issued:
+    date-parts:
+    - - 2007
+      - 5
+      - 7
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 15
+  URL: https://mase.gov.it/sites/default/files/dm_07_05_2007_regolamento_amp_bergeggi.pdf
+  note: Amtliche Primärquelle; am 15.12.2026 nur für Gründung und Zonengliederung genutzt (Abschnitt 5.1), Zonenregeln nicht im Einzelnen geprüft.
+  gw:
+    kind: norm
+    version_date: '2007-05-07'
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase, keine Volltextkopie.
+    attribution: Ministero dell'Ambiente e della Sicurezza Energetica, DM 7.5.2007
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt

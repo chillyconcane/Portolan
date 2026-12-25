@@ -12,7 +12,7 @@ Das Kapitel beschreibt Sanremo und die Reeden so, dass der Skipper die Bedingung
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Sanremo und die Reeden | `revision` |
+| 2.1 | Ospedaletti, Sanremo und Arma di Taggia | `revision` |
 
 ## Kapitelstatus
 

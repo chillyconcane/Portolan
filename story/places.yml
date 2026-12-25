@@ -1,0 +1,476 @@
+places:
+- id: pl-ventimiglia
+  name: Ventimiglia
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.7918
+    lon: 7.6033
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-bordighera
+  name: Bordighera
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.7803
+    lon: 7.6733
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-mortola
+  name: Mortola
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.7837
+    lon: 7.5355
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-sanremo
+  name: Sanremo
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.817
+    lon: 7.7751
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-imperia
+  name: Imperia
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.9584
+    lon: 7.8667
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-porto-maurizio
+  name: Porto Maurizio
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.8762
+    lon: 8.0157
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-oneglia
+  name: Oneglia
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.8891
+    lon: 8.0404
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-alassio
+  name: Alassio
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.008
+    lon: 8.173
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-loano
+  name: Loano
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.1288
+    lon: 8.26
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-finale-ligure
+  name: Finale Ligure
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.1691
+    lon: 8.3436
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-savona
+  name: Savona
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 44.2334
+    lon: 8.2526
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-varazze
+  name: Varazze
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  - sec-05-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 44.36667
+    lon: 8.58333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.13, S. 211, PDF-S. 220: 44°22''N., 8°35''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-vado
+  name: Vado
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.25
+    lon: 8.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.10, S. 206, PDF-S. 215: 44°15''N., 8°27''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-capo-mortola
+  name: Capo Mortola
+  kind: Kap
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.78333
+    lon: 7.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.2, S. 201, PDF-S. 210: 43°47''N., 7°33''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-ospedaletti
+  name: Ospedaletti
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.80208
+    lon: 7.718166
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-capo-nero
+  name: Capo Nero
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.8
+    lon: 7.73333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.3, S. 202, PDF-S. 211: 43°48''N., 7°44''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-capo-verde
+  name: Capo Verde
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.81667
+    lon: 7.83167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7316, S. 130, PDF-S. -: 43° 49.0'' N, 7° 49.9'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-arma-di-taggia
+  name: Arma di Taggia
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.831
+    lon: 7.849082
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-capo-san-lorenzo
+  name: Capo San Lorenzo
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.85
+    lon: 7.96667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.5, S. 203, PDF-S. 212: 43°51''N., 7°58''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-capo-berta
+  name: Capo Berta
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.9
+    lon: 8.08333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.7, S. 204, PDF-S. 213: 43°54''N., 8°05''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-diano-marina
+  name: Diano Marina
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.90833
+    lon: 8.08667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7348, S. 130, PDF-S. -: 43° 54.5'' N, 8° 05.2'' E. Punktzweck: Feuer (Außenmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-capo-cervo
+  name: Capo Cervo
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.9265
+    lon: 8.127769
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-capo-mele
+  name: Capo Mele
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.96167
+    lon: 8.16
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7356, S. 131, PDF-S. -: 43° 57.7'' N, 8° 09.6'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-marina-di-andora
+  name: Marina di Andora
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.94954
+    lon: 8.143822
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-laigueglia
+  name: Laigueglia
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.97833
+    lon: 8.16167
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7360, S. 131, PDF-S. -: 43° 58.7'' N, 8° 09.7'' E. Punktzweck: Feuer (Pier);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-porto-luca-ferrari
+  name: Porto Luca Ferrari
+  kind: Hafen
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.0
+    lon: 8.16667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.8, S. 205, PDF-S. 214: 44°00''N., 8°10''E. Punktzweck: Hafen; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-capo-lena
+  name: Capo Lena
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.05
+    lon: 8.23333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.8, S. 205, PDF-S. 214: 44°03''N., 8°14''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-isola-gallinara
+  name: Isola Gallinara
+  kind: Insel
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.02517
+    lon: 8.227278
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-albenga
+  name: Albenga
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.04925
+    lon: 8.213123
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-ceriale
+  name: Ceriale
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.09631
+    lon: 8.23302
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-pietra-ligure
+  name: Pietra Ligure
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.14667
+    lon: 8.28833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7388, S. 131, PDF-S. -: 44° 08.8'' N, 8° 17.3'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-noli
+  name: Noli
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.2
+    lon: 8.41667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.10, S. 205, PDF-S. 214: 44°12''N., 8°25''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-spotorno
+  name: Spotorno
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.22725
+    lon: 8.419177
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-isola-di-bergeggi
+  name: Isola di Bergeggi
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.23441
+    lon: 8.445005
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-capo-di-vado
+  name: Capo di Vado
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.25
+    lon: 8.45
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.10, S. 206, PDF-S. 215: 44°15''N., 8°27''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-rada-di-vado
+  name: Rada di Vado
+  kind: Reede
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.26667
+    lon: 8.43333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.11, S. 206, PDF-S. 215: 44°16''N., 8°26''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-albisola-marina
+  name: Albisola Marina
+  kind: Marina
+  sections:
+  - sec-05-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 44.33333
+    lon: 8.5
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.13, S. 211, PDF-S. 220: 44°20''N., 8°30''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-celle-ligure
+  name: Celle Ligure
+  kind: Ort
+  sections:
+  - sec-05-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 44.34632
+    lon: 8.544434
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'

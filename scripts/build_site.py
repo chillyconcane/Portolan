@@ -12,7 +12,8 @@ Was gebaut wird (immer, in jedem Repository; veröffentlicht wird nur durch .git
   buch/<slug>/index.html           Buch: Umschlag, Kurzbeschreibung, Inhalt, Auflagen, Hinweise, Lizenz
   buch/<slug>/<k>-<a>.html         Lesen: ein abgeschlossener Abschnitt mit Inhaltsverzeichnis des Kapitels, Blättern
   suche.html + search-index.json   Suche über alle Bücher im Browser (nur mit public.search), Index beim Bauen
-  site-status.json                 publish ja/nein mit Grund; bei GITHUB_OUTPUT auch `publish=true|false`
+  site-status.json                 publish ja/nein mit Grund, `site_repo` und dem wirksamen Seitentitel `site_title`
+                                   (#1790); bei GITHUB_OUTPUT auch `publish=true|false`, `reason` und `site_repo`
 
 Quellen: Einzelbuch (Standard-Branch hat Kapitel) = der Ordner selbst; sonst Bibliothek = alle Bücher aus den Branches
 (scripts/library.py, Erkennungsregel). Eingelesen wird nur eine feste Erlaubt-Liste (ghostwriter.yml, approvals.yml,
@@ -20,13 +21,17 @@ chapters/, matter/, cover/); `conversations/`, `quellen/`, `checkouts/`, `costs/
 `assistant.yml` und `approvals.yml` kommen nie in die Seite.
 
 Einstellungen (alles standardmäßig aus, Block `public:` in ghostwriter.yml, Schema schemas/ghostwriter.schema.json):
-  Bibliothek: site (veröffentlichen), search (Suche), feedback (issue-form | off)
+  Bibliothek: site (veröffentlichen), site_repo (owner/name des öffentlichen Seiten-Repos, #925),
+              search (Suche), feedback (issue-form | off),
+              site_title (Seitentitel, #1766), shelf_sort (Reihenfolge des Regals, #1766)
   Buch:       show (Pflicht, sonst erscheint das Buch nicht), content (approved | edition | excerpt | listing),
-              downloads [pdf, epub, …], notices [Text], license (Text)
+              downloads [pdf, epub, …], notices [Text], license (Text),
+              standalone (true = als Einzelbuch zeigen, obwohl das Buch zu einer Reihe gehört, #1792)
   Auf der Seite stehen nur abgeschlossene Abschnitte (Status approved mit passendem Abschlusseintrag).
 
-Veröffentlicht wird nur, wenn das Repository öffentlich ist (nicht --private), public.site gesetzt ist und mindestens ein
-Buch angezeigt wird. Sonst entsteht die Seite als Vorschau und die Meldung nennt den Grund.
+Veröffentlicht wird nur, wenn das Repository öffentlich ist (nicht --private) oder public.site_repo gesetzt ist, public.site
+gilt und mindestens ein Buch angezeigt wird. Mit site_repo schiebt site.yml nur das fertige _site nach gh-pages
+(scripts/site_publish.py). Sonst entsteht die Seite als Vorschau und die Meldung nennt den Grund.
 Vor dem Abschluss prüft der Lauf die Ausgabe auf unerlaubte Pfade und Schlüsselmuster; ein Fund bricht ab (Exit 2).
 
 Vorlagen: templates/site/ (base.html, series-tile.html, style.css, site.js, logo.svg); eigene Dateien gleichen Namens in site/templates/
@@ -51,17 +56,21 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import assemble  # noqa: E402
+from render_view import number_headings  # noqa: E402
 import library  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATES = ROOT / 'templates' / 'site'
 THEMES = ('neutral', 'klassisch', 'revier', 'modern', 'nacht')   # #934: Dateien templates/site/themes/<name>.css, Schema-enum public.theme
 DEFAULT_THEME = 'neutral'
+SORTS = ('reihe', 'titel', 'neu')   # #1766: Reihenfolge des Regals, Schema-enum public.shelf_sort
+DEFAULT_SORT = 'reihe'
 EXPORT = ('ghostwriter.yml', 'approvals.yml', 'chapters', 'matter', 'cover')
 # Nie in der Seite, auch nicht durch einen Fehler in der Erlaubt-Liste.
 DENY = ('conversations', 'quellen', 'checkouts', 'costs', 'analysis', 'editorial', 'hinweisliste', 'research', 'assistant.yml',
         'approvals.yml', '.ghostwriter', '.git', '.github')
 OUTPUT_SUFFIXES = {'.html', '.css', '.js', '.json', '.xml', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.md', '.txt'}
+PLACEHOLDER = re.compile(r'\$\{[A-Za-z_][A-Za-z0-9_]*\}')   # nicht ersetzter Platzhalter einer Vorlage (#1791)
 SECRET_PATTERNS = {
     'GitHub-Token': r'\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{20,}\b|github_pat_[A-Za-z0-9_]{20,}',
     'API-Schlüssel (sk-)': r'\bsk-(?:ant-|proj-)?[A-Za-z0-9_\-]{20,}',
@@ -259,8 +268,12 @@ def book_model(entry, lib_config, meta, mode_override=None):
         'series': info.get('series') or '', 'volume': info.get('volume') or 0,
         'updated': info.get('updated_at') or (last or {}).get('date') or '',
         'editions': [e for e in info.get('editions') or [] if e.get('tag')],
-        'cover': cover_file(base), 'chapters': [],
+        'cover': cover_file(base), 'chapters': [], 'numbered': number_headings(config),
     }
+    if pub.get('standalone') is True:
+        # #1792: nur die Darstellung auf der Website nimmt den Band aus der Reihe; Regal, Pfadleiste,
+        # Reihen-Feeds und Bandzahl behandeln ihn wie ein Buch ohne Reihe. Die Reihe bleibt für die übrigen Bände.
+        model['series'], model['volume'] = '', 0
     if mode == 'listing':
         return model
     structure = (config.get('structure') or {}).get('chapters') or []
@@ -303,15 +316,56 @@ class Site:
         langs = {b['language'] for b in books} or {'de'}
         self.lang = langs.pop() if len(langs) == 1 and next(iter(langs)) in TEXT else 'de'
         self.t = TEXT[self.lang]
-        self.name = args.repo.split('/')[-1] if args.repo else ((lib_config.get('project') or {}).get('title') or 'GhostWriter')
+        self.name = self.site_title()
         self.description = args.description or ''
         self.search = self.pub.get('search') is True
+        repo = self.pub.get('site_repo')
+        self.site_repo = repo if isinstance(repo, str) else ''
+        self.sort, sort_notes = self.pick_sort()
         self.theme, self.notes = self.pick_theme()
-        self.issues = bool(args.issues) and self.pub.get('feedback', 'off') == 'issue-form'
+        self.notes += sort_notes
+        # Links zu Auflagen und „Fehler melden“ zeigen ins Bibliotheks-Repo; bei privater Bibliothek mit
+        # Seiten-Repo kann sie kein Gast öffnen (#925).
+        self.link_repo = '' if (args.private and self.site_repo) else args.repo
+        self.issues = bool(args.issues) and self.pub.get('feedback', 'off') == 'issue-form' and bool(self.link_repo)
         self.index = []
-        self.feed = ''   # Autodiscovery-Zeile, sobald ein Feed gebaut wird (#1028)
+        self.feed = ''   # Titel der Autodiscovery-Zeile, sobald ein Feed gebaut wird (#1028); der Link entsteht je Seite (#1791)
         self.feed_label = 'Änderungen'
         self.series_feed_links = []
+
+    def site_title(self):
+        """Seitentitel (#1766): public.site_title, sonst der Name des Repositorys bzw. der Titel der Bibliothek."""
+        wanted = self.pub.get('site_title')
+        if isinstance(wanted, str) and wanted.strip():
+            return wanted.strip()
+        return self.args.repo.split('/')[-1] if self.args.repo else ((self.config.get('project') or {}).get('title') or 'GhostWriter')
+
+    def pick_sort(self):
+        """Reihenfolge des Regals und Meldungen (#1766); ein unbekannter Wert fällt auf reihe zurück."""
+        wanted = self.pub.get('shelf_sort') or DEFAULT_SORT
+        if not isinstance(wanted, str) or wanted not in SORTS:
+            return DEFAULT_SORT, [f'Regal-Sortierung „{wanted}“ ist unbekannt (möglich: {", ".join(SORTS)}); es gilt „{DEFAULT_SORT}“.']
+        return wanted, []
+
+    def shelf_order(self, books):
+        """Bücher in der Reihenfolge des Regals: Reihe/Band/Titel (Vorgabe), Titel, zuletzt geänderte zuerst (#1766)."""
+        if self.sort == 'neu':
+            return sorted(books, key=lambda b: b['updated'] or '', reverse=True)
+        if self.sort == 'titel':
+            return sorted(books, key=lambda b: b['title'].lower())
+        return sorted(books, key=lambda b: (b['series'], b['volume'], b['title'].lower()))
+
+    def series_order(self, groups):
+        """Reihenkacheln in der Reihenfolge des Regals (#1766): nach Reihentitel oder die zuletzt geänderte zuerst."""
+        if self.sort == 'neu':
+            return sorted(groups, key=lambda kv: max((b['updated'] or '' for b in kv[1]), default=''), reverse=True)
+        return sorted(groups, key=lambda kv: self.series_title(kv[0]).lower())
+
+    def volume_order(self, items):
+        """Bände einer Reihe: nach Bandnummer (Vorgabe, auch bei „neu“) oder nach Titel (#1766)."""
+        if self.sort == 'titel':
+            return sorted(items, key=lambda b: b['title'].lower())
+        return sorted(items, key=lambda b: (b['volume'] or 10 ** 6, b['title'].lower()))
 
     def pick_theme(self):
         """Name des Themas und Meldungen; ein unbekannter Name fällt auf neutral zurück (#934)."""
@@ -337,10 +391,14 @@ class Site:
         theme = '<link rel="stylesheet" href="%sthema.css">' % base
         if (self.out / 'theme.css').is_file():
             theme += '\n<link rel="stylesheet" href="%stheme.css">' % base
+        # Der Feed-Link braucht das Präfix der jeweiligen Seite; Template.substitute ersetzt nicht rekursiv,
+        # deshalb entsteht die Zeile hier statt vorab mit Platzhalter (#1791).
+        feed = (f'<link rel="alternate" type="application/rss+xml" title="{esc(self.feed)}" href="{base}rss.xml">'
+                if self.feed else '')
         markup = Template(self.template('base.html')).safe_substitute(
             lang=self.lang, title=esc(f'{title} – {self.name}' if title != self.name else self.name),
             site_name=esc(self.name), base=base, nav=' '.join(nav), body=body, theme=theme,
-            logo=self.logo_name, skip=esc(self.t['skip']), built=esc(self.t['built']), feed=self.feed,
+            logo=self.logo_name, skip=esc(self.t['skip']), built=esc(self.t['built']), feed=feed,
             footer=esc(license_text), description=esc(description or self.description))
         target = self.out / rel
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -377,7 +435,7 @@ class Site:
 
     def home(self):
         t = self.t
-        shown = sorted(self.books, key=lambda b: (b['series'], b['volume'], b['title'].lower()))
+        shown = self.shelf_order(self.books)
         body = [f'<header class="hero"><h1>{esc(self.name)}</h1>']
         if self.description:
             body.append(f'<p class="lead">{esc(self.description)}</p>')
@@ -398,7 +456,7 @@ class Site:
                     groups.setdefault(b['series'], []).append(b)
             singles = [b for b in shown if not b['series']]
             if groups:
-                cards = sorted(groups.items(), key=lambda kv: self.series_title(kv[0]).lower())
+                cards = self.series_order(groups.items())
                 body.append('<ul class="shelf-series">' + ''.join(self.series_tile(sid, items) for sid, items in cards) + '</ul>')
             if singles:
                 body.append('<ul class="shelf">' + ''.join(self.tile(b) for b in singles) + '</ul>')
@@ -450,7 +508,7 @@ class Site:
 
     def series_tile(self, sid, items):
         t = self.t
-        items = sorted(items, key=lambda b: (b['volume'] or 10 ** 6, b['title'].lower()))
+        items = self.volume_order(items)
         n = len(items)
         info = self.series_info(sid)
         anchor = self.series_anchor(sid)
@@ -533,22 +591,26 @@ class Site:
                         + (f'<p class="notice">{esc(t["draft_book"])}</p>' if b['mode'] == 'draft' else ''))
             body.append('<ol class="toc">' + ''.join(
                 f'<li><strong>{esc(c["title"])}</strong>' + (f'<br><span class="muted">{esc(c["subtitle"])}</span>' if c['subtitle'] else '') +
-                '<ul>' + ''.join(f'<li><a href="{esc(s["file"])}">{esc(s["number"])} {esc(s["title"])}</a>' + (f' <span class="muted">({esc(t["draft"])})</span>' if s.get('draft') else '') + '</li>' for s in c['sections']) +
+                '<ul>' + ''.join(f'<li><a href="{esc(s["file"])}">{esc(self.num(b, s))}{esc(s["title"])}</a>' + (f' <span class="muted">({esc(t["draft"])})</span>' if s.get('draft') else '') + '</li>' for s in c['sections']) +
                 '</ul></li>' for c in b['chapters']) + '</ol>')
         if b['editions']:
             body.append(f'<h2>{esc(t["editions"])}</h2><ul class="plain">' + ''.join(
                 f'<li>{esc(t["edition"])} {esc(e.get("number", ""))}'
                 + (f' <span class="muted">{esc(str(e.get("date", ""))[:10])}</span>' if e.get('date') else '')
-                + (f' – <a href="https://github.com/{esc(self.args.repo)}/releases/tag/{esc(e["tag"])}">{esc(e["tag"])}</a>' if self.args.repo else '')
+                + (f' – <a href="https://github.com/{esc(self.link_repo)}/releases/tag/{esc(e["tag"])}">{esc(e["tag"])}</a>' if self.link_repo else '')
                 + '</li>' for e in b['editions']) + '</ul>')
-        if b['downloads'] and self.args.repo and b['editions']:
+        if b['downloads'] and self.link_repo and b['editions']:
             tag = b['editions'][-1]['tag']
             body.append(f'<p>{esc(t["downloads"])}: ' + ', '.join(
-                f'<a href="https://github.com/{esc(self.args.repo)}/releases/tag/{esc(tag)}">{esc(d.upper())}</a>' for d in b['downloads']) + '</p>')
+                f'<a href="https://github.com/{esc(self.link_repo)}/releases/tag/{esc(tag)}">{esc(d.upper())}</a>' for d in b['downloads']) + '</p>')
         body.append('</article>')
         self.page(f'{rel}/index.html', b['title'], '\n'.join(body), depth=2, description=b['short'], book=b)
         for c in b['chapters']:
             self.chapter(b, c, rel)
+
+    def num(self, b, s):
+        """Nummer vor dem Abschnittstitel (#1400); ohne `typesetting.number_headings` leer, ID und Dateiname behalten sie."""
+        return f'{s["number"]} ' if b.get('numbered', True) else ''
 
     def chapter(self, b, c, rel):
         t = self.t
@@ -561,19 +623,20 @@ class Site:
                 nav.append(f'<a rel="prev" href="{esc(flat[idx - 1][1]["file"])}">← {esc(t["prev"])}: {esc(flat[idx - 1][1]["title"])}</a>')
             if idx + 1 < len(flat):
                 nav.append(f'<a rel="next" href="{esc(flat[idx + 1][1]["file"])}">{esc(t["next"])}: {esc(flat[idx + 1][1]["title"])} →</a>')
-            toc = ''.join(f'<li{" aria-current=\"page\"" if x is s else ""}><a href="{esc(x["file"])}">{esc(x["number"])} {esc(x["title"])}</a></li>' for x in c['sections'])
+            toc = ''.join(f'<li{" aria-current=\"page\"" if x is s else ""}><a href="{esc(x["file"])}">{esc(self.num(b, x))}{esc(x["title"])}</a></li>' for x in c['sections'])
             report = ''
-            if self.issues and self.args.repo:
-                title = f'{b["title"]}, {s["number"]} {s["title"]}'
-                report = (f'<p class="report"><a href="https://github.com/{esc(self.args.repo)}/issues/new?title='
+            if self.issues and self.link_repo:
+                title = f'{b["title"]}, {self.num(b, s)}{s["title"]}'
+                report = (f'<p class="report"><a href="https://github.com/{esc(self.link_repo)}/issues/new?title='
                           f'{esc(title.replace(" ", "+"))}">{esc(t["report"])}</a></p>')
             draft = f'<p class="notice draft">{esc(t["draft"])}</p>' if s.get('draft') else ''
+            chapter_label = f'{esc(t["chapter"])} {c["number"]}: ' if b.get('numbered', True) else ''
             body = (f'{self.crumbs(b, True)}'
-                    f'<div class="reading"><aside><p><strong>{esc(t["chapter"])} {c["number"]}: {esc(c["title"])}</strong></p><ol class="side">{toc}</ol></aside>'
-                    f'<article><h1>{esc(s["number"])} {esc(s["title"])}</h1>{draft}{s["html"]}{report}</article></div>'
+                    f'<div class="reading"><aside><p><strong>{chapter_label}{esc(c["title"])}</strong></p><ol class="side">{toc}</ol></aside>'
+                    f'<article><h1>{esc(self.num(b, s))}{esc(s["title"])}</h1>{draft}{s["html"]}{report}</article></div>'
                     f'<nav class="pager">{" ".join(nav)}</nav>')
             self.page(f'{rel}/{s["file"]}', f'{s["title"]} – {b["title"]}', body, depth=2, book=b)
-            self.index.append({'u': f'{rel}/{s["file"]}', 't': f'{s["number"]} {s["title"]}', 'b': b['title'],
+            self.index.append({'u': f'{rel}/{s["file"]}', 't': f'{self.num(b, s)}{s["title"]}', 'b': b['title'],
                                'c': c['title'], 'x': s['text']})
 
     def search_page(self):
@@ -594,7 +657,7 @@ def readme_text(site):
     if site.description:
         lines += [site.description, '']
     lines += [f'## {site.t["shelf"]}', '']
-    for b in sorted(site.books, key=lambda x: (x['series'], x['volume'], x['title'].lower())):
+    for b in site.shelf_order(site.books):
         line = f'- **{b["title"]}**' + (f' – {b["subtitle"]}' if b['subtitle'] else '') + (f' ({site.t["by"]} {b["author"]})' if b['author'] else '')
         lines.append(line + (f': {b["short"]}' if b['short'] else ''))
     return '\n'.join(lines).rstrip() + '\n'
@@ -630,14 +693,15 @@ def build_feed(site, models, args):
         target.write_text(xml, encoding='utf-8')
         site.series_feed_links.append((title, rel))
     text = site_feeds.TEXT.get(site.lang, site_feeds.TEXT['de'])
-    site.page('aenderungen.html', text['history'], site_feeds.history_html(site.name, base, site.lang, events))
     site.feed_label = text['history']
-    site.feed = f'<link rel="alternate" type="application/rss+xml" title="{esc(text["feed_link"])}" href="${{base}}rss.xml">'
+    site.feed = text['feed_link']   # Link im Seitenkopf entsteht je Seite aus dem Titel (#1791)
+    site.page('aenderungen.html', text['history'], site_feeds.history_html(site.name, base, site.lang, events))
     print(f'✓ Feed: {len(events)} Meldungen, höchstens {site_feeds.MAX}', file=sys.stderr)
 
 
 def scan_output(out):
-    """Unerlaubte Pfade, Dateiarten und Schlüsselmuster in der fertigen Seite; nie die Werte nennen."""
+    """Unerlaubte Pfade, Dateiarten, Schlüsselmuster und übrig gebliebene Platzhalter in der fertigen Seite;
+    nie die Werte nennen."""
     problems = []
     for p in sorted(Path(out).rglob('*')):
         if p.is_symlink():
@@ -657,14 +721,20 @@ def scan_output(out):
         for name, pattern in SECRET_PATTERNS.items():
             if re.search(pattern, text):
                 problems.append(f'{rel}: Schlüsselmuster ({name})')
+        if p.suffix.lower() == '.html' and PLACEHOLDER.search(text):
+            # Ein stehen gebliebener Platzhalter heißt: eine Vorlage wurde nicht ersetzt (#1791).
+            problems.append(f'{rel}: Platzhalter der Vorlage nicht ersetzt')
     return problems
 
 
 def status(site, private, shown):
-    if private:
+    if private and not site.site_repo:
         return False, 'nicht veröffentlicht: Repo ist privat'
     if site.pub.get('site') is not True:
         return False, 'nicht veröffentlicht: public.site ist nicht eingeschaltet'
+    if site.site_repo:
+        # #925, Q434: Die Bibliothek bleibt privat; veröffentlicht wird nur das Seiten-Repo.
+        return True, f'veröffentlichbar (Seiten-Repo {site.site_repo})'
     if not shown:
         # #915: leeres Regal veröffentlichen, damit keine alte Seite stehen bleibt
         return True, 'leere Bibliothek veröffentlicht: kein Buch mit public.show: true'
@@ -720,12 +790,13 @@ def build(args):
         return 2
     publish, reason = status(site, args.private, models)
     (out / 'site-status.json').write_text(json.dumps(
-        {'publish': publish, 'reason': reason, 'books': [m['slug'] for m in models], 'search': site.search, 'theme': site.theme, 'notes': site.notes},
+        {'publish': publish, 'reason': reason, 'site_repo': site.site_repo, 'site_title': site.name,
+         'books': [m['slug'] for m in models], 'search': site.search, 'theme': site.theme, 'sort': site.sort, 'notes': site.notes},
         ensure_ascii=False, indent=2), encoding='utf-8')
     gh_out = os.environ.get('GITHUB_OUTPUT')
     if gh_out:
         with open(gh_out, 'a', encoding='utf-8') as fh:
-            fh.write(f'publish={"true" if publish else "false"}\nreason={reason}\n')
+            fh.write(f'publish={"true" if publish else "false"}\nreason={reason}\nsite_repo={site.site_repo}\n')
     print(f'{"✓" if publish else "ⓘ"} {reason}: {len(models)} Buch/Bücher, {len(site.index)} Abschnitte im Index → {out}')
     return 0
 

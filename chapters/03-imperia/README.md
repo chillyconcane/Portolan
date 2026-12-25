@@ -12,7 +12,7 @@ Das Kapitel beschreibt Porto Maurizio und Oneglia so, dass der Skipper die Bedin
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Porto Maurizio und Oneglia | `revision` |
+| 3.1 | Imperia, Diano Marina und Cervo | `revision` |
 
 ## Kapitelstatus
 
