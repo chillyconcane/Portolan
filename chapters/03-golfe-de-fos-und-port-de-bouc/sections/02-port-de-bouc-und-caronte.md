@@ -28,6 +28,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Ausbau Q4.4 24.12.2026 (Stufe gering):** Pont Levant als Klappbrücke an der Osteinfahrt zugeordnet (Lage Quai Kléber zwischen Île und Jonquières, Öffnung in der Mitte, Provence-Alpes-Côte d’Azur Tourisme, Abruf 24.12.2026; b-008), Öffnungszeiten dorthin; Hafenblöcke je Ort (Port-de-Bouc, Martigues; Carro nach 4.1, b-009). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A16.3):** Feuer des Étang de Berre ergänzt (Aussage aus der Stelle Grundlagen 2.6, hier am Ort eingeordnet). Beleg: Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 6524, 6526, gegen die Feuerliste geprüft. Keine Freigabe.
+
 ## Manuskript
 
 ### Port-de-Bouc
@@ -86,3 +88,7 @@ Die Lagune zwischen Fos und Marseille ist ein Zentrum der Erdölverarbeitung mit
 Im Sommer weht meist Süd oder Südwest, Südwest mit Regen. Im Winter dreht Nordweststurm der benachbarten Küsten über der Lagune auf Nord oder Nordost und baut eine kurze, steile See auf; im Frühjahr herrschen West und Nordwest mit Böen. Von Oktober bis Dezember steht das Wasser 0,2 bis 0,4 m über dem Mittel, im Februar etwa ebenso viel darunter.
 
 Der Grund aus Schlamm und dichtem Kraut hält gut. Mehrere Öl- und Gasleitungen queren die Lagune, ihre Landungspunkte sind durch Baken bezeichnet; dazu kommen zahlreiche Verbots- und Ankerverbotsflächen. Im Südostteil ragt die Startbahn des Flughafens Marseille-Marignane 0,3 sm nach Nordwest ins Wasser.
+
+#### Feuer
+
+Feuer (alle Stand 2025): Pointe de Berre, Molenkopf Fl(4)WR 15 s, Feuerhöhe 12 m, Tragweite weiß 9 sm, rot 6 sm, weiße Säule mit roter Laterne; Port de Berre-l'Étang, Westdamm Fl.R 4 s, Feuerhöhe 4 m, Tragweite 4 sm.
