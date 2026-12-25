@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: 'Rethymno: Hafen und sommerliche Reeden'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Rethymno: Hafen und sommerliche Reeden
 
@@ -28,10 +28,10 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Rethymno
 
-Die kleine Stadt Rethymno (35°22′N 24°28′E) liegt 3 sm östlich von Kap Mavromouri. Davor liegt ein kleiner Hafen zwischen zwei Molen mit 820 m Liegeplatz und 5 bis 8 m Wasser; er nimmt Schiffe bis 4.000 BRZ auf. Auffällige Landmarken sind zwei Minarette, ein Uhrturm etwa in der Mitte der Stadt, eine Zitadelle mit auffälliger Kuppel am Nordende und eine Kirche nahe dem Westende. Für die Handelsschifffahrt gilt Lotsenpflicht; der Hafen ist über UKW erreichbar. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die kleine Stadt Rethymno (35°22′N 24°28′E) liegt 3 sm östlich von Kap Mavromouri. Davor liegt ein kleiner Hafen zwischen zwei Molen mit 820 m Liegeplatz und 5 bis 8 m Wasser; er nimmt Schiffe bis 4.000 BRZ auf. Auffällige Landmarken sind zwei Minarette, ein Uhrturm etwa in der Mitte der Stadt, eine Zitadelle mit auffälliger Kuppel am Nordende und eine Kirche nahe dem Westende. Für die Handelsschifffahrt gilt Lotsenpflicht; der Hafen ist über UKW erreichbar. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Fahrzeuge mit Ortskenntnis ankern auf 9 m über schlickigem Sand etwa 0,5 sm NE der Stadt. Die Reede ist nach N offen und nur bei gutem Sommerwetter oder beständigem Wind geeignet. Große Fahrzeuge ankern auf 18 m über Sand etwa 0,6 sm NW der Stadt. Zwei äußere Ankergebiete liegen 1 sm NNW und 1,5 sm NE des Nordmolenkopfs.
 
 **Vorsicht:** Um 35°22,4′N 24°28,6′E liegt Sprengstoff.
 
-Nordmolenkopf Feuer: Fl G 3s, 10 m, 10 sm. Südmolenkopf Feuer: Fl R 4s, 12 m, 10 sm (Stand 2025).
+Rethymno, Nordmolenkopf Feuer: Fl G 3s, 10 m, 10 sm. Südmolenkopf Feuer: Fl R 4s, 12 m, 10 sm (Stand 2025).

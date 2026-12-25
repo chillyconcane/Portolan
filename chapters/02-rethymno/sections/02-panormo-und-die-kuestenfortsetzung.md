@@ -2,11 +2,11 @@
 id: sec-02-02-panormo-und-die-kuestenfortsetzung
 number: '2.2'
 title: Panormo und die Küstenfortsetzung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Panormo und die Küstenfortsetzung
 
@@ -40,7 +40,7 @@ Kap Chondros Kavos Feuer: Fl WR 6s, 57 m (Stand 2025).
 
 ### Panormo
 
-Die kleine Bucht Panormo liegt dicht westlich des Feuers von Kap Chondros Kavos; die Gebäude des Dorfes im Scheitel sind auffällig. Der Hafen hat einen Nordmolenkopf mit Feuer. Liegeplätze und Tiefen sind hier noch nicht beschrieben. Östlich des Kaps liegt in der Bucht Bali ein weiterer kleiner Hafen mit Feuer an der Mole.
+Die kleine Bucht Panormo liegt dicht westlich des Feuers von Kap Chondros Kavos; die Gebäude des Dorfes im Scheitel sind auffällig. Der Hafen hat einen Nordmolenkopf mit Feuer. Liegeplätze und Tiefen sind nicht belegt (Stand 12/2026). Östlich des Kaps liegt in der Bucht Bali ein weiterer kleiner Hafen mit Feuer an der Mole.
 
 Panormo, Nordmolenkopf Feuer: Fl G 3s, 8 m, 3 sm. Bali, Molenkopf Feuer: Fl G 3s, 7 m, 3 sm (Stand 2025).
 

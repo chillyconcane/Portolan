@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Agios Nikolaos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Agios Nikolaos
 
@@ -34,7 +34,7 @@ Kap Agios Ioannis Feuer: Fl(2) W 13s, 54 m, 11 sm. Avgo Feuer: Fl W 5s, 57 m, 9 
 
 ### Agios Nikolaos
 
-Die Stadt Agios Nikolaos (35°12′N 25°43′E) mit mehreren auffälligen Gebäuden liegt in einer kleinen Bucht 2,7 sm SSW von Kap Pleora. Davor liegt ein kleiner Hafen hinter einer Mole mit 370 m Kai und 3 bis 8,5 m Wasser; er nimmt Schiffe bis 130 m Länge und 8 m Tiefgang auf. Am Ende des Hauptwellenbrecherkais steht eine kleine Station der Küstenwache. Die Insel Agioi Pantes, 47 m hoch mit einer auffälligen Kapelle, liegt 0,5 sm ENE der Einfahrt; das Inselchen Mikronisi, 27 m hoch, dicht nördlich davon trägt ein Feuer. Man läuft den Hafen SW oder NW von Agioi Pantes an. Lotsen sind nicht vorgeschrieben, aber verfügbar; das Hafenamt hört UKW-Kanal 12 und 19 (Stand 2026). Große Fahrzeuge ankern auf passender Tiefe vor dem Südende von Agioi Pantes. Liegeplätze und Gebühren für Yachten sind hier noch nicht beschrieben.
+Die Stadt Agios Nikolaos (35°12′N 25°43′E) mit mehreren auffälligen Gebäuden liegt in einer kleinen Bucht 2,7 sm SSW von Kap Pleora. Davor liegt ein kleiner Hafen hinter einer Mole mit 370 m Kai und 3 bis 8,5 m Wasser; er nimmt Schiffe bis 130 m Länge und 8 m Tiefgang auf. Am Ende des Hauptwellenbrecherkais steht eine kleine Station der Küstenwache. Die Insel Agioi Pantes, 47 m hoch mit einer auffälligen Kapelle, liegt 0,5 sm ENE der Einfahrt; das Inselchen Mikronisi, 27 m hoch, dicht nördlich davon trägt ein Feuer. Man läuft den Hafen SW oder NW von Agioi Pantes an. Lotsen sind nicht vorgeschrieben, aber verfügbar; das Hafenamt hört UKW-Kanal 12 und 19 (Stand 2026). Große Fahrzeuge ankern auf passender Tiefe vor dem Südende von Agioi Pantes. Liegeplätze und Gebühren für Yachten sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Etwa 1,5 sm nördlich der Küstenwachstation an der Hafeneinfahrt liegt ein Sperrgebiet, am besten in der Karte zu sehen.
 

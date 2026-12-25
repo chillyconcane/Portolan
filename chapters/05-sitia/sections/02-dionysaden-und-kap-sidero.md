@@ -2,11 +2,11 @@
 id: sec-05-02-dionysaden-und-kap-sidero
 number: '5.2'
 title: Dionysaden und Kap Sidero
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Dionysaden und Kap Sidero
 

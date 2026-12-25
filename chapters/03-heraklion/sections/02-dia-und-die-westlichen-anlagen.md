@@ -2,11 +2,11 @@
 id: sec-03-02-dia-und-die-westlichen-anlagen
 number: '3.2'
 title: Dia und die westlichen Anlagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Dia und die westlichen Anlagen
 
