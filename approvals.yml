@@ -537,3 +537,24 @@ entries:
   by: claude
   commit: b035465245d76ab5825f82a557a02b1289526612
   note: 'Q2.2 Korsika: Text ergänzt, Kapitelfreigabe zurückgenommen'
+- kind: section
+  id: sec-02-04-wind-bei-ajaccio
+  action: revoked
+  at: '2026-12-25T13:30:00Z'
+  by: claude
+  commit: 00e2cee7411b52361134b6fb675bb298ffc864e9
+  note: 'A10.3 Korsika: Ausbau eingepflegt, Abschnittsfreigabe zurückgenommen'
+- kind: section
+  id: sec-03-01-gezeiten-und-wasserstand
+  action: revoked
+  at: '2026-12-25T13:30:00Z'
+  by: claude
+  commit: 00e2cee7411b52361134b6fb675bb298ffc864e9
+  note: 'A10.3 Korsika: Ausbau eingepflegt, Abschnittsfreigabe zurückgenommen'
+- kind: chapter
+  id: ch-03-stroemung-und-seegang
+  action: revoked
+  at: '2026-12-25T13:30:00Z'
+  by: claude
+  commit: 00e2cee7411b52361134b6fb675bb298ffc864e9
+  note: 'A10.3 Korsika: Abschnitt 3.1 ausgebaut, Kapitelfreigabe zurückgenommen'
