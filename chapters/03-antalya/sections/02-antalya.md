@@ -2,11 +2,11 @@
 id: sec-03-02-antalya
 number: '3.2'
 title: "Antalya: Alter Hafen und Handelshafen"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Antalya: Alter Hafen und Handelshafen
 
@@ -24,11 +24,15 @@ Stadt auf 30 m hohen Kliffs mit altem Hafen für Yachten; Handelshafen 5 sm süd
 
 ## Manuskript
 
-### Antalya
+### Antalya: Alter Hafen
 
-Antalya liegt am Kopf des Golfs auf 30 m hohen Kliffs, umgeben von einem alten Graben und einer Mauer mit zahlreichen Türmen; in der Stadtmitte steht ein auffälliges Minarett. Der kleine alte Hafen vor der Stadt dient vor allem Yachten und kleinen Fahrzeugen; seine Molenköpfe zeigen Fl R 3s und Fl G 3s, 7 m, 4 sm (Stand 2025).
+Antalya liegt am Kopf des Golfs auf 30 m hohen Kliffs, umgeben von einem alten Graben und einer Mauer mit zahlreichen Türmen; in der Stadtmitte steht ein auffälliges Minarett. Der kleine alte Hafen vor der Stadt dient vor allem Yachten und kleinen Fahrzeugen; seine Molenköpfe zeigen Fl R 3s und Fl G 3s, 8 m, 5 sm (Stand 2025). Yachtliegeplätze, Tiefen, Funk und Anmeldung im alten Hafen und in der Setur-Marina sind nicht belegt (Stand 12/2026).
 
-5 sm südwestlich der Stadt liegt der neue Handelshafen hinter zwei geschwungenen Wellenbrechern; der Hauptwellenbrecher zeigt Fl R 3s, 16 m, 7 sm, der Leewellenbrecher Fl G 3s, 16 m, 7 sm (Stand 2025). An seinen Liegeplätzen stehen 6,2 bis 17 m. 3 sm nordöstlich des Hafens fallen mehrere große Tanks an der Küste auf. 0,4 sm vor der Küste, 2 sm nordöstlich der Hafeneinfahrt, liegen zwei Tankerliegeplätze aus Festmachetonnen mit Leitungen zum Land, für Schiffe bis 9,5 m Tiefgang. Schlepper gibt es auf Anforderung.
+### Handelshafen
+
+5 sm südwestlich der Stadt liegt der neue Handelshafen hinter zwei geschwungenen Wellenbrechern; der Hauptwellenbrecher zeigt Fl R 3s, 16 m, 7 sm, der Leewellenbrecher Fl G 3s, 16 m, 7 sm; im Innenbecken zeigen die Molenköpfe Fl(2)R 4s und Fl(2)G 4s, 8 m, 3 sm (Stand 2025). An seinen Liegeplätzen stehen 6,2 bis 17 m. 3 sm nordöstlich des Hafens fallen mehrere große Tanks an der Küste auf. 0,4 sm vor der Küste, 2 sm nordöstlich der Hafeneinfahrt, liegen zwei Tankerliegeplätze aus Festmachetonnen mit Leitungen zum Land, für Schiffe bis 9,5 m Tiefgang. Schlepper gibt es auf Anforderung.
+
+### Lotsen, Funk und Ankergebiete
 
 Für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht. Der Lotse steigt bei 36°50,5′N 30°37,3′E über, für Tanker bei 36°48,0′N 30°36,7′E; die Ankunftszeit geht 24 Stunden vorher an den Hafen. Hafenkontrolle und Lotsen („Antalya Pilot“) hören auf UKW 12 und 16.
 

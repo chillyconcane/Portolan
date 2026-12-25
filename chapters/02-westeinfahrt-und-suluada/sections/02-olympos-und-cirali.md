@@ -2,11 +2,11 @@
 id: sec-02-02-olympos-und-cirali
 number: '2.2'
 title: "Olympos und Çıralı"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Olympos und Çıralı
 
@@ -16,7 +16,7 @@ Die Küste vom Çavuş Burnu mit der Çineviz-Halbinsel und die Lage von Olympos
 
 ## Kurzbeschreibung
 
-Çavuş Burnu mit kahlem Inselchen; Çineviz Adası aus weißen Kliffs mit einer Bucht auf jeder Seite; Olympos und Çıralı nördlich davon; Ankerplätze noch zu ergänzen.
+Çavuş Burnu mit kahlem Inselchen; Çineviz Adası aus weißen Kliffs mit einer Bucht auf jeder Seite; Olympos und Çıralı nördlich davon; Ankerplätze nicht belegt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,4 +30,4 @@ Vor dem Çavuş Burnu, 7,2 sm südsüdwestlich der Uçadalar, liegt ein kleines,
 
 ### Olympos
 
-Olympos und der Strand von Çıralı liegen an der Küste nördlich des Çavuş Burnu. Ankergrund und Schutz vor dem Strand sind hier noch nicht beschrieben.
+Olympos und der Strand von Çıralı liegen nach Ortskenntnis an der Küste nördlich des Çavuş Burnu. Ankergrund, Tiefen, Schutz vor dem Strand und Regeln des Schutzgebiets sind nicht belegt (Stand 12/2026).

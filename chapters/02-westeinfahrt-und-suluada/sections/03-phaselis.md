@@ -2,11 +2,11 @@
 id: sec-02-03-phaselis
 number: '2.3'
 title: "Phaselis"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Phaselis
 
@@ -32,6 +32,6 @@ Die Uçadalar liegen etwa 2 sm vor der Küste, 8 sm südsüdwestlich des Av Burn
 
 ### Phaselis
 
-Die antike Stadt Phaselis liegt an der Küste zwischen dem Çavuş Burnu und dem Av Burnu. Sie hatte drei Häfen, den Nordhafen, den kleinen geschützten Mittelhafen und den Südhafen, der in der Antike der wichtigste war. Nach örtlichen Angaben (nicht amtlich) liegt der Nordhafen offen zum Wind, der Mittelhafen ist flacher und ruhiger. Das Ruinengelände gehört zum Küstennationalpark Beydağları und kostet Eintritt. Tiefen und Ankergrund der drei Buchten sind amtlich nicht verzeichnet.
+Die antike Stadt Phaselis liegt an der Küste zwischen dem Çavuş Burnu und dem Av Burnu. Sie hatte drei Häfen, den Nordhafen, den kleinen geschützten Mittelhafen und den Südhafen, der in der Antike der wichtigste war. Nach örtlichen Angaben (nicht amtlich) liegt der Nordhafen offen zum Wind, der Mittelhafen ist flacher und ruhiger. Das Ruinengelände gehört zum Küstennationalpark Beydağları und kostet Eintritt. Tiefen und Ankergrund der drei Buchten sind nicht belegt (Stand 12/2026).
 
 Um die Uçadalar hat der Gouverneur von Antalya mit Verfügung Nr. 2026/10 vom 19.10.2026 Ausflugsbooten nach Presseberichten das Ankern untersagt und die Kontrollen verschärft. Ob und wie die Regel für Yachten gilt, ist vor dem Ankern bei der Küstenwache oder der Hafenbehörde Kemer zu erfragen.

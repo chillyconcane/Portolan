@@ -100,7 +100,7 @@ structure:
     public: true
     title: "Golf von Finike"
     path: chapters/01-golf-von-finike
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: "Westeinfahrt und Suluada"
     path: chapters/02-westeinfahrt-und-suluada
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -144,7 +144,7 @@ structure:
     public: true
     title: "Antalya"
     path: chapters/03-antalya
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

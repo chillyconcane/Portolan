@@ -2,11 +2,11 @@
 id: sec-01-04-adrasan
 number: '1.4'
 title: "Adrasan"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Adrasan
 
@@ -30,4 +30,4 @@ Kleine Bucht nördlich des Küçükçavuş Burnu mit Morsefeuer an der Südseite
 
 Der Küçükçavuş Burnu, 3 sm südwestlich des Çavuş Burnu, ist die südliche Eingangsspitze einer kleinen Bucht, des Adrasan Limanı. Auf ihm zeigt ein 10 m hohes weißes Eisengerüst (36°17,9′N 30°29,2′E) Mo(A) W 15s, 45 m, 8 sm (Stand 2025). Kleine Fahrzeuge mit Ortskenntnis finden in der Bucht Schutz. Die Insel Suluada liegt 3,6 sm südlich der Spitze.
 
-Berge und Kiefernwald umschließen die Bucht; sie gehört zum Küstennationalpark Beydağları, der seit 1972 die Küste zwischen Konyaaltı, Kemer und Kumluca umfasst. Vor dem Strand ankern nach örtlichen Angaben (nicht amtlich) vor allem die Ausflugsboote, die von hier in rund 40 Minuten zur Südspitze von Suluada fahren. Tiefen, Ankergrund, Stege, Versorgung und Behörden sind amtlich nicht verzeichnet.
+Berge und Kiefernwald umschließen die Bucht; sie gehört zum Küstennationalpark Beydağları, der seit 1972 die Küste zwischen Konyaaltı, Kemer und Kumluca umfasst. Vor dem Strand ankern nach örtlichen Angaben (nicht amtlich) vor allem die Ausflugsboote, die von hier in rund 40 Minuten zur Südspitze von Suluada fahren. Tiefen, Ankergrund, Stege, Versorgung und Behörden sind nicht belegt (Stand 12/2026).

@@ -2,4 +2,95 @@
 # Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
 #   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
 #   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=6af36c929b6bc0f5f70ab34918279109cff33e47a0c708b9266855644067c47f
+- kind: section
+  id: sec-01-02-finike
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=16495ae56b61a515f701cbcfa69e820f2468e3b1884aab8d764403da008a1d54
+- kind: section
+  id: sec-01-03-kumluca-und-karaoez
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=14f8891de581d9618cded7a3ac0aaad27503306fe70b27d9b08663216890926d
+- kind: section
+  id: sec-01-04-adrasan
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=d3f5fb36e5e5e0cc62b7ddc11044b7dbcf260931d33ba6d86289aa009acff5d9
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=2732fe2437013f26ef933106795a78ea1e5d3e483d18ef1b75ee62544fcb7f82
+- kind: section
+  id: sec-02-02-olympos-und-cirali
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=d0a4089799db3500d7caf2e604522f7d51b206b23e49bedb7e768e55edab1448
+- kind: section
+  id: sec-02-03-phaselis
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=7e77a13dadb7568561985e1071de6a89055dbe93311ed2448b81259cf793d6b5
+- kind: section
+  id: sec-02-04-kemer
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=81ae6e80dd8ad366ba34f140483d903664bcc942d6964d392b0ee32599a4c6f2
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=e2f624d09f21bad23d8e64978e0903388d810554320928c18c2aee6398f318ba
+- kind: section
+  id: sec-03-02-antalya
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: content_sha256=56f9f00f03ff212581768b4b6ce952e55d9b81bd3737c4423662a8da707235bd
+- kind: chapter
+  id: ch-01-golf-von-finike
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-westeinfahrt-und-suluada
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-03-antalya
+  action: granted
+  at: '2026-12-25T15:17:55+00:00'
+  by: chat
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
