@@ -22,6 +22,8 @@ Steiles Kap als Westeinfahrt mit zwei Feuern; Beşadalar südlich davor; Strom m
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.22, S. 107. Feuer Pub. 113 (Nov. 2025) Nr. 20616, 20620. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A4.3), Ort Suluada:** Aussagen eigenständig formuliert eingearbeitet. Beleg: Pub. 132 (`src-nga-pub132-2026`) Abschn. 5.22, PDF-S. 107 (Sulu Ada). Nicht amtliche Hinweise, im Text gekennzeichnet: istanbultours.com, olympostekneturu.com (abgerufen 25.12.2026). Tiefen und Grund der Buchten amtlich nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Yardımcı Burnu
@@ -30,4 +32,4 @@ Der Yardımcı Burnu (Taşlık Burnu, 36°13′N 30°24′E), die westliche Eing
 
 ### Suluada
 
-Suluada (36°14′N 30°29′E), eine raue, kahle, 165 m hohe Insel, liegt 1,2 sm vor der Küste und ist von Riffen umgeben.
+Suluada (36°14′N 30°29′E), eine raue, kahle, 165 m hohe Insel, liegt 1,2 sm vor der Küste, 3,6 sm südlich des Küçükçavuş Burnu, und ist von Riffen umgeben. Ein natürlicher Felsbogen durch die Insel lässt sich mit Booten durchfahren. Auf der Insel gibt es weder Unterkunft noch Gastronomie; die Ausflugsboote aus Adrasan und Kemer ankern nach örtlichen Angaben (nicht amtlich) in den Buchten der Insel, darunter die Amerikan Koyu. Tiefen und Ankergrund sind amtlich nicht verzeichnet.
