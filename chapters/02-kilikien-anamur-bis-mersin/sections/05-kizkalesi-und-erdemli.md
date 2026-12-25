@@ -22,15 +22,17 @@ Göksu-Mündung mit starker Strömung; Susanoğlu mit Anleger; Kızkalesi mit zw
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 5.13, S. 104. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A4.3), Orte Göksu-Mündung und Susanoğlu:** Aussagen eigenständig formuliert eingearbeitet. Beleg: Pub. 132 (`src-nga-pub132-2026`) Abschn. 5.13, PDF-S. 104; Untiefen am İncekum Burnu (5.14) stehen in 2.4, U-Boot- und Messgebiet in 2.1 (nicht wiederholt). Knapp, Quellen ausgeschöpft: Stärke der Strömung, Barre, Tiefe am Anleger und Ankerplatz nicht gefunden. Keine Freigabe.
+
 ## Manuskript
 
 ### Göksu-Mündung
 
-Die Mündung des Göksu liegt 7 sm südsüdwestlich von Susanoğlu. Vor ihr läuft eine starke Strömung.
+Der Göksu (Göksu Irmağı) mündet 7 sm südsüdwestlich von Susanoğlu mit starker Strömung ins Meer. Seine schlammige Fahne ist meist scharf gegen das klare Wasser abgegrenzt. Stärke der Strömung und Tiefen über der Mündung sind nicht verzeichnet; die Untiefen vor dem İncekum Burnu beschreibt Abschnitt 2.4.
 
 ### Susanoğlu
 
-Susanoğlu (Persenti) liegt 4 sm südwestlich von Kızkalesi und hat einen Anleger.
+Susanoğlu, das antike Persenti, liegt am Kopf einer Bucht 4 sm südwestlich von Kızkalesi und ist von ausgedehnten Ruinen umgeben. Vor dem Ort liegt ein Anleger; seine Tiefe und ein Ankerplatz sind nicht verzeichnet.
 
 ### Kızkalesi
 
