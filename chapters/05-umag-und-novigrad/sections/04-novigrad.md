@@ -37,6 +37,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Geringe Befunde 23.12.2026:** Angabe „Strom und Wasser an allen Plätzen“ gestrichen: Auf marina21.com (Startseite und Seite Marina Nautica, abgerufen 23.12.2026) steht dazu nichts, andere Quellen liegen nicht vor. Keine Freigabe.
 
+**Feuerabgleich 25.12.2026 (A12.3, Nebenbefund):** Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 11892 führt Fl.W.R.G. 5 s (Blink 1 s), nicht L.Fl.; Bauarten nach Nr. 11892–11900 berichtigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Luka Novigrad
@@ -51,8 +53,8 @@ Die Marina Nautica vor der Altstadt hat 365 Liegeplätze im Wasser und 50 an Lan
 
 ### Luka Novigrad – Feuer
 
-- Wellenbrecherkopf Luka Novigrad: L.Fl.WRG 5 s, 7 m, W 8 sm, R 5 sm, G 6 sm, weißer achteckiger Turm; grün 117° bis 003°, weiß 003° bis 025°, rot 025° bis 058°, weiß 058° bis 117°.
-- Molenkopf: Fl.W 3 s, 7 m, 3 sm, weißer Eisenturm.
-- Mole des Bootshafens: F.G, 5 m, 3 sm, schwarzer Laternenpfahl.
+- Wellenbrecherkopf Luka Novigrad: Fl.WRG 5 s, 7 m, W 8 sm, R 5 sm, G 6 sm, weißer Turm mit Galerie; grün 117° bis 003°, weiß 003° bis 025°, rot 025° bis 058°, weiß 058° bis 117°.
+- Molenkopf: Fl.W 3 s, 7 m, 3 sm, weißer Turm mit Säule und Galerie.
+- Mole des Bootshafens: F.G, 5 m, 3 sm, weiße Säule.
 
 Kennungen nach Stand November 2025.

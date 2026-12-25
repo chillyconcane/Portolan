@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Stilregel 24.12.2026 (Q8a, Befund b-003 Schreibweisen):** Die vier `####`-Ebenen unter „Triest“ stehen jetzt als `### Triest – Thema`, wie in den übrigen Abschnitten; Text unverändert.
 
+**Ausbau 25.12.2026 (A12.3):** Hafenbehörde mit Funk, Fax, E-Mail, Lotsentelefon, Meldepflichten im Hafen und Einbahnregel im Südkanal der Baia di Muggia eigenständig formuliert ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 20.20–20.21, PDF-S. 495–500. VTS-Eckpunkte nicht übernommen (nur gerundet in der Aussagenliste, Seekarte maßgeblich). Öffnungszeiten und Yachtanmeldung nicht in der Quelle. Keine Freigabe.
+
 ## Manuskript
 
 ### Triest
@@ -73,4 +75,6 @@ Platzzahlen, größte Längen, Tiefen und Funkkanäle von Marina San Giusto und 
 
 ### Triest – Hafenbehörde
 
-- Capitaneria di porto Trieste: Tel. +39 040 676611.
+Zuständig ist die Capitaneria di porto Trieste. Sie hört die UKW-Kanäle 11, 14 und 16 ab; Tel. +39 040 676611, Fax +39 040 676665, E-Mail cptrieste@mit.gov.it oder trieste@guardiacostiera.it (Stand 2025). Die Lotsen („Piloti Trieste“) sind auf Kanal 14 und 16 sowie unter Tel. +39 040 3186444 erreichbar.
+
+Wer im Hafen festmacht, meldet dem Operations Center auf Kanal 16 die Nummer des Liegeplatzes. Vor Anker halten Schiffe Hörwache auf Kanal 14 und 16. Im Südkanal zur Baia di Muggia fährt jeweils nur ein Schiff; ausfahrende haben Vorrang. Diese Regeln stehen für die Berufsschifffahrt; wie weit sie eine Yacht binden, klärt man vor dem Einlaufen mit der Hafenbehörde.

@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **09.12.2026:** Feuer nach Pub. 113 (Nov. 2025) Nr. 11968. Die Entfernung Rt Mrtulin–Rt Barbariga (3 sm) ist in Pub. 131 als „3 miles NNW“ an die Kalköfen gehängt; nach Lageskizze gilt sie für Rt Barbariga. Tiefen und Liegeplätze für Gastyachten in Luka Fažana sind nicht belegt (Strukturlektorat Kapitel 8, b-007; Faktenpunkt im INITIAL-Issue #1305).
 
+**Ausbau 25.12.2026 (A12.3):** Feuer mit Position und Bauart ergänzt, nach Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 11968 geprüft (Kennung, Höhe, Reichweite, Lage passen). Übrige Aussagen standen schon im Text. Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Küste von Rt Barbariga bis Fažana
@@ -39,6 +41,6 @@ Die kleine, flache Luka Fažana liegt vor dem Dorf Fažana, 2,3 sm nördlich von
 
 ### Luka Fažana – Feuer
 
-- Kopf der Nordmole: Fl.R 2 s, 8 m, 2 sm, roter Turm.
+- Kopf der Nordmole (44°55,7'N, 13°48,1'E): Fl.R 2 s, 8 m, 2 sm, roter Turm mit Säule und Galerie. Es ist das einzige verzeichnete Feuer des Hafens.
 
 Kennungen nach Stand November 2025.

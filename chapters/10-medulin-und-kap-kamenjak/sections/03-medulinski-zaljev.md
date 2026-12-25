@@ -2,11 +2,11 @@
 id: sec-10-03-medulinski-zaljev
 number: '10.3'
 title: Medulinski zaljev
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 10.3 Medulinski zaljev
@@ -26,6 +26,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.9, S. 469. Zahlen, Wind- und Funkangaben: 2 von 2 in der Quelle bestätigt. Keine Freigabe.
 
 **Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/kapitel-10-strukturlektorat-2026-12-09.md`): ACI Marina Pomer, Zufahrt, Marina Porto Volme, Archipel von Medulin und Hafenbehörde aus 10.4 hierher (b-004 bis b-007); Feuer an der Zufahrt nach Pub. 113 (Nov. 2025) Nr. 12056 (Rt Munat Skrajni) und 12058 (Bodulaš, Südwestseite) (b-008). Ob das überlieferte „eine Feuer“ der Zufahrt das Sektorfeuer Rt Munat ist, ist nicht belegt; im Lesetext keine Verbindung hergestellt. Lage von Porto Volme: INITIAL #1305, b-009.
+
+**Ausbau 25.12.2026 (A12.3):** Hafenbehörde um Funk, E-Mail und VTS ergänzt (NGA Pub. 131, 19. Aufl. 2025, `src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026, Abschn. 20.10). Hafen Medulin, Tiefgangsgrenze, Hafenaufseher und Ankerflächen nur als Betreiberangabe gekennzeichnet (lup.hr, Lučka uprava Pula, Seite Luka Medulin, abgerufen 25.12.2026; `src-web-lup-medulin-2026`). Keine Freigabe.
 
 ## Manuskript
 
@@ -55,7 +57,9 @@ Die Marina Porto Volme liegt im Gebiet Banjole/Volme an der Bucht Soline, nicht 
 
 ### Medulinski zaljev – Hafenbehörde
 
-Zuständig ist die Hafenbehörde Pula, Tel. +385 52 222 037.
+Zuständig ist die Hafenbehörde Pula, UKW-Kanal 9, Tel. +385 52 222 037, E-Mail pula.pomorskipromet@pomorstvo.hr (Stand 2025). Der Verkehrsdienst Pula Traffic (VTS Pula) arbeitet rund um die Uhr auf Kanal 9, Tel. +385 51 312 300.
+
+Nach Angaben der Hafenverwaltung Pula (Betreiberangabe, Dezember 2026) ist der Hafen Medulin für Fahrzeuge bis 75 BRZ und 2,2 m Tiefgang eingerichtet. Wer tiefer geht, braucht die Erlaubnis des Hafenleiters und unterschreibt, dass er auf eigene Verantwortung einläuft. Plätze für 1,8 bis 2,2 m Tiefgang gibt es nur wenige an Bojen; an den Uferplätzen ist es 0,5 bis 1,5 m tief. Der Hafenaufseher ist von 7 bis 21 Uhr unter +385 91 255 8262 erreichbar. Kleine Boote ankern nach derselben Quelle im inneren Teil südlich des Inselchens Pomerski školjić, größere zwischen Ceja und Trumbuja. Diese Angaben sind amtlich nicht gegengeprüft.
 
 ### Medulinski zaljev – Feuer
 

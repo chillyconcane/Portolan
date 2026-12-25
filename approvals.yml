@@ -3439,3 +3439,31 @@ entries:
   by: chat
   commit: 47fbe9ea307635663e9825a1508d4a380022c1fd
   note: content_sha256=b9dfe70152f1d48f259a9c36cfb1342ef4cb5c1d9d548227d6f85441173e0aba
+- kind: section
+  action: revoked
+  id: sec-05-05-luka-mirna
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: d0eaf937a063b09198ae42e86b1604a306c907a4
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
+- kind: section
+  action: revoked
+  id: sec-06-02-luka-porec
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: d0eaf937a063b09198ae42e86b1604a306c907a4
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
+- kind: section
+  action: revoked
+  id: sec-08-02-fazanski-kanal
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: d0eaf937a063b09198ae42e86b1604a306c907a4
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
+- kind: section
+  action: revoked
+  id: sec-10-03-medulinski-zaljev
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: d0eaf937a063b09198ae42e86b1604a306c907a4
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'

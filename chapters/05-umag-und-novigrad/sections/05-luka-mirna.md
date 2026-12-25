@@ -2,11 +2,11 @@
 id: sec-05-05-luka-mirna
 number: '5.5'
 title: Luka Mirna
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.5 Luka Mirna
@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-05-2026-12-09.md`): Verweisblöcke zu ACI Marina Umag und Marina Nautica gestrichen, ein Satz zu Novigrad (b-001); Ankerteil entdoppelt, Meta-Satz ersetzt (b-006).
 
+**Ausbau 25.12.2026 (A12.3):** Ankerplatz großer Schiffe, Bauxitumschlag und Hinweis auf die Feuer von Novigrad eigenständig formuliert ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 20.16, PDF-S. 492; Feuer Novigrad Pub. 113 (Nov. 2025) Nr. 11892–11900 stehen in 5.4. Benannte Ankerverbotsflächen in keiner Quelle, nicht gesucht. Keine Freigabe.
+
 ## Manuskript
 
 ### Luka Mirna
@@ -37,4 +39,6 @@ Die Bucht hat guten Ankergrund und ist bei allen Winden außer aus W und SW gesc
 
 ### Luka Mirna – Ankern
 
-- Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben vor Ort erfragen, bevor der Anker fällt; guter Haltegrund allein ist keine Ankererlaubnis.
+Große Schiffe ankern am besten auf 16 bis 18 m etwa 0,5 sm vor dem Ufer; dafür braucht man Ortskenntnis. In der Bucht laden Frachter bis 7.000 tdw und 7,9 m Tiefgang Bauxit von Leichtern, mit Umschlagverkehr ist also zu rechnen. Nördlich der Einfahrt verengen Untiefen die Bucht von Novigrad; deren Hafenfeuer stehen in 5.4.
+
+Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben vor Ort erfragen, bevor der Anker fällt; guter Haltegrund allein ist keine Ankererlaubnis.

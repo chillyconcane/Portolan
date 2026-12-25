@@ -582,3 +582,16 @@ references:
     license: Amtliches Werk; Rechtsvorschriften sind nach slowenischem Urheberrecht nicht geschützt
     attribution: Uradni list RS 29/2001
     version_date: '2018-07-14'
+- id: src-web-lup-medulin-2026
+  type: webpage
+  title: Luka Medulin
+  author:
+  - literal: Županijska lučka uprava Pula
+  URL: https://www.lup.hr/hr/nase-luke/luke/medulin/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Betreiberangabe der Hafenverwaltung; Tiefgangsgrenze, Erlaubnis für größeren Tiefgang, Ufertiefen, Ankerflächen,
+    Hafenaufseher und Dienstzeit direkt gelesen (A12.3). Amtlich nicht gegengeprüft.

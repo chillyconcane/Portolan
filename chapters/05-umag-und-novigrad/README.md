@@ -16,7 +16,7 @@ Wer die Westküste Istriens zwischen Rt Savudrija und der Mirna-Mündung ansteue
 | 5.2 | Umag | `approved` |
 | 5.3 | Luka Dajla | `approved` |
 | 5.4 | Novigrad | `approved` |
-| 5.5 | Luka Mirna | `approved` |
+| 5.5 | Luka Mirna | `revision` |
 
 ## Kapitelstatus
 
