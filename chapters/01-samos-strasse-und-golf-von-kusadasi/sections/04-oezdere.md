@@ -16,13 +16,15 @@ Die Nordseite des Golfs von Kuşadası von der Mündung des Küçük Menderes bi
 
 ## Kurzbeschreibung
 
-Kavo Mikron Taliane mit Brückenruine; Mündung des Küçük Menderes, Ephesos; Schönwetterankerplatz unter 18 m; Bucht Doğanbey (Lebedos) nach S offen; Doğanbey Adası mit Feuer; Felsen in Wasserhöhe; Özdere noch nicht beschrieben.
+Kavo Mikron Taliane mit Brückenruine; Mündung des Küçük Menderes, Ephesos; Schönwetterankerplatz unter 18 m; Bucht Doğanbey (Lebedos) nach S offen; Doğanbey Adası mit Feuer; Felsen in Wasserhöhe; Özdere mit Fischerhafen, Yachthafen nur geplant.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.1–19.20, gedruckte S. 252–256, PDF-S. 264–268. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.6, S. 275–276 (Felsen 38°01,3′N 26°53,3′E); 19.7, S. 276 (Kavo Mikron Taliane, Küçük Menderes, Ephesos, Ankerplatz, Doğanbey). Feuer Pub. 113 (Nov. 2025) Nr. 20000. Özdere in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
+
+**Ausbau 25.12.2026 (A2.3):** Özdere eigenständig formuliert ergänzt. Belege: Liste der Fischereihäfen des Landwirtschaftsministeriums (Stand 2025); Inventarliste der Hafenanlagen 2023 („yatırımı planlanan“). Küçük Menderes, Ephesos, Ankerplatz, Doğanbey und Feuer Nr. 20000 standen schon im Text (Feuer erneut gegen Pub. 113, Nov. 2025, geprüft). Revierführerangabe zu Tagesankerplätzen und Flachs nördlich Çamlımanı Burnu (Coast Guide TR) nicht übernommen, weil Sicherheitsangabe ohne amtlichen Beleg. Knapp, Quellen ausgeschöpft. Keine Freigabe.
 
 ## Manuskript
 
@@ -32,7 +34,7 @@ Kavo Mikron Taliane (37°58′N 27°15′E) liegt 6,5 sm nördlich von Kuşadas�
 
 ### Özdere
 
-Der Ort Özdere liegt an der Nordseite des Golfs von Kuşadası. Hafen, Ankerplatz und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Özdere liegt an der Nordseite des Golfs von Kuşadası. Er hat einen Fischerhafen, der auf der amtlichen Liste der Fischereihäfen steht (Stand 2025). Ein Yachthafen ist nur geplant; im Verzeichnis der Hafenanlagen von 2023 steht er als vorgesehenes Vorhaben. Tiefen, Ankerplätze und Liegeplätze sind amtlich nicht belegt.
 
 ### Doğanbey
 

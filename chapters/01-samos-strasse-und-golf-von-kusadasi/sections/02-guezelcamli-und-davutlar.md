@@ -16,13 +16,15 @@ Die Südostseite des Golfs von Kuşadası mit Arslan Burnu und Yalancı Burnu be
 
 ## Kurzbeschreibung
 
-Arslan Burnu mit Turm und Festungshügel; Riffe bis 1 sm vor der Küste bis Yalancı Burnu; Ölterminal vor Arslan Burnu; Güzelçamlı und Davutlar noch nicht beschrieben.
+Arslan Burnu mit Turm und Festungshügel; Riffe bis 1 sm vor der Küste bis Yalancı Burnu; Ölterminal vor Arslan Burnu; Güzelçamlı mit Fischerhafen und gescheitertem Ausbau; Davutlar mit Genossenschaftshafen und Hochwasserschaden 2026; beide amtlich nicht belegt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abschn. 19.1–19.20, gedruckte S. 252–256, PDF-S. 264–268. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Doppelung zum Strom (1.1) gestrichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.5, S. 275 (Golf, Arslan Burnu, Yalancı Burnu, Riffe); 19.6, S. 275–276 (Ölterminal). Güzelçamlı und Davutlar in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
+
+**Ausbau 25.12.2026 (A2.3):** Güzelçamlı und Davutlar eigenständig formuliert ausgebaut. Belege: Davutlar-Genossenschaft als Betreiberin (sevgiplajikoop.com, abgerufen 25.12.2026); Hochwasser Januar 2026 und Planung Güzelçamlı nur nach Presseberichten (Hinweis, als solche gekennzeichnet; Datum des Gerichtsbeschlusses nicht erhoben). Güzelçamlı und Davutlar stehen in keiner NGA-Quelle. Befund: Pub. 132 19.5/19.6 schreibt für denselben Ort „Arslan Burnu“ und „Aslan Burnu“; 19.6 gibt für Anchorage Area No. 1 die Länge 22°14,8′E (gemeint vermutlich 27°14,8′E). Golf, Arslan Burnu, Riffe und Ölterminal standen schon im Text, Reede und Schwell von Kuşadası in 1.3. Knapp, Quellen ausgeschöpft. Keine Freigabe.
 
 ## Manuskript
 
@@ -34,8 +36,8 @@ Der große Golf von Kuşadası (37°55′N 27°05′E) schneidet zwischen der No
 
 ### Güzelçamlı
 
-Der Ort Güzelçamlı liegt an der Südseite des Golfs nahe der Nordosteinfahrt der Straße von Samos. Hafen, Ankerplätze und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Güzelçamlı liegt an der Südseite des Golfs nahe der Nordosteinfahrt der Straße von Samos, am Rand eines Nationalparks. Er hat einen kleinen Fischerhafen mit Platz für etwa 100 Boote. Ein Ausbau mit Yachthafen und Fähranlegern war geplant; die Umweltgenehmigung von 2019 hob das Verwaltungsgericht Aydın später auf (Presseberichte). Amtliche Angaben zu Tiefen und Liegeplätzen fehlen, ebenso ein Eintrag in den Seehandbüchern.
 
 ### Davutlar
 
-Der Ort Davutlar liegt an der Südseite des Golfs zwischen Güzelçamlı und Arslan Burnu. Hafen, Ankerplätze und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Davutlar liegt an der Südseite des Golfs zwischen Güzelçamlı und Arslan Burnu. Sein Fischerhafen wird von einer örtlichen Fischereigenossenschaft betrieben, die auch Liegeplätze vergibt. Im Januar 2026 überspülte Hochwasser aus dem Hinterland die Hafenmauer, und etwa zehn Boote sanken (Presseberichte); ob der Hafen seither wieder voll nutzbar ist, ist nicht belegt. Amtliche Angaben zu Position, Tiefen und Liegeplätzen fehlen.
