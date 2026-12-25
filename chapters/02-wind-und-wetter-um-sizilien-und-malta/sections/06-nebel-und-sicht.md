@@ -31,4 +31,4 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänze
 
 Südostwind bringt an der Küste häufig Dunst, so an der Straße von Messina bei Villa San Giovanni. An der Südküste bei Licata kommt Südost im Frühjahr, Herbst und Winter oft mit Dunst und Regen oder mit Sand und Staub.
 
-Nebel ist im Revier selten und meist auf die Morgenstunden beschränkt; im Golf von Palermo tritt er gelegentlich im Frühjahr auf. Vor Marettimo geht starkem Westwind mitunter dichter Nebel um den Monte Falcone voraus. Zahlen zur Häufigkeit von Nebel auf Sizilien und Malta sind hier noch nicht beschrieben.
+Nebel ist im Revier selten und meist auf die Morgenstunden beschränkt; im Golf von Palermo tritt er gelegentlich im Frühjahr auf. Vor Marettimo geht starkem Westwind mitunter dichter Nebel um den Monte Falcone voraus. Zahlen zur Häufigkeit von Nebel auf Sizilien und Malta: nicht belegt (Stand 12/2026).

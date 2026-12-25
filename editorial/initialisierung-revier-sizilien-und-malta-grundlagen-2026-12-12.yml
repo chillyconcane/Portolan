@@ -6,69 +6,79 @@ befunde:
   schweregrad: mittel
   befund: Zahlen zur Häufigkeit von Nebel auf Sizilien waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: In 2.6 als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel). Vorher: Q7/E12 24.12.2026:
+    Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte
+    formuliert.'
 - id: b-002
   abschnitt: sec-04-03-seekarten
   art: fakt
   schweregrad: mittel
-  befund: Die maltesischen Bekanntmachungen beziehen sich auf die britische Admiralty-Karte
-    BA 211 (Transport Malta, Bekanntmachung 059/2026); eine vollständige Liste der
-    Admiralty-Karten für Malta war nicht zu ermitteln.
+  befund: Die maltesischen Bekanntmachungen beziehen sich auf die britische Admiralty-Karte BA 211 (Transport Malta, Bekanntmachung
+    059/2026); eine vollständige Liste der Admiralty-Karten für Malta war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Abschnitt 4.3 nennt BA 194, 211, 2537, 2538 sowie BA 2123/2124 nach Transport Malta, Bekanntmachungen
+    36/2026 und 52/2026 (Nachtrag 23.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten
+    Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-003
   abschnitt: sec-04-04-wetterberichte
   art: fakt
   schweregrad: mittel
-  befund: Wo der maltesische Wetterdienst seine Seewetterberichte im Internet veröffentlicht,
-    war nicht zu ermitteln.
+  befund: Wo der maltesische Wetterdienst seine Seewetterberichte im Internet veröffentlicht, war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: erledigt
-  quelle: 'Q7/E12 24.12.2026: Maltesischer Wetterdienst: Malta Met Office beim Flughafen Luqa, maltametoffice.com (Mariners Forecast für 50 sm um die Küste, Detailprognose, Radar), laut Flughafenseite maltairport.com/weather/detailed-forecast abgerufen 24.12.2026.'
+  quelle: 'Q7/E12 24.12.2026: Maltesischer Wetterdienst: Malta Met Office beim Flughafen Luqa, maltametoffice.com (Mariners
+    Forecast für 50 sm um die Küste, Detailprognose, Radar), laut Flughafenseite maltairport.com/weather/detailed-forecast
+    abgerufen 24.12.2026.'
 - id: b-004
   abschnitt: sec-05-04-einreise-nach-italien
   art: fakt
   schweregrad: mittel
-  befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine
-    besondere Regel für Yachtcrews war nicht zu ermitteln.
+  befund: Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine besondere Regel für Yachtcrews war nicht
+    zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
   status: erledigt
-  quelle: 'Q7/E12 24.12.2026: Ergebnis: keine besondere Regel für Yachtcrews; allgemeine Regeln des Schengener Grenzkodex (VO (EU) 2016/399, Anhang VI Nr. 3.2.4 bis 3.2.6 für Sportboote; 90 Tage in 180 Tagen), nach Formular der französischen Zollverwaltung douane.gouv.fr und ialacolreg.com. Text ergänzt.'
+  quelle: 'Q7/E12 24.12.2026: Ergebnis: keine besondere Regel für Yachtcrews; allgemeine Regeln des Schengener Grenzkodex
+    (VO (EU) 2016/399, Anhang VI Nr. 3.2.4 bis 3.2.6 für Sportboote; 90 Tage in 180 Tagen), nach Formular der französischen
+    Zollverwaltung douane.gouv.fr und ialacolreg.com. Text ergänzt.'
 - id: b-005
   abschnitt: sec-05-06-zwischen-italien-und-malta
   art: fakt
   schweregrad: mittel
-  befund: Höhe der Hafengebühren, Regeln für die vorübergehende Verwendung von Yachten
-    aus Drittstaaten in Malta und Besonderheiten für Crew ohne Schengen-Visum waren
-    nicht zu ermitteln.
+  befund: Höhe der Hafengebühren, Regeln für die vorübergehende Verwendung von Yachten aus Drittstaaten in Malta und Besonderheiten
+    für Crew ohne Schengen-Visum waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen kein amtlicher Text, der die Lücke sicher schließt.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Hafengebühren Malta in 5.5 (S.L. 499.04, 499.38), vorübergehende Verwendung in 5.6, Crew aus Drittstaaten:
+    90/180-Tage-Regel in 5.4, in 5.6 verwiesen. Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten
+    Quellen kein amtlicher Text, der die Lücke sicher schließt.'
 - id: b-006
   abschnitt: sec-06-01-meeresschutzgebiete
   art: fakt
   schweregrad: mittel
   befund: Die Gebühren waren nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Gebühren Egadi 2026 nach der Tabelle der Verwaltung in 6.1 eingetragen. Vorher: Q7/E12 24.12.2026:
+    Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-007
   abschnitt: sec-06-01-meeresschutzgebiete
   art: fakt
   schweregrad: mittel
-  befund: Genehmigungspflichtige Tätigkeiten sind nach diesem Text erst zulässig,
-    wenn die Durchführungsbestimmungen gelten; deren Stand war nicht zu ermitteln.
+  befund: Genehmigungspflichtige Tätigkeiten sind nach diesem Text erst zulässig, wenn die Durchführungsbestimmungen gelten;
+    deren Stand war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: In 6.1 als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel). Vorher: Q7/E12 24.12.2026:
+    Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-008
   abschnitt: sec-06-04-fischerei
   art: fakt
   schweregrad: mittel
-  befund: Ob einzelne Anlagen anderer Art an der Nordküste noch ausgelegt werden,
-    war nicht zu ermitteln; mit Stellnetzen ist weiter zu rechnen.
+  befund: Ob einzelne Anlagen anderer Art an der Nordküste noch ausgelegt werden, war nicht zu ermitteln; mit Stellnetzen
+    ist weiter zu rechnen.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: In 6.4 als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel). Vorher: Q7/E12 24.12.2026:
+    Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'

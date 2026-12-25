@@ -43,4 +43,4 @@ Für die Berufsschifffahrt ist die Gesundheitsmeldung an die Malta Port Health U
 
 **Yachten aus Drittstaaten.** Für eine Yacht unter Nicht-EU-Flagge mit Eigner außerhalb der EU gilt in Malta die vorübergehende Verwendung nach EU-Recht wie in Italien (Abschnitt 5.1): private Nutzung, Wiederausfuhr, höchstens 18 Monate in den Gewässern der EU. Nach Angaben maltesischer Kanzleien kann der Zoll eine Sicherheit für Zoll und Mehrwertsteuer verlangen; die genauen Bedingungen nennt der Zoll im Seehafen.
 
-**Crew ohne EU-Pass.** Malta stempelt bei der Einreise die Crewliste, nicht die Pässe. Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine besondere Regel für Yachtcrews ist hier noch nicht beschrieben.
+**Crew ohne EU-Pass.** Malta stempelt bei der Einreise die Crewliste, nicht die Pässe. Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln mit höchstens 90 Tagen in 180 Tagen; eine eigene Regel für Yachtcrews gibt es nicht (Abschnitt 5.4).

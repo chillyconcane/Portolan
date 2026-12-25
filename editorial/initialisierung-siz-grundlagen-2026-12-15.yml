@@ -5,8 +5,10 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Häufigkeit von Scirocco und Mistral-Ausläufern in der Straße von Sizilien nicht belegt.
-  richtung: 'Klimadaten (z. B. Aeronautica Militare) nachschlagen und einen Satz ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 und Pub. 140 enthalten keine Klimawerte für die Straße von Sizilien; Wetterdienstdaten (Aeronautica Militare, Malta Met Office) sind nicht ausgewertet. Für Luqa (Malta) steht eine Statistik im Text.'
+  richtung: 'Klimadaten (z. B. Aeronautica Militare) nachschlagen und einen Satz ergänzen. Entschieden 24.12.2026 (Peter,
+    Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 und Pub. 140 enthalten keine Klimawerte für die Straße von Sizilien; Wetterdienstdaten
+    (Aeronautica Militare, Malta Met Office) sind nicht ausgewertet. Für Luqa (Malta) steht eine Statistik im Text.'
   status: entschieden
 - id: b-002
   abschnitt: sec-03-04-strasse-von-messina
@@ -14,8 +16,12 @@ befunde:
   schweregrad: wesentlich
   befund: Kenterzeiten und Stromstärken der Straße von Messina fehlen; Stromtafeln des IIM nicht eingesehen.
   richtung: Tavole di marea e correnti des IIM einsehen und Kenterzeiten bezogen auf einen Bezugsort ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Stromwechsel etwa alle sechs Stunden, Bezeichnungen Montante und Scendente, Stromstärken bis 5 bis 6 kn nach Seglerquellen (marenauta.com, scirocco.app, oubliettemagazine.com); amtliche Kenterzeiten stehen in IIM I.3133 (Tavole di marea e correnti), diese Tafel wurde nicht eingesehen und nicht übernommen. Nicht ermittelt: Kenterzeiten.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Das Buch gibt keine Zeittafel wieder und verweist auf die jährliche IIM-Tafel I.I. 3133 und I.I.
+    3167; doppelter Unterabschnitt entfernt. Vorher: Q7/E12 24.12.2026: Teilweise ergänzt: Stromwechsel etwa alle sechs Stunden,
+    Bezeichnungen Montante und Scendente, Stromstärken bis 5 bis 6 kn nach Seglerquellen (marenauta.com, scirocco.app, oubliettemagazine.com);
+    amtliche Kenterzeiten stehen in IIM I.3133 (Tavole di marea e correnti), diese Tafel wurde nicht eingesehen und nicht
+    übernommen. Nicht ermittelt: Kenterzeiten.'
 - id: b-003
   abschnitt: sec-04-03-seekarten
   art: fakt
@@ -30,8 +36,12 @@ befunde:
   befund: Meteomar auf UKW-Kanal 68 nur aus Seglerquellen; Sendezeiten der Küstenfunkstellen und Internetseite des maltesischen
     Wetterdienstes fehlen.
   richtung: Radioservizi per la navigazione des IIM und Malta Met Office einsehen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Meteomar durchgehend auf UKW-Kanal 68 mit Aktualisierung zu 00, 06, 12, 18 UTC und Ankündigung auf Kanal 16 (iz0kba.it, vhfmarino.com, nesw.it, arkanoe.net; amtlicher Sendeplan der Guardia Costiera nicht gefunden). Nicht ermittelt: feste Sendezeiten der einzelnen Küstenfunkstellen.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Internetseite maltametoffice.com eingetragen, Unterabschnitte zusammengeführt; feste Sendezeiten
+    der Küstenfunkstellen als „nicht belegt (Stand 12/2026)“, amtliche Zeiten in I.I. 3130 verwiesen. Vorher: Q7/E12 24.12.2026:
+    Teilweise ergänzt: Meteomar durchgehend auf UKW-Kanal 68 mit Aktualisierung zu 00, 06, 12, 18 UTC und Ankündigung auf
+    Kanal 16 (iz0kba.it, vhfmarino.com, nesw.it, arkanoe.net; amtlicher Sendeplan der Guardia Costiera nicht gefunden). Nicht
+    ermittelt: feste Sendezeiten der einzelnen Küstenfunkstellen.'
 - id: b-005
   abschnitt: sec-05-03-papiere-an-bord
   art: fakt
@@ -39,15 +49,21 @@ befunde:
   befund: Mindestdeckung der Haftpflicht widersprüchlich (5 Mio. Euro gegen 6,45 und 1,3 Mio. Euro); Papiere für Malta fehlen.
   richtung: Geltenden Betrag bei der italienischen Behörde oder einem Versicherer klären; maltesische Anforderungen bei Transport
     Malta nachschlagen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Italien: Mindestdeckung nach Art. 123 Codice delle assicurazioni private wie in der Kfz-Haftpflicht: 6.450.000 € für Personenschäden und 1.300.000 € für Sachschäden je Schadenfall (Versicherungsbedingungen arcassicura.it, Maklerseite fimbroker.it; ältere Angabe 2.500.000 € auf paolociraci.it ist überholt). Malta nicht ermittelt (kein Text gefunden).'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Mindestdeckung einheitlich 6,45 Mio. / 1,3 Mio. Euro (Art. 123, DM 31.5.2022), Doppelung entfernt;
+    weitere Papiere für Malta „nicht belegt (Stand 12/2026)“. Vorher: Q7/E12 24.12.2026: Italien: Mindestdeckung nach Art.
+    123 Codice delle assicurazioni private wie in der Kfz-Haftpflicht: 6.450.000 € für Personenschäden und 1.300.000 € für
+    Sachschäden je Schadenfall (Versicherungsbedingungen arcassicura.it, Maklerseite fimbroker.it; ältere Angabe 2.500.000
+    € auf paolociraci.it ist überholt). Malta nicht ermittelt (kein Text gefunden).'
 - id: b-006
   abschnitt: sec-05-06-zwischen-italien-und-malta
   art: fakt
   schweregrad: gering
   befund: Hafengebühren in Malta, vorübergehende Verwendung für Yachten aus Drittstaaten und Regeln für Crew ohne Visum fehlen.
-  richtung: 'Bei Transport Malta und dem maltesischen Zoll nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Zoll und vorübergehende Verwendung sind im Text belegt, Hafengebühren stehen nach 5.5; zu Crew ohne Visum liegt keine amtliche Quelle im Projekt vor (Transport Malta und Zoll nicht ausgewertet).'
+  richtung: 'Bei Transport Malta und dem maltesischen Zoll nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11):
+    Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Zoll und vorübergehende Verwendung sind im Text belegt, Hafengebühren stehen nach
+    5.5; zu Crew ohne Visum liegt keine amtliche Quelle im Projekt vor (Transport Malta und Zoll nicht ausgewertet).'
   status: entschieden
 - id: b-007
   abschnitt: sec-06-01-meeresschutzgebiete
@@ -58,15 +74,21 @@ befunde:
     Ustica.'
   richtung: Seekarte und aktuelle Verordnung des Schutzgebiets abgleichen und die Ankerregel eindeutig fassen; fehlende Regelwerke
     nachschlagen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Text nennt beides: Schutzgebietsordnung regelt die Zonen, die Warnung der Seehandbücher gilt zusätzlich
+    (6.1 und 6.3). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf
+    nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist
+    weiter auf Zonenplan und Reglement.'
 - id: b-008
   abschnitt: sec-06-02-malta
   art: fakt
   schweregrad: gering
   befund: Liste der Sperrgebiete für die Badesaison 2026 in Malta fehlt.
-  richtung: 'Bekanntmachungen von Transport Malta für 2026 durchsehen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Die Fundstelle ist im Text benannt (Transport Malta, Local Notices to Mariners Nr. 76/2026 mit Änderungen 86, 130, 187/2026), aber das PDF mit den Koordinaten der Schwimmbereiche war nicht lesbar (Download blockiert, Browser-Nachlauf 23.12.2026); die Liste fehlt weiter.'
+  richtung: 'Bekanntmachungen von Transport Malta für 2026 durchsehen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die
+    Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Die Fundstelle ist im Text benannt (Transport Malta, Local Notices to Mariners Nr.
+    76/2026 mit Änderungen 86, 130, 187/2026), aber das PDF mit den Koordinaten der Schwimmbereiche war nicht lesbar (Download
+    blockiert, Browser-Nachlauf 23.12.2026); die Liste fehlt weiter.'
   status: entschieden
 - id: b-009
   abschnitt: sec-03-03-strom-an-den-kuesten
