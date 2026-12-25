@@ -15,24 +15,24 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Zugang und Einklarierung für Yachten in der Kyrenaika sind offen; Reisehinweis Stand 04.12.2026.
-  richtung: Vor Veröffentlichung Reisehinweis neu abrufen und eine Quelle zum Yachtzugang suchen.
-  status: offen
+  richtung: 'Vor Veröffentlichung Reisehinweis neu abrufen und eine Quelle zum Yachtzugang suchen. Entschieden 25.12.2026 (A.4, Regel E11): Zugang und Einklarierung nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
   art: fakt
   schweregrad: mittel
   befund: 'Ras Amir: Pub. 132 nennt 32°56'' N, 21°22'' O, beschreibt die Spitze aber 4 sm nordöstlich von Ras al Hamamah;
     Pub. 113 Nr. 21492 setzt das Feuer auf 21°42,4'' O. Position aus Pub. 113 übernommen.'
-  richtung: Länge gegen Seekarte prüfen.
-  status: offen
+  richtung: 'Länge gegen Seekarte prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Widerspruch im Text benannt, nicht belegt.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-04-02-tobruk-und-hariga
   art: fakt
   schweregrad: mittel
   befund: 'Hariga: Beschreibung nennt 18,3 m und Tanker bis 190 m/9,1 m, die Liegeplatztabelle 2026 Plätze mit 19 bis 20 m
     für Tanker bis 290 m, 16 bis 17 m Tiefgang und 152.000 tdw.'
-  richtung: Aktuelle Terminalgrenzen beim Betreiber (AGOCO) klären und Text angleichen.
-  status: offen
+  richtung: 'Aktuelle Terminalgrenzen beim Betreiber (AGOCO) klären und Text angleichen. Entschieden 25.12.2026 (A.4, Regel E11): Widerspruch im Text benannt, nicht belegt.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-02-tobruk-und-hariga
   art: fakt

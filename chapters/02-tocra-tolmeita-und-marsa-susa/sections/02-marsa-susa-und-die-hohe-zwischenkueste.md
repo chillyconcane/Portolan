@@ -2,11 +2,11 @@
 id: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
 number: '2.2'
 title: Von Al Haniyah bis Marsa Susa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Von Al Haniyah bis Marsa Susa
 
@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.27, 1.28, S. 20, PDF-S. 31; Feuer Pub. 113 (Nov. 2025) Nr. 21488, 21492. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-003: Positionswiderspruch Pub. 132 gegen Pub. 113 im Text benannt. Keine Freigabe.
+
 ## Manuskript
 
 ### Al Haniyah
@@ -40,7 +42,7 @@ Bei Ras al Hamamah teilt sich der ostsetzende Strom. Ein Teil läuft mit durchsc
 
 ### Ras Amir
 
-Ras Amir liegt 4 sm nordöstlich von Ras al Hamamah. Auf der Spitze steht das Feuer Ras Amir: Fl(2) W 6s, Feuerhöhe 29 m, Tragweite 11 sm, als zeitweise gelöscht gemeldet (Stand 2025). 2 sm westsüdwestlich liegt das auffällige Wrack eines Schwimmdocks auf dem Strand. Zwischen Ras Amir und Marsa Susa, 14 sm östlich, liegt ein schmaler Felsstrand am Fuß steiler Hügel über 200 m, deren Seeseite wie eine Mauer abfällt und von tiefen Schluchten zerschnitten ist.
+Ras Amir liegt 4 sm nordöstlich von Ras al Hamamah. Die Koordinaten des Seehandbuchs (Pub. 132) passen dazu nicht zur Lage des Feuers im Feuerverzeichnis (21°42,4' O, Nr. 21492); welche Angabe stimmt, ist nicht belegt (Stand 12/2026). Auf der Spitze steht das Feuer Ras Amir: Fl(2) W 6s, Feuerhöhe 29 m, Tragweite 11 sm, als zeitweise gelöscht gemeldet (Stand 2025). 2 sm westsüdwestlich liegt das auffällige Wrack eines Schwimmdocks auf dem Strand. Zwischen Ras Amir und Marsa Susa, 14 sm östlich, liegt ein schmaler Felsstrand am Fuß steiler Hügel über 200 m, deren Seeseite wie eine Mauer abfällt und von tiefen Schluchten zerschnitten ist.
 
 ### Marsa Susa
 

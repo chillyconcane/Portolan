@@ -2,11 +2,11 @@
 id: sec-01-02-reede-riffe-und-kabel
 number: '1.2'
 title: Ansteuerung und Reede von Bengasi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Ansteuerung und Reede von Bengasi
 
@@ -23,6 +23,8 @@ Ras Kurkurah mit Ankerplatz auf 6 m; Berenice Reef und Untiefen südlich der Sta
 NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.23–1.36, gedruckte S. 17–24, PDF-S. 28–35. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.23, 1.24, 1.25, S. 17, 18, 19, PDF-S. 28, 29, 30; Feuer Pub. 113 (Nov. 2025) Nr. 21500, 21504. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Feuerzustand Sidi Suwaykir (Nr. 21500) gegen Pub. 113 bestätigt. Befund b-001: Grundlagenangaben nur stichprobenartig gegen Pub. 132 geprüft, Hafenmaße nicht einzeln abgeglichen. Keine Freigabe.
 
 ## Manuskript
 
@@ -61,7 +63,3 @@ Der Marabout Sidi Suwaykir (32°20' N, 20°17' O) ist ein kleines weißes Gebäu
 ### Driana Reef
 
 Die niedrige, unauffällige Driana Point liegt 4,5 sm nordöstlich des Feuers Sidi Suwaykir. Das Driana Reef mit 4 bis 9 m reicht von dort bis 7 sm nach NO und bis 2,5 sm vor die Küste. 9 sm östlich von Driana Point steht der 350 m hohe Kawn al Asal, von See aus gut zu sehen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

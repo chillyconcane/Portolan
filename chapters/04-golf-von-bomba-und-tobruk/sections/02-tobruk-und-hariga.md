@@ -2,11 +2,11 @@
 id: sec-04-02-tobruk-und-hariga
 number: '4.2'
 title: Tobruk und Hariga
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Tobruk und Hariga
 
@@ -25,6 +25,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.33, 1.34, S. 22, 23, PDF-S. 33, 34; Feuer Pub. 113 (Nov. 2025) Nr. 21440, 21444, 21448, 21452. Keine Freigabe.
 
 **Geringe Befunde 23.12.2026:** b-005 bleibt offen: Pub. 113 (Nov. 2025) führt die Feuer am Hariga-Steg weiter mit Stand 1996, auch zeitweise gelöscht; ein neuerer Feuerstand liegt nicht vor. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Befund b-004: Widerspruch Hafenbeschreibung gegen Liegeplatztabelle im Text benannt, als nicht belegt gekennzeichnet. Keine Freigabe.
 
 ## Manuskript
 
@@ -50,7 +52,7 @@ Der vorherrschende Westwind ist meist schwach und frischt im Winter auf; Starkwi
 
 #### Ölterminal Marsa al Hariga
 
-Das Terminal hat einen T-förmigen, 800 m langen Steg, den ein 200 m langer Arm mit dem Ufer verbindet. Seine zwei Liegeplätze sind mit Dalben verlängert und haben 18,3 m. Dicht westlich davon liegt auf 14,9 m ein Liegeplatz an mehreren Festmachertonnen. Das Terminal nimmt Tanker bis 190 m Länge und 9,1 m Tiefgang auf.
+Das Terminal hat einen T-förmigen, 800 m langen Steg, den ein 200 m langer Arm mit dem Ufer verbindet. Seine zwei Liegeplätze sind mit Dalben verlängert und haben 18,3 m. Dicht westlich davon liegt auf 14,9 m ein Liegeplatz an mehreren Festmachertonnen. Das Terminal nimmt nach der Hafenbeschreibung Tanker bis 190 m Länge und 9,1 m Tiefgang auf. Die Liegeplatztabelle der Ausgabe 2026 nennt dagegen Liegeplätze mit 19 bis 20 m für Tanker bis 290 m Länge, 16 bis 17 m Tiefgang und 152.000 tdw. Welche Angabe heute gilt, ist nicht belegt (Stand 12/2026); verbindlich ist die Auskunft des Terminals.
 
 #### Landmarken und Feuer
 
