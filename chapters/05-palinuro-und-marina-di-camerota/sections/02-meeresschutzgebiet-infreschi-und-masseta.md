@@ -2,11 +2,11 @@
 id: sec-05-02-meeresschutzgebiet-infreschi-und-masseta
 number: '5.2'
 title: Meeresschutzgebiet Infreschi und Masseta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Meeresschutzgebiet Infreschi und Masseta
 
@@ -32,7 +32,9 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Das Meeresschutzgebiet Costa degli Infreschi e della Masseta reicht von Torre dello Zancale bei Marina di Camerota bis Scario. Die Nationalparkverwaltung veröffentlicht Zonierung und Nutzungsregeln, zuletzt in der Fassung 2026. Ob man in einer Bucht ankern darf, entscheiden Zonenplan und Ankerberechtigung, nicht allein der Grund.
 
-Fahrzeuge über 500 BRZ dürfen sich dem Schutzgebiet nicht auf weniger als 2 sm nähern (Stand 2026). Für Sportboote unter dieser Größe gelten Zonenplan und Reglement des Schutzgebiets.
+Nach dem Disciplinare 2025 wird nur in ausgewiesenen, mit gelben Blinktonnen bezeichneten Bereichen geankert, unter anderem in der Cala Bianca, Cala Fortuna, Cala Moresca und Cala dei Morti. Vom 1. Mai bis 30. September liegen Bojenfelder in der Cala Bianca und der Baia degli Infreschi; man läuft sie mit höchstens 3 kn an. Eine Boje kostete 2025 für Nichtansässige mit Booten unter 10 m 25 Euro am Tag, im August 70 Euro (siehe Grundlagenband, Abschnitt 6.2). Zonengrenzen in Koordinaten: nicht belegt (Stand 12/2026).
+
+Fahrzeuge ab 500 BRZ dürfen sich dem Schutzgebiet nicht auf weniger als 2 sm nähern (Stand 2026). Für Sportboote unter dieser Größe gelten Zonenplan und Reglement des Schutzgebiets.
 
 ### Punta Iscoletti
 

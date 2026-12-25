@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Capo Palinuro, Molpa und Marina di Camerota
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Capo Palinuro, Molpa und Marina di Camerota
 
