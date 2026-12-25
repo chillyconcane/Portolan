@@ -48,7 +48,7 @@ Die Illa de Buda, 12 sm nordöstlich von Punta de la Banya, ist sehr niedrig und
 
 ### Cap de Tortosa
 
-Cap de Tortosa, 15 sm nordöstlich von Punta de la Banya, ist die südliche Einfahrtsspitze der Hauptmündung des Ebro. Man bleibt mindestens 2 sm vom Kap ab, nachts und bei schlechter Sicht mit besonderer Vorsicht. Wind aus NE soll einen Strom erzeugen, der in die Bucht nördlich des Kaps setzt. Auf einer 18 m hohen Plattform 2 sm östlich des Kaps zeigt ein Feuer Fl WR 6s, 18 m, mit Racon (Stand 2025). Am Nordufer der Flussmündung steht ein 21 m hoher Turm mit Feuer.
+Cap de Tortosa, 15 sm nordöstlich von Punta de la Banya, ist die südliche Einfahrtsspitze der Hauptmündung des Ebro. Man bleibt mindestens 2 sm vom Kap ab, nachts und bei schlechter Sicht mit besonderer Vorsicht. Wind aus NO soll einen Strom erzeugen, der in die Bucht nördlich des Kaps setzt. Auf einer 18 m hohen Plattform 2 sm östlich des Kaps zeigt ein Feuer Fl WR 6s, 18 m, mit Racon (Stand 2025). Am Nordufer der Flussmündung steht ein 21 m hoher Turm mit Feuer; seine Kennung ist nicht belegt (Stand 12/2026).
 
 #### Ölfeld
 
