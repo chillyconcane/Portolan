@@ -2,11 +2,11 @@
 id: sec-02-02-sommer-nordwind
 number: '2.2'
 title: 'Sommer: Nordwind'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.2 Sommer: Nordwind

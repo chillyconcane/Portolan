@@ -2,11 +2,11 @@
 id: sec-05-06-einreise-der-besatzung
 number: '5.6'
 title: Einreise der Besatzung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.6 Einreise der Besatzung

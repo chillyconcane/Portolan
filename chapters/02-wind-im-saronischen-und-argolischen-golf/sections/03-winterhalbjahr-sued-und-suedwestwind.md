@@ -2,11 +2,11 @@
 id: sec-02-03-winterhalbjahr-sued-und-suedwestwind
 number: '2.3'
 title: 'Winterhalbjahr: Süd- und Südwestwind'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.3 Winterhalbjahr: Süd- und Südwestwind

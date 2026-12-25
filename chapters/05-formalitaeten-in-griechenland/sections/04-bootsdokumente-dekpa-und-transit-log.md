@@ -2,11 +2,11 @@
 id: sec-05-04-bootsdokumente-dekpa-und-transit-log
 number: '5.4'
 title: 'Bootsdokumente: DEKPA und Transit Log'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.4 Bootsdokumente: DEKPA und Transit Log

@@ -2,11 +2,11 @@
 id: sec-05-05-versicherung-und-fuehrerschein
 number: '5.5'
 title: Versicherung und Führerschein
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.5 Versicherung und Führerschein
