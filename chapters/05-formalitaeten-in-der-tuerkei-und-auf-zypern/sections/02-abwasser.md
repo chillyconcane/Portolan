@@ -2,11 +2,11 @@
 id: sec-05-02-abwasser
 number: '5.2'
 title: Abwasser
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.2 Abwasser

@@ -2,11 +2,11 @@
 id: sec-04-02-seekarten
 number: '4.2'
 title: Seekarten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.2 Seekarten

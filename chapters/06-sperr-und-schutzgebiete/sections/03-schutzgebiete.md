@@ -2,11 +2,11 @@
 id: sec-06-03-schutzgebiete
 number: '6.3'
 title: Schutzgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.3 Schutzgebiete
@@ -43,11 +43,11 @@ Seit der Saison 2026 dürfen Yachten in den ausgewiesenen Buchten des Schutzgebi
 
 ### Kemer und Kaş-Kekova
 
-Kaş-Kekova ist seit 1990 Besonderes Umweltschutzgebiet (Özel Çevre Koruma Bölgesi); zuständig ist die Generaldirektion für den Schutz von Naturgütern (Tabiat Varlıklarını Koruma Genel Müdürlüğü) des Umweltministeriums. Ein Rundschreiben der Provinz Antalya vom 19. Oktober 2026 (Genelge 2026/10) verbietet Ausflugs- und Tourbooten um die Inseln Üçadalar vor Kemer das Ankern ganz; sie machen an den wenigen Bojen fest. In den empfindlichen Buchten von Kekova soll außer im Notfall nicht geankert werden, sondern an Bojen oder mit virtuellem Anker; geschützt werden die Seegraswiesen aus Posidonia. Das Rundschreiben richtet sich an die gewerblichen Boote; ob es auch private Yachten bindet, sagt es nicht. Es kontrollieren Küstenwache und Hafenämter. Über den versunkenen Ruinen an Kekova Adası sind Halten, Ankern, Schwimmen und Tauchen verboten; die Ausflugsboote fahren dort langsam auf festgelegtem Weg vorbei.
+Kaş-Kekova ist seit 1990 Besonderes Umweltschutzgebiet (Özel Çevre Koruma Bölgesi); zuständig ist die Generaldirektion für den Schutz von Naturgütern (Tabiat Varlıklarını Koruma Genel Müdürlüğü) des Umweltministeriums. Ein Rundschreiben der Provinz Antalya vom 19. Oktober 2026 (Genelge 2026/10) verbietet nach Presseberichten (Primärtext nicht gelesen) Ausflugs- und Tourbooten um die Inseln Üçadalar vor Kemer das Ankern ganz; sie machen an den wenigen Bojen fest. In den empfindlichen Buchten von Kekova soll außer im Notfall nicht geankert werden, sondern an Bojen oder mit virtuellem Anker; geschützt werden die Seegraswiesen aus Posidonia. Das Rundschreiben richtet sich an die gewerblichen Boote; ob es auch private Yachten bindet, ist nicht belegt. Es kontrollieren Küstenwache und Hafenämter. Über den versunkenen Ruinen an Kekova Adası sind Halten, Ankern, Schwimmen und Tauchen verboten; die Ausflugsboote fahren dort langsam auf festgelegtem Weg vorbei.
 
 ### Patara und Köyceğiz-Dalyan
 
-Patara (seit 1990) und Köyceğiz-Dalyan mit dem Strand İztuzu (seit 1988) sind ebenfalls Besondere Umweltschutzgebiete. Beide Strände gehören zu den wichtigsten Brutplätzen der Unechten Karettschildkröte (Caretta caretta) im Mittelmeer; an İztuzu brütet auch die Grüne Meeresschildkröte. Von Mai bis in den Herbst sind sie, wie auch Çıralı, nachts von 20 bis 8 Uhr gesperrt; Feuer, Zelte und Fahrzeuge sind verboten. Bei Verstößen lag das Bußgeld 2026 bei rund 699 000 Lira, für Firmen beim Dreifachen. Wer vor diesen Stränden ankert und abends mit dem Beiboot an Land will, verlegt den Ausflug besser auf den Tag.
+Patara (seit 1990) und Köyceğiz-Dalyan mit dem Strand İztuzu (seit 1988) sind ebenfalls Besondere Umweltschutzgebiete. Beide Strände gehören zu den wichtigsten Brutplätzen der Unechten Karettschildkröte (Caretta caretta) im Mittelmeer; an İztuzu brütet auch die Grüne Meeresschildkröte. Von Mai bis in den Herbst sind sie, wie auch Çıralı, nachts von 20 bis 8 Uhr gesperrt; Feuer, Zelte und Fahrzeuge sind verboten. Bei Verstößen lag das Bußgeld 2026 bei rund 699 000 Lira, für Firmen beim Dreifachen. Wer vor diesen Stränden ankert und abends mit dem Beiboot an Land will, verlegt den Ausflug besser auf den Tag. Die Grenzen und Regeln der Schutzgebiete Kaş-Kekova, Patara und Köyceğiz-Dalyan sind im Einzelnen nicht belegt (Stand 12/2026); sie zeigt die Seekarte, Auskunft geben Hafenbehörde und Küstenwache.
 
 ### Lara-Toxeftra und Akamas (Zypern)
 
@@ -55,4 +55,4 @@ Im Schutzgebiet Lara-Toxeftra an der Westküste nisten Meeresschildkröten. Vom 
 
 ### Meeresreservate vor der Südküste Zyperns
 
-Die Republik Zypern hat zahlreiche Meeresschutzgebiete eingerichtet, deren Regeln je Zone verschieden sind (Stand 2026). Vor der Südküste liegen unter anderem drei Meeresreservate: südöstlich von Paphos bei etwa 34°42,9′N 32°27,0′E, in der Akrotiri-Bucht östlich und südöstlich von Limassol bei etwa 34°42,2′N 33°08,6′E und 34°40,8′N 33°05,0′E sowie westlich und nordwestlich von Kap Greco. Welche Regeln dort für Ankern und Fischen gelten, ist vor dem Ankern bei der Fischereibehörde oder der Hafenbehörde zu erfragen; die Grenzen zeigt die Seekarte.
+Die Republik Zypern hat zahlreiche Meeresschutzgebiete eingerichtet, deren Regeln je Zone verschieden sind (Stand 2026). Vor der Südküste liegen unter anderem drei Meeresreservate: südöstlich von Paphos bei etwa 34°42,9′N 32°27,0′E, in der Akrotiri-Bucht östlich und südöstlich von Limassol bei etwa 34°42,2′N 33°08,6′E und 34°40,8′N 33°05,0′E sowie westlich und nordwestlich von Kap Greco. Liste, Grenzen und Regeln je Zone sind nicht belegt (Stand 12/2026). Welche Regeln dort für Ankern und Fischen gelten, ist vor dem Ankern bei der Fischereibehörde oder der Hafenbehörde zu erfragen; die Grenzen zeigt die Seekarte.

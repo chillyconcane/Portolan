@@ -2,11 +2,11 @@
 id: sec-03-02-strom-um-zypern
 number: '3.2'
 title: Strom um Zypern
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.2 Strom um Zypern

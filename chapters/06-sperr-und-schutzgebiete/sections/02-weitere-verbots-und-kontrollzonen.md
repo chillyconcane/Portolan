@@ -2,11 +2,11 @@
 id: sec-06-02-weitere-verbots-und-kontrollzonen
 number: '6.2'
 title: Weitere Verbots- und Kontrollzonen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.2 Weitere Verbots- und Kontrollzonen

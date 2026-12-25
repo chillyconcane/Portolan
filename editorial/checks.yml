@@ -1,0 +1,219 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-04-ortsnamen
+  - sec-01-06-nicht-zur-navigation
+  - sec-02-01-tuerkische-suedkueste
+  - sec-02-02-zypern
+  - sec-02-03-sicht
+  - sec-03-01-strom-an-der-tuerkischen-suedkueste
+  - sec-03-02-strom-um-zypern
+  - sec-03-03-gezeiten-und-wasserstand
+  - sec-03-04-seegang
+  - sec-04-01-betonnung
+  - sec-04-02-seekarten
+  - sec-04-03-funk
+  - sec-04-04-wetterberichte
+  - sec-05-01-einreise-in-die-tuerkei
+  - sec-05-02-abwasser
+  - sec-05-03-kastellorizo
+  - sec-05-05-britische-hoheitsgebiete
+  - sec-06-01-militaerische-sperr-und-uebungsgebiete
+  - sec-06-02-weitere-verbots-und-kontrollzonen
+  - sec-06-03-schutzgebiete
+  date: '2026-12-25'
+  result: passed
+  time: '15:31'
+  commit: 74ae28b1fa04ac75a0808fd6095a3581a394eb57
+  digests:
+    sec-01-01-ueberblick: sha256:1a172202addedffe
+    sec-01-02-grundlage-und-stand: sha256:4df3d93ed6a890c8
+    sec-01-03-einheiten-und-richtungen: sha256:2665bc8589235760
+    sec-01-04-ortsnamen: sha256:42d964eed2be4fd3
+    sec-01-06-nicht-zur-navigation: sha256:f02f94b4fc1710b4
+    sec-02-01-tuerkische-suedkueste: sha256:081fdc3ffcc9dac6
+    sec-02-02-zypern: sha256:87fba1ce68e7ac68
+    sec-02-03-sicht: sha256:cc30c400bedb1fbd
+    sec-03-01-strom-an-der-tuerkischen-suedkueste: sha256:81fbb2a818beb833
+    sec-03-02-strom-um-zypern: sha256:2077310bf0499255
+    sec-03-03-gezeiten-und-wasserstand: sha256:796969771e5235e2
+    sec-03-04-seegang: sha256:68fe01d76e456880
+    sec-04-01-betonnung: sha256:2c1b10458f0e7295
+    sec-04-02-seekarten: sha256:ea9ce6669cd9be43
+    sec-04-03-funk: sha256:c44fa6074186ba48
+    sec-04-04-wetterberichte: sha256:02c1cb369550a0d4
+    sec-05-01-einreise-in-die-tuerkei: sha256:a34124be70376535
+    sec-05-02-abwasser: sha256:350b81c0b0f80bec
+    sec-05-03-kastellorizo: sha256:8d6b1be7c4ddb44a
+    sec-05-05-britische-hoheitsgebiete: sha256:bca7a5083db0499c
+    sec-06-01-militaerische-sperr-und-uebungsgebiete: sha256:2b6f37c251421e32
+    sec-06-02-weitere-verbots-und-kontrollzonen: sha256:82bf4ad194ffb96e
+    sec-06-03-schutzgebiete: sha256:8c13f24bc7227f90
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-04-ortsnamen
+  - sec-01-06-nicht-zur-navigation
+  - sec-02-01-tuerkische-suedkueste
+  - sec-02-02-zypern
+  - sec-02-03-sicht
+  - sec-03-01-strom-an-der-tuerkischen-suedkueste
+  - sec-03-02-strom-um-zypern
+  - sec-03-03-gezeiten-und-wasserstand
+  - sec-03-04-seegang
+  - sec-04-01-betonnung
+  - sec-04-02-seekarten
+  - sec-04-03-funk
+  - sec-04-04-wetterberichte
+  - sec-05-01-einreise-in-die-tuerkei
+  - sec-05-02-abwasser
+  - sec-05-03-kastellorizo
+  - sec-05-05-britische-hoheitsgebiete
+  - sec-06-01-militaerische-sperr-und-uebungsgebiete
+  - sec-06-02-weitere-verbots-und-kontrollzonen
+  - sec-06-03-schutzgebiete
+  date: '2026-12-25'
+  result: passed
+  time: '15:31'
+  commit: 74ae28b1fa04ac75a0808fd6095a3581a394eb57
+  digests:
+    sec-01-01-ueberblick: sha256:1a172202addedffe
+    sec-01-02-grundlage-und-stand: sha256:4df3d93ed6a890c8
+    sec-01-03-einheiten-und-richtungen: sha256:2665bc8589235760
+    sec-01-04-ortsnamen: sha256:42d964eed2be4fd3
+    sec-01-06-nicht-zur-navigation: sha256:f02f94b4fc1710b4
+    sec-02-01-tuerkische-suedkueste: sha256:081fdc3ffcc9dac6
+    sec-02-02-zypern: sha256:87fba1ce68e7ac68
+    sec-02-03-sicht: sha256:cc30c400bedb1fbd
+    sec-03-01-strom-an-der-tuerkischen-suedkueste: sha256:81fbb2a818beb833
+    sec-03-02-strom-um-zypern: sha256:2077310bf0499255
+    sec-03-03-gezeiten-und-wasserstand: sha256:796969771e5235e2
+    sec-03-04-seegang: sha256:68fe01d76e456880
+    sec-04-01-betonnung: sha256:2c1b10458f0e7295
+    sec-04-02-seekarten: sha256:ea9ce6669cd9be43
+    sec-04-03-funk: sha256:c44fa6074186ba48
+    sec-04-04-wetterberichte: sha256:02c1cb369550a0d4
+    sec-05-01-einreise-in-die-tuerkei: sha256:a34124be70376535
+    sec-05-02-abwasser: sha256:350b81c0b0f80bec
+    sec-05-03-kastellorizo: sha256:8d6b1be7c4ddb44a
+    sec-05-05-britische-hoheitsgebiete: sha256:bca7a5083db0499c
+    sec-06-01-militaerische-sperr-und-uebungsgebiete: sha256:2b6f37c251421e32
+    sec-06-02-weitere-verbots-und-kontrollzonen: sha256:82bf4ad194ffb96e
+    sec-06-03-schutzgebiete: sha256:8c13f24bc7227f90
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-04-ortsnamen
+  - sec-01-06-nicht-zur-navigation
+  - sec-02-01-tuerkische-suedkueste
+  - sec-02-02-zypern
+  - sec-02-03-sicht
+  - sec-03-01-strom-an-der-tuerkischen-suedkueste
+  - sec-03-02-strom-um-zypern
+  - sec-03-03-gezeiten-und-wasserstand
+  - sec-03-04-seegang
+  - sec-04-01-betonnung
+  - sec-04-02-seekarten
+  - sec-04-03-funk
+  - sec-04-04-wetterberichte
+  - sec-05-01-einreise-in-die-tuerkei
+  - sec-05-02-abwasser
+  - sec-05-03-kastellorizo
+  - sec-05-05-britische-hoheitsgebiete
+  - sec-06-01-militaerische-sperr-und-uebungsgebiete
+  - sec-06-02-weitere-verbots-und-kontrollzonen
+  - sec-06-03-schutzgebiete
+  date: '2026-12-25'
+  result: passed
+  time: '15:31'
+  commit: 74ae28b1fa04ac75a0808fd6095a3581a394eb57
+  digests:
+    sec-01-01-ueberblick: sha256:1a172202addedffe
+    sec-01-02-grundlage-und-stand: sha256:4df3d93ed6a890c8
+    sec-01-03-einheiten-und-richtungen: sha256:2665bc8589235760
+    sec-01-04-ortsnamen: sha256:42d964eed2be4fd3
+    sec-01-06-nicht-zur-navigation: sha256:f02f94b4fc1710b4
+    sec-02-01-tuerkische-suedkueste: sha256:081fdc3ffcc9dac6
+    sec-02-02-zypern: sha256:87fba1ce68e7ac68
+    sec-02-03-sicht: sha256:cc30c400bedb1fbd
+    sec-03-01-strom-an-der-tuerkischen-suedkueste: sha256:81fbb2a818beb833
+    sec-03-02-strom-um-zypern: sha256:2077310bf0499255
+    sec-03-03-gezeiten-und-wasserstand: sha256:796969771e5235e2
+    sec-03-04-seegang: sha256:68fe01d76e456880
+    sec-04-01-betonnung: sha256:2c1b10458f0e7295
+    sec-04-02-seekarten: sha256:ea9ce6669cd9be43
+    sec-04-03-funk: sha256:c44fa6074186ba48
+    sec-04-04-wetterberichte: sha256:02c1cb369550a0d4
+    sec-05-01-einreise-in-die-tuerkei: sha256:a34124be70376535
+    sec-05-02-abwasser: sha256:350b81c0b0f80bec
+    sec-05-03-kastellorizo: sha256:8d6b1be7c4ddb44a
+    sec-05-05-britische-hoheitsgebiete: sha256:bca7a5083db0499c
+    sec-06-01-militaerische-sperr-und-uebungsgebiete: sha256:2b6f37c251421e32
+    sec-06-02-weitere-verbots-und-kontrollzonen: sha256:82bf4ad194ffb96e
+    sec-06-03-schutzgebiete: sha256:8c13f24bc7227f90
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-05-was-das-buch-weglaesst
+  - sec-05-04-zypern-eine-geteilte-insel
+  date: '2026-12-25'
+  result: passed_with_notes
+  time: '15:31'
+  commit: 74ae28b1fa04ac75a0808fd6095a3581a394eb57
+  digests:
+    sec-01-05-was-das-buch-weglaesst: sha256:be7114b7c600b916
+    sec-05-04-zypern-eine-geteilte-insel: sha256:4af4d554fe9eaf0b
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 Lektorat 25.12.2026: Abschnitt bleibt offen wegen offenem Befund'
+  notes: 1
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-05-was-das-buch-weglaesst
+  - sec-05-04-zypern-eine-geteilte-insel
+  date: '2026-12-25'
+  result: passed_with_notes
+  time: '15:31'
+  commit: 74ae28b1fa04ac75a0808fd6095a3581a394eb57
+  digests:
+    sec-01-05-was-das-buch-weglaesst: sha256:be7114b7c600b916
+    sec-05-04-zypern-eine-geteilte-insel: sha256:4af4d554fe9eaf0b
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 Lektorat 25.12.2026: Abschnitt bleibt offen wegen offenem Befund'
+  notes: 1
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-05-was-das-buch-weglaesst
+  - sec-05-04-zypern-eine-geteilte-insel
+  date: '2026-12-25'
+  result: passed_with_notes
+  time: '15:31'
+  commit: 74ae28b1fa04ac75a0808fd6095a3581a394eb57
+  digests:
+    sec-01-05-was-das-buch-weglaesst: sha256:be7114b7c600b916
+    sec-05-04-zypern-eine-geteilte-insel: sha256:4af4d554fe9eaf0b
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 Lektorat 25.12.2026: Abschnitt bleibt offen wegen offenem Befund'
+  notes: 1

@@ -2,11 +2,11 @@
 id: sec-06-01-militaerische-sperr-und-uebungsgebiete
 number: '6.1'
 title: Militärische Sperr- und Übungsgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.1 Militärische Sperr- und Übungsgebiete
@@ -33,12 +33,12 @@ Fachabgleich gegen Pub. 132 (16. Aufl. 2020), Abschn. 4.1, 4.3, 4.5, 4.10, 5.22,
 
 ## Manuskript
 
-Vor der türkischen Südküste liegen nummerierte Schieß- und Übungsgebiete (Stand 2026). Übungen werden mindestens drei Tage vorher über türkische Küstenfunkstellen und Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet trotzdem befährt, trägt die Verantwortung für Schäden selbst. Die genauen Grenzen stehen in der amtlichen Seekarte; Schießzeiten geben die Nachrichten für Seefahrer und die Navtex-Sender Antalya und Zypern bekannt. Türkische U-Boote, die aufgetaucht fahren, zeigen ein gelbes Rundumlicht mit 90 Blitzen in der Minute.
+Vor der türkischen Südküste liegen nummerierte Schieß- und Übungsgebiete (Stand 2026). Die heutigen Gebiete an der türkischen Südküste und um Zypern, auch vor Nordzypern, sind nicht belegt (Stand 12/2026); die Aufstellung folgt dem Seehandbuch. Übungen werden mindestens drei Tage vorher über türkische Küstenfunkstellen und Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet trotzdem befährt, trägt die Verantwortung für Schäden selbst. Die genauen Grenzen stehen in der amtlichen Seekarte; Schießzeiten geben die Nachrichten für Seefahrer und die Navtex-Sender Antalya und Zypern bekannt. Türkische U-Boote, die aufgetaucht fahren, zeigen ein gelbes Rundumlicht mit 90 Blitzen in der Minute.
 
 ### Türkische Südküste
 
 - **Marmaris und Fethiye:** Schieß- und Übungsgebiete vor Marmaris (A-093, A-80) und vor dem Golf von Fethiye (A-091).
-- **Karaağaç Limanı bei Marmaris:** Die Bucht liegt in einem Sperrgebiet, das nur für besonderen Verkehr mit Genehmigung offen ist. In der Zufahrt, bis etwa 2,5 sm südlich von Küçük Burnu, sind Ankern, Schleppnetzfischerei, Tauchen und Anlanden verboten.
+- **Karaağaç Limanı bei Marmaris:** Die Bucht liegt in einem Sperrgebiet, das nur für besonderen Verkehr mit Genehmigung offen ist. In der Zufahrt, bis etwa 2,5 sm südlich des Kukuç Burnu, sind Ankern, Schleppnetzfischerei, Tauchen und Anlanden verboten.
 - **Golf von Antalya:** Übungsgebiete im und südlich des Golfs (A-64 bis A-68, A-79); auch U-Boote üben hier häufig. Ein Militärkai im Hafen von Antalya ist von einem Sperrgebiet umgeben; Einfahrt nur mit vorheriger Erlaubnis.
 - **Mersin und Golf von İskenderun:** Übungsgebiete vor Mersin (A-70 bis A-72) und im Golf von İskenderun (A-76).
 

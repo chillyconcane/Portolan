@@ -12,10 +12,10 @@ befunde:
   abschnitt: sec-04-04-wetterberichte
   art: fakt
   schweregrad: wesentlich
-  befund: Navtex-Kennung und Sendezeiten Zypern sowie Cyprus Radio auf UKW 16/26 nur aus nicht amtlicher Liste bzw. Revierportal;
-    Kennbuchstaben der türkischen Stationen ungeklärt.
+  befund: Navtex-Kennung und Sendezeiten Zypern sowie Cyprus Radio auf UKW 16/26 nur aus nicht amtlicher Liste bzw. Revierportal; Kennbuchstaben der türkischen Stationen ungeklärt.
   richtung: Mit amtlichem Funkdienstverzeichnis (ALRS/IMO Navtex-Liste) abgleichen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Navtex Zypern, Cyprus Radio, Kennbuchstaben: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-003
   abschnitt: sec-01-05-was-das-buch-weglaesst
   art: aufbau
@@ -29,15 +29,14 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Regeln für Yachten in den britischen Hoheitsgebieten (Akrotiri, Dhekelia) fehlen; Abschnitt 46 Wörter.
-  richtung: Bekanntmachungen der SBA-Verwaltung auswerten (Ankern, Fahrbeschränkungen, Kontakt Akrotiri Ops UKW 16/74 nach
-    Pub. 132, 2026).
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Suche auf sbaadministration.org lieferte nur Verkehrs- und Verwaltungsrecht; keine Bekanntmachung zu Ankern oder Fahrbeschränkungen für Yachten. Fremdseite nennt Ankerverbot in markierten Zonen bei Militäranlagen und Akrotiri Ops UKW 16. Beleg beim SBA-Hafenamt oder in der Seekarte offen."
+  richtung: Bekanntmachungen der SBA-Verwaltung auswerten (Ankern, Fahrbeschränkungen, Kontakt Akrotiri Ops UKW 16/74 nach Pub. 132, 2026).
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Suche auf sbaadministration.org lieferte nur Verkehrs- und Verwaltungsrecht; keine Bekanntmachung zu Ankern oder Fahrbeschränkungen für Yachten. Fremdseite nennt Ankerverbot in markierten Zonen bei Militäranlagen und Akrotiri Ops UKW 16. Beleg beim SBA-Hafenamt oder in der Seekarte offen. A.4 25.12.2026: SBA-Yachtregeln: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet. Text nennt die Lücke ausdrücklich.'
 - id: b-005
   abschnitt: sec-06-03-schutzgebiete
   art: fakt
   schweregrad: wesentlich
-  befund: 'Meeresschutzgebiete Zyperns: Liste, Grenzen und Regeln je Zone fehlen; Kaş-Kekova, Patara und Köyceğiz-Dalyan weiter
-    offen.'
+  befund: 'Meeresschutzgebiete Zyperns: Liste, Grenzen und Regeln je Zone fehlen; Kaş-Kekova, Patara und Köyceğiz-Dalyan weiter offen.'
   richtung: Fischereibehörde Zypern (DFMR) und türkische Schutzgebietsverwaltung auswerten.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Meeresschutzgebiete Zyperns und türkische Schutzgebiete: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'

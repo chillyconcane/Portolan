@@ -6,7 +6,8 @@ befunde:
   schweregrad: mittel
   befund: Fallböen am Kap Gelidonya und am Kap Anamur sowie die genaue Reichweite des Meltem sind nicht belegt.
   richtung: Amtliche oder ergänzende Quelle mit Stand für die beiden Kaps und die Meltem-Grenze suchen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Fallböen und Meltem-Reichweite: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet. Taşlık Burnu zusätzlich berichtigt.'
 - id: b-002
   abschnitt: sec-03-01-strom-an-der-tuerkischen-suedkueste
   art: fakt
@@ -20,7 +21,8 @@ befunde:
   schweregrad: mittel
   befund: Die Landfallfeuer beruhen auf der List of Lights 2011; für dieses Revier lag keine neuere Fassung vor.
   richtung: Kennungen und Tragweiten an der aktuellen List of Lights prüfen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Landfallfeuer gegen Pub. 113 (Nov. 2025) abgeglichen und korrigiert.'
 - id: b-004
   abschnitt: sec-04-02-seekarten
   art: fakt
@@ -34,15 +36,16 @@ befunde:
   schweregrad: mittel
   befund: Navtex-Kennbuchstaben, die Seenotleitstelle der Republik Zypern und die Zuständigkeit vor Nordzypern sind offen.
   richtung: Amtliche Funk- und Rettungsunterlagen prüfen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: JRCC Larnaca nach Pub. 132 ergänzt; Navtex-Kennbuchstaben und Zuständigkeit vor Nordzypern: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-006
   abschnitt: sec-05-01-einreise-in-die-tuerkei
   art: fakt
   schweregrad: mittel
   befund: Elektronisches Verfahren, Gebühren und Gültigkeitsdauer des Transitlogs sind nicht belegt.
   richtung: Aktuelle Seiten des zuständigen Ministeriums prüfen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis: Transit Log (Seyir İzin Belgesi) wird elektronisch ausgestellt; Gebühr 2026 für Fremdflagge 70 €, Türkflagge 900 TL (Rundschreiben IMEAK Deniz Ticaret Odası, über ataolyat.com, 21.09.2026). Gültigkeitsdauer und amtlicher Verordnungstext nicht gelesen; Gebühr nicht amtlich bestätigt."
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Teilergebnis: Transit Log (Seyir İzin Belgesi) wird elektronisch ausgestellt; Gebühr 2026 für Fremdflagge 70 €, Türkflagge 900 TL (Rundschreiben IMEAK Deniz Ticaret Odası, über ataolyat.com, 21.09.2026). Gültigkeitsdauer und amtlicher Verordnungstext nicht gelesen; Gebühr nicht amtlich bestätigt. A.4 25.12.2026: Transitlog: elektronisch und Gebühr nicht amtlich ergänzt; Gültigkeitsdauer: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-007
   abschnitt: sec-05-02-abwasser
   art: fakt
@@ -57,7 +60,8 @@ befunde:
   schweregrad: mittel
   befund: Eine vereinfachte Tagesbesuchsregelung zwischen Kaş und Kastellorizo ist nicht geklärt.
   richtung: Griechische Hafenpolizei oder amtliche griechische Stelle prüfen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Tagesbesuchsregelung: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-009
   abschnitt: sec-05-04-zypern-eine-geteilte-insel
   art: fakt
@@ -65,29 +69,31 @@ befunde:
   befund: Ob eine Yacht direkt aus der Türkei in die Republik Zypern einreisen darf, ist nicht eindeutig belegt; die genaue Rechtsgrundlage der genannten Strafen fehlt.
   richtung: Amtliche zyprische Stelle und belastbare Rechtsquelle prüfen.
   status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis: Einreisehäfen der Republik Zypern für Yachten nach Fremdseiten Larnaka, Limassol, St Raphael, Paphos, Latchi; Einreise über Nordzypern wird von der Republik nicht anerkannt, Türkei verweigert Einreise mit letztem Hafen Südzypern (noonsite.com). Zur Einreise direkt aus der Türkei in die Republik Zypern keine amtliche Aussage und keine Rechtsgrundlage der Strafen gefunden; nicht ermittelt."
+  quelle: 'Q7/E12 24.12.2026: Teilergebnis: Einreisehäfen der Republik Zypern für Yachten nach Fremdseiten Larnaka, Limassol, St Raphael, Paphos, Latchi; Einreise über Nordzypern wird von der Republik nicht anerkannt, Türkei verweigert Einreise mit letztem Hafen Südzypern (noonsite.com). Zur Einreise direkt aus der Türkei in die Republik Zypern keine amtliche Aussage und keine Rechtsgrundlage der Strafen gefunden; nicht ermittelt.'
 - id: b-010
   abschnitt: sec-05-05-britische-hoheitsgebiete
   art: fakt
   schweregrad: mittel
   befund: Besondere Regeln für Yachten in den britischen Hoheitsgebieten sind nicht ermittelt.
   richtung: Bekanntmachungen der britischen Verwaltung prüfen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: wie b-004; keine amtliche Bekanntmachung der SBA-Verwaltung zu Yachten gefunden (Suche 24.12.2026)."
+  status: entschieden
+  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: wie b-004; keine amtliche Bekanntmachung der SBA-Verwaltung zu Yachten gefunden (Suche 24.12.2026). A.4 25.12.2026: SBA-Yachtregeln: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-011
   abschnitt: sec-06-01-militaerische-sperr-und-uebungsgebiete
   art: fakt
   schweregrad: mittel
   befund: Die heutigen Sperr- und Übungsgebiete an der türkischen Südküste und um Zypern, auch vor Nordzypern, sind nicht belegt.
   richtung: Aktuelle Seekarten und Navigationswarnungen prüfen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Sperr- und Übungsgebiete: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-012
   abschnitt: sec-06-03-schutzgebiete
   art: fakt
   schweregrad: mittel
   befund: Grenzen und Regeln der Schutzgebiete Kaş-Kekova, Patara und Köyceğiz-Dalyan sind offen.
   richtung: Amtliche türkische Schutzgebietsangaben prüfen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Schutzgebiete: nicht belegt (Pub. 132, Pub. 113, Q7 E12), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-013
   abschnitt: sec-01-02-grundlage-und-stand
   art: fakt

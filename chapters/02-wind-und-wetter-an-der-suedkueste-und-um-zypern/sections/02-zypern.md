@@ -2,11 +2,11 @@
 id: sec-02-02-zypern
 number: '2.2'
 title: Zypern
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.2 Zypern
