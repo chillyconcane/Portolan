@@ -167,3 +167,6 @@ sources:
   enabled: true
   bibliography:
     title: Für die Recherche verwendete Quellen
+
+plugins:
+  guide: {}
