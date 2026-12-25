@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Ausbau 25.12.2026 (A5.3):** Ort Sidi Muftah ergänzt (Einordnung zwischen Nachbarmarken, Verwechslung, Befeuerung, Thunfischnetze). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`, Stand 29.10.2026) Abschn. 1.11–1.13, PDF-S. 18–20; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`, Stand 24.09.2026), Libya, Tunny Net Areas, PDF-S. 425; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 21632, 21636. Position des Bauwerks nicht amtlich, daher nicht genannt. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zustand Ras al Barq (Nr. 21628) berichtigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Kraftwerk Al-Chums
@@ -44,7 +46,7 @@ Der hohe Kegelhügel (32°30' N, 14°34' O) steht 10,5 sm südöstlich von Sidi 
 
 ### Ras al Barq
 
-Die niedrige, felsige Spitze (Ras Zorug; 32°22' N, 15°13' O) liegt 34 sm ostsüdöstlich von Al Qalb. Der Küste dazwischen sind stellenweise bis 0,4 sm Riffe vorgelagert; an ihr liegen mehrere gestrandete und gefährliche Wracks. Auf der Spitze steht das Feuer auf einem 8 m hohen Bauwerk: Fl W 5s, 24 m, 8 sm (Stand 2025). Dicht südlich liegt die Stadt Qasr Ahmad.
+Die niedrige, felsige Spitze (Ras Zorug; 32°22' N, 15°13' O) liegt 34 sm ostsüdöstlich von Al Qalb. Der Küste dazwischen sind stellenweise bis 0,4 sm Riffe vorgelagert; an ihr liegen mehrere gestrandete und gefährliche Wracks. Auf der Spitze steht auf einem 8 m hohen Bauwerk das Feuer Fl W 5s, 24 m, 8 sm; es ist nach dem Feuerverzeichnis (Nov. 2025) seit 2006 vorübergehend gelöscht. Dicht südlich liegt die Stadt Qasr Ahmad.
 
 ### Golf von Sirte
 

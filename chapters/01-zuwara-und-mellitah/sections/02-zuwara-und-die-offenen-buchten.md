@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.5, S. 4, PDF-S. 15; Feuer Pub. 113 (Nov. 2025) Nr. 21712, 21716, 21720, 21722. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Zustand Marsa Zuwaghah (Nr. 21712) berichtigt; Grundlagenangaben gegen Pub. 131 und Pub. 113 geprüft (Befund b-001). Keine Freigabe.
+
 ## Manuskript
 
 ### Zuwara
@@ -36,7 +38,7 @@ Ein Ankergebiet mit 1 sm Radius liegt rund 3 sm nordöstlich des Feuers. Etwa 4,
 
 ### Marsa Zuwaghah
 
-Die kleine Einbuchtung liegt 18 sm ostsüdöstlich von Zuwara und wird vor allem von Fischern genutzt. Am Ufer stehen weiß gestrichene Fischfabriken mit vier auffälligen Schornsteinen. Das Feuer zeigt Iso W 2s, 20 m, 11 sm (Stand 2025).
+Die kleine Einbuchtung liegt 18 sm ostsüdöstlich von Zuwara und wird vor allem von Fischern genutzt. Am Ufer stehen weiß gestrichene Fischfabriken mit vier auffälligen Schornsteinen. Das Feuer (Iso W 2s, 20 m, 11 sm) ist nach dem Feuerverzeichnis (Nov. 2025) seit 2024 vorübergehend gelöscht.
 
 ### Marsa Sabrathah
 
@@ -45,7 +47,3 @@ Die Einbuchtung liegt 2 sm östlich von Marsa Zuwaghah und dient Fischern und kl
 #### Ankern
 
 In beiden Einbuchtungen ankern kleine Fahrzeuge auf 5 bis 7 m über Fels.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.9, 1.10, 1.11, S. 7 bis 9, PDF-S. 18 bis 20; Feuer Pub. 113 (Nov. 2025) Nr. 21636, 21640, 21644, 21648. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-005: Entfernung Ras Tajura bis Ras al Hallab als nicht belegt gekennzeichnet; Zustand Ras al Hallab (Nr. 21640) berichtigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Tajura
@@ -36,7 +38,7 @@ Zwischen Tripolis und Ras Tajura liegen stellenweise Minengebiete vor der Küste
 
 ### Ras al Hallab
 
-Die felsige, 13 m hohe Landspitze (32°48' N, 13°48' O) liegt ostsüdöstlich von Ras Tajura. Ihr Feuer zeigt Fl(3) W 15s, 35 m, 12 sm (Stand 2025). 7 sm südsüdöstlich steht das auffällige Gebäude Qasr Al Jifarah. Der spitze Fels Bintal liegt 10,2 sm südöstlich dicht unter Land und ist von See gut zu sehen; 3,8 sm südsüdwestlich davon steht der Marabout Sidi Abd al Ghani.
+Die felsige, 13 m hohe Landspitze (32°48' N, 13°48' O) liegt ostsüdöstlich von Ras Tajura; die Entfernung ist nicht belegt (Stand 12/2026). Ihr Feuer (Fl(3) W 15s, 35 m, 12 sm) ist nach dem Feuerverzeichnis (Nov. 2025) seit 2024 vorübergehend gelöscht. 7 sm südsüdöstlich steht das auffällige Gebäude Qasr Al Jifarah. Der spitze Fels Bintal liegt 10,2 sm südöstlich dicht unter Land und ist von See gut zu sehen; 3,8 sm südsüdwestlich davon steht der Marabout Sidi Abd al Ghani.
 
 ### Ras al Misann
 

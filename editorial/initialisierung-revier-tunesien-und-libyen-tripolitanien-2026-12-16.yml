@@ -20,8 +20,8 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Einreise- und Einklarierungsregeln für Yachten in Libyen fehlen.
-  richtung: Aktuelle Regeln (libysche Behörden, Reisehinweise) prüfen und ergänzen.
-  status: offen
+  richtung: 'Aktuelle Regeln (libysche Behörden, Reisehinweise) prüfen und ergänzen. Entschieden 25.12.2026 (A.4, Regel E11): Einklarierungsregeln nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -35,5 +35,5 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: Entfernung Ras Tajura–Ras al Hallab in Pub. 132 verstümmelt; im Text ohne Zahl.
-  richtung: Entfernung aus Seekarte bestimmen.
-  status: offen
+  richtung: 'Entfernung aus Seekarte bestimmen. Entschieden 25.12.2026 (A.4, Regel E11): Entfernung nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
