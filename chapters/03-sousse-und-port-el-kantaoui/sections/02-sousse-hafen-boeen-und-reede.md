@@ -26,15 +26,19 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Ausbau 25.12.2026 (A5.3):** Hafenkontakt berichtigt: die bisher genannte Nummer ist laut Kontakttabelle die Faxnummer; Telefonnummer ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.21. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zustand Epi Nord (Nr. 21960) berichtigt. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Befund b-004 als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Sousse
 
-Der Hafen liegt im Südwestteil des Golfs von Hammamet, 38 sm südsüdwestlich von Ras Maamoura. Ein 670 m langer Wellenbrecher schützt ihn; die Einfahrt liegt zwischen zwei Molen, 65 m auseinander. Der Zufahrtskanal war 1986 auf 8,5 m gebaggert. Im Südwestteil liegt ein kleines Fischereibecken mit 4,8 m, im Nordwestteil ein kleines Yachtbecken mit 1,8 bis 3,9 m. Das Handelsbecken hat 1.200 m Kais mit 7,8 bis 8,7 m.
+Der Hafen liegt im Südwestteil des Golfs von Hammamet, 38 sm südsüdwestlich von Ras Maamoura. Ein 670 m langer Wellenbrecher schützt ihn; die Einfahrt liegt zwischen zwei Molen, 65 m auseinander. Der Zufahrtskanal war 1986 auf 8,5 m gebaggert. Im Südwestteil liegt ein kleines Fischereibecken mit 4,8 m, im Nordwestteil ein kleines Yachtbecken mit 1,8 bis 3,9 m; Gastplätze und der heutige Zustand des Yachtbeckens sind nicht belegt (Stand 12/2026). Das Handelsbecken hat 1.200 m Kais mit 7,8 bis 8,7 m.
 
 #### Feuer und Ansteuerung
 
-Das Hauptfeuer steht auf einem 22 m hohen Bauwerk 0,8 sm westsüdwestlich des Wellenbrecherkopfs: Fl W 4s, Feuerhöhe 70 m, Tragweite 22 sm (Stand 2025). Die Jetée Abri zeigt Oc WR 4s, 12 m, W 10 sm, R 6 sm, die Köpfe von Epi Nord und Epi Sud Fl G 4s und Fl R 5s, je 10 m, 8 sm (Stand 2025). Leuchttonnen bezeichnen die Zufahrt, eine Ansteuerungstonne liegt rund 0,6 sm östlich des Wellenbrecherkopfs. In der Stadt stehen ein Glockenturm im Nordwestteil und der Turm einer Kathedrale im Südwestteil. Wegen der vielen Gebäude und des Dunsts sind die Landmarken aber schwer auseinanderzuhalten. 1991 wurde gemeldet, dass auf die Leuchttonnen der Zufahrt kein Verlass ist.
+Das Hauptfeuer steht auf einem 22 m hohen Bauwerk 0,8 sm westsüdwestlich des Wellenbrecherkopfs: Fl W 4s, Feuerhöhe 70 m, Tragweite 22 sm (Stand 2025). Die Jetée Abri zeigt Oc WR 4s, 12 m, W 10 sm, R 6 sm, die Köpfe von Epi Nord und Epi Sud Fl G 4s und Fl R 5s, je 10 m, 8 sm (Stand 2025); das Feuer von Epi Nord ist nach dem Feuerverzeichnis (Nov. 2025) seit 2024 vorübergehend gelöscht. Leuchttonnen bezeichnen die Zufahrt, eine Ansteuerungstonne liegt rund 0,6 sm östlich des Wellenbrecherkopfs. In der Stadt stehen ein Glockenturm im Nordwestteil und der Turm einer Kathedrale im Südwestteil. Wegen der vielen Gebäude und des Dunsts sind die Landmarken aber schwer auseinanderzuhalten. 1991 wurde gemeldet, dass auf die Leuchttonnen der Zufahrt kein Verlass ist.
 
 #### Wind
 

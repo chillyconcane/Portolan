@@ -26,6 +26,10 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-002 bleibt offen: Pub. 131 (2026) Abschn. 8.17 beschreibt den Hafen Kélibia als kleinen Hafen für Kleinfahrzeuge und Yachten mit Ortskenntnis; Gastliegeplätze und Einklarierung nicht belegt. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Zustand der Molenfeuer Kélibia (Nr. 21977, 21979) nach Pub. 113 (Nov. 2025) berichtigt. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Befund b-002 als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras ed Drek
@@ -46,12 +50,8 @@ Ras Mostefa (Ras Mustafa; 36°50' N, 11°07' O) liegt 2,5 sm südsüdwestlich vo
 
 #### Hafen
 
-Der sehr kleine Hafen Kélibia (Burj Qualaybiyah) liegt in einer Bucht an der Westseite von Ras Mostefa, die Stadt am Ende der Bucht. Wellenbrecher schützen ihn; die Einfahrt ist 55 m breit. Im Südwestteil hat er 5 bis 7 m, der Nordostteil ist flach. Er wird vor allem von kleinen Fahrzeugen und ortskundigen Yachten genutzt und dient auch als Stützpunkt für Öl- und Gasarbeiten vor der Küste. Der Kopf der Südmole zeigt Fl(2) W 8s, 5 m, 9 sm, der Sporn Fl G 4s, 5 m, 4 sm, der Kopf der Westmole Fl R 2s, 5 m, 4 sm (Stand 2025).
+Der sehr kleine Hafen Kélibia (Burj Qualaybiyah) liegt in einer Bucht an der Westseite von Ras Mostefa, die Stadt am Ende der Bucht. Wellenbrecher schützen ihn; die Einfahrt ist 55 m breit. Im Südwestteil hat er 5 bis 7 m, der Nordostteil ist flach. Er wird vor allem von kleinen Fahrzeugen und ortskundigen Yachten genutzt und dient auch als Stützpunkt für Öl- und Gasarbeiten vor der Küste. Gastliegeplätze und die Einklarierung für Yachten sind nicht belegt (Stand 12/2026). Der Kopf der Südmole zeigt Fl(2) W 8s, 5 m, 9 sm, der Sporn Fl G 4s, 5 m, 4 sm, der Kopf der Westmole Fl R 2s, 5 m, 4 sm (Stand 2025). Nach dem Feuerverzeichnis (Nov. 2025) sind die Feuer der Südmole und der Westmole vorübergehend gelöscht (Westmole seit 2024); bei Nacht ist die Einfahrt deshalb kaum befeuert.
 
 #### Ankern
 
 Vor dem Hafen ankert man etwa 0,5 sm südwestlich von Ras Mostefa auf 11 bis 15 m. Die Reede ist gegen Wind aus W und N geschützt; der Grund ist meist Sand und hält gut.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

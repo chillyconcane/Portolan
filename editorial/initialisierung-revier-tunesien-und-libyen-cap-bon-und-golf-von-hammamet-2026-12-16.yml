@@ -14,41 +14,41 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: 'Kélibia: Gastliegeplätze und Einklarierungsmöglichkeit für Yachten fehlen.'
-  richtung: Hafenbehörde Kélibia und aktuelle Revierquellen prüfen.
+  richtung: 'Hafenbehörde Kélibia und aktuelle Revierquellen prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Gastplätze und Einklarierung nicht belegt, im Text gekennzeichnet.'
   frage: 'Teilweise erledigt (23.12.2026): Pub. 131 (2026) Abschn. 8.17, S. 149: kleiner Hafen für Kleinfahrzeuge und Yachten mit Ortskenntnis, 5 bis 7 m im SW-Teil, Einfahrt 55 m, Reede 11 bis 15 m (steht im Text). Nicht ermittelt: Gastliegeplätze und Einklarierung für Yachten.'
-  status: offen
+  status: entschieden
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Port El Kantaoui: Liegeplätze, Tiefen, UKW-Kanal und Einklarierung fehlen; nur Pub. 131 und Pub. 113 ausgewertet.'
-  richtung: Betreiberangaben der Marina prüfen und ergänzen.
-  status: offen
+  richtung: 'Betreiberangaben der Marina prüfen und ergänzen. Entschieden 25.12.2026 (A.4, Regel E11): Betreiberangaben (portdeplaisance.com.tn) ergänzt; Einklarierung nicht belegt.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-02-sousse-hafen-boeen-und-reede
   art: fakt
   schweregrad: mittel
   befund: 'Yachtbecken Sousse: aktueller Stand und Gastplätze offen.'
-  richtung: OMMP Sousse prüfen.
-  status: offen
+  richtung: 'OMMP Sousse prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Marina Monastir: Liegeplätze, Tiefen, UKW-Kanal und Einklarierung fehlen.'
-  richtung: Betreiberangaben der Marina Monastir prüfen und ergänzen.
-  status: offen
+  richtung: 'Betreiberangaben der Marina Monastir prüfen und ergänzen. Entschieden 25.12.2026 (A.4, Regel E11): Betreiberangaben (marinamonastir.tn) ergänzt; Tiefen, UKW, Einklarierung nicht belegt.'
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-02-bucht-von-monastir
   art: fakt
   schweregrad: mittel
   befund: Häfen Sayada, Teboulba und Bekalta nur aus Pub. 113 bekannt; Tiefen und Nutzung fehlen.
-  richtung: Seekarte und Hafenangaben prüfen.
-  status: offen
+  richtung: 'Seekarte und Hafenangaben prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-007
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: 'Mahdia: Nutzung durch Yachten und Gastplätze offen.'
-  richtung: Hafenbehörde Mahdia prüfen.
-  status: offen
+  richtung: 'Hafenbehörde Mahdia prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden

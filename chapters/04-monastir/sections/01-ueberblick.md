@@ -24,6 +24,10 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.21, 8.22, S. 146, PDF-S. 155; Feuer Pub. 113 (Nov. 2025) Nr. 21920, 21932, 21933, 21935, 21936, 21940, 21944. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zustand Marina-Ostseite (Nr. 21936) berichtigt. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Befund b-005: Liegeplätze und Kontakt nach Betreiberseite ergänzt, Tiefen, UKW und Einklarierung als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Monastir
@@ -32,7 +36,7 @@ Die von Zinnenmauern umgebene Stadt (35°46' N, 10°50' O) liegt 10 sm ostsüdö
 
 #### Yachthafen
 
-Die 14 m hohe Île Egdemsi (Île Sidi el Rhedamsi) liegt 0,2 sm vor der Nordostseite der Halbinsel und ist über einen Sporn mit ihr verbunden; auf ihr stehen ein Schornstein und die Gebäude einer Thunfischerei. Zwischen Festland und Insel liegt ein großer Yachthafen, dicht südöstlich der alte Fischereihafen. Das Südende des Wellenbrechers zeigt Fl R 5s, 8 m, 6 sm, die Ostseite der Marina Fl G 4s, 8 m, 6 sm, der Fischereihafen Fl R 5s, 12 m, 5 sm (Stand 2025).
+Die 14 m hohe Île Egdemsi (Île Sidi el Rhedamsi) liegt 0,2 sm vor der Nordostseite der Halbinsel und ist über einen Sporn mit ihr verbunden; auf ihr stehen ein Schornstein und die Gebäude einer Thunfischerei. Zwischen Festland und Insel liegt der Yachthafen Marina Cap Monastir, dicht südöstlich der alte Fischereihafen. Nach der Betreiberseite (marinamonastir.tn, Stand Dezember 2026) hat er 300 Liegeplätze; die Capitainerie erreicht man unter +216 73 46 23 05 oder +216 73 46 20 66 und capitainerie@marinamonastir.tn. Hafenverzeichnisse nennen UKW-Kanal 16 und 9; das ist vom Betreiber nicht bestätigt. Tiefen und die Einklarierung sind nicht belegt (Stand 12/2026). Das Südende des Wellenbrechers zeigt Fl R 5s, 8 m, 6 sm, die Ostseite der Marina Fl G 4s, 8 m, 6 sm, der Fischereihafen Fl R 5s, 12 m, 5 sm (Stand 2025); das Feuer der Marina-Ostseite ist nach dem Feuerverzeichnis (Nov. 2025) vorübergehend gelöscht.
 
 ### Kraftwerk Monastir
 

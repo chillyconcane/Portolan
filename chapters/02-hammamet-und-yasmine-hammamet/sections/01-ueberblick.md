@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Ausbau 25.12.2026 (A5.3):** Ort Golf von Hammamet um Küstenfolge, Offshore-Anlagen und Fischzucht ergänzt, eigenständig formuliert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.19–8.21, PDF-S. 158–159; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), S. 735, PDF-S. 747; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 21976.5. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zustand des Molenfeuers Ras Maamoura (Nr. 21976.6) nach Pub. 113 (Nov. 2025) berichtigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Maamoura
@@ -34,7 +36,7 @@ Ras Maamoura (Ras al Mamurah; 36°27' N, 10°48' O) liegt 27 sm südwestlich von
 
 #### Fischereihafen
 
-An der Südseite der Spitze liegt ein kleiner Fischereihafen hinter Wellenbrechern. Seine Molenköpfe zeigen Fl G 4s, 5 m, 6 sm und Fl R 5s, 5 m, 6 sm (Stand 2025). 1 sm nördlich des Hafens steht ein von See gut sichtbares Minarett.
+An der Südseite der Spitze liegt ein kleiner Fischereihafen hinter Wellenbrechern. Seine Molenköpfe zeigen Fl G 4s und Fl R 5s, je 5 m, 6 sm (Stand 2025); das grüne Feuer ist nach dem Feuerverzeichnis (Nov. 2025) vorübergehend gelöscht. 1 sm nördlich des Hafens steht ein von See gut sichtbares Minarett.
 
 #### Bänke
 
