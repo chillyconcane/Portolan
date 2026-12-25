@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: 'Piräus: Handels- und Fährhafen'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Piräus: Handels- und Fährhafen
 
@@ -30,11 +30,11 @@ Piräus mit Außen-, Zentral- und Alon-Hafen, Einfahrt mit 26 m zwischen zwei be
 
 ![](bild:img-piraievs-piraeus-aufnahme-aus-der-quelle)
 
-Piräus (Piraievs), der Hafen von Athen, liegt in einer Einbuchtung zwischen der Nordseite der Piräus-Halbinsel (Piraikis Khersonisos) und dem Industriegebiet Dhrapetsona. Er umfasst den Außenhafen Prolimin, den Zentralhafen Limin Kendrikos und den inneren Alon-Hafen für örtliche Kleinfahrzeuge und Fähren. Zwei Wellenbrecher schützen die Einfahrt mit 26 m geringster Tiefe: Der Kopf von Molos Themistokleous zeigt LFl.G 6 s, 13 m, 9 sm, der Kopf von Molos Vasileus Yeoryios LFl.R 6 s, 14 m, 9 sm (Stand 2025). Dahinter liegen 6.800 m Kaianlagen mit 3,2 bis 18 m für Stückgut-, Container-, Passagier-, Kreuzfahrt- und Ro-Ro-Schiffe. Dieser Hafenkomplex ist von den Yacht- und Bootshäfen weiter östlich zwischen der Halbinsel und Kap Kolias zu unterscheiden.
+Piräus (Piraievs), der Hafen von Athen, liegt in einer Einbuchtung zwischen der Nordseite der Piräus-Halbinsel (Piraikis Khersonisos) und dem Industriegebiet Dhrapetsona. Er umfasst den Außenhafen Prolimin, den Zentralhafen Limin Kendrikos und den inneren Alon-Hafen für örtliche Kleinfahrzeuge und Fähren. Zwei Wellenbrecher schützen die Einfahrt mit 26 m geringster Tiefe: Der Kopf von Molos Themistokleous zeigt LFl.G 6 s, 13 m, 9 sm, der Kopf von Molos Vasileus Yeoryios LFl.R 6 s, 14 m, 9 sm (Stand 2025). Dahinter liegen 6.800 m Kaianlagen mit 3,2 bis 18 m für Stückgut-, Container-, Passagier-, Kreuzfahrt- und Ro-Ro-Schiffe. Dieser Hafenkomplex ist von den Yacht- und Bootshäfen weiter östlich zwischen der Halbinsel und Kap Kolias zu unterscheiden (Abschnitt 6.2).
 
 Aus südlicher Anfahrt sind die Akropolis und die Bebauung Athens, 4,2 sm nordöstlich von Piräus und 2,5 sm landeinwärts, deutlich zu sehen, ebenso die Bebauung der Halbinsel. Deren weiße und rötliche Kliffs lassen sie aus rund 10 sm Entfernung im Süden wie eine Insel erscheinen. Auffällig sind außerdem ein Silo mit Signalstation auf einer Pier an der Nordseite der Hafenmitte und die Containerbrücken.
 
-Im Hafen gelten 5 kn. Von der Signalstation auf dem Silo werden Verkehrssignale gezeigt; ist kein Signal gesetzt, ist Ein- und Auslaufen frei. Lotsen sind auf UKW-Kanal 12 erreichbar, das Hafenamt auf Kanal 19. Teilnahmepflichtig am Verkehrsdienst Piraievs Traffic (UKW 13, 14 und 15) sind Berufsschiffe über 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Schiffe mit gefährlicher Ladung und Schiffe mit mehr als 50 Fahrgästen.
+Im Hafen gelten 5 kn. Von der Signalstation auf dem Silo werden Verkehrssignale gezeigt; ist kein Signal gesetzt, ist Ein- und Auslaufen frei. Lotsen sind auf UKW-Kanal 12 erreichbar, das Hafenamt auf Kanal 19. Den Verkehrsdienst Piraievs Traffic beschreibt Abschnitt 5.2.
 
 **In den Ansteuerungen herrscht oft dichter Verkehr, mit Kleinfahrzeugen in allen Richtungen und zahlreichen großen Schiffen vor Anker. Am südlichen Wellenbrecherkopf an der Einfahrt zum Kreuzfahrt- und Fährbecken und an den Terminals im Nordbecken wird gebaut; dort kann ein Sperrgebiet bestehen.** Auf 37°55,4′N 23°33,6′E ankert ein aufgegebenes Schiff mit über 150 m Schwojkreis. Zahlreiche Wracks liegen in der Umgebung, auch auf den Ankerplätzen, die meisten tiefer als 50 m. Der ausgewiesene Ankerplatz erstreckt sich südlich und südwestlich von Atalandi.
 

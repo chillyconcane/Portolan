@@ -2,11 +2,11 @@
 id: sec-07-02-westlicher-zugang-und-innerer-golf
 number: '7.2'
 title: Westlicher Zugang und innerer Golf
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 7.2 Westlicher Zugang und innerer Golf
 

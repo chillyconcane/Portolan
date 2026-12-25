@@ -2,11 +2,11 @@
 id: sec-01-02-dokos-und-die-suedwestlichen-passagen
 number: '1.2'
 title: Dokos und die südwestlichen Passagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Dokos und die südwestlichen Passagen
 

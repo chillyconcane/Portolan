@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: 'Poros: zwei verschiedene Zugänge'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Poros: zwei verschiedene Zugänge
 
@@ -40,11 +40,11 @@ Der südliche Kanal (Stenon Porou) zwischen dem Südende der Halbinsel und dem F
 
 ### Kap Dana
 
-Der nördliche Zugang zum großen Hafenraum Pogonos führt zwischen Kap Dana und Kap Formi, 0,3 sm westlich, durch freies Wasser mit 30 bis 40 m. Kap Dana zeigt Fl.WR 5 s, 31 m, 8/7 sm, Kap Nedha Fl.R 2 s, 6 m, 3 sm (Stand 2025). Pogonos gehört wegen Größe, günstiger Tiefen und Schutz zu den besten Naturhäfen Griechenlands. Seine Nordseite ist tief, die Südseite von einer Bank unter 5 m gesäumt.
+Der nördliche Zugang zum großen Hafenraum Pogonos führt zwischen Kap Dana und Kap Formi, 0,3 sm westlich, durch freies Wasser mit 30 bis 40 m. Kap Dana zeigt Fl.WR 5 s, 31 m, 8/7 sm (Stand 2025). Kap Nedha (37°31,1′N 23°25,3′E), rund 0,6 sm südsüdwestlich von Kap Dana im Zugang, zeigt Fl.R 2 s, 6 m, 3 sm (Stand 2025). Den Hafenraum selbst beschreibt Abschnitt 2.2.
 
 ### Kap Stavros
 
-An der Südspitze des Inselchens bei Kap Stavros (37°29,6′N 23°27,7′E) steht auf einem weißen Gittergerüst ein Sektorenfeuer Fl.RG 3 s, 7 m, 4 sm: grün 253° bis 284° und 309° bis 110°, rot 284° bis 309° (Peilungen von See, Stand 2025). Mit der Insel Stavros südlich von Hydra hat es nur den Namen gemein.
+Kap Stavros liegt südöstlich der Stadt Poros am Ostende des südlichen Kanals. An der Südspitze des Inselchens dort (37°29,6′N 23°27,7′E) steht auf einem weißen Gittergerüst ein Sektorenfeuer Fl.RG 3 s, 7 m, 4 sm: grün 253° bis 284° und 309° bis 110°, rot 284° bis 309° (Peilungen von See, Stand 2025). Mit der Insel Stavros südlich von Hydra hat es nur den Namen gemein.
 
 ### Ifalos Lonev
 

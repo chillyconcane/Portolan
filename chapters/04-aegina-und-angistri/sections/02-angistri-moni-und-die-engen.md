@@ -2,11 +2,11 @@
 id: sec-04-02-angistri-moni-und-die-engen
 number: '4.2'
 title: Angistri, Moni und die Engen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Angistri, Moni und die Engen
 

@@ -2,11 +2,11 @@
 id: sec-05-02-psittalia-und-verkehrsdichte
 number: '5.2'
 title: Psittalia und Verkehrsdichte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Psittalia und Verkehrsdichte
 
@@ -44,4 +44,4 @@ Die Skrofes-Felsen, über und unter Wasser, liegen auf einer Untiefe rund 0,9 sm
 
 Im Golf liegen die Schießgebiete Petrokaravo (LGD 85, 37°22′ bis 37°37′N, 23°35′ bis 23°44′E) und Plaetia nordwestlich von Ägina (LGD 86, montags bis freitags 05 bis 13 UTC außer an Feiertagen), das U-Boot-Übungsgebiet im Golf von Megara (37°52′ bis 37°56,5′N, 23°11′ bis 23°21′E) sowie die Minenabwehr-Übungsgebiete MWE 4 nordwestlich von Ägina und MWE 10 vor der Bucht von Salamis; südlich von Hydra liegt LGD 84. Übungen kündigt die Marine als griechische Navigationswarnungen über die Küstenfunkstellen an, nicht vorab festgelegte Gebiete mindestens 48 Stunden vorher.
 
-Das Gebiet des Verkehrsdienstes Piraievs Traffic reicht im Westen von Kap Konkhi auf Salamis bis Kap Plakakia auf Ägina und von Kap Tourlos auf Ägina bis Kap Kalavria auf Poros; im Norden schließt es den Golf von Elefsina ein.
+Teilnahmepflichtig am Verkehrsdienst Piraievs Traffic (UKW 13, 14 und 15) sind Berufsschiffe ab 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Schiffe mit gefährlicher Ladung und Schiffe mit mehr als 50 Fahrgästen. Sein Gebiet reicht im Westen von Kap Konkhi auf Salamis bis Kap Plakakia auf Ägina und von Kap Tourlos auf Ägina bis Kap Kalavria auf Poros; im Norden schließt es den Golf von Elefsina ein.

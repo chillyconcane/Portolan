@@ -2,11 +2,11 @@
 id: sec-07-01-ueberblick
 number: '7.1'
 title: Salamis und der östliche Zugang nach Elefsina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 7.1 Salamis und der östliche Zugang nach Elefsina
 
@@ -36,9 +36,13 @@ Salamis (Nisos Salamis, auch Salamina) ist eine große, überwiegend felsige und
 
 Die Südspitze Kap Konkhi zeigt Fl.W 4 s, 34 m, 9 sm auf einem 12 m hohen Bauwerk (Stand 2025). 0,5 sm östlich liegen auf einer Küstenbank die Peristeria-Inselchen, im Süden von einem Riff gesäumt.
 
+### Salamis-Straße
+
+Die Salamis-Straße (Stenon Salaminos) an der Nordostseite der Insel besteht aus der Bucht Keratsini (Ormos Keratsiniou) und der Navstathmos-Enge.
+
 ### Keratsini
 
-Die Salamis-Straße (Stenon Salaminos) an der Nordostseite besteht aus der Bucht Keratsini (Ormos Keratsiniou) und der Navstathmos-Enge. Keratsini öffnet sich zwischen Kap Kinosoura, der Ostspitze von Salamis, und Kap Keos 1,2 sm östlich; angesteuert wird sie über Poros Themistokleous östlich oder Poros Aiyiniton nordwestlich von Psittalia. Kap Kinosoura zeigt Fl.R 3 s, 12 m, 4 sm, der Molenkopf bei Kap Keos Fl(2)G 10 s, 14 m, 9 sm (Stand 2025). Am Nordufer folgt Kap Filatouri mit Fl(2)W 14 s, 13 m, 5 sm (Stand 2025).
+Keratsini öffnet sich zwischen Kap Kinosoura, der Ostspitze von Salamis, und Kap Keos 1,2 sm östlich; angesteuert wird sie über Poros Themistokleous östlich oder Poros Aiyiniton nordwestlich von Psittalia. Kap Kinosoura zeigt Fl.R 3 s, 12 m, 4 sm, der Molenkopf bei Kap Keos Fl(2)G 10 s, 14 m, 9 sm (Stand 2025). Am Nordufer folgt Kap Filatouri mit Fl(2)W 14 s, 13 m, 5 sm (Stand 2025).
 
 **Im Südwestteil von Keratsini ist Ankern verboten; eine Unterwasserleitung kreuzt das Nordwestende der Bucht nahe der Südeinfahrt der Enge. Ein gefährliches Wrack mit befeuerter Tonne liegt rund 0,4 sm nordwestlich von Kap Kinosoura, Wracks mit 18,2 m und 24 m rund 0,3 sm nordnordöstlich; nördlich der Halbinsel Kinosoura liegen mehrere gefährliche Wracks.** Um 37°57,3′N 23°35,0′E wird in einem in der Seekarte eingetragenen Gebiet gebaut. Bei Kap Keos ist wegen Seekabeln Ankern in 300 m Umkreis verboten.
 
@@ -54,7 +58,11 @@ Im Südwestwinkel von Keratsini liegt die kleine Bucht Ambelakia (Ormos Ambelaki
 
 Die Navstathmos-Enge (Stenon Navstathmou) wird nordöstlich von Kap Pounda angesteuert, 1,4 sm westnordwestlich von Kap Kinosoura; die Küstenbank vor Kap Pounda ist durch eine befeuerte Tonne bezeichnet. Am Südwestende liegt das Inselchen Agios Georgios (9 m) mit auffälligem Tank, über einen Damm mit Salamis verbunden. **0,3 sm nördlich seines Ostendes liegt an der Westseite des Fahrwassers eine Untiefe mit 7,1 m, durch eine befeuerte Tonne bezeichnet.** An der Ostseite von Salamis folgen Staatswerft und Marinestützpunkt.
 
-In der Enge gelten 6 kn Höchstgeschwindigkeit, ein Begegnungsverbot und jederzeit Vorrang für südwärts fahrende Schiffe; den Verkehr regelt die Marine. Ausländische Fahrzeuge beantragen die Durchfahrt beim Hafenamt Piräus oder Elefsina. Bei Nacht ist die Durchfahrt nur ausnahmsweise mit Erlaubnis des Marinestützpunkts möglich; sie ist mindestens eine Stunde vorher und spätestens bis 20 Uhr über das Hafenamt Piräus oder Elefsina zu beantragen. Das Fahrwasser zwischen den Sperrgebieten ist 365 m breit, die südlich anschließende Rinne 240 m; der höchstzulässige Tiefgang ist mit 10,9 m angegeben (Stand 1998); die Hafeninformation eines Schiffsagenten nennt unverändert 10,90 m, Durchfahrt nur bei Tageslicht und Lotsenpflicht (Fremdangabe), eine amtliche Bestätigung ist nicht belegt (Stand 12/2026). Im Fahrwasser hört man UKW-Kanal 12 und 16 ab; Fahrzeuge ohne Lotsen melden ihre Absicht vor der Einfahrt der Lotsenstation Piräus. **Beiderseits des Fahrwassers liegen Sperrgebiete, das Betreten von Agios Georgios ist verboten, eine Fähre quert den Südteil der Enge, und mehrere Kabel und Leitungen liegen quer zum Fahrwasser.** Vor einer Durchfahrt erfragt man beim Hafenamt den aktuellen Stand.
+**Regeln.** In der Enge gelten nach Pub. 132 (2026) 6 kn Höchstgeschwindigkeit, ein Begegnungsverbot und jederzeit Vorrang für südwärts fahrende Schiffe; den Verkehr regelt die Marine. Ausländische Fahrzeuge beantragen die Durchfahrt beim Hafenamt Piräus oder Elefsina. Nachtfahrten sehen die Behörden ungern; sind sie unvermeidlich, beantragt man sie mindestens 6 Stunden vorher und spätestens bis 20 Uhr. Schlepperbegleitung gilt für Fahrzeuge über 120 m bei Tag und über 75 m bei Nacht. Wer zum ersten Mal kommt, kann rund 1,5 sm südlich der Hafeneinfahrt Piräus einen Lotsen übernehmen; eine allgemeine Lotsenpflicht nennt das Seehandbuch nicht. Die Hafeninformation eines Schiffsagenten nennt dagegen Lotsenpflicht und Durchfahrt nur bei Tageslicht (Fremdangabe); ob das für Sportboote gilt, ist nicht belegt (Stand 12/2026). Im Fahrwasser hört man UKW-Kanal 12 und 16 ab.
+
+**Fahrwasser.** Das Fahrwasser zwischen den Sperrgebieten ist 365 m breit, die südlich anschließende Rinne 240 m; der höchstzulässige Tiefgang ist mit 10,9 m angegeben (Stand 1998).
+
+**Sperrgebiete und Kabel: Beiderseits des Fahrwassers liegen Sperrgebiete, das Betreten von Agios Georgios ist verboten, eine Fähre quert den Südteil der Enge, und mehrere Kabel und Leitungen liegen quer zum Fahrwasser.** Vor einer Durchfahrt erfragt man beim Hafenamt den aktuellen Stand.
 
 ### Megali Kira
 
