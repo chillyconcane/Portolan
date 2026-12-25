@@ -2,11 +2,11 @@
 id: sec-02-01-wind-ueber-das-jahr
 number: '2.1'
 title: Wind über das Jahr
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.1 Wind über das Jahr

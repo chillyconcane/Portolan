@@ -2,11 +2,11 @@
 id: sec-03-02-gezeiten-und-wasserstand
 number: '3.2'
 title: Gezeiten und Wasserstand
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.2 Gezeiten und Wasserstand

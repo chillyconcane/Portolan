@@ -2,11 +2,11 @@
 id: sec-02-04-wetterumschwuenge-und-unwetter
 number: '2.4'
 title: Wetterumschwünge und Unwetter
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.4 Wetterumschwünge und Unwetter

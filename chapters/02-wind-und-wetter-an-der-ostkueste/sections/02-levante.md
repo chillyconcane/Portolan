@@ -2,11 +2,11 @@
 id: sec-02-02-levante
 number: '2.2'
 title: Levante
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.2 Levante

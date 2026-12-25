@@ -2,11 +2,11 @@
 id: sec-03-04-ebrodelta
 number: '3.4'
 title: Ebrodelta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.4 Ebrodelta
