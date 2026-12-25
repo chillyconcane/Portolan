@@ -89,7 +89,7 @@ structure:
     public: true
     title: Die Straße von Sizilien
     path: chapters/01-die-strasse-von-sizilien
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -99,7 +99,7 @@ structure:
     public: true
     title: Pantelleria
     path: chapters/02-pantelleria
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -109,7 +109,7 @@ structure:
     public: true
     title: Lampedusa und Linosa
     path: chapters/03-lampedusa-und-linosa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

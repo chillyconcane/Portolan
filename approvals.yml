@@ -48,3 +48,45 @@ entries:
   by: chillyconcane
   commit: 0d83bae033459c5943b40aecb55fed1a037dee62
   note: 'Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=b47806ce383e0f4f94d8c82154749a033cc2c6857d2a576ff7cee3e1db03d0c7'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:41:17+00:00'
+  by: chat
+  commit: 267eaef5031a8f019acb62644a8369408164b5d6
+  note: content_sha256=a28e95c2dda5306a803072a1460537046b20ade373477e53f51c4ea226c8fc10
+- kind: chapter
+  id: ch-01-die-strasse-von-sizilien
+  action: granted
+  at: '2026-12-25T20:41:17+00:00'
+  by: chat
+  commit: 267eaef5031a8f019acb62644a8369408164b5d6
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:41:17+00:00'
+  by: chat
+  commit: 267eaef5031a8f019acb62644a8369408164b5d6
+  note: content_sha256=fd658ff3fd1692530481b186315b49b1d5948f4551687501a9b8cb1658b73771
+- kind: chapter
+  id: ch-02-pantelleria
+  action: granted
+  at: '2026-12-25T20:41:17+00:00'
+  by: chat
+  commit: 267eaef5031a8f019acb62644a8369408164b5d6
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:41:17+00:00'
+  by: chat
+  commit: 267eaef5031a8f019acb62644a8369408164b5d6
+  note: content_sha256=94600234c5f9ca31416835b439ea922eaaaba50be23cf308caa4b798a314da9d
+- kind: chapter
+  id: ch-03-lampedusa-und-linosa
+  action: granted
+  at: '2026-12-25T20:41:17+00:00'
+  by: chat
+  commit: 267eaef5031a8f019acb62644a8369408164b5d6
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
