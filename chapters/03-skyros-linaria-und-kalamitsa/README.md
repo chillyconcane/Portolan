@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Skyros: Kalamitsa und Linaria | `revision` |
+| 3.1 | Skyros: Linaria und Kalamitsa | `revision` |
 | 3.2 | Tris Boukes und die Inselgefahren | `revision` |
 
 ## Kapitelstatus

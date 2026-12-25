@@ -1,14 +1,14 @@
 ---
 id: sec-03-01-ueberblick
 number: '3.1'
-title: 'Skyros: Kalamitsa und Linaria'
-status: revision
+title: 'Skyros: Linaria und Kalamitsa'
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 3.1 Skyros: Kalamitsa und Linaria
+# 3.1 Skyros: Linaria und Kalamitsa
 
 ## Ziel des Abschnitts
 

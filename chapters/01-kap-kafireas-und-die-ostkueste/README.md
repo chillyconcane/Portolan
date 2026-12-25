@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Kafireas bis Ochthonia | `revision` |
-| 1.2 | Petries und das nördliche Vorfeld | `revision` |
+| 1.2 | Bucht Petries | `revision` |
 
 ## Kapitelstatus
 

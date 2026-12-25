@@ -1,14 +1,14 @@
 ---
 id: sec-01-02-petries-und-das-noerdliche-vorfeld
 number: '1.2'
-title: Petries und das nördliche Vorfeld
-status: revision
+title: Bucht Petries
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 1.2 Petries und das nördliche Vorfeld
+# 1.2 Bucht Petries
 
 ## Ziel des Abschnitts
 

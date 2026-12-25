@@ -7,7 +7,8 @@ befunde:
   befund: Titel „Petries und das nördliche Vorfeld“ verspricht mehr als der Text; behandelt wird nur die Bucht Petries.
   richtung: Titel auf „Petries“ kürzen oder das Vorfeld beschreiben, sobald Quellen vorliegen.
   frage: Titel kürzen oder Vorfeld ergänzen?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel auf „Bucht Petries“ gekürzt; für ein nördliches Vorfeld liegen keine Quellenangaben vor.'
 - id: b-002
   abschnitt: sec-03-02-tris-boukes-und-die-inselgefahren
   art: fakt
@@ -15,11 +16,13 @@ befunde:
   befund: Absatz zu Rupert Brooke (Lazarettschiff April 1915, Grab nahe der Bucht) steht nicht in Pub. 132 und hat keinen Beleg im Abschnitt.
   richtung: Quelle ergänzen oder den Satz streichen.
   frage: Welche Quelle belegt den Brooke-Absatz?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Belegt nach CWGC (Isolated Grave Skyros, 23.04.1915) und IWM (Duguay-Trouin, Bucht Tris Boukes); Satz präzisiert, Beleg im Recherche-Block.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: aufbau
   schweregrad: gering
   befund: 'Kapitel heißt „Skyros: Linaria und Kalamitsa“, Abschnitt 3.1 „Kalamitsa und Linaria“.'
   richtung: Reihenfolge der Namen angleichen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Abschnittstitel 3.1 auf „Skyros: Linaria und Kalamitsa“ wie das Kapitel.'
