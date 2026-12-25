@@ -38,6 +38,6 @@ Kap Lithinon Feuer: Fl W 6s, 33 m, 12 sm (Stand 2025).
 
 ### Agia Galini
 
-Der Ferienort Agia Galini (35°06′N 24°41′E) liegt an der Nordseite des Golfs. Davor liegt ein kleiner Hafen hinter einem Wellenbrecher mit 1 bis 6 m Wasser; er schützt Kleinfahrzeuge und Yachten gegen Wind aus SW, W und N. Fahrzeuge mit Ortskenntnis ankern auf 7 bis 10 m etwa 200 m SE des Wellenbrecherkopfs. Liegeplätze und Versorgung für Yachten sind hier noch nicht beschrieben. Etwa 2 sm südöstlich steht bei Kokkinos Pyrgos ein weiteres Hafenfeuer; dieser Hafen ist hier noch nicht beschrieben.
+Der Ferienort Agia Galini (35°06′N 24°41′E) liegt an der Nordseite des Golfs. Davor liegt ein kleiner Hafen hinter einem Wellenbrecher mit 1 bis 6 m Wasser; er schützt Kleinfahrzeuge und Yachten gegen Wind aus SW, W und N. Fahrzeuge mit Ortskenntnis ankern auf 7 bis 10 m etwa 200 m SE des Wellenbrecherkopfs. Liegeplätze und Versorgung für Yachten sind nicht belegt (Stand 12/2026). Etwa 2 sm südöstlich steht bei Kokkinos Pyrgos ein weiteres Hafenfeuer; Angaben zu diesem Hafen sind nicht belegt (Stand 12/2026).
 
 Agia Galini, Mole Feuer: Fl R 3s, 10 m, 3 sm. Kokkinos Pyrgos Feuer: Fl R 3s, 8 m, 3 sm (Stand 2025).
