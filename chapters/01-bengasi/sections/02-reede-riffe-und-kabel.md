@@ -2,11 +2,11 @@
 id: sec-01-02-reede-riffe-und-kabel
 number: '1.2'
 title: Ansteuerung und Reede von Bengasi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Ansteuerung und Reede von Bengasi
 

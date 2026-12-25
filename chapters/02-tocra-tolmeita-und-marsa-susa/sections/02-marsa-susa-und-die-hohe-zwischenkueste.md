@@ -2,11 +2,11 @@
 id: sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
 number: '2.2'
 title: Von Al Haniyah bis Marsa Susa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Von Al Haniyah bis Marsa Susa
 

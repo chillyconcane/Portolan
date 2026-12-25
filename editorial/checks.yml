@@ -1,0 +1,102 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-riffe-und-kabel
+  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+  - sec-02-01-ueberblick
+  - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  - sec-03-01-ueberblick
+  - sec-03-02-derna-historischer-hafenstand
+  - sec-04-01-ueberblick
+  - sec-04-02-tobruk-und-hariga
+  - sec-05-01-ueberblick
+  - sec-05-02-bardia-und-die-landesgrenze
+  date: '2026-12-25'
+  result: passed
+  time: '16:06'
+  commit: 60034d7de7cb70a65a4610cf85fcd9347f6df6c5
+  digests:
+    sec-01-01-ueberblick: sha256:09301b5d73d6fe5a
+    sec-01-02-reede-riffe-und-kabel: sha256:403274d1f40330b0
+    sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis: sha256:cda2f85928f7e62c
+    sec-02-01-ueberblick: sha256:0124796ff3861d94
+    sec-02-02-marsa-susa-und-die-hohe-zwischenkueste: sha256:369680f564abbc31
+    sec-03-01-ueberblick: sha256:e1a234182aca53ce
+    sec-03-02-derna-historischer-hafenstand: sha256:88b1717d37659abc
+    sec-04-01-ueberblick: sha256:9a03655eea5e5b34
+    sec-04-02-tobruk-und-hariga: sha256:c15d3bb31b18ed46
+    sec-05-01-ueberblick: sha256:d368985c2eedb955
+    sec-05-02-bardia-und-die-landesgrenze: sha256:b7deb3a5051d0a8f
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-riffe-und-kabel
+  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+  - sec-02-01-ueberblick
+  - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  - sec-03-01-ueberblick
+  - sec-03-02-derna-historischer-hafenstand
+  - sec-04-01-ueberblick
+  - sec-04-02-tobruk-und-hariga
+  - sec-05-01-ueberblick
+  - sec-05-02-bardia-und-die-landesgrenze
+  date: '2026-12-25'
+  result: passed
+  time: '16:06'
+  commit: 60034d7de7cb70a65a4610cf85fcd9347f6df6c5
+  digests:
+    sec-01-01-ueberblick: sha256:09301b5d73d6fe5a
+    sec-01-02-reede-riffe-und-kabel: sha256:403274d1f40330b0
+    sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis: sha256:cda2f85928f7e62c
+    sec-02-01-ueberblick: sha256:0124796ff3861d94
+    sec-02-02-marsa-susa-und-die-hohe-zwischenkueste: sha256:369680f564abbc31
+    sec-03-01-ueberblick: sha256:e1a234182aca53ce
+    sec-03-02-derna-historischer-hafenstand: sha256:88b1717d37659abc
+    sec-04-01-ueberblick: sha256:9a03655eea5e5b34
+    sec-04-02-tobruk-und-hariga: sha256:c15d3bb31b18ed46
+    sec-05-01-ueberblick: sha256:d368985c2eedb955
+    sec-05-02-bardia-und-die-landesgrenze: sha256:b7deb3a5051d0a8f
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-riffe-und-kabel
+  - sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
+  - sec-02-01-ueberblick
+  - sec-02-02-marsa-susa-und-die-hohe-zwischenkueste
+  - sec-03-01-ueberblick
+  - sec-03-02-derna-historischer-hafenstand
+  - sec-04-01-ueberblick
+  - sec-04-02-tobruk-und-hariga
+  - sec-05-01-ueberblick
+  - sec-05-02-bardia-und-die-landesgrenze
+  date: '2026-12-25'
+  result: passed
+  time: '16:06'
+  commit: 60034d7de7cb70a65a4610cf85fcd9347f6df6c5
+  digests:
+    sec-01-01-ueberblick: sha256:09301b5d73d6fe5a
+    sec-01-02-reede-riffe-und-kabel: sha256:403274d1f40330b0
+    sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis: sha256:cda2f85928f7e62c
+    sec-02-01-ueberblick: sha256:0124796ff3861d94
+    sec-02-02-marsa-susa-und-die-hohe-zwischenkueste: sha256:369680f564abbc31
+    sec-03-01-ueberblick: sha256:e1a234182aca53ce
+    sec-03-02-derna-historischer-hafenstand: sha256:88b1717d37659abc
+    sec-04-01-ueberblick: sha256:9a03655eea5e5b34
+    sec-04-02-tobruk-und-hariga: sha256:c15d3bb31b18ed46
+    sec-05-01-ueberblick: sha256:d368985c2eedb955
+    sec-05-02-bardia-und-die-landesgrenze: sha256:b7deb3a5051d0a8f
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

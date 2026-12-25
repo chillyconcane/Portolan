@@ -2,11 +2,11 @@
 id: sec-05-02-bardia-und-die-landesgrenze
 number: '5.2'
 title: Bardia und die Landesgrenze
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Bardia und die Landesgrenze
 

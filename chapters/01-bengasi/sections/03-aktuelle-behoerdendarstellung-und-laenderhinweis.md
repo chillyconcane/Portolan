@@ -2,11 +2,11 @@
 id: sec-01-03-aktuelle-behoerdendarstellung-und-laenderhinweis
 number: '1.3'
 title: Sicherheitslage in der Kyrenaika
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Sicherheitslage in der Kyrenaika
 
