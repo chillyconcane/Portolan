@@ -25,6 +25,8 @@ Einklarierungshäfen, Ablauf mit Polizei, Zoll und Einwanderung, Cruising Permit
 
 Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-tunesien-und-libyen-grundlagen.yml.
 
+**Lektorat A.4 25.12.2026:** Befund b-009: fehlende Liste und Regeln als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 Tunesien gehört weder zur EU noch zum Schengen-Raum. Wer aus Italien, Malta oder einem anderen EU-Staat kommt, muss deshalb in einem Einklarierungshafen einreisen und beim Verlassen des Landes wieder ausklarieren. Beteiligt sind dabei mehrere Behörden.
@@ -41,4 +43,4 @@ In den Handelshäfen gelten die Regeln der Hafenbehörde: Im Hafen La Goulette d
 
 **Was an Bord Ärger macht.** Drohnen dürfen nicht eingeführt werden; Funkgeräte und Ferngläser können Misstrauen wecken und beschlagnahmt werden. Tunesische Dinar dürfen weder ein- noch ausgeführt werden, Devisen sind ab 10.000 Dinar anzumelden (AA).
 
-**Aufenthalt der Yacht.** Das Cruising Permit gilt in der Regel drei Monate und lässt sich bis zu einem Jahr verlängern. Seglerberichte nennen für den Verbleib der Yacht ohne Stilllegung sechs Monate, andere bis zu 24 Monate. Vor einer Überwinterung fragt man beim Zoll nach der geltenden Regel.
+**Aufenthalt der Yacht.** Das Cruising Permit gilt in der Regel drei Monate und lässt sich bis zu einem Jahr verlängern. Seglerberichte nennen für den Verbleib der Yacht ohne Stilllegung sechs Monate, andere bis zu 24 Monate. Vor einer Überwinterung fragt man beim Zoll nach der geltenden Regel. Eine amtliche Liste der Einklarierungshäfen sowie Einreiseregeln für Österreich und die Schweiz sind nicht belegt (Stand 12/2026).
