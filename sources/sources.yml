@@ -441,3 +441,31 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-hafenfonds-thira
+  type: webpage
+  title: Λιμενικό Ταμείο Θήρας (Hafenfonds Thira)
+  author:
+  - literal: Λιμενικό Ταμείο Θήρας
+  URL: https://santoriniports.gov.gr/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Lokale Hafenbehörde; Häfen von Thirasia (Riva, Korfos). Nur als Hinweis ausgewertet.
+  gw:
+    kind: web
+- id: src-web-mygreekcharter-thirasia
+  type: webpage
+  title: Thirasia anchorage
+  author:
+  - literal: My Greek Charter
+  URL: https://mygreekcharter.com/anchorage/thirasia
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Nicht amtlich; Belegung der Bucht Korfos mit Festmachern, nur als Hinweis.
+  gw:
+    kind: web
