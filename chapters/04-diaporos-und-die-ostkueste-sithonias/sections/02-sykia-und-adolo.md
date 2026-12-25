@@ -30,7 +30,7 @@ Der Singitische Golf (Golf des Agion Oros, 40°12′N 24°00′E) liegt zwischen
 
 ### Psevdokavos
 
-Kap Psevdokavos (39°57′N 24°00′E), der südwestliche Eingangspunkt des Golfs, liegt 2,7 sm westnordwestlich von Kap Ambelos und hat unreinen Grund vor sich. Das Feuer zeigt Fl(2)W 10 s, 52 m, 10 sm (Stand 2025).
+Kap Psevdokavos (39°57′N 24°00′E), der südwestliche Eingangspunkt des Golfs, hat unreinen Grund vor sich. Das Feuer zeigt Fl(2)W 10 s, 52 m, 10 sm (Stand 2025).
 
 ### Kap Adolo
 
