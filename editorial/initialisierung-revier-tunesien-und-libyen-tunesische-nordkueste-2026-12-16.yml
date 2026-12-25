@@ -6,23 +6,23 @@ befunde:
   schweregrad: gering
   befund: Yachtliegeplätze im Hafen Tabarka (Gastplätze, Tiefen, Kontakt, Einklarierung) fehlen; Pub. 131 nennt nur Fischerei
     und Yachten.
-  richtung: Port de plaisance Tabarka (OMMP bzw. Betreiber) prüfen und ergänzen.
+  richtung: 'Port de plaisance Tabarka (OMMP bzw. Betreiber) prüfen und ergänzen. Entschieden 25.12.2026 (A.4, Regel E11): Grundlagenangaben Tabarka gegen Pub. 131 Abschn. 7.26 geprüft; Gastplätze, Kontakt und Einklarierung nicht belegt, im Text gekennzeichnet; Feuerzustand berichtigt.'
   frage: 'Teilweise erledigt (23.12.2026): Tiefen 2,5 bis 4,2 m und die Nutzung durch Fischer und Yachten stehen nach Pub. 131 (2026) Abschn. 7.26, S. 141, im Text. Nicht ermittelt: Gastplätze, Kontakt und Einklarierung; keine vorhandene Quelle, OMMP- oder Betreiberseite nicht geprüft.'
-  status: offen
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-03-kuestenstrecke-bis-cap-serrat
   art: fakt
   schweregrad: mittel
   befund: Hafen Sidi Mechrig nur aus den Feuern in Pub. 113 bekannt; Tiefen und Nutzung fehlen.
-  richtung: Fischereihafen Sidi Mechrig (Hafenbehörde, Seekarte) prüfen.
-  status: offen
+  richtung: 'Fischereihafen Sidi Mechrig (Hafenbehörde, Seekarte) prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Tiefen und Nutzung nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Yachthafen von Bizerte (Marina) fehlt in Pub. 131; Lage, Tiefen, Kontakt und Einklarierung offen.
-  richtung: Betreiberangaben der Marina Bizerte und OMMP prüfen und als eigenen Ort ergänzen.
-  status: offen
+  richtung: 'Betreiberangaben der Marina Bizerte und OMMP prüfen und als eigenen Ort ergänzen. Entschieden 25.12.2026 (A.4, Regel E11): Marina Bizerte nach Betreiberseite ergänzt; UKW und Zoll nicht amtlich bestätigt gekennzeichnet.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
   art: fakt

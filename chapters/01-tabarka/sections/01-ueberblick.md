@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Tabarka
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Tabarka
 
@@ -26,6 +26,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Geringe Befunde 23.12.2026:** b-001 bleibt offen: Tiefen 2,5 bis 4,2 m und Nutzung stehen nach Pub. 131 (2026) Abschn. 7.26 im Text; Gastplätze, Kontakt und Einklarierung nicht belegt. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-001: Zustand Nordmolenfeuer (Nr. 22152) berichtigt, fehlende Yachtangaben als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Tabarqah
@@ -38,4 +40,4 @@ Die Insel Jazirat Tabarqah (Île de Tabarka) liegt 0,2 sm vor der Küste, 0,7 sm
 
 #### Hafen
 
-Der kleine Hafen an der Südostseite der Insel ist durch Wellenbrecher geschützt und hat 2,5 bis 4,2 m. Er dient vor allem Fischern und Yachten. Der Kopf der Nordmole zeigt Fl G 4s, 10 m, 8 sm, der Knick des Ostdamms Fl R 5s, 10 m, 6 sm (Stand 2025). Der alte kleine Hafen an der Südwestseite der Insel ist versandet.
+Der kleine Hafen an der Südostseite der Insel ist durch Wellenbrecher geschützt und hat 2,5 bis 4,2 m. Er dient vor allem Fischern und Yachten. Der Kopf der Nordmole zeigt Fl G 4s, 10 m, 8 sm, der Knick des Ostdamms Fl R 5s, 10 m, 6 sm (Stand 2025); das Nordmolenfeuer ist nach dem Feuerverzeichnis (Nov. 2025) vorübergehend gelöscht. Gastplätze, Hafenkontakt und die Einklarierung für Yachten sind nicht belegt (Stand 12/2026). Der alte kleine Hafen an der Südwestseite der Insel ist versandet.

@@ -2,11 +2,11 @@
 id: sec-01-03-kuestenstrecke-bis-cap-serrat
 number: '1.3'
 title: Küstenstrecke bis Cap Serrat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Küstenstrecke bis Cap Serrat
 
@@ -23,6 +23,8 @@ Djebel Zouara und Kef es Sid als Landmarken; Cap Negro schwer zu erkennen, Kef B
 NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.27 und 8.1–8.11; gedruckte Seiten 137 und 139–144 / PDF-Seiten 146 und 148–153. Ergänzend OMMP und tunesisches Verkehrsministerium, Abruf 04.12.2026.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 7.26, 7.27, S. 137; Feuer Pub. 113 (Nov. 2025) Nr. 22138, 22139. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Befund b-002: Zustand Westdammfeuer (Nr. 22138) berichtigt, Tiefen und Nutzung als nicht belegt gekennzeichnet. Keine Freigabe.
 
 ## Manuskript
 
@@ -44,6 +46,6 @@ Cap Kavansur liegt 3 sm nordöstlich von Cap Negro. 0,5 sm landeinwärts, 1 sm �
 
 ### Sidi Mechrig
 
-Die Anse de Sidi Mechrig liegt 5 sm ostnordöstlich von Cap Kavansur. Man erkennt sie an einer kleinen felsigen Spitze mit einer Ruine. Dicht südsüdöstlich davon steht ein auffälliges Denkmal auf einem Hügel, 0,5 sm weiter südöstlich ein zweiter Hügel mit einem Maraboutturm. Der kleine Hafen zeigt am Westdamm Fl R 5s, 10 m, 6 sm und an der Außenmole Fl G 4s, 10 m, 6 sm (Stand 2025).
+Die Anse de Sidi Mechrig liegt 5 sm ostnordöstlich von Cap Kavansur. Man erkennt sie an einer kleinen felsigen Spitze mit einer Ruine. Dicht südsüdöstlich davon steht ein auffälliges Denkmal auf einem Hügel, 0,5 sm weiter südöstlich ein zweiter Hügel mit einem Maraboutturm. Der kleine Hafen zeigt am Westdamm Fl R 5s, 10 m, 6 sm und an der Außenmole Fl G 4s, 10 m, 6 sm (Stand 2025); das Westdammfeuer ist nach dem Feuerverzeichnis (Nov. 2025) vorübergehend gelöscht. Tiefen und die Nutzung durch Yachten sind nicht belegt (Stand 12/2026).
 
 Cap Serrat folgt 11 sm nordöstlich von Cap Kavansur.

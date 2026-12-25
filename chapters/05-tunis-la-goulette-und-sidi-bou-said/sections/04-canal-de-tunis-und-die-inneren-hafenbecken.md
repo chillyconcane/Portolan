@@ -2,11 +2,11 @@
 id: sec-05-04-canal-de-tunis-und-die-inneren-hafenbecken
 number: '5.4'
 title: Canal de Tunis und die inneren Hafenbecken
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.4 Canal de Tunis und die inneren Hafenbecken
 

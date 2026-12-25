@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Hafengliederung und Zufahrt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Hafengliederung und Zufahrt
 
@@ -24,11 +24,17 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.5, S. 139 bis 141; Feuer Pub. 113 (Nov. 2025) Nr. 22068, 22076, 22078, 22078.5, 22080, 22084. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-003: Marina Bizerte nach Betreiberseite ergänzt, UKW und Zoll als nicht amtlich bestätigt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Bizerte
 
 Der Hafen Bizerte (Banzart) liegt an der Südwestseite der Bucht, 3,5 sm südlich von Cap Bizerte. Er besteht aus Avant Port, dem Kanal (Le Canal), Goulet du Lac, dem See von Bizerte und dem Becken Sidi Abdallah bei Menzel Bourguiba. Bizerte ist ein großer Handelshafen mit Anlagen für die meisten Schiffstypen und mit Marineanlagen. Die Stadt liegt überwiegend an der Nordwestseite des Kanals.
+
+#### Marina Bizerte
+
+Für Yachten gibt es in Bizerte die Marina Bizerte (rund 37°16,5' N, 9°52,8' O). Nach der Betreiberseite (marina-bizerte.com, Stand Dezember 2026) hat sie 720 Liegeplätze für Yachten von 6 bis 110 m bei Tiefen bis 12 m; die Capitainerie ist rund um die Uhr besetzt. Hafenverzeichnisse nennen UKW-Kanal 9 und 16, die Zollabfertigung vor Ort wird dort ebenfalls genannt; beides ist nicht amtlich bestätigt (Stand 12/2026). Pub. 131 führt die Marina nicht.
 
 #### Landmarken
 

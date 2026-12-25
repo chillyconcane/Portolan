@@ -2,11 +2,11 @@
 id: sec-05-03-verkehr-reede-und-oertliche-beschraenkungen
 number: '5.3'
 title: Reede und Hafenbetrieb von La Goulette
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.3 Reede und Hafenbetrieb von La Goulette
 

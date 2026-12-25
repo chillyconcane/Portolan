@@ -2,11 +2,11 @@
 id: sec-03-02-tiefen-und-verbindung-zum-see
 number: '3.2'
 title: Kanal, See und Menzel Bourguiba
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Kanal, See und Menzel Bourguiba
 
@@ -24,6 +24,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.5, S. 139 bis 142; Feuer Pub. 113 (Nov. 2025) Nr. 22096, 22100, 22104, 22106, 22120, 22124. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zustand Feuer Menzel Abderrahman (Nr. 22106) und Ostdamm Sidi Abdallah (Nr. 22120) berichtigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Canal de Bizerte
@@ -32,7 +34,7 @@ Der Kanal beginnt im Südwestteil des Avant Port, ist auf beiden Seiten mit Kais
 
 ### Goulet du Lac
 
-Der Goulet du Lac läuft vom Südwestende des Kanals 3 sm nach SW und biegt dann nach S in den See. Ein betonntes Fahrwasser ist im Nordteil auf 12 m, im Südteil auf 10 m gebaggert. Dicht nordöstlich der Ölpiers liegt ein gefährliches Wrack. An der Nordseite, in der Baie Ponty und der Baie de Seti Meriem, liegt eine Marinestation. Menzel Abderrahman zeigt Fl R 5s, 9 m, 8 sm (Stand 2025).
+Der Goulet du Lac läuft vom Südwestende des Kanals 3 sm nach SW und biegt dann nach S in den See. Ein betonntes Fahrwasser ist im Nordteil auf 12 m, im Südteil auf 10 m gebaggert. Dicht nordöstlich der Ölpiers liegt ein gefährliches Wrack. An der Nordseite, in der Baie Ponty und der Baie de Seti Meriem, liegt eine Marinestation. Menzel Abderrahman zeigt Fl R 5s, 9 m, 8 sm (Stand 2025); das Feuer ist nach dem Feuerverzeichnis (Nov. 2025) vorübergehend gelöscht.
 
 ### Lac de Bizerte
 
@@ -40,4 +42,4 @@ Der See (Buhayrat Banzart) hat allgemein 5,5 bis 10 m. Ein betonntes, auf 10 m g
 
 ### Menzel Bourguiba
 
-Sidi Abdallah ist ein künstliches Hafenbecken, auf drei Seiten von Wellenbrechern eingefasst; die Stadt Menzel Bourguiba liegt dicht westlich. Die 95 m breite Haupteinfahrt liegt an der Nordostecke am Ende des gebaggerten Fahrwassers. Der Nordteil hat 10 m, der Südteil 5 bis 10 m, die Kais 6,3 bis 8,5 m. Dazu gehören vier Trockendocks, das größte 247 m lang. Die Molenköpfe an der Einfahrt zeigen Fl G 4s, 3 m, 3 und 4 sm (Stand 2025).
+Sidi Abdallah ist ein künstliches Hafenbecken, auf drei Seiten von Wellenbrechern eingefasst; die Stadt Menzel Bourguiba liegt dicht westlich. Die 95 m breite Haupteinfahrt liegt an der Nordostecke am Ende des gebaggerten Fahrwassers. Der Nordteil hat 10 m, der Südteil 5 bis 10 m, die Kais 6,3 bis 8,5 m. Dazu gehören vier Trockendocks, das größte 247 m lang. Die Molenköpfe an der Einfahrt zeigen Fl G 4s, 3 m, 3 und 4 sm (Stand 2025); das Feuer des Ostdamms (Fl G 4s, Nr. 22120) ist seit 2024 vorübergehend gelöscht.

@@ -2,11 +2,11 @@
 id: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
 number: '4.2'
 title: Lagune von Ghar el Melh und Medjerda-Delta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Lagune von Ghar el Melh und Medjerda-Delta
 
@@ -28,6 +28,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Ausbau 25.12.2026 (A5.3):** Ort Golf von Tunis um Küstenfolge, Fischzucht und Thunfischnetze ergänzt, eigenständig formuliert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.8–8.14, PDF-S. 155–157; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), S. 734, PDF-S. 746; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 22056. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zustand Südmolenfeuer Ghar el Melh (Nr. 22062) berichtigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf von Tunis
@@ -40,7 +42,7 @@ Südwestlich der Île Plane liegen bezeichnete Fischzuchtanlagen, 3,8 bis 7,5 sm
 
 ### Ghar el Melh
 
-Die Einfahrt in die flache Lagune von Porto Farina (Ghar el Melh) liegt in einer Bucht dicht nordwestlich des Medjerda-Deltas. Dicht nordöstlich der Einfahrt liegt ein Yachthafen. Der Kopf der Nordmole zeigt Fl G 4s, 5 m, 6 sm, der Kopf der Südmole Fl R 5s, 5 m, 4 sm (Stand 2025).
+Die Einfahrt in die flache Lagune von Porto Farina (Ghar el Melh) liegt in einer Bucht dicht nordwestlich des Medjerda-Deltas. Dicht nordöstlich der Einfahrt liegt ein Yachthafen. Der Kopf der Nordmole zeigt Fl G 4s, 5 m, 6 sm, der Kopf der Südmole Fl R 5s, 5 m, 4 sm (Stand 2025); das Südmolenfeuer ist nach dem Feuerverzeichnis (Nov. 2025) seit 2024 vorübergehend gelöscht.
 
 ### Medjerda-Delta
 

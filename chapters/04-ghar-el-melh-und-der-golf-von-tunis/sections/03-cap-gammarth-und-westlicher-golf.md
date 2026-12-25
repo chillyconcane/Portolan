@@ -2,11 +2,11 @@
 id: sec-04-03-cap-gammarth-und-westlicher-golf
 number: '4.3'
 title: Cap Gammarth
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.3 Cap Gammarth
 

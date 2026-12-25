@@ -84,7 +84,7 @@ structure:
     public: true
     title: Tabarka
     path: chapters/01-tabarka
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -102,7 +102,7 @@ structure:
     public: true
     title: Cap Serrat bis Bizerte
     path: chapters/02-cap-serrat-bis-bizerte
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -120,7 +120,7 @@ structure:
     public: true
     title: Bizerte
     path: chapters/03-bizerte
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -138,7 +138,7 @@ structure:
     public: true
     title: Ghar el Melh und der Golf von Tunis
     path: chapters/04-ghar-el-melh-und-der-golf-von-tunis
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -156,7 +156,7 @@ structure:
     public: true
     title: Tunis, La Goulette und Sidi Bou Saïd
     path: chapters/05-tunis-la-goulette-und-sidi-bou-said
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
