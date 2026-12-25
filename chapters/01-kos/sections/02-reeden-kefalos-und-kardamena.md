@@ -2,11 +2,11 @@
 id: sec-01-02-reeden-kefalos-und-kardamena
 number: '1.2'
 title: Reeden, Kefalos und Kardamena
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Reeden, Kefalos und Kardamena
 
