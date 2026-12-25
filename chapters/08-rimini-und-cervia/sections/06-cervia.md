@@ -2,11 +2,11 @@
 id: sec-08-06-cervia
 number: '8.6'
 title: Cervia
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.6 Cervia
@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026 (dritter Durchgang):** Liegeplatzangaben bei ADAC Skipper im Browser gelesen und als Verzeichnisangabe eingetragen (b-002).
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Ankern und Gefahren. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.27–18.28, PDF-S. 468. Keine Freigabe.
+
 ## Manuskript
 
 ### Cervia
@@ -43,4 +45,4 @@ Dicht NO der Stadt liegt ein kleiner, flacher Hafen zwischen zwei Molen. Das Feu
 
 ### Ankern und Gefahren
 
-Ankern NO des Hafens in passender Tiefe, Schlick, guter Haltegrund. Bei 44°20,3'N, 12°23,0'E liegt ein gefährliches Wrack; vor dem Hafen liegt ein Verklappungsgebiet.
+Ankern NO des Hafens in passender Tiefe, Schlick, guter Haltegrund. Bei 44°20,3'N, 12°23,0'E liegt ein gefährliches Wrack; vor dem Hafen liegt ein Verklappungsgebiet. Nördlich des Hafens säumt eine Untiefe unter 5,5 m die Küste bis etwa 1 sm hinaus (9.1).

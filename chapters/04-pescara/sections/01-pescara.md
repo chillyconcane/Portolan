@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11143, 11143.5, 11145, 11146, 11151, 11152. Marina di Pescara nach der Betreiberseite, am 08.12.2026 gelesen. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Ankern. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.11, PDF-S. 460–461. Keine Freigabe.
+
 ## Manuskript
 
 ![](bild:img-11-04-pescara-hafenplan)
@@ -51,7 +53,7 @@ Bei Nordostwind ist die Einfahrt schwierig. Sie versandet und muss ständig geba
 
 ### Ankern
 
-Größere Schiffe ankern etwa 2 sm östlich der Einfahrt auf 11 bis 15 m, Schlick.
+Größere Schiffe ankern etwa 2 sm östlich der Einfahrt auf 11 bis 15 m, Schlick. Fahrzeuge ab 4 m Tiefgang liegen 0,3 bis 0,8 sm NNO der Molenköpfe und löschen dort in Leichter. Für die Berufsschifffahrt sind zwei Ankerzonen mit 0,5 sm Radius festgelegt: Zone A um 42°30,0'N, 14°15,0'E für Schiffe ohne gefährliche Ladung, Zone B um 42°29,2'N, 14°16,4'E für Schiffe mit gefährlicher Ladung. Bei Nebel melden Fahrzeuge, die durch die nördliche oder östliche Zufahrt ein- oder auslaufen, ihre Bewegungen auf UKW-Kanal 12.
 
 ### Plattformen bis Giulianova
 

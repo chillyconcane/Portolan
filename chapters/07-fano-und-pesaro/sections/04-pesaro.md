@@ -2,11 +2,11 @@
 id: sec-07-04-pesaro
 number: '7.4'
 title: Pesaro
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.4 Pesaro
@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 24.12.2026 (Ausführlichkeit, NACHARBEIT #1638):** Liegeplatz- und Tiefenangaben ergänzt aus Stadt Pesaro, „Raggiungere il porto via mare“, Text der Capitaneria (rund 400 Plätze, Tiefgang 3,5 m Einfahrt, 1,5 m Nuova Darsena, Erlaubnis über UKW 16); Seiten gelesen am 24.12.2026, siehe research/abrufe-2026-12-24.yml. Nicht Belegtes steht im Text als „nicht belegt“. Befund b-002 erledigt.
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Ankern (Ort Untiefen: knapp, Quellen ausgeschöpft). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.23, PDF-S. 466–467. Keine Freigabe.
+
 ## Manuskript
 
 ### Hafen
@@ -49,4 +51,4 @@ Auffällig sind eine Kirchenkuppel in der Stadtmitte und ein Pavillon am Strand.
 
 ### Ankern
 
-Vor Pesaro liegen die Ankergebiete A bis E; ihre Grenzen stehen in der Seekarte.
+Vor Pesaro liegen die Ankergebiete A bis E; ihre Grenzen stehen in der Seekarte. Sie sind nach Ladung getrennt: A für Leichterbetrieb, B für Schiffe mit gefährlicher Ladung, C für Mischladung, D und E für Stückgut. Zwischen Fano und Pesaro sind Ankern und Fischen bis 2 sm vor der Küste verboten; innerhalb dieses Gebiets bezeichnet eine befeuerte Tonne ein weiteres Sperrgebiet.

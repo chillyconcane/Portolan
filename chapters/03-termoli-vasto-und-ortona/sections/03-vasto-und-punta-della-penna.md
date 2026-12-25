@@ -2,11 +2,11 @@
 id: sec-03-03-vasto-und-punta-della-penna
 number: '3.3'
 title: Vasto und Punta della Penna
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.3 Vasto und Punta della Penna
@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 24.12.2026 (Ausführlichkeit, NACHARBEIT #1638):** Liegeplatz- und Tiefenangaben ergänzt aus Betreiberseite Circolo Nautico Vasto, Base Nautica Punta Penna (Schwimmstege, Durchreisende, Position); Seiten gelesen am 24.12.2026, siehe research/abrufe-2026-12-24.yml. Nicht Belegtes steht im Text als „nicht belegt“. Befund b-002 erledigt.
 
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Vasto. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.7/18.8 (im Extrakt unter 18.8), PDF-S. 458; Abstand aus den amtlichen Positionen abgeleitet (Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 11104, 11112). Keine Freigabe.
+
 ## Manuskript
 
 ### Torre Petacciato
@@ -39,7 +41,7 @@ Torre Petacciato (42°01'N, 14°53'E) ist ein viereckiger Turm 5 sm WNW von Term
 
 ### Vasto
 
-Vasto (42°07'N, 14°43'E) liegt auf einem Hügel, Vasto Marina an der Küste mit zwei hohen, auffälligen Schornsteinen.
+Vasto (42°07'N, 14°43'E) liegt auf einem Hügel, darunter am Strand Vasto Marina; im Südteil des Orts stehen zwei hohe, auffällige Schornsteine. Ein Hafen für Yachten ist für Vasto Marina nicht verzeichnet. Nächste Anlaufstelle ist der Porto di Vasto an der Punta della Penna, rund 3,5 sm nördlich.
 
 ### Punta della Penna
 

@@ -2,11 +2,11 @@
 id: sec-08-04-rimini
 number: '8.4'
 title: Rimini
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.4 Rimini
@@ -28,6 +28,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11324, 11328, 11332. Marina di Rimini nach der Betreiberseite, am 08.12.2026 gelesen. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
 **Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Viserba. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.25, PDF-S. 467. Keine Freigabe.
 
 ## Manuskript
 
@@ -51,4 +53,4 @@ Ankern etwa 1 sm NNO des Kopfs der Ostmole auf 8 m; bei starkem Wind mit hohem S
 
 ### Viserba
 
-Viserba dicht NW zieht sich mit vielen kleinen Villen an einem durch Buhnen geschützten Strand hin.
+Viserba dicht NW zieht sich mit vielen kleinen Villen an einem durch Buhnen geschützten Strand hin. Ein Wasserbehälter 1 sm NW des Orts ist eine auffällige Landmarke. Ein Hafen ist für Viserba nicht verzeichnet; nächster Hafen ist der Porto di Rimini dicht SO.

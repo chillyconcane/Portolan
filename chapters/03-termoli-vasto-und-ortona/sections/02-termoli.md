@@ -2,11 +2,11 @@
 id: sec-03-02-termoli
 number: '3.2'
 title: Termoli
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.2 Termoli
@@ -28,6 +28,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Überarbeitung 08.12.2026 (Entwurf):** Nach dem Regelwerk für regionale Revierbände eigenständig neu gefasst und ortsbezogen gegliedert. Abgleich mit NGA Pub. 131, 19. Aufl. 2025, berichtigt bis 05.07.2025 (PDF-Textebene, Abschn. 18.1–18.29, PDF-S. 441–456, elektronisch gelesen). Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11080, 11084, 11092. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-vom-gargano-bis-zum-po-delta-2026-12-08.yml. Keine Freigabe.
 
 **Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
+
+**Ausbau 25.12.2026 (A12.3):** Aussagen eigenständig formuliert eingearbeitet; Ort Ankern. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 18.6 und 18.7 (im Extrakt unter 18.8), PDF-S. 457–458; Abstand zur Einfahrt aus den amtlichen Positionen abgeleitet (Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 11084, 11092). Keine Freigabe.
 
 ## Manuskript
 
@@ -51,4 +53,4 @@ Im Hafen liegt die Marina di San Pietro, im Becken südwestlich von Fähr- und I
 
 ### Ankern
 
-Ankergebiet im Radius von 0,6 sm um 42°02,7'N, 15°01,9'E, Sand, guter Haltegrund, bei N-, O- und SO-Wind nicht zu empfehlen.
+Ankergebiet im Radius von 0,6 sm um 42°02,7'N, 15°01,9'E, Sand, guter Haltegrund, bei N-, O- und SO-Wind nicht zu empfehlen. Es liegt etwa 2,5 sm NNO der Hafeneinfahrt und dient auch den Schiffen für das Ölfeld Rospo Mare. Bei Wind aus diesen Richtungen bleibt nur der Hafen, der allerdings bloß bei Tag angelaufen werden darf. Weitere Ankerplätze auf Sand liegen etwa 1,5 sm nördlich von Torre Petacciato auf 13 m (3.3) und nördlich der Fortore-Mündung auf 16 bis 18 m (3.1).
