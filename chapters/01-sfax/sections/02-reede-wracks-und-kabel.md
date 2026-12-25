@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.28, S. 148, 149, PDF-S. 157, 158. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Hafenkontakt berichtigt: die bisher genannte Nummer ist laut Kontakttabelle die Faxnummer; Telefonnummer ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.28. Keine Freigabe.
+
 ## Manuskript
 
 ### Reede von Sfax
@@ -32,7 +34,7 @@ Auf der Reede ankert man geschützt in passender Tiefe; der Grund ist meist Schl
 
 #### Hafenbetrieb
 
-Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben. Er steigt etwa 1 sm südöstlich des Kanalbeginns über und steht rund um die Uhr bereit. Die Ankunft ist 4 Stunden vorher zu melden; wer nachts einlaufen will, bestätigt das spätestens 1 Stunde vor Sonnenuntergang. Nachts einzulaufen ist nicht ratsam, Tanker dürfen es nicht. Die Hafenverwaltung (OMMP) erreicht man unter +216 74 497 102 (Stand 2025).
+Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben. Er steigt etwa 1 sm südöstlich des Kanalbeginns über und steht rund um die Uhr bereit. Die Ankunft ist 4 Stunden vorher zu melden; wer nachts einlaufen will, bestätigt das spätestens 1 Stunde vor Sonnenuntergang. Nachts einzulaufen ist nicht ratsam, Tanker dürfen es nicht. Die Hafenverwaltung (OMMP) erreicht man unter +216 74 497 644, per Fax unter +216 74 497 102, den Hafenkapitän unter +216 74 225 040 (Stand 2025).
 
 #### Gefahren
 
