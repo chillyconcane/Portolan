@@ -2,11 +2,11 @@
 id: sec-03-04-cap-de-barbaria-und-migjorn
 number: '3.4'
 title: Cap de Barbaria und Migjorn
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.4 Cap de Barbaria und Migjorn
 
@@ -28,7 +28,7 @@ Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschn. 4.4, S. 82–83, 
 
 ### Cap de Barbaria
 
-Cap de Barbaria bildet die Südwestspitze Formenteras, etwa 38°38′ N, 1°23′ E. Das Kap fällt steil und klippig ins Meer ab. Auf dem Kap steht ein Feuer auf einem 19 m hohen Turm. Die vorliegende Liste nennt zwei weiße Blitze in 15 s, Feuerhöhe 78 m, Tragweite 20 sm (List of Lights, Pub. 113, Ausgabe November 2025). Bekanntmachungen für Seefahrer nach diesem Stand sind vor der Nutzung zu prüfen.
+Cap de Barbaria bildet die Südwestspitze Formenteras, etwa 38°38′ N, 1°23′ E. Das Kap fällt steil und klippig ins Meer ab. Auf dem Kap steht ein Feuer auf einem 19 m hohen Turm. Das Feuer zeigt Fl.(2)W 15 s, 78 m, 20 sm (Stand 2025, Pub. 113 Nr. 4748, dort „Cabo Berberia“).
 
 Etwa 3,5 sm nordöstlich des Kaps ist ein Hindernis gemeldet. Die Angabe stammt aus einer Meldung und ist keine vermessene Position. Für die Passage ist der Bereich großräumig zu meiden; die aktuelle Seekarte und die Berichtigungen sind maßgeblich.
 

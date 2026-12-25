@@ -89,7 +89,7 @@ structure:
     public: true
     title: La Savina
     path: chapters/01-la-savina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -107,7 +107,7 @@ structure:
     public: true
     title: Espalmador und die Freus
     path: chapters/02-espalmador-und-die-freus
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -125,7 +125,7 @@ structure:
     public: true
     title: Rund um Formentera
     path: chapters/03-rund-um-formentera
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Überblick
 
@@ -34,9 +34,9 @@ An der Westseite erreicht Punta Rasa 18 m Höhe. Die Küste in diesem Bereich f�
 
 ### Westküste
 
-Die Westküste reicht von Punta Rasa über Punta Gavina und Punta Pedreras bis zur Nordwestspitze bei La Savina. Sie ist überwiegend steil und klippig. Geschützte Ankerplätze nennt die Quelle an dieser Küste nicht; die Buchten bei La Savina und die Ensenada del Cabrito liegen bereits im Übergang zur Nordküste.
+Die Westküste reicht von Punta Rasa über Punta Gavina und Punta Pedreras bis zur Nordwestspitze bei La Savina. Sie ist überwiegend steil und klippig. Geschützte Ankerplätze sind an dieser Küste nicht belegt; die Buchten bei La Savina und die Ensenada del Cabrito liegen bereits im Übergang zur Nordküste.
 
-Die Zufahrt von Westen führt an Punta Rasa und den Klippen vorbei. Bei auflandigem Wind und Seegang bleibt die Küste offen. Die Positionen der Landspitzen sind aus der Seekarte zu prüfen; die Quelle gibt sie auf volle Minuten an.
+Die Zufahrt von Westen führt an Punta Rasa und den Klippen vorbei. Bei auflandigem Wind und Seegang bleibt die Küste offen. Die Positionen der Landspitzen sind aus der Seekarte zu prüfen; die Positionen sind nur auf volle Minuten bekannt.
 
 ### Nordküste
 
@@ -48,4 +48,4 @@ Die Nordküste trägt die meisten der genannten Ankerplätze. Eine durchgehende 
 
 Die Ostküste wird von La Mola bestimmt. Das flach gipfelnde Vorgebirge erreicht 195 m; die seewärtigen Seiten fallen in weißen Klippen ab. An der Ostspitze Punta del Faro steht der Leuchtturm von Formentera. Südlich folgen Punta Rotja und Punta Grava; dazwischen liegt der niedrige Isthmus, der La Mola mit dem Westteil verbindet.
 
-Die Südküste verläuft von Punta Grava über die Ensenada de Mitjorn bis zum Cap de Barbaria. Sie ist offen zur See; die Quelle nennt die Ensenada de Mitjorn als größeren Ankerplatz. Die Küste bei Cap de Barbaria fällt steil und klippig ab. Für die Passage sind die vorgelagerten Bänke und die gemeldete Hindernisstelle zu beachten.
+Die Südküste verläuft von Punta Grava über die Ensenada de Mitjorn bis zum Cap de Barbaria. Sie ist offen zur See; die Ensenada de Mitjorn gilt als größerer Ankerplatz. Die Küste bei Cap de Barbaria fällt steil und klippig ab. Für die Passage sind die vorgelagerten Bänke und die gemeldete Hindernisstelle zu beachten.

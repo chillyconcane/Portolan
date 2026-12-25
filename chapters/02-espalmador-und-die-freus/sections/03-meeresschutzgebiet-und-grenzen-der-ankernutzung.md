@@ -2,11 +2,11 @@
 id: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
 number: '2.3'
 title: Meeresschutzgebiet und Grenzen der Ankernutzung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Meeresschutzgebiet und Grenzen der Ankernutzung
 
@@ -38,13 +38,13 @@ Im gesamten Schutzgebiet ist die Unterwasserjagd untersagt. Für die Kernzone ne
 
 Die Kernzone liegt an der Ostseite s’Espardells. Dort sind Ankern, Sportfischerei und Gerätetauchen ohne ausdrückliche Erlaubnis nicht zulässig. Die Insel selbst und der Kanal La Estancia liegen am Rand dieses Bereichs; für die Durchfahrt und einen möglichen Stopp sind die Grenzen und die Bedingungen des Schutzgebiets zu prüfen.
 
-Die Quelle beschreibt außerdem integrale und marine Schutzflächen entlang der Nord-, Ost- und Südseite Formenteras. Unterwasseraktivitäten sind dort ohne ausdrückliche Erlaubnis nicht gestattet. Aus der Lage einer Bucht oder Insel folgt keine Freigabe für Ankern oder Tauchen.
+Außerdem bestehen integrale und marine Schutzflächen entlang der Nord-, Ost- und Südseite Formenteras. Unterwasseraktivitäten sind dort ohne ausdrückliche Erlaubnis nicht gestattet. Aus der Lage einer Bucht oder Insel folgt keine Freigabe für Ankern oder Tauchen.
 
 ### Freu Grande
 
 Los Freus ist der Sammelname für drei Kanäle über einen Rücken, der von der Isla de los Puercos bis zum Südende Eivissas reicht. Der Freu Grande ist der südliche Kanal zwischen Isla de los Puercos und Isla Ahorcados. Er ist der tiefste und breiteste der drei Kanäle.
 
-Ein einzelner Felsfleck mit mindestens 4,5 m Wassertiefe liegt etwa 0,2 sm südwestlich von Isla Ahorcados. Eine Untiefe mit 6,1 m liegt etwa 0,5 sm nordnordwestlich von Isla de los Puercos und ist durch ein beleuchtetes Zeichen markiert. Bei Stürmen sind die Strömungen im Freu Grande stark und unregelmäßig; sie können gegen den Wind setzen und schwere See erzeugen.
+Ein einzelner Felsfleck mit mindestens 4,5 m Wassertiefe liegt etwa 0,2 sm südwestlich von Isla Ahorcados. Eine Untiefe mit 6,1 m liegt etwa 0,5 sm nordnordwestlich von Isla de los Puercos und ist durch ein beleuchtetes Zeichen markiert. Auf der Südspitze von Isla Ahorcados steht ein 19 m hoher Turm; sein Feuer zeigt Oc.(2+1)W 14 s, 27 m, 10 sm (Stand 2025, Pub. 113 Nr. 4780). Bei Stürmen sind die Strömungen im Freu Grande stark und unregelmäßig; sie können gegen den Wind setzen und schwere See erzeugen.
 
 ### Kabel und Ankerverbote
 

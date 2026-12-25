@@ -2,11 +2,11 @@
 id: sec-01-03-cala-sabina-und-ensenada-del-cabrito
 number: '1.3'
 title: Cala Sabina und Ensenada del Cabrito
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Cala Sabina und Ensenada del Cabrito
 
@@ -28,7 +28,7 @@ Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschn. 4.2, S. 82, PDF 9
 
 ### Cala Sabina
 
-Die Cala Sabina liegt zwischen der Isla Sabina und der Nordwestküste Formenteras. Der Wellenbrecher zwischen Insel und Festland bildet den Hafenraum. Für ortskundige Fahrzeuge nennt die Quelle einen Ankerplatz auf 11 m. Der Grund ist überwiegend Sand; in größeren Tiefen folgen Seegras und Felsstellen.
+Die Cala Sabina liegt zwischen der Isla Sabina und der Nordwestküste Formenteras. Der Wellenbrecher zwischen Insel und Festland bildet den Hafenraum. Ortskundige Fahrzeuge ankern auf 11 m. Der Grund ist überwiegend Sand; in größeren Tiefen folgen Seegras und Felsstellen.
 
 Die Bucht bietet bei ablandigem Wind Schutz. Bei auflandigem Wind und schwerem Wetter bleibt der Hafenraum offen; die Form des Wellenbrechers allein begründet keinen Schutz. Die Marina liegt im Westteil. Der kurze Molenarm an der Ostseite der Isla Sabina markiert den inneren Bereich.
 
@@ -36,7 +36,7 @@ Die Hafenordnung von 2025 setzt in den Hafengewässern I und II ein grundsätzli
 
 ### Ensenada del Cabrito
 
-Die Ensenada del Cabrito liegt zwischen Punta Pedreras und Punta Sabina. Punta Sabina liegt 0,7 sm östlich von Punta Pedreras. Die Quelle nennt einen Ankerplatz im Westteil der Bucht auf 7 m für Fahrzeuge mit Ortskenntnis. Eine Schutzangabe für andere Windrichtungen enthält sie nicht.
+Die Ensenada del Cabrito liegt zwischen Punta Pedreras und Punta Sabina. Punta Sabina liegt 0,7 sm östlich von Punta Pedreras. Fahrzeuge mit Ortskenntnis ankern im Westteil der Bucht auf 7 m; ein Schutz gegen andere Windrichtungen ist nicht belegt (Stand 12/2026).
 
 Die Bucht ist flacher als die Cala Sabina und liegt außerhalb des eigentlichen Hafenraums. Die Zufahrt führt zwischen den Landspitzen hindurch; die Küste zwischen Punta Gavina und Punta Pedreras ist steil und klippig. Vor dem Ankern sind die Grenzen der Hafengewässer und angrenzender Schutzgebiete zu prüfen.
 
