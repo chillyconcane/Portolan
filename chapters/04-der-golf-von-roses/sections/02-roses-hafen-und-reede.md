@@ -2,11 +2,11 @@
 id: sec-04-02-roses-hafen-und-reede
 number: '4.2'
 title: 'Roses: Hafen und Reede'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Roses: Hafen und Reede
 
@@ -38,8 +38,8 @@ Die Stadt liegt am Kopf der Bucht. Dicht nordwestlich stehen die auffälligen Ru
 
 #### Lotsen und Reede
 
-Für Fahrzeuge über 500 BRZ ist das Lotsen Pflicht; die Lotsen kommen aus Palamós und steigen bei 42°15,1′ N 3°10,4′ E über. Große Fahrzeuge ankern in der Bucht; am günstigsten liegt man 0,5 sm vor der Küste südlich der Zitadelle auf 17 bis 18 m über Schlick und Sand. Westlich und nordwestlich davon behindern eine durch Leuchttonnen bezeichnete Fischzucht und eine Rohrleitung mit Leuchttonne den Ankerplatz.
+Für Fahrzeuge ab 500 BRZ ist das Lotsen Pflicht; die Lotsen kommen aus Palamós und steigen bei 42°15,1′ N 3°10,4′ O über. Große Fahrzeuge ankern in der Bucht; am günstigsten liegt man 0,5 sm vor der Küste südlich der Zitadelle auf 17 bis 18 m über Schlick und Sand. Westlich und nordwestlich davon behindern eine durch Leuchttonnen bezeichnete Fischzucht und eine Rohrleitung mit Leuchttonne den Ankerplatz.
 
 ### Cap Norfeu
 
-Cap Norfeu (42°14′N 3°16′E) ist hoch und steil und trägt die Ruine eines Wasserturms. Vor seiner Südostspitze liegt eine hohe Insel. Ein Feuer steht auf dem Kap nicht; das nächste zeigt Punta de Cala Nans 2 sm nordnordöstlich (Kapitel 5).
+Cap Norfeu (42°14′N 3°16′O) ist hoch und steil und trägt die Ruine eines Wasserturms. Vor seiner Südostspitze liegt eine hohe Insel. Ein Feuer steht auf dem Kap nicht; das nächste zeigt Punta de Cala Nans 2 sm nordnordöstlich (Kapitel 5).

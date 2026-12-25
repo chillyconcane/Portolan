@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Malgrat, Tordera und Blanes
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Malgrat, Tordera und Blanes
 
@@ -46,4 +46,4 @@ Der kleine Hafen Blanes liegt 1,8 sm nordöstlich der Tordera-Mündung vor einer
 
 #### Ankern
 
-Im Sommer ankert man bei Wind zwischen W und NE auf 13 bis 15 m über Sand dicht vor dem Hafen oder vor der Küste zwischen Hafen und Tordera-Mündung. Im Winter ist der Platz nicht sicher.
+Im Sommer ankert man bei Wind zwischen W und NO auf 13 bis 15 m über Sand dicht vor dem Hafen oder vor der Küste zwischen Hafen und Tordera-Mündung. Im Winter ist der Platz nicht sicher.

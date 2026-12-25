@@ -2,11 +2,11 @@
 id: sec-02-02-palamos
 number: '2.2'
 title: Palamós
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Palamós
 
@@ -42,7 +42,7 @@ Ein Wellenbrecher reicht von der Küste dicht nördlich von Punta del Molí 0,4 
 
 #### Lotsen und Vorschriften
 
-Das Lotsen ist Pflicht für Fahrzeuge über 500 BRZ und für Yachten über 50 m Länge. Ankunftszeit und Lotsenanforderung gehen 24 Stunden vorher über den Agenten, Bestätigung 1 Stunde vor Ankunft; die Lotsen steigen etwa 1,2 sm vor dem Hafen bei 41°49,4′ N 3°06,4′ E über. Im Hafen gilt höchstens 4 kn.
+Das Lotsen ist Pflicht für Fahrzeuge ab 500 BRZ und für Yachten über 50 m Länge. Ankunftszeit und Lotsenanforderung gehen 24 Stunden vorher über den Agenten, Bestätigung 1 Stunde vor Ankunft; die Lotsen steigen etwa 1,2 sm vor dem Hafen bei 41°49,4′ N 3°06,4′ O über. Im Hafen gilt höchstens 4 kn.
 
 #### Ankern
 

@@ -2,11 +2,11 @@
 id: sec-03-02-lestartit-und-die-medes
 number: '3.2'
 title: L’Estartit und die Illes Medes
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 L’Estartit und die Illes Medes
 

@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Cadaqués und Cap de Creus
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Cadaqués und Cap de Creus
 
@@ -48,7 +48,7 @@ Die niedrige, felsige Spitze liegt 0,3 sm nordöstlich der Illa Arenella. 0,7 sm
 
 ### Cala Guillola
 
-Die Bucht öffnet sich 1,2 sm nordnordwestlich von Punta Oliguera nach SE. Sie schützt vor Nordwind; man ankert auf 14 m über Sand und Seegras.
+Die Bucht öffnet sich 1,2 sm nordnordwestlich von Punta Oliguera nach SO. Sie schützt vor Nordwind; man ankert auf 14 m über Sand und Seegras.
 
 ### Cap de Creus
 

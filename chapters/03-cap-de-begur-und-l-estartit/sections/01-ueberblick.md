@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Les Formigues, Cap de Sant Sebastià und Cap de Begur
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Les Formigues, Cap de Sant Sebastià und Cap de Begur
 
@@ -50,7 +50,7 @@ Cap de Begur liegt 4 sm nordnordöstlich von Cap de Sant Sebastià und trägt ei
 
 #### Cala de Sa Tuna
 
-Die kleine Bucht 1 sm nördlich von Cap de Begur schützt kleine Fahrzeuge vor Wind zwischen E und S. Mit Ortskenntnis ankert man darin auf 16 bis 18 m.
+Die kleine Bucht 1 sm nördlich von Cap de Begur schützt kleine Fahrzeuge vor Wind zwischen O und S. Mit Ortskenntnis ankert man darin auf 16 bis 18 m.
 
 ### Platja de Pals
 

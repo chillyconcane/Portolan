@@ -2,11 +2,11 @@
 id: sec-01-02-lloret-und-tossa
 number: '1.2'
 title: Lloret de Mar und Tossa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Lloret de Mar und Tossa
 
@@ -39,7 +39,3 @@ Cap de Tossa, 3,5 sm ostnordöstlich von Lloret, ist das Ende einer kleinen, ste
 ### Punta de Garbí
 
 Punta de Garbí liegt 5,5 sm nordöstlich von Cap de Tossa. Die Küste dazwischen ist von hohen Bergen gesäumt; dicht vor dem Ufer liegen mehrere kleine Inseln. Die Spitze ist das Südostende eines hohen, zerklüfteten Vorgebirges, auf dessen Gipfel die auffällige Einsiedelei Sant Elm steht.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
