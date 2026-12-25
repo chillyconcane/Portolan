@@ -22,6 +22,8 @@ Gebirgige Insel mit niedrigem Tal in der Mitte; Skyropoula als äußerste Gefahr
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.5, S. 253; Abschn. 16.6, S. 253. Feuer Pub. 113 (Nov. 2025) Nr. 16448, 16452. Natura 2000 GR2420009 (EEA). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Skyropoula). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.5, 16.6. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 16448 geprüft; für Skyropoula kein Eintrag (geprüft). Abstand zu Akra Valaxa aus den Koordinaten abgeleitet. Passierabstand und Tiefen nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 Skyros (38°53′N 24°30′E) ist die südöstlichste und größte Insel der Nördlichen Sporaden. Sie ist gebirgig; ein niedriges Tal quert die Inselmitte. Höchster Punkt ist der 792 m hohe Kochylas im Südteil. Die Berge im Südosten sind von tiefen Schluchten zerschnitten und bis auf die bewaldeten Gipfel schroff, der Nordwesten ist ebenfalls gebirgig, aber bewaldet und bebaut. Vor den Ufern liegen vielerorts Inselchen, Felsen und Untiefen.
@@ -30,7 +32,7 @@ Die Inselchen um Skyros und das umgebende Meer sind als Natura-2000-Vogelschutzg
 
 ### Skyropoula
 
-Skyropoula (Nisis Skiropoula, 38°50′N 24°21′E), 188 m hoch, ist die westliche und äußerste der Gefahren vor der Westseite von Skyros.
+Skyropoula (Nisis Skiropoula, 38°50′N 24°21′E), 188 m hoch, ist die westliche und äußerste der Gefahren vor der Westseite von Skyros. Die Insel ist nicht befeuert. Das nächste Feuer steht rund 7 sm ostsüdöstlich auf Akra Valaxa am Eingang der Bucht Kalamitsa.
 
 ### Bucht Kalamitsa
 
