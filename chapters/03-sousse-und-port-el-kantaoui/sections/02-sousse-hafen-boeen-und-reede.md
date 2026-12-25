@@ -16,7 +16,7 @@ Der Abschnitt beschreibt den Hafen Sousse mit Einfahrt, Becken, Feuern, Wind, Lo
 
 ## Kurzbeschreibung
 
-Einfahrt 65 m breit, Kanal 8,5 m (1986); Fischereibecken 4,8 m, Yachtbecken 1,8 bis 3,9 m; Hauptfeuer Fl W 4s; Fallböen aus NW, Strom bei Nordwind; Lotsenpflicht über 100 BRZ; Reede auf 11 m offen von N bis SO, im Sommer besser haltend.
+Einfahrt 65 m breit, Kanal 8,5 m (1986); Fischereibecken 4,8 m, Yachtbecken 1,8 bis 3,9 m; Hauptfeuer Fl W 4s; Fallböen aus NW, Strom bei Nordwind; Lotsenpflicht ab 100 BRZ; Reede auf 11 m offen von N bis SO, im Sommer besser haltend.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -46,7 +46,7 @@ Zeitweise fallen schwere Böen aus NW von den Bergen. Im Winter weht der Wind me
 
 #### Hafenbetrieb
 
-Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben; er ist auf UKW-Kanal 12 oder 16 erreichbar und steigt etwa 1 sm vor dem Hafen über. Die Hafenverwaltung (OMMP) erreicht man unter +216 73 224 401 oder +216 73 225 755, per Fax unter +216 73 224 923 (Stand 2025).
+Für Fahrzeuge ab 100 BRZ ist ein Lotse vorgeschrieben; er ist auf UKW-Kanal 12 oder 16 erreichbar und steigt etwa 1 sm vor dem Hafen über. Die Hafenverwaltung (OMMP) erreicht man unter +216 73 224 401 oder +216 73 225 755, per Fax unter +216 73 224 923 (Stand 2025).
 
 #### Reede
 
