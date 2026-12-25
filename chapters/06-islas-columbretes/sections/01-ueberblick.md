@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.2, S. 48, PDF-S. 58; Feuer Pub. 113 (Nov. 2025) Nr. 5504, 5508, 5512. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A7.3):** La Foradada um den Kartennamen und den Bezug zu den Bojen ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 3.2, PDF-S. 60 („Islote La Horadada“). Zahl der Bojen an der Insel widersprüchlich (Abschnitt 6.2: eine; Band Grundlagen 6.1: zwei), nicht übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Illes Columbretes
@@ -40,7 +42,7 @@ Der Islote El Bergantín, 2,5 sm südlich der Illa Grossa, ist ein auffälliger,
 
 ### La Foradada
 
-Die 55 m hohe Insel liegt 1,5 sm nördlich von El Bergantí. Bis 0,3 sm um sie liegen mehrere Gefahren.
+Die 55 m hohe Insel liegt 1,5 sm nördlich von El Bergantí; in englischen Seehandbüchern heißt sie Islote La Horadada. Bis 0,3 sm um sie liegen mehrere Gefahren. Festgemacht wird nur an den Bojen der Reserve und nur tagsüber (Abschnitt 6.2).
 
 ### La Ferrera
 
