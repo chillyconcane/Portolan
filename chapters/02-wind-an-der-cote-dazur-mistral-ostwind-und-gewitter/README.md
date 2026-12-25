@@ -2,7 +2,7 @@
 
 ## Kurzbeschreibung
 
-Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewind, Gewitter im Spätsommer.
+Mistral im Westteil um Toulon und Hyères, Ostwind und Levante, Land- und Seewind, Gewitter vor allem im Herbst.
 
 ## Ziel des Kapitels
 

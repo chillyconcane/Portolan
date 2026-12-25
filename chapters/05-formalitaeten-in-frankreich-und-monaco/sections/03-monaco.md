@@ -2,11 +2,11 @@
 id: sec-05-03-monaco
 number: '5.3'
 title: Monaco
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.3 Monaco

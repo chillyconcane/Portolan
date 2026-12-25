@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Überblick
@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 An der französischen Mittelmeerküste herrscht Wind aus Nord und Nordwest vor, am deutlichsten im Winter. Innerhalb des Reviers ändert sich das Bild von West nach Ost: Bei Toulon bestimmt der Mistral das Wetter (Abschnitt 2.2), weiter östlich gewinnen Ost- und Westwind an Gewicht (Abschnitte 2.3 und 2.4). Ein Westwind, der als abgeschwächter Mistral gilt und klaren Himmel bringt, heißt an der Côte d’Azur Ponente. Wo Buchten und Häfen Schutz bieten, beschreibt Abschnitt 2.5.
 
-Der Winter ist im westlichen Mittelmeer die stürmische Jahreszeit. Tiefs bilden sich dann vor allem im Golf von Genua und im Golfe du Lion und ziehen meist an der Nordseite des Meeres nach Osten. Im Frühjahr und Herbst ist Starkwind nur etwa halb so häufig, im Golf von Genua entstehen aber weiter Tiefs. Im Sommer überwiegt beständiges Wetter mit sehr guter Sicht, Stürme sind selten.
+Der Winter ist im westlichen Mittelmeer die stürmische Jahreszeit. Tiefs bilden sich dann vor allem im Golf von Genua und im Golfe du Lion und ziehen meist an der Nordseite des Meeres nach Osten. Im Frühjahr und Herbst ist Starkwind nur etwa halb so häufig wie im Winter, im Golf von Genua entstehen aber weiter Tiefs. Im Sommer überwiegt beständiges Wetter mit sehr guter Sicht, Stürme sind selten.
 
 Für das Mittelmeer als Ganzes, nicht eigens für das Revier, gelten diese Richtwerte: Der mittlere Wind liegt im Winter bei 12 bis 17 kn aus West bis Nordwest, im Frühjahr bei 9 bis 13 kn, im Herbst bei 7 bis 10 kn und im Sommer bei 5 bis 9 kn. Extremwinde sind von September bis März am wahrscheinlichsten; von Juni bis August messen nur wenige Stationen mehr als 30 kn. Am häufigsten ist Starkwind im westlich benachbarten Golfe du Lion, nach Osten nimmt er ab.
 
