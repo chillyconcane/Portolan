@@ -1,0 +1,96 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-getrennte-schutzgebietsregelungen
+  - sec-02-01-ueberblick
+  - sec-02-02-san-pedro-del-pinatar
+  - sec-03-01-ueberblick
+  - sec-03-02-cervera-und-guardamar
+  - sec-04-01-ueberblick
+  - sec-04-02-tabarca-und-der-freu
+  - sec-05-01-ueberblick
+  - sec-05-02-reede-und-winterlicher-wind
+  date: '2026-12-25'
+  result: passed
+  time: '16:54'
+  commit: f9c93bd74198ea6044c5c8256cba4568e6ceaa66
+  digests:
+    sec-01-01-ueberblick: sha256:614e7670d557eb84
+    sec-01-02-getrennte-schutzgebietsregelungen: sha256:d2d70252942033e3
+    sec-02-01-ueberblick: sha256:2e7a183acada19e6
+    sec-02-02-san-pedro-del-pinatar: sha256:7d26d716fcd3d839
+    sec-03-01-ueberblick: sha256:500503f762f5db18
+    sec-03-02-cervera-und-guardamar: sha256:b30aba3351f1a428
+    sec-04-01-ueberblick: sha256:f0bf11c04b0a44c5
+    sec-04-02-tabarca-und-der-freu: sha256:79a188b6839534af
+    sec-05-01-ueberblick: sha256:2ac9fe15c9b705f8
+    sec-05-02-reede-und-winterlicher-wind: sha256:21b154bdb69626a2
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-getrennte-schutzgebietsregelungen
+  - sec-02-01-ueberblick
+  - sec-02-02-san-pedro-del-pinatar
+  - sec-03-01-ueberblick
+  - sec-03-02-cervera-und-guardamar
+  - sec-04-01-ueberblick
+  - sec-04-02-tabarca-und-der-freu
+  - sec-05-01-ueberblick
+  - sec-05-02-reede-und-winterlicher-wind
+  date: '2026-12-25'
+  result: passed
+  time: '16:54'
+  commit: f9c93bd74198ea6044c5c8256cba4568e6ceaa66
+  digests:
+    sec-01-01-ueberblick: sha256:614e7670d557eb84
+    sec-01-02-getrennte-schutzgebietsregelungen: sha256:d2d70252942033e3
+    sec-02-01-ueberblick: sha256:2e7a183acada19e6
+    sec-02-02-san-pedro-del-pinatar: sha256:7d26d716fcd3d839
+    sec-03-01-ueberblick: sha256:500503f762f5db18
+    sec-03-02-cervera-und-guardamar: sha256:b30aba3351f1a428
+    sec-04-01-ueberblick: sha256:f0bf11c04b0a44c5
+    sec-04-02-tabarca-und-der-freu: sha256:79a188b6839534af
+    sec-05-01-ueberblick: sha256:2ac9fe15c9b705f8
+    sec-05-02-reede-und-winterlicher-wind: sha256:21b154bdb69626a2
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-getrennte-schutzgebietsregelungen
+  - sec-02-01-ueberblick
+  - sec-02-02-san-pedro-del-pinatar
+  - sec-03-01-ueberblick
+  - sec-03-02-cervera-und-guardamar
+  - sec-04-01-ueberblick
+  - sec-04-02-tabarca-und-der-freu
+  - sec-05-01-ueberblick
+  - sec-05-02-reede-und-winterlicher-wind
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: f9c93bd74198ea6044c5c8256cba4568e6ceaa66
+  digests:
+    sec-01-01-ueberblick: sha256:614e7670d557eb84
+    sec-01-02-getrennte-schutzgebietsregelungen: sha256:d2d70252942033e3
+    sec-02-01-ueberblick: sha256:2e7a183acada19e6
+    sec-02-02-san-pedro-del-pinatar: sha256:7d26d716fcd3d839
+    sec-03-01-ueberblick: sha256:500503f762f5db18
+    sec-03-02-cervera-und-guardamar: sha256:b30aba3351f1a428
+    sec-04-01-ueberblick: sha256:f0bf11c04b0a44c5
+    sec-04-02-tabarca-und-der-freu: sha256:79a188b6839534af
+    sec-05-01-ueberblick: sha256:2ac9fe15c9b705f8
+    sec-05-02-reede-und-winterlicher-wind: sha256:21b154bdb69626a2
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

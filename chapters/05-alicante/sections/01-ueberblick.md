@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Bahía de Alicante und Hafen Alicante
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Bahía de Alicante und Hafen Alicante
 
@@ -36,7 +36,7 @@ Die Bucht liegt zwischen Cabo de Santa Pola und Cabo de las Huertas 10 sm nordö
 
 ### Albufereta
 
-Im Nordostteil der Bucht, 2 sm westlich von Cabo de las Huertas, liegt bei Albufereta ein Yachthafen hinter Wellenbrechern. Zur Ansteuerung dient das Feuer auf dem Kap, Fl(5) W 19s, Feuerhöhe 38 m, Tragweite 14 sm (Stand 2025). Amtliche Angaben zu Tiefen und Liegeplätzen fehlen.
+Im Nordostteil der Bucht, 2 sm westlich von Cabo de las Huertas, liegt bei Albufereta ein Yachthafen hinter Wellenbrechern. Zur Ansteuerung dient das Feuer auf dem Kap, Fl(5) W 19s, Feuerhöhe 38 m, Tragweite 14 sm (Stand 2025). Tiefen und Liegeplätze sind amtlich nicht belegt (Stand 12/2026).
 
 ### Alicante
 

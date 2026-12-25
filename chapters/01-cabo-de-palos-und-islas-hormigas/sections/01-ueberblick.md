@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Cabo de Palos und Islas Hormigas
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Cabo de Palos und Islas Hormigas
 
@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Cabo de Palos
 
-Cabo de Palos ist das seewärtige Ende einer kleinen Halbinsel, die nur über eine schmale Landenge mit dem Festland verbunden ist. Das Kap ist eingebuchtet und von kleinen Felsinseln gesäumt. Auf der Landenge liegt der Ort La Barra mit zahlreichen auffälligen Ferienhäusern. Der Ferienort El Vivero zieht sich bis 1 sm nordwestlich des Kaps an der Küste entlang und hat einen kleinen Yachthafen; die Hochhäuser an seinem Nordende sind von See gut zu erkennen.
+Cabo de Palos ist das seewärtige Ende einer kleinen Halbinsel, die nur über eine schmale Landenge mit dem Festland verbunden ist. Das Kap hat mehrere kleine Einbuchtungen und ist von kleinen Felsinseln gesäumt. Auf der Landenge liegt der Ort La Barra mit zahlreichen auffälligen Ferienhäusern. Der Ferienort El Vivero zieht sich bis 1 sm nordwestlich des Kaps an der Küste entlang und hat einen kleinen Yachthafen; die Hochhäuser an seinem Nordende sind von See gut zu erkennen.
 
 #### Feuer
 

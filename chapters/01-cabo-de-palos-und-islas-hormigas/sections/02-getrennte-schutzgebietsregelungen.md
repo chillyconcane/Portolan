@@ -2,11 +2,11 @@
 id: sec-01-02-getrennte-schutzgebietsregelungen
 number: '1.2'
 title: Meeresschutzgebiet und Strom vor dem Kap
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Meeresschutzgebiet und Strom vor dem Kap
 
@@ -38,16 +38,12 @@ Für die inneren Gewässer der Zonen mit geregelter und beschränkter Nutzung ve
 
 #### Strom
 
-Vor Cabo de Palos setzt der östliche Strom nach NE. Zwischen dem Kap und dem Cabo de San Antonio teilt er sich: Ein Zweig setzt nach OSO und läuft südlich an den Balearen vorbei, der andere setzt weiter nach NE in den Golf von Valencia.
+Vor Cabo de Palos setzt der östliche Strom nach NO. Zwischen dem Kap und dem Cabo de San Antonio teilt er sich: Ein Zweig setzt nach OSO und läuft südlich an den Balearen vorbei, der andere setzt weiter nach NO in den Golf von Valencia.
 
 #### Hinweise für die Küste
 
 Weite Teile dieser Küste sind bebaut; viele Orte sind Ferienorte mit großen, auffälligen Gebäuden. Vor der Küste liegen Bohrlochköpfe und Hindernisse, die in der Seekarte stehen; auch nicht kartierte Bohranlagen können vorkommen. U-Boote üben häufig vor diesem Küstenabschnitt. 31 sm östlich von Cabo de Palos liegt ein Seeberg mit 99 m geringster Tiefe.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
-
 ### Grenzen und Vollreserve
 
-Die Reserva Marina Cabo de Palos – Islas Hormigas wird nach der Orden APM/660/2017 von einem Viereck begrenzt: 37°38,726' N 0°41,822' W, 37°40,826' N 0°37,672' W, 37°39,626' N 0°36,722' W und 37°37,476' N 0°40,872' W (WGS 84). Die Vollreserve um die Isla Hormiga ist ein Kreis von 0,5 sm Radius; dort sind nur genehmigte wissenschaftliche Arbeiten erlaubt. Die Region Murcia hat 2026 eine Erweiterung um eine Zone mit geregelter Nutzung zwischen dem Südwestende der Reserve und der Küste zwischen der Playa de las Amoladeras und dem Hafen von Cabo de Palos beschlossen; nach Presseberichten darf in der Reserve nur noch auf Sandgrund geankert werden, nicht auf Seegras oder Fels. Den Wortlaut der Erweiterung hat das Buch nicht ausgewertet.
+Die Reserva Marina Cabo de Palos – Islas Hormigas wird nach der Orden APM/660/2017 von einem Viereck begrenzt: 37°38,726' N 0°41,822' W, 37°40,826' N 0°37,672' W, 37°39,626' N 0°36,722' W und 37°37,476' N 0°40,872' W (WGS 84). Die Vollreserve um die Isla Hormiga ist ein Kreis von 0,5 sm Radius; dort sind nur genehmigte wissenschaftliche Arbeiten erlaubt. Die Region Murcia hat 2026 eine Erweiterung um eine Zone mit geregelter Nutzung zwischen dem Südwestende der Reserve und der Küste zwischen der Playa de las Amoladeras und dem Hafen von Cabo de Palos beschlossen; nach Presseberichten darf in der Reserve nur noch auf Sandgrund geankert werden, nicht auf Seegras oder Fels. Der Wortlaut der Erweiterung ist nicht belegt (Stand 12/2026).

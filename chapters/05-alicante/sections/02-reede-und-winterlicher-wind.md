@@ -2,11 +2,11 @@
 id: sec-05-02-reede-und-winterlicher-wind
 number: '5.2'
 title: Reede, Lotsen und Funk in Alicante
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Reede, Lotsen und Funk in Alicante
 
@@ -28,7 +28,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Reede von Alicante
 
-Etwa 0,5 sm vor dem Außenwellenbrecher ankert man auf 16 m bei gutem Haltegrund. Fahrzeuge vor Anker in der Bucht halten ständig Hörwache auf UKW-Kanal 16. Im Winter können Fahrzeuge bei starkem Nordwestwind slippen, wenn sie zu weit draußen ankern.
+Etwa 0,5 sm vor dem Außenwellenbrecher ankert man auf 16 m bei gutem Haltegrund. Fahrzeuge vor Anker in der Bucht halten ständig Hörwache auf UKW-Kanal 16. Wer zu weit draußen ankert, kann im Winter bei starkem Nordwestwind vertreiben.
 
 #### Lotsen und Funk
 

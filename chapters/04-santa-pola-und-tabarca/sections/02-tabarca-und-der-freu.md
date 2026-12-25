@@ -2,11 +2,11 @@
 id: sec-04-02-tabarca-und-der-freu
 number: '4.2'
 title: Isla de Tabarca und der Freu
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Isla de Tabarca und der Freu
 
