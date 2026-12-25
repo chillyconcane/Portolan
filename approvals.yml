@@ -272,3 +272,17 @@ entries:
   by: chat
   commit: fb3a3ce085e51b71b295b89ae0c3c54e4a9221d4
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-03-betrieb-ankerplaetze-und-gefahren
+  action: granted
+  at: '2026-12-25T16:11:16+00:00'
+  by: chat
+  commit: 9a90029d68d7899915a0e0abcb6a9597ea032398
+  note: content_sha256=8997dea606f59d643928df63815fb7923118592de97c93727412f481d7906af3
+- kind: section
+  id: sec-05-03-verkehr-reede-und-oertliche-beschraenkungen
+  action: granted
+  at: '2026-12-25T16:11:16+00:00'
+  by: chat
+  commit: 9a90029d68d7899915a0e0abcb6a9597ea032398
+  note: content_sha256=275b4fc9b13deb37a5c4b0cbfd1220f889488de6faee2b883b55db122cd18921
