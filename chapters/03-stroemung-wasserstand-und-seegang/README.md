@@ -12,10 +12,10 @@ Die Wasserbewegungen im Revier beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Strom an der türkischen Südküste | `revision` |
-| 3.2 | Strom um Zypern | `revision` |
-| 3.3 | Gezeiten und Wasserstand | `revision` |
-| 3.4 | Seegang | `revision` |
+| 3.1 | Strom an der türkischen Südküste | `approved` |
+| 3.2 | Strom um Zypern | `approved` |
+| 3.3 | Gezeiten und Wasserstand | `approved` |
+| 3.4 | Seegang | `approved` |
 
 ## Kapitelstatus
 

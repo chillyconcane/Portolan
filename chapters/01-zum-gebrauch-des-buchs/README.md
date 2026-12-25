@@ -12,12 +12,10 @@ Aufbau, Grundlage, Einheiten und Grenzen des Buchs erklären.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage und Stand | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage und Stand | `approved` |
 | 1.3 | Einheiten und Richtungen | `revision` |
-| 1.4 | Ortsnamen | `revision` |
-| 1.5 | Was das Buch weglässt | `revision` |
-| 1.6 | Nicht zur Navigation | `revision` |
+| 1.4 | Was das Buch weglässt | `revision` |
 
 ## Kapitelstatus
 

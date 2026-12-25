@@ -12,9 +12,9 @@ Die Wind- und Wetterlage so beschreiben, dass der Skipper Tagesetappen danach pl
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Türkische Südküste | `revision` |
-| 2.2 | Zypern | `revision` |
-| 2.3 | Sicht | `revision` |
+| 2.1 | Türkische Südküste | `approved` |
+| 2.2 | Zypern | `approved` |
+| 2.3 | Sicht | `approved` |
 
 ## Kapitelstatus
 
