@@ -115,7 +115,7 @@ structure:
     public: true
     title: 'Wind um Korsika: Mistral, Libeccio und Tramontane'
     path: chapters/02-wind-um-korsika-mistral-libeccio-und-tramontane
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: true
@@ -145,7 +145,7 @@ structure:
     public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-gezeiten-und-wasserstand
       public: true
@@ -197,7 +197,7 @@ structure:
     public: true
     title: Formalitäten in Frankreich
     path: chapters/05-formalitaeten-in-frankreich
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: true

@@ -2,11 +2,11 @@
 id: sec-05-03-einreise-und-papiere
 number: '5.3'
 title: Einreise und Papiere
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Einreise und Papiere
