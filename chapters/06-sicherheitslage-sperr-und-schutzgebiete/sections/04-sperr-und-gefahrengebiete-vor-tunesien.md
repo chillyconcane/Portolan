@@ -2,11 +2,11 @@
 id: sec-06-04-sperr-und-gefahrengebiete-vor-tunesien
 number: '6.4'
 title: Sperr- und Gefahrengebiete vor Tunesien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.4 Sperr- und Gefahrengebiete vor Tunesien

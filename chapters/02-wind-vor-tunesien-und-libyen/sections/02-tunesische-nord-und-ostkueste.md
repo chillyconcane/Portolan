@@ -2,11 +2,11 @@
 id: sec-02-02-tunesische-nord-und-ostkueste
 number: '2.2'
 title: Tunesische Nord- und Ostküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.2 Tunesische Nord- und Ostküste

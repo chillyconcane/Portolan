@@ -2,11 +2,11 @@
 id: sec-03-04-flachwasser-im-golf-von-gabes
 number: '3.4'
 title: Flachwasser im Golf von Gabès
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.4 Flachwasser im Golf von Gabès

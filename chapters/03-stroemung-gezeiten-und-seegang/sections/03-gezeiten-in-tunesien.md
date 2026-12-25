@@ -2,11 +2,11 @@
 id: sec-03-03-gezeiten-in-tunesien
 number: '3.3'
 title: Gezeiten in Tunesien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.3 Gezeiten in Tunesien

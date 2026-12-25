@@ -2,11 +2,11 @@
 id: sec-03-05-stroemung-und-wasserstand-vor-libyen
 number: '3.5'
 title: Strömung und Wasserstand vor Libyen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.5 Strömung und Wasserstand vor Libyen

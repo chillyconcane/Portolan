@@ -2,11 +2,11 @@
 id: sec-03-02-stroemung-an-der-tunesischen-nordkueste
 number: '3.2'
 title: Strömung an der tunesischen Nordküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.2 Strömung an der tunesischen Nordküste

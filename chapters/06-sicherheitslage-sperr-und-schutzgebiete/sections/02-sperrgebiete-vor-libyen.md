@@ -2,11 +2,11 @@
 id: sec-06-02-sperrgebiete-vor-libyen
 number: '6.2'
 title: Sperrgebiete vor Libyen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.2 Sperrgebiete vor Libyen

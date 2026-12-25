@@ -2,11 +2,11 @@
 id: sec-05-04-ueberfuehrung-zwischen-tunesien-und-aegypten
 number: '5.4'
 title: Überführung zwischen Tunesien und Ägypten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.4 Überführung zwischen Tunesien und Ägypten

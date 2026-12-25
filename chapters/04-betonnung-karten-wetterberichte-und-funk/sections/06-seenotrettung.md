@@ -2,11 +2,11 @@
 id: sec-04-06-seenotrettung
 number: '4.6'
 title: Seenotrettung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.6 Seenotrettung

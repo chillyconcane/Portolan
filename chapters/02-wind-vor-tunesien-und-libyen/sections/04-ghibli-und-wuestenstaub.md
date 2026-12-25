@@ -2,11 +2,11 @@
 id: sec-02-04-ghibli-und-wuestenstaub
 number: '2.4'
 title: Ghibli und Wüstenstaub
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.4 Ghibli und Wüstenstaub

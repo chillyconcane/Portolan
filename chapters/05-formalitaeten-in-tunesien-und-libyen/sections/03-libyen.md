@@ -2,11 +2,11 @@
 id: sec-05-03-libyen
 number: '5.3'
 title: Libyen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.3 Libyen
