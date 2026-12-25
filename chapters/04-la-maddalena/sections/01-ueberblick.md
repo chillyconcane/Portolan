@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: La Maddalena und die Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 La Maddalena und die Reede
 
@@ -34,7 +34,7 @@ Die Nordspitze Punta Marginetto ist niedrig. Die Bucht Stagno Torto dicht südwe
 
 #### Reede und Hafen
 
-Die Rada di La Maddalena liegt zwischen der Südküste der Isola La Maddalena und der Nordwestküste von Santo Stefano; die Stadt liegt an ihrer Nordseite. Den Hafen nutzen vor allem kleine Fahrzeuge, Küstenschiffe und Ro-Ro-Fähren. Die beiden Hauptkais sind 280 m und 154 m lang und haben 6,4 m.
+Die Rada di La Maddalena liegt zwischen der Südküste der Isola La Maddalena und der Nordwestküste von Santo Stefano; die Stadt liegt an ihrer Nordseite. Den Hafen nutzen vor allem kleine Fahrzeuge, Küstenschiffe und Ro-Ro-Fähren. Die beiden Hauptkais sind 280 m und 154 m lang und haben 6,4 m. Yachten liegen nach OpenStreetMap im Porto Turistico in der Cala Gavetta, in der Marina Medaglie d'Oro westlich davon und im Porto Arsenale an der Ostseite der Insel gegenüber Caprera.
 
 Die Reede hat guten Haltegrund, ist aber gegen Westen offen. Westwind herrscht vor und weht hier am heftigsten; ziehen über der Küste Korsikas dunkler Himmel und Wolken auf, ist mit starkem Westwind zu rechnen. Bei starkem Westwind setzt der Strom mit bis zu 4 kn nach Osten. Die Reede ist Handelsschiffen und kleinen italienischen Kriegsschiffen vorbehalten; mehrere Festmachertonnen gehören der Marine. Vermessungen von 2013 zeigen erheblich veränderte Tiefen, stellenweise nur 2 m.
 
@@ -50,9 +50,9 @@ Im Hafen gibt es keine Lotsen; großen Fahrzeugen ohne Ortskenntnis wird ein Ort
 
 #### Nationalpark und Sommerregeln
 
-Für Navigation in den Nationalparkgewässern verlangt die Parkverwaltung eine Berechtigung und das zugehörige Ticket. Die konkrete Zone und erlaubte Tätigkeit bleiben zusätzlich maßgeblich; ein Ticket hebt lokale Verbote nicht auf.
+Wer in den Gewässern des Nationalparks fährt, festmacht oder ankert, braucht das Ticket des Parks; Gebühren und Bezahlung stehen im Grundlagenband (5.5). Das Ticket hebt die Verbote der einzelnen Zonen nicht auf. Die Parkgrenzen stehen in der Seekarte, die Zonen im Plan des Parks; welche Ankerbucht in welcher Zone liegt, ist nicht belegt (Stand 12/2026).
 
-Im Sommer gilt zusätzlich die Verordnung 33/2026 der Capitaneria di porto La Maddalena vom 2. April 2026, versuchsweise für die Saisons 2026 und 2027, jeweils vom 1. Juni bis 30. September. Sie gilt in den Gewässern des Nationalparks und unmittelbar angrenzend. Bis 500 m von der Küste sind 7 kn erlaubt, zwischen 500 und 1000 m 10 kn, in Verdrängerfahrt. Geankert wird nur auf Sand oder Schlick, nie auf Posidonia oder anderen empfindlichen Lebensräumen; in den Korridoren nach Anlage 1 der Verordnung ist Ankern verboten, damit Rettungsfahrzeuge durchkommen. Die Bojenfelder regelt der Park. Fester und flüssiger Abfall sowie Schwarz- und Grauwasser dürfen nicht ins Meer gelangen. Wer über Nacht vor Anker bleiben will und keinen Fäkalientank hat, merkt das spätestens am Morgen. Eine ausdrückliche Tankpflicht für Ankerlieger nennt die Zusammenfassung des Parks nicht. Verstöße ahndet die Capitaneria nach Codice della navigazione und Codice della nautica da diporto.
+Im Sommer gilt zusätzlich die Verordnung 33/2026 der Capitaneria di porto La Maddalena vom 2. April 2026, versuchsweise für die Saisons 2026 und 2027, jeweils vom 1. Juni bis 30. September. Sie gilt in den Gewässern des Nationalparks und unmittelbar angrenzend. Bis 500 m von der Küste sind 7 kn erlaubt, zwischen 500 und 1000 m 10 kn, in Verdrängerfahrt. Pub. 131 (2025) nennt für den Seebezirk noch den Zeitraum Mai bis Oktober; maßgeblich ist die neuere Verordnung. Geankert wird nur auf Sand oder Schlick, nie auf Posidonia oder anderen empfindlichen Lebensräumen; in den Korridoren nach Anlage 1 der Verordnung ist Ankern verboten, damit Rettungsfahrzeuge durchkommen. Die Bojenfelder regelt der Park. Fester und flüssiger Abfall sowie Schwarz- und Grauwasser dürfen nicht ins Meer gelangen. Eine ausdrückliche Tankpflicht für Ankerlieger ist nicht belegt (Stand 12/2026); ohne Fäkalientank ist ein Ankeraufenthalt über Nacht damit kaum möglich. Verstöße ahndet die Capitaneria nach Codice della navigazione und Codice della nautica da diporto.
 
 ### Santo Stefano
 
@@ -65,7 +65,3 @@ Die Reede zwischen der Ostseite von Santo Stefano und dem Südteil der Westseite
 #### Feuer
 
 Feuer (alle Stand 2025): Richtfeuer Guardia Vecchia, Unterfeuer Iso G 2s, Feuerhöhe 50 m, Tragweite 8 sm, Oberfeuer 869 m in 014° Oc G 4s, Feuerhöhe 150 m, Tragweite 8 sm; Secca di Mezzo Passo Fl(2) W 6s, Feuerhöhe 7 m, Tragweite 5 sm; Secca del Palau VQ(6)+LFl W 10s, Feuerhöhe 8 m, Tragweite 5 sm, Ostgrenze Fl Y 5s, Feuerhöhe 6 m, Tragweite 4 sm; Punta Tegge Fl R 4s, Feuerhöhe 4 m, Tragweite 3 sm; Punta Villamarina auf Santo Stefano Fl G 4s, Feuerhöhe 14 m, Tragweite 4 sm; Einfahrt Cala Gavetta Fl G 3s, Feuerhöhe 7 m, Tragweite 3 sm; Mole, neuer Kopf Fl R 3s, Feuerhöhe 6 m, Tragweite 3 sm.
-
-### Zeitraum der Geschwindigkeitsgrenzen
-
-Die Sailing Directions (Pub. 131, Ausgabe 2025) nennen für den ganzen Seebezirk einen Zeitraum von Mai bis Oktober. Maßgeblich ist die neuere Verordnung 33/2026, die für den Park und die angrenzenden Gewässer vom 1. Juni bis 30. September gilt.

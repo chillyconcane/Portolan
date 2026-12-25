@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Straße von Bonifacio und La Maddalena: Kapitel 1 – Die Straße von Bonifacio; Kapitel 2 – Santa Teresa Gallura und Capo Testa; Kapitel 3 – Palau, Porto Pozzo und Porto Liscia; Kapitel 4 – La.'
-  description: 'Straße von Bonifacio und La Maddalena: Kapitel 1 – Die Straße von Bonifacio; Kapitel 2 – Santa Teresa Gallura und Capo Testa; Kapitel 3 – Palau, Porto Pozzo und Porto Liscia; Kapitel 4 – La Maddalena; Kapitel 5 – Caprera, Spargi und Budelli; Kapitel 6 – Golf von Arzachena. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Straße von Bonifacio und Archipel La Maddalena: Durchfahrt und Meldesystem, Santa Teresa Gallura, Palau, La Maddalena, die Inseln im Nationalpark und der Golf von Arzachena.'
+  description: 'Der Band beschreibt die Straße von Bonifacio und den Archipel von La Maddalena. Er erklärt Wind, Strom, Durchfahrt bei Tag und Nacht und das Meldesystem in der Meerenge, Santa Teresa Gallura und Capo Testa, die Buchten Porto Pozzo, Porto Liscia und Porto Puddu, Palau, die Reede und den Hafen von La Maddalena mit den Sommerregeln der Verordnung 33/2026, die Inseln Caprera, Spargi, Budelli, Razzoli und Santa Maria im Nationalpark sowie den Golf von Arzachena mit Cannigione. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Die Straße von Bonifacio
     path: chapters/01-die-strasse-von-bonifacio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Santa Teresa Gallura und Capo Testa
     path: chapters/02-santa-teresa-gallura-und-capo-testa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Palau, Porto Pozzo und Porto Liscia
     path: chapters/03-palau-porto-pozzo-und-porto-liscia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: La Maddalena
     path: chapters/04-la-maddalena
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -124,7 +124,7 @@ structure:
     public: true
     title: Caprera, Spargi und Budelli
     path: chapters/05-caprera-spargi-und-budelli
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -134,7 +134,7 @@ structure:
     public: true
     title: Golf von Arzachena
     path: chapters/06-golf-von-arzachena
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Porto Pozzo, Porto Liscia und Palau
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Porto Pozzo, Porto Liscia und Palau
 
@@ -42,7 +42,7 @@ Porto Liscia ist der beste Ankerplatz dieses Küstenabschnitts. Die Einfahrt lie
 
 ### Porto Puddu
 
-Porto Puddu, auch Porto Pollo, öffnet sich dicht östlich der Penisola Cavalli, die mit ihrem vorgelagerten Inselchen und den Klippen zugleich die Einfahrt von Porto Liscia im Osten begrenzt. Geankert wird auf 8 m über Seegras. Ein Feuer ist für die Bucht nicht verzeichnet.
+Porto Puddu, auch Porto Pollo, öffnet sich dicht östlich der Penisola Cavalli, die mit ihrem vorgelagerten Inselchen und den Klippen zugleich die Einfahrt von Porto Liscia im Osten begrenzt. Geankert wird auf 8 m über Seegras. Ein Feuer ist für die Bucht nicht verzeichnet. Der Ort Porto Pollo liegt nach OpenStreetMap um 41°11,0′N 9°19,5′E (Übersichtspunkt).
 
 ### Punta Sardegna
 
@@ -50,7 +50,7 @@ Punta Sardegna, hoch und felsig, liegt 7 sm südöstlich von Punta Falcone und t
 
 ### Palau
 
-Palau liegt an der Westseite einer Bucht zwischen Punta Palau und Punta Nera, 0,6 sm südöstlich. Vor dem Ort, 0,3 sm südsüdöstlich von Punta Palau, liegt ein Pier mit 7 m. Von Punta Nera zieht eine Untiefe mit mindestens 1,4 m nach Westnordwest; sie ist durch eine Leuchtbake bezeichnet.
+Palau liegt an der Westseite einer Bucht zwischen Punta Palau und Punta Nera, 0,6 sm südöstlich. Vor dem Ort, 0,3 sm südsüdöstlich von Punta Palau, liegt ein Pier mit 7 m. Von Punta Nera zieht eine Untiefe mit mindestens 1,4 m nach Westnordwest; sie ist durch eine Leuchtbake bezeichnet. Den Yachthafen verzeichnet OpenStreetMap als Porto Turistico Palau (um 41°10,8′N 9°23,2′E, Übersichtspunkt).
 
 #### Feuer
 

@@ -8,7 +8,10 @@ befunde:
     33/2026 Juni bis September im Park und angrenzend.'
   richtung: Geltende Verordnung der Capitaneria La Maddalena prüfen und Zeitraum im Text vereinheitlichen.
   status: erledigt
-  quelle: 'Q7/E12 24.12.2026: Verordnung 33/2026 (Capitaneria La Maddalena, 02.04.2026; Mitteilung des Parks lamaddalenapark.it vom 03.04.2026): gilt 01.06. bis 30.09. in den Gewässern des Parks und angrenzend, 7 kn bis 500 m, 10 kn von 500 bis 1000 m in Verdrängerfahrt. Pub. 131 (2025) nennt Mai bis Oktober für den ganzen Seebezirk; Text folgt der Verordnung und vermerkt den Unterschied.'
+  quelle: 'Q7/E12 24.12.2026: Verordnung 33/2026 (Capitaneria La Maddalena, 02.04.2026; Mitteilung des Parks lamaddalenapark.it
+    vom 03.04.2026): gilt 01.06. bis 30.09. in den Gewässern des Parks und angrenzend, 7 kn bis 500 m, 10 kn von 500 bis 1000
+    m in Verdrängerfahrt. Pub. 131 (2025) nennt Mai bis Oktober für den ganzen Seebezirk; Text folgt der Verordnung und vermerkt
+    den Unterschied.'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -23,8 +26,10 @@ befunde:
   schweregrad: gering
   befund: Yachthäfen und Liegeplätze in La Maddalena (u. a. Cala Gavetta) und die Marina Palau sind ohne Daten zu Plätzen,
     Tiefen und Kontakt.
-  richtung: 'Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.8) beschreibt in La Maddalena nur die beiden Handelskais; Yachthäfen, Plätze, Tiefen und Kontakte liegen in keiner vorhandenen amtlichen Quelle vor.'
+  richtung: 'Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11):
+    Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.8) beschreibt in La Maddalena nur die beiden Handelskais; Yachthäfen,
+    Plätze, Tiefen und Kontakte liegen in keiner vorhandenen amtlichen Quelle vor.'
   status: entschieden
 - id: b-004
   abschnitt: sec-05-01-ueberblick
@@ -32,8 +37,12 @@ befunde:
   schweregrad: wesentlich
   befund: Nationalparkzonen, Bojenfelder und Genehmigungen nur allgemein beschrieben; Karten 2013 laut Quelle ungenau.
   richtung: Aktuelle Zonenkarte und Regeln des Parco Nazionale Arcipelago di La Maddalena einarbeiten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.1: Ticket, Verordnung 33/2026 und Zeitraum zusammengeführt, Verweis auf Grundlagenband 5.5 und
+    6.1; Zuordnung der Ankerbuchten zu den Zonen und Tankpflicht im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet
+    (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde
+    in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der
+    Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-005
   abschnitt: sec-06-01-ueberblick
   art: fakt
@@ -41,5 +50,9 @@ befunde:
   befund: Abschnitt knapp; Hafen Cannigione im Golf und Liegeplätze nicht beschrieben, Porto Puddu und Liscia di Vacca ohne
     Position.
   richtung: Hafen und Positionen aus weiterer Quelle ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 6.1: Cannigione, Cala Bitta, Poltu Quatu und Liscia di Vacca mit OpenStreetMap-Übersichtspunkten
+    ergänzt (Entscheidung E7), Porto Puddu in 3.1; Liegeplätze, Tiefen und UKW-Kanal im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben
+    (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt
+    ohne Zahlen, Browser-Nachlauf nötig.'
