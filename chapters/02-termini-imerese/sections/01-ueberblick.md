@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Termini Imerese
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Termini Imerese
 
@@ -36,11 +36,11 @@ Termini Imerese (37°59′N 13°42′E) zieht sich in Terrassen einen steilen Ha
 
 Den Hafen schützen im N die Diga Foranea, die 0,7 sm nach E reicht und verlängert wird (Stand 2024), und im S der Molo Sottoflutto. Die Einfahrt hat 7 m Wasser, der Hafen versandet aber. Gegen Wind aus N und W liegt er geschützt, nach E ist er offen und bei starkem Wind aus SE und E mitunter unsicher. Aus den Bergen fallen gelegentlich starke Südwestböen, die im Becken aber kaum See aufwerfen. Der Strom setzt hier meist nach W; starker Westwind kehrt ihn um, und außen am Wellenbrecher wurde ein starker Strom nach SE beobachtet, der in den Hafen läuft.
 
-Der Hafen ist auf UKW-Kanal 16 zu erreichen, der örtliche Lotse auf Kanal 12. Vor dem Ankern auf der Reede meldet man sich auf Kanal 16; die ausgewiesenen Reedeplätze nordöstlich bis nordnordwestlich des Hafens liegen auf weichem Schlick, aber voll offen gegen Ostwind, und sind Tankern und Frachtern zugewiesen (Stand 2025). Vor der Küste bei Termini Imerese reichen Ankerverbotsflächen bis etwa 2 sm hinaus. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Der Hafen ist auf UKW-Kanal 16 zu erreichen, der örtliche Lotse auf Kanal 12. Vor dem Ankern auf der Reede meldet man sich auf Kanal 16; die ausgewiesenen Reedeplätze nordöstlich bis nordnordwestlich des Hafens liegen auf weichem Schlick, aber voll offen gegen Ostwind, und sind Tankern und Frachtern zugewiesen (Stand 2025). Vor der Küste bei Termini Imerese reichen Ankerverbotsflächen bis etwa 2 sm hinaus. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 ### San Nicola l'Arena
 
-San Nicola l'Arena (38°01′N 13°37′E) liegt 1 sm südöstlich von Capo Grosso, das einen eckigen Turm trägt. Vor dem Dorf stehen eine Burg mit Turm und 0,6 sm ostsüdöstlich ein auffälliger Friedhof; ein kleiner Hafen liegt hinter Molen. Westlich davon sind Casteldaccia mit einer großen grauen Kirche, Altavilla Milicia auf einem flachen Ölbaumhügel und der niedrige, eckige Torre Colonna an der Küste gute Landmarken. Liegeplätze sind hier noch nicht beschrieben.
+San Nicola l'Arena (38°01′N 13°37′E) liegt 1 sm südöstlich von Capo Grosso, das einen eckigen Turm trägt. Vor dem Dorf stehen eine Burg mit Turm und 0,6 sm ostsüdöstlich ein auffälliger Friedhof; ein kleiner Hafen liegt hinter Molen. Westlich davon sind Casteldaccia mit einer großen grauen Kirche, Altavilla Milicia auf einem flachen Ölbaumhügel und der niedrige, eckige Torre Colonna an der Küste gute Landmarken. Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Porto di Spagna
 
@@ -48,9 +48,9 @@ Torre Solanto, ein markantes Kastell, steht auf einem Kap 1 sm südlich von Port
 
 ### Porticello
 
-Porticello liegt 1,5 sm südlich von Capo Zafferano vor einem kleinen Hafen hinter zwei Molen. Etwa 1 sm östlich des Ortes liegt der überspülte Fels Scoglio Formica auf einer kleinen Untiefe; er ist befeuert. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Porticello liegt 1,5 sm südlich von Capo Zafferano vor einem kleinen Hafen hinter zwei Molen. Etwa 1 sm östlich des Ortes liegt der überspülte Fels Scoglio Formica auf einer kleinen Untiefe; er ist mit einer schwarzen Einzelgefahrenbake mit roten Bändern bezeichnet. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
-Außenmole, Kopf Feuer: Fl G 3s, 6 m, 5 sm (Stand 2025).
+Scoglio Formica Feuer: Fl(2) W 6s, 2 m, 3 sm. Außenmole, Kopf Feuer: Fl G 3s, 6 m, 5 sm (Stand 2025).
 
 ### Capo Zafferano
 
