@@ -28,7 +28,7 @@ approvals:
 
 ### Üçağız
 
-Üçağız und Kaleköy (Simena) liegen an der geschützten Wasserfläche hinter Kekova Adası, Kaleköy unter seiner Burg gegenüber der Insel, Üçağız in der Bucht nordwestlich davon. Man erreicht sie durch den Durchgang zwischen Insel und Festland mit 7 bis 42 m Wassertiefe und gutem Ankergrund. Üçağız, das antike Teimiussa, ist über die Straße angebunden. Festgemacht wird nach örtlichen Angaben (nicht amtlich) an den Stegen der Restaurants oder vor Anker mit Leine an Land; Tiefen vor den Stegen sind amtlich nicht verzeichnet.
+Üçağız und Kaleköy (Simena) liegen an der geschützten Wasserfläche hinter Kekova Adası, Kaleköy unter seiner Burg gegenüber der Insel, Üçağız in der Bucht nordwestlich davon. Man erreicht sie durch den Durchgang zwischen Insel und Festland mit 7 bis 42 m Wassertiefe und gutem Ankergrund. Üçağız, das antike Teimiussa, ist über die Straße angebunden. Festgemacht wird nach örtlichen Angaben (nicht amtlich) an den Stegen der Restaurants oder vor Anker mit Leine an Land; Tiefen vor den Stegen sind nicht belegt (Stand 12/2026).
 
 Die Küste gehört zum Besonderen Umweltschutzgebiet Kaş-Kekova, das seit 1990 besteht; die allgemeinen Regeln stehen im Grundlagenband. Über der versunkenen Stadt am Nordufer von Kekova Adası sind nach örtlichen Angaben Ankern, Stoppen, Baden und Tauchen verboten; Boote passieren dort langsam, die Küstenwache kontrolliert, Drohnen sind im ganzen Schutzgebiet untersagt. Eine Verfügung des Gouverneurs von Antalya vom 19.10.2026 (Nr. 2026/10) verlangt nach Presseberichten, in empfindlichen Kekova-Buchten zum Schutz der Seegraswiesen auf das Ankern zu verzichten und Bojen zu nutzen. Den Wortlaut erfragt man vor Ort.
 

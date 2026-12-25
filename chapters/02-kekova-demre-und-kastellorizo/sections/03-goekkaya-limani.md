@@ -28,6 +28,6 @@ Kleine offene Bucht zwischen Kum Burnu und Kekova Adası, von hohen Bergen umgeb
 
 ### Gökkaya Limanı
 
-Der Gökkaya Limanı (36°12′N 29°55′E) ist eine kleine, offene Bucht zwischen hohen, rauen Bergen. Man läuft zwischen dem Kum Burnu, der eine Burgruine trägt, und der Ostspitze von Kekova Adası im Westsüdwesten ein; das Feuer dort zeigt Fl W 5s, 35 m, 9 sm (Stand 2025). Flachgehende Fahrzeuge mit Ortskenntnis finden in der Bucht Schutz, der Ankergrund hält aber schlecht.
+Der Gökkaya Limanı (36°12′N 29°55′E) ist eine kleine, offene Bucht zwischen hohen, rauen Bergen. Man läuft zwischen dem Kum Burnu und Kekova Adası ein, die im Westsüdwesten liegt; das Feuer auf der Ostspitze der Insel zeigt Fl W 5s, 35 m, 9 sm (Stand 2025). Flachgehende Fahrzeuge mit Ortskenntnis finden in der Bucht Schutz, der Ankergrund hält aber schlecht.
 
-Die Bucht liegt im Schutzgebiet Kaş-Kekova. Nach örtlichen Angaben (nicht amtlich) ist sie neben Tersane und der Aquarium-Bucht eine der Badebuchten des Gebiets; das Bade- und Ankerverbot gilt über den Ruinen der versunkenen Stadt, nicht hier. Die Verfügung des Gouverneurs zum Ankern in empfindlichen Buchten (Abschnitt 2.2) gilt auch für diese Bucht. Tiefen und Hindernisse in der Zufahrt sind amtlich nicht verzeichnet.
+Die Bucht liegt im Schutzgebiet Kaş-Kekova. Nach örtlichen Angaben (nicht amtlich) ist sie neben Tersane und der Aquarium-Bucht eine der Badebuchten des Gebiets; das Bade- und Ankerverbot gilt über den Ruinen der versunkenen Stadt, nicht hier. Die Verfügung des Gouverneurs zum Ankern in empfindlichen Buchten (Abschnitt 2.2) gilt auch für diese Bucht. Tiefen und Hindernisse in der Zufahrt sind nicht belegt (Stand 12/2026).

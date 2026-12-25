@@ -24,7 +24,7 @@ Hohes Gebirge Sandak Dağı 7 sm landeinwärts; Yedi Burunlar mit sieben Kaps un
 
 ## Manuskript
 
-Vom İblis Burnu, der östlichen Eingangsspitze des Golfs von Fethiye, bis Kaş ist die Küste steil und fällt fast überall unmittelbar in tiefes Wasser. Zwischen dem İblis Burnu und dem Yedi Burnu Başı schneiden mehrere kleine Buchten ein.
+Vom İblis Burnu, der östlichen Eingangsspitze des Golfs von Fethiye, bis Kaş ist die Küste steil und fällt fast überall unmittelbar in tiefes Wasser. Auf dem İblis Burnu (36°32,6′N 29°00,5′E) zeigt ein weißer Gitterpylon Fl(2) W 5s, 23 m, 10 sm (Stand 2025). Zwischen dem İblis Burnu und dem Yedi Burnu Başı schneiden mehrere kleine Buchten und Einschnitte ein.
 
 ### Yedi Burunlar
 
