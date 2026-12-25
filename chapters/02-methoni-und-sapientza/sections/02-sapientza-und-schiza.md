@@ -2,11 +2,11 @@
 id: sec-02-02-sapientza-und-schiza
 number: '2.2'
 title: Sapientza und Schiza
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Sapientza und Schiza
 

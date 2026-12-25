@@ -84,7 +84,7 @@ structure:
     public: true
     title: Pylos und die Bucht von Navarino
     path: chapters/01-pylos-und-die-bucht-von-navarino
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Methoni und Sapientza
     path: chapters/02-methoni-und-sapientza
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -110,9 +110,9 @@ structure:
       path: chapters/02-methoni-und-sapientza/sections/02-sapientza-und-schiza.md
   - id: ch-03-koroni
     public: true
-    title: Koroni
+    title: Koroni und die Westküste des Messenischen Golfs
     path: chapters/03-koroni
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -120,13 +120,13 @@ structure:
       path: chapters/03-koroni/sections/01-ueberblick.md
     - id: sec-03-02-nemi-und-suedliches-vorfeld
       public: false
-      title: Westküste des Golfs von Akritas bis Pamisos
+      title: Westküste des Messenischen Golfs bis zum Pamisos
       path: chapters/03-koroni/sections/02-nemi-und-suedliches-vorfeld.md
   - id: ch-04-kalamata
     public: true
     title: Kalamata
     path: chapters/04-kalamata
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -134,13 +134,13 @@ structure:
       path: chapters/04-kalamata/sections/01-ueberblick.md
     - id: sec-04-02-ankern-und-versandung
       public: false
-      title: Ankern und Versandung
+      title: Reede, Versandung und Winde im Golf
       path: chapters/04-kalamata/sections/02-ankern-und-versandung.md
   - id: ch-05-die-mani-bis-kap-tenaro
     public: true
     title: Die Mani bis Kap Tenaro
     path: chapters/05-die-mani-bis-kap-tenaro
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

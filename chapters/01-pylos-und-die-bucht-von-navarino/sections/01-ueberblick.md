@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: 'Bucht von Navarino: Zugang und Orientierung'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Bucht von Navarino: Zugang und Orientierung
 
@@ -36,10 +36,10 @@ Die felsige, kahle Insel steigt nahe ihrem Nordende auf 150 m. Steile weiße Kli
 
 ### Pylos-Felsen und Kap Varela
 
-Man läuft zwischen dem Felsinselchen Pylos und Kap Varela, 1 sm südsüdöstlich, in die Bucht ein. Das Inselchen Pylos, 37 m hoch, liegt dicht südlich der Südspitze von Sfaktiria; nahe seinem Nordende ist es durchbrochen, das Loch sieht aus wie ein Torbogen. An seiner Südostseite steht das Feuer Fl(2)W 10 s, Feuerhöhe 32 m, Tragweite 9 sm, dicht nördlich davon ein auffälliges Denkmal (Stand 2025). In der südlichen Anfahrt, etwa 1 sm westsüdwestlich von Kap Varela, liegen Untiefen mit 11 m.
+Man läuft zwischen dem Felsinselchen Pylos und dem 1 sm südsüdöstlich davon gelegenen Kap Varela in die Bucht ein. Das Inselchen Pylos, 37 m hoch, liegt dicht südlich der Südspitze von Sfaktiria; nahe seinem Nordende ist es durchbrochen, das Loch sieht aus wie ein Torbogen. An seiner Südostseite steht das Feuer Fl(2)W 10 s, Feuerhöhe 32 m, Tragweite 9 sm, dicht nördlich davon ein auffälliges Denkmal (Stand 2025). In der südlichen Anfahrt, etwa 1 sm westsüdwestlich von Kap Varela, liegen Untiefen mit 11 m.
 
 Der Likodimos, 959 m hoch und 8 sm östlich von Pylos, ist von See aus gut zu erkennen. Dicht westlich von Pylos steht die Burg Neokastro; ihre Westseite trägt Fl.G 3 s, Feuerhöhe 15 m, Tragweite 6 sm (Stand 2025).
 
 ### Chelonisi und Sfaktirias Xera
 
-Das 7 m hohe Inselchen Chelonisi liegt im Nordteil der Bucht, 1,6 sm nördlich von Pylos, mit dem Feuer Fl.WR 3 s, Feuerhöhe 11 m (Stand 2025). 0,7 sm westnordwestlich davon liegt im Nordwestteil der Bucht die flache Untiefe Sfaktirias Xera. Der Nordteil der Bucht ist unrein.
+Das 7 m hohe Inselchen Chelonisi liegt im Nordteil der Bucht, 1,6 sm nördlich von Pylos, mit dem Feuer Fl.WR 3 s, Feuerhöhe 11 m, Tragweite weiß 4 sm, rot 3 sm (Stand 2025). 0,7 sm westnordwestlich davon liegt im Nordwestteil der Bucht die flache Untiefe Sfaktirias Xera. Der Nordteil der Bucht ist unrein.

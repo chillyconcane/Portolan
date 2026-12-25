@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Koroni und Kap Livadies
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Koroni und Kap Livadies
 
@@ -34,4 +34,4 @@ Das markante Kap liegt 6,5 sm nordöstlich von Kap Akritas an der Westseite des 
 
 ### Koroni
 
-Der Ort liegt an der Nordseite des Kaps vor einem kleinen Hafen, den ein Wellenbrecher schützt. Am Wellenbrecher beträgt die Wassertiefe 1,8 bis 5,5 m. Der Molenkopf zeigt Fl.R 1,5 s, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025). Etwa 0,5 sm nordöstlich des Wellenbrecherkopfs ankert man auf 14 bis 18 m Schlick.
+Der Ort liegt an der Nordseite des Kaps vor einem kleinen Hafen, den ein Wellenbrecher schützt. Am Wellenbrecher beträgt die Wassertiefe 1,8 bis 5,5 m. Der Molenkopf zeigt Fl.R 1,5 s, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025). Etwa 0,5 sm nordöstlich des Wellenbrecherkopfs ankert man auf 14 bis 18 m Schlick. Liegeplätze und Versorgung im Hafen sind nicht belegt (Stand 12/2026).
