@@ -2,11 +2,11 @@
 id: sec-07-02-militaerische-sperr-und-uebungsgebiete
 number: '7.2'
 title: Militärische Sperr- und Übungsgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.2 Militärische Sperr- und Übungsgebiete

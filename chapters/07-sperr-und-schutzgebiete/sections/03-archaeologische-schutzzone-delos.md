@@ -2,11 +2,11 @@
 id: sec-07-03-archaeologische-schutzzone-delos
 number: '7.3'
 title: Archäologische Schutzzone Delos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.3 Archäologische Schutzzone Delos

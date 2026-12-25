@@ -2,11 +2,11 @@
 id: sec-06-07-wechsel-zwischen-griechenland-und-der-tuerkei
 number: '6.7'
 title: Wechsel zwischen Griechenland und der Türkei
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.7 Wechsel zwischen Griechenland und der Türkei

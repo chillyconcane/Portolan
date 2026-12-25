@@ -2,11 +2,11 @@
 id: sec-04-04-wasserstand
 number: '4.4'
 title: Wasserstand
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.4 Wasserstand

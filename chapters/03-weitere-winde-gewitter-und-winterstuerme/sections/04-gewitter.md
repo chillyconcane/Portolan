@@ -2,11 +2,11 @@
 id: sec-03-04-gewitter
 number: '3.4'
 title: Gewitter
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.4 Gewitter

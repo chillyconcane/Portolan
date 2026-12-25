@@ -2,11 +2,11 @@
 id: sec-05-01-betonnung
 number: '5.1'
 title: Betonnung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.1 Betonnung

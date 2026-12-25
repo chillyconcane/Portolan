@@ -2,11 +2,11 @@
 id: sec-04-03-kasos-und-karpathos-strasse-rhodos-gavdos
 number: '4.3'
 title: Kasos- und Karpathos-Straße, Rhodos, Gavdos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.3 Kasos- und Karpathos-Straße, Rhodos, Gavdos

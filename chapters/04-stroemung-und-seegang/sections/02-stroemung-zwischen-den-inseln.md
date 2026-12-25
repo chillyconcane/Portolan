@@ -2,11 +2,11 @@
 id: sec-04-02-stroemung-zwischen-den-inseln
 number: '4.2'
 title: Strömung zwischen den Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.2 Strömung zwischen den Inseln

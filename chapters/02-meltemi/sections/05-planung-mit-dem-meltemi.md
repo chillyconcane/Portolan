@@ -2,11 +2,11 @@
 id: sec-02-05-planung-mit-dem-meltemi
 number: '2.5'
 title: Planung mit dem Meltemi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.5 Planung mit dem Meltemi

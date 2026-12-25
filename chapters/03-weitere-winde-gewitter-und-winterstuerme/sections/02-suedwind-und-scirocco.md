@@ -2,11 +2,11 @@
 id: sec-03-02-suedwind-und-scirocco
 number: '3.2'
 title: Südwind und Scirocco
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.2 Südwind und Scirocco

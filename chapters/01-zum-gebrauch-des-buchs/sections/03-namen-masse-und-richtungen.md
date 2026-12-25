@@ -2,11 +2,11 @@
 id: sec-01-03-namen-masse-und-richtungen
 number: '1.3'
 title: Namen, Maße und Richtungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 1.3 Namen, Maße und Richtungen
