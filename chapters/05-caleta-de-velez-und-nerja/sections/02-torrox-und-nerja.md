@@ -33,7 +33,3 @@ Die Punta de Torrox (36°44′N 3°57′W) ist niedrig, das Hinterland steigt al
 ### Nerja
 
 Die Reede Fondeadero de Nerja (36°45′N 3°52′W) liegt vor der Stadt, 4 sm ostnordöstlich der Punta de Torrox. Man ankert auf 15 bis 20 m über Sand, in der Nähe liegt felsiger Grund. Die offene Reede ist kein allseitig geschützter Ankerplatz.
-
-### Küste ostwärts
-
-Zwischen der Punta de Torrox und der Punta del Río reichen mehrere Abwasserleitungen bis 0,8 sm seewärts. Mehrere kleine Buchten dazwischen bieten Ankergrund, verlangen aber Ortskenntnis.
