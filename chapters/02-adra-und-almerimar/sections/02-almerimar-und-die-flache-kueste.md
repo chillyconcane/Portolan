@@ -2,11 +2,11 @@
 id: sec-02-02-almerimar-und-die-flache-kueste
 number: '2.2'
 title: Almerimar und die flache Küste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Almerimar und die flache Küste
 

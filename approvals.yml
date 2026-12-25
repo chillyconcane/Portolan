@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: content_sha256=6a022e2762566565297048fb72014205c88f14358e8e4a447489e7d2041828dc
+- kind: section
+  id: sec-01-02-motril-und-sacratif
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: content_sha256=956639dea3257ded13d8066d7a8f4a9e779464a475f017179e01aad0e6774b5b
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: content_sha256=ebd15734348f26231951af9e82a0952d0db51d8b1b1ee85ac2b4f2b46913609c
+- kind: section
+  id: sec-02-02-almerimar-und-die-flache-kueste
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: content_sha256=f47865469b669a10c07e72a78ade470e4a1125ba92ce04c374a02cb6982b764b
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: content_sha256=29861a3c41837a63a6c366d7b23e8e09c5ba75ac6e5899cb065ff894ebb6e931
+- kind: section
+  id: sec-03-02-almeria-hafen-und-quellenfehler
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: content_sha256=368bc61fc5ca590ed9ec98e8907ece7171b6f4f96527f53dcaf12963671f7367
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: content_sha256=e69b3595aff2b4362c482c54ff3ccbc9227742dce16e0a0e50cb979e53490893
+- kind: section
+  id: sec-04-02-meeresschutz-und-fischereigebiet
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: content_sha256=b4d26f724a936b3c8c12cd46d8eafdbc99e90bd3d2ab8f5c918d75a82005c2c7
+- kind: chapter
+  id: ch-01-marina-del-este-und-motril
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-adra-und-almerimar
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-03-almeria
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-04-isla-de-alboran
+  action: granted
+  at: '2026-12-25T14:28:16+00:00'
+  by: chat
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

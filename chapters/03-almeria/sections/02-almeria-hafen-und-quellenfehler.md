@@ -2,11 +2,11 @@
 id: sec-03-02-almeria-hafen-und-quellenfehler
 number: '3.2'
 title: 'Almería: Hafen und Lotsen'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Almería: Hafen und Lotsen
 
