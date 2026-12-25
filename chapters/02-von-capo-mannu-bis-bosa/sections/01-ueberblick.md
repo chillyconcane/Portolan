@@ -51,7 +51,3 @@ Von Capo Mannu bis Capo Marargiu, 18 sm nördlich, ist die Küste zerklüftet un
 #### Feuer
 
 Feuer (alle Stand 2025): Capo San Marco Fl(2) W 10s, Feuerhöhe 57 m, Tragweite 22 sm; Isolotto Mal di Ventre Fl WR 6s, Feuerhöhe 26 m, Tragweite weiß 11 sm, rot 8 sm; Capo Mannu Fl(3) W 12s, Feuerhöhe 59 m, Tragweite 15 sm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
