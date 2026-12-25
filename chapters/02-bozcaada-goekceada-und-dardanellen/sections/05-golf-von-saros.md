@@ -36,7 +36,7 @@ Küçükkemikli Burnu (40°17′N 26°14′E), 14,7 sm NNE von Ilyasbaba Burnu, 
 
 Büyükkemikli Burnu (40°19′N 26°13′E) ist eine schmale Spitze am Westende eines 100 m hohen Küstenrückens, mit vorgelagertem Riff. Das Feuer steht auf einem 10 m hohen Bauwerk.
 
-Büyükkemikli Burnu Feuer: Fl W 5s, 14 m, 10 sm (Stand 2025).
+Büyükkemikli Burnu Feuer: Fl.W 5 s, 14 m, 10 sm (Stand 2025).
 
 ### Golf von Saros
 
@@ -58,7 +58,7 @@ Die kleine Bucht Ece Limanı schneidet 6 sm NE von Büyükkemikli Burnu in die S
 
 Die kleine Bucht Yıldız Koyu öffnet sich 19 sm NE von Ece Limanı an der schmalsten Stelle der Halbinsel Gelibolu. Dicht westlich liegen rote Kliffe; 5 sm SW steht auf einem Hügel eine Stadt mit mehreren Windmühlen. Bakla Burnu, 3 sm NE der Bucht, trägt ein Feuer; die Küste dazwischen besteht aus unregelmäßigen Kliffen, in der Mitte von flachem, sumpfigem Land unterbrochen.
 
-Bakla Burnu Feuer: Fl W 3s, 16 m, 12 sm (Stand 2025).
+Bakla Burnu Feuer: Fl.W 3 s, 16 m, 12 sm (Stand 2025).
 
 ### İbrice Burnu
 

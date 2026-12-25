@@ -16,7 +16,7 @@ Den Hafen Enez und die Küste bis zur Mündung der Meriç mit der Küstenbank un
 
 ## Kurzbeschreibung
 
-Enez mit befeuerten Wellenbrechern, Hafen nicht beschrieben; Meriç (Evros) mündet 8 sm NNW von Gremea Burnu, Grenze zu Griechenland; Küstenbank mit gefährlichen Wracks, viele Strandungen, 2,5 sm Abstand; Landeverbot.
+Enez mit befeuerten Wellenbrechern, Hafen nicht belegt (Stand 12/2026); Meriç (Evros) mündet 8 sm NNW von Gremea Burnu, Grenze zu Griechenland; Küstenbank mit gefährlichen Wracks, viele Strandungen, 2,5 sm Abstand; Landeverbot.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -28,9 +28,9 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 ### Enez
 
-Enez liegt an der Nordseite des Golfs von Saros nahe der Mündung der Meriç. Der Hafen hat einen West-, einen Nord- und einen Innenwellenbrecher mit Feuern. Tiefen, Liegeplätze und Abfertigung sind hier noch nicht beschrieben.
+Enez liegt an der Nordseite des Golfs von Saros nahe der Mündung der Meriç. Der Hafen hat einen West-, einen Nord- und einen Innenwellenbrecher mit Feuern. Tiefen, Liegeplätze und Abfertigung sind nicht belegt (Stand 12/2026).
 
-Enez, Westwellenbrecherkopf Feuer: Fl G 5s, 4 m, 7 sm. Nordwellenbrecherkopf Feuer: Fl R 5s, 6 m, 7 sm. Innenwellenbrecherkopf Feuer: Fl(2) R 4s, 8 m, 3 sm (Stand 2025).
+Enez, Westwellenbrecherkopf Feuer: Fl.G 5 s, 4 m, 7 sm. Nordwellenbrecherkopf Feuer: Fl.R 5 s, 6 m, 7 sm. Innenwellenbrecherkopf Feuer: Fl(2)R 4 s, 8 m, 3 sm (Stand 2025).
 
 ### Meriç
 

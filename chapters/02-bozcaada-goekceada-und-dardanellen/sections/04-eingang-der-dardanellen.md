@@ -36,18 +36,18 @@ Kumkale Burnu, die südwestliche Einfahrtsspitze der Dardanellen, liegt 6,5 sm N
 
 **Vorsicht:** Vor der Küste bei Kumkale Burnu reicht ein Gebiet, in dem das Befahren verboten ist, bis 0,4 sm nach NW; dort liegt auch ein kleines Marinesperrgebiet (Stand 2026). Die Grenzen zeigt die Seekarte.
 
-Kumkale Burnu Feuer: Fl(2) W 10s, 16 m, 18 sm (Stand 2025).
+Kumkale Burnu Feuer: Fl(2)W 10 s, 16 m, 18 sm (Stand 2025).
 
 ### Ilyasbaba Burnu
 
 Ilyasbaba Burnu (Mehmetçik, 40°02′N 26°11′E), die nordwestliche Einfahrtsspitze, liegt am Südwestende der 45 sm langen Halbinsel Gelibolu zwischen Dardanellen und Golf von Saros. Die Spitze besteht aus weißen, steilen Kliffen; das Feuer steht auf einem auffälligen, 25 m hohen Bauwerk und hat eine Radarantwortbake. 0,2 sm NE des Feuers steht das sehr auffällige britische Gefallenendenkmal, ein 21 m hoher Obelisk. Alçı Tepe, 5 sm NE des Feuers, ist ein einzelner, kegelförmiger Gipfel von 218 m und von See aus gut zu sehen. Vor der Westküste der Halbinsel setzt der Strom meist mit 1,5 kn nach NNW, abhängig vom vorherrschenden Wind. Knapp östlich der Spitze liegt der kleine Hafen Seddülbahir mit befeuerter Mole.
 
-Mehmetçik Burnu Feuer: Fl WR 5s, 50 m, W 19 sm, R 12 sm. Seddülbahir Feuer: Fl R 5s, 6 m, 5 sm. Nordmole Feuer: Fl G 5s, 8 m, 5 sm (Stand 2025).
+Mehmetçik Burnu Feuer: Fl.WR 5 s, 50 m, W 19 sm, R 12 sm. Seddülbahir Feuer: Fl.R 5 s, 6 m, 5 sm. Nordmole Feuer: Fl.G 5 s, 8 m, 5 sm (Stand 2025).
 
 ### Dardanellen
 
 Die Dardanellen (Çanakkale Boğazı, 40°01′N 26°12′E) führen von der Ägäis ins Marmarameer und weiter zum Schwarzen Meer. Der Eingang liegt zwischen Kumkale Burnu und Ilyasbaba Burnu, 2,5 sm NNW. Im Eingang setzt der Hauptstrom im Mittel mit 1,5 kn nach WSW und kann 3 kn erreichen; an der Südseite läuft er stärker, und entlang des Randes der Küstenbank vor Yenişehir Burnu mit beträchtlicher Kraft. Am Nordostende der Meerenge überspannt die Brücke 1915 Çanakkale die Dardanellen von 40°21,0′N 26°37,0′E auf der europäischen zu 40°19,9′N 26°39,2′E auf der asiatischen Seite; die Durchfahrtshöhe unter dem 2.023 m langen Mittelfeld beträgt 69,3 m.
 
-In der Anfahrt und in der Meerenge gilt ein Verkehrstrennungsgebiet. Seine seewärtige Grenze liegt etwa 10 sm WSW von Ilyasbaba Burnu; Fahrzeuge, die nach E zum Eingang laufen, bleiben südlich der Trennzone. Kleine Fahrzeuge, die von S auf der Küstenroute innen an den Tavşan Adaları vorbeikommen, können das Verkehrstrennungsgebiet nahe dem Eingang aufnehmen (Stand 1994). In den Dardanellen und im Bosporus gilt das Verkehrslenkungs- und Meldesystem TSVTS mit TUBRAP. Ein Lotse ist für die Durchfahrt nicht vorgeschrieben, wird wegen des starken Stroms und des dichten Verkehrs aber dringend empfohlen; am Südeingang steigt er vor dem Feuer Mehmetçik über (Stand 2026). Wie Sportboote die Meerenge durchfahren und sich melden, ist hier noch nicht beschrieben.
+In der Anfahrt und in der Meerenge gilt ein Verkehrstrennungsgebiet. Seine seewärtige Grenze liegt etwa 10 sm WSW von Ilyasbaba Burnu; Fahrzeuge, die nach E zum Eingang laufen, bleiben südlich der Trennzone. Kleine Fahrzeuge, die von S auf der Küstenroute innen an den Tavşan Adaları vorbeikommen, können das Verkehrstrennungsgebiet nahe dem Eingang aufnehmen (Stand 1994). In den Dardanellen und im Bosporus gilt das Verkehrslenkungs- und Meldesystem TSVTS mit TUBRAP. Ein Lotse ist für die Durchfahrt nicht vorgeschrieben, wird wegen des starken Stroms und des dichten Verkehrs aber dringend empfohlen; am Südeingang steigt er vor dem Feuer Mehmetçik über (Stand 2026). Wie Sportboote die Meerenge durchfahren und sich melden, ist nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Vor dem Eingang liegt ein Sperrgebiet, in dem Ankern und Arbeiten unter Wasser und am Meeresgrund verboten sind. Zwischen Gökçeada und Bozcaada liegt ein Gebiet mit Blindgängern, in dem Ankern, Fischen und Tauchen verboten sind. Beide zeigt die Seekarte.

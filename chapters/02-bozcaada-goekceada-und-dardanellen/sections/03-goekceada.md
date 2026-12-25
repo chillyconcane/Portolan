@@ -40,19 +40,19 @@ Kefalo Burnu (40°10′N 26°01′E), die Ostspitze der Insel, ist das Ende eine
 
 **Vorsicht:** Aliki Burnu (Tuzla) liegt 3,5 sm SW von Kefalo Burnu; die Küste dazwischen ist weit zu meiden, denn unreiner Grund und Tiefen unter 5 m reichen bis etwa 0,6 sm vor das Ufer. Dicht nördlich der Spitze liegt ein Brackwassersee.
 
-Kefalo Burnu Feuer: Fl(3) W 20s, 23 m, 10 sm (Stand 2025).
+Kefalo Burnu Feuer: Fl(3)W 20 s, 23 m, 10 sm (Stand 2025).
 
 ### Kuzu Limanı
 
 Kaşkaval Burnu (40°15′N 25°57′E), die Nordostspitze der Insel, ist ein hohes, kliffiges Kap von 106 m. In der Bucht SE davon liegt der kleine, durch Wellenbrecher geschützte Hafen Kuzu Limanı. Der 100 m lange Hauptkai hat 9 m Wassertiefe und dient den Fähren; Lotsen steigen etwa 1 sm östlich des Hauptwellenbrechers über.
 
-Kuzu Limanı, Südwellenbrecherkopf Feuer: Fl R 3s, 10 m, 5 sm. Nordwellenbrecher Feuer: Fl G 3s, 10 m, 5 sm (Stand 2025).
+Kuzu Limanı, Südwellenbrecherkopf Feuer: Fl.R 3 s, 10 m, 5 sm. Nordwellenbrecher Feuer: Fl.G 3 s, 10 m, 5 sm (Stand 2025).
 
 ### Kaleköy
 
-Das Dorf Kaleköy liegt 2,1 sm westlich von Kaşkaval Burnu; vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen für Sportboote. Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Das Dorf Kaleköy liegt 2,1 sm westlich von Kaşkaval Burnu; vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen für Sportboote. Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
-Kaleköy Feuer: Fl W 3s, 49 m, 7 sm (Stand 2025).
+Kaleköy Feuer: Fl.W 3 s, 49 m, 7 sm (Stand 2025).
 
 ### Pirgoz Burnu
 

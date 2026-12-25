@@ -38,10 +38,10 @@ Der Kanal zwischen Bozcaada und dem Festland ist an seinem Nordende durch mehrer
 
 Tavşan Adası (39°56′N 26°04′E), 3 sm vor der Küste, ist die größte der Karayer Adaları, einer Gruppe von Inselchen, Felsen und Untiefen. Das 42 m hohe Inselchen ist an seinem Westende kliffig und trägt dort das Feuer; auf den Kliffen an der Südostseite steht ein Steinmann. Ein Wrack mit mindestens 5,5 m liegt etwa 1,6 sm NNW des Feuers und ist die nördliche, äußere Gefahr in diesem Bereich. Kleine Fahrzeuge mit Ortskenntnis nehmen oft die Passage östlich der Gruppe. Nördlich der Tavşan Adaları setzt der Strom mit 2,5 kn nach WSW, zwischen ihnen und Bozcaada mit 1,5 bis 2 kn nach S.
 
-Tavşan Adası Feuer: Fl W 5s, 45 m, 10 sm (Stand 2025).
+Tavşan Adası Feuer: Fl.W 5 s, 45 m, 10 sm (Stand 2025).
 
 ### Beşige Burnu
 
 Beşige Burnu (39°55′N 26°09′E) ist ein kleiner, runder Steilhang mit einer alten Burg darauf und trägt ein Feuer. Ein schmales Riff und mehrere Felsen säumen die Spitze, nördlich davon ziehen sich auffällige Kliffe. Südlich der Spitze öffnet sich die kleine Bucht Beşige Limanı, ein sicherer Sommerankerplatz, doch an manchen Stellen hält der Grund schlecht. Empfohlen wird ein Platz auf 22 m über Schlick etwa 1,7 sm SSW von Beşige Burnu und 0,7 sm vom Ufer. 0,5 sm NE der südlichen Einfahrtsspitze liegt ein kleiner Jetty vor einem Zementwerk. Der kegelförmige Hügel Üvecik Tepe (Beşige Tepe) dicht östlich des Buchtkopfs ist von See aus auffällig.
 
-Beşige Burnu Feuer: Fl W 3s, 25 m, 7 sm. Beşige Limanı, Zementwerk, Jettykopf Feuer: Fl R 3s, 8 m, 3 sm. Jetty 1 Feuer: Fl W 5s, 7 m, 5 sm. Jetty 2 Feuer: Fl G 3s, 8 m, 5 sm (Stand 2025).
+Beşige Burnu Feuer: Fl.W 3 s, 25 m, 7 sm. Beşige Limanı, Zementwerk, Jettykopf Feuer: Fl.R 3 s, 8 m, 3 sm. Jetty 1 Feuer: Fl.W 5 s, 7 m, 5 sm. Jetty 2 Feuer: Fl.G 3 s, 8 m, 5 sm (Stand 2025).

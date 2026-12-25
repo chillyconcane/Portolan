@@ -36,10 +36,10 @@ Der Müsellim-Kanal (Muselim Channel, 39°25′N 26°10′E) führt zwischen der
 
 Sivrice Burnu (Suruce Burnu, 39°28′N 26°15′E) ist die Südspitze eines kleinen Vorsprungs; davor liegen ein Riff, mehrere Felsen und ein gefährliches Wrack. Das Feuer steht auf einem auffälligen, 12 m hohen Bauwerk. Die kleine Bucht Sivrice Limanı an der Westseite der Spitze bietet Schutz bei Nordwind; von ihrem Ostufer reicht eine antike Mole ein Stück ins Wasser, die wie ein Riff aussieht.
 
-Sivrice Burnu Feuer: Fl(2) W 10s, 18 m, 10 sm (Stand 2025).
+Sivrice Burnu Feuer: Fl(2)W 10 s, 18 m, 10 sm (Stand 2025).
 
 ### Babakale
 
-Baba Burnu (39°29′N 26°04′E), die Nordwesteinfahrt des Müsellim-Kanals, ist ein hohes, steiles Kap, die Westspitze der Troas. Von Norden scheint es fast senkrecht ins Meer abzufallen; dieser Eindruck verliert sich, sobald Lodos Burnu, 3 sm ESE, frei kommt, das niedriger ist und sanfter abfällt. Das Feuer auf Baba Burnu steht auf einem auffälligen, 10 m hohen Bauwerk und hat eine Radarantwortbake. Der Hafen des Ortes Babakale hat einen Außen- und einen Innenwellenbrecher mit Feuern; Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Baba Burnu (39°29′N 26°04′E), die Nordwesteinfahrt des Müsellim-Kanals, ist ein hohes, steiles Kap, die Westspitze der Troas. Von Norden scheint es fast senkrecht ins Meer abzufallen; dieser Eindruck verliert sich, sobald Lodos Burnu, 3 sm ESE, frei kommt, das niedriger ist und sanfter abfällt. Das Feuer auf Baba Burnu steht auf einem auffälligen, 10 m hohen Bauwerk und hat eine Radarantwortbake. Der Hafen des Ortes Babakale hat einen Außen- und einen Innenwellenbrecher mit Feuern; Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
-Baba Burnu Feuer: Fl(4) W 20s, 32 m, 18 sm. Babakale, Außenwellenbrecherkopf Feuer: Fl R 4s, 12 m, 5 sm. Innenwellenbrecherkopf Feuer: Fl G 4s, 10 m, 5 sm (Stand 2025).
+Baba Burnu Feuer: Fl(4)W 20 s, 32 m, 18 sm. Babakale, Außenwellenbrecherkopf Feuer: Fl.R 4 s, 12 m, 5 sm. Innenwellenbrecherkopf Feuer: Fl.G 4 s, 10 m, 5 sm (Stand 2025).

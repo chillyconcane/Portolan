@@ -30,12 +30,12 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Die Insel Bozcaada (39°49′N 26°02′E) liegt 3 sm vor der Küste, 20 sm nördlich von Baba Burnu. Ihr Gipfel Göztepe, 192 m hoch, steht am Ostende der Nordküste; von diesem auffälligen Kegel fallen die übrigen Hügel nach W allmählich ab. Batı Burnu (39°50′N 25°58′E) ist die Westspitze; dicht SE davon steht das Feuer auf einem auffälligen, 20 m hohen Bauwerk. Rund um die Insel sind drei Ankergebiete ausgewiesen: Nr. 1 für Fahrzeuge ohne Gefahrgut, Nr. 2 für Quarantäne und Gefahrgut, Nr. 3 für Fahrgast-, Fracht- und Kriegsschiffe; ihre Lage zeigt die Seekarte.
 
-Der kleine Hafen Bozcaada (39°50′N 26°04′E) liegt am Nordostende der Insel und ist durch Wellenbrecher geschützt. Auf einem kleinen Vorsprung an der Nordwestseite des Hafens steht eine auffällige weiße Burg. Die Hauptpier ist 50 m lang mit 5,5 m Wassertiefe und wird von kleinen Fahrzeugen und Ro-Ro-Fähren genutzt. Etwa 0,2 sm östlich des Nordwellenbrecherkopfs kann auf 16 m über Sand und Kraut geankert werden. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Der kleine Hafen Bozcaada (39°50′N 26°04′E) liegt am Nordostende der Insel und ist durch Wellenbrecher geschützt. Auf einem kleinen Vorsprung an der Nordwestseite des Hafens steht eine auffällige weiße Burg. Die Hauptpier ist 50 m lang mit 5,5 m Wassertiefe und wird von kleinen Fahrzeugen und Ro-Ro-Fähren genutzt. Etwa 0,2 sm östlich des Nordwellenbrecherkopfs kann auf 16 m über Sand und Kraut geankert werden. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Die ausgedehnte Felsbank Şimal Sığlığı reicht bis 2,5 sm vor die Nordküste und ist weit zu meiden; auf ihrem Südostteil liegen mehrere Inselchen und Felsen. NE des Hafens und nördlich der Ortafener Adaları, etwa auf halbem Weg zum Festland, liegen drei Sprengstoffgebiete. Bei 39°51,0′N 26°00,2′E liegt ein Wrack. Vor der Ostküste ist ein Betriebsgebiet für Wasserflugzeuge ausgewiesen. Alle zeigt die Seekarte.
 
-Batı Burnu Feuer: Fl(2) W 15s, 32 m, 10 sm. Hafen Bozcaada, Wellenbrechereinfahrt Südseite Feuer: Fl R 3s, 8 m, 3 sm. Innenhafen, Pierkopf Feuer: Fl(4) Y 10s, 8 m, 5 sm. Ortafener Adası Feuer: Fl W 3s, 8 m, 7 sm. Mermer Burnu Feuer: Fl W 5s, 35 m, 10 sm (Stand 2025).
+Batı Burnu Feuer: Fl(2)W 15 s, 32 m, 10 sm. Hafen Bozcaada, Wellenbrechereinfahrt Südseite Feuer: Fl.R 3 s, 8 m, 3 sm. Innenhafen, Pierkopf Feuer: Fl(4)Y 10 s, 8 m, 5 sm. Ortafener Adası Feuer: Fl.W 3 s, 8 m, 7 sm. Mermer Burnu Feuer: Fl.W 5 s, 35 m, 10 sm (Stand 2025).
 
 ### Eşek Adaları
 
-Die Eşek Adaları, zwei kleine Inselchen, liegen 1,5 sm östlich der Nordostspitze von Bozcaada; das westliche, kleinere trägt ein Feuer. Seine Kennung ist hier noch nicht beschrieben.
+Die Eşek Adaları, zwei kleine Inselchen, liegen 1,5 sm östlich der Nordostspitze von Bozcaada; das westliche, kleinere trägt ein Feuer. Seine Kennung ist nicht belegt (Stand 12/2026).
