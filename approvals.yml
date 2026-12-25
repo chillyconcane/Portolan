@@ -48,3 +48,80 @@ entries:
   by: chillyconcane
   commit: 4462c9e87f10529572685aa8a00601692f58310c
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: content_sha256=108169b324e51dc921ff6f18e21872eee1a6cda39475a91e94f71c9dc425a3ba
+- kind: section
+  id: sec-01-02-riva-di-traiano
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: content_sha256=433c71b003460e1ef019befbc356de9532202f3081c3a1a04d674ca32d95a8a1
+- kind: chapter
+  id: ch-01-civitavecchia-und-riva-di-traiano
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: content_sha256=be7540d17e910250f7275418b82386e643e5ae9e267fe97bed53758cc61949ee
+- kind: chapter
+  id: ch-02-santa-marinella-und-santa-severa
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: content_sha256=0bfa1324967d0add7ceb7ec624245320c0e7a672255ebda4e05978c070d01f1f
+- kind: section
+  id: sec-03-02-terminalgewaesser-und-verkehrsbereiche
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: content_sha256=835e1c88cdb8273bbb0708a9ca8bdd43dcbfe7e3f8271503eb267149fbe2eb85
+- kind: chapter
+  id: ch-03-fiumicino-und-ostia
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: content_sha256=10272f610a2de43f063065c1f1b224a3262ae871db25a99d5e00412929c06bdd
+- kind: section
+  id: sec-04-02-nettuno-und-vorgelagerte-hindernisse
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: content_sha256=45cc8e4d5c1f9b00c3b625ac684256301a6117dcf44d30678c06bf4b5688b43a
+- kind: chapter
+  id: ch-04-anzio-und-nettuno
+  action: granted
+  at: '2026-12-25T16:59:03+00:00'
+  by: chat
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

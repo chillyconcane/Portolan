@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Fiumicino und Ostia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Fiumicino und Ostia
 
@@ -41,6 +41,10 @@ Die großen Gebäude und der Kontrollturm des Flughafens dicht nördlich der Sta
 #### Lotsen
 
 Für alle Schiffe, die Kanal und Fluss befahren, ist ein Lotse vorgeschrieben. Die Lotsen steigen in der Lotsenzone rund 1 sm nördlich der Ölplattformen zu. Die Ankunft meldet man 72 und 24 Stunden vorher über Roma Radio.
+
+#### Sportboothäfen
+
+An der Fiumara Grande, am Kanal von Fiumicino und mit dem Porto Turistico di Roma bei Ostia liegen mehrere Sportboothäfen. Barre, Tiefen und Gastliegeplätze: nicht belegt (Stand 12/2026); vor dem Anlaufen fragt man beim jeweiligen Hafen nach.
 
 ### Lido di Ostia
 

@@ -58,3 +58,75 @@ checks:
   report: editorial/lektorat-tyrrhenisches-meer-latium-civitavecchia-bis-anzio-2026-12-11.md
   note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-riva-di-traiano
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-terminalgewaesser-und-verkehrsbereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-nettuno-und-vorgelagerte-hindernisse
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  digests:
+    sec-01-01-ueberblick: sha256:108169b324e51dc9
+    sec-01-02-riva-di-traiano: sha256:433c71b003460e1e
+    sec-02-01-ueberblick: sha256:be7540d17e910250
+    sec-03-01-ueberblick: sha256:0bfa1324967d0add
+    sec-03-02-terminalgewaesser-und-verkehrsbereiche: sha256:835e1c88cdb8273b
+    sec-04-01-ueberblick: sha256:10272f610a2de43f
+    sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:45cc8e4d5c1f9b00
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-riva-di-traiano
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-terminalgewaesser-und-verkehrsbereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-nettuno-und-vorgelagerte-hindernisse
+  date: '2026-12-25'
+  result: passed
+  time: '16:59'
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  digests:
+    sec-01-01-ueberblick: sha256:108169b324e51dc9
+    sec-01-02-riva-di-traiano: sha256:433c71b003460e1e
+    sec-02-01-ueberblick: sha256:be7540d17e910250
+    sec-03-01-ueberblick: sha256:0bfa1324967d0add
+    sec-03-02-terminalgewaesser-und-verkehrsbereiche: sha256:835e1c88cdb8273b
+    sec-04-01-ueberblick: sha256:10272f610a2de43f
+    sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:45cc8e4d5c1f9b00
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-riva-di-traiano
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-terminalgewaesser-und-verkehrsbereiche
+  - sec-04-01-ueberblick
+  - sec-04-02-nettuno-und-vorgelagerte-hindernisse
+  date: '2026-12-25'
+  result: passed
+  time: '16:59'
+  commit: 444d6bc0d3abdf71971580ca7d9eef3c0f2c1399
+  digests:
+    sec-01-01-ueberblick: sha256:108169b324e51dc9
+    sec-01-02-riva-di-traiano: sha256:433c71b003460e1e
+    sec-02-01-ueberblick: sha256:be7540d17e910250
+    sec-03-01-ueberblick: sha256:0bfa1324967d0add
+    sec-03-02-terminalgewaesser-und-verkehrsbereiche: sha256:835e1c88cdb8273b
+    sec-04-01-ueberblick: sha256:10272f610a2de43f
+    sec-04-02-nettuno-und-vorgelagerte-hindernisse: sha256:45cc8e4d5c1f9b00
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

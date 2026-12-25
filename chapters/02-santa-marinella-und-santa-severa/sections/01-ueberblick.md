@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Von Santa Marinella bis Maccarese
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Von Santa Marinella bis Maccarese
 
@@ -40,7 +40,7 @@ Der 430 m hohe Monte Santo steht 4,7 sm nordöstlich von Santa Severa, mit einem
 
 ### Ladispoli und Palo
 
-Das Dorf Cerveteri liegt 3,2 sm nordöstlich von Torre Flavia und ist von See gut zu sehen. Südsüdwestlich davon liegen, getrennt durch Wald, zwei Küstenorte. Am Nordwestende von Ladispoli, dem nordwestlichen, steht eine auffällige, teils verdeckte Kirche. Am Ostende von Palo, dem südöstlichen, stehen eine gut erhaltene Burg und ein modernes Haus, beide auffällig.
+Das Dorf Cerveteri liegt 3,2 sm nordöstlich von Torre Flavia und ist von See gut zu sehen. Südsüdwestlich davon liegen, durch Wald getrennt, zwei Küstenorte: im Nordwesten Ladispoli mit einer auffälligen, teils verdeckten Kirche am Nordwestende, im Südosten Palo mit einer gut erhaltenen Burg und einem modernen Haus am Ostende, beide auffällig.
 
 ### Torre del Maccarese
 

@@ -6,24 +6,33 @@ befunde:
   schweregrad: mittel
   befund: 'Neue Südzufahrt Civitavecchia: Tiefen, Bezeichnung und Feuer der Einfahrt fehlen.'
   richtung: Bekanntmachung der Hafenbehörde (Ordinanza) und Seekarte auswerten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Neue Südzufahrt: Tiefen, Bezeichnung und Feuer im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet
+    (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze,
+    Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen,
+    Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-01-02-riva-di-traiano
   art: fakt
   schweregrad: mittel
   befund: 'Riva di Traiano: Tiefen in Einfahrt und Hafen, Gastplätze und UKW-Kanal fehlen.'
   richtung: Marina-Seite und Portolano auswerten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Riva di Traiano: Tiefen, Gastliegeplätze und UKW-Kanal im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben
+    (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt
+    ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: 'Tiber-Marinas (Porto di Roma, Fiumicino, Fiumara Grande): Barre, Tiefen und Liegeplätze fehlen.'
   richtung: Betreiberseiten und Bekanntmachungen der Capitaneria auswerten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 3.1 um „Sportboothäfen“ ergänzt (Fiumara Grande, Kanal von Fiumicino, Porto Turistico di Roma);
+    Barre, Tiefen und Liegeplätze im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026).
+    Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-04-02-nettuno-und-vorgelagerte-hindernisse
   art: fakt
@@ -31,8 +40,11 @@ befunde:
   befund: 'Nettuno: Marina-Angaben (Tiefen, Gastplätze, Kanal) fehlen; Zuordnung der Feuer Pub. 113 Nr. 9204/9208 (Gruppenkennung
     irreführend) zur Marina unsicher.'
   richtung: Marina-Seite und Seekarte auswerten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Nettuno: Marina-Angaben im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel
+    vom 25.12.2026); Feuer Fl R 5s und Fl G 5s nach Pub. 113 an den Molenköpfen der Marina belassen. Vorher: Q7/E12 24.12.2026:
+    Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf
+    (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt

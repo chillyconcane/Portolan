@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Von Ostia bis Anzio
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Von Ostia bis Anzio
 
@@ -36,7 +36,7 @@ Zwischen Fiumara Grande und Capo d'Anzio reichen Ankerverbotsgebiete bis 6 sm in
 
 ### Secche di Tor Paterno
 
-Das Meeresschutzgebiet Secche di Tor Paterno liegt um 41°35,9' N, 12°20,0' O und ist mit Tonnen bezeichnet. Ohne Genehmigung darf kein Fahrzeug hineinfahren. Schiffe über 500 BRZ halten zusätzlich 2 sm Abstand.
+Das Meeresschutzgebiet Secche di Tor Paterno liegt um 41°35,9' N, 12°20,0' O und ist mit Tonnen bezeichnet. Ohne Genehmigung darf kein Fahrzeug hineinfahren. Schiffe ab 500 BRZ halten zusätzlich 2 sm Abstand.
 
 ### Capo d'Anzio
 
@@ -60,7 +60,7 @@ Eine Kuppel zwischen den Bäumen eines Friedhofs 0,5 sm nordnordöstlich des Kap
 
 #### Lotsen und Vorschriften
 
-Für Schiffe über 200 BRZ ist ein Lotse vorgeschrieben; ausgenommen sind unter anderem Schiffe unter 200 BRZ mit höchstens 3,6 m Tiefgang ohne Fahrgäste. Die Lotsen steigen 0,5 sm südöstlich des Feuers an der Mole Frangiflutti zu; wegen der wechselnden Tiefen in der Einfahrt ist Ortskenntnis nötig. Bei schlechtem Wetter ist der Lotsendienst eingeschränkt, Ein- und Auslaufen ist dann verboten. Nachts einzulaufen ist nicht ratsam. Vor dem Ankern ruft man die Küstenwache auf UKW-Kanal 12 oder 16.
+Für Schiffe ab 200 BRZ ist ein Lotse vorgeschrieben; ausgenommen sind unter anderem Kriegsschiffe, Fischereifahrzeuge und Fahrzeuge der Hafendienste. Die Lotsen steigen 0,5 sm südöstlich des Feuers an der Mole Frangiflutti zu; wegen der wechselnden Tiefen in der Einfahrt ist Ortskenntnis nötig. Bei schlechtem Wetter ist der Lotsendienst eingeschränkt, Ein- und Auslaufen ist dann verboten. Nachts einzulaufen ist nicht ratsam. Vor dem Ankern ruft man die Küstenwache auf UKW-Kanal 12 oder 16.
 
 #### Reede
 

@@ -2,11 +2,11 @@
 id: sec-04-02-nettuno-und-vorgelagerte-hindernisse
 number: '4.2'
 title: Nettuno und die Gefahren vor Anzio
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Nettuno und die Gefahren vor Anzio
 
@@ -28,7 +28,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ### Nettuno
 
-Nettuno liegt 1 sm ostnordöstlich von Anzio und ist von See aus an seinen dicht stehenden Häusern, einer großen Burg mit zerklüfteten Türmen und einer Kirche mit grauem Glockenturm und hoher Fassade zu erkennen. Vor dem Ort liegt eine große Yachtmarina. Etwa auf halbem Weg zwischen Anzio und Nettuno steht zwischen Bäumen die graue Villa Borghese mit flachem Dach. An den Molenköpfen der Marina brennen Fl R 5s und Fl G 5s, Feuerhöhe 11 m, Tragweite 8 sm (Stand 2025).
+Nettuno liegt 1 sm ostnordöstlich von Anzio und ist von See aus an seinen dicht stehenden Häusern, einer großen Burg mit zerklüfteten Türmen und einer Kirche mit grauem Glockenturm und hoher Fassade zu erkennen. Vor dem Ort liegt eine große Yachtmarina. Etwa auf halbem Weg zwischen Anzio und Nettuno steht zwischen Bäumen die graue Villa Borghese mit flachem Dach. An den Molenköpfen der Marina brennen Fl R 5s und Fl G 5s, Feuerhöhe 11 m, Tragweite 8 sm (Stand 2025). Tiefen, Gastliegeplätze und UKW-Kanal der Marina: nicht belegt (Stand 12/2026).
 
 ### Gewässer vor Anzio und Nettuno
 

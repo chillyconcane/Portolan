@@ -2,11 +2,11 @@
 id: sec-01-02-riva-di-traiano
 number: '1.2'
 title: Riva di Traiano
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Riva di Traiano
 
@@ -28,7 +28,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ### Riva di Traiano
 
-Der große Yacht- und Freizeithafen Riva di Traiano liegt dicht nordnordwestlich von Torre Marangone, einem großen viereckigen Turm am Strand 2 sm nordnordwestlich von Capo Linaro. Zwei Molen schützen ihn. Der Kopf der Außenmole zeigt Fl G 5s, Feuerhöhe 10 m, Tragweite 6 sm; eine Bake davor Fl R 5s, Feuerhöhe 8 m, Tragweite 5 sm (Stand 2025).
+Der große Yacht- und Freizeithafen Riva di Traiano liegt dicht nordnordwestlich von Torre Marangone, einem großen viereckigen Turm am Strand 2 sm nordnordwestlich von Capo Linaro. Zwei Molen schützen ihn. Der Kopf der Außenmole zeigt Fl G 5s, Feuerhöhe 10 m, Tragweite 6 sm; eine Bake davor Fl R 5s, Feuerhöhe 8 m, Tragweite 5 sm (Stand 2025). Tiefen in Einfahrt und Hafen, Gastliegeplätze und UKW-Kanal der Marina: nicht belegt (Stand 12/2026).
 
 ### Capo Linaro
 
@@ -37,7 +37,3 @@ Capo Linaro (42°02' N, 11°50' O) ist niedrig und kahl. Zwei hohe Antennen dara
 #### Hindernisse und Wracks
 
 Zwischen 2,5 sm nordwestlich und 1 sm westlich von Capo Linaro liegen auf 18 bis 22 m drei Hindernisse am Grund, die Schleppnetzfischer abhalten sollen. Vor dem Kap liegen zahlreiche Wracks; die Seekarte zeigt sie.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
