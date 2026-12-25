@@ -1567,3 +1567,31 @@ entries:
   by: chat
   commit: b1093e37609e5306411fe725012ec62702666017
   note: content_sha256=0145f6aa0f89117f841492be66734e007bdbb0c6955a16c38a0f1401b878cf44
+- kind: section
+  action: revoked
+  id: sec-02-01-molunat
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 395a847d04e1531f884bb09b681356575a7eb862
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-04-01-kumborski-tjesnac
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 395a847d04e1531f884bb09b681356575a7eb862
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 395a847d04e1531f884bb09b681356575a7eb862
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-06-03-uvala-jaz-und-uvala-trsteno
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 395a847d04e1531f884bb09b681356575a7eb862
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
