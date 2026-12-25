@@ -38,4 +38,4 @@ Die antike Stadt Iasos liegt auf einer felsigen Halbinsel am inneren Ostende der
 
 ### Kuyucak
 
-Tiefen, Ankergrund und Liegeplätze der Bucht Kuyucak sind hier noch nicht beschrieben.
+Tiefen, Ankergrund und Liegeplätze der Bucht Kuyucak sind nicht belegt (Stand 12/2026).

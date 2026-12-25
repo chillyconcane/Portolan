@@ -16,7 +16,7 @@ Die Inseln vor der Westküste der Bodrum-Halbinsel beschreiben und Turgutreis un
 
 ## Kurzbeschreibung
 
-Inselkette vor der Westküste mit Karabakla-Kanal für Ortskundige; Çatal Ada, Yassı Ada mit Wrack, Topan Adası, Çavuş Adası, Büyük Kiremit Adası mit Feuern; Felsen Kardak; Grenze im Çuka-Kanal; Turgutreis und Yalıkavak noch nicht beschrieben.
+Inselkette vor der Westküste mit Karabakla-Kanal für Ortskundige; Çatal Ada, Yassı Ada mit Wrack, Topan Adası, Çavuş Adası, Büyük Kiremit Adası mit Feuern; Felsen Kardak; Grenze im Çuka-Kanal; Turgutreis und Yalıkavak nicht belegt (Stand 12/2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,12 +30,12 @@ Zwischen Fener Burnu und Ince Burnu (37°08′N 27°15′E), der Nordwestspitze 
 
 **Vorsicht:** Die Felsen Kardak (Limnia, 37°03′N 27°09′E), zwei Überwasserfelsen mit Untiefen ringsum, liegen 2,5 sm westlich von Çavuş Adası; man passiert sie östlich oder westlich mit weitem Abstand. Im Çuka-Kanal zwischen der Nordostseite von Pserimos und den Inseln vor dem Festland, einer 6 sm langen Passage vom Kos-Kanal nach NW, verläuft die Grenze zwischen Griechenland und der Türkei.
 
-Çatal Ada Feuer: Fl(4) W 20s, 48 m, 6 sm. Topan Adası Feuer: Fl W 5s, 54 m, 7 sm. Büyük Kiremit Adası Feuer: Fl(2) W 10s, 89 m, 10 sm (Stand 2025).
+Çatal Ada Feuer: Fl(4)W 20 s, 48 m, 6 sm. Topan Adası Feuer: Fl.W 5 s, 54 m, 7 sm. Büyük Kiremit Adası Feuer: Fl(2)W 10 s, 89 m, 10 sm (Stand 2025).
 
 ### Turgutreis
 
-Der Ort Turgutreis mit seiner Marina liegt an der Südwestküste der Halbinsel gegenüber der Inselgruppe um Çatal Ada. Hafen, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Turgutreis mit seiner Marina liegt an der Südwestküste der Halbinsel gegenüber der Inselgruppe um Çatal Ada. Hafen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Yalıkavak
 
-Der Ort Yalıkavak mit seiner Marina liegt an der Nordwestküste der Halbinsel östlich von Ince Burnu. Hafen, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Yalıkavak mit seiner Marina liegt an der Nordwestküste der Halbinsel östlich von Ince Burnu. Hafen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).

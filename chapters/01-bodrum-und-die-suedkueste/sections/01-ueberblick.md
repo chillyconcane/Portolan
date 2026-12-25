@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: "Überblick: Bodrum-Halbinsel"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Überblick: Bodrum-Halbinsel
 
@@ -30,10 +30,10 @@ Der Kos-Kanal (36°56′N 27°16′E), die nördliche Zufahrt zum Golf von Göko
 
 **Vorsicht:** Etwa 0,3 sm SW des Kaps liegt ein Überwasserfelsen mit Untiefen ringsum, bezeichnet durch eine Bake. Magpie Rock mit 1,2 m liegt etwa 0,5 sm vor der Küste 0,8 sm SE von Fener Burnu. Das kleine Inselchen Kargı Adası, 1,4 sm östlich von Magpie Rock, ist von Untiefen gesäumt und trägt ein Feuer.
 
-Fener Burnu Feuer: Fl(2) W 15s, 15 m, 14 sm. Kargı Adası Feuer: Fl W 5s, 33 m, 8 sm (Stand 2025).
+Fener Burnu Feuer: Fl(2)W 15 s, 15 m, 14 sm. Kargı Adası Feuer: Fl.W 5 s, 33 m, 8 sm (Stand 2025).
 
 ### Kara Ada
 
 Die 385 m hohe Insel Kara Ada (36°58′N 27°30′E) liegt in der südöstlichen Zufahrt zur Bucht von Bodrum und trägt an ihrem Nordwestende ein Feuer. Entlang ihrer Nordostseite führt ein Fahrwasser mit 22 m in die Bucht.
 
-Kara Ada Feuer: Fl(2) W 5s, 7 m, 5 sm (Stand 2025).
+Kara Ada Feuer: Fl(2)W 5 s, 7 m, 5 sm (Stand 2025).

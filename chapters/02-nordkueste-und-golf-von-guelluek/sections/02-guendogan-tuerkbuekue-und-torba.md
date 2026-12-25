@@ -28,14 +28,14 @@ Büyük Farilya als schmale, geschützte Bucht für Ortskundige; Konel Adası un
 
 ### Gündoğan
 
-Die schmale Bucht Büyük Farilya (37°09′N 27°21′E) schneidet 3,8 sm östlich von Wreck Rock in die Südseite des Golfs ein und gibt Fahrzeugen mit Ortskenntnis einen geschützten Ankerplatz; an ihr liegt der Ort Gündoğan, an dessen Wellenbrecher ein Feuer steht. Konel Adası (Büyüktavşan), 118 m hoch, liegt 1,5 sm NE der Buchteinfahrt; dicht NW ihres Nordwestendes liegt das Inselchen Fener Adası (Küçüktavşan) mit einem Feuer an seiner Nordspitze. Liegeplätze für Yachten in Gündoğan sind hier noch nicht beschrieben.
+Die schmale Bucht Büyük Farilya (37°09′N 27°21′E) schneidet 3,8 sm östlich von Wreck Rock in die Südseite des Golfs ein und gibt Fahrzeugen mit Ortskenntnis einen geschützten Ankerplatz; an ihr liegt der Ort Gündoğan, an dessen Wellenbrecher ein Feuer steht. Konel Adası (Büyüktavşan), 118 m hoch, liegt 1,5 sm NE der Buchteinfahrt; dicht NW ihres Nordwestendes liegt das Inselchen Fener Adası (Küçüktavşan) mit einem Feuer an seiner Nordspitze. Liegeplätze für Yachten in Gündoğan sind nicht belegt (Stand 12/2026).
 
-Gündoğan, Wellenbrecher Feuer: Fl G 5s, 10 m, 5 sm. Fener Adası Feuer: Fl W 5s, 17 m, 10 sm (Stand 2025).
+Gündoğan, Wellenbrecher Feuer: Fl.G 5 s, 10 m, 5 sm. Fener Adası Feuer: Fl.W 5 s, 17 m, 10 sm (Stand 2025).
 
 ### Türkbükü
 
-Die Bucht Türkbükü (Türkbükü Gölü) öffnet sich 2,6 sm ESE von Büyük Farilya und gibt Schutz vor allen Winden außer aus NE bis ESE. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die Bucht Türkbükü (Türkbükü Gölü) öffnet sich 2,6 sm ESE von Büyük Farilya und gibt Schutz vor allen Winden außer aus NE bis ESE. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 ### Torba
 
-Die Bucht Torba und die kleine Bucht Güvercinlik schneiden in die Südostecke des Golfs ein und bieten Ankergrund; vorgelagerte Inselchen schützen beide Reeden. Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Die Bucht Torba und die kleine Bucht Güvercinlik schneiden in die Südostecke des Golfs ein und bieten Ankergrund; vorgelagerte Inselchen schützen beide Reeden. Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
