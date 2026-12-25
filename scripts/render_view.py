@@ -9,6 +9,10 @@ Aufruf:
   python scripts/render_view.py <projektordner> project-edit | project-settings | chapter-create | chapter-reorder | edition-create [--text]
   python scripts/render_view.py <projektordner> timeline [--text [--status documented,reported]]   Chronologie (#354)
   python scripts/render_view.py <projektordner> chapter-edit | section-create | section-reorder <kapitel> [--text]
+  python scripts/render_view.py <projektordner> capabilities [--language de|en]
+                                     Fähigkeits-Matrix der Chat-Clients als Text (#555, Stufe 1)
+  python scripts/render_view.py <projektordner> website [--text]
+                                     Chat-Menü der Website: wirksamer Seitentitel und je Buch Einzelbuch (#1790, #1792)
 
 Ohne --text wird der Widget-Code ausgegeben: Ladezeile für ghostwriter-ui (fester
 Commit aus templates/ui/ghostwriter-ui.yml) plus GW.render mit den Daten. Mit
@@ -206,6 +210,18 @@ def matter_id(kind):
     return 'mat-' + MATTER[kind][2][:-3]
 
 
+def is_plugin_part(item):
+    """Teil, den ein Plugin liefert (structure.back_matter, kind: plugin, #1825); er hat keine Datei."""
+    return (item or {}).get('kind') == 'plugin'
+
+
+def matter_head(base, item):
+    """Kopf eines Vor-/Nachspannteils; ein Plugin-Teil hat keine Datei und keinen Abschluss."""
+    if is_plugin_part(item):
+        return {'status': 'plugin', 'approvals': {'writing': False, 'section': False}}
+    return section_file(base, item)[0]
+
+
 def matter_items(config, area=None):
     """Teile von Vor- und Nachspann in Buchreihenfolge: [(bereich, eintrag)]; area = 'front' oder 'back'."""
     st = config.get('structure') or {}
@@ -220,7 +236,8 @@ def find_matter(config, key):
     """Eintrag nach Art (dedication), ID (mat-widmung), Dateiname (widmung) oder Titel (Widmung)."""
     k = (key or '').strip().lower()
     for _, item in matter_items(config):
-        if k in (item['kind'], item['id'], item['id'][4:], item['title'].lower(), view_matter_kind(item['kind']).lower()):
+        label = view_matter_kind(item['kind']) if item.get('kind') in MATTER else str(item.get('part') or '')
+        if k in (item['kind'], item['id'], item['id'][4:], item['title'].lower(), label.lower()):
             return item
     return None
 
@@ -414,6 +431,7 @@ def view_labels(name):
             'page_size': (
                 view_message('labels.OUTPUT_LABELS.page_size.0'),
                 {
+                    'a6': view_message('labels.OUTPUT_LABELS.page_size.1.a6'),
                     'a5': view_message('labels.OUTPUT_LABELS.page_size.1.a5'),
                     '12x19': '12 × 19 cm',
                     '13.5x21.5': view_message('labels.OUTPUT_LABELS.page_size.1.13.5x21.5'),
@@ -722,6 +740,15 @@ def view_labels(name):
             'grammar': view_message('labels.LANGUAGE_DE.grammar'),
             'punctuation': view_message('labels.LANGUAGE_DE.punctuation'),
             'typography': view_message('labels.LANGUAGE_DE.typography'),
+            'no_conflict': view_message('labels.LANGUAGE_DE.no_conflict'),
+            'no_goal': view_message('labels.LANGUAGE_DE.no_goal'),
+            'no_obstacle': view_message('labels.LANGUAGE_DE.no_obstacle'),
+            'flat_tension': view_message('labels.LANGUAGE_DE.flat_tension'),
+            'reflection_only': view_message('labels.LANGUAGE_DE.reflection_only'),
+            'long_sentences': view_message('labels.LANGUAGE_DE.long_sentence'),
+            'no_scene_change': view_message('labels.LANGUAGE_DE.no_scene_change'),
+            'slow_pace': view_message('labels.LANGUAGE_DE.slow_pace'),
+            'fast_pace': view_message('labels.LANGUAGE_DE.fast_pace'),
         }
     raise KeyError(name)
 
@@ -1184,6 +1211,11 @@ def checkout_blocks(base, config, chapter_id=None):
 def matter_rows(base, config):
     rows = []
     for area, item in matter_items(config):
+        if is_plugin_part(item):
+            rows.append({'MATTER_ID': item['id'], 'MATTER_KIND': item['kind'], 'MATTER_AREA': area,
+                         'MATTER_TITLE': item['title'], 'MATTER_STATUS': 'plugin',
+                         'MATTER_STALE_TEXT': '', 'MATTER_STALE_HINT': '', 'MATTER_MARKERS': '0'})
+            continue
         head, _, _, ms = section_file(base, item)
         rows.append({'MATTER_ID': item['id'], 'MATTER_KIND': item['kind'], 'MATTER_AREA': area,
                      'MATTER_TITLE': item['title'], 'MATTER_STATUS': head['status'],
@@ -1204,18 +1236,25 @@ def matter_view(base, config, args):
             for kind, (area, title, _) in MATTER.items():
                 i = have.get(kind)
                 parts.append({'PART_KIND': kind, 'PART_TITLE': (i['title'] + (f" ⚠ {view_message('stale_marker')}"
-                                                                              if section_file(base, i)[0].get('stale') else ''))
+                                                                              if matter_head(base, i).get('stale') else ''))
                               if i else view_matter_kind(kind), 'PART_AREA': area,
-                              'PART_ID': i['id'] if i else '', 'PART_STATUS': section_file(base, i)[0]['status'] if i else '',
+                              'PART_ID': i['id'] if i else '', 'PART_STATUS': matter_head(base, i)['status'] if i else '',
                               'PART_HINT': view_labels('MATTER_HINTS')[kind]})
+            for _, i in matter_items(config, 'back'):   # Teile aus Plugins (#1825): kein Formular, kein Abschluss
+                if is_plugin_part(i):
+                    parts.append({'PART_KIND': 'plugin', 'PART_TITLE': i['title'], 'PART_AREA': 'back', 'PART_ID': i['id'],
+                                  'PART_STATUS': 'plugin', 'PART_HINT': view_message('view.matter.plugin_part_hint')})
             return fill('vor-nachspann.html', {'PROJECT_TITLE_SHORT': short}, {'PARTS': parts})
         lines = [view_message('view.matter.front_and_back_matter'), '', view_message('view.matter.part_area_status'), '|---|---|---|']
         for kind, (area, title, _) in MATTER.items():
             i = have.get(kind)
-            state = display_status(section_file(base, i)[0]['status']) if i else view_message('view.matter.not_created')
-            if i and section_file(base, i)[0].get('stale'):   # #510
+            state = display_status(matter_head(base, i)['status']) if i else view_message('view.matter.not_created')
+            if i and matter_head(base, i).get('stale'):   # #510
                 state += f" ⚠ {view_message('stale_marker')}"
             lines.append(f'| {i["title"] if i else view_matter_kind(kind)} | {view_message('view.matter.front_matter') if area == "front" else view_message('view.matter.back_matter')} | {state} |')
+        for _, i in matter_items(config, 'back'):   # Teile aus Plugins (#1825)
+            if is_plugin_part(i):
+                lines.append(f'| {i["title"]} | {view_message('view.matter.back_matter')} | {view_message('view.matter.plugin_part', p_a=i.get("plugin") or "", p_b=i.get("part") or "")} |')
         lines += ['', view_message('view.matter.only_approved_parts_enter_an_edition_you'), '', '---']
         items = [(i['title'], view_message('view.matter.open')) for _, i in matter_items(config)]
         items += [(f'+ {view_matter_kind(kind)}', view_message('view.matter.create')) for kind, (_, title, _) in MATTER.items() if kind not in have]
@@ -1225,6 +1264,11 @@ def matter_view(base, config, args):
     if not item:
         have = ', '.join(i['title'] for _, i in matter_items(config)) or view_message('view.matter.none')
         return (view_message('view.matter.the_book_does_not_yet_contain_available', p_a=args.where, p_b=have))
+    if is_plugin_part(item):   # Teil aus einem Plugin (#1825): Text kommt vom Plugin, kein Manuskript, keine Freigabe
+        return '\n'.join([f'### 📜 {item["title"]}', f'{view_message("view.matter.back_matter")} · '
+                           + view_message('view.matter.plugin_part', p_a=item.get('plugin') or '', p_b=item.get('part') or ''),
+                           '', view_message('view.matter.plugin_part_hint'), '', '---',
+                           menu([('Ü', view_message('view.matter.back_to_overview'))])]) + '\n'
     head, goal, _, ms = section_file(base, item)
     kind = item['kind']
     area = view_message('view.matter.front_matter') if MATTER[kind][0] == 'front' else view_message('view.matter.back_matter')
@@ -1559,8 +1603,8 @@ def limit_summary(base, config):
 
 
 # Hintergrundläufe (#123, #124): Kürzel und Symbol je Art in der Textfassung der Projektübersicht
-ANALYSIS_KEY = {'characters': 'FA', 'summaries': 'KA', 'style': 'SA', 'places': 'OA', 'glossary': 'GA', 'timeline': 'ZA', 'continuity': 'WA', 'language': 'SPA', 'chronology': 'CA', 'portraits': 'PA'}
-ANALYSIS_EMOJI = {'characters': '👤', 'summaries': '📝', 'style': '🪶', 'places': '📍', 'glossary': '📖', 'timeline': '🕰️', 'continuity': '🔗', 'language': '✍️', 'chronology': '📅', 'portraits': '🖼️'}
+ANALYSIS_KEY = {'characters': 'FA', 'summaries': 'KA', 'style': 'SA', 'places': 'OA', 'glossary': 'GA', 'timeline': 'ZA', 'continuity': 'WA', 'language': 'SPA', 'tension': 'SPK', 'chronology': 'CA', 'portraits': 'PA'}
+ANALYSIS_EMOJI = {'characters': '👤', 'summaries': '📝', 'style': '🪶', 'places': '📍', 'glossary': '📖', 'timeline': '🕰️', 'continuity': '🔗', 'language': '✍️', 'tension': '📈', 'chronology': '📅', 'portraits': '🖼️'}
 
 
 def check_index(base, config, language='de'):
@@ -1676,6 +1720,16 @@ def project_view(base, config, args):
         'PROJECT_COST': money(amount, est), 'PROJECT_COST_HINT': cost_hint('Zusätzliche KI-API-Kosten über das GhostWriter-Backend', amount, est),
         'PROJECT_EDITION_TEXT': f'Auflage {edition}' if edition else 'noch keine Auflage',
     }
+    try:   # #656: Schreibziele und Fortschritt aus Git
+        import schreibziele
+        goal = schreibziele.summary(schreibziele.progress(base, config, cwd=base), language=UI.get('language', 'de'))
+        values.update({'GOAL_TEXT': goal['text'], 'GOAL_STATE': goal['state'], 'GOAL_PCT': goal.get('percent') or '',
+                       'GOAL_REMAINING': goal.get('remaining'), 'GOAL_NEEDED_DAY': goal.get('needed_day'),
+                       'GOAL_ACTUAL_DAY': goal.get('actual_day'), 'GOAL_HISTORY': goal.get('history') or [],
+                       'GOAL_SECTIONS_TEXT': (f'{goal["sections"].get("approved", 0)} von {goal["sections"].get("total", 0)} '
+                                              f'Abschnitten abgeschlossen' if goal.get('sections') else '')})
+    except Exception:   # noqa: BLE001 – Fortschritt ist eine Anzeige, keine Pflicht
+        pass
     values['CREDIT_TEXT'], values['CREDIT_URL'] = credit()
     try:   # Chronologie (#354): Zahl der Einträge und Hinweise
         import chronology
@@ -1769,6 +1823,8 @@ def project_view(base, config, args):
                  + (f' · {values["PREVIEW_TEXT"]}' + (f' ([Release]({values["PREVIEW_URL"]}))' if values['PREVIEW_URL'] else '') if pv else '')
                  + f' · Autor: {values["PROJECT_AUTHOR"] or "noch offen"} · KI-API-Kosten: **{values["PROJECT_COST"]}**', '']
         lines += overview_summary(base, config)
+        if values.get('GOAL_TEXT'):
+            lines += [f'🎯 {values["GOAL_TEXT"]}', '']
         if changes:
             lines += [f'> ⏳ **{values["PENDING_TEXT"]} noch nicht übernommen** (Änderungspaket #{changes["pull_request"]}) · `M` übernehmen', '']
         if backups:
@@ -1836,7 +1892,7 @@ def project_view(base, config, args):
             items.append(('S', f'Serie „{ser["title"]}“'))
         items += [(ANALYSIS_KEY.get(a['A_KIND'], 'AN'), f'{a["A_TEXT"].split(" vom ")[0]} aus dem Hintergrundlauf') for a in analyses]
         items += [(m['MATTER_TITLE'], 'öffnen') for m in front + back]
-        items += [('D', 'KI-Dienste'), ('P', 'Projektdaten bearbeiten'), ('N', 'Neues Kapitel'), ('R', 'Kapitelreihenfolge'),
+        items += [('D', 'KI-Dienste'), ('P', 'Buchdaten bearbeiten'), ('N', 'Neues Kapitel'), ('R', 'Kapitelreihenfolge'),
                   ('V', 'Vor- und Nachspann'), ('FI', f'Figuren ({n_chars})' if n_chars else 'Figuren'), ('FV', '👤 Figuren aus dem Text vorschlagen'),
                   ('A', 'Neue Auflage'), ('E', 'Einstellungen')]
         lines += [menu(items)]
@@ -2129,7 +2185,7 @@ def section_view(base, config, args, cnum, snum):
         else:
             lines += ['Keine offenen Marker.', '']
         if hints:
-            lines += [f'**Sprachliche Hinweise ({len(hints)})** – nur zur Durchsicht, der Text bleibt unverändert'] + \
+            lines += [view_message('view.section_hints.heading', p_a=len(hints)), view_message('view.section_hints.intro')] + \
                      [f'- {h["H_KIND_TEXT"]}: {h["H_TEXT"]}' + (f' („{h["H_QUOTE"]}“)' if h['H_QUOTE'] else '') for h in hints] + ['']
         plugin_view = plugin_section_view(base, config, s['id'])   # Ansicht eines Plugins (Art views, Q29): nur wenn der Abschnitt dessen Daten trägt
         if plugin_view:
@@ -2187,7 +2243,7 @@ def project_values(config):
 def project_edit_view(base, config, args):
     values = project_values(config)
     if args.text:
-        return '\n'.join(['### 📝 Projektdaten bearbeiten', ''] + field_table([
+        return '\n'.join(['### 📝 Buchdaten bearbeiten', ''] + field_table([
             ('Titel', values['PROJECT_TITLE']), ('Untertitel', values['PROJECT_SUBTITLE']), ('Kurztitel', values['PROJECT_TITLE_SHORT']),
             ('Autor', values['PROJECT_AUTHOR']), ('Kurzbeschreibung', values['PROJECT_DESCRIPTION_SHORT']),
             ('Beschreibung', values['PROJECT_DESCRIPTION']), ('Sprache', values['PROJECT_LANGUAGE']),
@@ -2540,6 +2596,8 @@ def approval_view(base, config, args, kind):
             effect = view_message('the_chapter_becomes_approved_you_confirm_the_assembled_chapter_in_this_version')
     else:
         item = None if re.fullmatch(r'\d+\.\d+', args.where or '') else find_matter(config, args.where)
+        if item and is_plugin_part(item):   # Plugin-Teil (#1825): kein Manuskript, keine Freigabe
+            raise SystemExit(view_message('view.matter.plugin_part', p_a=item.get('plugin') or '', p_b=item.get('part') or ''))
         if item:   # Vor- oder Nachspann (#57): Schreibfreigabe und Freigabe des Teils wie bei einem Abschnitt
             sec, ch, c, s_ = item, {'status': '', 'path': ''}, 0, 0
             head, goal, summary, ms = section_file(base, item)
@@ -2808,10 +2866,10 @@ TYPESETTING_DEFAULT = {'page_size': 'a5', 'font': 'serif', 'font_size': 11, 'tit
                       'hyphenation': True, 'chapter_start': 'any', 'running_heads': 'sections',
                       'page_numbers': 'header', 'initials': False, 'formats': ['pdf', 'docx', 'epub'],
                       'glossary_marks': 'arrow', 'title_style': 'classic', 'proof_mark': 'line',
-                      'pdf_cover': 'proof'}
+                      'pdf_cover': 'proof', 'number_headings': True}
 # Werte → deutsche Bezeichnung (Formular „Ausgabe“, Textfassung)
 OUTPUT_LABELS = {
-    'page_size': ('Seitenformat', {'a5': 'A5 (14,8 × 21 cm)', '12x19': '12 × 19 cm', '13.5x21.5': '13,5 × 21,5 cm', 'a4': 'A4'}),
+    'page_size': ('Seitenformat', {'a6': 'A6 (10,5 × 14,8 cm)', 'a5': 'A5 (14,8 × 21 cm)', '12x19': '12 × 19 cm', '13.5x21.5': '13,5 × 21,5 cm', 'a4': 'A4'}),
     'font': ('Grundschrift', {'serif': 'Serifenschrift (Pagella)', 'sans': 'serifenlos (Heros)', 'pagella': 'Pagella',
                               'termes': 'Termes', 'bonum': 'Bonum', 'schola': 'Schola', 'heros': 'Heros', 'adventor': 'Adventor'}),
     'font_size': ('Schriftgröße', None),
@@ -2852,6 +2910,12 @@ RULE_GROUPS = {'facts': 'Stufe Faktentreue', 'creativity': 'Stufe Kreativität u
 RULE_LEVELS = {'nonfiction': 'Sachbuch', 'fiction': 'Erzählung', 'careful': 'Zurückhaltend', 'balanced': 'Ausgewogen', 'free': 'Frei',
                'strict': 'Streng', 'quick': 'Zügig'}
 FC_TEXT = {'disabled': 'aus', 'optional': 'optional', 'requested': 'angefordert'}
+
+
+def number_headings(config):
+    """Nummer in Abschnitts- und Kapitelüberschriften (#1400): `typesetting.number_headings`, Vorgabe `true`.
+    `false` lässt sie in Vorlage, Website, Auflage und beim Neuschreiben weg; Abschnitts-ID und Listen behalten sie."""
+    return (config.get('typesetting') or {}).get('number_headings') is not False
 
 
 def chapter_number(config, where):
@@ -3084,6 +3148,8 @@ def project_settings_view(base, config, args):
     upd_auto, upd_text, upd_hint = update_info(base, config)
     auto_merge = (config.get('changes') or {}).get('auto_merge') is True
     lim = config.get('limits') or {}
+    src = config.get('sources') or {}
+    bib = src.get('bibliography') or {}
     lim_sum = limit_summary(base, config)
     if args.text:
         page = {'a5': view_message('settings.a5'), '12x19': '12 × 19 cm', '13.5x21.5': view_message('settings.page_135'), 'a4': 'A4'}
@@ -3101,6 +3167,11 @@ def project_settings_view(base, config, args):
                              view_message('settings.subsections_row', p_a=jn((config.get('structure') or {}).get('subsections') is True)),
                              view_message('settings.updates_row', p_a=jn(upd_auto)),
                              view_message('settings.auto_merge_row', p_a=jn(auto_merge)),
+                             '', f'**{view_message("settings.sources")}**', '', view_message('settings.fields_table'), '|---|---|---|',
+                             view_message('settings.source_notes_row', p_a=view_message('settings.source_notes_footnotes') if (src.get('notes') or 'footnotes') == 'footnotes' else view_message('settings.source_notes_none')),
+                             view_message('settings.citation_style_row', p_a=view_message('settings.citation_style_notes') if (src.get('style') or 'notes') == 'notes' else view_message('settings.citation_style_numeric')),
+                             view_message('settings.bibliography_group_row', p_a=view_message('settings.bibliography_group_book') if (bib.get('group') or 'book') == 'book' else view_message('settings.bibliography_group_chapter')),
+                             view_message('settings.bibliography_scope_row', p_a=view_message('settings.bibliography_scope_cited') if (bib.get('scope') or 'cited') == 'cited' else view_message('settings.bibliography_scope_all')),
                              view_message('settings.budget_row', p_a=lim.get("ai_budget_monthly") or "–"),
                              view_message('settings.minutes_row', p_a=lim.get("actions_minutes_monthly") or "–"),
                              view_message('settings.actions_budget_row', p_a=num_text(lim.get("actions_budget_monthly")) or "–"),
@@ -3113,7 +3184,10 @@ def project_settings_view(base, config, args):
     return fill('projekteinstellungen.html', {'FACT_CHECK_DEFAULT': fc, 'PAGE_SIZE': ts['page_size'], 'FONT': ts['font'],
                                               'FONT_SIZE': str(ts['font_size']).rstrip('0').rstrip('.') if isinstance(ts['font_size'], float) else str(ts['font_size']),
                                               'TITLE_PAGE': b(ts['title_page']), 'IMPRINT': b(ts['imprint']), 'TOC': b(ts['toc']),
-                                              'TOC_DEPTH': str(ts['toc_depth']), 'UPDATES_AUTO': b(upd_auto), 'CHANGES_AUTO_MERGE': b(auto_merge),
+                                              'TOC_DEPTH': str(ts['toc_depth']),
+                                              'SOURCES_NOTES': src.get('notes') or 'footnotes', 'SOURCES_STYLE': src.get('style') or 'notes',
+                                              'SOURCES_BIB_GROUP': bib.get('group') or 'book', 'SOURCES_BIB_SCOPE': bib.get('scope') or 'cited',
+                                              'UPDATES_AUTO': b(upd_auto), 'CHANGES_AUTO_MERGE': b(auto_merge),
                                               'GW_VERSION_TEXT': upd_text, 'GW_UPDATE_HINT': upd_hint,
                                               'AI_DISCLOSURE_TEXT': ai_disc_text(config),
                                               'LIMIT_BUDGET': num_text(lim.get('ai_budget_monthly')),
@@ -3376,6 +3450,13 @@ def book_row(b):
     progress = (f'{sa} von {plural(st, "Abschnitt", "Abschnitten")} freigegeben · '
                 f'{b.get("chapters_approved", 0)} von {plural(b.get("chapters_total", 0), "Kapitel", "Kapiteln")}') if ready else 'Gliederung noch offen'
     ed = b.get('current_edition') or 0
+    goal = {}
+    if b.get('progress'):
+        try:
+            import schreibziele
+            goal = schreibziele.summary(b['progress'], language=UI.get('language', 'de'))
+        except Exception:   # noqa: BLE001 – Fortschritt ist eine Anzeige, keine Pflicht
+            goal = {}
     result = {'BOOK_SECTION_COUNT': st, 'BOOK_APPROVED_SECTION_COUNT': sa,
             'BOOK_CHAPTER_COUNT': b.get('chapters_total', 0), 'BOOK_APPROVED_CHAPTER_COUNT': b.get('chapters_approved', 0),
             'BOOK_EDITION_NUMBER': ed, 'BOOK_PENDING_COUNT': b.get('pending') or 0,
@@ -3392,7 +3473,11 @@ def book_row(b):
             'BOOK_UPDATED_TEXT': f'{"zuletzt geändert" if ready else "angelegt"} am {de_date(b.get("updated_at"))}' if b.get('updated_at') else '',
             'BOOK_JOBS_TEXT': jobs_text(b.get('jobs')),
             'BOOK_TRANSLATED_TEXT': (f'{b["sections_translated"]} von {st} übersetzt' if st else '') if b.get('translation_of') and 'sections_translated' in b else '',
-            'BOOK_CHECKOUT_TEXT': ' · '.join(c['text'] for c in b.get('checkouts') or [])}
+            'BOOK_CHECKOUT_TEXT': ' · '.join(c['text'] for c in b.get('checkouts') or []),
+            'BOOK_GOAL_TEXT': goal.get('text', ''), 'BOOK_GOAL_STATE': goal.get('state', ''),
+            'BOOK_GOAL_PCT': goal.get('percent') if goal.get('percent') is not None else '',
+            'BOOK_GOAL_SHORT': (f'{goal["remaining"]} Wörter bis {goal["deadline"]}' if goal.get('remaining') is not None and goal.get('deadline')
+                                else f'{goal.get("words", 0)} Wörter' if goal else '')}
 
     if UI.get('language') == 'en':
         result.update({
@@ -3519,7 +3604,8 @@ def library_view(base, config, args):
                 out.append(f'| {i} | {vol}**{r["BOOK_TITLE"]}** ({r["BOOK_TITLE_SHORT"]}){" · ⏳ " + r["BOOK_PENDING_TEXT"] if r["BOOK_PENDING_TEXT"] else ""}'
                            f'{" · 🌐 " + r["BOOK_TRANSLATED_TEXT"] if r.get("BOOK_TRANSLATED_TEXT") else ""}'
                            f'{" · 📋 " + r["BOOK_JOBS_TEXT"] if r["BOOK_JOBS_TEXT"] else ""}'
-                           f'{" · 🔒 " + r["BOOK_CHECKOUT_TEXT"] if r.get("BOOK_CHECKOUT_TEXT") else ""} | '
+                           f'{" · 🔒 " + r["BOOK_CHECKOUT_TEXT"] if r.get("BOOK_CHECKOUT_TEXT") else ""}'
+                           f'{" · 🎯 " + r["BOOK_GOAL_TEXT"] if r.get("BOOK_GOAL_TEXT") else ""} | '
                            f'{"✅ eingerichtet" if r["BOOK_STATE"] == "ready" else "🚧 im Aufbau"} | {progress_bar(r["BOOK_APPROVED_SECTION_COUNT"], r["BOOK_SECTION_COUNT"])} {r["BOOK_PROGRESS_TEXT"]} | {r["BOOK_EDITION_TEXT"]} | {r["BOOK_COST"]} |')
                 out += [f'| {e["E_KEY"]} | ↳ {e["E_TEXT"]}{" · " + e["E_DETAIL"] if e["E_DETAIL"] else ""} | | | | |'
                         for e in editions if e['E_BOOK_BRANCH'] == r['BOOK_BRANCH']]
@@ -3527,12 +3613,20 @@ def library_view(base, config, args):
             out += ['*Hier steht noch kein Buch.*']
         if empty_series:
             out += ['', 'Serien ohne Band: ' + ', '.join(f'„{s["S_TITLE"]}“ (`{s["S_KEY"]}`)' for s in empty_series)]
+        cols = data.get('collections') or []
+        if cols:   # Dynamische Sammelbände (#1579): Verweise auf Quellbücher, kein eigener Branch
+            out += ['', '**Sammelbände** (Plugin sammelband, Verweise auf Quellbücher)']
+            for c in cols:
+                ed = c.get('latest_edition')
+                stand = 'letzte Auflage der Quellbücher' if c.get('source') == 'edition' else 'aktueller Quellstand'
+                out.append(f'- **{c.get("title") or c.get("slug")}** · {c.get("parts", 0)} Teile · Stand: {stand}'
+                           + (f' · Auflage {ed["number"]}' if ed else ' · noch keine Auflage'))
         items = ([('1' if len(rows) == 1 else f'1–{len(rows)}', 'Buch öffnen')] if rows else [])
         if editions:
             items.append((edition_keys(editions), view_message('library.edition_open')))
         if ser:
             items.append(('S1' if len(ser) == 1 else f'S1–S{len(ser)}', 'Serie öffnen'))
-        items += [('N', 'Neues Buch'), ('NS', 'Neue Serie'), ('D', 'Daten')]
+        items += [('N', 'Neues Buch'), ('NS', 'Neue Serie'), ('D', 'Daten'), ('W', 'Website: Seitentitel und Einzelbuch')]
         out += ['', '---', menu(items)]
         return '\n'.join(out) + '\n'
     blocks = {'BOOKS': rows}
@@ -3578,6 +3672,59 @@ def library_slice(wanted, values, blocks, rows, editions, empty_series):
 
 
 SERIES_KIND_DE = {'continuous': 'durchgehende Handlung', 'standalone': 'eigenständige Bände'}
+
+
+def book_standalone(base, branch, namespace='refs/remotes/origin'):
+    """`public.standalone` eines Buchs (#1792) aus der ghostwriter.yml seines Branches; False, wenn nicht lesbar."""
+    for ref in (f'{namespace}/{branch}', branch):
+        shown = subprocess.run(['git', '-C', str(base), 'show', f'{ref}:ghostwriter.yml'], capture_output=True, text=True)
+        if shown.returncode != 0:
+            continue
+        try:
+            pub = (yaml.safe_load(shown.stdout) or {}).get('public')
+        except yaml.YAMLError:
+            return False
+        return isinstance(pub, dict) and pub.get('standalone') is True
+    return False
+
+
+def website_view(base, config, args):
+    """Chat-Menü „Website“ (#1790, #1792): wirksamer Seitentitel der Bibliothek und je Buch die Darstellung als
+    Einzelbuch im Regal. Nur Text; gespeichert wird mit `library.py site set` (der Assistent führt den Befehl aus)."""
+    import library
+    pub = config.get('public') if isinstance(config.get('public'), dict) else {}
+    title, origin = library.effective_site_title(config, args.repo if getattr(args, 'repo_known', True) else '')
+    data = library_data(base, args)
+    books = data.get('books') or []
+    series = {s['id']: s for s in library_series(base, data)}
+    shelf = pub.get('shelf_sort') or 'reihe'
+    out = ['### 🌐 Website', '',
+           f'{repo_label(args)} · Website: {"an" if pub.get("site") is True else "aus"} · '
+           f'Seiten-Repo: {pub.get("site_repo") or "–"} · Regal: {shelf}', '',
+           f'**Seitentitel:** {title} ({origin})', '',
+           'Der Seitentitel gilt für die ganze Bibliothek; leer gilt der Name des Repositorys. '
+           'Ob ein Buch einer Reihe in der Reihenkachel oder als Einzelbuch erscheint, gilt je Buch; '
+           'in der Bibliothek bleibt es in beiden Fällen Band seiner Reihe.', '']
+    rows, items = [], []
+    for i, b in enumerate(books, start=1):
+        ser = series.get(b.get('series') or '')
+        vol = b.get('volume') or 0
+        series_text = f'{ser["title"]}, Band {vol}' if ser else 'keine Reihe'
+        standalone = book_standalone(base, b['branch']) if ser else False
+        shown = 'Einzelbuch' if standalone else ('Reihenkachel' if ser else 'Einzelbuch')
+        rows.append(f'| {i} | **{b.get("title") or b.get("title_short") or b["branch"]}** | {series_text} | {shown} |')
+        if ser:
+            if standalone:
+                items.append((f'Reihe {i}', 'wieder in die Reihenkachel'))
+            else:
+                items.append((f'Einzelbuch {i}', 'als Einzelbuch im Regal zeigen'))
+    if rows:
+        out += ['| # | Buch | Reihe | Regal |', '|--:|---|---|---|'] + rows + ['']
+    else:
+        out += ['*Hier steht noch kein Buch.*', '']
+    out += ['---', menu([('Seitentitel: <Titel>', 'Seitentitel setzen; `Seitentitel: leer` = Name des Repositorys')]
+                        + items + [('W', 'neu laden'), ('Ü', 'Bücherregal')])]
+    return '\n'.join(out) + '\n'
 
 
 def find_series(base, data, key):
@@ -3939,25 +4086,51 @@ def continuity_suggest_view(base, config, args, data, run_text):
 
 
 def language_suggest_view(base, config, args, data, run_text):
-    """Sprachliche Hinweise (Vorlage sprache-vorschlag): je Abschnitt die Auffälligkeiten mit Fundstelle; übernommen
-    wird nur in die Hinweisliste, der Text bleibt unverändert."""
+    """Sprachliche Hinweise oder Spannungsbefunde (Vorlage sprache-vorschlag): je Abschnitt die Auffälligkeiten mit
+    Fundstelle; übernommen wird nur in die Hinweisliste, der Text bleibt unverändert."""
     import analyze
+    kind = data.get('kind') or 'language'
     rows = [{'S_IDX': i, 'S_WHERE': h['where'], 'S_KIND': h['kind'], 'S_KIND_TEXT': view_labels('LANGUAGE_DE').get(h['kind'], h['kind']),
              'S_TEXT': h['text'], 'S_QUOTE': h['quote']} for i, h in enumerate(data.get('items') or [])]
-    values = {'RUN_ID': data.get('run', ''), 'RUN_TEXT': run_text, 'KIND': 'language',
+    curve = [{'C_CHAPTER': c['chapter'], 'C_TITLE': c['title'], 'C_SECTIONS': c['sections'], 'C_WORDS': c['words'],
+              'C_PACE': c['pace'], 'C_TENSION': c['tension'] if c.get('tension') is not None else '–'}
+             for c in data.get('curve') or []] if kind == 'tension' else []
+    if kind == 'tension':
+        heading = view_message('view.tension_suggest.notes', p_a=scope_text(str(data.get('scope') or 'book'), config))
+        count = plural(len(rows), view_message('view.tension_suggest.finding'), view_message('view.tension_suggest.findings'))
+        rules = view_message('view.tension_suggest.measured')
+        apply_all = view_message('view.tension_suggest.apply_all')
+        apply_without = view_message('view.tension_suggest.apply_without')
+        discard = view_message('view.tension_suggest.discard')
+    else:
+        heading = view_message('view.language_suggest.language_notes', p_a=scope_text(str(data.get('scope') or 'book'), config))
+        count = plural(len(rows), view_message('view.language_suggest.note'), view_message('view.language_suggest.notes'))
+        rules = view_message('view.language_suggest.sentences_over_words_one_word_within_words', p_a=analyze.LONG_SENTENCE, p_b=analyze.REPEAT_MIN, p_c=analyze.REPEAT_WINDOW)
+        apply_all = view_message('view.language_suggest.apply_all_notes')
+        apply_without = view_message('view.language_suggest.apply_all_except_these')
+        discard = view_message('view.language_suggest.discard')
+    values = {'RUN_ID': data.get('run', ''), 'RUN_TEXT': run_text, 'KIND': kind,
               'SCOPE_TEXT': scope_text(str(data.get('scope') or 'book'), config),
-              'SUGGEST_COUNT_TEXT': plural(len(rows), view_message('view.language_suggest.note'), view_message('view.language_suggest.notes')),
-              'RULES_TEXT': view_message('view.language_suggest.sentences_over_words_one_word_within_words', p_a=analyze.LONG_SENTENCE, p_b=analyze.REPEAT_MIN, p_c=analyze.REPEAT_WINDOW)}
+              'SUGGEST_COUNT_TEXT': count, 'RULES_TEXT': rules, 'CURVE': curve}
     if args.text:
-        out = [view_message('view.language_suggest.language_notes', p_a=values["SCOPE_TEXT"]), values['SUGGEST_COUNT_TEXT'] + (f' · {run_text}' if run_text else ''),
+        out = [heading, values['SUGGEST_COUNT_TEXT'] + (f' · {run_text}' if run_text else ''),
                view_message('view.language_suggest.counted_without_ai', p_a=values["RULES_TEXT"]), '']
+        if curve:
+            curve_title = view_message('view.tension_suggest.curve')
+            cols = [view_message('view.tension_suggest.chapter'), view_message('view.tension_suggest.title'),
+                    view_message('view.tension_suggest.sections'), view_message('view.tension_suggest.words'),
+                    view_message('view.tension_suggest.pace'), view_message('view.tension_suggest.tension')]
+            out += [curve_title, '|--:|---|---|---:|---:|---:|', '| ' + ' | '.join(cols) + ' |']
+            out += [f'| {c["C_CHAPTER"]} | {c["C_TITLE"]} | {c["C_SECTIONS"]} | {c["C_WORDS"]} | {c["C_PACE"]}/100 | {c["C_TENSION"]} |'
+                    for c in curve]
+            out += ['']
         if rows:
             out += [view_message('view.language_suggest.section_kind_note_passage'), '|--:|---|---|---|---|']
             out += [f'| {r["S_IDX"] + 1} | {r["S_WHERE"]} | {r["S_KIND_TEXT"]} | {r["S_TEXT"]} | „{r["S_QUOTE"]}“ |' for r in rows]
         else:
             out += [view_message('view.language_suggest.no_findings')]
         out += ['', view_message('view.language_suggest.applied_only_to_the_section_notes_story'),
-                '', '---', menu([(view_message('view.language_suggest.all'), view_message('view.language_suggest.apply_all_notes')), (view_message('view.language_suggest.without'), view_message('view.language_suggest.apply_all_except_these')), ('X', view_message('view.language_suggest.discard'))])]
+                '', '---', menu([(view_message('view.language_suggest.all'), apply_all), (view_message('view.language_suggest.without'), apply_without), ('X', discard)])]
         return '\n'.join(out) + '\n'
     return fill('sprache-vorschlag.html', values, {'SUGGESTIONS': rows})
 
@@ -4049,7 +4222,8 @@ def portraits_suggest_view(base, config, args, data, run_text):
 
 
 ANALYSIS_VIEWS = {'portraits': portraits_suggest_view, 'glossary': glossary_suggest_view, 'chronology': chronology_suggest_view, 'summaries': summaries_suggest_view, 'style': style_suggest_view, 'places': places_suggest_view,
-                  'timeline': timeline_suggest_view, 'continuity': continuity_suggest_view, 'language': language_suggest_view}
+                  'timeline': timeline_suggest_view, 'continuity': continuity_suggest_view, 'language': language_suggest_view,
+                  'tension': language_suggest_view}
 
 
 def talk_places(base, config):
@@ -4145,6 +4319,41 @@ def anecdotes_view(base, config, args):
     return '\n'.join(out) + '\n'
 
 
+TALK_FIELD_LABELS = {'traits': ('Eigenschaften', 'Traits'), 'voice': ('Sprechweise', 'Voice'), 'short': ('Ein Satz', 'One sentence'),
+                      'appearance': ('Aussehen', 'Appearance'), 'age': ('Alter', 'Age'), 'description': ('Beschreibung', 'Description'),
+                      'notes': ('Notizen', 'Notes'), 'relation': ('Beziehung', 'Relationship')}
+TALK_FUND_KINDS = {'anekdote': ('Anekdote', 'Anecdote'), 'eigenschaft': ('Figur-Eigenschaft', 'Character trait'),
+                   'chronologie': ('Chronologie', 'Chronology'), 'widerspruch': ('Widerspruch', 'Contradiction'),
+                   'recherche': ('Recherche', 'Research')}
+TALK_FUND_TARGETS = {'anekdoten/': ('anekdoten/', 'anekdoten/'),
+                     'story/timeline.yml': ('story/timeline.yml (Vorschlag)', 'story/timeline.yml (suggestion)'),
+                     'widerspruch': ('Widerspruchsnotiz', 'contradiction note'), 'recherche': ('recherche/', 'recherche/')}
+
+
+def fund_values(fund, item, en):
+    """Fundstück der Phase `fund` (#1508): Art, Ziel, Quelle und der vom Assistenten extrahierte, im Formular änderbare Inhalt.
+    Geschrieben wird nichts; die Entscheidung des Autors kommt als Nachricht der Karte zurück."""
+    from datetime import date
+    fund = fund or {}
+    kind = str(fund.get('kind') or 'anekdote')
+    if kind not in TALK_FUND_KINDS:
+        raise SystemExit(f'fund.kind: {", ".join(TALK_FUND_KINDS)}')
+    default = {'anekdote': 'anekdoten/', 'eigenschaft': '', 'chronologie': 'story/timeline.yml',
+               'widerspruch': 'widerspruch', 'recherche': 'recherche/'}[kind]
+    target = str(fund.get('target') or default)
+    if target in TALK_FUND_TARGETS:
+        target_text = TALK_FUND_TARGETS[target][1 if en else 0]
+    elif target in TALK_FIELD_LABELS:
+        target_text = TALK_FIELD_LABELS[target][1 if en else 0]
+    else:
+        target_text = target or ('field of the character' if en else 'Feld der Figur')
+    name = item['name'] if item else ''
+    source = str(fund.get('source') or (f'Conversation with {name}, {date.today():%d.%m.%Y}' if en else
+                                        f'Gespräch mit {name}, {date.today():%d.%m.%Y}'))
+    return {'FUND_KIND': kind, 'FUND_KIND_TEXT': TALK_FUND_KINDS[kind][1 if en else 0], 'FUND_TARGET': target,
+            'FUND_TARGET_TEXT': target_text, 'FUND_SOURCE': source, 'FUND_TEXT': str(fund.get('text') or '')}
+
+
 def character_talk_view(base, config, args):
     """Steuerkarte für das Figurengespräch (#431, Vorlage figurengespraech): Start, Knöpfe während des Gesprächs, Karte „Erkenntnisse“.
     Aufruf `character-talk [<Figur>] [--draft {phase, until, insights:[{field, text}]}]`. Nur lesend; die Antworten der Figur stehen
@@ -4156,8 +4365,8 @@ def character_talk_view(base, config, args):
         draft = read_json_arg(raw)
     en = UI.get('language') == 'en'
     phase = draft.get('phase') or ('active' if args.where else 'start')
-    if phase not in ('start', 'active', 'insights'):
-        raise SystemExit('phase: start, active oder insights')
+    if phase not in ('start', 'active', 'insights', 'fund'):
+        raise SystemExit('phase: start, active, insights oder fund')
     items = character_items(config)
     figures = []
     for i in items:
@@ -4185,9 +4394,7 @@ def character_talk_view(base, config, args):
                          f'{plural(len(events), "Ereignis", "Ereignisse")} ({sure} belegt, {near} angenähert)') if events else \
                         ('no events up to here' if en else 'keine Ereignisse bis hierher')
     insights = []
-    labels = {'traits': ('Eigenschaften', 'Traits'), 'voice': ('Sprechweise', 'Voice'), 'short': ('Ein Satz', 'One sentence'),
-              'appearance': ('Aussehen', 'Appearance'), 'age': ('Alter', 'Age'), 'description': ('Beschreibung', 'Description'),
-              'notes': ('Notizen', 'Notes'), 'relation': ('Beziehung', 'Relationship')}
+    labels = TALK_FIELD_LABELS
     head = character_file(base, item)[0] if item else {}
     for n, ins in enumerate(draft.get('insights') or []):
         field = str(ins.get('field') or '')
@@ -4196,10 +4403,13 @@ def character_talk_view(base, config, args):
         cur = head.get(field)
         cur = ', '.join(cur) if isinstance(cur, list) else ('' if cur is None else str(cur))
         insights.append({'I_IDX': n, 'I_FIELD': field, 'I_FIELD_TEXT': labels[field][1 if en else 0], 'I_TEXT': str(ins.get('text') or ''), 'I_CURRENT': cur or '–'})
+    fund = fund_values(draft.get('fund'), item, en)
+    values = {'TALK_PHASE': phase, 'TALK_FIGURE_ID': item['id'] if item else '', 'TALK_FIGURE_NAME': item['name'] if item else '',
+              'TALK_PORTRAIT': next((f['F_PORTRAIT'] for f in figures if item and f['F_ID'] == item['id']), ''),
+              'TALK_UNTIL': until, 'TALK_UNTIL_TEXT': until_text, 'TALK_KNOWLEDGE_TEXT': knowledge,
+              'TALK_EVAL': '1' if draft.get('eval') else '', 'TALK_SAVE': '1' if draft.get('save') else '',
+              'TALK_TAKE': '1' if draft.get('take') else '', **fund}
     if not args.text:
-        values = {'TALK_PHASE': phase, 'TALK_FIGURE_ID': item['id'] if item else '', 'TALK_FIGURE_NAME': item['name'] if item else '',
-                  'TALK_PORTRAIT': next((f['F_PORTRAIT'] for f in figures if item and f['F_ID'] == item['id']), ''),
-                  'TALK_UNTIL': until, 'TALK_UNTIL_TEXT': until_text, 'TALK_KNOWLEDGE_TEXT': knowledge}
         return fill('figurengespraech.html', values, {'FIGURES': figures, 'PLACES': places, 'INSIGHTS': insights})
     name = item['name'] if item else ''
     if phase == 'start':
@@ -4212,12 +4422,24 @@ def character_talk_view(base, config, args):
         out = [('### 💬 Conversation with ' if en else '### 💬 Gespräch mit ') + name, f'{"Knowledge up to" if en else "Wissensstand bis"}: {until_text}' + (f' · {knowledge}' if knowledge else ''), '',
                ('The conversation runs in the chat. Controls: `End conversation` · `Change position: until <place>` · `Talk to <Name> until <place>` (switch character).' if en else
                 'Das Gespräch läuft im Chat. Steuerung: `Gespräch beenden` · `Stelle ändern: bis <Stelle>` · `Figurengespräch <Name> bis <Stelle>` (Figur wechseln).')]
+    elif phase == 'fund':
+        out = [('### 💬 Finding from the conversation with ' if en else '### 💬 Fundstück aus dem Gespräch mit ') + name, '',
+               ('%s: %s · %s: %s' % ('Kind' if en else 'Art', fund['FUND_KIND_TEXT'], 'Target' if en else 'Ziel', fund['FUND_TARGET_TEXT'])), '',
+               fund['FUND_TEXT'] or ('(no content)' if en else '(kein Inhalt)'), '',
+               f'{("Source" if en else "Quelle")}: {fund["FUND_SOURCE"]}', '',
+               ('1 Apply · 2 Keep in conversation only · 3 Later · 4 Discard' if en else
+                '1 Übernehmen · 2 Nur im Gespräch lassen · 3 Später · 4 Verwerfen'), '',
+               ('Only "Apply" writes anything.' if en else 'Nur „Übernehmen“ schreibt etwas.')]
     else:
-        out = [('### 💬 Insights from the conversation with ' if en else '### 💬 Erkenntnisse aus dem Gespräch mit ') + name, '',
-               ('Suggestions only: nothing is applied. Reply with the numbers to apply, then confirm.' if en else
-                'Nur Vorschläge, nichts ist übernommen. Mit den Nummern antworten, die übernommen werden sollen, danach bestätigen.'), '']
+        out = [('### 💬 Results of the conversation with ' if en else '### 💬 Ausbeute aus dem Gespräch mit ') + name, '',
+               ('Two independent options, nothing is checked: **Save conversation** (session hand-over as branch/PR, the next session continues '
+                'at character and place) and **Apply insights** (writes only the checked fields into the character profile).' if en else
+                'Zwei unabhängige Optionen, nichts ist vorangehakt: **Gespräch sichern** (Sitzungssicherung als Branch/PR, die nächste Sitzung setzt '
+                'an Figur und Stelle fort) und **Erkenntnisse übernehmen** (schreibt nur die angekreuzten Felder ins Figurenprofil).'), '']
         out += [f'{n + 1}. {i["I_FIELD_TEXT"]}: {i["I_TEXT"]} ({"so far" if en else "bisher"}: {i["I_CURRENT"]})' for n, i in enumerate(insights)] or \
                [('No insights to apply.' if en else 'Keine Erkenntnisse zum Übernehmen.')]
+        out += ['', ('Reply with the numbers and the options (e.g. "1 and 2, insights only"); without a choice nothing is saved and nothing is applied.'
+                     if en else 'Mit den Nummern und den Optionen antworten (z. B. „1 und 2, nur Erkenntnisse“); ohne Auswahl wird nichts gesichert und nichts übernommen.')]
     return '\n'.join(out) + '\n'
 
 
@@ -4795,7 +5017,7 @@ def resolve_repo(base, args):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('project')
-    ap.add_argument('view', choices=['project', 'chapter', 'section', 'matter', 'characters', 'images', 'library', 'data', 'series', 'timeline', 'notes-review', 'settings-overview', 'queue', 'checkin'] + list(FORMS))
+    ap.add_argument('view', choices=['project', 'chapter', 'section', 'matter', 'characters', 'images', 'library', 'data', 'series', 'timeline', 'map', 'notes-review', 'settings-overview', 'queue', 'checkin', 'capabilities', 'variants', 'website'] + list(FORMS))
     ap.add_argument('where', nargs='?')
     ap.add_argument('--text', action='store_true')
     ap.add_argument('--scheibe', help='bei project, library, chapter (Widget): nur diese Scheibe ausgeben (#674): kopf, kapitel:N | buch:N | abschnitt:N, ende; „liste“ nennt sie alle')
@@ -4807,6 +5029,10 @@ def main():
     ap.add_argument('--repo', help='owner/name des Buch-Repositorys; ohne Angabe aus GITHUB_REPOSITORY bzw. git remote origin (#134)')
     ap.add_argument('--branch', default='main')
     ap.add_argument('--status', help='bei timeline: nur Einträge mit diesem Belegstand (documented, reported, uncertain, invented; mehrere mit Komma)')
+    ap.add_argument('--character', action='append', help='bei map: nur diese Figur (ID char-…), mehrfach möglich')
+    ap.add_argument('--chapter', help='bei map: nur dieses Kapitel (ID ch-…)')
+    ap.add_argument('--from', dest='date_from', help='bei map: ab Datum (1944, 1944-05, 1944-05-12) bzw. Erzähltag')
+    ap.add_argument('--to', dest='date_to', help='bei map: bis Datum bzw. Erzähltag')
     ap.add_argument('--alle', dest='all_entries', action='store_true', help='bei notes-review: ganze Liste statt Stufen (#570); bei changes-merge: alle Änderungen statt der fünf neuesten (#716)')
     ap.add_argument('--entry', help='bei notes-review: genau diesen Eintrag als Karte zeigen (#473)')
     ap.add_argument('--next', dest='next_entry', action='store_true', help='bei notes-review: nächsten offenen Eintrag als Karte zeigen (#473)')
@@ -4889,6 +5115,15 @@ def main():
             raise SystemExit('--scheibe gilt nur für das Widget; die Textfassung kommt in einem Stück.')
         else:
             out = project_view(base, config, args)
+    elif args.view == 'map':   # Karte der Schauplätze (#648): Vorlage karte bzw. Textfassung
+        import places_map
+        filters = dict(characters=args.character, chapter=args.chapter, date_from=args.date_from,
+                       date_to=args.date_to, language=UI.get('language', 'de'))
+        if args.text:
+            out = places_map.text_view(base, config, **filters)
+        else:
+            values, blocks = places_map.widget_values(base, config, **filters)
+            out = fill('karte.html', values, blocks)
     elif args.view == 'timeline':   # Chronologie (#354): Vorlage zeitleiste bzw. Textfassung
         import chronology
         if args.columns:   # Drei-Spalten-Ansicht (#450): Markdown-Tabelle, auch im Widget-Modus (kein eigenes Widget)
@@ -4924,6 +5159,14 @@ def main():
         else:
             values, blocks = checkin.view_values(base, config, args.where, language)
             out = fill('rueckgabe.html', values, blocks)
+    elif args.view == 'capabilities':   # Fähigkeits-Matrix der Chat-Clients (#555, Stufe 1): nur Text
+        import client_capabilities
+        out = client_capabilities.text_view(language)
+    elif args.view == 'website':   # Chat-Menü der Website (#1790, #1792): Seitentitel und Einzelbuch, nur Text
+        out = website_view(base, config, args)
+    elif args.view == 'variants':   # Varianten eines Abschnitts oder Kapitels (#646): nur Text
+        import variants
+        out = variants.text_view(base, config, args.where, language)
     elif args.view == 'queue':   # Hintergrund-Warteschlange (#478): Vorlage warteschlange bzw. Textfassung
         import queue_view
         if args.text:

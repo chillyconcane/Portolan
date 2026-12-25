@@ -1,0 +1,205 @@
+date: '2026-12-15'
+zweck: Abgleich der Leuchtfeuer im Band mit der List of Lights (NGA Pub. 113, Ausgabe November 2025).
+quelle: src-nga-pub113-2025-11
+methode:
+- Liste elektronisch zerlegt (feuer_extrahieren.py, Extrakt unter quellen-extrakt/pub113.json).
+- Feuer des Bandes über Lage und Namen ausgewählt (bandauszug.py); Kennung und Höhen im selben Satz des Manuskripts maschinell
+  gesucht und verglichen (feuerabgleich.py).
+- 'Status abweichend, ohne_periode und ohne_kennung sind redaktionell anzusehen; uebereinstimmend ist nur ein Textvergleich;
+  nur_name heißt: Name im Text, aber kein Hinweis auf das Feuer im Satz; anderes_feuer: die Kennung im Satz gehört zu einem
+  anderen Feuer des Bandes.'
+grenzen:
+- Die Liste ist eine Quelle unter mehreren; sie ersetzt keine amtliche Seekarte und keine Bekanntmachung für Seefahrer.
+- Namenstreffer sind unscharf; ein Satz kann mehrere Feuer nennen.
+- Bei rund einem Viertel der Feuer ist die Bauwerkshöhe in der Liste nicht lesbar.
+zusammenfassung:
+  geprueft: 13
+  uebereinstimmend: 5
+  ohne_periode: 0
+  abweichend: 0
+  ohne_kennung: 0
+  anderes_feuer: 4
+  nur_name: 4
+befunde:
+- id: fa-01
+  ort: GENOVA-MULTEDO / Molo di Multedo
+  nr: '7540'
+  abschnitt: sec-01-01-ueberblick
+  liste:
+    kennung: Q.R.
+    position: 44°25,1′N 8°49,8′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 7
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-02
+  ort: GENOVA / Nervi, jetty, head
+  nr: '7620'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: 2 F.R. (vert.)
+    position: 44°22,9′N 9°01,9′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 17, 615 m; Liste: Feuerhöhe 7 m, Bauwerk 4.9 m'
+- id: fa-03
+  ort: Camogli, outer breakwater, head
+  nr: '7624'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 3s
+    position: 44°21,1′N 9°09,0′E
+    feuerhoehe_m: 11
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 9
+  text_kennung:
+  - Fl W 3s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 11, 240, 427 m; Liste: Feuerhöhe 11 m, Bauwerk 4.9 m'
+- id: fa-04
+  ort: Camogli, outer breakwater, head / On spur, breakwater, inner side
+  nr: '7628'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 5s
+    position: 44°21,1′N 9°09,1′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.0
+    tragweite_sm: 3
+  text_kennung:
+  - Fl W 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 11, 240, 427 m; Liste: Feuerhöhe 6 m, Bauwerk 4.0 m'
+- id: fa-05
+  ort: Camogli, outer breakwater, head / Jetty, at root
+  nr: '7632'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.R. 5s
+    position: 44°21,1′N 9°09,1′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 3
+  text_kennung:
+  - Fl W 3s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 11, 240, 427 m; Liste: Feuerhöhe 6 m, Bauwerk 4.9 m'
+- id: fa-06
+  ort: PORTOFINO / Punta di Portofino
+  nr: '7636'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 44°17,9′N 9°13,2′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 16
+  text_kennung:
+  - Fl W 5s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 240, 30, 40, 400, 610 m; Liste: Feuerhöhe 40 m, Bauwerk 11.9 m'
+- id: fa-07
+  ort: PORTOFINO / Punta di Portofino
+  nr: '7636'
+  abschnitt: sec-02-02-schutzgebiet-und-festmachefelder
+  liste:
+    kennung: Fl.W. 5s
+    position: 44°17,9′N 9°13,2′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: null
+- id: fa-08
+  ort: PORTOFINO / Punta di Portofino
+  nr: '7636'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.W. 5s
+    position: 44°17,9′N 9°13,2′E
+    feuerhoehe_m: 40
+    bauwerkshoehe_m: 11.9
+    tragweite_sm: 16
+  text_kennung: null
+  status: nur_name
+  hinweis: 'Höhen im Satz: 15, 4,6, 50, 612 m; Liste: Feuerhöhe 40 m, Bauwerk 11.9 m'
+- id: fa-09
+  ort: PORTOFINO / Entrance, N. side
+  nr: '7640'
+  abschnitt: sec-02-01-ueberblick
+  liste:
+    kennung: Fl.G. 3s
+    position: 44°18,2′N 9°12,8′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 7
+  text_kennung:
+  - Fl W 5s
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 240, 30, 40, 400, 610 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-10
+  ort: Santa Margherita Ligure, mole, head
+  nr: '7648'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: Fl.R. 4s
+    position: 44°19,8′N 9°13,1′E
+    feuerhoehe_m: 10
+    bauwerkshoehe_m: 4.9
+    tragweite_sm: 8
+  text_kennung:
+  - Fl R 4s
+  - Fl R 4s
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 10 m; Liste: Feuerhöhe 10 m, Bauwerk 4.9 m'
+- id: fa-11
+  ort: Rapallo, Molo Langano, head
+  nr: '7652'
+  abschnitt: sec-03-01-ueberblick
+  liste:
+    kennung: F.R.G
+    position: 44°20,6′N 9°14,0′E
+    feuerhoehe_m: 6
+    bauwerkshoehe_m: 6.1
+    tragweite_sm: 3
+  text_kennung:
+  - F RG
+  - F R
+  - F G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 30, 550, 6, 612, 7 m; Liste: Feuerhöhe 6 m, Bauwerk 6.1 m'
+- id: fa-12
+  ort: Molo di Levante
+  nr: '7656'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: 2 F.R. (vert.)
+    position: 44°20,6′N 9°14,1′E
+    feuerhoehe_m: 7
+    bauwerkshoehe_m: null
+    tragweite_sm: 3
+  text_kennung:
+  - F G
+  status: anderes_feuer
+  hinweis: 'Höhen im Satz: 13 m; Liste: Feuerhöhe 7 m, Bauwerk ? m'
+- id: fa-13
+  ort: Sestri Levante
+  nr: '7692'
+  abschnitt: sec-04-01-ueberblick
+  liste:
+    kennung: F.G.
+    position: 44°16,3′N 9°23,1′E
+    feuerhoehe_m: 13
+    bauwerkshoehe_m: 7.9
+    tragweite_sm: 3
+  text_kennung:
+  - F G
+  - F G
+  status: uebereinstimmend
+  hinweis: 'Höhen im Satz: 1001, 13, 265, 40, 9 m; Liste: Feuerhöhe 13 m, Bauwerk 7.9 m'

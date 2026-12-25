@@ -93,7 +93,7 @@ Some phrasings give a text away as AI-written, whatever the book and narrative v
 
 The maintained list with detection patterns for German and English is in [`templates/qa/ki-muster.yml`](../templates/qa/ki-muster.yml) and ships with every update. New patterns are added there, not in the book profile. A book can extend the list with `style.avoid` in `ghostwriter.yml` (phrases that must never appear); no general rule can be switched off. Automatic detection is a heuristic: it finds typical phrasings, not every variant, and occasionally reports a deliberate one. Editorial review therefore remains necessary.
 
-The rule is part of every instruction GhostWriter uses to have an AI write or review book text: `CLAUDE.md`, `AGENTS.md`, the general `ghostwriter` skill, `START.md` (ground rules, writing, chapter revision) and the entry generated from it including the Open WebUI entry, as well as the chat analyses “Blurb” and “Language”. The background analyses for characters, summaries, style profile, places, timeline and contradictions only evaluate and do not write book text; they do not receive the rule.
+The rule is part of every instruction GhostWriter uses to have an AI write or review book text: `CLAUDE.md`, `AGENTS.md`, the general `ghostwriter` skill, `START.md` (ground rules, writing, chapter revision) and the entry generated from it including the Open WebUI entry, as well as the chat analyses “Blurb” and “Language”. The background analyses for characters, summaries, style profile, places, timeline, contradictions and tension/pace only evaluate and do not write book text; they do not receive the rule.
 
 ## New material and reconciling findings
 
@@ -115,6 +115,61 @@ after integrating the material. Analysis alone does not complete a revision.
 6. Repeat the broader review when chapter or book context is affected.
 7. Record unresolved points with reasons and a specific question.
 
+## Evaluation loop with a fixed scale (#339)
+
+The correction loop says **what** to do; this scale makes visible **how well** a
+criterion is met. It is an editorial assessment, not a program: no automation,
+no widget, no approval.
+
+### Five criteria
+
+| Criterion | Review question |
+|---|---|
+| Narrative voice | Do perspective, tense, tone and rhythm stay the same across the whole review scope and match the book profile? |
+| Continuity/story memory | Do facts, timeline, places, objects and names agree with the confirmed records and earlier sections? |
+| Character knowledge | Does each character know only what they experienced, learned or reasonably suspected? Do motives and behaviour remain understandable? |
+| Pace/tension | Does every scene carry the plot? Are length, transitions and tension curve appropriate, without filler? |
+| Language | Are grammar, spelling, punctuation and clarity clean? Are distracting repetitions and AI-typical patterns absent? |
+
+### Scale
+
+- **4 – met:** No finding. The text can stay as it is.
+- **3 – holds:** Notes only. No revision needed; improvements are optional.
+- **2 – weak:** At least one major finding. Revise this criterion specifically.
+- **1 – missed:** A blocking finding or several major ones. Revise, no approval.
+
+The scale does not replace the severity levels from the correction loop. A
+blocking finding stays blocking even if other criteria are 4. Rule 7 (characters
+in sexual scenes are adults) is always blocking.
+
+### Threshold and procedure
+
+**Threshold:** All five criteria at least **3**. A criterion below 3 starts the
+loop.
+
+1. Record the review scope and text version; read the complete text.
+2. Score the five criteria, each with an evidence passage and a short reason.
+3. If all are at least 3: result **passed** (all 4) or **passed with notes** (at
+   least one 3). No loop.
+4. Otherwise revise the criterion or criteria below 3 specifically. Change only
+   that place; do not rewrite the rest.
+5. Re-score all five criteria, because a correction can affect other criteria.
+6. **At most two revision rounds** after the first assessment. Then stop and
+   report to the author: scores, open findings, specific questions. No further
+   round without their decision. If a criterion remains below 3, the result is
+   **failed**.
+
+### Report
+
+In addition to the fields under [Review result](#review-result), the review
+report names the five scores with an evidence passage each and the number of
+revision rounds. The assessment appears in the chat, not in a separate widget. A
+score below 3 is an open point, not an approval.
+
+**Limits:** The scale is an aid for the editorial decision. It does not measure
+sales, reader effect or literary quality in an absolute sense. Two reviewers may
+disagree by a point; the reason with its evidence decides. The author decides.
+
 ## Review result
 
 Each documented review includes at least:
@@ -122,6 +177,7 @@ Each documented review includes at least:
 - Book/project and affected chapters or sections.
 - Reviewed text version or commit.
 - Review scope.
+- The five scores of the [evaluation loop](#evaluation-loop-with-a-fixed-scale-339) with evidence and the number of revision rounds.
 - Findings by severity.
 - Corrections made or proposed.
 - Remaining open points.
@@ -179,6 +235,12 @@ Before publication or a book edition, check:
 - Were the intended references actually used in the generation step?
 - Does the result follow binding character, location and style requirements?
 
+## Rights check (#650)
+
+`python3 scripts/rechte.py <book> check` reviews the recorded information about real people, quotations, lyrics, brands, photos and illustrations before an edition. This is **not legal advice**: the report names possible problems and the author decides. Findings are hints by default; `rights.block: true` in `ghostwriter.yml` makes high findings block the edition, and `--strict` makes them an error for that call.
+
+It reads `sources/belege.yml` (`use`, `quoted_chars`, `rights`), the optional `rechte.yml` register, reference-image and illustration metadata, and the consent recorded for anecdotes. The check changes neither the manuscript nor typesetting; details and the register schema are in the [data model](DATA-MODEL.md#rechte-prüfung-650) (German).
+
 ## Process improvement and responsibilities
 
 GhostWriter also assigns new requirements and possible improvements to the appropriate project level.
@@ -219,6 +281,17 @@ The user can change response mode at any time:
 **“Short and clear on” / “Short and clear off” (#698):** Answer style, independent of the response mode: result first, at most 3–5 points, one question as a choice, decisions one at a time, a separate “👉 You: …” line, everyday language, recommendation first for research. The procedure is in the skill `ghostwriter-kurz-und-klar` (ghostwriter-skills). Errors, risks, costs and approvals are never dropped. As the library default: `answer_style: kurz-und-klar` in `assistant.yml` (“Short and clear permanently”). In the own web app, use the switch “Kurz und klar” under Einstellungen › Antworten (Settings › Answers; libraries only; one commit with `assistant.yml` and the personal skill, `apps/web/README.md`).
 
 The selected mode lasts for the current chat until changed. Do not claim it has been saved permanently unless an explicitly available project setting is used.
+
+## Advisory mode (#1353)
+
+Advisory mode keeps a session neutral: reading and advising yes, writing and waking other roles no. It is opt-in and changes no approval or merge rules.
+
+- **Detect and name:** Read `mode` from `assistant.yml`; with `beratend`, name the mode in the first answer in one sentence. `umsetzend` or no field behaves as before.
+- **Read only:** No commits, comments, labels, assignments, issues or file changes; no wake-up calls and no instructions to other roles, including through queue or handover commands.
+- **Advice:** Analysis, options with pros and cons, a recommendation and the risks; mark assumptions and open points. Errors, risks and missing permissions remain visible.
+- **Write request:** First ask what exactly should happen and what consequence follows; execute only after explicit approval for that step. A general task is not an approval.
+- **Switch:** Only “Advisory mode off” or `mode: umsetzend`; new tasks do not switch it silently. The chat choice applies to the current chat; persist it through `Profil`.
+- **Limits:** No new role type, no automatic switch; checks and explicit confirmations stay unchanged. Details: [chat apps](CHAT-APPS.en.md#advisory-mode-1353), `START.md`, “Beratungsmodus”.
 
 ## Display modes
 

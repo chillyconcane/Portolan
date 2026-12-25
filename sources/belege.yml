@@ -1,0 +1,89 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Arenzano, Genua und Nervi: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.14, S. 211–212; 10.15, S. 212–219; 10.16, S. 219
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Arenzano, Genua und Nervi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7516, 7568, 7580, 7584, 7612, 7620
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-regione-liguria-diga-2026
+  claim: 'Arenzano, Genua und Nervi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub131-2025
+  claim: 'Camogli und der Portofino-Vorsprung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.16, S. 219–220; 10.17, S. 220; 10.18, S. 220; 10.19, S. 220
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Camogli und der Portofino-Vorsprung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7624, 7636, 7640, 7644
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Meeresschutzgebiet Portofino: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.19, S. 220
+  certainty: likely
+  sections:
+  - sec-02-02-schutzgebiet-und-festmachefelder
+- id: bel-0007
+  src: src-amp-portofino-nautica
+  claim: 'Meeresschutzgebiet Portofino: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-schutzgebiet-und-festmachefelder
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'Santa Margherita und Rapallo: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.18, S. 220; 10.19, S. 220–221
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'Santa Margherita und Rapallo: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7648, 7652, 7656, 7657
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Chiavari, Lavagna und Sestri Levante: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.19, S. 221; 10.20, S. 221–222
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Chiavari, Lavagna und Sestri Levante: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7676, 7692
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub131-2025
+  claim: 'Levanto und die Cinque Terre: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.21, S. 222
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0013
+  src: src-amp-cinque-2026
+  claim: 'Levanto und die Cinque Terre: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick

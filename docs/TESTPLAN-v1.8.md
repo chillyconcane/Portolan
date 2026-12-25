@@ -25,7 +25,7 @@ Legende: ✅ bestanden · ❌ fehlgeschlagen · ⏳ offen · — nicht anwendbar
 
 | Prüfung | Ergebnis |
 |---|---|
-| Suchadapter Wikipedia, Wikidata und RIS mit Netz: Treffer, Lizenzhinweis, `checked_at` wird gesetzt (in den Sitzungen nicht erreichbar) | ⏳ |
+| Suchadapter Wikipedia, Wikidata und RIS mit Netz: Treffer, Lizenzhinweis, `checked_at` wird gesetzt | ✅ 12.12.2026, je zwei Treffer (#916) |
 | Treffer als Quelle vorschlagen, annehmen und ablehnen im Chat | ⏳ |
 | Verknüpftes Buch als Wissen: Treffer aus dem anderen Buch, kein fremder Text im eigenen Manuskript | ⏳ |
 
@@ -42,6 +42,7 @@ Legende: ✅ bestanden · ❌ fehlgeschlagen · ⏳ offen · — nicht anwendbar
 | Update eines Buchs mit Figurenbildern, Anekdoten oder Material: nur die genutzten Plugins werden eingeschaltet, Daten unverändert | ⏳ |
 | Update eines Buchs ohne diese Funktionen: kein Plugin eingeschaltet | ⏳ |
 | Offline bzw. ohne Plugin-Tag: Figurenbild, Anekdote und Material arbeiten wie bisher | ⏳ |
+| Projektübersicht nennt die Chronologie („Chronologie: N Einträge“ aus `story/chronology.yml`); leere Zeitleiste erklärt Buch-Branch und offenes Änderungspaket | ✅ automatisierter Test 12.12.2026 (`apps/web/tests/chronologie-buchansicht.test.cjs`, #1127) |
 
 ## 6. Sprachfassungen (#845, #904)
 
@@ -54,6 +55,7 @@ Legende: ✅ bestanden · ❌ fehlgeschlagen · ⏳ offen · — nicht anwendbar
 | Prüfung | Ergebnis |
 |---|---|
 | Einstellungen-Ansicht zeigt Vorgaben je Buchtyp mit Herkunft | ⏳ |
+| Gruppe „Plugins“ zwischen „Dieses Gerät“ und „Für Fachleute“: Plugins des Buchs mit Beschreibung und Stand, Ein- und Ausschalten nach Rückfrage, Daten unter `plugins/<name>/` bleiben | ✅ automatisierter Test 12.12.2026 (`apps/web/tests/plugins-gruppe.test.cjs`, #1127) |
 | Plugin-Prüfung und -Export an einem Testplugin im Buch | ⏳ |
 | „Release 1.8.0 freigeben und veröffentlichen“: Tag `v1.8`, Release, Website zeigt 1.8.0 (nach Freigabe durch Peter) | ⏳ |
 

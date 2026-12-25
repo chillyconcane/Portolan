@@ -1,0 +1,45 @@
+bericht: editorial/initialisierung-revier-ligurien-und-toskana-genua-und-riviera-di-levante-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: 'Genua: Yachthäfen (Porto Antico, Duca degli Abruzzi u. a.) und Regeln für Sportboote in Pub. 131 nicht beschrieben;
+    Enddatum Zone 6 in der Quelle abgeschnitten; Baustelle neuer Wellenbrecher verändert die Zufahrt.'
+  richtung: 'Nachlauf: Hafenamt Genua (Ordinanze), Yachthäfen, aktuelle Arbeitsgebiete.'
+  status: offen
+  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Marina Porto Antico 270 Liegeplätze, 6 bis 75 m, Tiefgang bis 7 m (marinaportoantico.it), UKW 74 (dailynautica.com, Betreiber nennt keinen Kanal; eine Revierseite nennt 8 m Tiefgang). Nicht ermittelt: Duca degli Abruzzi, Enddatum Zone 6, Stand der Baustelle des Wellenbrechers.'
+- id: b-002
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Hafenfeuer Chiavari in Pub. 113 unter „Portofino“ gruppiert, nicht übernommen; Liegeplätze Chiavari, Lavagna, Sestri
+    Levante ohne Beleg.
+  richtung: 'Nachlauf: amtliche Feuerliste, Hafenbetreiber. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Hafenfeuer Chiavari aus Pub. 113 (Nov. 2025) Nr. 7664, 7668, 7672 (Position 44°18,7′–44°18,8′ N 9°19,0′–9°19,3′ E, im Verzeichnis als privat geführt) im Text ergänzt. Liegeplätze Chiavari, Lavagna, Sestri Levante: in den vorhandenen Quellen nicht belegt, Hafenbetreiberseiten nicht ausgewertet.'
+  status: entschieden
+- id: b-003
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Yachtbecken Rapallo und Hafen Santa Margherita: Liegeplätze und Tiefen ohne aktuellen Beleg.'
+  richtung: 'Nachlauf: Hafenbetreiber. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Liegeplätze und Tiefen von Rapallo und Santa Margherita sind in den vorhandenen Quellen nicht belegt; Hafenbetreiberseiten nicht ausgewertet.'
+  status: entschieden
+- id: b-004
+  abschnitt: sec-05-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: Levanto Kleinhafen und Boothäfen der Cinque Terre ohne Liegeplatzangaben; Zonen des Schutzgebiets nicht im Einzelnen.
+  richtung: 'Nachlauf: Reglement 2026, Gemeinde Levanto. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Liegeplätze Levanto und der Cinque-Terre-Boothäfen sowie die Schutzgebietszonen (Reglement 2026) sind in den vorhandenen Quellen nicht belegt; Gemeinde Levanto und Reglement nicht ausgewertet.'
+  status: entschieden
+- id: b-005
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; 9 Orte ohne Position (San Fruttuoso, Schutzgebiet Portofino, Zoagli, Punta
+    Manara, Bonassola, Monterosso, Vernazza, Corniglia, Capo di Monte Negro).
+  richtung: 'Nachlauf: amtliche Zweitquellen, Positionen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Sieben Orte (San Fruttuoso, Zoagli, Punta Manara, Bonassola, Monterosso al Mare, Vernazza, Corniglia) mit OSM-Position im Ortsregister ergänzt. Meeresschutzgebiet Portofino (Fläche) und Capo di Monte Negro sind in OSM nicht als Punkt auffindbar. Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
+  status: entschieden

@@ -12,7 +12,7 @@ Das Kapitel beschreibt Entella-Mündung und Sestri Levante so, dass der Skipper 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Entella-Mündung und Sestri Levante | `revision` |
+| 4.1 | Chiavari, Lavagna und Sestri Levante | `revision` |
 
 ## Kapitelstatus
 

@@ -13,7 +13,7 @@ Das Kapitel beschreibt Camogli und Portofino so, dass der Skipper die Bedingunge
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 2.1 | Camogli und der Portofino-Vorsprung | `revision` |
-| 2.2 | Schutzgebiet und Festmachefelder | `revision` |
+| 2.2 | Meeresschutzgebiet Portofino | `revision` |
 
 ## Kapitelstatus
 

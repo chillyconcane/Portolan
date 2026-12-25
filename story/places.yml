@@ -1,0 +1,345 @@
+places:
+- id: pl-genua
+  name: Genua
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.4073
+    lon: 8.9339
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-camogli
+  name: Camogli
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.3511
+    lon: 9.1525
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-portofino
+  name: Portofino
+  kind: Hafen
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.3033
+    lon: 9.2096
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-santa-margherita-ligure
+  name: Santa Margherita Ligure
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 44.3281
+    lon: 9.1927
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-rapallo
+  name: Rapallo
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 44.3492
+    lon: 9.2316
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-chiavari
+  name: Chiavari
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.3176
+    lon: 9.3245
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-lavagna
+  name: Lavagna
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.3085
+    lon: 9.3462
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-sestri-levante
+  name: Sestri Levante
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.2715
+    lon: 9.3959
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-cinque-terre
+  name: Cinque Terre
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.1222
+    lon: 9.7133
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-levanto
+  name: Levanto
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.1699
+    lon: 9.612
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-arenzano
+  name: Arenzano
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.4
+    lon: 8.68833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7516, S. 132, PDF-S. -: 44° 24.0'' N, 8° 41.3'' E. Punktzweck: Feuer (Außenmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-voltri-pra
+  name: Voltri und Pra
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.43333
+    lon: 8.75
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.14, S. 212, PDF-S. 221: 44°26''N., 8°45''E. Punktzweck: Übersichtspunkt (Voltri);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-nervi
+  name: Nervi
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.38333
+    lon: 9.03333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.16, S. 219, PDF-S. 228: 44°23''N., 9°02''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-vorgebirge-portofino
+  name: Vorgebirge von Portofino
+  kind: Vorgebirge
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.31667
+    lon: 9.18333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.17, S. 220, PDF-S. 229: 44°19''N., 9°11''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-della-chiappa
+  name: Punta della Chiappa
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.32167
+    lon: 9.145
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.19, S. 220, PDF-S. 229: 44°19.3''N., 9°08.7''E. Punktzweck: Übersichtspunkt; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-san-fruttuoso
+  name: San Fruttuoso
+  kind: Bucht
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.3164
+    lon: 9.175079
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-punta-di-portofino
+  name: Punta di Portofino
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.29833
+    lon: 9.22
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7636, S. 134, PDF-S. -: 44° 17.9'' N, 9° 13.2'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-del-pedale
+  name: Punta del Pedale
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.32
+    lon: 9.21667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.19, S. 220, PDF-S. 229: 44°19.2''N., 9°13.0''E. Punktzweck: Übersichtspunkt; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-meeresschutzgebiet-portofino
+  name: Meeresschutzgebiet Portofino
+  kind: Schutzgebiet
+  sections:
+  - sec-02-02-schutzgebiet-und-festmachefelder
+- id: pl-golfo-marconi
+  name: Golfo Marconi
+  kind: Bucht
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 44.3
+    lon: 9.25
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.18, S. 220, PDF-S. 229: 44°18''N., 9°15''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-zoagli
+  name: Zoagli
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 44.33676
+    lon: 9.266955
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-punta-manara
+  name: Punta Manara
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.25239
+    lon: 9.4049
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-moneglia
+  name: Moneglia
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.23333
+    lon: 9.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.20, S. 221, PDF-S. 230: 44°14''N., 9°29''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-bonassola
+  name: Bonassola
+  kind: Bucht
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.18354
+    lon: 9.582525
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-punta-del-mesco
+  name: Punta del Mesco
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.13333
+    lon: 9.63333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.21, S. 222, PDF-S. 231: 44°08''N., 9°38''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-monterosso-al-mare
+  name: Monterosso al Mare
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.14652
+    lon: 9.655558
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-vernazza
+  name: Vernazza
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.13494
+    lon: 9.682775
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-corniglia
+  name: Corniglia
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 44.11996
+    lon: 9.708687
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-capo-di-monte-negro
+  name: Capo di Monte Negro
+  kind: Kap
+  sections:
+  - sec-05-01-ueberblick

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Genua und Riviera di Levante
-  description: 'Der Band führt von Genua über Camogli und Portofino, Santa Margherita Ligure und Rapallo, Chiavari und Sestri Levante bis zu den Cinque Terre und Levanto. Er beschreibt die großen Hafenbereiche Genuas, die Buchten des Golfo Marconi und die Ansteuerung der Küstenorte.'
+  description_short: 'Genua und die Riviera di Levante von Arenzano über Portofino, Rapallo und Sestri Levante bis zu den Cinque Terre.'
+  description: 'Der Band beschreibt die Riviera di Levante von Arenzano bis Capo di Monte Negro. Er führt über Voltri und den Großhafen Genua mit seinen Zufahrtsregeln nach Nervi und Camogli, um das Vorgebirge von Portofino mit seinem Meeresschutzgebiet, durch den Golfo Marconi mit Santa Margherita und Rapallo, nach Chiavari, Lavagna und Sestri Levante und über Moneglia und Levanto zu den Cinque Terre. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -88,7 +88,7 @@ structure:
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Genua und die großen Hafenbereiche
+      title: Arenzano, Genua und Nervi
       path: chapters/01-genua/sections/01-ueberblick.md
   - id: ch-02-camogli-und-portofino
     public: true
@@ -102,7 +102,7 @@ structure:
       path: chapters/02-camogli-und-portofino/sections/01-ueberblick.md
     - id: sec-02-02-schutzgebiet-und-festmachefelder
       public: false
-      title: Schutzgebiet und Festmachefelder
+      title: Meeresschutzgebiet Portofino
       path: chapters/02-camogli-und-portofino/sections/02-schutzgebiet-und-festmachefelder.md
   - id: ch-03-santa-margherita-ligure-und-rapallo
     public: true
@@ -122,7 +122,7 @@ structure:
     sections:
     - id: sec-04-01-ueberblick
       public: false
-      title: Entella-Mündung und Sestri Levante
+      title: Chiavari, Lavagna und Sestri Levante
       path: chapters/04-chiavari-lavagna-und-sestri-levante/sections/01-ueberblick.md
   - id: ch-05-cinque-terre-und-levanto
     public: true
@@ -135,7 +135,7 @@ structure:
       title: Levanto und die Cinque Terre
       path: chapters/05-cinque-terre-und-levanto/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens
