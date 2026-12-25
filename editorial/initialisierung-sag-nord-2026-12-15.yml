@@ -12,26 +12,26 @@ befunde:
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Tinos: Gastplätze und Betreiber im Hafen nicht belegt; Feuer Südwellenbrecher im Verzeichnis 2025 nicht gefunden;
-    Panormos ohne Liegeplatzangaben.'
+  befund: 'Tinos: Gastplätze und Betreiber im Hafen nicht belegt; Feuer Südwellenbrecher im Verzeichnis 2025 nicht gefunden; Panormos ohne Liegeplatzangaben.'
   richtung: Yachtplätze in Tinos und Panormos ergänzen, Feuer prüfen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Ermoupolis und Finikas: Liegeplätze für Yachten nicht belegt.'
   richtung: Yachtliegeplätze Ermoupolis und Yachthafen Finikas mit Datum ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Mykonos: Liegeplätze im alten Hafen und im neuen Hafen Tourlos nicht belegt; Seehandbuch führt Tourlos noch als
-    Baustelle.'
+  befund: 'Mykonos: Liegeplätze im alten Hafen und im neuen Hafen Tourlos nicht belegt; Seehandbuch führt Tourlos noch als Baustelle.'
   richtung: Heutige Hafenanlage Tourlos und Yachtplätze in Mykonos beschreiben.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis: Neuer Hafen Tourlos wird heute von den Mykonos Ports betrieben (info@MykonosPorts.gr), UKW 12, nach Fremdliste 222 Liegeplätze bis 25 m, Tiefgang 6 m (marinatips.com). Alter Hafen nach Revierführer 2 bis 5 m Tiefe, begrenzt. Nicht amtlich bestätigt, nicht ermittelt."
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Teilergebnis: Neuer Hafen Tourlos wird heute von den Mykonos Ports betrieben (info@MykonosPorts.gr), UKW 12, nach Fremdliste 222 Liegeplätze bis 25 m, Tiefgang 6 m (marinatips.com). Alter Hafen nach Revierführer 2 bis 5 m Tiefe, begrenzt. Nicht amtlich bestätigt, nicht ermittelt. | A.4 25.12.2026: Tourlos (Yachten unter 25 m, Reservierung über den Hafenfonds, 30-Tage-Fenster, Zeitfenster) und alter Hafen (nur Motoryachten ab 25 m) nach den Regeln des Hafenfonds Mykonos (mykonosports.gr, wiedergegeben bei my-sea.com, Stand 07/2026) ergänzt.'
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt

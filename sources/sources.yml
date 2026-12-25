@@ -441,3 +441,31 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-hafenfonds-mykonos
+  type: webpage
+  title: Δημοτικό Λιμενικό Ταμείο Μυκόνου – Yachts
+  author:
+  - literal: Δημοτικό Λιμενικό Ταμείο Μυκόνου
+  URL: https://mykonosports.gr/en/service/yachts/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Hafenfonds Mykonos, Yachtplätze Tourlos und alter Hafen; Seite am 25.12.2026 hinter einer Prüfschranke, Inhalt über my-sea.com.
+  gw:
+    kind: web
+- id: src-web-mysea-mykonos-2026
+  type: webpage
+  title: "Mykonos 2026: yacht berths online reservation"
+  author:
+  - literal: mySea
+  URL: https://blog.my-sea.com/en/region-news/mykonos-2026-yacht-berths-online-reservation/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Nicht amtlich; gibt die Regeln des Hafenfonds wieder, Stand 17.07.2026.
+  gw:
+    kind: web

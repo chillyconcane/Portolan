@@ -2,11 +2,11 @@
 id: sec-02-02-panormos-und-disvato
 number: '2.2'
 title: Panormos und Disvato
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Panormos und Disvato
 
@@ -26,7 +26,7 @@ Planitis mit Feuer, über schmale Landenge verbunden; Panormos als Naturhafen f�
 
 ### Panormos
 
-Das 87 m hohe Inselchen Planitis liegt 9,4 sm WNW von Kap Livada dicht vor der Nordküste von Tinos und hängt über eine schmale Landenge am Land; es trägt ein Feuer. Die Bucht Panormos öffnet sich zwischen Planitis und einer Spitze 0,7 sm SSE; sie ist ein Naturhafen und gibt kleinen Fahrzeugen mit Ortskenntnis an ihrer Westseite Schutz. Liegeplätze im kleinen Hafen sind hier noch nicht beschrieben.
+Das 87 m hohe Inselchen Planitis liegt 9,4 sm WNW von Kap Livada dicht vor der Nordküste von Tinos und hängt über eine schmale Landenge am Land; es trägt ein Feuer. Die Bucht Panormos öffnet sich zwischen Planitis und einer Spitze 0,7 sm SSE; sie ist ein Naturhafen und gibt kleinen Fahrzeugen mit Ortskenntnis an ihrer Westseite Schutz. Liegeplätze im kleinen Hafen sind nicht belegt (Stand 12/2026).
 
 Planitis Feuer: Fl(2) W 14s, 80 m, 10 sm. Agios Romanos, Fischerhafen Feuer: Fl G 3s, 8 m, 3 sm (Stand 2025).
 

@@ -2,11 +2,11 @@
 id: sec-03-02-reeden-und-finikas
 number: '3.2'
 title: Reeden und Finikas
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Reeden und Finikas
 
@@ -40,6 +40,6 @@ Aspro Feuer: Fl(2) W 12s, 52 m, 7 sm. Nata Feuer: Fl W 3s, 16 m, 6 sm. Varis, Mo
 
 ### Finikas
 
-Kap Velostasi (Vinglostasi, 37°22′N 24°53′E), die Südwestspitze von Syros, trägt ein Feuer. Die kleine Bucht Finikas schneidet 1,6 sm nördlich davon in die Südwestseite ein, zwischen Kap Diakoftis und Kap Agrilio, 0,4 sm N, und bietet kleinen Fahrzeugen guten Ankergrund. Im Nordteil liegt ein Ferienort mit einem kleinen Hafen, den vor allem Yachten nutzen. Das 41 m hohe Inselchen Strongylo, 0,8 sm südlich von Kap Diakoftis, ist die äußere Gefahr in der Südostzufahrt; das niedrige Psathonisi 0,6 sm westlich mit Feuer liegt in der Westzufahrt. Dicht südlich der Einfahrt liegt ein kleines Sperrgebiet der Marine, rund 350 m im Geviert um 37°23,4′N 24°52,8′E, das ohne Erlaubnis der Marinebehörden nicht befahren werden darf (Stand Dezember 2026). Liegeplätze und Tiefen im Yachthafen sind hier noch nicht beschrieben.
+Kap Velostasi (Vinglostasi, 37°22′N 24°53′E), die Südwestspitze von Syros, trägt ein Feuer. Die kleine Bucht Finikas schneidet 1,6 sm nördlich davon in die Südwestseite ein, zwischen Kap Diakoftis und Kap Agrilio, 0,4 sm N, und bietet kleinen Fahrzeugen guten Ankergrund. Im Nordteil liegt ein Ferienort mit einem kleinen Hafen, den vor allem Yachten nutzen. Das 41 m hohe Inselchen Strongylo, 0,8 sm südlich von Kap Diakoftis, ist die äußere Gefahr in der Südostzufahrt; das niedrige Psathonisi 0,6 sm westlich mit Feuer liegt in der Westzufahrt. Dicht südlich der Einfahrt liegt ein kleines Sperrgebiet der Marine, rund 350 m im Geviert um 37°23,4′N 24°52,8′E, das ohne Erlaubnis der Marinebehörden nicht befahren werden darf (Stand Dezember 2026). Liegeplätze und Tiefen im Yachthafen sind nicht belegt (Stand 12/2026).
 
-Kap Velostasi Feuer: Fl(3) W 12s, 75 m, 6 sm. Psathonisi Feuer: Fl W 2s, 7 m, 5 sm. Dimitra Feuer: Fl R 1.5s, 7 m, 4 sm. Südmole, Kopf Feuer: F G, 8 m, 3 sm (Stand 2025).
+Kap Velostasi Feuer: Fl(3) W 12s, 75 m, 6 sm. Psathonisi Feuer: Fl W 2s, 7 m, 5 sm. Dimitra Feuer: Fl R 1,5s, 7 m, 4 sm. Südmole, Kopf Feuer: F G, 8 m, 3 sm (Stand 2025).
