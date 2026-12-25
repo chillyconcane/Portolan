@@ -35,15 +35,15 @@ Die Türkei und Zypern liegen in der IALA-Region A: von See kommend an Steuerbor
 
 ### Landfallfeuer
 
-Die Übersicht nennt einige markante Landfallfeuer (Stand 2025). Sie dient der Törnplanung; vor der Fahrt ist sie mit dem gültigen Leuchtfeuerverzeichnis abzugleichen.
+Die Übersicht nennt einige markante Landfallfeuer nach der List of Lights, Pub. 113, Stand November 2025. Sie dient der Törnplanung; vor der Fahrt ist sie mit dem gültigen Leuchtfeuerverzeichnis abzugleichen.
 
 | Feuer | Lage | Kennung | Höhe | Tragweite |
 |---|---|---|---|---|
 | Fener Burnu (Karataş) | Westeinfahrt Golf von İskenderun, 36°32,4′N 35°20,4′E | Fl.W 10 s | 38 m | 20 sm |
-| Anamur Burnu | Südspitze Anatoliens, 36°01,2′N 32°48,1′E | Fl(2)W 5 s | 68 m | 20 sm |
-| Kap Gelidonya (Taşlık Burnu) | Westseite Golf von Antalya, 36°12,6′N 30°26,3′E | Fl(3)W 10 s | 227 m | 15 sm |
-| Kap Greco | Südostspitze Zyperns, 34°57,2′N 34°05,0′E | Fl.W 15 s | 16 m | 12 sm |
-| Klidhes-Inseln | vor Kap Andreas, Nordostspitze Zyperns, 35°42,5′N 34°36,4′E | Fl(4)W 20 s | 20 m | 14 sm |
+| Anamur Burnu | Südspitze Anatoliens, 36°01,0′N 32°48,2′E | Fl(2)W 5 s | 68 m | 20 sm |
+| Kap Gelidonya | Westeinfahrt Golf von Antalya, 36°12,6′N 30°26,3′E | Fl(3)W 10 s | 227 m | 15 sm |
+| Kap Greco | Südostspitze Zyperns, 34°57,5′N 34°05,1′E | Fl.W 15 s | 16 m | 12 sm |
+| Klidhes-Inseln | vor Kap Andreas, Nordostspitze Zyperns, 35°42,5′N 34°36,3′E | Fl(4)W 20 s | 20 m | 14 sm |
 
 ### Fischfarmen
 

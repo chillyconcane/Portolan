@@ -37,11 +37,11 @@ Im äußersten Nordosten des Mittelmeers ist der Wind unstet. Von November bis F
 
 ### Marmaris bis Finike
 
-Der Meltem der Ägäis reicht an der Mittelmeerküste etwa bis Finike; östlich davon löst er sich auf. Am Marinestützpunkt Aksaz in der Bucht von Karaağaç, östlich von Marmaris, ist das Wetter das ganze Jahr über gut; nur im Winter weht es gelegentlich kräftig.
+Der Meltem der Ägäis reicht an der Mittelmeerküste nach Revierangaben (nicht amtlich) etwa bis Finike; östlich davon löst er sich auf. Seine genaue Reichweite ist nicht belegt (Stand 12/2026). Am Marinestützpunkt Aksaz in der Bucht von Karaağaç, östlich von Marmaris, ist das Wetter das ganze Jahr über gut; nur im Winter weht es gelegentlich kräftig.
 
 ### Golf von Antalya
 
-Am Kap Gelidonya (Taşlık Burnu), das den Golf im Westen begrenzt und ein Leuchtfeuer auf 227 m Höhe trägt, steht nach türkischen Segelberichten fast immer kräftiger Wind. Wer es auf dem Weg von Finike nach Kemer rundet, refft rechtzeitig vor dem Kap.
+Am Kap Gelidonya, das den Golf im Westen begrenzt und ein Leuchtfeuer auf 227 m Höhe trägt, steht nach türkischen Segelberichten (nicht amtlich) fast immer kräftiger Wind; Fallböen am Kap Gelidonya und am Kap Anamur sind nicht belegt (Stand 12/2026). Wer das Kap Gelidonya auf dem Weg von Finike nach Kemer rundet, refft rechtzeitig.
 
 Im Golf von Antalya kommt der Sommerwind mäßig aus Nord und West. Im Herbst und Winter weht es öfter mit bis zu Windstärke 6 aus Süd bis Ostsüdost; dann wird die Reede von Antalya unruhig und Schwell läuft in den Hafen.
 

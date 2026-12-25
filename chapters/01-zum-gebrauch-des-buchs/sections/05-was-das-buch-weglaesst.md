@@ -25,4 +25,4 @@ Reine Formvorgabe; keine Quellen nötig.
 
 ## Manuskript
 
-Einzelne Leuchtfeuer, ihre Kennungen und Sektoren sind nur ausnahmsweise genannt; verbindlich ist das jeweils gültige Leuchtfeuerverzeichnis. Funknavigationshilfen fehlen ganz. Die Häfen der Großschifffahrt, etwa İskenderun, Mersin und Limassol, werden nur so weit beschrieben, wie es für Yachten nötig ist.
+Die Reviertexte nennen Feuer mit Kennung, Höhe und Tragweite nach der List of Lights (Stand 2025), meist nur an Landmarken, Hafeneinfahrten und Gefahrenstellen; Hilfsfeuer und Sektoren sind nicht vollständig aufgeführt. Verbindlich ist das jeweils gültige Leuchtfeuerverzeichnis. Funknavigationshilfen fehlen ganz. Die Häfen der Großschifffahrt, etwa İskenderun, Mersin und Limassol, werden nur so weit beschrieben, wie es für Yachten nötig ist.
