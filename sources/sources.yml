@@ -79,3 +79,25 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-mase-dm189-2011
+  type: legislation
+  title: Decreto 20 luglio 2011, n. 189 – Regolamento di disciplina delle attività consentite nelle diverse zone dell'area marina protetta «Cinque Terre»
+  author:
+  - literal: Ministero dell'Ambiente e della Tutela del Territorio e del Mare
+  issued:
+    date-parts:
+    - - 2011
+      - 7
+      - 20
+  URL: https://mase.gov.it/sites/default/files/dm_20_07_2011_189_regolamento_cinqueterre.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  gw:
+    kind: norm
+    version_date: '2011-07-20'
+    license: Amtliches Werk (Art. 5 L. 633/1941), nur zitiert
+    attribution: Ministero dell'Ambiente e della Tutela del Territorio e del Mare, D.M. 20.07.2011 n. 189
+  note: Fassung 2011 (in Kraft seit 01.12.2011); spätere Änderungen nicht geprüft. Zonen A bis C, Fahr-, Anker- und Festmacheregeln.
