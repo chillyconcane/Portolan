@@ -60,7 +60,7 @@ Die Marina in der Anse de Fontaulé hat 389 Liegeplätze, davon 10 für Gäste, 
 
 ### Meeresschutzgebiet Cerbère-Banyuls
 
-Zwischen Cap Peyrefite und Banyuls-sur-Mer reicht ein Meeresschutzgebiet bis 0,8 sm seewärts; gelbe Tonnen bezeichnen es. Fischen und das Einbringen von Abfällen sind dort verboten. Innerhalb von 300 m vor der Küste gilt höchstens 5 kn, im übrigen Schutzgebiet höchstens 8 kn. Ankern ist im Schutzgebiet nur eingeschränkt erlaubt; Einzelheiten stehen weiter unten.
+Zwischen Cap Peyrefite und Banyuls-sur-Mer reicht ein Meeresschutzgebiet bis 0,8 sm seewärts; gelbe Tonnen bezeichnen es. Das Einbringen von Abfällen ist dort verboten; Fischen erlaubt die Reserve nur mit Genehmigung, Speerfischen gar nicht (Band „Reviergrundlagen“, Abschnitt 6.4). Fahrt und Ankern sind eingeschränkt.
 
 Die Einzelheiten regelt die Anordnung n° 005/2022 des Präfekten für die Seefahrt der Mittelmeerküste vom 14. Januar 2022 über Fahrt, Ankern und Tauchen in der Réserve naturelle marine de Cerbère-Banyuls mit Zonenplan (Anhang I). Sie geht den allgemeinen Angaben vor. Das Schutzgebiet liegt im Meeresnaturpark Golfe du Lion, dessen Grenzen die Seekarte zeigt.
 
