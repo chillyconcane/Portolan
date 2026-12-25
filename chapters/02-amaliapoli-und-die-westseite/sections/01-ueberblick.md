@@ -22,6 +22,8 @@ Amaliapoli von Osten durch Agios Nikolaos geschützt, Ankergrund 16 bis 29 m vor
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.13, S. 256. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Bucht von Nies gegen die Aussagenliste geprüft; knapp, Quellen ausgeschöpft. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.13; Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) ohne Eintrag für Nies (geprüft). Keine Freigabe.
+
 ## Manuskript
 
 ### Bucht von Amaliapoli
@@ -30,7 +32,7 @@ Die Bucht von Amaliapoli, auf älteren Karten Mitzellas, liegt an der Ostseite d
 
 ### Bucht von Nies
 
-Die Bucht von Nies, 3,8 sm südsüdöstlich von Amaliapoli, eignet sich nur für einen vorübergehenden Aufenthalt und ist Nordwind ausgesetzt.
+Die Bucht von Nies, 3,8 sm südsüdöstlich von Amaliapoli, eignet sich nur für einen vorübergehenden Aufenthalt und ist Nordwind ausgesetzt. Ein Feuer gibt es dort nicht. Tiefen, Grund und Schutz bei anderen Winden sind nicht belegt (Stand 12/2026).
 
 ### Sperrgebiet im Westteil des Golfs
 
