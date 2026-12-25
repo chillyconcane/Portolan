@@ -209,3 +209,105 @@ checks:
     sec-06-02-haefen-und-wetterabhaengige-reede: sha256:c352c9851b9725e8
   report: editorial/lektorat-q14-ausbau-2026-12-24.md
   note: Q1.4 Vollbehandlung 24.12.2026, Nachprüfung nach Ausbau
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankern-und-cap-dantibes
+  - sec-02-01-ueberblick
+  - sec-02-02-baie-des-anges-und-var-muendung
+  - sec-03-01-ueberblick
+  - sec-03-02-becken-und-geregelte-einfahrt
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  - sec-05-01-ueberblick
+  - sec-05-02-aussenliegen-und-beschraenkungen
+  - sec-06-01-ueberblick
+  - sec-06-02-haefen-und-wetterabhaengige-reede
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: bd9fcaff21dd263ef81e50005c7298b849bb40d5
+  digests:
+    sec-01-01-ueberblick: sha256:48eb67a3c627ef82
+    sec-01-02-ankern-und-cap-dantibes: sha256:f995a68b3d11df02
+    sec-02-01-ueberblick: sha256:630ccd2acd03f5a6
+    sec-02-02-baie-des-anges-und-var-muendung: sha256:936f16ed4eafb569
+    sec-03-01-ueberblick: sha256:7321aed994cda91b
+    sec-03-02-becken-und-geregelte-einfahrt: sha256:29924ee959f2ebcd
+    sec-04-01-ueberblick: sha256:d235486532a7c452
+    sec-04-02-saint-jean-cap-ferrat-und-beaulieu: sha256:53560cb80c6ce395
+    sec-05-01-ueberblick: sha256:c6fcdba4fadf5beb
+    sec-05-02-aussenliegen-und-beschraenkungen: sha256:6357e1430706a49b
+    sec-06-01-ueberblick: sha256:cb5cc0122e00cb6e
+    sec-06-02-haefen-und-wetterabhaengige-reede: sha256:57200cb6523635ce
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankern-und-cap-dantibes
+  - sec-02-01-ueberblick
+  - sec-02-02-baie-des-anges-und-var-muendung
+  - sec-03-01-ueberblick
+  - sec-03-02-becken-und-geregelte-einfahrt
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  - sec-05-01-ueberblick
+  - sec-05-02-aussenliegen-und-beschraenkungen
+  - sec-06-01-ueberblick
+  - sec-06-02-haefen-und-wetterabhaengige-reede
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: bd9fcaff21dd263ef81e50005c7298b849bb40d5
+  digests:
+    sec-01-01-ueberblick: sha256:48eb67a3c627ef82
+    sec-01-02-ankern-und-cap-dantibes: sha256:f995a68b3d11df02
+    sec-02-01-ueberblick: sha256:630ccd2acd03f5a6
+    sec-02-02-baie-des-anges-und-var-muendung: sha256:936f16ed4eafb569
+    sec-03-01-ueberblick: sha256:7321aed994cda91b
+    sec-03-02-becken-und-geregelte-einfahrt: sha256:29924ee959f2ebcd
+    sec-04-01-ueberblick: sha256:d235486532a7c452
+    sec-04-02-saint-jean-cap-ferrat-und-beaulieu: sha256:53560cb80c6ce395
+    sec-05-01-ueberblick: sha256:c6fcdba4fadf5beb
+    sec-05-02-aussenliegen-und-beschraenkungen: sha256:6357e1430706a49b
+    sec-06-01-ueberblick: sha256:cb5cc0122e00cb6e
+    sec-06-02-haefen-und-wetterabhaengige-reede: sha256:57200cb6523635ce
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ankern-und-cap-dantibes
+  - sec-02-01-ueberblick
+  - sec-02-02-baie-des-anges-und-var-muendung
+  - sec-03-01-ueberblick
+  - sec-03-02-becken-und-geregelte-einfahrt
+  - sec-04-01-ueberblick
+  - sec-04-02-saint-jean-cap-ferrat-und-beaulieu
+  - sec-05-01-ueberblick
+  - sec-05-02-aussenliegen-und-beschraenkungen
+  - sec-06-01-ueberblick
+  - sec-06-02-haefen-und-wetterabhaengige-reede
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: bd9fcaff21dd263ef81e50005c7298b849bb40d5
+  digests:
+    sec-01-01-ueberblick: sha256:48eb67a3c627ef82
+    sec-01-02-ankern-und-cap-dantibes: sha256:f995a68b3d11df02
+    sec-02-01-ueberblick: sha256:630ccd2acd03f5a6
+    sec-02-02-baie-des-anges-und-var-muendung: sha256:936f16ed4eafb569
+    sec-03-01-ueberblick: sha256:7321aed994cda91b
+    sec-03-02-becken-und-geregelte-einfahrt: sha256:29924ee959f2ebcd
+    sec-04-01-ueberblick: sha256:d235486532a7c452
+    sec-04-02-saint-jean-cap-ferrat-und-beaulieu: sha256:53560cb80c6ce395
+    sec-05-01-ueberblick: sha256:c6fcdba4fadf5beb
+    sec-05-02-aussenliegen-und-beschraenkungen: sha256:6357e1430706a49b
+    sec-06-01-ueberblick: sha256:cb5cc0122e00cb6e
+    sec-06-02-haefen-und-wetterabhaengige-reede: sha256:57200cb6523635ce
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

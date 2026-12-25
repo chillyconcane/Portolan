@@ -20,7 +20,8 @@ befunde:
   schweregrad: gering
   befund: „Redaktionsstand“ und „Positionsangaben“ sind bandweite Hinweise, stehen nur in 1.2.
   richtung: Im Bandvorspann bündeln.
-  status: offen
+  status: erledigt
+  quelle: 'Lektorat A.4 25.12.2026: Hinweise aus 1.2 entfernt, Verweis auf Reviergrundlagen 1.3 und 1.5 mit Redaktionsstand am Ende von 1.1.'
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: aufbau

@@ -2,11 +2,11 @@
 id: sec-05-02-aussenliegen-und-beschraenkungen
 number: '5.2'
 title: Außenliegen und Beschränkungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Außenliegen und Beschränkungen
 

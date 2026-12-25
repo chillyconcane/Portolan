@@ -2,11 +2,11 @@
 id: sec-03-02-becken-und-geregelte-einfahrt
 number: '3.2'
 title: Becken und geregelte Einfahrt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Becken und geregelte Einfahrt
 

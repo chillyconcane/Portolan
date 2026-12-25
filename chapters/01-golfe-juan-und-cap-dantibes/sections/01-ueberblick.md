@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: 'Golfe-Juan: Bänke und Zufahrten'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Golfe-Juan: Bänke und Zufahrten
 
@@ -36,4 +36,6 @@ Port Gallice, 1,7 sm östlich an der Ostseite des Golfs, ist ebenfalls ein Yacht
 
 **Achtung:** Am Südostufer des Cap de la Croisette ist ein Hovercraft-Anleger mit betonntem Fahrwasser verzeichnet. Ankunft und Abfahrt kündigt eine Sirene an, alle zehn Sekunden ein langer Ton; ob dieser Betrieb heute noch läuft, ist nicht belegt (Stand 12/2026). Um 43°32,7' N, 7°05,1' E liegt ein Landebereich für Wasserflugzeuge.
 
-Liegeplätze, Gästeplätze und Funkkanäle der drei Häfen: nicht belegt (Stand 12/2026).
+Feuer nach Pub. 113 (Ausgabe November 2025): Port de Golfe-Juan, Kopf der Jetée du Large Fl(2)G 6 s, 10 m, 10 sm, Kopf der Jetée Ouest Fl.R 4 s, 6 m, 5 sm; Port Gallice VQ(3)G 2 s, 10 m, 9 sm. Liegeplätze, Gästeplätze und Funkkanäle der drei Häfen: nicht belegt (Stand 12/2026).
+
+Zu Stand und Genauigkeit der Positions- und Hafenangaben gelten im ganzen Band die Hinweise der Reviergrundlagen, Abschnitte 1.3 und 1.5; Redaktionsstand ist Dezember 2026.

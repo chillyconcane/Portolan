@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Rade de Villefranche
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Rade de Villefranche
 
@@ -26,9 +26,9 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Rade de Villefranche (43°42' N, 7°19' E) öffnet sich zwischen der Pointe des Sans-Culottes, der Südostspitze des Mont Boron, und der Pointe Malalongue, der Südwestspitze des Cap Ferrat, 1 sm südöstlich. Die Bucht reicht 1,5 sm nach Norden und bietet Fahrzeugen jeder Größe Schutz; große Schiffe, die Nizza nicht anlaufen können, nutzen sie. Die Westseite beherrscht der Mont Boron, die Ostseite die zerklüftete, mäßig hohe Halbinsel des Cap Ferrat. Das Feuer Cap Ferrat steht auf einem 32 m hohen Turm dicht nördlich der Pointe Malalongue, 0,2 sm östlich davon ein großes, auffälliges Hotel. Auf dem 138 m hohen Gipfel des Cap Ferrat, 0,5 sm nördlich der Pointe Malalongue, steht eine Signalstation. Die Anse de l’Espalmador an der Ostseite der Bucht schützt gegen Ostwind.
+Die Rade de Villefranche (43°42' N, 7°19' E) öffnet sich zwischen der Pointe des Sans-Culottes, der Südostspitze des Mont Boron, und der Pointe Malalongue, der Südwestspitze des Cap Ferrat, 1 sm südöstlich. Die Bucht reicht 1,5 sm nach Norden und bietet Fahrzeugen jeder Größe Schutz; große Schiffe, die Nizza nicht anlaufen können, nutzen sie. Die Westseite beherrscht der Mont Boron, die Ostseite die zerklüftete, mäßig hohe Halbinsel des Cap Ferrat. Das Feuer Cap Ferrat (Fl.W 3 s, 69 m, 25 sm, sichtbar 226° bis 167°) steht auf einem 32 m hohen Turm dicht nördlich der Pointe Malalongue, 0,2 sm östlich davon ein großes, auffälliges Hotel. Auf dem 138 m hohen Gipfel des Cap Ferrat, 0,5 sm nördlich der Pointe Malalongue, steht eine Signalstation. Die Anse de l’Espalmador an der Ostseite der Bucht schützt gegen Ostwind.
 
-Villefranche-sur-Mer ist amphitheaterartig an den Hang gebaut und hat an der Nordwestseite der Bucht zwei kleine Häfen. Zwischen ihnen steht die Zitadelle mit vier Bastionen, von See sehr auffällig. Der Nordhafen hinter einem Wellenbrecher dient Yachten, ist klein und nur 1 m tief. Der Südhafen, ebenfalls hinter einem Wellenbrecher, nimmt Fahrzeuge bis 60 m Länge und 4 m Tiefgang auf. Gästeplätze, Funkkanal und Anmeldung: nicht belegt (Stand 12/2026).
+Villefranche-sur-Mer ist amphitheaterartig an den Hang gebaut und hat an der Nordwestseite der Bucht zwei kleine Häfen. Zwischen ihnen steht die Zitadelle mit vier Bastionen, von See sehr auffällig. Der Nordhafen hinter einem Wellenbrecher dient Yachten, ist klein und nur 1 m tief. Der Südhafen, ebenfalls hinter einem Wellenbrecher, nimmt Fahrzeuge bis 60 m Länge und 4 m Tiefgang auf. Feuer nach Pub. 113 (Ausgabe November 2025): Richtfeuer Villefranche Dir.Q.WR, 8 m, W 8 sm, R 6 sm, weiß von 350° bis 000°; Môle de la Santé Fl(4)R 15 s, 10 m, 4 sm. Gästeplätze, Funkkanal und Anmeldung: nicht belegt (Stand 12/2026).
 
 **In der Bucht haben Segelfahrzeuge keinen Vorrang vor Maschinenfahrzeugen.** Im Bereich bis 1 sm südlich des Buchtendes gilt 5 kn. Anker-, Fischerei- und Tauchverbotsflächen liegen bei der Pointe des Sans-Culottes, dicht nordnordwestlich der Pointe Malalongue und südwestlich des Cap Ferrat; sie reichen bis 1,5 sm seewärts. Südwestlich des Cap Ferrat ist außerdem ein geregeltes Gebiet ausgewiesen. In der Mitte der Bucht, 0,3 sm östlich des Südhafens, liegt eine Ankerverbotsfläche. Zwei Mooringbojen dienen großen Schiffen bis 35 000 t. Bei Waldbränden können Löschflugzeuge in der Bucht Wasser aufnehmen. Die Grenzen aller Flächen zeigt die Seekarte.
 
