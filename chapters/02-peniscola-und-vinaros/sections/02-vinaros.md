@@ -2,11 +2,11 @@
 id: sec-02-02-vinaros
 number: '2.2'
 title: Vinaròs, Les Cases d’Alcanar und Cargadero de Alcanar
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Vinaròs, Les Cases d’Alcanar und Cargadero de Alcanar
 
@@ -36,7 +36,7 @@ Die Peña de Bel, 1004 m hoch, 16 sm westnordwestlich von Vinaròs, ist eine gut
 
 ### Sol del Riu
 
-Die Casa de Sol del Riu, ein auffälliges Gebäude mit Turm, steht 4 sm nordöstlich von Vinaròs am Südufer der Mündung des Río Sénia. Von hier reichen eine befeuerte Plattform, eine Gasleitung und ein Ankerverbotsgebiet etwa 11,5 sm nach SE; sie stehen in der Seekarte. Zwischen Vinaròs und dem Kanal zum Cargadero de Alcanar liegen vor der Küste mehrere Fischzuchtgebiete.
+Die Casa de Sol del Riu, ein auffälliges Gebäude mit Turm, steht 4 sm nordöstlich von Vinaròs am Südufer der Mündung des Río Sénia. Von hier reichen eine befeuerte Plattform, eine Gasleitung und ein Ankerverbotsgebiet etwa 11,5 sm nach SO; sie stehen in der Seekarte. Zwischen Vinaròs und dem Kanal zum Cargadero de Alcanar liegen vor der Küste mehrere Fischzuchtgebiete.
 
 ### Les Cases d’Alcanar
 

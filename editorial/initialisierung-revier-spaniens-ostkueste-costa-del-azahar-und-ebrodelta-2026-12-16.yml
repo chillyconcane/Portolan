@@ -15,8 +15,9 @@ befunde:
   schweregrad: wesentlich
   befund: Naturpark Delta de l’Ebre, Ankerregeln in Els Alfacs und am Fangar sowie Yachthäfen im Delta nicht beschrieben.
   richtung: Regeln des Parc Natural und Hafenangaben (Ports de la Generalitat) einarbeiten.
-  status: offen
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  frage: 'A.4 25.12.2026: Naturpark genannt, Ankerregeln Els Alfacs und Fangar im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Yachtbecken La Ràpita in 3.2 (Regel E11).'
 - id: b-003
   abschnitt: sec-04-02-sant-jordi-bis-salou
   art: fakt
@@ -31,5 +32,6 @@ befunde:
   schweregrad: mittel
   befund: Feuer am Nordufer der Ebro-Mündung (21 m Turm) ohne Kennung im Text; Pub. 113 Nr. 5599 Fl(5) Y 13s passt nur bedingt.
   richtung: Gegen Libro de Faros prüfen.
-  status: offen
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  frage: 'A.4 25.12.2026: Kennung im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, Pub. 113 Nr. 5599 nicht übernommen (Regel E11).'

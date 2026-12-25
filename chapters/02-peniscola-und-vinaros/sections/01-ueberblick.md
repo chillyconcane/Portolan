@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Peníscola und Benicarló
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Peníscola und Benicarló
 
@@ -34,12 +34,8 @@ Die auffällige Torre de Almadum steht 17 sm nordöstlich von Cap d’Orpesa. 3 
 
 #### Ankern und Hafen
 
-Kleine Fahrzeuge ankern dicht nördlich der Halbinsel auf 6 m. Der Platz schützt vor Südwestwind, ist aber nach E offen. Südwestlich der Halbinsel liegt der Puerto de Peníscola, ein Hafen für kleine Fahrzeuge hinter einem Wellenbrecher.
+Kleine Fahrzeuge ankern dicht nördlich der Halbinsel auf 6 m. Der Platz schützt vor Südwestwind, ist aber nach O offen. Südwestlich der Halbinsel liegt der Puerto de Peníscola, ein Hafen für kleine Fahrzeuge hinter einem Wellenbrecher.
 
 ### Benicarló
 
 Der kleine Hafen Benicarló liegt 4,6 sm nordöstlich des Puerto de Peníscola hinter Wellenbrechern und versandet. Er dient Sportbooten, Fischerbooten und kleinen Küstenmotorschiffen. Der Kopf des Südwellenbrechers zeigt Fl(3) R 9s, 8 m, 3 sm (Stand 2025). Etwa 0,7 sm östlich des Hafens ankert man auf 5 bis 12 m; der Platz ist auflandigem Wind ausgesetzt.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

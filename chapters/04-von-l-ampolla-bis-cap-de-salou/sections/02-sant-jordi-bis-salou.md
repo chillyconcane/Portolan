@@ -2,11 +2,11 @@
 id: sec-04-02-sant-jordi-bis-salou
 number: '4.2'
 title: Cap de Sant Jordi bis Cap de Salou
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Cap de Sant Jordi bis Cap de Salou
 
@@ -54,7 +54,7 @@ Der Ort Salou liegt 3,2 sm östlich von Cambrils; vor ihm liegt ein Hafen für k
 
 #### Rada de Salou
 
-Die Reede reicht 4 sm westlich von Cap de Salou und schützt vor Wind aus NW über N bis E. Etwa 0,3 sm vor der Küste ankert man auf 10 bis 12 m über Sand und Seegras bei gutem Haltegrund; kleine Fahrzeuge können näher heran. Zu jeder Zeit, besonders im Winter, ist man bereit, beim ersten Anzeichen von Südwind in See zu gehen.
+Die Reede reicht 4 sm westlich von Cap de Salou und schützt vor Wind aus NW über N bis O. Etwa 0,3 sm vor der Küste ankert man auf 10 bis 12 m über Sand und Seegras bei gutem Haltegrund; kleine Fahrzeuge können näher heran. Zu jeder Zeit, besonders im Winter, ist man bereit, beim ersten Anzeichen von Südwind in See zu gehen.
 
 ### Cap de Salou
 
@@ -62,4 +62,4 @@ Cap de Salou ist stellenweise gelblich und bildet das Südende eines felsigen Vo
 
 #### Playa del Racó
 
-Punta del Racó liegt 0,7 sm nordöstlich von Cap de Salou; die Küste dazwischen ist hoch und felsig. Vor dem Sandstrand Playa del Racó de Salou, der sich 0,5 sm nordöstlich der Spitze erstreckt, ankert man geschützt vor Nordwest etwa 0,3 sm vor dem Strand auf 7 bis 10 m über feinem Sand.
+Punta del Racó liegt 0,7 sm nordöstlich von Cap de Salou; die Küste dazwischen ist hoch und felsig. Vor dem Sandstrand Playa del Racó de Salou, der sich 0,5 sm nordöstlich der Spitze erstreckt, ankert man geschützt vor Nordwestwind etwa 0,3 sm vor dem Strand auf 7 bis 10 m über feinem Sand.

@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Ebrodelta und Els Alfacs
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Ebrodelta und Els Alfacs
 
@@ -28,7 +28,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Ebrodelta
 
-Das Delta des Río Ebro (Alfaques de Tortosa) beginnt dicht nordöstlich des Cargadero de Alcanar und wächst an seiner Südost- und Nordostseite langsam seewärts. Die Ablagerungen bilden zuerst Untiefen und kleine Inseln, die mit dem Land zusammenwachsen und kleine Häfen bilden; daraus werden schließlich Lagunen oder Salinen. Els Alfacs an der Südseite und der Fangar an der Nordseite des Deltas sind solche Häfen.
+Das Delta des Río Ebro (Alfaques de Tortosa) beginnt dicht nordöstlich des Cargadero de Alcanar und wächst an seiner Südost- und Nordostseite langsam seewärts. Die Ablagerungen bilden zuerst Untiefen und kleine Inseln, die mit dem Land zusammenwachsen und kleine Häfen bilden; daraus werden schließlich Lagunen oder Salinen. Els Alfacs an der Südseite und der Fangar an der Nordseite des Deltas sind solche Häfen. Das Delta ist Naturpark (Parc Natural del Delta de l’Ebre); seine Regeln für das Ankern in Els Alfacs und am Fangar sind nicht belegt (Stand 12/2026).
 
 #### Mündung des Ebro
 
@@ -40,4 +40,4 @@ Die tiefe Bucht Els Alfacs (Puerto de los Alfaques) wird von einer niedrigen, sa
 
 #### Ankern und Wasserstand
 
-Man kann überall in der Bucht auf Schlick bei mäßigem bis gutem Haltegrund ankern. Kräftige Böen werfen im flachen Wasser zuweilen schwierige See auf und können zum Slippen führen. Anhaltender starker Wind aus E bis SSW hebt den Wasserstand, Wind aus anderen Richtungen senkt ihn. Gezeiten sind in der Bucht nicht zu bemerken, und die Tiefen nehmen durch Versandung ständig ab. Im Südostteil führt eine Pier 0,9 sm vom Südufer nach N; ihr Kopf zeigt Q W, 8 m, 3 sm (Stand 2025).
+Man kann überall in der Bucht auf Schlick bei mäßigem bis gutem Haltegrund ankern. Kräftige Böen werfen im flachen Wasser zuweilen schwierige See auf; Fahrzeuge vor Anker können dann vertreiben. Anhaltender starker Wind aus O bis SSW hebt den Wasserstand, Wind aus anderen Richtungen senkt ihn. Gezeiten sind in der Bucht nicht zu bemerken, und die Tiefen nehmen durch Versandung ständig ab. Im Südostteil führt eine Pier 0,9 sm vom Südufer nach N; ihr Kopf zeigt Q W, 8 m, 3 sm (Stand 2025).
