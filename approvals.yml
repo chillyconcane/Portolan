@@ -48,3 +48,66 @@ entries:
   by: chillyconcane
   commit: dfa80baedf01bc9abdb9fb9a2c9beb4023f662ea
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=eadcb2c910c91ed8176762c0d2dcfa2311c1ba90c238f3f6108c72f13eabca88
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: content_sha256=6e303ea81ecba8e58be40d3d31fabae3a9169b3be8595fbef2024e887beaf2ca
+- kind: section
+  id: sec-01-02-flussmuendungen-und-ankerangaben
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: content_sha256=f957bb03867ab1c797395132161efcfd03ac193d7e5b6ec45742c74c0a4a787f
+- kind: chapter
+  id: ch-01-westkueste-von-platamonas-bis-zum-axios
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: content_sha256=f08367a08eaf90d6f65f647dbd9d654d16baa16b85c7d68bfa9e183c25aba917
+- kind: section
+  id: sec-02-02-vardaris-wasserstand-und-reede
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: content_sha256=279501867f1637a2d7f29a959f42c82bec0c7f0351f82aa7c31a9c2024821b4b
+- kind: chapter
+  id: ch-02-thessaloniki
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: content_sha256=85bff030614c7d969c49cd8b0b043380a1bceac67932eb5ad740c52f358e1e4e
+- kind: section
+  id: sec-03-02-nea-moudania-und-potidea
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: content_sha256=fa8f07a70082672d3771755034a14799b7156e9b87fa55f0984ba422b74ac4b9
+- kind: chapter
+  id: ch-03-epanomi-bis-nea-moudania
+  action: granted
+  at: '2026-12-25T20:37:27+00:00'
+  by: chat
+  commit: d9abf22cdd96789798def5b38d94dc6af7af16ca
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

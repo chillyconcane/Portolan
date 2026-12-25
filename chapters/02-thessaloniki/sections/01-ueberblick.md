@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: 'Thessaloniki: Zufahrt und Stadtbild'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Thessaloniki: Zufahrt und Stadtbild
 
@@ -21,6 +21,8 @@ Einfahrt zwischen Vardaris und Megalo Emvolo; Luftspiegelung am Nordwestufer; Ka
 ## Recherche- und Brainstorming-Ergebnisse
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.5 und 17.6, S. 262. Neu aus der Ausgabe 2026: zwei Funkmasten mit roten Feuern, Turm nördlich des Leitfeuers, Baustellengebiet westlich des Flughafens (2018), ETA 24 Stunden vorher, Größenangabe 66.000 tdw und 11,5 m Tiefgang. Feuer Pub. 113 (Nov. 2025) Nr. 16588, 16596, 16600, 16604, 16608, 16612, 16620, 16624, 16628, 16636. Zuordnung der Wellenbrecherfeuer 16600 und 16604 zur Marina von Kalamaria nach Position (Befund). Keine Freigabe.
+
+**A.4 25.12.2026:** Marina Kalamaria (Aretsou): 242 Liegeplätze bis 30 m nach Growthfund/HRADF (growthfund.gr, Projektseite, abgerufen 25.12.2026); UKW 9 nach Marinaverzeichnis allovergreece.com (Stand 2026); Tiefe 3 bis 5 m nach noonsite.com (ohne Datum). Position der Marina 40°34,5′N 22°56,8′E passt zu den Wellenbrecherfeuern 16600 und 16604.
 
 ## Manuskript
 
@@ -38,7 +40,7 @@ Auf der Ostseite der Bucht liegt das 26 m hohe, steile Kap Mikro Emvolo; nördli
 
 ### Kalamaria
 
-Dicht südöstlich von Kap Mikro Emvolo liegt in Kalamaria ein kleiner Hafen mit zwei Wellenbrechern; ihre Köpfe zeigen Fl.G 2 s, 8 m, 5 sm im Westen und Fl.R 2 s, 9 m, 5 sm im Osten (Stand 2025). Tiefen, Liegeplätze und Funkkanal der Marina sind nicht belegt (Stand 12/2026).
+Dicht südöstlich von Kap Mikro Emvolo liegt in Kalamaria ein kleiner Hafen mit zwei Wellenbrechern; ihre Köpfe zeigen Fl.G 2 s, 8 m, 5 sm im Westen und Fl.R 2 s, 9 m, 5 sm im Osten (Stand 2025). Der Hafen ist die Marina Kalamaria (Aretsou). Ihr staatlicher Eigentümer gibt 242 Liegeplätze für Yachten bis 30 m an, die Marina hört UKW-Kanal 9 (Stand 2026). Für die Wassertiefe nennt ein Revierportal 3 bis 5 m, amtlich bestätigt ist sie nicht.
 
 ### Thessaloniki
 

@@ -89,7 +89,7 @@ structure:
     public: true
     title: Westküste von Platamonas bis zum Axios
     path: chapters/01-westkueste-von-platamonas-bis-zum-axios
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -97,13 +97,13 @@ structure:
       path: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
     - id: sec-01-02-flussmuendungen-und-ankerangaben
       public: false
-      title: Flussmündungen und Ankerangaben
+      title: Stomio und die Pinios-Mündung
       path: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/02-flussmuendungen-und-ankerangaben.md
   - id: ch-02-thessaloniki
     public: true
     title: Thessaloniki
     path: chapters/02-thessaloniki
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Epanomi bis Nea Moudania
     path: chapters/03-epanomi-bis-nea-moudania
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

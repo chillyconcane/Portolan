@@ -1,14 +1,14 @@
 ---
 id: sec-01-02-flussmuendungen-und-ankerangaben
 number: '1.2'
-title: Flussmündungen und Ankerangaben
-status: revision
+title: Stomio und die Pinios-Mündung
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 1.2 Flussmündungen und Ankerangaben
+# 1.2 Stomio und die Pinios-Mündung
 
 ## Ziel des Abschnitts
 

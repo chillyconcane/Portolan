@@ -2,11 +2,11 @@
 id: sec-03-02-nea-moudania-und-potidea
 number: '3.2'
 title: Nea Moudania und Potidea
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Nea Moudania und Potidea
 
