@@ -2,11 +2,11 @@
 id: sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
 number: '2.2'
 title: Sitges, Garraf und die Küste zum Llobregat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Sitges, Garraf und die Küste zum Llobregat
 
@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Sitges
 
-Der kleine Ort Sitges liegt 3,7 sm ostnordöstlich von Vilanova i la Geltrú. Vor ihm steht auf einem Felsvorsprung eine auffällige Kirche; 0,7 sm östlich davon liegt ein Yachthafen. An der Küste stehen mehrere Hochhäuser und Hotels. Geschützt vor Nordwest ankert man vor dem Ort auf 10 bis 12 m über Sand. Der Yachthafen Aiguadolc hat nach den Betreiberangaben 642 Liegeplätze für Boote von 6 bis 32 m Länge, 3 m Wassertiefe in der Einfahrt und UKW-Kanal 6.
+Der kleine Ort Sitges liegt 3,7 sm ostnordöstlich von Vilanova i la Geltrú. Vor ihm steht auf einem Felsvorsprung eine auffällige Kirche; 0,7 sm östlich davon liegt ein Yachthafen. An der Küste stehen mehrere Hochhäuser und Hotels. Geschützt vor Nordwestwind ankert man vor dem Ort auf 10 bis 12 m über Sand. Der Yachthafen Aiguadolc hat nach den Betreiberangaben 642 Liegeplätze für Boote von 6 bis 32 m Länge, 3 m Wassertiefe in der Einfahrt und UKW-Kanal 6.
 
 ### Vallcarca
 
@@ -46,4 +46,4 @@ Der Strand reicht von einem Punkt 2,5 sm östlich von Garraf 9,5 sm ostnordöstl
 
 ### Llobregat-Mündung
 
-Der Río Llobregat mündet 1 sm südsüdwestlich der Einfahrt des Hafens Barcelona. An der Mündung zeigt ein Feuer Fl W 5s, Feuerhöhe 32 m, Tragweite 23 sm (Stand 2025). Von einem Punkt 0,9 sm südwestlich der Mündung führt eine Abwasserleitung 1 sm nach SSE. Wer den Küstenknick bei der Mündung rundet, hält mindestens 2 sm Abstand.
+Der Río Llobregat mündet 1 sm südsüdwestlich der Einfahrt des Hafens Barcelona. An der Mündung zeigt ein Feuer Fl W 5s, Feuerhöhe 32 m, Tragweite 23 sm (Stand 2025). Von einem Punkt 0,9 sm südwestlich der Mündung führt eine Abwasserleitung 1 sm nach SSO. Wer den Küstenknick bei der Mündung rundet, hält mindestens 2 sm Abstand.

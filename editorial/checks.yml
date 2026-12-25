@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-molen-wirbel-und-reedezuweisung
+  - sec-02-01-ueberblick
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  - sec-03-01-ueberblick
+  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+  - sec-04-01-ueberblick
+  - sec-04-02-el-balis-caldetes-und-arenys
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: fcdd44ac4a7464a255f27048cdc7ee2d349f3070
+  digests:
+    sec-01-01-ueberblick: sha256:60b2cf6704bbb558
+    sec-01-02-molen-wirbel-und-reedezuweisung: sha256:575d1ce8b1dceb6f
+    sec-02-01-ueberblick: sha256:8f3b0735afe02ce5
+    sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat: sha256:3b20414218ecf73d
+    sec-03-01-ueberblick: sha256:550d19e385cf43c1
+    sec-03-02-wind-wasserstand-und-ansteuerungsverkehr: sha256:7aa2a2c2b77a8ae8
+    sec-04-01-ueberblick: sha256:583a58a06733f06a
+    sec-04-02-el-balis-caldetes-und-arenys: sha256:9150cc74d12dbf9a
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-molen-wirbel-und-reedezuweisung
+  - sec-02-01-ueberblick
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  - sec-03-01-ueberblick
+  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+  - sec-04-01-ueberblick
+  - sec-04-02-el-balis-caldetes-und-arenys
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: fcdd44ac4a7464a255f27048cdc7ee2d349f3070
+  digests:
+    sec-01-01-ueberblick: sha256:60b2cf6704bbb558
+    sec-01-02-molen-wirbel-und-reedezuweisung: sha256:575d1ce8b1dceb6f
+    sec-02-01-ueberblick: sha256:8f3b0735afe02ce5
+    sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat: sha256:3b20414218ecf73d
+    sec-03-01-ueberblick: sha256:550d19e385cf43c1
+    sec-03-02-wind-wasserstand-und-ansteuerungsverkehr: sha256:7aa2a2c2b77a8ae8
+    sec-04-01-ueberblick: sha256:583a58a06733f06a
+    sec-04-02-el-balis-caldetes-und-arenys: sha256:9150cc74d12dbf9a
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-molen-wirbel-und-reedezuweisung
+  - sec-02-01-ueberblick
+  - sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat
+  - sec-03-01-ueberblick
+  - sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
+  - sec-04-01-ueberblick
+  - sec-04-02-el-balis-caldetes-und-arenys
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: fcdd44ac4a7464a255f27048cdc7ee2d349f3070
+  digests:
+    sec-01-01-ueberblick: sha256:60b2cf6704bbb558
+    sec-01-02-molen-wirbel-und-reedezuweisung: sha256:575d1ce8b1dceb6f
+    sec-02-01-ueberblick: sha256:8f3b0735afe02ce5
+    sec-02-02-sitges-garraf-und-die-kueste-zum-llobregat: sha256:3b20414218ecf73d
+    sec-03-01-ueberblick: sha256:550d19e385cf43c1
+    sec-03-02-wind-wasserstand-und-ansteuerungsverkehr: sha256:7aa2a2c2b77a8ae8
+    sec-04-01-ueberblick: sha256:583a58a06733f06a
+    sec-04-02-el-balis-caldetes-und-arenys: sha256:9150cc74d12dbf9a
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

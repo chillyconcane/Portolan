@@ -2,11 +2,11 @@
 id: sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
 number: '3.2'
 title: Wind, Lotsen und Reeden vor Barcelona
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Wind, Lotsen und Reeden vor Barcelona
 
@@ -34,15 +34,15 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 #### Wind und Seegang
 
-Von Januar bis Mai herrschen Winde zwischen W und N vor; sie sind zeitweise stark, wehen aber meist von Land und werfen keine See auf. Im Sommer überwiegen tagsüber Winde aus S und W, die nach Sonnenuntergang einschlafen. Von September bis Januar wehen häufig Starkwind und Sturm aus N über E bis S; sie werfen an der Hafeneinfahrt schwere See auf und schicken Dünung ins Außenbecken. Im Winter bringen Winde zwischen NE und SE Regen und, wenn sie stark sind, schwere See. Stürme aus S sind selten, richten auf der Reede und im Hafen aber großen Schaden an. Im Winter dreht der Wind oft ganz plötzlich; die entstehende Kreuzsee ist für kleine Fahrzeuge sehr gefährlich.
+Von Januar bis Mai herrschen Winde zwischen W und N vor; sie sind zeitweise stark, wehen aber meist von Land und werfen keine See auf. Im Sommer überwiegen tagsüber Winde aus S und W, die nach Sonnenuntergang einschlafen. Von September bis Januar wehen häufig Starkwind und Sturm aus N über O bis S; sie werfen an der Hafeneinfahrt schwere See auf und schicken Dünung ins Außenbecken. Im Winter bringen Winde zwischen NO und SO Regen und, wenn sie stark sind, schwere See. Stürme aus S sind selten, richten auf der Reede und im Hafen aber großen Schaden an. Im Winter dreht der Wind oft ganz plötzlich; die entstehende Kreuzsee ist für kleine Fahrzeuge sehr gefährlich.
 
 #### Wasserstand und Strom
 
-Auflandiger Wind hebt den Wasserstand um bis zu 0,9 m, ablandiger senkt ihn um 0,3 m. Starker Südost erzeugt wechselnde Ströme in der Hafeneinfahrt. Auch bei gutem Sommerwetter treten im Hafen wechselnde Ströme mit Schwankungen des Wasserstands auf.
+Auflandiger Wind hebt den Wasserstand um bis zu 0,9 m, ablandiger senkt ihn um 0,3 m. Starker Südostwind erzeugt wechselnde Ströme in der Hafeneinfahrt. Auch bei gutem Sommerwetter treten im Hafen wechselnde Ströme mit Schwankungen des Wasserstands auf.
 
 #### Lotsen und Funk
 
-Das Lotsen ist für die Berufsschifffahrt Pflicht. Lotsenpflichtige Fahrzeuge nähern sich der Einfahrt erst auf weniger als 1 sm, wenn die Lotsenstation es freigibt. Die Lotsen steigen für die Nordeinfahrt bei 41°20,8′ N 2°12,0′ E und für die Südeinfahrt bei 41°17,7′ N 2°10,8′ E über. Einlaufende Schiffe melden sich beim Barcelona Traffic Coordinator auf UKW-Kanal 10 und bei Barcelona Pilots auf UKW-Kanal 14.
+Das Lotsen ist für die Berufsschifffahrt Pflicht. Lotsenpflichtige Fahrzeuge nähern sich der Einfahrt erst auf weniger als 1 sm, wenn die Lotsenstation es freigibt. Die Lotsen steigen für die Nordeinfahrt bei 41°20,8′ N 2°12,0′ O und für die Südeinfahrt bei 41°17,7′ N 2°10,8′ O über. Einlaufende Schiffe melden sich beim Barcelona Traffic Coordinator auf UKW-Kanal 10 und bei Barcelona Pilots auf UKW-Kanal 14.
 
 #### Reeden
 

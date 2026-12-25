@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Barcelona
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Barcelona
 
@@ -32,7 +32,7 @@ Der Hafen Barcelona liegt 45 sm ostnordöstlich von Tarragona hinter einem ausge
 
 #### Landmarken
 
-Von SW kommend ist das Bergmassiv Montserrat mit seinen kahlen, kegelförmigen Gipfeln eine unverwechselbare Fernmarke; es steigt 24 sm nordwestlich der Llobregat-Mündung auf. Sein höchster Gipfel, der Sant Jeroni, ist 1235 m hoch und trägt am Osthang ein auffälliges Kloster. Von E kommend ist die Sierra del Montseny, 30 sm nordnordöstlich der Llobregat-Mündung, auffällig; ihr felsiger Ostgipfel erreicht 1707 m und trägt fast das ganze Jahr Schnee.
+Von SW kommend ist das Bergmassiv Montserrat mit seinen kahlen, kegelförmigen Gipfeln eine unverwechselbare Fernmarke; es steigt 24 sm nordwestlich der Llobregat-Mündung auf. Sein höchster Gipfel, der Sant Jeroni, ist 1235 m hoch und trägt am Osthang ein auffälliges Kloster. Von O kommend ist die Sierra del Montseny, 30 sm nordnordöstlich der Llobregat-Mündung, auffällig; ihr felsiger Ostgipfel erreicht 1707 m und trägt fast das ganze Jahr Schnee.
 
 Das Castillo de Montjuïc steht 2,7 sm nordnordöstlich der Llobregat-Mündung auf einem 207 m hohen Hügel, dessen Seeseite rötliche Klippen bilden. Auf der Südostseite des Hügels, dicht südlich des Kastells, steht ein 13 m hohes Bauwerk; das Feuer zeigt Fl(2) W 15s, Feuerhöhe 108 m, Tragweite 26 sm, nördlich der Peilung 240° verdeckt (Stand 2025). Auf dem Muelle de Barcelona und dem Muelle Nuevo stehen zwei auffällige Gittermasten von 115 m und 80 m Höhe.
 
@@ -42,4 +42,4 @@ Das hohe Land hinter dem Montjuïc gibt ein gutes Radarecho. Die Feuer der Welle
 
 ### Yachthäfen von Barcelona
 
-Die Marina Port Vell hat 151 Liegeplätze für Fahrzeuge bis 190 m und 8 m Tiefe; sie meldet sich auf UKW-Kanal 68. Der Port Olímpic nimmt Fahrzeuge bis 30 m auf und antwortet auf UKW-Kanal 9. Fahrzeuge unter 20 m dürfen größere Schiffe in den engen Fahrwassern nicht behindern. Nach einem Revierführer melden sich einlaufende Schiffe eine Stunde vor der Fahrwassertonne bei Barcelona Traffic auf UKW 10 und bei Port Control auf UKW 14; den amtlichen Wortlaut hat das Buch nicht ausgewertet. Port Fòrum und Badalona sind nicht beschrieben.
+Die Marina Port Vell hat 151 Liegeplätze für Fahrzeuge bis 190 m und 8 m Tiefe; sie meldet sich auf UKW-Kanal 68. Der Port Olímpic nimmt Fahrzeuge bis 30 m auf und antwortet auf UKW-Kanal 9. Fahrzeuge unter 20 m dürfen größere Schiffe in den engen Fahrwassern nicht behindern. Einlaufende Schiffe melden sich bei Barcelona Traffic auf UKW-Kanal 10 und auf UKW-Kanal 14 (Abschnitt 3.2). Angaben zu Port Fòrum und zum Hafen Badalona sind nicht belegt (Stand 12/2026).

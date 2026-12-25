@@ -2,11 +2,11 @@
 id: sec-04-02-el-balis-caldetes-und-arenys
 number: '4.2'
 title: El Balís bis Calella
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 El Balís bis Calella
 
@@ -48,4 +48,4 @@ Das Dorf Sant Pol liegt 1,7 sm ostnordöstlich von Canet de Mar am Fuß eines H�
 
 ### Calella
 
-1 sm ostnordöstlich von Sant Pol steht ein 10 m hoher Turm mit Wohnhaus; das Feuer Calella zeigt Fl(3+2) W 20s, Feuerhöhe 50 m, Tragweite 18 sm (Stand 2025). Die Stadt Calella liegt 5,5 sm nordöstlich von Arenys de Mar. Bei Wind zwischen NW und NNE ankert man etwa 0,5 sm vor dem Strand auf 6 bis 8 m über feinem Sand.
+1 sm ostnordöstlich von Sant Pol steht ein 10 m hoher Turm mit Wohnhaus; das Feuer Calella zeigt Fl(3+2) W 20s, Feuerhöhe 50 m, Tragweite 18 sm (Stand 2025). Die Stadt Calella liegt 5,5 sm nordöstlich von Arenys de Mar. Bei Wind zwischen NW und NNO ankert man etwa 0,5 sm vor dem Strand auf 6 bis 8 m über feinem Sand.
