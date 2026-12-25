@@ -34,7 +34,7 @@ Punta Raisi (38°11′N 13°07′E), die Ostspitze des Golfs, ist niedrig und fe
 
 ### Terrasini
 
-Terrasini liegt 1,5 sm nordöstlich von Capo di Rama an einer felsigen Küste mit kurzen Strandstücken; in der Ortsmitte steht eine große Kirche mit zwei Glockentürmen, dicht westlich ein hoher Turm auf einem Vorsprung. Ein kleiner Hafen hinter einer Mole liegt vor dem Ort. Außerhalb ankert man auf gleichmäßigen Tiefen über Sand und Seegras mit gutem Halt, geschützt gegen alle Winde außer NW. Capo di Rama, 30 m hoch und flach, trägt einen verfallenen Turm; dazwischen liegt eine kleine Bucht der Fischer. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Terrasini liegt 1,5 sm nordöstlich von Capo di Rama an einer felsigen Küste mit kurzen Strandstücken; in der Ortsmitte steht eine große Kirche mit zwei Glockentürmen, dicht westlich ein hoher Turm auf einem Vorsprung. Ein kleiner Hafen hinter einer Mole liegt vor dem Ort. Außerhalb ankert man auf gleichmäßigen Tiefen über Sand und Seegras mit gutem Halt, geschützt gegen alle Winde außer NW. Capo di Rama, 30 m hoch und flach, trägt einen verfallenen Turm; dazwischen liegt eine kleine Bucht der Fischer. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Außenmole, Kopf Feuer: Fl G 3s, 7 m, 4 sm (Stand 2025).
 
@@ -44,7 +44,7 @@ Balestrate (38°03′N 13°00′E) steht auf einem kurzen Felsvorsprung, mit ein
 
 ### Castellammare del Golfo
 
-Castellammare del Golfo (38°02′N 12°52′E) liegt am Fuß des Monte Inici. Vor der Stadt steht auf einer Felsspitze ein Kastell wie ein mächtiger Turm, dicht südlich der Dom, höher am Hang eine Kirche mit zwei Türmen. Ein kleiner Hafen liegt hinter einem Wellenbrecher. Etwa 0,3 sm nördlich des Wellenbrecherkopfs liegt die Secca Cernia mit 6,9 m. Westlich davon ankert man auf 11 m, östlich auf 16 m, mit gutem Halt; Ortskenntnis ist nötig. Die Reedeplätze B1 bis B4 vergibt die Hafenbehörde Trapani (Stand 2025). 2 sm nordöstlich der Stadt liegt eine Fischzucht mit befeuerter Tonne, 2,6 sm nordnordöstlich des grünen Hafenfeuers ein Wrack. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Castellammare del Golfo (38°02′N 12°52′E) liegt am Fuß des Monte Inici. Vor der Stadt steht auf einer Felsspitze ein Kastell wie ein mächtiger Turm, dicht südlich der Dom, höher am Hang eine Kirche mit zwei Türmen. Ein kleiner Hafen liegt hinter einem Wellenbrecher. Etwa 0,3 sm nördlich des Wellenbrecherkopfs liegt die Secca Cernia mit 6,9 m. Westlich davon ankert man auf 11 m, östlich auf 16 m, mit gutem Halt; Ortskenntnis ist nötig. Die Reedeplätze B1 bis B4 vergibt die Hafenbehörde Trapani (Stand 2025). 2 sm nordöstlich der Stadt liegt eine Fischzucht mit befeuerter Tonne, 2,6 sm nordnordöstlich des grünen Hafenfeuers ein Wrack. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Feuer: Fl(2) W 10s, 19 m, 10 sm (Stand 2025).
 
@@ -54,7 +54,7 @@ Torre Scopello (38°04′N 12°49′E), ein weißer Bau auf einer Felskuppe, hat
 
 ### San Vito Lo Capo
 
-San Vito Lo Capo liegt am Kopf einer kleinen Bucht mit Sandstrand an der Nordseite der Halbinsel zwischen Capo San Vito und Punta di Solanto, 1,7 sm ostsüdöstlich; vor dem Dorf steht ein festungsartiges Heiligtum mit Glockenturm. Dicht nordwestlich liegt ein Hafen hinter Wellenbrechern. Punta di Solanto (38°11′N 12°46′E) ist niedrig und flach, mit einem verfallenen Turm und 0,5 sm südlich einer alten Tonnara mit hohem Schornstein; dort liegen von März bis November Thunfischnetze aus. Um zwei historische Wracks auf 38°09,6′N 12°46,8′E und 38°05,1′N 12°49,1′E gelten Sperrkreise von 0,11 sm Radius. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+San Vito Lo Capo liegt am Kopf einer kleinen Bucht mit Sandstrand an der Nordseite der Halbinsel zwischen Capo San Vito und Punta di Solanto, 1,7 sm ostsüdöstlich; vor dem Dorf steht ein festungsartiges Heiligtum mit Glockenturm. Dicht nordwestlich liegt ein Hafen hinter Wellenbrechern. Punta di Solanto (38°11′N 12°46′E) ist niedrig und flach, mit einem verfallenen Turm und 0,5 sm südlich einer alten Tonnara mit hohem Schornstein; dort liegen von März bis November Thunfischnetze aus. Um zwei historische Wracks auf 38°09,6′N 12°46,8′E und 38°05,1′N 12°49,1′E gelten Sperrkreise von 0,11 sm Radius. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Punta di Solanto Feuer: Fl WR 3s, 25 m, Tragweite weiß 10 sm, rot 8 sm, Rotsektor 122°–144° (Stand 2025).
 

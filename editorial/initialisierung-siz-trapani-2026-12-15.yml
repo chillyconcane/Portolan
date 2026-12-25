@@ -7,46 +7,63 @@ befunde:
   befund: 'Ankerregel um die Ägadischen Inseln widersprüchlich: Warngebiet (Munitionsreste) gegen Ankererlaubnis der Schutzgebietsverordnung;
     Liegeplätze Favignana fehlen.'
   richtung: Seekarte, Verordnung und Genehmigungsseite des Schutzgebiets abgleichen; mit Grundlagenband 6.1 einheitlich fassen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: 3.1: Kein Widerspruch: Pub. 131 warnt im Gebiet vor Ankern (kein Verbot), ob und wo geankert werden
+    darf regelt die Schutzgebietsordnung; so im Text klargestellt, Verweis auf Band „Reviergrundlagen“. Vorher: Q7/E12 24.12.2026:
+    Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf
+    (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Liegeplätze, Tiefen und Kanäle der Yachthäfen in Trapani fehlen.
   richtung: Hafenbehörde und Marinabetreiber nachschlagen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.1: Marinas Arturo Stabile und Vento di Maestrale mit Lage, Größe und UKW-Kanal nach Hafenführern
+    (noonsite.com, portbooker.com, yachtdigest.com) ergänzt. Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben
+    (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt
+    ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Liegeplätze Terrasini, Castellammare del Golfo und San Vito Lo Capo fehlen; Reichweite des Feuers Punta di Solanto
     fehlt.
-  richtung: 'Marinaangaben und Feuerverzeichnis nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Reichweite des Feuers Punta di Solanto im Text ergänzt (Pub. 113, Nov. 2025, Nr. 9984). Liegeplätze Terrasini, Castellammare del Golfo und San Vito Lo Capo: keine Quelle im Projekt, Hafenquelle nötig.'
+  richtung: 'Marinaangaben und Feuerverzeichnis nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe
+    bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Reichweite des Feuers Punta di Solanto im Text ergänzt (Pub. 113, Nov. 2025, Nr. 9984).
+    Liegeplätze Terrasini, Castellammare del Golfo und San Vito Lo Capo: keine Quelle im Projekt, Hafenquelle nötig.'
   status: entschieden
 - id: b-004
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Liegeplätze und Tiefen für Yachten in Marsala fehlen.
-  richtung: 'Marinaangaben nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
+  richtung: 'Marinaangaben nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht
+    belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen,
+    Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor.
+    Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag
+    nötig.'
   status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Liegeplätze und Bojenfelder Marettimo fehlen; Sperrgebiet 37°46,5′N 11°58,5′E nur als Meldung von 1998.
-  richtung: 'Verordnung des Schutzgebiets und Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Stand 27.8.2026), Abschn. 14.25, nennt weiter nur die Meldung von 1998 und die Meeresschutzzone ohne Einzelheiten; Bojenfelder und aktuelle Verordnung sind nicht ausgewertet.'
+  richtung: 'Verordnung des Schutzgebiets und Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe
+    bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Stand 27.8.2026), Abschn. 14.25, nennt weiter nur die Meldung von 1998 und
+    die Meeresschutzzone ohne Einzelheiten; Bojenfelder und aktuelle Verordnung sind nicht ausgewertet.'
   status: entschieden
 - id: b-006
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Position der Stadtorte (Castellammare, San Vito, Trapani, Marsala) als Schätzung, Punta Pizzolungo genähert.
-  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
+  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung
+    akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft);
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten
+    sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
   status: entschieden
