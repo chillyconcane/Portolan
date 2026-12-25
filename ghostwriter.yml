@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Golf von Neapel: Kapitel 1 – Ischia; Kapitel 2 – Procida; Kapitel 3 – Pozzuoli und Baia; Kapitel 4 – Neapel; Kapitel 5 – Castellammare di Stabia und Sorrent; Kapitel 6 – Capri. Der Band begleitet die.'
-  description: 'Golf von Neapel: Kapitel 1 – Ischia; Kapitel 2 – Procida; Kapitel 3 – Pozzuoli und Baia; Kapitel 4 – Neapel; Kapitel 5 – Castellammare di Stabia und Sorrent; Kapitel 6 – Capri. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description: 'Der Band beschreibt den Golf von Neapel von den Phlegräischen Inseln bis Capri. Er führt um Ischia mit dem Schutzgebiet Regno di Nettuno, nach Procida und durch die Kanäle von Ischia und Procida, in den Golf von Pozzuoli mit Baia und den Unterwasserparks, in den Hafen von Neapel mit Verkehrstrennung, Meldungen und Ankerflächen, nach Castellammare di Stabia und Sorrent, durch die Bocca Piccola und zu Hafen und Reeden von Capri. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Ischia
     path: chapters/01-ischia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Procida
     path: chapters/02-procida
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Pozzuoli und Baia
     path: chapters/03-pozzuoli-und-baia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: Neapel
     path: chapters/04-neapel
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -132,7 +132,7 @@ structure:
     public: true
     title: Castellammare di Stabia und Sorrent
     path: chapters/05-castellammare-di-stabia-und-sorrent
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -146,7 +146,7 @@ structure:
     public: true
     title: Capri
     path: chapters/06-capri
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false

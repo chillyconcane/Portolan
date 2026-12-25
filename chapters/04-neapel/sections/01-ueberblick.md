@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Neapel
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Neapel
 
@@ -44,7 +44,7 @@ In der Rada di Napoli ist für die Zufahrt zum Canale di Ponente ein Verkehrstre
 
 #### Meldungen und Regeln
 
-Alle ein- und auslaufenden Fahrzeuge melden sich beim Operationszentrum der Hafenbehörde auf UKW-Kanal 14. Ein- und auslaufend gilt höchstens 3 kn. Für Fahrzeuge über 500 BRZ ist Lotsenpflicht. Wer eine Ankerfläche ansteuert, meldet sich mindestens 1 Stunde vor Ankunft auf UKW-Kanal 14 und hält vor Anker Hörwache auf Kanal 14 oder 16.
+Alle ein- und auslaufenden Fahrzeuge melden sich beim Operationszentrum der Hafenbehörde auf UKW-Kanal 14. Ein- und auslaufend gilt höchstens 3 kn. Für Fahrzeuge ab 500 BRZ ist Lotsenpflicht. Wer eine Ankerfläche ansteuert, meldet sich mindestens 1 Stunde vor Ankunft auf UKW-Kanal 14 und hält vor Anker Hörwache auf Kanal 14 oder 16.
 
 #### Hafen
 
@@ -71,6 +71,8 @@ Der kleine Hafen Santa Lucia zeigt Fl G 3s, Feuerhöhe 7 m, Tragweite 4 sm, am K
 ### Porticciolo del Molosiglio
 
 Der kleine Hafen Molosiglio zeigt an der Südseite der Einfahrt Fl R 5s, Feuerhöhe 10 m, Tragweite 8 sm, am Kopf der Nordmole Fl G 5s, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).
+
+Tiefen, Liegeplätze und Anmeldung in den drei kleinen Häfen Sannazzaro, Santa Lucia und Molosiglio: nicht belegt (Stand 12/2026).
 
 ### Torre del Greco
 

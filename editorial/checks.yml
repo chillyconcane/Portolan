@@ -67,3 +67,93 @@ checks:
   report: editorial/lektorat-tyrrhenisches-meer-golf-von-neapel-2026-12-11.md
   note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-regno-di-nettuno
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-baia-und-unterwasserparks
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-sorrent-und-seine-offene-reede
+  - sec-06-01-ueberblick
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 3725f8937b637ee693c323f7f68c206008191285
+  digests:
+    sec-01-01-ueberblick: sha256:a6c068328c3c073a
+    sec-01-02-regno-di-nettuno: sha256:1770d40044857586
+    sec-02-01-ueberblick: sha256:6ccdd38aa5e5a4df
+    sec-03-01-ueberblick: sha256:528b7ba07b5143ed
+    sec-03-02-baia-und-unterwasserparks: sha256:8ecd8647d1d462bd
+    sec-04-01-ueberblick: sha256:d963f71ddfa8954e
+    sec-05-01-ueberblick: sha256:923362db28cce698
+    sec-05-02-sorrent-und-seine-offene-reede: sha256:b83fd37d276bec44
+    sec-06-01-ueberblick: sha256:3a64c3bf4b873763
+    sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:929d1f32cf8189db
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-regno-di-nettuno
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-baia-und-unterwasserparks
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-sorrent-und-seine-offene-reede
+  - sec-06-01-ueberblick
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 3725f8937b637ee693c323f7f68c206008191285
+  digests:
+    sec-01-01-ueberblick: sha256:a6c068328c3c073a
+    sec-01-02-regno-di-nettuno: sha256:1770d40044857586
+    sec-02-01-ueberblick: sha256:6ccdd38aa5e5a4df
+    sec-03-01-ueberblick: sha256:528b7ba07b5143ed
+    sec-03-02-baia-und-unterwasserparks: sha256:8ecd8647d1d462bd
+    sec-04-01-ueberblick: sha256:d963f71ddfa8954e
+    sec-05-01-ueberblick: sha256:923362db28cce698
+    sec-05-02-sorrent-und-seine-offene-reede: sha256:b83fd37d276bec44
+    sec-06-01-ueberblick: sha256:3a64c3bf4b873763
+    sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:929d1f32cf8189db
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-regno-di-nettuno
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-baia-und-unterwasserparks
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-sorrent-und-seine-offene-reede
+  - sec-06-01-ueberblick
+  - sec-06-02-suedkueste-faraglioni-und-marina-piccola
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 3725f8937b637ee693c323f7f68c206008191285
+  digests:
+    sec-01-01-ueberblick: sha256:a6c068328c3c073a
+    sec-01-02-regno-di-nettuno: sha256:1770d40044857586
+    sec-02-01-ueberblick: sha256:6ccdd38aa5e5a4df
+    sec-03-01-ueberblick: sha256:528b7ba07b5143ed
+    sec-03-02-baia-und-unterwasserparks: sha256:8ecd8647d1d462bd
+    sec-04-01-ueberblick: sha256:d963f71ddfa8954e
+    sec-05-01-ueberblick: sha256:923362db28cce698
+    sec-05-02-sorrent-und-seine-offene-reede: sha256:b83fd37d276bec44
+    sec-06-01-ueberblick: sha256:3a64c3bf4b873763
+    sec-06-02-suedkueste-faraglioni-und-marina-piccola: sha256:929d1f32cf8189db
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

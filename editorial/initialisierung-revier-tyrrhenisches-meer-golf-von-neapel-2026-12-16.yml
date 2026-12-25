@@ -16,8 +16,12 @@ befunde:
   befund: Zonen, Ankerbereiche und Berechtigungsverfahren des Regno di Nettuno sind nicht im Text; nur der Hinweis auf zonierte
     Regeln.
   richtung: Aktuellen Zonenplan und Reglement der Schutzgebietsverwaltung auswerten und je Zone kurz darstellen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Zonen nach mase.gov.it (DM 27.12.2007, Regolamento DM 30.07.2009) und ischia.campania.it ergänzt (Zone A: Westküste von Vivara und Secca della Catena; Zone B n.t. nur zum Tauchen; Zone B; Zone C mit Zugang und Festmachen in ökologisch geeigneten Bereichen). Nicht ermittelt: Verfahren der Berechtigung für Ankern, Grenzen in Koordinaten.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.2 um die Anker- und Fahrregeln nach dem Erlass vom 30.7.2009 ergänzt (wie Grundlagenband 6.2);
+    Antragsverfahren und Zonengrenzen in Koordinaten im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel
+    vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Zonen nach mase.gov.it (DM 27.12.2007, Regolamento DM 30.07.2009) und ischia.campania.it
+    ergänzt (Zone A: Westküste von Vivara und Secca della Catena; Zone B n.t. nur zum Tauchen; Zone B; Zone C mit Zugang und
+    Festmachen in ökologisch geeigneten Bereichen). Nicht ermittelt: Verfahren der Berechtigung für Ankern, Grenzen in Koordinaten.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -33,8 +37,10 @@ befunde:
   befund: Feuer La Gaiola ist im Leuchtfeuerverzeichnis (Nov. 2025) als zeitweise gelöscht geführt; Kennung deshalb nicht
     in den Text übernommen.
   richtung: Aktuellen Zustand über Avvisi ai Naviganti prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 3.1: Gelenkbake Secca della Gaiola mit Vermerk, dass ihr Feuer (Iso Y 1s) nach Pub. 113 (Nov. 2025)
+    zeitweise gelöscht ist. Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt;
+    der Text bleibt unverändert.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -42,8 +48,11 @@ befunde:
   befund: Sportboothäfen Neapels (Sannazzaro/Mergellina, Santa Lucia, Molosiglio) nur mit Feuern; Tiefen, Liegeplätze, Anmeldung
     und Marinas fehlen.
   richtung: Aus aktueller Quelle (Hafenbehörde, Marinas) ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.1: Tiefen, Liegeplätze und Anmeldung in Sannazzaro, Santa Lucia und Molosiglio im Text als „nicht
+    belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber-
+    und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt
+    abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-006
   abschnitt: sec-05-02-sorrent-und-seine-offene-reede
   art: fakt

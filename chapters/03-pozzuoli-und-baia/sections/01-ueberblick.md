@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Golf von Pozzuoli, Pozzuoli und Bagnoli
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Golf von Pozzuoli, Pozzuoli und Bagnoli
 
@@ -32,7 +32,7 @@ Den Golf von Neapel (40°40' N, 14°12' O) steuert man von SW durch die Bocca Gr
 
 ### Golf von Pozzuoli
 
-Der Golf von Pozzuoli (40°47' N, 14°07' O) im NW des Golfs von Neapel öffnet sich zwischen Capo Miseno und Punta della Gaiola, 4,5 sm ostnordöstlich. Nach den Erdbeben von 1986 sind die kartierten Tiefen im ganzen Golf unzuverlässig; hier ist große Vorsicht geboten. Entlang der Küste liegen Meeresschutzgebiete, die die Seekarte zeigt; Handels- und Fahrgastschiffe über 500 BRZ dürfen sich ihnen nicht auf weniger als 2 sm nähern. Im Nordteil des Golfs liegt eine Fischzuchtanlage, in der Golfmitte nordöstlich von Miseno und südlich von Pozzuoli ein Gebiet mit Hindernissen einer früheren Fischzucht. An den Ufern können Muschelbänke liegen.
+Der Golf von Pozzuoli (40°47' N, 14°07' O) im NW des Golfs von Neapel öffnet sich zwischen Capo Miseno und Punta della Gaiola, 4,5 sm ostnordöstlich. Nach den Erdbeben von 1986 sind die kartierten Tiefen im ganzen Golf unzuverlässig; hier ist große Vorsicht geboten. Entlang der Küste liegen Meeresschutzgebiete, die die Seekarte zeigt; Handels- und Fahrgastschiffe ab 500 BRZ dürfen sich ihnen nicht auf weniger als 2 sm nähern. Im Nordteil des Golfs liegt eine Fischzuchtanlage, in der Golfmitte nordöstlich von Miseno und südlich von Pozzuoli ein Gebiet mit Hindernissen einer früheren Fischzucht. An den Ufern können Muschelbänke liegen.
 
 Das Kloster Camaldoli, 4 sm nördlich von Punta della Gaiola, ist im ganzen Golf von Neapel gut zu erkennen; man darf es nicht mit dem Kloster am Fuß des Vesuvs verwechseln.
 
@@ -50,7 +50,7 @@ Der kleine Hafen Pozzuoli liegt am Nordostufer des Golfs; die Stadt steht auf ei
 
 #### Hafen
 
-Der Molo Caligoliano ist 294 m lang mit 4 bis 5,5 m Wassertiefe, der Emporio-Kai bietet 282 m mit 6,2 bis 8,2 m, der Molo Pirelli 445 m mit 7 m am Kopf. An der Banchina Villa mit 4,5 m legen Fähren an. Der Hafen nimmt Fahrzeuge bis 6,5 m Tiefgang auf und hat ausgedehnte Anlagen für Fischereifahrzeuge. Im Hafen gilt eine Höchstgeschwindigkeit von 4 kn. Den Hafen erreicht man auf UKW-Kanal 10 oder 16; für Fahrzeuge über 500 t ist Lotsenpflicht.
+Der Molo Caligoliano ist 294 m lang mit 4 bis 5,5 m Wassertiefe, der Emporio-Kai bietet 282 m mit 6,2 bis 8,2 m, der Molo Pirelli 445 m mit 7 m am Kopf. An der Banchina Villa mit 4,5 m legen Fähren an. Der Hafen nimmt Fahrzeuge bis 6,5 m Tiefgang auf und hat ausgedehnte Anlagen für Fischereifahrzeuge. Im Hafen gilt eine Höchstgeschwindigkeit von 4 kn. Den Hafen erreicht man auf UKW-Kanal 10 oder 16; für Fahrzeuge ab 500 t ist Lotsenpflicht.
 
 Südwind kündigt sich meist mit deutlich steigendem Wasserstand an, der die Kais zeitweise überflutet. Libeccio und Scirocco tragen Schwell in den Hafen. Starker Wind aus W oder WSW erzeugt einen kräftigen Sog, bei dem das Liegen an den Piers unsicher wird.
 
@@ -60,12 +60,12 @@ Vor dem Hafen ankert man über gut haltendem Schlamm südlich der Linie zwischen
 
 ### Bagnoli
 
-Der kleine Hafen Bagnoli an der Ostseite des Golfs liegt vor einem Industriegebiet dicht südöstlich der für ihre heißen Quellen bekannten Stadt. Nach S schützt ihn Nisida. In der Zufahrt zu den Piers liegen über 18,5 m. Der Pontile Italsider Nord ist 647 m lang mit 11 bis 12,6 m und von einem Sperrgebiet umgeben; der Pontile Italsider Sud hat am Kopf einen 160 m langen Liegeplatz mit 10,5 m, der Pontile Montecantini 5,4 m am Kopf. Fahrzeuge bis 12,5 m Tiefgang werden abgefertigt. Für Fahrzeuge über 500 t ist Lotsenpflicht; Lotsen erreicht man auf UKW-Kanal 9 oder 12. Vor dem Hafen ankert man auf gut haltendem Sand bei gleichmäßig abnehmender Tiefe; ein Sperrgebiet mit 100 m Radius um eine befeuerte Tonne ist freizuhalten. Etwa 560 m nach SW reicht vom Emissario di Bagnoli eine Abwasserleitung, 50 m vor ihrer Mündung liegt ein Unterwasserriff.
+Der kleine Hafen Bagnoli an der Ostseite des Golfs liegt vor einem Industriegebiet dicht südöstlich der für ihre heißen Quellen bekannten Stadt. Nach S schützt ihn Nisida. In der Zufahrt zu den Piers liegen über 18,5 m. Der Pontile Italsider Nord ist 647 m lang mit 11 bis 12,6 m und von einem Sperrgebiet umgeben; der Pontile Italsider Sud hat am Kopf einen 160 m langen Liegeplatz mit 10,5 m, der Pontile Montecantini 5,4 m am Kopf. Fahrzeuge bis 12,5 m Tiefgang werden abgefertigt. Für Fahrzeuge ab 500 t ist Lotsenpflicht; Lotsen erreicht man auf UKW-Kanal 9 oder 12. Vor dem Hafen ankert man auf gut haltendem Sand bei gleichmäßig abnehmender Tiefe; ein Sperrgebiet mit 100 m Radius um eine befeuerte Tonne ist freizuhalten. Etwa 560 m nach SW reicht vom Emissario di Bagnoli eine Abwasserleitung, 50 m vor ihrer Mündung liegt ein Unterwasserriff.
 
 ### Nisida
 
-Nisida ist eine auffällige kleine Insel, die an ihrem Ostende über den Molo Cappellini mit dem Ufer verbunden ist. Wegen Erdrutschen hält man von ihren Ufern gut ab. Porto Paone an der Südwestseite ist Polizei- und Militärfahrzeugen vorbehalten; andere Fahrzeuge dürfen sich ihm nicht nähern, dort halten oder anlanden. Um die Insel liegt ein Meeresschutzgebiet mit Zufahrtsverbot; Fahrzeuge über 500 BRZ dürfen innerhalb von 2 sm weder fahren noch ankern noch halten. Der Sporn des Molo Dandolo zeigt Fl G 3s, Feuerhöhe 14 m, Tragweite 7 sm (Stand 2025).
+Nisida ist eine auffällige kleine Insel, die an ihrem Ostende über den Molo Cappellini mit dem Ufer verbunden ist. Wegen Erdrutschen hält man von ihren Ufern gut ab. Porto Paone an der Südwestseite ist Polizei- und Militärfahrzeugen vorbehalten; andere Fahrzeuge dürfen sich ihm nicht nähern, dort halten oder anlanden. Um die Insel liegt ein Meeresschutzgebiet mit Zufahrtsverbot; Fahrzeuge ab 500 BRZ dürfen innerhalb von 2 sm weder fahren noch ankern noch halten. Der Sporn des Molo Dandolo zeigt Fl G 3s, Feuerhöhe 14 m, Tragweite 7 sm (Stand 2025).
 
 ### Punta della Gaiola
 
-Die Untiefe Secca della Gaiola mit mehreren über Wasser liegenden Felsen reicht bis 0,4 sm südsüdöstlich von Punta della Gaiola und ist mit einer befeuerten Gelenkbake bezeichnet. Hier liegt der Unterwasserpark Gaiola. Das Südende der Secca della Cavallara markiert eine Süd-Kardinaltonne mit Q(6)+LFl W 15s, Feuerhöhe 5 m, Tragweite 5 sm (Stand 2025).
+Die Untiefe Secca della Gaiola mit mehreren über Wasser liegenden Felsen reicht bis 0,4 sm südsüdöstlich von Punta della Gaiola und ist mit einer Gelenkbake bezeichnet; ihr Feuer (Iso Y 1s) führt das Leuchtfeuerverzeichnis als zeitweise gelöscht (Stand 2025). Hier liegt der Unterwasserpark Gaiola. Das Südende der Secca della Cavallara markiert eine Süd-Kardinaltonne mit Q(6)+LFl W 15s, Feuerhöhe 5 m, Tragweite 5 sm (Stand 2025).

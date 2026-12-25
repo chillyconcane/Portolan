@@ -2,11 +2,11 @@
 id: sec-05-02-sorrent-und-seine-offene-reede
 number: '5.2'
 title: Sorrent und die Halbinsel bis Punta Campanella
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Sorrent und die Halbinsel bis Punta Campanella
 
@@ -70,7 +70,7 @@ Punta Campanella ist die südliche Einfahrtsspitze des Golfs von Neapel. Das Feu
 
 ### Bocca Piccola
 
-Die Bocca Piccola (40°34' N, 14°18' O) zwischen Punta Campanella und Capri ist tief und frei von Gefahren. Capri liegt am Südende des Golfs von Neapel und zugleich am Nordende des Golfs von Salerno; die Bocca Piccola verbindet also die beiden Golfe. Breite der Durchfahrt, Strom und Verkehr sind in den Quellen nicht angegeben; die Seekarte zeigt die Lage.
+Die Bocca Piccola (40°34' N, 14°18' O) zwischen Punta Campanella und Capri ist tief und frei von Gefahren. Capri liegt am Südende des Golfs von Neapel und zugleich am Nordende des Golfs von Salerno; die Bocca Piccola verbindet also die beiden Golfe. Breite der Durchfahrt, Strom und Verkehr: nicht belegt (Stand 12/2026); die Seekarte zeigt die Lage.
 
 Die Durchfahrt grenzt an das Meeresschutzgebiet Punta Campanella. Wassermotorräder sind dort verboten. In Zone A ist jede Fahrt untersagt. In den Zonen B und C darf man unter Segel, mit Riemen, Pedalen oder Elektromotor frei fahren; mit Verbrennungsmotor gelten innerhalb von 300 m vor der Küste höchstens 5 kn, außerhalb höchstens 10 kn. Ankern ist in den Zonen A und B verboten. In Zone C ist es nur von 8 bis 20 Uhr erlaubt, nicht näher als 100 m an Stränden und 50 m an Steilküsten, nicht auf Seegraswiesen (Posidonia) oder Korallenbewuchs und nicht in oder nahe bei Bojenfeldern. Bojen läuft man mit höchstens 3 kn und senkrecht zur Boje an; die übrigen Festmacherregeln stehen in der Verordnung des Schutzgebiets (Stand 2010).
 
