@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel geglättet. Belege: Pub. 131 (2025) Abschn. 10.36, S. 240; 10.37, S. 240; 10.38, S. 240; Feuer Pub. 113 (Nov. 2025) Nr. 8884, 8888. Radius des Wrack-Sperrgebiets (5 sm) prüfen (Befund). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A11.3):** Punta Acquaviva um Position des Bezugskaps und Feuerlage ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 10.38, PDF-S. 259; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 8890, für Acquaviva kein Eintrag. Wind und Strom an der Spitze nicht belegt (knapp, Quellen ausgeschöpft). Keine Freigabe.
+
 ## Manuskript
 
 ### Punta Nera
@@ -54,4 +56,4 @@ Der kleine Golf öffnet sich zwischen Punta Penisola und Capo d'Enfola, 0,7 sm n
 
 ### Punta Acquaviva
 
-Die Spitze liegt 1,2 sm ostsüdöstlich von Capo d'Enfola. 0,7 sm ostnordöstlich liegt die Secca di Santa Lucia, ein Felsen mit 8,5 m geringster Tiefe.
+Die Spitze liegt 1,2 sm ostsüdöstlich von Capo d'Enfola (42°50′N 10°16′E). 0,7 sm ostnordöstlich liegt die Secca di Santa Lucia, ein Felsen mit 8,5 m geringster Tiefe. Ein eigenes Feuer hat die Spitze nicht; das nächste steht auf der Secca di Capo Bianco, 1,2 sm weiter ostsüdöstlich (Abschnitt 1.1).

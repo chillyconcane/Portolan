@@ -28,6 +28,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Geringe Befunde 23.12.2026:** Pub. 113 Nr. 8960 und 8964 liegen nach Position bei Marina di Campo (Zuordnung im Text stimmt); Nr. 8956 heißt im Verzeichnis „Marina di Campo, pier, root“, Höhe 112 ft = 34 m wie gedruckt. Gegenprobe in der Elenco Fari nicht ermittelt, Befund b-004 bleibt offen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A11.3):** Punta di Fetovaia um Position, Feuerlage und Übergang zur Westküste ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 10.36, PDF-S. 259; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 8952, für Fetovaia kein Eintrag. Ankerplatz in der Bucht von Fetovaia amtlich nicht beschrieben (knapp, Quellen ausgeschöpft). Keine Freigabe.
+
 ## Manuskript
 
 ### Punta dei Ripalti und Capo della Calamita
@@ -58,4 +60,4 @@ Feuer (alle Stand 2025): Monte Poro Fl W 5s, Feuerhöhe 160 m, Tragweite 16 sm; 
 
 ### Punta di Fetovaia
 
-Die 37 m hohe Spitze am Südwestende Elbas ist das Ende einer schmalen Halbinsel mit steilen, kahlen Klippen und flacher Oberseite.
+Die 37 m hohe Spitze (42°44′N 10°10′E) am Südwestende Elbas ist das Ende einer schmalen Halbinsel mit steilen, kahlen Klippen und flacher Oberseite. Ein eigenes Feuer hat sie nicht; nachts orientiert man sich am Feuer auf dem Monte Poro, rund 3 sm östlich über dem Golfo di Campo. Von hier an nach Westen und Nordwesten bietet die Küste keinen sicheren Schutz mehr (Abschnitt 5.1); der nächste geschützte Platz ist der Golfo di Campo.
