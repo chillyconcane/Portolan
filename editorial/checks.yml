@@ -52,3 +52,63 @@ checks:
   report: editorial/lektorat-tyrrhenisches-meer-golf-von-policastro-und-kalabrien-2026-12-11.md
   note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  digests:
+    sec-01-01-ueberblick: sha256:b78e6294c76f2769
+    sec-02-01-ueberblick: sha256:c9ab48fd0d6e9ae9
+    sec-03-01-ueberblick: sha256:667fd313721cd810
+    sec-04-01-ueberblick: sha256:dedb31b9562bc3c2
+    sec-05-01-ueberblick: sha256:e7e158c4a83cf0e5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  digests:
+    sec-01-01-ueberblick: sha256:b78e6294c76f2769
+    sec-02-01-ueberblick: sha256:c9ab48fd0d6e9ae9
+    sec-03-01-ueberblick: sha256:667fd313721cd810
+    sec-04-01-ueberblick: sha256:dedb31b9562bc3c2
+    sec-05-01-ueberblick: sha256:e7e158c4a83cf0e5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  digests:
+    sec-01-01-ueberblick: sha256:b78e6294c76f2769
+    sec-02-01-ueberblick: sha256:c9ab48fd0d6e9ae9
+    sec-03-01-ueberblick: sha256:667fd313721cd810
+    sec-04-01-ueberblick: sha256:dedb31b9562bc3c2
+    sec-05-01-ueberblick: sha256:e7e158c4a83cf0e5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

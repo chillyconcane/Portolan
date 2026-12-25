@@ -34,3 +34,73 @@ entries:
   by: chillyconcane
   commit: 67534756e30230dfb6da50864f8c2fe0389647e0
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: content_sha256=b78e6294c76f27690dd43d000661c50e5fd9a23ccc950006b53083a7c6a26753
+- kind: chapter
+  id: ch-01-golf-von-policastro
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: content_sha256=c9ab48fd0d6e9ae970d20d0e246df0429676ea72c16ca24e71bf341f0c6af6b0
+- kind: chapter
+  id: ch-02-von-scalea-bis-amantea
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: content_sha256=667fd313721cd810c4e0f755b3bc62e77eecd6d6c674fbecd139bcf3201a2ab8
+- kind: chapter
+  id: ch-03-golf-von-sant-eufemia
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: content_sha256=dedb31b9562bc3c2c9374f1242a4aa863451155f65b7039d076bb58cdb1998c5
+- kind: chapter
+  id: ch-04-tropea-und-capo-vaticano
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: content_sha256=e7e158c4a83cf0e5d86bf53b1384e9ca14ebc128b915c12c130870c8b499ca15
+- kind: chapter
+  id: ch-05-golf-von-gioia
+  action: granted
+  at: '2026-12-25T16:57:02+00:00'
+  by: chat
+  commit: 492451337ecd124fa8e2dd334415e5ae312174ed
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
