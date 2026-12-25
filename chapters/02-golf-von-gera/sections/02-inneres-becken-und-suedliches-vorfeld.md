@@ -2,11 +2,11 @@
 id: sec-02-02-inneres-becken-und-suedliches-vorfeld
 number: '2.2'
 title: Inneres Becken und südliches Vorfeld
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Inneres Becken und südliches Vorfeld
 

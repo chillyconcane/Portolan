@@ -2,11 +2,11 @@
 id: sec-04-02-skala-eresou-und-offene-suedkueste
 number: '4.2'
 title: Skala Eresou und offene Südküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Skala Eresou und offene Südküste
 

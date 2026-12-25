@@ -2,11 +2,11 @@
 id: sec-05-02-petra-und-nordwestkueste
 number: '5.2'
 title: Petra und Nordwestküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Petra und Nordwestküste
 

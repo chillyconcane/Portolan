@@ -70,3 +70,99 @@ checks:
     mat-vorwort: sha256:317a6589e4827ea5
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 1
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+  - sec-02-01-ueberblick
+  - sec-02-02-inneres-becken-und-suedliches-vorfeld
+  - sec-03-01-ueberblick
+  - sec-03-02-strom-und-ankerraum
+  - sec-04-01-ueberblick
+  - sec-04-02-skala-eresou-und-offene-suedkueste
+  - sec-05-01-ueberblick
+  - sec-05-02-petra-und-nordwestkueste
+  - sec-06-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 42fa4fa398418331826a6ad67cdf259169155cbd
+  digests:
+    sec-01-01-ueberblick: sha256:4681ceb69ebfbf18
+    sec-01-02-landmarken-und-kuestenfortsetzung: sha256:cecb2bf44b0d7965
+    sec-02-01-ueberblick: sha256:f0112f895de8d3cd
+    sec-02-02-inneres-becken-und-suedliches-vorfeld: sha256:702b09bfd0c33bc6
+    sec-03-01-ueberblick: sha256:f78becfcf482aa1f
+    sec-03-02-strom-und-ankerraum: sha256:c9c4734989df31c6
+    sec-04-01-ueberblick: sha256:2fb90377197c4ac3
+    sec-04-02-skala-eresou-und-offene-suedkueste: sha256:c13b9da144c65d46
+    sec-05-01-ueberblick: sha256:b7ec02f056683ec0
+    sec-05-02-petra-und-nordwestkueste: sha256:0647a39fcd0355c2
+    sec-06-01-ueberblick: sha256:def7350b3c6cc829
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+  - sec-02-01-ueberblick
+  - sec-02-02-inneres-becken-und-suedliches-vorfeld
+  - sec-03-01-ueberblick
+  - sec-03-02-strom-und-ankerraum
+  - sec-04-01-ueberblick
+  - sec-04-02-skala-eresou-und-offene-suedkueste
+  - sec-05-01-ueberblick
+  - sec-05-02-petra-und-nordwestkueste
+  - sec-06-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 42fa4fa398418331826a6ad67cdf259169155cbd
+  digests:
+    sec-01-01-ueberblick: sha256:4681ceb69ebfbf18
+    sec-01-02-landmarken-und-kuestenfortsetzung: sha256:cecb2bf44b0d7965
+    sec-02-01-ueberblick: sha256:f0112f895de8d3cd
+    sec-02-02-inneres-becken-und-suedliches-vorfeld: sha256:702b09bfd0c33bc6
+    sec-03-01-ueberblick: sha256:f78becfcf482aa1f
+    sec-03-02-strom-und-ankerraum: sha256:c9c4734989df31c6
+    sec-04-01-ueberblick: sha256:2fb90377197c4ac3
+    sec-04-02-skala-eresou-und-offene-suedkueste: sha256:c13b9da144c65d46
+    sec-05-01-ueberblick: sha256:b7ec02f056683ec0
+    sec-05-02-petra-und-nordwestkueste: sha256:0647a39fcd0355c2
+    sec-06-01-ueberblick: sha256:def7350b3c6cc829
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-landmarken-und-kuestenfortsetzung
+  - sec-02-01-ueberblick
+  - sec-02-02-inneres-becken-und-suedliches-vorfeld
+  - sec-03-01-ueberblick
+  - sec-03-02-strom-und-ankerraum
+  - sec-04-01-ueberblick
+  - sec-04-02-skala-eresou-und-offene-suedkueste
+  - sec-05-01-ueberblick
+  - sec-05-02-petra-und-nordwestkueste
+  - sec-06-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 42fa4fa398418331826a6ad67cdf259169155cbd
+  digests:
+    sec-01-01-ueberblick: sha256:4681ceb69ebfbf18
+    sec-01-02-landmarken-und-kuestenfortsetzung: sha256:cecb2bf44b0d7965
+    sec-02-01-ueberblick: sha256:f0112f895de8d3cd
+    sec-02-02-inneres-becken-und-suedliches-vorfeld: sha256:702b09bfd0c33bc6
+    sec-03-01-ueberblick: sha256:f78becfcf482aa1f
+    sec-03-02-strom-und-ankerraum: sha256:c9c4734989df31c6
+    sec-04-01-ueberblick: sha256:2fb90377197c4ac3
+    sec-04-02-skala-eresou-und-offene-suedkueste: sha256:c13b9da144c65d46
+    sec-05-01-ueberblick: sha256:b7ec02f056683ec0
+    sec-05-02-petra-und-nordwestkueste: sha256:0647a39fcd0355c2
+    sec-06-01-ueberblick: sha256:def7350b3c6cc829
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
