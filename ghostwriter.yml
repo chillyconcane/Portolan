@@ -84,7 +84,7 @@ structure:
     public: true
     title: Gorgona und Capraia
     path: chapters/01-gorgona-und-capraia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Pianosa und Montecristo
     path: chapters/02-pianosa-und-montecristo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Giglio und Giannutri
     path: chapters/03-giglio-und-giannutri
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-02-02-montecristo-und-scoglio-daffrica
 number: '2.2'
 title: Montecristo und Scoglio d'Affrica
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Montecristo und Scoglio d'Affrica
 
@@ -36,4 +36,4 @@ Montecristo ist Wildschutzgebiet und nur von Wildhütern bewohnt. Anlanden und F
 
 Der kleine, 2 m hohe Felsen liegt 10,5 sm westlich der Nordwestspitze von Montecristo, ist von flachen Ausläufern umgeben und trägt einen 16 m hohen Turm mit dem Feuer. Er liegt im Südwestteil der Formiche di Montecristo, einer Bank mit weniger als 37 m Wassertiefe. Etwa 2,5 sm und 3 sm nordnordöstlich liegen zwei Felsstellen mit 7,5 m und 6 m, etwa 0,9 sm östlich eine Untiefe mit 15 m. Der Felsen ist oft schwer auszumachen; besonders bei schlechtem Wetter ist mindestens 1 sm Abstand zu halten.
 
-Feuer (Stand 2025): Scoglio d'Affrica Fl W 5s, Feuerhöhe 19 m, Tragweite 7 sm.
+Feuer (Stand 2025): Scoglio d'Affrica Fl.W 5 s, Feuerhöhe 19 m, Tragweite 7 sm.
