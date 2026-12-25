@@ -2,11 +2,11 @@
 id: sec-05-02-la-goulette-rades-und-der-kanal-nach-tunis
 number: '5.2'
 title: La Goulette, Radès und der Kanal nach Tunis
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 La Goulette, Radès und der Kanal nach Tunis
 

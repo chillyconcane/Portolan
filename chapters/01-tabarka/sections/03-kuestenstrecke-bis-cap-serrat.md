@@ -2,11 +2,11 @@
 id: sec-01-03-kuestenstrecke-bis-cap-serrat
 number: '1.3'
 title: Küstenstrecke bis Cap Serrat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Küstenstrecke bis Cap Serrat
 

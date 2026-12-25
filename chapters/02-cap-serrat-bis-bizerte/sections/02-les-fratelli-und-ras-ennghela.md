@@ -2,11 +2,11 @@
 id: sec-02-02-les-fratelli-und-ras-ennghela
 number: '2.2'
 title: Les Fratelli und Ras Ennghela
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Les Fratelli und Ras Ennghela
 

@@ -2,11 +2,11 @@
 id: sec-03-02-tiefen-und-verbindung-zum-see
 number: '3.2'
 title: Kanal, See und Menzel Bourguiba
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Kanal, See und Menzel Bourguiba
 

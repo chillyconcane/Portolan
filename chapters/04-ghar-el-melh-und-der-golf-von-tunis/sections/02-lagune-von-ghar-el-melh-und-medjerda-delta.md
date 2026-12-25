@@ -2,11 +2,11 @@
 id: sec-04-02-lagune-von-ghar-el-melh-und-medjerda-delta
 number: '4.2'
 title: Lagune von Ghar el Melh und Medjerda-Delta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Lagune von Ghar el Melh und Medjerda-Delta
 

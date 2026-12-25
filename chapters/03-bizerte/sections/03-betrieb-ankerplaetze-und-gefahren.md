@@ -2,11 +2,11 @@
 id: sec-03-03-betrieb-ankerplaetze-und-gefahren
 number: '3.3'
 title: Reede, Hafenbetrieb und Gefahren von Bizerte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Reede, Hafenbetrieb und Gefahren von Bizerte
 

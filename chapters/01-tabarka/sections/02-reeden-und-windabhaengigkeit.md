@@ -2,11 +2,11 @@
 id: sec-01-02-reeden-und-windabhaengigkeit
 number: '1.2'
 title: Reeden und Landmarken bei Tabarka
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Reeden und Landmarken bei Tabarka
 
