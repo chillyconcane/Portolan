@@ -2,11 +2,11 @@
 id: sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche
 number: '1.2'
 title: 'Bucht von Pollença: Exposition und Innenbereiche'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Bucht von Pollença: Exposition und Innenbereiche
 

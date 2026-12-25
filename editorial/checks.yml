@@ -1,0 +1,60 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche
+  - sec-02-01-ueberblick
+  - sec-02-02-hafen-und-vorgelagerte-gewaesser
+  date: '2026-12-25'
+  result: passed
+  time: '14:39'
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  digests:
+    sec-01-01-ueberblick: sha256:66ceeac4ff34dee0
+    sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche: sha256:9691ebc6f232360c
+    sec-02-01-ueberblick: sha256:ea08feab7d652991
+    sec-02-02-hafen-und-vorgelagerte-gewaesser: sha256:9a0ea19e2b6f4270
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche
+  - sec-02-01-ueberblick
+  - sec-02-02-hafen-und-vorgelagerte-gewaesser
+  date: '2026-12-25'
+  result: passed
+  time: '14:39'
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  digests:
+    sec-01-01-ueberblick: sha256:66ceeac4ff34dee0
+    sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche: sha256:9691ebc6f232360c
+    sec-02-01-ueberblick: sha256:ea08feab7d652991
+    sec-02-02-hafen-und-vorgelagerte-gewaesser: sha256:9a0ea19e2b6f4270
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche
+  - sec-02-01-ueberblick
+  - sec-02-02-hafen-und-vorgelagerte-gewaesser
+  date: '2026-12-25'
+  result: passed
+  time: '14:39'
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  digests:
+    sec-01-01-ueberblick: sha256:66ceeac4ff34dee0
+    sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche: sha256:9691ebc6f232360c
+    sec-02-01-ueberblick: sha256:ea08feab7d652991
+    sec-02-02-hafen-und-vorgelagerte-gewaesser: sha256:9a0ea19e2b6f4270
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

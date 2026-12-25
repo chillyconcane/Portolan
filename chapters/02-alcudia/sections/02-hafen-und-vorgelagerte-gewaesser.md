@@ -2,11 +2,11 @@
 id: sec-02-02-hafen-und-vorgelagerte-gewaesser
 number: '2.2'
 title: Hafen und vorgelagerte Gewässer
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Hafen und vorgelagerte Gewässer
 

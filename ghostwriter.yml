@@ -84,7 +84,7 @@ structure:
     public: true
     title: Cap de Formentor und Pollença
     path: chapters/01-cap-de-formentor-und-pollenca
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Alcúdia
     path: chapters/02-alcudia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
