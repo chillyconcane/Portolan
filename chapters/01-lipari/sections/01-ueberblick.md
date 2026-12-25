@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: 'Lipari: Küsten und Reede'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Lipari: Küsten und Reede
 
@@ -52,6 +52,6 @@ Canneto liegt an einem Strand dicht nördlich des Monte Rosa, dessen Vorgebirge 
 
 Der Hauptort Lipari (38°29′N 14°58′E) liegt am Westufer der Reede. Mitten im Ort stehen auf einem steilen Vulkanfelsen die teils verfallenen Mauern der alten Burg mit der Kathedrale. Am Nordende des Ortes, an Punta Scaliddi, liegt der Fährkai mit 0,6 bis 7 m Wasser, dicht nördlich eine kurze Mole mit 5 m am Kopf; eine kleine Insel mit einer Kirche ist über einen kurzen Wellenbrecher mit dem Ufer verbunden.
 
-Geankert wird auf 29 bis 40 m Sand etwa 200 m vor dem Südhang von Sciarra di Monte Rosa oder auf 20 bis 26 m Sand etwa 200 m vor der Kirche 0,3 sm nordnordöstlich von Punta Scaliddi. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht; die Lotsen hören UKW-Kanal 11 und 16 (Stand 2025). Liegeplätze für Yachten und der Stand eines gemeldeten Yachthafens sind hier noch nicht beschrieben.
+Geankert wird auf 29 bis 40 m Sand etwa 200 m vor dem Südhang von Sciarra di Monte Rosa oder auf 20 bis 26 m Sand etwa 200 m vor der Kirche 0,3 sm nordnordöstlich von Punta Scaliddi. Für Fahrzeuge ab 500 BRZ besteht Lotsenpflicht; die Lotsen hören UKW-Kanal 11 und 16 (Stand 2025). Liegeplätze für Yachten (Marina Lunga, Marina Corta, Pignataro) und der Stand eines gemeldeten Yachthafens sind nicht belegt (Stand 12/2026).
 
 Pignataro-Mole, Kopf Feuer: Fl G 3s, 11 m, 7 sm (Stand 2025).

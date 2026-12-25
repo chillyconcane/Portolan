@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Salina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Salina
 
@@ -21,6 +21,8 @@ Zwei erloschene Vulkane mit Sattel; Feuer auf Capo Faro und Punta Lingua, Untief
 ## Recherche- und Brainstorming-Ergebnisse
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.18 (Unterabschn. 15.19 Salina), S. 399–400, 15.20, S. 400 (Santa Marina, Punta Lingua, Rinella, Ankerplatz, Kabelgebiet). Die dort gedruckte Breite und Länge von Santa Marina Salina (38°33′N 14°22′E) ist ein Druckfehler; richtig etwa 14°52′E. Feuer Pub. 113 (Nov. 2025) Nr. 9848 Capo Faro, 9852 Punta Lingua. Liegeplätze für Yachten nicht belegt, Befund. Keine Freigabe.
+
+**A.4 25.12.2026:** Darsena Santa Marina Salina nach yachtdigest.com und portbooker.com (Plätze, Tiefen, UKW 11), abgerufen 25.12.2026.
 
 ## Manuskript
 
@@ -38,7 +40,7 @@ Malfa (38°35′N 14°50′E) liegt etwa in der Mitte zwischen Punta del Perciat
 
 ### Santa Marina Salina
 
-Santa Marina Salina, der Hauptort, liegt 1,2 sm südlich von Capo Faro auf flach ansteigendem Ufer; im Ort steht eine große Kirche mit mächtiger Kuppel, nahe dem Ufer eine kleinere mit zwei spitzen Türmen. Eine kleine Mole mit 4 m Wasser liegt hinter einem Wellenbrecher. Mit Ortskenntnis ankert man auf 29 m Sand und Fels etwa 180 m vor dem Ufer querab der südlichen Kirche. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Santa Marina Salina, der Hauptort, liegt 1,2 sm südlich von Capo Faro auf flach ansteigendem Ufer; im Ort steht eine große Kirche mit mächtiger Kuppel, nahe dem Ufer eine kleinere mit zwei spitzen Türmen. Eine kleine Mole mit 4 m Wasser liegt hinter einem Wellenbrecher. Mit Ortskenntnis ankert man auf 29 m Sand und Fels etwa 180 m vor dem Ufer querab der südlichen Kirche. Der Sportboothafen (Darsena) hat nach Hafenführerangaben rund 150 Plätze bei 3 bis 5 m Wasser und ist auf UKW-Kanal 11 zu erreichen; am Steg der Tragflügelboote ist das Festmachen verboten. Im Juli und August reserviert man vorher (Hafenführer yachtdigest.com und portbooker.com, Stand 12/2026).
 
 ### Rinella
 
