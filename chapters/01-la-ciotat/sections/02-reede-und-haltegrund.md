@@ -2,11 +2,11 @@
 id: sec-01-02-reede-und-haltegrund
 number: '1.2'
 title: Reede von La Ciotat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Reede von La Ciotat
 
@@ -42,9 +42,5 @@ Beschränkte Ankerflächen liegen auf 43°10′13,2″N 5°37′49,2″E und 43�
 
 #### Regeln für große Fahrzeuge und Pflichtzonen (Stand 12/2026)
 
-Für Fahrzeuge ab 24 m Länge gilt in der Baie de la Ciotat die Anordnung n° 099/2021 der Préfecture maritime de la Méditerranée für den Parc national des Calanques; sie hat die frühere Anordnung 11/2021 für die Bucht abgelöst. Ankern ist danach nur seewärts einer in den Anhängen festgelegten Grenzlinie erlaubt. Näheres dazu steht im Band „Marseille und die Calanques“, Abschnitt 3.2. Für Fahrzeuge unter 24 m weist der Parc national in den Buchten von La Ciotat und Saint-Cyr Pflichtzonen aus, in denen man ankern muss; die Voranmeldung geht an das Sémaphore du Bec de l'Aigle. Das Festmachen an gelben Bojen ist verboten. Die Grenzen der Pflichtzonen und die Grenzlinie der Anordnung 099/2021 sind in diesem Buch nicht ausgewertet (nicht belegt, Stand 12/2026); sie stehen in den Karten der Anhänge.
+Für Fahrzeuge ab 24 m Länge gilt in der Baie de la Ciotat die Anordnung n° 099/2021 der Préfecture maritime de la Méditerranée für den Parc national des Calanques; sie hat die frühere Anordnung 11/2021 für die Bucht abgelöst. Ankern ist danach nur seewärts einer in den Anhängen festgelegten Grenzlinie erlaubt. Näheres dazu steht im Band „Marseille und die Calanques“, Abschnitt 3.2. Für Fahrzeuge ab 45 m weist der Parc national in den Buchten von Cassis, La Ciotat und Saint-Cyr Pflichtzonen aus, in denen sie ankern müssen; die Voranmeldung geht an das Sémaphore du Bec de l'Aigle (Yachten von 45 m bis unter 80 m nach der Anordnung 157/2024, größere brauchen eine Erlaubnis). Das Festmachen an gelben Bojen ist verboten. Die Grenzen der Pflichtzonen und die Grenzlinie der Anordnung 099/2021 sind in diesem Buch nicht ausgewertet (nicht belegt, Stand 12/2026); sie stehen in den Karten der Anhänge.
 (Anordnung 099/2021, Art. 1 und 2; DIRM Méditerranée, Zone 11; Parc national des Calanques, „Navigation et mouillage“, Abruf 24.12.2026.)
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

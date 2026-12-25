@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Bec de l'Aigle und La Ciotat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Bec de l'Aigle und La Ciotat
 
@@ -38,7 +38,7 @@ Der 155 m hohe Bec de l'Aigle, 4,5 sm südöstlich von Cassis, besteht aus kahle
 
 #### Feuer
 
-Banc de la Cassidaigne auf 43°08,7′N 5°32,8′E, Einzelgefahrenzeichen Fl(2)W 6 s, Feuerhöhe 18 m, Tragweite 7 sm, schwarzer Kegelstumpfturm mit schwarzem Toppzeichen und rotem Band (Stand 2025).
+Banc de la Cassidaigne auf 43°08,7′N 5°32,8′E, Einzelgefahrzeichen Fl(2)W 6 s, Feuerhöhe 18 m, Tragweite 7 sm, schwarzer Kegelstumpfturm mit schwarzem Toppzeichen und rotem Band (Stand 2025).
 
 ### Île Verte
 
@@ -46,9 +46,9 @@ Die 47 m hohe Insel liegt 0,5 sm östlich des Bec de l'Aigle. Dicht westlich dav
 
 ### La Ciotat
 
-Die Baie de la Ciotat öffnet sich zwischen dem Bec de l'Aigle und der Pointe du Deffend, 4 sm ostsüdöstlich. Im Westteil der Bucht liegt La Ciotat, im Nordostteil Les Lecques. In Teilen der Bucht ist das Ankern beschränkt; Auskunft geben die örtlichen Behörden.
+Die Baie de la Ciotat öffnet sich zwischen dem Bec de l'Aigle und der Pointe du Deffend, 4 sm ostsüdöstlich. Im Westteil der Bucht liegt La Ciotat, im Nordostteil Les Lecques. In Teilen der Bucht ist das Ankern beschränkt (Abschnitt 1.2).
 
-Der kleine Hafen besteht vor allem aus einer großen Werft mit Trockendock. Frachtumschlag findet nicht mehr statt; Yachten und Fischer nutzen umfangreiche Anlagen. Das große Hafenbecken hat 1.610 m Kai mit 1,3 bis 7,6 m Wassertiefe und nimmt Schiffe bis 380 m Länge, 60 m Breite und 7,5 m Tiefgang auf. Die Kräne und Hallen der Werft an der Südseite machen den Hafen gut kenntlich. Das Klima ist recht mild, doch der kalte Mistral fällt plötzlich und heftig von den Bergen ein.
+Der kleine Hafen besteht vor allem aus einer großen Werft mit Trockendock. Frachtumschlag findet nicht mehr statt; Yachten und Fischer nutzen umfangreiche Anlagen. Das große Hafenbecken hat 1610 m Kai mit 1,3 bis 7,6 m Wassertiefe und nimmt Schiffe bis 380 m Länge, 60 m Breite und 7,5 m Tiefgang auf. Die Kräne und Hallen der Werft an der Südseite machen den Hafen gut kenntlich. Das Klima ist recht mild, doch der kalte Mistral fällt plötzlich und heftig von den Bergen ein.
 
 #### Lotsen und Funk
 

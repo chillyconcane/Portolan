@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Von La Ciotat über Les Lecques, Bandol und Sanary bis Le Brusc, Embiez und Cap Sicié.'
-  description: 'Der Band beschreibt die Küste vom Bec de l''Aigle bis Cap Sicié. Er führt durch die Baie de la Ciotat mit dem Werfthafen La Ciotat, der Rade de Ceyreste und Les Lecques, an der Pointe du Deffend und der Baie de la Moutte vorbei in die Baie de Bandol mit Bandol und der Île de Bandol, nach Sanary-sur-Mer und La Coudoulière und weiter zu Le Brusc, der Île des Embiez mit Port Saint-Pierre, Grand Rouveau und der Rade du Brusc bis Cap Sicié. Dazu Ankerplätze und Haltegrund, Landmarken, Feuer mit Stand 2025, Untiefen sowie Minen-, Kabel- und Schießgebiete. Für die Yachthäfen nennt er Liegeplätze und Gastplätze, Wassertiefen, Capitainerien mit Telefon, UKW-Kanal und Besetzungszeiten sowie die Wege zur Reservierung, für La Ciotat außerdem den Werfthafen, die Lotsenpflicht ab 70 m und den UKW-Kanal von Hafen und Lotsen. Für große Fahrzeuge ab 24 m beschreibt er die Ankerregeln der Anordnung 099/2021 in der Baie de la Ciotat, die Pflichtzonen des Nationalparks der Calanques für kleinere Fahrzeuge und die Festmachertonne in der Baie de Sanary.'
+  description: 'Der Band beschreibt die Küste vom Bec de l''Aigle bis Cap Sicié. Er führt durch die Baie de la Ciotat mit dem Werfthafen La Ciotat, der Rade de Ceyreste und Les Lecques, an der Pointe du Deffend und der Baie de la Moutte vorbei in die Baie de Bandol mit Bandol und der Île de Bandol, nach Sanary-sur-Mer und La Coudoulière und weiter zu Le Brusc, der Île des Embiez mit Port Saint-Pierre, Grand Rouveau und der Rade du Brusc bis Cap Sicié. Dazu Ankerplätze und Haltegrund, Landmarken, Feuer mit Stand 2025, Untiefen sowie Minen-, Kabel- und Schießgebiete. Für die Yachthäfen nennt er Liegeplätze und Gastplätze, Wassertiefen, Capitainerien mit Telefon, UKW-Kanal und Besetzungszeiten sowie die Wege zur Reservierung, für La Ciotat außerdem den Werfthafen, die Lotsenpflicht ab 70 m und den UKW-Kanal von Hafen und Lotsen. Für große Fahrzeuge ab 24 m beschreibt er die Ankerregeln der Anordnung 099/2021 in der Baie de la Ciotat, die Pflichtzonen des Nationalparks der Calanques für Fahrzeuge ab 45 m und die Festmachertonne in der Baie de Sanary.'
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: La Ciotat
     path: chapters/01-la-ciotat
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Les Lecques und Bandol
     path: chapters/02-les-lecques-und-bandol
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Sanary-sur-Mer und Le Brusc
     path: chapters/03-sanary-sur-mer-und-le-brusc
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
