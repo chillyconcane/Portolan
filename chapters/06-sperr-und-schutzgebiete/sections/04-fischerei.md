@@ -31,7 +31,7 @@ Ausgewertet sind die im Abschnitt genannten staatlichen und regionalen Schutzgeb
 
 An der Küste der Straße von Messina wird zu beiden Seiten viel mit Netzen gefischt. Die Netze stehen oft in den Durchfahrten und vor den Hafeneinfahrten, wo der Verkehr dicht ist, und sind nachts schlecht zu sehen. Nachts achtet man auf schlecht beleuchtete Netze und kleine Fischerboote. Der starke Strom versetzt Netze und eigenes Boot; eine Netzlinie, die man nicht sicher passieren kann, umfährt man außen.
 
-Am Verkehrsdienst Messina Traffic (UKW-Kanal 10, 13, 14 und 16) müssen Fischereifahrzeuge erst ab 45 m Länge teilnehmen; kleinere tun es freiwillig. Mit Fischerbooten, die sich nicht melden, ist also zu rechnen. Vor Reggio Calabria ist das Fischen, auch das Sportfischen, erst ab 1 sm von der Hafeneinfahrt erlaubt. Um ein Wrack mit Kriegsmunition auf 38°06,25′N 15°36,9′E sind in 500 m Umkreis Fischen, Schleppnetze und jeder Eingriff am Meeresboden verboten. Wegen der Seekabel gelten in der Meerenge außerdem Anker- und Fischverbote (siehe 6.3).
+Am Verkehrsdienst Messina Traffic (UKW-Kanal 10, 13, 14 und 16) müssen Fischereifahrzeuge erst ab 45 m Länge teilnehmen; kleinere tun es freiwillig. Mit Fischerbooten, die sich nicht melden, ist also zu rechnen. Vor Reggio Calabria ist das Fischen, auch das Sportfischen, erst ab 1 sm von der Hafeneinfahrt erlaubt. Um ein Wrack mit Kriegsmunition auf 38°06,25' N, 15°36,9' O sind in 500 m Umkreis Fischen, Schleppnetze und jeder Eingriff am Meeresboden verboten. Wegen der Seekabel gelten in der Meerenge außerdem Anker- und Fischverbote (siehe 6.3).
 
 ### Schwertfischfang
 
@@ -41,4 +41,4 @@ Nicht amtlich belegt, nach Beschreibungen der überlieferten Fischerei: In der M
 
 Im Golf von Neapel liegt rund 0,6 sm W der Westmole von Torre Annunziata ein Muschelzuchtgebiet, das mit Leuchttonnen bezeichnet ist; Muschelbänke gibt es auch im Golf von Pozzuoli und auf der Reede von Gaeta. In den Zufahrten nach Neapel sind zahlreiche Fischerboote unterwegs. Vor Sorrent und Capo di Sorrento sind Ankern und Fischen in einem bis 0,5 sm breiten Streifen vor der Küste verboten.
 
-Vor Civitavecchia sind in einem Meeresschutzgebiet mit 500 m Radius um 42°20,0′N 11°27,4′E Fischen, Schleppfischen, Ankern und Tauchen verboten. Nördlich des Hafens von Gioia Tauro ist auf dem Küstenstreifen das Ankern und Fischen wegen Munition und Hindernissen am Grund untersagt. Im Schutzgebiet Oasi Blu di Isca bei Amantea sind Fahren, Halten und Fischen verboten.
+Vor Civitavecchia sind in einem Meeresschutzgebiet mit 500 m Radius um 42°20,0' N, 11°27,4' O Fischen, Schleppfischen, Ankern und Tauchen verboten. Nördlich des Hafens von Gioia Tauro ist auf dem Küstenstreifen das Ankern und Fischen wegen Munition und Hindernissen am Grund untersagt. Im Schutzgebiet Oasi Blu di Isca bei Amantea sind Fahren, Halten und Fischen verboten.
