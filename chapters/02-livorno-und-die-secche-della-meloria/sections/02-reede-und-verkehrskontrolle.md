@@ -2,11 +2,11 @@
 id: sec-02-02-reede-und-verkehrskontrolle
 number: '2.2'
 title: Reede und Verkehrsregeln von Livorno
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Reede und Verkehrsregeln von Livorno
 
@@ -34,4 +34,4 @@ Zwischen den Secche della Meloria und der Küste nördlich des Hafens liegt die 
 
 Vor der Südeinfahrt liegt ein Verkehrstrennungsgebiet mit innerem und äußerem Vorsichtsgebiet, das nach Südwest reicht. Im äußeren Vorsichtsgebiet ist Stoppen verboten. Einlaufende halten sich südlich, auslaufende nördlich der Trennzone; sie zu queren ist verboten. Ist die Einfahrt durch ein auslaufendes Schiff belegt, wartet das einlaufende. In der Nordeinfahrt hält man sich rechts; Fahrzeuge mit mehr als 3 m Tiefgang dürfen sie nicht benutzen.
 
-Die Verkehrsüberwachung PAC Livorno ist auf UKW-Kanal 80 erreichbar, im Notfall auf Kanal 16, den alle Fahrzeuge im Gebiet abhören. Wer die Ein- und Auslaufwege queren will, holt dort die Erlaubnis ein. Auf Anfrage gibt PAC Wetter, Sicht, Wind und Seegang.
+Die Verkehrsüberwachung PAC Livorno ist auf UKW-Kanal 80 erreichbar, im Notfall auf Kanal 16, den alle Fahrzeuge im Gebiet abhören. Wer die Ein- und Auslaufwege queren will, holt dort die Erlaubnis ein. Auf Anfrage gibt PAC Wetter, Sicht, Wind und Seegang. Ob Meldung und Verkehrstrennung auch für Sportboote gelten, ist in Pub. 131 nicht eindeutig; das und die Angaben zu den Yachthäfen von Livorno sind nicht belegt (Stand 12/2026).
