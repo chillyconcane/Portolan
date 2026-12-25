@@ -2,11 +2,11 @@
 id: sec-01-02-landmarken-und-kuestenfortsetzung
 number: '1.2'
 title: Landmarken und Küstenfortsetzung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Landmarken und Küstenfortsetzung
 
