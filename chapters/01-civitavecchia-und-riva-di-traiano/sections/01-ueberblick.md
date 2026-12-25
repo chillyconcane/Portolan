@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: 'Civitavecchia: Hafen und Zufahrten'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Civitavecchia: Hafen und Zufahrten
 
@@ -40,7 +40,7 @@ Ein Wellenbrecher reicht von der Westseite des Forte Michelangelo rund 1,7 sm na
 
 #### Neue südliche Zufahrt
 
-Seit 19.06.2026 ist die neue südliche Öffnung des Hafens in Betrieb. Sie führt zur Darsena Romana, zum Marina Yachting und zu den Liegeplätzen für Freizeitboote im historischen Hafen.
+Seit 19.06.2026 ist die neue südliche Öffnung des Hafens in Betrieb. Sie führt zur Darsena Romana, zum Marina Yachting und zu den Liegeplätzen für Freizeitboote im historischen Hafen. Tiefen, Bezeichnung und Feuer der neuen Einfahrt: nicht belegt (Stand 12/2026).
 
 #### Landmarken und Feuer
 
@@ -48,7 +48,7 @@ Gute Landmarken sind ein ummauerter Friedhof 0,2 sm nordöstlich der Hafeneinfah
 
 #### Lotsen und Verkehrstrennung
 
-Für Schiffe über 500 BRZ ist ein Lotse vorgeschrieben; er steigt meist rund 1 sm vor der Einfahrt zu. In der Ansteuerung liegt ein Verkehrstrennungsgebiet mit Vorsichtsgebiet, 200 m breiter Trennzone, Einlaufweg südöstlich und Auslaufweg nordwestlich davon sowie einer Küstenverkehrszone. Wer es nahe der Einfahrt befährt, hält auf UKW-Kanal 14 und 16 Hörwache.
+Für Schiffe ab 500 BRZ ist ein Lotse vorgeschrieben; er steigt meist rund 1 sm vor der Einfahrt zu. In der Ansteuerung liegt ein Verkehrstrennungsgebiet mit Vorsichtsgebiet, 200 m breiter Trennzone, Einlaufweg südöstlich und Auslaufweg nordwestlich davon sowie einer Küstenverkehrszone. Wer es nahe der Einfahrt befährt, hält auf UKW-Kanal 14 und 16 Hörwache.
 
 #### Reede
 

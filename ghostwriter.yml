@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Latium – Civitavecchia bis Anzio: Kapitel 1 – Civitavecchia und Riva di Traiano; Kapitel 2 – Santa Marinella und Santa Severa; Kapitel 3 – Fiumicino und Ostia; Kapitel 4 – Anzio und Nettuno. Der Band.'
-  description: 'Latium – Civitavecchia bis Anzio: Kapitel 1 – Civitavecchia und Riva di Traiano; Kapitel 2 – Santa Marinella und Santa Severa; Kapitel 3 – Fiumicino und Ostia; Kapitel 4 – Anzio und Nettuno. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description: 'Der Band folgt der flachen Küste Latiums von Civitavecchia nach Süden. Er beschreibt den Hafen Roms mit der neuen Südzufahrt und dem Verkehrstrennungsgebiet, die Marina Riva di Traiano und Capo Linaro, die Ankerplätze vor Santa Marinella und Santa Severa, die Tibermündung bei Fiumicino mit Ölterminal, Verkehrszonen und Ankergebieten sowie Anzio und Nettuno mit Lotsenregeln, Reede und vorgelagerten Hindernissen. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Civitavecchia und Riva di Traiano
     path: chapters/01-civitavecchia-und-riva-di-traiano
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Santa Marinella und Santa Severa
     path: chapters/02-santa-marinella-und-santa-severa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Fiumicino und Ostia
     path: chapters/03-fiumicino-und-ostia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: Anzio und Nettuno
     path: chapters/04-anzio-und-nettuno
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

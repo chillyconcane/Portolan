@@ -2,11 +2,11 @@
 id: sec-03-02-terminalgewaesser-und-verkehrsbereiche
 number: '3.2'
 title: Terminalgewässer und Verkehrsbereiche
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Terminalgewässer und Verkehrsbereiche
 
@@ -32,7 +32,7 @@ Zwei Festmacheplattformen, 0,5 sm voneinander entfernt, liegen 2,7 sm südwestli
 
 ### Verkehrszonen vor Fiumicino
 
-Zwischen Fosso Cupino und Tor San Lorenzo sind Verkehrszonen eingerichtet. Die Küstenverkehrszone liegt dicht seewärts der 100-m-Linie; Handelsschiffe über 50 BRZ dürfen sie nur mit Ausnahme befahren. Fischereifahrzeuge unter 150 t und Freizeitboote sind von diesen Beschränkungen ausgenommen, halten aber das Sperrgebiet des Terminals und die Ankergebiete frei.
+Zwischen Fosso Cupino und Tor San Lorenzo sind Verkehrszonen eingerichtet. Die Küstenverkehrszone liegt dicht seewärts der 100-m-Linie; Handelsschiffe ab 50 BRZ dürfen sie nur mit Ausnahme befahren. Fischereifahrzeuge unter 150 t und Freizeitboote sind von diesen Beschränkungen ausgenommen, halten aber das Sperrgebiet des Terminals und die Ankergebiete frei.
 
 #### Meldepunkte
 
