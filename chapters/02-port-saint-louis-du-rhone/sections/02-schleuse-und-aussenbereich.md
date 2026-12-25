@@ -2,11 +2,11 @@
 id: sec-02-02-schleuse-und-aussenbereich
 number: '2.2'
 title: Schleuse und Théy de la Gracieuse
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Schleuse und Théy de la Gracieuse
 

@@ -2,11 +2,11 @@
 id: sec-01-02-beauduc-faraman-und-grand-rhone
 number: '1.2'
 title: Beauduc, Faraman und Grand Rhône
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Beauduc, Faraman und Grand Rhône
 

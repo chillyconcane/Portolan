@@ -2,11 +2,11 @@
 id: sec-03-02-port-de-bouc-und-caronte
 number: '3.2'
 title: Port-de-Bouc, Caronte und Étang de Berre
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Port-de-Bouc, Caronte und Étang de Berre
 

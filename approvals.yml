@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: e250b5d6e10a967e31a2bf184a22469933f1a133
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: content_sha256=7510b91beb4bd15043acc6bbe6ec502eebb44895397d9b7ece5d107393ddd505
+- kind: section
+  id: sec-01-02-beauduc-faraman-und-grand-rhone
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: content_sha256=662e9bdf74eba6f42ad2d7925ff37feac2223b6e31b5739b7852576f8814b032
+- kind: chapter
+  id: ch-01-saintes-maries-de-la-mer-und-die-rhone-muendungen
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: content_sha256=2da4d49177daa202d145f490a035dc52db09de88bbb83f3387372f012b1cf147
+- kind: section
+  id: sec-02-02-schleuse-und-aussenbereich
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: content_sha256=4ca03d68de679f70839c4e14b2d12fe72aeb91d5366c7eced11e83415a744c7e
+- kind: chapter
+  id: ch-02-port-saint-louis-du-rhone
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: content_sha256=695643e8ee5cdfffa2b06b4c552a3909af29975895aac588036757ab7c07478e
+- kind: section
+  id: sec-03-02-port-de-bouc-und-caronte
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: content_sha256=a25ce951794cedd0df304d5e130902bf85a8a27df406dcf435aea764a8007867
+- kind: chapter
+  id: ch-03-golfe-de-fos-und-port-de-bouc
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: content_sha256=309162a1a8ffa57f70f3239fd0f9e17dab308d3d57e78a7a21386c80c56e8684
+- kind: section
+  id: sec-04-02-ankerverbote-und-schutzflaechen
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: content_sha256=ed5cece4ee814203a5dca61efc1d5293f6c1acd8049a6609e621fd614a33cd60
+- kind: chapter
+  id: ch-04-die-cote-bleue
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: 8f8e8fb9573b708faf078b525e84c395b4b4451b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
