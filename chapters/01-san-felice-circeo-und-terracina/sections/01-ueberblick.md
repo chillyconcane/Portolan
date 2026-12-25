@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Circeo und Terracina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Circeo und Terracina
 
@@ -33,6 +33,10 @@ Capo Circeo liegt 23 sm südöstlich von Capo d'Anzio. Die Küste dazwischen ist
 ### Capo Circeo
 
 Capo Circeo (41°14' N, 13°04' O) ist das Südwestende eines Vorgebirges, das eine niedrige Ebene mit dem Festland verbindet. Von NW gesehen wirkt es wie eine hohe, spitze Insel, von SO wie ein langer, welliger Rücken. 1 sm östlich des Kaps steht auf einem 18 m hohen Bauwerk das Feuer Capo Circeo: Fl W 5s, Feuerhöhe 38 m, Tragweite 23 sm (Stand 2025). Der runde Torre del Fico steht 2 sm östlich des Kaps am Ostende des Vorgebirges, die viereckigen Türme Torre Vittoria und Torre Olevola 1 und 2 sm nordnordöstlich. Bei Capo Circeo liegen Landeflächen für Wasserflugzeuge, Zone Alpha ostsüdöstlich des Kaps.
+
+### San Felice Circeo
+
+Der Ort San Felice Circeo liegt am Fuß des Vorgebirges von Capo Circeo. Tiefen, Liegeplätze und Feuer seines Sportboothafens: nicht belegt (Stand 12/2026).
 
 ### Golf von Gaeta
 

@@ -41,11 +41,14 @@ befunde:
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
-  befund: Vollständiger Faktenabgleich gegen die 2025er-Auflage und die aktuellen Hafen- und Schutzgebietsverordnungen
-    steht aus.
+  befund: Vollständiger Faktenabgleich gegen die 2025er-Auflage und die aktuellen Hafen- und Schutzgebietsverordnungen steht
+    aus.
   richtung: Quellenstand je Abschnitt gegen NGA Pub. 131 (2025) und die amtlichen Verordnungen prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Gehört in den Lektoratslauf (Q8), nicht in diese gezielte Befundrecherche.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Feuer aller Abschnitte gegen Pub. 113 (Nov. 2025) abgeglichen, Hafen-, Lotsen- und Ankerangaben
+    stichprobenweise gegen Pub. 131 (19. Aufl. 2025); fehlende Hafen- und Schutzgebietsstände im Text als „nicht belegt (Stand
+    12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Restliche Punkte (Bilder, OSM, Foren, Probedruck) in b-005/b-007.
+    Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Gehört in den Lektoratslauf (Q8), nicht in diese gezielte Befundrecherche.'
 - id: b-007
   abschnitt: book
   art: buchweit

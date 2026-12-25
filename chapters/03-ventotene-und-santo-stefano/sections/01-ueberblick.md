@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Ventotene und Santo Stefano
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Ventotene und Santo Stefano
 
@@ -38,4 +38,4 @@ Santo Stefano (Isola Santo Stefano, 40°47' N, 13°27' O) liegt dicht östlich v
 
 #### Meeresschutzgebiet
 
-Um beide Inseln liegt ein Meeresschutzgebiet. Sein ergänzendes Reglement für 2025 regelt die Berechtigungen nach Tätigkeit und Fahrzeugklasse. Zone A ist nicht frei zugänglich, die Zonen B und C weiter gefasst; geankert wird dort nur auf geeignetem, unbewachsenem Grund und nach den Genehmigungsregeln der jeweiligen Zone. Vor der Wahl eines Liegeplatzes prüft man Zone und Berechtigung. Schiffe über 500 BRZ dürfen bis 2 sm um das Schutzgebiet nicht einfahren (Stand 2026).
+Um beide Inseln liegt ein Meeresschutzgebiet. Sein ergänzendes Reglement für 2025 regelt die Berechtigungen nach Tätigkeit und Fahrzeugklasse. Zone A ist nicht frei zugänglich, die Zonen B und C weiter gefasst; geankert wird dort nur auf geeignetem, unbewachsenem Grund und nach den Genehmigungsregeln der jeweiligen Zone. Vor der Wahl eines Liegeplatzes prüft man Zone und Berechtigung. Schiffe ab 500 BRZ dürfen bis 2 sm um das Schutzgebiet nicht einfahren (Stand 2026). Ankerbereiche, Sperrzeiten der Badebuchten und Gebühren nach dem Stand 2026 stehen im Grundlagenband, Abschnitt 6.2.

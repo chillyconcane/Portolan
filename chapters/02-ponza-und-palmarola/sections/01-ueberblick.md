@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Ponza und Palmarola
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Ponza und Palmarola
 
@@ -44,7 +44,7 @@ Ponza (Isola di Ponza, 40°54' N, 12°57' O) ist die größte Insel der Gruppe, 
 
 #### Hafen Ponza
 
-Der Ort Ponza liegt an der Südseite der Bucht Cala di Ponza hinter einem kleinen, von Molen geschützten Hafen mit 2,6 bis 6 m für Fahrzeuge bis 60 m Länge und 5 m Tiefgang. Der Hafen hört UKW-Kanal 14 und 16. Kirchenkuppel und Burg im Ort fallen auf. Das Feuer Rotonda della Madonna zeigt Fl(4) W 15s, Feuerhöhe 61 m, Tragweite 15 sm; der Molenkopf Fl Y 3s, der Wellenbrecherkopf Fl R 3s, Scoglio Ravia Fl G 3s (Stand 2025).
+Der Ort Ponza liegt an der Südseite der Bucht Cala di Ponza hinter einem kleinen, von Molen geschützten Hafen mit 2,6 bis 6 m für Fahrzeuge bis 60 m Länge und 5 m Tiefgang. Der Hafen hört UKW-Kanal 14 und 16. Gastliegeplätze, Bojenfelder und Ankerregeln der Saison: nicht belegt (Stand 12/2026). Kirchenkuppel und Burg im Ort fallen auf. Das Feuer Rotonda della Madonna zeigt Fl(4) W 15s, Feuerhöhe 61 m, Tragweite 15 sm; der Molenkopf Fl Y 3s, der Wellenbrecherkopf Fl R 3s, Scoglio Ravia Fl G 3s (Stand 2025).
 
 #### Reede
 
@@ -57,7 +57,3 @@ Zannone (Isola Zannone, 40°58' N, 13°03' O) liegt 3,2 sm nordöstlich von Ponz
 ### Scoglio della Botte
 
 Scoglio della Botte (40°51' N, 13°06' O), 7 sm südöstlich von Ponza, ist ein kahler, steiler Felsen von 18 m Höhe.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

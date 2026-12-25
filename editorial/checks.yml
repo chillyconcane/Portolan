@@ -52,3 +52,63 @@ checks:
   report: editorial/lektorat-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-inseln-2026-12-11.md
   note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-reedeplaetze-und-schutzflaechen
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  digests:
+    sec-01-01-ueberblick: sha256:a1df9e1d982c5f9c
+    sec-02-01-ueberblick: sha256:8b91c9fba1c36545
+    sec-03-01-ueberblick: sha256:bd0d8a5b5740b281
+    sec-04-01-ueberblick: sha256:1a78aeeb8f8adf43
+    sec-04-02-reedeplaetze-und-schutzflaechen: sha256:23e594006517f5a5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-reedeplaetze-und-schutzflaechen
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  digests:
+    sec-01-01-ueberblick: sha256:a1df9e1d982c5f9c
+    sec-02-01-ueberblick: sha256:8b91c9fba1c36545
+    sec-03-01-ueberblick: sha256:bd0d8a5b5740b281
+    sec-04-01-ueberblick: sha256:1a78aeeb8f8adf43
+    sec-04-02-reedeplaetze-und-schutzflaechen: sha256:23e594006517f5a5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-reedeplaetze-und-schutzflaechen
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 6ca7387a36234a2a1586a2e1783f9c3e6fedb859
+  digests:
+    sec-01-01-ueberblick: sha256:a1df9e1d982c5f9c
+    sec-02-01-ueberblick: sha256:8b91c9fba1c36545
+    sec-03-01-ueberblick: sha256:bd0d8a5b5740b281
+    sec-04-01-ueberblick: sha256:1a78aeeb8f8adf43
+    sec-04-02-reedeplaetze-und-schutzflaechen: sha256:23e594006517f5a5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

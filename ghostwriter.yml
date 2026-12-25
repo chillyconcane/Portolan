@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Circeo, Gaeta und die Pontinischen Inseln: Kapitel 1 – San Felice Circeo und Terracina; Kapitel 2 – Ponza und Palmarola; Kapitel 3 – Ventotene und Santo Stefano; Kapitel 4 – Gaeta und Formia. Der.'
-  description: 'Circeo, Gaeta und die Pontinischen Inseln: Kapitel 1 – San Felice Circeo und Terracina; Kapitel 2 – Ponza und Palmarola; Kapitel 3 – Ventotene und Santo Stefano; Kapitel 4 – Gaeta und Formia. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description: 'Der Band reicht von der Küste südlich von Anzio über Capo Circeo und Terracina zu den Pontinischen Inseln und in den Golf von Gaeta. Er beschreibt Hafen und Reede von Ponza, den einzigen Ankerplatz von Palmarola, Zannone, Ventotene und Santo Stefano mit ihrem Meeresschutzgebiet sowie Gaeta und Formia mit Ankerflächen, Sperrgebieten und dem Schutzgebiet am Monte Orlando. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: San Felice Circeo und Terracina
     path: chapters/01-san-felice-circeo-und-terracina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Ponza und Palmarola
     path: chapters/02-ponza-und-palmarola
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Ventotene und Santo Stefano
     path: chapters/03-ventotene-und-santo-stefano
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Gaeta und Formia
     path: chapters/04-gaeta-und-formia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
