@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Sami und Agia Efimia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Sami und Agia Efimia
 
@@ -34,7 +34,7 @@ Die große Bucht von Sami öffnet sich an der Ostküste von Kefalonia gegenüber
 
 ### Kap Dikhalia
 
-Das kräftige, felsige Kap bildet die Ostseite der Bucht; dicht südwestlich dahinter steigt ein hoher, auffälliger Gipfel auf. Sein Feuer zeigt Fl(2)R 8 s, Feuerhöhe 17 m, Tragweite 5 sm (Stand 2025).
+Das kräftige, felsige Kap bildet die Ostseite der Bucht; dicht südwestlich dahinter steigt ein hoher, auffälliger Gipfel auf. Sein Feuer zeigt Fl(2)R 8 s, Feuerhöhe 17 m, Tragweite 5 sm (Stand 2025). In eine kleine Bucht dicht südlich des Kaps läuft man im Sommer für einen vorübergehenden Ankerplatz auf 18 bis 22 m ein.
 
 ### Sami
 

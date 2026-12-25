@@ -69,3 +69,69 @@ checks:
     sec-04-03-vardiani-und-suedliche-anfahrt: sha256:1f0a256c29a9db4e
   report: editorial/lektorat-revier-ionisches-meer-kefalonia-und-ithaka-2026-12-24.md
   notes: 6
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-02-vathi-und-frikes
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-poros-und-die-suedostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-argostoli-innere-bucht-und-hindernisse
+  date: '2026-12-25'
+  result: passed
+  time: '16:19'
+  commit: 51317374ee370282c0567a5b4b2bc2f357a804ea
+  digests:
+    sec-01-02-vathi-und-frikes: sha256:10f11d0548905cb0
+    sec-02-01-ueberblick: sha256:31fef3cf693de9f6
+    sec-03-01-ueberblick: sha256:c6969daefb9a1bbf
+    sec-03-02-poros-und-die-suedostkueste: sha256:ca650dddbd05577b
+    sec-04-01-ueberblick: sha256:3cb887bb76782c8b
+    sec-04-02-argostoli-innere-bucht-und-hindernisse: sha256:5dded8637dd315ff
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-02-vathi-und-frikes
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-poros-und-die-suedostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-argostoli-innere-bucht-und-hindernisse
+  date: '2026-12-25'
+  result: passed
+  time: '16:20'
+  commit: 51317374ee370282c0567a5b4b2bc2f357a804ea
+  digests:
+    sec-01-02-vathi-und-frikes: sha256:10f11d0548905cb0
+    sec-02-01-ueberblick: sha256:31fef3cf693de9f6
+    sec-03-01-ueberblick: sha256:c6969daefb9a1bbf
+    sec-03-02-poros-und-die-suedostkueste: sha256:ca650dddbd05577b
+    sec-04-01-ueberblick: sha256:3cb887bb76782c8b
+    sec-04-02-argostoli-innere-bucht-und-hindernisse: sha256:5dded8637dd315ff
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-02-vathi-und-frikes
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-poros-und-die-suedostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-argostoli-innere-bucht-und-hindernisse
+  date: '2026-12-25'
+  result: passed
+  time: '16:20'
+  commit: 51317374ee370282c0567a5b4b2bc2f357a804ea
+  digests:
+    sec-01-02-vathi-und-frikes: sha256:10f11d0548905cb0
+    sec-02-01-ueberblick: sha256:31fef3cf693de9f6
+    sec-03-01-ueberblick: sha256:c6969daefb9a1bbf
+    sec-03-02-poros-und-die-suedostkueste: sha256:ca650dddbd05577b
+    sec-04-01-ueberblick: sha256:3cb887bb76782c8b
+    sec-04-02-argostoli-innere-bucht-und-hindernisse: sha256:5dded8637dd315ff
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

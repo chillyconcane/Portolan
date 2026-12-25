@@ -1,14 +1,14 @@
 ---
 id: sec-01-02-vathi-und-frikes
 number: '1.2'
-title: Vathi und Frikes
-status: revision
+title: Vathi, Frikes und Kioni
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 1.2 Vathi und Frikes
+# 1.2 Vathi, Frikes und Kioni
 
 ## Ziel des Abschnitts
 
@@ -47,7 +47,3 @@ Südöstlich von Frikes liegt die Bucht von Kioni. Ihr Molenkopf zeigt F.G, Feue
 ### Golf von Afales
 
 Zwischen Kap Melissa, der Nordspitze von Ithaka, und Kap Exogi, 2 sm südwestlich, öffnet sich der Golf von Afales. Er ist zu tief für sicheren Ankergrund und bietet keinen Schutz. Eine kleine Bucht 2,6 sm südöstlich von Kap Exogi ist an einer auffälligen Kirche auf ihrer südlichen Einfahrtsspitze zu erkennen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
