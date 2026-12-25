@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Porto Cervo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Porto Cervo
 
@@ -38,7 +38,7 @@ Die Isolotti Monaci, eine Gruppe niedriger, heller Felsinselchen und Untiefen, l
 
 Punta Cervo, 1,2 sm südsüdöstlich von Capo Ferro, ist niedrig, kahl und von Untiefen gesäumt. Die Secca del Cervo mit 2,3 m reicht 0,6 sm nach Nordost; ihr Ende trägt eine Leuchtbake.
 
-Der Yachthafen Porto Cervo liegt in einem Einschnitt südlich von Punta Cervo. Eine Richtfeuerlinie bezeichnet das Einfahrtsfahrwasser. Im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. An der Ostseite einer Bucht im Südostteil liegt ein 228 m langer Kai mit 3 bis 7,3 m; in der Bucht liegen außerdem mehrere Festmachertonnen. Am Kopf des Hafens liegt in einer Bucht ein großer Hafen für Yachten und kleine Fahrzeuge. Geankert werden kann auf der Reede vor dem Golfo Pevero auf etwa 25 m.
+Der Yachthafen Porto Cervo liegt in einem Einschnitt südlich von Punta Cervo. Eine Richtfeuerlinie bezeichnet das Einfahrtsfahrwasser. Im Hafen gilt eine Höchstgeschwindigkeit von 3 kn. An der Ostseite einer Bucht im Südostteil liegt ein 228 m langer Kai mit 3 bis 7,3 m; in der Bucht liegen außerdem mehrere Festmachertonnen. Am Kopf des Hafens liegt in einer Bucht der große Yachthafen Porto Cervo Marina. Geankert werden kann auf der Reede vor dem Golfo Pevero auf etwa 25 m.
 
 #### Golfo Pevero und Isole di li Nibani
 

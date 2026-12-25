@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Olbia und sein langer Innenzugang
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Olbia und sein langer Innenzugang
 
@@ -54,11 +54,15 @@ Der Tidenhub beträgt bei Springzeit nur 0,6 m. Im Hafen läuft kaum Strom; auß
 
 #### Lotsen, Verkehrsdienst und Geschwindigkeit
 
-Für Fahrzeuge über 500 BRZ ist das Lotsen Pflicht, für alle ohne Ortskenntnis empfohlen. Die Lotsen sind über UKW-Kanal 12 oder 16 erreichbar und steigen meist etwa 1 sm östlich des Feuers Isola della Bocca über. Der Verkehrsdienst ist für Fahrzeuge ab 50 BRZ verbindlich; auf der Reede halten Fahrzeuge über 50 BRZ ständig Wache auf UKW-Kanal 16. Für Fahrzeuge ab 50 m und für alle Schnellfahrzeuge gelten gestaffelte Höchstgeschwindigkeiten, im bezeichneten Fahrwasser 8 kn für Schnellfahrzeuge und 6 kn für alle übrigen.
+Für Fahrzeuge ab 500 BRZ ist das Lotsen Pflicht, für alle ohne Ortskenntnis empfohlen. Die Lotsen sind über UKW-Kanal 12 oder 16 erreichbar und steigen meist etwa 1 sm östlich des Feuers Isola della Bocca über. Der Verkehrsdienst ist für Fahrzeuge ab 50 BRZ verbindlich; auf der Reede halten Fahrzeuge ab 50 BRZ ständig Wache auf UKW-Kanal 16. Für Fahrzeuge ab 50 m und für alle Schnellfahrzeuge gelten gestaffelte Höchstgeschwindigkeiten, im bezeichneten Fahrwasser 8 kn für Schnellfahrzeuge und 6 kn für alle übrigen.
 
 #### Reeden und Verbote
 
 Geankert wird im Golfo degli Aranci oder in einem ausgewiesenen Gebiet 1,8 sm östlich der Einfahrt in den Einschnitt; mehrere Ankerplätze sind Fahrzeugen unter 100 m vorbehalten. In Zufahrt und Einfahrt liegen Anker- und Fischereiverbotsgebiete.
+
+#### Liegeplätze für Yachten
+
+Nach OpenStreetMap liegen Sportboote in Olbia unter anderem in der Marina della Sacra Famiglia (um 40°55,1′N 9°30,0′E) und an den Stegen der Lega Navale und des Circolo Nautico Olbia im Nordteil des Einschnitts (Übersichtspunkte). Gastplätze, Tiefen, UKW-Kanäle und die vollständige Geschwindigkeitsstaffel der Hafenverordnung sind nicht belegt (Stand 12/2026); maßgeblich ist die Verordnung der Capitaneria di Porto Olbia.
 
 #### Feuer
 

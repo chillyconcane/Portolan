@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Golfo Aranci und Capo Figari
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Golfo Aranci und Capo Figari
 
@@ -42,7 +42,7 @@ Der Hafen Golfo Aranci am Kopf des Golfs dient vor allem Fähren. Er besteht aus
 
 #### Lotsen und Funk
 
-Für Fahrzeuge über 500 BRZ ist das Lotsen Pflicht; der Lotse ist 2 Stunden vor Ankunft anzufordern, und Fahrten zur und von der Lotsenübernahme sind Lotsen und Hafenbehörde zu melden. Ein Ortslotse ist auf Anfrage verfügbar. Während der Liegezeit ist auf UKW-Kanal 12 und 16 ständig Wache zu gehen. Die Hafenvorschriften von Olbia gelten auch hier.
+Für Fahrzeuge ab 500 BRZ ist das Lotsen Pflicht; der Lotse ist 2 Stunden vor Ankunft anzufordern, und Fahrten zur und von der Lotsenübernahme sind Lotsen und Hafenbehörde zu melden. Ein Ortslotse ist auf Anfrage verfügbar. Während der Liegezeit ist auf UKW-Kanal 12 und 16 ständig Wache zu gehen. Die Hafenvorschriften von Olbia gelten auch hier.
 
 #### Verbote
 

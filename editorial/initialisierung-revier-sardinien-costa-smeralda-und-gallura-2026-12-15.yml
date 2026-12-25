@@ -6,16 +6,21 @@ befunde:
   schweregrad: gering
   befund: 'Porto Cervo: Liegeplätze, Gastplätze, Tiefen im Yachthafen und Kontakt der Marina fehlen; Kai-Angabe 3 bis 7,3
     m betrifft nur den Kai im Südostteil.'
-  richtung: 'Hafendaten der Marina Porto Cervo ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.12, S. 277) beschreibt Porto Cervo nur mit Einfahrt, Geschwindigkeitsgrenze 3 kn und Kai (bereits im Text); Liegeplätze, Gastplätze, Tiefen und Kontakt liegen in keiner vorhandenen amtlichen Quelle vor.'
+  richtung: 'Hafendaten der Marina Porto Cervo ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt
+    im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.12, S. 277) beschreibt Porto Cervo nur mit Einfahrt, Geschwindigkeitsgrenze
+    3 kn und Kai (bereits im Text); Liegeplätze, Gastplätze, Tiefen und Kontakt liegen in keiner vorhandenen amtlichen Quelle
+    vor.'
   status: entschieden
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Porto Rotondo und Portisco nur über Feuer beschrieben; Lage, Tiefen und Gastplätze fehlen.
-  richtung: 'Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Für Porto Rotondo und Portisco liegen nur die Feuer vor; Lage, Tiefen und Gastplätze stehen in keiner vorhandenen Quelle.'
+  richtung: 'Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11):
+    Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Für Porto Rotondo und Portisco liegen nur die Feuer vor; Lage, Tiefen und Gastplätze
+    stehen in keiner vorhandenen Quelle.'
   status: entschieden
 - id: b-003
   abschnitt: sec-04-01-ueberblick
@@ -24,8 +29,12 @@ befunde:
   befund: Liegeplätze für Yachten in Olbia nicht beschrieben; Geschwindigkeitstabelle Olbia nur teilweise übernommen (Quelle
     beschädigt).
   richtung: Yachthäfen Olbia ergänzen, Geschwindigkeitsstaffel an aktueller Ordinanza prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.1 um „Liegeplätze für Yachten“ ergänzt (OpenStreetMap, Übersichtspunkte); Gastplätze, Tiefen,
+    UKW-Kanäle und vollständige Geschwindigkeitsstaffel im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters
+    Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen,
+    UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf
+    nötig.'
 - id: b-004
   abschnitt: sec-05-01-ueberblick
   art: fakt
@@ -33,13 +42,20 @@ befunde:
   befund: Zonen und Bojenfelder des Meeresschutzgebiets Tavolara nur allgemein; Ankerplätze im Text können in Zonen mit Ankerverbot
     liegen.
   richtung: Zonenkarte des AMP Tavolara Punta Coda Cavallo einarbeiten und Ankerplätze zuordnen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Regeln nach Parkseite amptavolara.com/territorio/zonizzazione (Regolamento DM 299 vom 03.12.2014): in den Zonen B und C Ankern nur auf Sand oder Kies und in eigens ausgewiesenen Bereichen, keine Wasserfahrzeuge mit Schleppgeräten; DM 12.12.1997 Art. 4: Ankern sonst verboten. Nicht ermittelt: Zuordnung der einzelnen Ankerplätze zu den Zonen (Zonenkarte).'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 5.1: Regeln des Reglements 2014 in einer Darstellung zusammengeführt; Zuordnung der Ankerplätze
+    zu den Zonen im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026:
+    Regeln nach Parkseite amptavolara.com/territorio/zonizzazione (Regolamento DM 299 vom 03.12.2014): in den Zonen B und
+    C Ankern nur auf Sand oder Kies und in eigens ausgewiesenen Bereichen, keine Wasserfahrzeuge mit Schleppgeräten; DM 12.12.1997
+    Art. 4: Ankern sonst verboten. Nicht ermittelt: Zuordnung der einzelnen Ankerplätze zu den Zonen (Zonenkarte).'
 - id: b-005
   abschnitt: book
   art: fakt
   schweregrad: mittel
   befund: Quelle src-adsp-sardegna-piani-2026 wird im Text nicht verwendet.
   richtung: Verwendung klären oder Quelle entfernen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Quellverzeichnis-Eintrag bleibt; die Piani und Disciplinari der Hafenbehörde ADSP Sardegna wurden hier nicht ausgewertet, der Text verwendet sie nicht.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Quelleneintrag bleibt als Verweis für die Hafenbehörde; der Text stützt sich auf Pub. 131 und die
+    Schutzgebietsregeln (Entscheidung E9: Protokolleintrag, kein Textmangel). Vorher: Q7/E12 24.12.2026: Nicht ermittelt:
+    Quellverzeichnis-Eintrag bleibt; die Piani und Disciplinari der Hafenbehörde ADSP Sardegna wurden hier nicht ausgewertet,
+    der Text verwendet sie nicht.'
