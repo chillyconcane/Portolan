@@ -2,11 +2,11 @@
 id: sec-04-02-zwischenraum-und-kabel
 number: '4.2'
 title: Zwischenraum und Kabel
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Zwischenraum und Kabel
 
@@ -24,4 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die NGA nennt zwischen beiden Inseln Sand mit Schlamm und Seegras als guten Haltegrund sowie Schutz gegen Nord- und Südwind. Geankert werden soll östlich oder westlich der dazwischenliegenden Felsbank, nicht auf ihr. Weitere Plätze nennt die Quelle nördlich Sainte-Marguerites und östlich ihrer Zitadelle. Kabel liegen auf der Bank und zwischen den Inseln; die NGA nennt für den Zwischenkanal eine Geschwindigkeitsgrenze von 5 kn. Diese Angaben gehören zum Stand Juli 2025 und sind mit der heutigen Seegras- und Ankerzonierung abzugleichen.
+Zwischen Sainte-Marguerite und Saint-Honorat ankert man auf schlammigem Sand mit Seegras; der Grund hält gut, und der Platz schützt gegen Nord- und Südwind. Zwischen den Inseln liegt eine Felsbank: Geankert wird östlich oder westlich davon, nicht auf ihr. Kleine Fahrzeuge finden außerdem guten Ankergrund nördlich von Sainte-Marguerite und östlich der Zitadelle. Bei Mistral liegt man östlich des Cap de la Croisette geschützt, muss dort aber die Gefahren vor dem Kap meiden (alle Angaben nach NGA, Stand Juli 2025).
+
+Auf der Bank und zwischen den Inseln liegen mehrere Seekabel; über ihnen wird nicht geankert. Vom Cap de la Croisette laufen außerdem eine Rohrleitung und Kabel zur Nordküste von Sainte-Marguerite (Abschnitt 3.2). Im Kanal zwischen den Inseln gelten höchstens 5 kn, im geregelten Gebiet zwischen Cannes und Sainte-Marguerite 10 kn und innerhalb von 300 m vom Ufer 5 kn.
+
+Weil der Grund Seegras trägt, ankert man auf hellen Sandflecken. Für Yachten ab 24 m gelten die Ankerverbote über Seegraswiesen nach Erlass 205/2020 der Préfecture maritime, geändert 2023 (Reviergrundlagen, Abschnitt 6.5). Lage und Grenzen einzelner Anker- und Bojenzonen bei den Inseln sind nicht belegt (Stand 12/2026); maßgeblich sind die Erlasse, die SHOM-Karten und die App Donia.

@@ -2,11 +2,11 @@
 id: sec-02-02-rote-kaps-bis-theoule
 number: '2.2'
 title: Rote Kaps bis Théoule
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Rote Kaps bis Théoule
 

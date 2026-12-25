@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Fréjus und die südlich offene Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Fréjus und die südlich offene Reede
 
@@ -44,3 +44,5 @@ Häfen am Westufer (Stand Juli 2025, Feuer nach Pub. 113, Ausgabe November 2025)
 Vor der Pointe des Lions, einer niedrigen roten Felsspitze mit auffälligem Palast, liegen zwei rötliche Inselchen. Le Lion de Terre ist durch eine Felskette mit dem Land verbunden. Le Lion de Mer, 15 m hoch und von Felsen umsäumt, liegt 0,5 sm westsüdwestlich der Spitze und trägt das Feuer Q.WR, 16 m, W 11 sm, R 8 sm (weißer Sektor 275° bis 249°, rot 249° bis 275°). Die Bänke Banc de Fréjus und Banc Nouveau mit 45 bis 81 m liegen 2 sm südöstlich.
 
 Die Reede von Saint-Raphaël ist nach Süden offen und wird von den Inselchen und Felsen vor der Pointe des Lions geschützt. Zäher, schlammiger Ton gibt guten Halt; Kriegsschiffe ankern auf 15 bis 20 m, Handelsschiffe näher unter Land auf 12 bis 16 m (Stand Juli 2025). In der Bucht liegen mehrere gefährliche Wracks, vor der Argens-Mündung eine Hindernisfläche und unmittelbar südwestlich davon Sperrgebiete am Ufer; ihre Grenzen zeigt die Seekarte.
+
+Zu Stand und Genauigkeit der Positions- und Hafenangaben gelten im ganzen Band die Hinweise der Reviergrundlagen, Abschnitte 1.3 und 1.5.

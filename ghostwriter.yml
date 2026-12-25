@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Das Estérel und Cannes: Kapitel 1 – Saint-Raphaël und Fréjus; Kapitel 2 – Agay und die Küste des Estérel; Kapitel 3 – Mandelieu und Cannes; Kapitel 4 – Die Îles de Lérins. Der Band beschreibt Ansteuerung, Häfen, Ankerplätze, Leuchtfeuer, Funk und örtliche Regeln zwischen dem Golf von Fréjus und den Îles de Lérins. Veränderliche Angaben tragen ihren Stand und sind vor der Fahrt zu prüfen.'
-  description: 'Das Estérel und Cannes: Kapitel 1 – Saint-Raphaël und Fréjus; Kapitel 2 – Agay und die Küste des Estérel; Kapitel 3 – Mandelieu und Cannes; Kapitel 4 – Die Îles de Lérins. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description: 'Der Band führt vom Golf von Fréjus bis zum Cap de la Croisette. Er beschreibt die Küste von Les Issambres und Saint-Aygulf, Port-Fréjus und Saint-Raphaël mit der Pointe des Lions, die roten Kaps des Estérel mit der Rade d’Agay, Cap Roux und der Pointe de l’Aiguille, den Golfe de la Napoule mit Théoule, La Rague, Mandelieu-La Napoule und Cannes sowie die Îles de Lérins mit ihren Ankerplätzen. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Saint-Raphaël und Fréjus
     path: chapters/01-saint-raphael-und-frejus
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Agay und die Küste des Estérel
     path: chapters/02-agay-und-die-kueste-des-esterel
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Mandelieu und Cannes
     path: chapters/03-mandelieu-und-cannes
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Die Îles de Lérins
     path: chapters/04-die-iles-de-lerins
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

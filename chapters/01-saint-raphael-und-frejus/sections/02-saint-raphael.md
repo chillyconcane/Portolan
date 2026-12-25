@@ -2,11 +2,11 @@
 id: sec-01-02-saint-raphael
 number: '1.2'
 title: Saint-Raphaël
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Saint-Raphaël
 
@@ -43,5 +43,3 @@ Größe und Anmeldung nach Pub. 131 (Stand Juli 2025):
 Gastliegeplätze, Gebühren und Versorgung sind für 2026 nicht belegt (Stand 12/2026); vor dem Einlaufen beim Hafen anfragen.
 
 Vorsicht: Zwei Abwasserleitungen reichen nach Süden, 0,2 sm von einem Punkt dicht östlich des Hafens und 0,6 sm von einem Punkt dicht westlich.
-
-Zu Stand und Genauigkeit der Positions- und Hafenangaben gelten die Hinweise der Reviergrundlagen, Abschnitte 1.3 und 1.5.
