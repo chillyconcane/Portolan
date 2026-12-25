@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Sète
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Sète
 
@@ -68,5 +68,5 @@ Feuer (alle Stand 2025): Mont Saint-Clair Fl.W 5 s, Feuerhöhe 93 m, Tragweite 2
 
 **Môle Saint-Louis:** Der Yachthafen hat eine schwimmende Capitainerie (Tel. +33 4 67 74 98 97, UKW 9; in der Saison 7 bis 21.30 Uhr, sonst 8 bis 12 und 14 bis 18 Uhr) und nimmt Boote bis 18 m auf; das Becken ist rund um die Uhr erreichbar. Bei starkem Süd-, Südost- und Ostwind ist die Westeinfahrt zu benutzen; die Osteinfahrt gehört dem Handelshafen, dessen Capitainerie auf UKW 12 erreichbar ist. Die Stege sind per elektronischem Schlüssel gesichert.
 
-**Bewegliche Brücken:** Fünf der 14 Brücken von Sète öffnen für Boote: Sadi-Carnot, Gare, Tivoli, Victoire und die Eisenbahnbrücke Foch. Sie öffnen zu festen Zeiten, die Öffnung bestellt man seit dem 1. Februar 2022 online bei der Region Occitanie (pontsdesete.laregion.fr) oder beim Hafen Sète Sud de France; ein Anrufbeantworter gibt es nicht mehr. Auf UKW 9 hält man Wache für Verspätungen und Ausfälle. Die Zeiten ändern sich; zuletzt gemeldet (Mai 2024): vormittags öffnen Victoire und Tivoli um 9.30 und 10.30 Uhr, Gare, Sadi-Carnot und Foch um 10.10 Uhr; abends Victoire und Tivoli um 18.50 und 20.00 Uhr, die drei anderen um 19.45 Uhr; an Wochenenden und Feiertagen nachmittags Victoire und Tivoli um 15.00 und 15.45 Uhr, die drei anderen um 15.25 Uhr. Die aktuellen Zeiten hängen in der Infografik der Stadt Sète aus (Stand 12/2026 nicht bestätigt).
+**Bewegliche Brücken:** Fünf der 14 Brücken von Sète öffnen für Boote: Sadi-Carnot, Gare, Tivoli, Victoire und die Eisenbahnbrücke Foch. Sie öffnen zu festen Zeiten, die Öffnung bestellt man seit dem 1. Februar 2022 online bei der Region Occitanie (pontsdesete.laregion.fr) oder beim Hafen Sète Sud de France; einen Anrufbeantworter gibt es nicht mehr. Auf UKW 9 hält man Wache für Verspätungen und Ausfälle. Die Zeiten ändern sich; zuletzt gemeldet (Mai 2024): vormittags öffnen Victoire und Tivoli um 9.30 und 10.30 Uhr, Gare, Sadi-Carnot und Foch um 10.10 Uhr; abends Victoire und Tivoli um 18.50 und 20.00 Uhr, die drei anderen um 19.45 Uhr; an Wochenenden und Feiertagen nachmittags Victoire und Tivoli um 15.00 und 15.45 Uhr, die drei anderen um 15.25 Uhr. Ob diese Zeiten noch gelten, ist nicht belegt (Stand 12/2026); die aktuellen Zeiten hängen in der Infografik der Stadt Sète aus.
 (Stadt Sète, „Les horaires des ponts“; Port Sète Sud de France; Midi Libre, 27.04.2024; Hafenführer Figaro Nautisme, Abruf 24.12.2026.)

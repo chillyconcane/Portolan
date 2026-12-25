@@ -2,11 +2,11 @@
 id: sec-01-02-gruissan-und-die-zwischenkueste
 number: '1.2'
 title: Grau de la Vieille Nouvelle und Gruissan
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Grau de la Vieille Nouvelle und Gruissan
 
@@ -48,7 +48,3 @@ Feuer (alle Stand 2025): Gruissan Fl(2)R 6 s, Feuerhöhe 12 m, Tragweite 6 sm, g
 Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
 
 **Gruissan:** Der Ort hat zwei Häfen: das Bassin Barberousse im Dorf, erreichbar über den Chenal du Grazel, und den Grand Port, den ein markierter Kanal im Vorhafen erschließt. Die Capitainerie (Tel. +33 4 68 75 21 60, UKW 9) ist im Juli und August von 7 bis 22.30 Uhr besetzt, sonst von 7 bis 12 und 14 bis 21 Uhr, nachts ist sie telefonisch erreichbar. Gäste laufen den Empfangsponton gegenüber der Capitainerie an; reserviert wird telefonisch. Der Hafen liegt offen gegenüber der Tramontane, die heftig wehen kann.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

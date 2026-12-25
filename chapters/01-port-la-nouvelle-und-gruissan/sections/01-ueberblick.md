@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Port-la-Nouvelle
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Port-la-Nouvelle
 
@@ -42,7 +42,7 @@ Nordwestwind senkt den Wasserstand um bis zu 0,4 m, Südostwind hebt ihn um bis 
 
 Die Häuser des Ortes an der Südseite des Kanals sind auffällig, ebenso das Sanatorium dicht innerhalb der Einfahrt an der Nordseite und zahlreiche Öltanks zu beiden Seiten der Einfahrt. Eine Richtfeuerlinie führt in den Hafen. Lotsenpflicht gilt für Fahrzeuge ab 45 m Länge und für Gefahrgut; Hafenmeisterei und Lotsen sind auf UKW-Kanal 12 und 16 erreichbar. Wollen mehrere Fahrzeuge zugleich den Zufahrtskanal benutzen, stimmen sie sich vorher über UKW mit der Hafenmeisterei ab.
 
-Ein Pflichtzufahrtsweg für Tanker und Gefahrgutschiffe über 1600 BRZ beginnt 6 sm ostsüdöstlich der Einfahrt; seine Grenzen zeigt die Seekarte.
+Ein Pflichtzufahrtsweg für Tanker und Gefahrgutschiffe ab 1600 BRZ beginnt 6 sm ostsüdöstlich der Einfahrt; seine Grenzen zeigt die Seekarte.
 
 #### Reede und Gefahren
 

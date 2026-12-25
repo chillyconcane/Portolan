@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Narbonne-Plage und Valras-Plage
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Narbonne-Plage und Valras-Plage
 
@@ -60,7 +60,7 @@ Feuer (alle Stand 2025): Südwestmole, Kopf Fl(4)W 15 s, Feuerhöhe 9 m, Tragwei
 
 Der Ort liegt 1,5 sm landeinwärts, 6,2 sm nordöstlich von Valras-Plage. Ein schwarzer, spitzer Kirchturm mit einem Wasserturm dicht nördlich und ein großes weißes Herrenhaus sind von See aus auffällig.
 
-#### Häfen und Liegeplätze (Stand 12/2026)
+### Häfen und Liegeplätze (Stand 12/2026)
 
 Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
 

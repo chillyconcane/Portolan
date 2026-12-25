@@ -2,11 +2,11 @@
 id: sec-04-02-la-grande-motte
 number: '4.2'
 title: Golfe d'Aigues-Mortes und La Grande-Motte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Golfe d'Aigues-Mortes und La Grande-Motte
 
