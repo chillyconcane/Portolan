@@ -34,7 +34,7 @@ Kap Gatto Feuer: Fl W 3s, 27 m, 6 sm (Stand 2025).
 
 ### Hafen Lipsi
 
-Das Dorf Lipsi steht an der Ostseite des Scheitels einer Bucht, die in die Südwestseite der Insel einschneidet, davor ein kleiner Hafen für Kleinfahrzeuge. An der Südostseite des Buchtscheitels steht eine auffällige Kirche. Kleine Fahrzeuge ankern im inneren Teil der Bucht; in der Einfahrt und ihrer Zufahrt liegen Seekabel. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Das Dorf Lipsi steht an der Ostseite des Scheitels einer Bucht, die in die Südwestseite der Insel einschneidet, davor ein kleiner Hafen für Kleinfahrzeuge. An der Südostseite des Buchtscheitels steht eine auffällige Kirche. Kleine Fahrzeuge ankern im inneren Teil der Bucht; in der Einfahrt und ihrer Zufahrt liegen Seekabel. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Lipsi, Pier Südwestkopf Feuer: F R, 6 m, 3 sm (Stand 2025).
 
@@ -52,6 +52,6 @@ Saraki Feuer: Fl(2) W 8s, 23 m, 8 sm (Stand 2025).
 
 ### Arki
 
-Arki (37°23′N 26°44′E), 111 m hoch, ist die größte einer weitläufigen Gruppe größerer Inselchen, die innerhalb von 5 sm vor dem Nordende von Lipsi liegen. Die Gruppe ist von Untiefen gesäumt; man hält weiten Abstand. Auf Arki steht am Kap Cisterna ein Feuer. Ankerbuchten und Liegeplätze der Gruppe sind hier noch nicht beschrieben.
+Arki (37°23′N 26°44′E), 111 m hoch, ist die größte einer weitläufigen Gruppe größerer Inselchen, die innerhalb von 5 sm vor dem Nordende von Lipsi liegen. Die Gruppe ist von Untiefen gesäumt; man hält weiten Abstand. Auf Arki steht am Kap Cisterna ein Feuer. Ankerbuchten und Liegeplätze der Gruppe sind nicht belegt (Stand 12/2026).
 
 Arki, Kap Cisterna Feuer: Fl W 3s, 14 m, 5 sm (Stand 2025).

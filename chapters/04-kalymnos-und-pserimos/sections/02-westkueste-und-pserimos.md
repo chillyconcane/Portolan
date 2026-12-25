@@ -32,7 +32,7 @@ Die Bucht Arginonta (37°01′N 26°57′E) liegt an der Nordwestseite von Kalym
 
 ### Telendos
 
-Telendos (37°00′N 26°54′E), 459 m hoch, liegt vor der Westseite von Kalymnos. Der Felsen Apano liegt auf einer Bank 0,4 sm südlich der Westspitze von Telendos. Das Inselchen Agia Kyriaki, 63 m hoch, liegt 0,5 sm vor der Westküste von Kalymnos, 0,7 sm SSW der Südostspitze von Telendos. Liegeplätze an Telendos und in der Straße davor sind hier noch nicht beschrieben.
+Telendos (37°00′N 26°54′E), 459 m hoch, liegt vor der Westseite von Kalymnos. Der Felsen Apano liegt auf einer Bank 0,4 sm südlich der Westspitze von Telendos. Das Inselchen Agia Kyriaki, 63 m hoch, liegt 0,5 sm vor der Westküste von Kalymnos, 0,7 sm SSW der Südostspitze von Telendos. Liegeplätze an Telendos und in der Straße davor sind nicht belegt (Stand 12/2026).
 
 ### Nera und Safonidi
 
@@ -54,7 +54,7 @@ Kalolimnos Feuer: Fl W 3s, 29 m, 7 sm (Stand 2025).
 
 ### Pserimos
 
-Pserimos (36°56′N 27°08′E) ist eine kleine Insel von 268 m, stellenweise mit vorgelagerten Inselchen und Felsen. Kap Roussa, die Südspitze, trägt ein Feuer; etwa 0,6 sm südlich davon liegt ein Wrack mit 11 m. Zwischen der Nordseite von Kos und der Südseite von Pserimos führt die Kapari-Durchfahrt zum Kos-Kanal. Hafen und Liegeplätze auf Pserimos sind hier noch nicht beschrieben.
+Pserimos (36°56′N 27°08′E) ist eine kleine Insel von 268 m, stellenweise mit vorgelagerten Inselchen und Felsen. Kap Roussa, die Südspitze, trägt ein Feuer; etwa 0,6 sm südlich davon liegt ein Wrack mit 11 m. Zwischen der Nordseite von Kos und der Südseite von Pserimos führt die Kapari-Durchfahrt zum Kos-Kanal. Hafen und Liegeplätze auf Pserimos sind nicht belegt (Stand 12/2026).
 
 Kap Roussa Feuer: Fl(2) WR 10s, 43 m (Stand 2025).
 
