@@ -4,50 +4,55 @@ befunde:
   abschnitt: sec-01-02-side-und-manavgat
   art: fakt
   schweregrad: mittel
-  befund: "Side und Manavgat sind in Pub. 132 nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Side und Manavgat sind in Pub. 132 nicht beschrieben.
+  richtung: Primärquelle und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Side und Manavgat nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-002
   abschnitt: sec-01-04-gazipasa
   art: fakt
   schweregrad: mittel
-  befund: "Gazipaşa und seine Marina sind nicht beschrieben."
-  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Gazipaşa und seine Marina sind nicht beschrieben.
+  richtung: Betreiberangaben und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Gazipaşa und Marina nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-003
   abschnitt: sec-02-02-anamur-und-bozyazi
   art: fakt
   schweregrad: mittel
-  befund: "Die Orte Anamur und Bozyazı sind nicht beschrieben; belegt ist nur das Kap."
-  richtung: "Hafenangaben im Nachlauf erheben."
-  status: offen
+  befund: Die Orte Anamur und Bozyazı sind nicht beschrieben; belegt ist nur das Kap.
+  richtung: Hafenangaben im Nachlauf erheben.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Anamur und Bozyazı nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-004
   abschnitt: sec-02-03-aydincik-und-soguksu
   art: fakt
   schweregrad: mittel
-  befund: "Aydıncık und Soğuksu Limanı sind nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Aydıncık und Soğuksu Limanı sind nicht beschrieben.
+  richtung: Primärquelle und Seekarte im Nachlauf prüfen.
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Soğuksu Limanı steht mit Tiefen und Feuer aus Pub. 132 5.17 und Pub. 113 20668 im Text; Liegeplätze in Aydıncık als nicht belegt gekennzeichnet.'
 - id: b-005
   abschnitt: sec-02-05-kizkalesi-und-erdemli
   art: fakt
   schweregrad: mittel
-  befund: "Kızkalesi und Erdemli sind nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Kızkalesi und Erdemli sind nicht beschrieben.
+  richtung: Primärquelle und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Kızkalesi und Erdemli nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-006
   abschnitt: sec-02-06-mersin
   art: fakt
   schweregrad: mittel
-  befund: "Angaben zu Yachtliegeplätzen und Abfertigung in Mersin fehlen."
-  richtung: "Marina und Hafenbehörde im Nachlauf prüfen."
-  status: offen
+  befund: Angaben zu Yachtliegeplätzen und Abfertigung in Mersin fehlen.
+  richtung: Marina und Hafenbehörde im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Yachtliegeplätze und Abfertigung Mersin nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-007
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: >-
-    Ortsregister: Positionen der Orte fehlten; für 15 von 15 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 0 Orte bleiben ohne Position.
+  befund: 'Ortsregister: Positionen der Orte fehlten; für 15 von 15 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 0 Orte bleiben ohne Position.'
   richtung: 'Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt. Die OSM-Ortsmitten bleiben als genäherte Werte.'
   status: entschieden

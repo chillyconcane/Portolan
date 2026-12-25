@@ -2,11 +2,11 @@
 id: sec-03-05-arsuz
 number: '3.5'
 title: "Arsuz"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.5 Arsuz
 
@@ -30,4 +30,4 @@ Der Akıncı Burnu (36°19′N 35°47′E) ist der Südosteingang des Golfs von 
 
 ### Arsuz
 
-Arsuz (Uluçınar) ist ein kleines Dorf 7,5 sm nordöstlich des Akıncı Burnu. Eine auffällige weiße Moschee und die Reste alter Mauern kennzeichnen es. Kleine Fahrzeuge mit Ortskenntnis ankern vor dem Dorf auf 8 m über Sand. Weitere Liegeplätze, Versorgung und Betrieb am Ufer sind hier noch nicht beschrieben.
+Arsuz (Uluçınar) ist ein kleines Dorf 7,5 sm nordöstlich des Akıncı Burnu. Eine auffällige weiße Moschee und die Reste alter Mauern kennzeichnen es. Kleine Fahrzeuge mit Ortskenntnis ankern vor dem Dorf auf 8 m über Sand. Weitere Liegeplätze, Versorgung und Betrieb am Ufer sind nicht belegt (Stand 12/2026).

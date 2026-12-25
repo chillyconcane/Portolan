@@ -2,11 +2,11 @@
 id: sec-01-02-side-und-manavgat
 number: '1.2'
 title: "Side und Manavgat"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Side und Manavgat
 
@@ -26,8 +26,8 @@ Antike Stadt auf einer Halbinsel mit Feuer; trübes Flusswasser südöstlich, we
 
 ### Side
 
-Side (Selimiye, 36°46′N 31°23′E) ist eine antike Stadt auf einer Halbinsel. Auf ihr steht ein Feuer mit Fl W 3s, 14 m, 10 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Side (Selimiye, 36°46′N 31°23′E) ist eine antike Stadt auf einer Halbinsel. Auf ihr steht ein Feuer mit Fl W 3s, 14 m, 10 sm (Stand 2025). Hafen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Manavgat
 
-Etwa 5,5 sm südöstlich von Side mündet ein Fluss, der Manavgat. Sein schlammiges Wasser färbt das Meer über mehrere Meilen und ist von weitem zu sehen; auch der Einschnitt des Flusstals im Gebirge ist auszumachen. Der Fischerhafen und die Mündung als Liegeplatz sind hier noch nicht beschrieben.
+Etwa 5,5 sm südöstlich von Side mündet ein Fluss, der Manavgat. Sein schlammiges Wasser färbt das Meer über mehrere Meilen und ist von weitem zu sehen; auch der Einschnitt des Flusstals im Gebirge ist auszumachen. Der Fischerhafen und die Mündung als Liegeplatz sind nicht belegt (Stand 12/2026).
