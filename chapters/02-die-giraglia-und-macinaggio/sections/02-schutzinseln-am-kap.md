@@ -2,11 +2,11 @@
 id: sec-02-02-schutzinseln-am-kap
 number: '2.2'
 title: Schutzinseln am Kap
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Schutzinseln am Kap
 

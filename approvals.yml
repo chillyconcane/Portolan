@@ -41,3 +41,66 @@ entries:
   by: chillyconcane
   commit: b66e38c95d91614457895c2f2117b104c06bc4e2
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: content_sha256=f1b5b03ed58d3e26428cc9e38743f793d1299e039124e47e3d4bc4a6e073555e
+- kind: section
+  id: sec-01-02-ankergrund-und-vorgelagerte-baenke
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: content_sha256=6d05ecda5b692c561f07bcdf999db957a27c0c20a80d00eae82c1c329b58d621
+- kind: chapter
+  id: ch-01-centuri-und-die-westseite-des-cap-corse
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: content_sha256=b53f1d99e0b075461cbbdc1b873fe04e538737a5a08cdaa2add5a4ec27163e5d
+- kind: section
+  id: sec-02-02-schutzinseln-am-kap
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: content_sha256=a69edfeeb04ff6b5ec68512427c6ed235120d890327dee7ac9e1912c0d50fd43
+- kind: chapter
+  id: ch-02-die-giraglia-und-macinaggio
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: content_sha256=8fbd48adf017a297c86a63806ec23e8fe2fe04a97262318de43f1e495ecc4eac
+- kind: section
+  id: sec-03-02-reede-und-verkehrsraeume
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: content_sha256=2f8b9a13925ba9098d295c6166e120172a0a65cb798dcd2e1f75b0833c989cfe
+- kind: chapter
+  id: ch-03-bastia
+  action: granted
+  at: '2026-12-25T20:28:12+00:00'
+  by: chat
+  commit: 11027a9083cc694874f871f3a70ac1e76f00d563
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
