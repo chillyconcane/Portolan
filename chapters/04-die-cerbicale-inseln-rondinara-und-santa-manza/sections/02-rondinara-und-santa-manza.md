@@ -2,11 +2,11 @@
 id: sec-04-02-rondinara-und-santa-manza
 number: '4.2'
 title: Rondinara und Santa Manza
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Rondinara und Santa Manza
 
