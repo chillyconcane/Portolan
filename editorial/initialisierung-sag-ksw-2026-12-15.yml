@@ -6,7 +6,8 @@ befunde:
   schweregrad: wesentlich
   befund: Liegeplätze, Gebühren und Versorgung für Yachten im Hafen Kavonisi (Kissamos) sind nicht belegt.
   richtung: Hafenangaben aus aktueller Quelle (Hafenbehörde, Revierführer) ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -20,22 +21,24 @@ befunde:
   schweregrad: wesentlich
   befund: Häfen und Ankerbuchten für Yachten an der Westküste zwischen Elafonisi und Gramvousa sind nicht belegt.
   richtung: Yachtrelevante Buchten aus aktueller Quelle ergänzen oder ausdrücklich als fehlend belassen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-004
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Wassertiefen und Liegeplätze für Yachten im Hafen Paleochora sind nicht belegt.
   richtung: Hafenangaben aus aktueller Quelle ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-005
   abschnitt: sec-02-02-loutro-und-sfakia
   art: fakt
   schweregrad: wesentlich
-  befund: Am Ort Chora Sfakion stehen laut Feuerverzeichnis zwei Molenfeuer (dort Mavros Limnionas); ein Hafen ist in der
-    Grundlage nicht beschrieben.
+  befund: Am Ort Chora Sfakion stehen laut Feuerverzeichnis zwei Molenfeuer (dort Mavros Limnionas); ein Hafen ist in der Grundlage nicht beschrieben.
   richtung: Hafen, Tiefen und Liegeplätze aus aktueller Quelle ergänzen, Zuordnung der Feuer prüfen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-006
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -48,8 +51,7 @@ befunde:
   abschnitt: sec-03-02-kaloi-limenes-und-die-bunkerstation
   art: fakt
   schweregrad: gering
-  befund: Anlegemöglichkeiten für Yachten in Kaloi Limenes sind nicht belegt; Betrieb der Bunkerstation nicht gegen aktuelle
-    Quelle geprüft.
+  befund: Anlegemöglichkeiten für Yachten in Kaloi Limenes sind nicht belegt; Betrieb der Bunkerstation nicht gegen aktuelle Quelle geprüft.
   richtung: 'Aktuellen Stand prüfen und Yachtangaben ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Kaloi Limenes: Pub. 132 (2026) enthält keinen Treffer zu dieser Bucht; der Hafenplan 443/2 „Ierapetra – Kaloi Limenes Bays“ des Hydrographischen Dienstes liegt hier nicht vor. Eine aktuelle Quelle zum Betrieb der Bunkerstation gibt es im Bestand nicht.'
   status: entschieden
@@ -59,28 +61,29 @@ befunde:
   schweregrad: wesentlich
   befund: Liegeplätze für Yachten in den Häfen Ierapetra und Makry Gialos sind nicht belegt.
   richtung: Hafenangaben aus aktueller Quelle ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-009
   abschnitt: sec-04-02-chrissi-und-koufonisi
   art: fakt
   schweregrad: wesentlich
-  befund: Schutzgebiets- und Ankerregeln für Chrissi und Koufonisi sind nicht belegt; ein unbelegter Satz zum Naturschutz
-    wurde entfernt.
+  befund: Schutzgebiets- und Ankerregeln für Chrissi und Koufonisi sind nicht belegt; ein unbelegter Satz zum Naturschutz wurde entfernt.
   richtung: Aktuelle Schutzgebietsregeln (Natura 2000, Ankerverbote) prüfen und ergänzen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Chrissi: Landeverbot 1. Mai bis 31. Oktober 2025, ausgewiesene Strände, Inselinneres gesperrt, Hafenbehörde Ierapetra zuständig (discovercrete.com, 2025) ergänzt; Koufonisi ohne Regeln, Regeln je Saison bei der Hafenbehörde.'
 - id: b-010
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Hafen und Anlegemöglichkeiten auf Gavdos sind nicht belegt.
   richtung: Hafenangaben aus aktueller Quelle ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-011
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: Alle 22 Ortspositionen des Bandes sind aus Grundlage und Feuerverzeichnis genähert und nicht gegen die Seekarte
-    geprüft.
+  befund: Alle 22 Ortspositionen des Bandes sind aus Grundlage und Feuerverzeichnis genähert und nicht gegen die Seekarte geprüft.
   richtung: 'Positionen stichprobenweise gegen aktuelle Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
   status: entschieden

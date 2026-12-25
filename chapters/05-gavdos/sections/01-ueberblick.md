@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Gavdos und Gavdopoula
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Gavdos und Gavdopoula
 
@@ -28,7 +28,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Gavdos
 
-Die Insel Gavdos (34°50′N 24°05′E), 368 m hoch, liegt 20 sm südlich der Bucht Loutro. Ihre Südspitze, Kap Tripiti, trägt ein Feuer und fällt durch drei natürliche Felsbögen auf. Die Südwestseite besteht aus hohen Kliffs, die Nordseite ist niedrig und flach abfallend. Ein Unterwasserriff mit zwei Felsinselchen reicht bis 1,6 sm nördlich der Nordseite. Fahrzeuge mit Ortskenntnis ankern vor der Ostküste auf 20 bis 40 m Schlick und Sand; bei Nordwind auch auf 25 m etwa 0,2 sm östlich der Südspitze. Hafen und Anlegemöglichkeiten auf der Insel sind hier noch nicht beschrieben.
+Die Insel Gavdos (34°50′N 24°05′E), 368 m hoch, liegt 20 sm südlich der Bucht Loutro. Ihre Südspitze, Kap Tripiti, trägt ein Feuer und fällt durch drei natürliche Felsbögen auf. Die Südwestseite besteht aus hohen Kliffs, die Nordseite ist niedrig und flach abfallend. Ein Unterwasserriff mit zwei Felsinselchen reicht bis 1,6 sm nördlich der Nordseite. Fahrzeuge mit Ortskenntnis ankern vor der Ostküste auf 20 bis 40 m Schlick und Sand; bei Nordwind auch auf 25 m etwa 0,2 sm östlich der Südspitze. Hafen und Anlegemöglichkeiten auf der Insel sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Zwischen Gavdos und der Küste Kretas wurden Strömungen bis 3,5 kn mit wechselnder Richtung beobachtet.
 

@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Paleochora
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Paleochora
 
@@ -34,6 +34,6 @@ Kap Krios, das steile Ende der westlichen Berge Kretas, liegt 4 sm SE von Elafon
 
 ### Paleochora
 
-Die Halbinsel Paleochora (35°14′N 23°41′E), 2 sm östlich von Kap Trachalo, ist niedrig und flach und trägt die Mauern einer Festungsruine. Der Ort liegt auf der Ostseite des niedrigen Isthmus; dicht nördlich davon stehen eine auffällige weiße Kirche mit roter Kuppel und ein hoher Turm. An der Ostseite der Halbinsel liegt ein flacher Bootshafen hinter einer Mole, den Kleinfahrzeuge und Fischer nutzen. Eine Bucht an der Westseite bietet kleinen Fahrzeugen mit Ortskenntnis einen Ankerplatz. Das 12 m hohe Felsinselchen Schisto liegt dicht vor dem Südwestende der Halbinsel und trägt an seiner Nordseite ein Feuer. Wassertiefen und Liegeplätze für Yachten im Hafen sind hier noch nicht beschrieben.
+Die Halbinsel Paleochora (35°14′N 23°41′E), 2 sm östlich von Kap Trachalo, ist niedrig und flach und trägt die Mauern einer Festungsruine. Der Ort liegt auf der Ostseite des niedrigen Isthmus; dicht nördlich davon stehen eine auffällige weiße Kirche mit roter Kuppel und ein hoher Turm. An der Ostseite der Halbinsel liegt ein flacher Bootshafen hinter einer Mole, den Kleinfahrzeuge und Fischer nutzen. Eine Bucht an der Westseite bietet kleinen Fahrzeugen mit Ortskenntnis einen Ankerplatz. Das 12 m hohe Felsinselchen Schisto liegt dicht vor dem Südwestende der Halbinsel und trägt an seiner Nordseite ein Feuer. Wassertiefen und Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026).
 
 Schisto Feuer: Fl W 8s, 16 m, 8 sm (Stand 2025).

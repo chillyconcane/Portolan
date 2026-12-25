@@ -2,11 +2,11 @@
 id: sec-01-02-offene-westkueste
 number: '1.2'
 title: Offene Westküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Offene Westküste
 
@@ -40,7 +40,7 @@ Elafonisi Feuer: Fl(3) W 20s, 43 m, 12 sm (Stand 2025).
 
 Kap Lendos (35°18′N 23°31′E), 43 m hoch, liegt 1,7 sm nördlich von Elafonisi und ist von Felsen umgeben; 0,8 sm nördlich steht auf einem niedrigen Felshügel im Scheitel einer kleinen Bucht ein auffälliges Kloster mit Glockenturm und Kapelle. Die Westküste nördlich davon ist von kleinen Buchten eingeschnitten und meist von küstennahen Felsen gesäumt. Kap Touzoula (35°28′N 23°33′E) liegt 11 sm NNE von Kap Lendos; dicht nördlich liegen Prasonisi und zwei weitere auffällige Inselchen, alle von Unterwasserfelsen umgeben. Das Feuer steht 0,8 sm NE des Kaps.
 
-Kap Koutri, ein steiles, auffälliges Vorgebirge, liegt 2,5 sm nördlich von Kap Touzoula, mit mehreren Inselchen und Felsen dicht SW davon; 0,8 sm SE steht die auffällige Kirche Agia Paraskevi. In der Bucht Koutri südlich des Kaps können Fahrzeuge mit Ortskenntnis auf 20 bis 29 m ankern; der Grund ist meist Fels mit Sandflecken. Von Kap Koutri bis Kap Vouxa, 7 sm nördlich, verläuft die Westseite der Halbinsel Gramvousa. Häfen und Ankerbuchten für Yachten an dieser Küste sind hier noch nicht beschrieben.
+Kap Koutri, ein steiles, auffälliges Vorgebirge, liegt 2,5 sm nördlich von Kap Touzoula, mit mehreren Inselchen und Felsen dicht SW davon; 0,8 sm SE steht die auffällige Kirche Agia Paraskevi. In der Bucht Koutri südlich des Kaps können Fahrzeuge mit Ortskenntnis auf 20 bis 29 m ankern; der Grund ist meist Fels mit Sandflecken. Von Kap Koutri bis Kap Vouxa, 7 sm nördlich, verläuft die Westseite der Halbinsel Gramvousa. Weitere Ankerbuchten für Yachten an dieser Küste sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Die Westküste ist schlechtem Wetter aus dem Ionischen Becken ausgesetzt. Im Winter steht bei Sturm schwere See; man hält dann Abstand von der Küste.
 

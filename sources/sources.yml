@@ -441,3 +441,17 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-discovercrete-chrissi-2025
+  type: webpage
+  title: "Chrissi Island: Protection Measures Continue in 2025"
+  author:
+  - literal: Discover Crete
+  URL: https://www.discovercrete.com/blog/chrissi-island-protection-measures-continue-in-2025-to-preserve-a-true-paradise
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Nicht amtlich; Landeverbot 1. Mai bis 31. Oktober 2025, Zuständigkeit Hafenbehörde Ierapetra.
+  gw:
+    kind: web

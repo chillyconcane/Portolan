@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Ierapetra und die südöstliche Küste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Ierapetra und die südöstliche Küste
 
@@ -40,13 +40,13 @@ Kap Theofilos Feuer: Fl(2) W 12s, 75 m, 10 sm (Stand 2025).
 
 ### Ierapetra
 
-Die alte, ummauerte Stadt Ierapetra (35°00′N 25°44′E) liegt dicht nördlich von Kap Ierapetra. Die niedrige Spitze trägt ein auffälliges Fort, davor liegt ein Bootshafen. In der Stadt stehen ein auffälliger Schornstein und ein Minarett. Kleine Fahrzeuge mit Ortskenntnis ankern auf 7 bis 9 m Sand etwa 0,5 sm östlich des Forts. Liegeplätze für Yachten im Hafen sind hier noch nicht beschrieben. 4,7 sm östlich der Stadt steht an der Küste eine kleine weiße Kirche. Das 9 m hohe Inselchen Fotia liegt 0,3 sm vor der Küste 6,7 sm östlich von Kap Ierapetra und ist von Felsen umgeben.
+Die alte, ummauerte Stadt Ierapetra (35°00′N 25°44′E) liegt dicht nördlich von Kap Ierapetra. Die niedrige Spitze trägt ein auffälliges Fort, davor liegt ein Bootshafen. In der Stadt stehen ein auffälliger Schornstein und ein Minarett. Kleine Fahrzeuge mit Ortskenntnis ankern auf 7 bis 9 m Sand etwa 0,5 sm östlich des Forts. Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026). 4,7 sm östlich der Stadt steht an der Küste eine kleine weiße Kirche. Das 9 m hohe Inselchen Fotia liegt 0,3 sm vor der Küste 6,7 sm östlich von Kap Ierapetra und ist von Felsen umgeben.
 
 Ierapetra, Wellenbrecherkopf Feuer: Fl R 3s, 9 m, 4 sm (Stand 2025).
 
 ### Makry Gialos
 
-Die Bucht Makry Gialos (35°02′N 25°59′E) öffnet sich 12 sm östlich von Kap Ierapetra und bietet vorübergehend Ankergrund auf Sand. Vor Kap Kalo Nero, ihrer östlichen Einfahrtsspitze, liegen flache Einzelfelsen. Liegeplätze für Yachten sind hier noch nicht beschrieben. Die Bucht Goudouras öffnet sich zwischen Kap Plaka, 1,2 sm ESE von Kap Kalo Nero, und Kap Goudouras, 3,5 sm ESE. 2,7 sm NW von Kap Goudouras steht an der Ostseite eines Flusses ein großes, auffälliges Kloster mit hoher weißer Mauer. In der Ansteuerung liegt etwa 0,5 sm östlich von Kap Plaka eine einzelne Stelle mit 12,8 m. Das 4 m hohe Inselchen Prasonisi liegt dicht unter Land 0,8 sm östlich von Kap Goudouras, mit einem auffälligen, 283 m hohen Hügel dicht nördlich.
+Die Bucht Makry Gialos (35°02′N 25°59′E) öffnet sich 12 sm östlich von Kap Ierapetra und bietet vorübergehend Ankergrund auf Sand. Vor Kap Kalo Nero, ihrer östlichen Einfahrtsspitze, liegen flache Einzelfelsen. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026). Die Bucht Goudouras öffnet sich zwischen Kap Plaka, 1,2 sm ESE von Kap Kalo Nero, und Kap Goudouras, 3,5 sm ESE. 2,7 sm NW von Kap Goudouras steht an der Ostseite eines Flusses ein großes, auffälliges Kloster mit hoher weißer Mauer. In der Ansteuerung liegt etwa 0,5 sm östlich von Kap Plaka eine einzelne Stelle mit 12,8 m. Das 4 m hohe Inselchen Prasonisi liegt dicht unter Land 0,8 sm östlich von Kap Goudouras, mit einem auffälligen, 283 m hohen Hügel dicht nördlich.
 
 Makry Gialos Feuer: Fl R 3s, 6 m, 3 sm (Stand 2025).
 

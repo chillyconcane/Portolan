@@ -2,11 +2,11 @@
 id: sec-02-02-loutro-und-sfakia
 number: '2.2'
 title: Loutro und Sfakia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Loutro und Sfakia
 
@@ -36,7 +36,7 @@ Loutro, Inselchen Feuer: LFl W 10s, 17 m, 6 sm (Stand 2025).
 
 ### Chora Sfakion
 
-Der Ort Chora Sfakion, ein Sommerferienort 2,6 sm östlich von Loutro, steht im Scheitel einer kleinen Bucht und ist von See aus sichtbar. Nur im Sommer kann man vor dem Ort auf 28 m Sand mit gutem Halt ankern. Am Ort stehen zwei Molenfeuer; Hafen und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Chora Sfakion, ein Sommerferienort 2,6 sm östlich von Loutro, steht im Scheitel einer kleinen Bucht und ist von See aus sichtbar. Nur im Sommer kann man vor dem Ort auf 28 m Sand mit gutem Halt ankern. Am Ort stehen zwei Molenfeuer; Hafen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Westmolenkopf Feuer: Fl G 3s, 7 m, 3 sm. Ostmolenkopf Feuer: Fl R 3s, 9 m, 3 sm (Stand 2025).
 
