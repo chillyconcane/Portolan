@@ -399,3 +399,24 @@ entries:
   by: chillyconcane
   commit: d3923641643e7fa0d3e81a1f8d12719bd287d4e9
   note: content_sha256=5f7d7fb9307b34cb865d5c3413ff5bba2b520c6565946c292cd25c36d80e6452
+- kind: section
+  id: sec-02-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:45:00Z'
+  by: claude
+  commit: 66240c07132698e96caf0d5c890a2424d90cd06c
+  note: 'A15.3 Côte d’Azur: Ausbau eingepflegt, Abschnittsfreigabe zurückgenommen'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:45:00Z'
+  by: claude
+  commit: 66240c07132698e96caf0d5c890a2424d90cd06c
+  note: 'A15.3 Côte d’Azur: Ausbau eingepflegt, Abschnittsfreigabe zurückgenommen'
+- kind: chapter
+  id: ch-02-wind-an-der-cote-dazur-mistral-ostwind-und-gewitter
+  action: revoked
+  at: '2026-12-25T13:45:00Z'
+  by: claude
+  commit: 66240c07132698e96caf0d5c890a2424d90cd06c
+  note: 'A15.3 Côte d’Azur: Abschnitt 2.1 ausgebaut, Kapitelfreigabe zurückgenommen'
