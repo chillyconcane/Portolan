@@ -22,13 +22,15 @@ Gebirgige, bewaldete Insel; Hafen Skiathos mit 2 bis 6,7 m an den Kais, Ortskenn
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen, mit der Neuausgabe abgeglichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.7, S. 254. Feuer Pub. 113 (Nov. 2025) Nr. 16496, 16500, 16504, 16505. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Akra Kastro, Tsougria; Sektoren Repi). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.7 und 16.9. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 16496, 16500 geprüft; für Akra Kastro und Tsoungria kein Eintrag (geprüft). Keine Freigabe.
+
 ## Manuskript
 
 Skiathos (39°11′N 23°28′E) ist die westliche Insel der Nördlichen Sporaden und gebirgig. Der Gipfel Lofos Stavros im Nordosten ist 433 m hoch. Die meisten Hänge sind steil und bewaldet, und an vielen Stellen liegen Felsen und Untiefen vor der Küste.
 
 ### Akra Kastro
 
-Vor Akra Kastro, dem Nordende der Insel, liegt eine Gruppe Felsen über Wasser, bis 32 m hoch.
+Vor Akra Kastro, dem Nordende der Insel, liegt eine Gruppe Felsen über Wasser, bis 32 m hoch. Weder das Kap noch die Felsen sind befeuert.
 
 ### Skiathos (Stadt und Hafen)
 
@@ -38,8 +40,8 @@ Mehrere Fahrwasser führen zwischen den Hindernissen zum kleinen Hafen. An den K
 
 ### Repi
 
-Repi (Nisis Repi, 39°09′N 23°32′E) liegt 2 sm ostsüdöstlich der Stadt und ist die äußere Gefahr an der Ostseite der Bucht. Ihr Feuer steht auf einem auffälligen, 11 m hohen Rundturm mit Wohnhaus und zeigt Fl(2)WR 10 s, 40 m, 12/8 sm (Stand 2025).
+Repi (Nisis Repi, 39°09′N 23°32′E) liegt 2 sm ostsüdöstlich der Stadt und ist die äußere Gefahr an der Ostseite der Bucht. Ihr Feuer steht auf einem auffälligen, 11 m hohen Rundturm mit Wohnhaus und zeigt Fl(2)WR 10 s, 40 m, 12/8 sm, weiß von 183° bis 261°, rot bis 313°, weiß bis 020°, von 020° bis 183° verdeckt (Stand 2025).
 
 ### Tsougria
 
-Tsougria (Nisis Tsoungria), 89 m hoch, liegt 2 sm südwestlich von Repi und ist die äußere Gefahr in der südlichen Anfahrt.
+Tsougria (Nisis Tsoungria), 89 m hoch, liegt 2 sm südwestlich von Repi und ist die äußere Gefahr in der südlichen Anfahrt. Die Insel selbst ist nicht befeuert. Die nächsten Feuer stehen auf Repi und auf Prasoniso an der Südwestspitze von Skiathos.
