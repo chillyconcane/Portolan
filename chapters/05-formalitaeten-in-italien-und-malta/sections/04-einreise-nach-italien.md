@@ -2,11 +2,11 @@
 id: sec-05-04-einreise-nach-italien
 number: '5.4'
 title: Einreise nach Italien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Einreise nach Italien
@@ -37,10 +37,6 @@ Eine Yacht unter EU-Flagge mit EU-Bürgern an Bord, die aus einem anderen Scheng
 
 **Yachten unter Nicht-EU-Flagge.** Eine Yacht, die außerhalb der EU auf eine dort ansässige Person registriert ist und von Personen mit Wohnsitz außerhalb der EU genutzt wird, fällt unter die vorübergehende Verwendung, sobald sie in italienische Hoheitsgewässer einläuft; eine Formalität ist dafür nicht nötig. Wer das Einreisedatum belegen will, gibt das Formular 71-01 ab oder lässt sich die Ankunft beim Hafenamt (Capitaneria di porto) bestätigen. Beides ist freiwillig, bei einer Kontrolle muss der Eigner das Datum aber nachweisen können. Die Höchstdauer beträgt 18 Monate. Die Verwendung endet, wenn die Yacht die Hoheitsgewässer der EU verlässt; als Nachweis dienen AIS-Daten, Hafen- oder Bunkerbelege aus einem Drittstaat oder ein Eintrag im Logbuch. Kehrt die Yacht danach zurück, beginnt die Frist neu. Zeiten, in denen eine Werft die Yacht für größere Arbeiten in die aktive Veredelung übernommen hat, zählen nicht mit. Diese Regeln der italienischen Zollagentur gelten seit Mai 2026. Gewerbliche Charteryachten aus Drittstaaten reichen das Formular 71-01 mit dem Chartervertrag ein, und der Vercharterer muss sich in Italien für die Mehrwertsteuer registrieren. Ein „Constituto“ beim Hafenamt im ersten Hafen für Yachten ohne bezahlte EU-Mehrwertsteuer, wie es bis 2024 verlangt wurde, ist damit voraussichtlich entfallen.
 
-**Crew ohne EU-Pass.** Wer von außerhalb des Schengen-Raums kommt, setzt die gelbe Flagge Q und läuft einen Hafen mit Grenzübergangsstelle an. In Sizilien und auf den vorgelagerten Inseln sind das Augusta, Castellammare del Golfo, Catania, Gela, Lampedusa, Licata, Lipari, Marsala, Mazara del Vallo, Messina, Milazzo, Palermo, Pantelleria, Porto Empedocle, Pozzallo, Riposto, Siracusa, Taormina, Termini Imerese und Trapani (Stand 2024). Die Kontrolle übernimmt meist die Polizia di Stato, in Lipari, Pantelleria, Pozzallo und Riposto die Carabinieri. Für Aufenthaltsdauer und Visum gelten die allgemeinen Schengen-Regeln; eine besondere Regel für Yachtcrews ist hier noch nicht beschrieben.
+**Crew ohne EU-Pass.** Wer von außerhalb des Schengen-Raums kommt, setzt die gelbe Flagge Q und läuft einen Hafen mit Grenzübergangsstelle an. In Sizilien und auf den vorgelagerten Inseln sind das Augusta, Castellammare del Golfo, Catania, Gela, Lampedusa, Licata, Lipari, Marsala, Mazara del Vallo, Messina, Milazzo, Palermo, Pantelleria, Porto Empedocle, Pozzallo, Riposto, Siracusa, Taormina, Termini Imerese und Trapani (Stand 2024). Die Kontrolle übernimmt meist die Polizia di Stato, in Lipari, Pantelleria, Pozzallo und Riposto die Carabinieri. Eine eigene Aufenthaltsregel für Yachten gibt es nicht: Besatzungsmitglieder und Gäste aus Drittstaaten dürfen sich höchstens 90 Tage in einem Zeitraum von 180 Tagen im Schengen-Raum aufhalten, die Visumpflicht richtet sich nach den allgemeinen Schengen-Regeln. Auf Fahrten ausschließlich zwischen Schengen-Häfen gibt es keine Grenzkontrolle; Fahrzeuge aus oder in Drittstaaten werden nach Anhang VI des Schengener Grenzkodex kontrolliert und laufen dazu einen Grenzübergang an.
 
 Wer aus einem Staat außerhalb der EU nach Italien kommt, etwa aus Tunesien, braucht außerdem die gesundheitsbehördliche Zulassung zum freien Verkehr, die libera pratica sanitaria. Sie wird von den Gesundheitsämtern für Häfen und Flughäfen (USMAF) erteilt. Angefragt wird sie zwölf bis vier Stunden vor der erwarteten Ankunft, bei einer kürzeren Überfahrt nach dem Auslaufen und spätestens 90 Minuten vor der Ankunft (Stand 2025). Diese Fristen gelten für die Berufsschifffahrt; wie das Verfahren für ein Sportboot im gewählten Ankunftshafen abläuft, ist vor der Überfahrt bei der Capitaneria di porto oder dem zuständigen USMAF-Büro zu klären.
-
-### Besatzung aus Drittstaaten
-
-Für Yachten gibt es keine eigene Aufenthaltsregel. Besatzungsmitglieder und Gäste aus Drittstaaten dürfen sich höchstens 90 Tage in einem Zeitraum von 180 Tagen im Schengen-Raum aufhalten. Auf Fahrten ausschließlich zwischen Schengen-Häfen gibt es keine Grenzkontrolle; Fahrzeuge aus oder in Drittstaaten werden nach Anhang VI des Schengener Grenzkodex kontrolliert und müssen dazu einen Grenzübergang anlaufen.

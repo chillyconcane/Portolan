@@ -2,11 +2,11 @@
 id: sec-02-01-jahreszeiten-an-der-nordkueste
 number: '2.1'
 title: Jahreszeiten an der Nordküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Jahreszeiten an der Nordküste
@@ -31,6 +31,6 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänze
 
 Von Oktober bis März bestimmen Winde aus SW das Wetter vor der Nordküste. Sie erreichen häufig Stärke 7 oder wehen böig. Nach dem Durchzug einer Kaltfront dreht der Wind oft auf NW und kann für einen oder zwei Tage stürmisch bleiben; an der Nordküste baut sich dann schwere See auf. Im September und im April wehen Winde aus NE und SE etwa gleich oft. Im Sommer überwiegt der Nordost, er ist aber weniger beständig als die Südwestlagen des Winters.
 
-Zwischen den Hauptlagen sind die Übergänge oft unbeständig: Im Frühjahr wechseln NE- und SE-Lagen mit ersten SW-Stürmen, im Herbst folgen auf ruhige Hochdrucklagen rasch die ersten Herbststürme. Maßgeblich für die Planung ist die aktuelle Großwetterlage; Wetterberichte siehe Abschnitt 4.4.
+Maßgeblich für die Planung ist die aktuelle Großwetterlage; Wetterberichte siehe Abschnitt 4.4.
 
 Für die Straße von Messina, die Ostküste und die Straße von Sizilien mit Malta siehe die Abschnitte 2.3 bis 2.5.

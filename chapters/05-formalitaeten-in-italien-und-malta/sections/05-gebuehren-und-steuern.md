@@ -2,11 +2,11 @@
 id: sec-05-05-gebuehren-und-steuern
 number: '5.5'
 title: Gebühren und Steuern
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Gebühren und Steuern
@@ -33,7 +33,7 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänze
 
 ## Manuskript
 
-Eine jährliche Abgabe für ausländische Sportboote erhebt Italien nicht; die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien. Die Liegegebühren in staatlichen Häfen legt die jeweilige Hafenbehörde fest; sie sind hier noch nicht beschrieben.
+Eine jährliche Abgabe für ausländische Sportboote erhebt Italien nicht; die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien. Die Liegegebühren in staatlichen Häfen legt die jeweilige Hafenbehörde fest; Sätze: nicht belegt (Stand 12/2026).
 
 Für die Praxis sind drei Posten zu trennen: Liege- oder Ankergebühr am Ort, Hafen- und Verwaltungsgebühren der Capitaneria di porto und die steuerliche Behandlung des Schiffs. Die Liegegebühr wird meist am Steg oder bei der Marina abgerechnet; in staatlichen Becken kann sie über die Hafenbehörde laufen. Eine Quittung ist bei späteren Kontrollen nützlich. In Meeresschutzgebieten kommen Gebühren für die Genehmigung zum Ankern oder für Bojen hinzu, gestaffelt nach Länge und Dauer; Beispiele stehen in Abschnitt 6.1. Ob für die Yacht Einfuhrzoll oder Mehrwertsteuer anfällt, hängt vom Zollstatus und vom Nutzungszeitraum ab; die Grundlagen stehen in den Abschnitten 5.1 und 5.4.
 

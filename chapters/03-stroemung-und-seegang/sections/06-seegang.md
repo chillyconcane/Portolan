@@ -2,11 +2,11 @@
 id: sec-03-06-seegang
 number: '3.6'
 title: Seegang
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.6 Seegang
@@ -37,4 +37,4 @@ Schwere See bauen vor allem die Winterstürme aus SW an der Nordküste, Südosts
 
 In den Häfen zeigt sich der Seegang als Schwell. In Porto Empedocle setzt Wind aus S bis W schweren Schwell in den Hafen. In Villa San Giovanni an der Meerenge werfen Stürme aus W bis NW, besonders im Februar und März, eine schwere See auf, die in den Hafen läuft; bei NW gelten dort schon Einlaufen und Liegen als gefährlich. In Valletta bleibt nach einer aufgehobenen Sturmwarnung ein schwarzer Ball, nachts ein rotes Licht, als Schwellwarnung stehen, bis die See unter 1,5 m gefallen ist (Stand 2025).
 
-Beim Zyklon Harry im Januar 2026 maß die Boje vor Mazara del Vallo eine signifikante Wellenhöhe von rund 9,4 m, die vor Catania bis 6,1 m bei einer größten Einzelwelle von 10,7 m; das sind die höchsten Wellen, die das italienische Wellenmessnetz im Mittelmeer bisher aufgezeichnet hat (nach Presseberichten über die Daten der ISPRA). Eine langjährige Statistik des Wellenklimas je Wetterlage ist hier nicht ausgewertet.
+Beim Zyklon Harry im Januar 2026 maß die Boje vor Mazara del Vallo eine signifikante Wellenhöhe von rund 9,4 m, die vor Catania bis 6,1 m bei einer größten Einzelwelle von 10,7 m; das sind die höchsten Wellen, die das italienische Wellenmessnetz im Mittelmeer bisher aufgezeichnet hat (nach Presseberichten über die Daten der ISPRA). Eine langjährige Statistik des Wellenklimas je Wetterlage: nicht belegt (Stand 12/2026).

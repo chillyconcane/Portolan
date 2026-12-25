@@ -2,11 +2,11 @@
 id: sec-03-04-strasse-von-messina
 number: '3.4'
 title: Straße von Messina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.4 Straße von Messina
@@ -33,14 +33,10 @@ Ausgewertet: NGA Pub. 131 (2025), Pub. 132 (Ausgabe 2026) und Pub. 113; ergänze
 
 ## Manuskript
 
-In der ganzen Meerenge und vor den angrenzenden Küsten laufen starke Ströme mit Neeren und Strudeln. Der bei Springzeit nach N setzende Gezeitenstrom wirft östlich der Landzunge San Raineri vor dem Hafen von Messina eine hohe See auf; von S kommend hält man dort guten Abstand. Auf der kalabrischen Seite bei Punta Pezzo entsteht an der Grenze gegenläufiger Ströme eine Kabbelung mit hörbarem Rauschen, örtlich „taglio“ genannt.
+In der ganzen Meerenge und vor den angrenzenden Küsten laufen starke Ströme mit Neeren und Strudeln. Der bei Springtide nach N setzende Gezeitenstrom wirft östlich der Landzunge San Raineri vor dem Hafen von Messina eine hohe See auf; von S kommend hält man dort guten Abstand. Auf der kalabrischen Seite bei Punta Pezzo entsteht an der Grenze gegenläufiger Ströme eine Kabbelung mit hörbarem Rauschen, örtlich „taglio“ genannt.
 
 Angetrieben werden die Ströme von einem Unterschied im Wasserstand zwischen Ionischem und Tyrrhenischem Meer von etwa 27 bis 28 cm, der sich im Mittel alle sechs Stunden umkehrt. Den nach Süden setzenden Strom nennen die Einheimischen „scendente“, den nach Norden setzenden „montante“. Die Angaben zur Stärke streuen: Seglerberichte nennen meist 4 bis 6 kn, eine ältere Darstellung (Treccani) rund 5 kn (9 km/h) für den montante, ein Strömungsmodell der ENEA (2012) höchstens etwa 2,7 m/s (rund 5 kn) westlich von Punta Pezzo; für Spitzen beim Zusammentreffen vieler Einflüsse werden bis knapp 11 kn (20 km/h) genannt. Planen sollte man mit mehreren Knoten Gegenstrom; besonders kräftig ist der Strom am Nordeingang zwischen Ganzirri und Punta Pezzo. Trifft der scendente auf starken Scirocco oder Ostro, kann eine steile See von mehr als 3 m entstehen.
 
 Die Kenterung richtet sich nach dem Mond und verschiebt sich deshalb von Tag zu Tag um rund 50 Minuten. Nach einer älteren Beschreibung setzt der scendente etwa vier Stunden vor dem Durchgang des Mondes durch den Meridian von Messina ein und braucht rund vier Stunden, bis er die ganze Meerenge erfasst hat; der montante braucht etwas weniger. Das Stillwasser dazwischen, die „acque stanche“, dauert meist weniger als eine halbe Stunde. Der scendente beginnt an Capo Peloro, der montante bei Punta Pezzo. Zwischen der Mitte der Meerenge und den Ufern laufen Gegenströme, die „bastardi“, die über 1 km breit werden können. An ihren Rändern drehen die Strudel, die „garofoli“; die bekanntesten liegen vor dem Strand von Faro und bei Punta Pezzo.
 
-Wer die Meerenge mit einer Yacht durchfährt, legt die Passage in die Nähe des Stillwassers, von S kommend mit dem einsetzenden montante, von N mit dem scendente. Kenterzeiten und Stromstärken für die Planung stehen in den „Tavole di marea e delle correnti di marea“ des Istituto Idrografico della Marina (I.I. 3133, jährlich neu, Teil „Venedig bis Straße von Messina“); sie geben den Strom nach Darstellungen, die sich auf die Tafeln berufen, für Punta Pezzo und Ganzirri an. Die Erläuterung der Strömungen in der Meerenge liegt als „Le correnti di marea nello Stretto di Messina“ vor (I.I. 3167, Ausgabe 2008). Die Zahlen der Tafeln sind hier nicht wiedergegeben; sie müssen für das Fahrtjahr aus der Tafel entnommen werden.
-
-### Strom in der Meerenge
-
-Die Strömung in der Straße von Messina wechselt etwa alle sechs Stunden. Der nordgehende Strom (italienisch Montante) läuft vom Ionischen zum Tyrrhenischen Meer, der südgehende (Scendente) in Gegenrichtung; dazwischen liegt ein kurzes Stillwasser (Stanca), das für die Querung günstig ist. Nach Seglerberichten erreicht der Strom bis 5 oder 6 kn, in den engen Teilen vor Punta Pezzo und Torre Faro mehr als anderswo; dort entstehen Wirbel und Kabbelwasser. Die amtlichen Kenterzeiten stehen im Gezeitenstrom-Verzeichnis des Istituto Idrografico della Marina (Publikation I.3133 „Tavole di marea e correnti“); eine Zeittafel enthält das Buch nicht.
+Wer die Meerenge mit einer Yacht durchfährt, legt die Passage in die Nähe des Stillwassers, von S kommend mit dem einsetzenden montante, von N mit dem scendente. Kenterzeiten und Stromstärken für die Planung stehen in den „Tavole di marea e delle correnti di marea“ des Istituto Idrografico della Marina (I.I. 3133, jährlich neu, Teil „Venedig bis Straße von Messina“); sie geben den Strom nach Darstellungen, die sich auf die Tafeln berufen, für Punta Pezzo und Ganzirri an. Die Erläuterung der Strömungen in der Meerenge liegt als „Le correnti di marea nello Stretto di Messina“ vor (I.I. 3167, Ausgabe 2008). Eine Zeittafel enthält das Buch nicht; Kenterzeiten werden für das Fahrtjahr aus der Tafel entnommen. In den engen Teilen vor Punta Pezzo und Torre Faro entstehen Wirbel und Kabbelwasser.

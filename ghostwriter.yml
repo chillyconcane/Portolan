@@ -89,7 +89,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: true
@@ -111,7 +111,7 @@ structure:
     public: true
     title: Wind und Wetter um Sizilien und Malta
     path: chapters/02-wind-und-wetter-um-sizilien-und-malta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-jahreszeiten-an-der-nordkueste
       public: false
@@ -141,7 +141,7 @@ structure:
     public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-gezeiten
       public: true
@@ -171,7 +171,7 @@ structure:
     public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-betonnung
       public: true
@@ -197,7 +197,7 @@ structure:
     public: true
     title: Formalitäten in Italien und Malta
     path: chapters/05-formalitaeten-in-italien-und-malta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -231,7 +231,7 @@ structure:
     public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-meeresschutzgebiete
       public: false
