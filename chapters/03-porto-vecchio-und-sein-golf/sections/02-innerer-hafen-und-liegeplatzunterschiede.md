@@ -2,11 +2,11 @@
 id: sec-03-02-innerer-hafen-und-liegeplatzunterschiede
 number: '3.2'
 title: Innerer Hafen und Liegeplatzunterschiede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Innerer Hafen und Liegeplatzunterschiede
 

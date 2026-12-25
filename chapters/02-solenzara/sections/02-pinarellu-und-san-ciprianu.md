@@ -2,11 +2,11 @@
 id: sec-02-02-pinarellu-und-san-ciprianu
 number: '2.2'
 title: Pinarellu und San Ciprianu
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Pinarellu und San Ciprianu
 

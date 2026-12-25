@@ -525,3 +525,42 @@ checks:
     mat-vorwort: sha256:92fac8c34705f742
   report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
   notes: 0
+- id: pr-044
+  kind: structure
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: 14e7a571fa941f4cedafe542632e8a3d7aba3351
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:ff220db61423f2ae
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-045
+  kind: language
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: 14e7a571fa941f4cedafe542632e8a3d7aba3351
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:ff220db61423f2ae
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-046
+  kind: proofreading
+  scope:
+  - sec-01-02-terminal-und-kabelbereiche
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: 14e7a571fa941f4cedafe542632e8a3d7aba3351
+  digests:
+    sec-01-02-terminal-und-kabelbereiche: sha256:ff220db61423f2ae
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
