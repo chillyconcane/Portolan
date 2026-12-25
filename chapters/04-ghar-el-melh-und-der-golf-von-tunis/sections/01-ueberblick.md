@@ -24,6 +24,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.6, 8.7, S. 142; Feuer Pub. 113 (Nov. 2025) Nr. 22056, 22064, 22065, 22066. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Ort Île Pilau um Feuer- und Durchfahrtshinweis ergänzt, eigenständig formuliert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.7, PDF-S. 155; Feuerverzeichnis Pub. 113 (Nov. 2025) ohne Eintrag für Pilau geprüft, Nr. 22056 (Île Plane). Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Zebib
@@ -44,7 +46,7 @@ Cap Farina (Ras Sidi Ali el Mekki) liegt 11,5 sm ostsüdöstlich von Cap Zebib a
 
 ### Île Pilau
 
-Die kegelförmige, 116 m hohe Insel liegt 1 sm vor der Küste, 2,3 sm nordwestlich von Cap Farina.
+Die kegelförmige, 116 m hohe Insel liegt 1 sm vor der Küste, 2,3 sm nordwestlich von Cap Farina. Sie trägt kein Feuer; bei Nacht orientiert man sich an der Île Plane östlich des Kaps. Zur Durchfahrt zwischen Insel und Küste machen die amtlichen Quellen keine Angaben. Wer sie nicht aus einer aktuellen Karte großen Maßstabs kennt, bleibt außen, zumal um Cap Farina die oben beschriebenen felsigen Untiefen liegen.
 
 ### Île Plane
 
