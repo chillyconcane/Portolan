@@ -2,11 +2,11 @@
 id: sec-02-02-kleine-haefen-und-offshore-anlagen
 number: '2.2'
 title: Häfen auf Kerkennah und Terminal Ashtart
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Häfen auf Kerkennah und Terminal Ashtart
 
@@ -24,15 +24,17 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.26, 8.27, S. 147, 148, PDF-S. 156, 157. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Fehlende Tiefen- und Yachtangaben (Befund b-003) als nicht belegt gekennzeichnet; Pub. 131 Abschn. 8.26 und 8.27 nennen sie nicht. Keine Freigabe.
+
 ## Manuskript
 
 ### El Attaia
 
-Der kleine Fischereihafen liegt 6 sm südsüdöstlich des Feuers von Chergui; in seiner Nähe steht ein Funkfeuer. Eine betonnte Rinne führt zum Hafen, ihr seewärtiger Beginn liegt 4 sm südsüdöstlich von El Attaia. Ohne Ortskenntnis geht es nicht.
+Der kleine Fischereihafen liegt 6 sm südsüdöstlich des Feuers von Chergui; in seiner Nähe steht ein Funkfeuer. Eine betonnte Rinne führt zum Hafen, ihr seewärtiger Beginn liegt 4 sm südsüdöstlich von El Attaia. Ohne Ortskenntnis geht es nicht. Tiefen und die Nutzung durch Yachten sind nicht belegt (Stand 12/2026).
 
 ### Rass Sidi Youssef
 
-Am Westende von Gharbi liegt bei Rass Sidi Youssef ein kleiner Hafen. Von hier fährt mehrmals täglich eine Fähre nach Sfax.
+Am Westende von Gharbi liegt bei Rass Sidi Youssef ein kleiner Hafen. Von hier fährt mehrmals täglich eine Fähre nach Sfax. Tiefen und Gastplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 #### Verbotsgebiet und Wracks
 

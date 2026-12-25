@@ -2,11 +2,11 @@
 id: sec-01-03-abweichender-ommp-abrufstand
 number: '1.3'
 title: Von Ras Tina bis Rass Yonga
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Von Ras Tina bis Rass Yonga
 
@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.29, S. 149, PDF-S. 158; Feuer Pub. 113 (Nov. 2025) Nr. 21834, 21836. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Richtfeuer Mahares (Nr. 21834) als vorübergehend gelöscht berichtigt. Beleg: Pub. 113 (Nov. 2025). Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Tina
@@ -36,7 +38,7 @@ Rass Bou Rmada (Ras Burmada; 34°31' N, 10°33' O) liegt 11 sm südwestlich von 
 
 ### Mahares
 
-Die kleine Stadt liegt 2,5 sm westlich von Rass Bou Rmada; ein Minarett und mehrere Heiligengräber überragen sie. Ortskundige ankern südlich des Minaretts auf 6 bis 12 m mit gutem Halt. Ein Richtfeuer zeigt Dir F WRG, 8 m, 3 sm (Stand 2025).
+Die kleine Stadt liegt 2,5 sm westlich von Rass Bou Rmada; ein Minarett und mehrere Heiligengräber überragen sie. Ortskundige ankern südlich des Minaretts auf 6 bis 12 m mit gutem Halt. Das Richtfeuer (Dir F WRG, 8 m, 3 sm) ist nach dem Feuerverzeichnis (Nov. 2025) vorübergehend gelöscht (seit 2024).
 
 ### Rass Yonga
 

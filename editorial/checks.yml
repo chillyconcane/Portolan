@@ -1,0 +1,108 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-wracks-und-kabel
+  - sec-01-03-abweichender-ommp-abrufstand
+  - sec-02-01-ueberblick
+  - sec-02-02-kleine-haefen-und-offshore-anlagen
+  - sec-03-01-ueberblick
+  - sec-03-02-gabes-und-ghannouche
+  - sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+  - sec-04-01-ueberblick
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+  - sec-05-01-ueberblick
+  - sec-05-02-bis-ras-ajdir
+  date: '2026-12-25'
+  result: passed
+  time: '15:17'
+  commit: 7886bec9b6e5ab3c564cb4ac8c566de7a12ee36d
+  digests:
+    sec-01-01-ueberblick: sha256:4be29642046b0d27
+    sec-01-02-reede-wracks-und-kabel: sha256:94dc4c0f85b23ad7
+    sec-01-03-abweichender-ommp-abrufstand: sha256:34664565e2c2e6ef
+    sec-02-01-ueberblick: sha256:3243f350df3a42e9
+    sec-02-02-kleine-haefen-und-offshore-anlagen: sha256:9585c7823dc24c92
+    sec-03-01-ueberblick: sha256:06a59f5e451e5436
+    sec-03-02-gabes-und-ghannouche: sha256:0781671d31069820
+    sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie: sha256:ef1bba406e9d1bdb
+    sec-04-01-ueberblick: sha256:a66d4aadc62cfda4
+    sec-04-02-adjim-und-bahiret-el-bou-grara: sha256:4a94481c08549ba3
+    sec-05-01-ueberblick: sha256:06dfa78af2a126cc
+    sec-05-02-bis-ras-ajdir: sha256:b6564089e7a72756
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-wracks-und-kabel
+  - sec-01-03-abweichender-ommp-abrufstand
+  - sec-02-01-ueberblick
+  - sec-02-02-kleine-haefen-und-offshore-anlagen
+  - sec-03-01-ueberblick
+  - sec-03-02-gabes-und-ghannouche
+  - sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+  - sec-04-01-ueberblick
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+  - sec-05-01-ueberblick
+  - sec-05-02-bis-ras-ajdir
+  date: '2026-12-25'
+  result: passed
+  time: '15:17'
+  commit: 7886bec9b6e5ab3c564cb4ac8c566de7a12ee36d
+  digests:
+    sec-01-01-ueberblick: sha256:4be29642046b0d27
+    sec-01-02-reede-wracks-und-kabel: sha256:94dc4c0f85b23ad7
+    sec-01-03-abweichender-ommp-abrufstand: sha256:34664565e2c2e6ef
+    sec-02-01-ueberblick: sha256:3243f350df3a42e9
+    sec-02-02-kleine-haefen-und-offshore-anlagen: sha256:9585c7823dc24c92
+    sec-03-01-ueberblick: sha256:06a59f5e451e5436
+    sec-03-02-gabes-und-ghannouche: sha256:0781671d31069820
+    sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie: sha256:ef1bba406e9d1bdb
+    sec-04-01-ueberblick: sha256:a66d4aadc62cfda4
+    sec-04-02-adjim-und-bahiret-el-bou-grara: sha256:4a94481c08549ba3
+    sec-05-01-ueberblick: sha256:06dfa78af2a126cc
+    sec-05-02-bis-ras-ajdir: sha256:b6564089e7a72756
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-wracks-und-kabel
+  - sec-01-03-abweichender-ommp-abrufstand
+  - sec-02-01-ueberblick
+  - sec-02-02-kleine-haefen-und-offshore-anlagen
+  - sec-03-01-ueberblick
+  - sec-03-02-gabes-und-ghannouche
+  - sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie
+  - sec-04-01-ueberblick
+  - sec-04-02-adjim-und-bahiret-el-bou-grara
+  - sec-05-01-ueberblick
+  - sec-05-02-bis-ras-ajdir
+  date: '2026-12-25'
+  result: passed
+  time: '15:17'
+  commit: 7886bec9b6e5ab3c564cb4ac8c566de7a12ee36d
+  digests:
+    sec-01-01-ueberblick: sha256:4be29642046b0d27
+    sec-01-02-reede-wracks-und-kabel: sha256:94dc4c0f85b23ad7
+    sec-01-03-abweichender-ommp-abrufstand: sha256:34664565e2c2e6ef
+    sec-02-01-ueberblick: sha256:3243f350df3a42e9
+    sec-02-02-kleine-haefen-und-offshore-anlagen: sha256:9585c7823dc24c92
+    sec-03-01-ueberblick: sha256:06a59f5e451e5436
+    sec-03-02-gabes-und-ghannouche: sha256:0781671d31069820
+    sec-03-03-heutiger-quellenvergleich-ohne-tiefengarantie: sha256:ef1bba406e9d1bdb
+    sec-04-01-ueberblick: sha256:a66d4aadc62cfda4
+    sec-04-02-adjim-und-bahiret-el-bou-grara: sha256:4a94481c08549ba3
+    sec-05-01-ueberblick: sha256:06dfa78af2a126cc
+    sec-05-02-bis-ras-ajdir: sha256:b6564089e7a72756
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

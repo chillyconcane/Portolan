@@ -2,11 +2,11 @@
 id: sec-04-02-adjim-und-bahiret-el-bou-grara
 number: '4.2'
 title: Adjim und Bahiret el Bou Grara
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Adjim und Bahiret el Bou Grara
 

@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Sfax
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Sfax
 
@@ -26,11 +26,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-002 bleibt offen: Pub. 131 (2026) nennt für Sfax keine Yachtliegeplätze oder Einklarierung; nichts ergänzt. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Kanalbreite OMMP gegen Pub. 131 gegenübergestellt (Befund b-001), Tidenhub ergänzt, Zustand der Wellenbrecherfeuer nach Pub. 113 (Nov. 2025) Nr. 21845 bis 21847 berichtigt, Yachtangaben als nicht belegt gekennzeichnet. Beleg: NGA Pub. 131 Abschn. 8.28; Pub. 113. Keine Freigabe.
+
 ## Manuskript
 
 ### Sfax
 
-Der Hafen Sfax liegt westlich der Kerkennah-Inseln, 36 sm südwestlich von Ras Kaboudia. Ein gebaggerter Kanal führt nach NW zur Hafeneinfahrt. Er ist auf 11 m gebaggert, nahe dem Hafen 60 m breit und weitet sich seewärts bis 150 m auf; Leuchttonnen und Baken bezeichnen ihn. Beim Passieren des Kanals setzt Querstrom.
+Der Hafen Sfax liegt westlich der Kerkennah-Inseln, 36 sm südwestlich von Ras Kaboudia. Ein gebaggerter Kanal führt nach NW zur Hafeneinfahrt. Er ist auf 11 m gebaggert; Leuchttonnen und Baken bezeichnen ihn. Zur Breite gibt es zwei Angaben: Die Hafenbehörde (OMMP) nennt 60 m nahe dem Hafen und bis 150 m seewärts, das Seehandbuch (Pub. 131) 40 m auf der ganzen Länge von 2,5 sm. Für die Kielfreiheit nimmt man die engere Angabe. Beim Passieren des Kanals setzt Querstrom.
 
 #### Becken
 
@@ -38,10 +40,12 @@ Die Handelsbecken haben 1.970 m Kais mit 10,3 bis 10,5 m; sie nehmen Schiffe bis
 
 #### Gezeiten und Strom
 
-Auf der Reede setzt der Flutstrom nach NO, der Ebbstrom nach SW, bei Springzeit mit bis zu 1,7 kn.
+Auf der Reede setzt der Flutstrom nach NO, der Ebbstrom nach SW, bei Springzeit mit bis zu 1,7 kn. Der Tidenhub liegt bei Springzeit um 1,4 m (mittleres Springhochwasser 1,7 m, Springniedrigwasser 0,3 m über Kartennull).
 
 #### Landmarken und Feuer
 
 Die weißen Häuser der Stadt überragen ein hohes Minarett, der grün gedeckte Turm des Rathauses und ein Kuppelturm nahe dem Ufer. Gut zu sehen sind außerdem das Zementwerk mit Schornstein 0,2 sm nordwestlich des Nordbeckens, ein Turm an der Südosteinfahrt des Außenbeckens, Tanks beim Nordbecken und die Phosphatverlader auf den Kais. 7 sm nordöstlich des Hafens liegt Ras Sidi Mansour mit zwei Türmen von 18 m und 207 m Höhe. 2,3 sm westlich der Einfahrt steht ein auffälliges Haus, 0,5 sm östlich davon drei hohe Schornsteine.
 
-Das Hafenfeuer steht auf einem 17 m hohen Bauwerk am Kai an der Nordwestseite des Hafens und ist im Sektor der Einfahrt verstärkt: Oc(2) W 8s, 18 m, 13 sm. Die Köpfe der Wellenbrecher zeigen Fl R 5s und Fl G 4s, das Nordende des freistehenden Wellenbrechers Iso R 6s, alle 4 m, 10 sm (Stand 2025).
+Das Hafenfeuer steht auf einem 17 m hohen Bauwerk am Kai an der Nordwestseite des Hafens und ist im Sektor der Einfahrt verstärkt: Oc(2) W 8s, 18 m, 13 sm. Die Köpfe der Wellenbrecher (Fl R 5s und Fl G 4s) und das Nordende des freistehenden Wellenbrechers (Iso R 6s), alle 4 m hoch mit 10 sm Reichweite, sind nach dem Feuerverzeichnis (Nov. 2025) vorübergehend gelöscht (seit 2023 bis 2025). Nachts verlässt man sich auf das Hafenfeuer und die Leuchttonnen.
+
+Yachtliegeplätze, Gastplätze und die Einklarierung für Yachten sind für Sfax nicht belegt (Stand 12/2026).

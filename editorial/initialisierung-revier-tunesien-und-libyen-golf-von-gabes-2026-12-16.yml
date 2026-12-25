@@ -5,8 +5,8 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: 'Zufahrtskanal Sfax: OMMP nennt 60 bis 150 m Breite, Pub. 131 (2025) 40 m auf 2,5 sm; Text folgt OMMP.'
-  richtung: Aktuelle Kanalbreite und Länge bei der Hafenbehörde bestätigen.
-  status: offen
+  richtung: 'Aktuelle Kanalbreite und Länge bei der Hafenbehörde bestätigen. Entschieden 25.12.2026 (A.4, Regel E11): Kanalbreite im Text beidseitig genannt (OMMP 60 bis 150 m, Pub. 131 40 m); Leser nehmen die engere Angabe.'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -20,23 +20,23 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: 'Häfen El Attaia und Rass Sidi Youssef: Tiefen und Nutzung durch Yachten fehlen.'
-  richtung: Hafenangaben und Seekarte prüfen.
-  status: offen
+  richtung: 'Hafenangaben und Seekarte prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Tiefen und Yachtnutzung nicht belegt, im Text so gekennzeichnet.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-02-gabes-und-ghannouche
   art: fakt
   schweregrad: mittel
   befund: Kennung Hauptfeuer Gabès in Pub. 113 als Oc.(2+B) wiedergegeben; als Oc(2+1) gesetzt.
-  richtung: Kennung im aktuellen Leuchtfeuerverzeichnis bestätigen.
-  status: offen
+  richtung: 'Kennung im aktuellen Leuchtfeuerverzeichnis bestätigen. Entschieden 25.12.2026 (A.4, Regel E11): Kennung Oc(2+1) W 12s nach Pub. 113 Nr. 21820 beibehalten.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Houmt Souk: Yachtnutzung, Gastplätze und Zustand des 2024 gelöschten Feuers offen.'
-  richtung: Hafenbehörde Djerba und aktuelle Nachrichten für Seefahrer prüfen.
+  richtung: 'Hafenbehörde Djerba und aktuelle Nachrichten für Seefahrer prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Feuer Hawmat as Sug nach Pub. 113 vorübergehend gelöscht (2024) im Text; Yachtnutzung nicht belegt (Stand 12/2026).'
   frage: 'Teilweise erledigt (23.12.2026): Feuerstand Hawmat as Sug nach Pub. 113 (Nov. 2025) Nr. 21776: weiter ''Temporarily Extinguished (2024)''; Text angepasst. Nicht ermittelt: Yachtnutzung und Gastplätze; Pub. 131 (2026) Abschn. 8.35 nennt nur kleine Küstenschiffe.'
-  status: offen
+  status: entschieden
 - id: b-006
   abschnitt: sec-05-01-ueberblick
   art: fakt
