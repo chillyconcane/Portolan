@@ -41,3 +41,80 @@ entries:
   by: chillyconcane
   commit: 68075a8d20c872197a5590b9a227317e455ed79e
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: content_sha256=91d6ec91403299c779d857e4c5c0384bf221b3803b17e4e13a9ac98de60cb880
+- kind: chapter
+  id: ch-01-marina-di-pisa
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: content_sha256=b740d97781af0a17e818514decc2b71c4d1969a33040ec41b556e4f0818bf340
+- kind: section
+  id: sec-02-02-reede-und-verkehrskontrolle
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: content_sha256=285167c0cc98681e5709933fd4ce9db7e3c92fff46d6559c8a636a67aa45c0b7
+- kind: chapter
+  id: ch-02-livorno-und-die-secche-della-meloria
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: content_sha256=37be882e5e5a5734167a47c8999f8ef6376e67adc3b973d618d4fa39680a7437
+- kind: chapter
+  id: ch-03-von-castiglioncello-bis-cecina
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: content_sha256=d922cbbff4e02f7615338e09c421221eb9bfbb759dc6949f663389d2da6c9916
+- kind: chapter
+  id: ch-04-san-vincenzo-und-baratti
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: content_sha256=aff0a4888f5891c5bac414f663450be14e96b119c9f34bdd28e858d9d3a7efc9
+- kind: chapter
+  id: ch-05-piombino-und-der-kanal-von-piombino
+  action: granted
+  at: '2026-12-25T20:35:42+00:00'
+  by: chat
+  commit: 80990238c236a2d6456bfce2375b347a2bd6beb4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

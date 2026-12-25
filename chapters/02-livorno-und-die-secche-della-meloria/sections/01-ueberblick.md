@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Secche della Meloria und Livorno
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Secche della Meloria und Livorno
 
@@ -32,7 +32,7 @@ Die Bänke aus Sand und Schlick mit einzelnen Fels- und Seegrasstellen liegen fa
 
 Die Meloria-Feuer gelten als lichtschwach. Nachts sieht man von Nord, West oder Südwest oft zuerst feste Lichter im Industriegebiet nördlich des Hafens. Besonders frühmorgens treibt der Landwind den Rauch der Stadt über die Bänke; der Dunst verdeckt dann die Landmarken. Wer von Nord oder West kommt, läuft in diesem Fall auch mit geringem Tiefgang nach Süd und passiert die Meloria weit westlich. Der Monte Nero ist meist auch dann zu sehen.
 
-Feuer (alle Stand 2025): Nordbank, Nordwestende Fl(2) W 10s, Feuerhöhe 18 m, Tragweite 10 sm; Nordbank, Nordostende Q(3) W 10s, Feuerhöhe 5 m, Tragweite 7 sm; Südrand der Bank Q(6)+LFl W 15s, Feuerhöhe 18 m, Tragweite 12 sm.
+Feuer (alle Stand 2025): Nordbank, Nordwestende Fl(2)W 10 s, Feuerhöhe 18 m, Tragweite 10 sm; Nordbank, Nordostende Q(3)W 10 s, Feuerhöhe 5 m, Tragweite 7 sm; Südrand der Bank Q(6)+LFl.W 15 s, Feuerhöhe 18 m, Tragweite 12 sm.
 
 ### Livorno
 
@@ -44,8 +44,4 @@ Im Sommer herrschen West bis Nordwest, im Winter Südost bis Südwest mit gelege
 
 Am Südende des Strands nördlich des Hafens steht nahe der Wurzel der Diga Marzocco der Torre del Marzocco mit Ziegeldach, dicht nördlich helle Öltanks. 1,1 sm nordöstlich steht zwischen Schornsteinen ein schlanker, 56 m hoher Turm. 45 m hohe Getreidesilos stehen an der Nordseite des Porto Mediceo, südlich davon die Kräne der Werft. In der Stadt fallen ein Kloster mit Kuppel, der viereckige Glockenturm der Kathedrale und ein 86 m hohes Hochhaus auf. Die graue Marineakademie zwischen Livorno und Ardenza hat einen viereckigen Uhrturm mit Signalstation. Der 313 m hohe Monte Nero mit auffälligem Turm steht 4,5 sm südsüdöstlich der Stadt.
 
-Feuer (alle Stand 2025): Livorno Fl(4) W 20s, Feuerhöhe 52 m, Tragweite 24 sm; Diga Meloria, Kopf Fl(3) WG 10s, Feuerhöhe 12 m; Diga Marzocco, Kopf Fl(3) R 10s, Feuerhöhe 12 m, Tragweite 7 sm; Diga della Vegliaia, Westkopf Fl G 3s, Feuerhöhe 18 m, Tragweite 12 sm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Feuer (alle Stand 2025): Livorno Fl(4)W 20 s, Feuerhöhe 52 m, Tragweite 24 sm; Diga Meloria, Kopf Fl(3)WG 10 s, Feuerhöhe 12 m, Tragweite weiß 8 sm, grün 6 sm; Diga Marzocco, Kopf Fl(3)R 10 s, Feuerhöhe 12 m, Tragweite 7 sm; Diga della Vegliaia, Westkopf Fl.G 3 s, Feuerhöhe 18 m, Tragweite 12 sm.

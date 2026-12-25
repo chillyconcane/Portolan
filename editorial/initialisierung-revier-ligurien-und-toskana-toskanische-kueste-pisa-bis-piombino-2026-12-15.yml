@@ -7,15 +7,20 @@ befunde:
   befund: 'Livorno: Ob Meldungen bei PAC Livorno (UKW 80) und die Verkehrstrennung für Sportboote gelten, ist in Pub. 131
     nicht eindeutig; Yachthäfen Livorno ohne Beleg.'
   richtung: 'Nachlauf: Capitaneria Livorno (Ordinanze), Yachthäfen.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.2: Geltung für Sportboote und Yachthäfen Livorno s „nicht belegt (Stand 12/2026)“ gekennzeichnet
+    (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze,
+    Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen,
+    Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Marina di Pisa: Bootshafen und Tiefen der Arnomündung ohne Beleg; Abschnitt kurz.'
-  richtung: 'Nachlauf: Porto di Pisa, Capitaneria. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Bootshafen und Tiefen der Arnomündung sind in den vorhandenen Quellen nicht belegt; Porto di Pisa und Capitaneria nicht ausgewertet.'
+  richtung: 'Nachlauf: Porto di Pisa, Capitaneria. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im
+    Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Bootshafen und Tiefen der Arnomündung sind in den vorhandenen Quellen nicht belegt;
+    Porto di Pisa und Capitaneria nicht ausgewertet.'
   status: entschieden
 - id: b-003
   abschnitt: sec-03-01-ueberblick
@@ -23,8 +28,11 @@ befunde:
   schweregrad: gering
   befund: Kleinhäfen Castiglioncello, Vada, Cecina ohne Liegeplatzangaben; Vada-Feuer in Pub. 113 unter „Isola d’Elba“ gruppiert
     (nach Position zugeordnet).
-  richtung: 'Nachlauf: Hafenbetreiber, amtliche Feuerliste. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 8980 (Secche di Vada, 43°19,2′ N 10°21,9′ E) liegt nach Position vor Vada; die Zuordnung im Text ist damit plausibel. Liegeplätze Castiglioncello, Vada, Cecina nicht belegt; Hafenbetreiber und italienische Feuerliste nicht ausgewertet.'
+  richtung: 'Nachlauf: Hafenbetreiber, amtliche Feuerliste. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt
+    im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 8980 (Secche di Vada, 43°19,2′ N 10°21,9′ E) liegt nach Position vor
+    Vada; die Zuordnung im Text ist damit plausibel. Liegeplätze Castiglioncello, Vada, Cecina nicht belegt; Hafenbetreiber
+    und italienische Feuerliste nicht ausgewertet.'
   status: entschieden
 - id: b-004
   abschnitt: sec-05-01-ueberblick
@@ -32,8 +40,11 @@ befunde:
   schweregrad: gering
   befund: 'Piombino: Yachtliegeplätze ohne Beleg; Feuer La Rocchetta in Pub. 113 unter „Isola d’Elba“ gruppiert (nach Position
     zugeordnet).'
-  richtung: 'Nachlauf: Hafenbehörde, amtliche Feuerliste. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 8996 „Rocchetta“ (42°55,2′ N 10°31,5′ E) liegt nach Position bei Piombino; Zuordnung bestätigt. Yachtliegeplätze Piombino nicht belegt; Hafenbehörde nicht ausgewertet.'
+  richtung: 'Nachlauf: Hafenbehörde, amtliche Feuerliste. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als
+    Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft);
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 Nr. 8996 „Rocchetta“ (42°55,2′ N 10°31,5′ E) liegt nach Position bei Piombino;
+    Zuordnung bestätigt. Yachtliegeplätze Piombino nicht belegt; Hafenbehörde nicht ausgewertet.'
   status: entschieden
 - id: b-005
   abschnitt: book
@@ -41,6 +52,10 @@ befunde:
   schweregrad: gering
   befund: Amtliche Zweitquelle je Abschnitt fehlt; 5 Orte ohne Position (Reede Livorno, Rosignano Solvay, Bibbona, Castagneto,
     Vorgebirge von Piombino).
-  richtung: 'Nachlauf: amtliche Zweitquellen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Rosignano Solvay, Bibbona und Castagneto (Castagneto Carducci) mit OSM-Position im Ortsregister ergänzt. Reede von Livorno und Vorgebirge von Piombino sind in OSM nicht als Punkt auffindbar; Pub. 131 gibt keine Koordinaten. Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
+  richtung: 'Nachlauf: amtliche Zweitquellen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung
+    akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft);
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Rosignano Solvay, Bibbona und Castagneto (Castagneto Carducci) mit OSM-Position im
+    Ortsregister ergänzt. Reede von Livorno und Vorgebirge von Piombino sind in OSM nicht als Punkt auffindbar; Pub. 131 gibt
+    keine Koordinaten. Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
   status: entschieden

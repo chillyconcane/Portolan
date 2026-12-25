@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: San Vincenzo und Baratti
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 San Vincenzo und Baratti
 
@@ -46,7 +46,7 @@ Die Felsspitze 5 sm südlich von San Vincenzo markiert den Übergang von der San
 
 Die Bucht an der Nordseite des Vorgebirges von Piombino öffnet sich zwischen der Punta del Molino und dem Colle di Populonia, 1,5 sm südwestlich. Auf dem 181 m hohen Colle steht der auffällige Zinnenturm Torre di Populonia, in der Südwestecke der Bucht das Dorf Populonia. Am Sandstrand im Buchtkopf stehen zwei Bauernhäuser und eine Kapelle. Ortskundige ankern in der Bucht. In der nördlichen Zufahrt liegt ein Gebiet, in dem Ankern, Fischen und Tauchen verboten sind.
 
-Feuer Porto Baratti: Fl W 3s, Feuerhöhe 75 m, Tragweite 9 sm (Stand 2025).
+Feuer Porto Baratti: Fl.W 3 s, Feuerhöhe 75 m, Tragweite 9 sm (Stand 2025).
 
 ### Vorgebirge von Piombino
 
