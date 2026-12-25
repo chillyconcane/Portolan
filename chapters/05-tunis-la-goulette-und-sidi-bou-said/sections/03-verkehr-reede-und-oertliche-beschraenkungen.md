@@ -16,7 +16,7 @@ Der Abschnitt nennt den Ankerplatz auf der Reede von La Goulette, die Regeln fü
 
 ## Kurzbeschreibung
 
-Reede nur gegen Wind aus S bis W geschützt, Sandgrund auf 12 bis 14 m, kleinere Fahrzeuge auf 7 bis 9 m; Lotsenpflicht über 100 BRZ, Voranmeldung 12 Stunden, Kanal 10 im Kanal, 5 kn im Hafen; Fähre und Kabelgebiet.
+Reede nur gegen Wind aus S bis W geschützt, Sandgrund auf 12 bis 14 m, kleinere Fahrzeuge auf 7 bis 9 m; Lotsenpflicht ab 100 BRZ, Voranmeldung 12 Stunden, Kanal 10 im Kanal, 5 kn im Hafen; Fähre und Kabelgebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,7 +34,7 @@ Die Reede ist nur gegen Wind zwischen S und W geschützt. Der beste Ankerplatz l
 
 #### Hafenbetrieb
 
-Wer von der Reede in den Hafen will, folgt dem Ansteuerungsfahrwasser auf ganzer Länge. Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben. Er steigt innerhalb von 0,3 sm um die Ansteuerungstonne auf 36°47'16" N, 10°22'52" O an Bord und steht rund um die Uhr bereit; Tanker und Erzfrachter werden nur bei Tageslicht gelotst und dürfen nachts weder ein- noch auslaufen. Die Ankunft ist mindestens 12 Stunden vorher zu melden. Im Kanal hält man Hörwache auf UKW-Kanal 10, im Hafen gilt höchstens 5 kn. Der Hafen ist auf UKW 10, 12, 14 und 16 erreichbar, La Goulette unter +216 71 735 300 (Fax +216 71 735 812, E-Mail port.tunis-goulette@ommp.nat.tn), Radès unter +216 71 449 300 (Fax +216 71 449 263) (Stand 2025).
+Wer von der Reede in den Hafen will, folgt dem Ansteuerungsfahrwasser auf ganzer Länge. Für Fahrzeuge ab 100 BRZ ist ein Lotse vorgeschrieben. Er steigt innerhalb von 0,3 sm um die Ansteuerungstonne auf 36°47'16" N, 10°22'52" O an Bord und steht rund um die Uhr bereit; Tanker und Erzfrachter werden nur bei Tageslicht gelotst und dürfen nachts weder ein- noch auslaufen. Die Ankunft ist mindestens 12 Stunden vorher zu melden. Im Kanal hält man Hörwache auf UKW-Kanal 10, im Hafen gilt höchstens 5 kn. Der Hafen ist auf UKW 10, 12, 14 und 16 erreichbar, La Goulette unter +216 71 735 300 (Fax +216 71 735 812, E-Mail port.tunis-goulette@ommp.nat.tn), Radès unter +216 71 449 300 (Fax +216 71 449 263) (Stand 2025).
 
 #### Gefahren
 

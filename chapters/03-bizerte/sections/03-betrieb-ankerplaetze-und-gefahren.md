@@ -16,7 +16,7 @@ Der Abschnitt nennt Reedeankerplatz, Lotsen- und Meldepflichten und die Gefahren
 
 ## Kurzbeschreibung
 
-Reede auf 30 m östlich des Außenwellenbrechers; Lotsenpflicht über 300 BRZ, Kanal 14 oder 16, Voranmeldung 72, 48 und 24 Stunden; Fahrtbegrenzungen; abfallender Außenwellenbrecher, Trümmer an der Jetée Est, Kabel, Wracks und geringere Tiefen.
+Reede auf 30 m östlich des Außenwellenbrechers; Lotsenpflicht ab 300 BRZ, Kanal 14 oder 16, Voranmeldung 72, 48 und 24 Stunden; Fahrtbegrenzungen; abfallender Außenwellenbrecher, Trümmer an der Jetée Est, Kabel, Wracks und geringere Tiefen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,7 +34,7 @@ Große Fahrzeuge ankern auf 30 m rund 1 sm östlich des Südostendes des Außenw
 
 #### Hafenbetrieb
 
-Für Fahrzeuge über 300 BRZ ist ein Lotse vorgeschrieben; er ist auf UKW-Kanal 14 oder 16 erreichbar. Die Ankunft ist 72, 48 und 24 Stunden vorher zu melden. Große Fahrzeuge laufen durch die Südeinfahrt ein und aus. Bis zur Baie de Sebra fährt man nicht schneller, als zum sicheren Steuern nötig ist, im Goulet du Lac höchstens 8 kn. Südlich des Südostkopfs des Außenwellenbrechers, zwischen seinem Meridian und 9°58,5' O, dürfen U-Boote nicht tauchen. Die Hafenverwaltung (OMMP) erreicht man unter +216 72 433 748 oder +216 72 436 355, per Fax unter +216 72 433 686 (Stand 2025).
+Für Fahrzeuge ab 300 BRZ ist ein Lotse vorgeschrieben; er ist auf UKW-Kanal 14 oder 16 erreichbar. Die Ankunft ist 72, 48 und 24 Stunden vorher zu melden. Große Fahrzeuge laufen durch die Südeinfahrt ein und aus. Bis zur Baie de Sebra fährt man nicht schneller, als zum sicheren Steuern nötig ist, im Goulet du Lac höchstens 8 kn. Südlich des Südostkopfs des Außenwellenbrechers, zwischen seinem Meridian und 9°58,5' O, dürfen U-Boote nicht tauchen. Die Hafenverwaltung (OMMP) erreicht man unter +216 72 433 748 oder +216 72 436 355, per Fax unter +216 72 433 686 (Stand 2025).
 
 #### Gefahren
 
