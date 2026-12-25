@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: 'Thessaloniki: Zufahrt und Stadtbild'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Thessaloniki: Zufahrt und Stadtbild
 
