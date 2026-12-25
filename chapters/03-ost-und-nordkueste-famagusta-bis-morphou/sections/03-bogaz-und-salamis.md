@@ -30,7 +30,7 @@ Salamis (35°09′N 33°55′E) ist eine kleine Bucht 3 sm nordnordwestlich von 
 
 ### Boğaz
 
-Boğaz (35°18′N 33°58′E) ist eine kleine Handelsstation im Nordwesten der Bucht. Vor ihr liegt ein flacher Pier für Leichter; ein großes Getreidelager, eine Zollstation, ein Hotel und ein Fabrikschornstein stehen in der Nähe. Südöstlich von Boğaz liegt ein Ankergebiet. Hafen und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Boğaz (35°18′N 33°58′E) ist eine kleine Handelsstation im Nordwesten der Bucht. Vor ihr liegt ein flacher Pier für Leichter; ein großes Getreidelager, eine Zollstation, ein Hotel und ein Fabrikschornstein stehen in der Nähe. Südöstlich von Boğaz liegt ein Ankergebiet. Der Fischerschutzhafen zeigt Fl R 3s, 9 m, 4 sm (Stand 2025). Hafen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 ### Gastria-Bucht
 

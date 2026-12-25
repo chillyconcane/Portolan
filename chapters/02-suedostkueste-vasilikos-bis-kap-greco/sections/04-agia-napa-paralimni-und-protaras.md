@@ -30,4 +30,8 @@ Das Kap Pyla (34°56′N 33°51′E) ist der Nordosteingang der Bucht von Larnac
 
 ### Agia Napa
 
-Nahe 34°58′N 33°56′E liegt eine Marina mit kleinem Becken hinter einem gebogenen Wellenbrecher. Ihr Betriebsstand, Liegeplätze, Tiefen und Funk sind hier noch nicht beschrieben. Paralimni und Protaras an der Ostküste nördlich des Kap Greco sind hier ebenfalls noch nicht beschrieben.
+Nahe 34°58′N 33°56′E liegt eine Marina mit kleinem Becken hinter einem gebogenen Wellenbrecher. Ihr Betriebsstand, Liegeplätze, Tiefen und Funk sind nicht belegt (Stand 12/2026).
+
+### Paralimni und Protaras
+
+Hafen- und Ankerangaben für Paralimni und Protaras an der Ostküste nördlich des Kap Greco sind nicht belegt (Stand 12/2026).

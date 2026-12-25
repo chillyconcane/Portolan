@@ -36,8 +36,12 @@ Um das Kap liegt ein Sperrgebiet: Vom Melissakros Point (35°33,5′N 34°24,5�
 
 ### Kap Plakoti
 
-Das Kap Plakoti (35°34′N 34°10′E) ist ein breites Vorgebirge 22 sm südwestlich des Kap Andreas. 1,3 sm östlich liegt bei Yeni Erenköy ein kleiner Fischerhafen mit Feuer Fl(2) W 15s, 22 m, 15 sm (Stand 2025); 1,5 sm südlich stehen im Dorf Yialoussa zwei Kirchen mit Glockentürmen. Nordöstlich des Kaps liegt das Ankergebiet Nr. 3. Die Karpaz Gate Marina in diesem Küstenabschnitt ist mit Liegeplätzen, Tiefen, Funk und Abfertigung hier noch nicht beschrieben.
+Das Kap Plakoti (35°34′N 34°10′E) ist ein breites Vorgebirge 22 sm südwestlich des Kap Andreas. 1,3 sm östlich liegt bei Yeni Erenköy ein kleiner Fischerhafen mit Feuer Fl(2) W 15s, 22 m, 15 sm (Stand 2025); 1,5 sm südlich stehen im Dorf Yialoussa zwei Kirchen mit Glockentürmen. Nordöstlich des Kaps liegt das Ankergebiet Nr. 3. 
+
+### Karpaz Gate Marina
+
+Liegeplätze, Tiefen, Funk und Abfertigung der Karpaz Gate Marina in diesem Küstenabschnitt sind nicht belegt (Stand 12/2026).
 
 ### Esentepe
 
-Weiter westlich folgen das Dorf Dhavlos, 15,5 sm südwestlich des Kap Plakoti, mit Hotel und Kirche, darüber die Gipfel Ayios Photios (502 m) und die Burg Kantara (630 m). Akanthou, 8 sm westsüdwestlich von Dhavlos, hat eine Kirche mit einer großen und drei kleinen Kuppeln. 10,8 sm östlich von Kyrenia liegt die 3 m hohe Insel Khoti 0,3 sm vor der Küste. Esentepe an diesem Küstenstück mit Hafen und Liegeplätzen ist hier noch nicht beschrieben.
+Weiter westlich folgen das Dorf Dhavlos, 15,5 sm südwestlich des Kap Plakoti, mit Hotel und Kirche, darüber die Gipfel Ayios Photios (502 m) und die Burg Kantara (630 m). Akanthou, 8 sm westsüdwestlich von Dhavlos, hat eine Kirche mit einer großen und drei kleinen Kuppeln. 10,8 sm östlich von Kyrenia liegt die 3 m hohe Insel Khoti 0,3 sm vor der Küste. Hafen und Liegeplätze von Esentepe an diesem Küstenstück sind nicht belegt (Stand 12/2026).
