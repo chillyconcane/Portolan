@@ -1,0 +1,78 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-vinaros
+  - sec-03-01-ueberblick
+  - sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  - sec-04-01-ueberblick
+  - sec-04-02-sant-jordi-bis-salou
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 7abbb407e97f4d34520a7772e52a3b8e23fdf4aa
+  digests:
+    sec-01-01-ueberblick: sha256:719d685042dfc856
+    sec-02-01-ueberblick: sha256:1b7bce7962ab8b0f
+    sec-02-02-vinaros: sha256:e4bd3166026766e1
+    sec-03-01-ueberblick: sha256:76f080d7e046b449
+    sec-03-02-la-rapita-und-die-aeussere-deltakueste: sha256:250404726b31d207
+    sec-04-01-ueberblick: sha256:ea400c2e0484f049
+    sec-04-02-sant-jordi-bis-salou: sha256:1028200abdc1d76a
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-vinaros
+  - sec-03-01-ueberblick
+  - sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  - sec-04-01-ueberblick
+  - sec-04-02-sant-jordi-bis-salou
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 7abbb407e97f4d34520a7772e52a3b8e23fdf4aa
+  digests:
+    sec-01-01-ueberblick: sha256:719d685042dfc856
+    sec-02-01-ueberblick: sha256:1b7bce7962ab8b0f
+    sec-02-02-vinaros: sha256:e4bd3166026766e1
+    sec-03-01-ueberblick: sha256:76f080d7e046b449
+    sec-03-02-la-rapita-und-die-aeussere-deltakueste: sha256:250404726b31d207
+    sec-04-01-ueberblick: sha256:ea400c2e0484f049
+    sec-04-02-sant-jordi-bis-salou: sha256:1028200abdc1d76a
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-vinaros
+  - sec-03-01-ueberblick
+  - sec-03-02-la-rapita-und-die-aeussere-deltakueste
+  - sec-04-01-ueberblick
+  - sec-04-02-sant-jordi-bis-salou
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 7abbb407e97f4d34520a7772e52a3b8e23fdf4aa
+  digests:
+    sec-01-01-ueberblick: sha256:719d685042dfc856
+    sec-02-01-ueberblick: sha256:1b7bce7962ab8b0f
+    sec-02-02-vinaros: sha256:e4bd3166026766e1
+    sec-03-01-ueberblick: sha256:76f080d7e046b449
+    sec-03-02-la-rapita-und-die-aeussere-deltakueste: sha256:250404726b31d207
+    sec-04-01-ueberblick: sha256:ea400c2e0484f049
+    sec-04-02-sant-jordi-bis-salou: sha256:1028200abdc1d76a
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

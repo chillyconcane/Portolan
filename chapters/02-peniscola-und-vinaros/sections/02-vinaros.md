@@ -2,11 +2,11 @@
 id: sec-02-02-vinaros
 number: '2.2'
 title: Vinaròs, Les Cases d’Alcanar und Cargadero de Alcanar
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Vinaròs, Les Cases d’Alcanar und Cargadero de Alcanar
 

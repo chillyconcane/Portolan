@@ -2,11 +2,11 @@
 id: sec-03-02-la-rapita-und-die-aeussere-deltakueste
 number: '3.2'
 title: La Ràpita, Punta de la Banya und Cap de Tortosa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 La Ràpita, Punta de la Banya und Cap de Tortosa
 

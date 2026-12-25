@@ -2,11 +2,11 @@
 id: sec-04-02-sant-jordi-bis-salou
 number: '4.2'
 title: Cap de Sant Jordi bis Cap de Salou
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Cap de Sant Jordi bis Cap de Salou
 
