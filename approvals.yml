@@ -34,3 +34,73 @@ entries:
   by: chillyconcane
   commit: 5a8167434f6bcf1ee1240b37428c670eb3eb5f55
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: content_sha256=b8c7fbdb0311913faea8a812388f2faa5d86409c47593e09dcf6367056d9e4ae
+- kind: chapter
+  id: ch-01-gozo-und-comino
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: content_sha256=f36d9f5d9778366af462e902f0e64e67455989d698a4155f466ef8c9307f8131
+- kind: chapter
+  id: ch-02-valletta-und-grand-harbour
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: content_sha256=4ea19195dc23bdf5efb1b0732d5384acdbbbb82b46fe87eb0fc24b5fb2624897
+- kind: chapter
+  id: ch-03-marsamxett-und-msida
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: content_sha256=a1a1944b52c03490f1d740842f3f86a82f730fd4393a3f40143f5e703a31cc42
+- kind: chapter
+  id: ch-04-nordkueste-maltas
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: content_sha256=e798b4ca85c0a243bbdcafbb386a91ef15d5863a7a008d2ebe537ac4a54d4bc8
+- kind: chapter
+  id: ch-05-marsaxlokk-und-die-suedkueste
+  action: granted
+  at: '2026-12-25T20:43:25+00:00'
+  by: chat
+  commit: efc6edec556abb2bfcd90a3c0cda717cc8070d11
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
