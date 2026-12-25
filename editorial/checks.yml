@@ -1,0 +1,48 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 35a4eaf10b349bb36c0700700474149d9ebca5ec
+  digests:
+    sec-01-01-ueberblick: sha256:2e7c032e33489ca6
+    sec-02-01-ueberblick: sha256:7882f3d395aebdce
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 35a4eaf10b349bb36c0700700474149d9ebca5ec
+  digests:
+    sec-01-01-ueberblick: sha256:2e7c032e33489ca6
+    sec-02-01-ueberblick: sha256:7882f3d395aebdce
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 35a4eaf10b349bb36c0700700474149d9ebca5ec
+  digests:
+    sec-01-01-ueberblick: sha256:2e7c032e33489ca6
+    sec-02-01-ueberblick: sha256:7882f3d395aebdce
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0

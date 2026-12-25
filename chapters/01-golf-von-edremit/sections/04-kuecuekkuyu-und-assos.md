@@ -34,7 +34,7 @@ Der Ort Küçükkuyu liegt an der Nordwestseite des Golfs von Edremit. Der Hafen
 
 Laut Revierführer ist der Hafen ringsum geschützt und wird von der örtlichen Fischereigenossenschaft betrieben. Gastlieger machen mit dem Heck am Kai fest, soweit die Plätze nicht vergeben sind; Wasser und Strom gibt es am Kai, Diesel kommt mit dem Tankwagen. Im Hafengelände hat die Küstenwache eine Station. Amtliche Angaben zu Tiefen und Liegeplätzen fehlen.
 
-Küçükkuyu, Westwellenbrecher Feuer: Fl R 4s, 9 m, 3 sm (Stand 2025).
+Küçükkuyu, Westwellenbrecher Feuer: Fl.R 4 s, 9 m, 3 sm (Stand 2025).
 
 ### Assos
 

@@ -2,4 +2,18 @@
 # Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
 #   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
 #   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:23:11+00:00'
+  by: chat
+  commit: 35a4eaf10b349bb36c0700700474149d9ebca5ec
+  note: content_sha256=2e7c032e33489ca692447482fe14ac9d76086b68de336c49d68a928267f8ac37
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:23:11+00:00'
+  by: chat
+  commit: 35a4eaf10b349bb36c0700700474149d9ebca5ec
+  note: content_sha256=7882f3d395aebdce68d43dd7f16d69374388a46450f9634ec9011da2b378499a

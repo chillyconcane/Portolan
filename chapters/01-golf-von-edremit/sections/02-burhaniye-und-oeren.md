@@ -32,7 +32,7 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Boz Burun (39°26′N 26°48′E) liegt 5 sm ENE von Kız Adası an der Südseite des Golfs; der Spitze ist eine Untiefe vorgelagert. Das Feuer steht auf einem 10 m hohen weißen Metallgerüst und ist von 080° bis 292° sichtbar, also von See her über den ganzen Golf.
 
-Boz Burun Feuer: Fl W 5s, 35 m, 10 sm (Stand 2025).
+Boz Burun Feuer: Fl.W 5 s, 35 m, 10 sm (Stand 2025).
 
 ### Ören und die Burhaniye-Marina
 
@@ -40,4 +40,4 @@ Am Südostufer nahe dem Golfkopf liegt beim Ort Ören die Marina, die die Gemein
 
 Nach Angaben der Gemeinde hat die Marina 175 Plätze im Wasser und 50 an Land. Festgemacht wird an Muringleinen, jeder Platz hat Strom und Wasser; dazu kommen Sanitäranlagen, Wäscherei und eine Bewachung rund um die Uhr. Die Marina hört auf UKW-Kanal 73. Laut Revierführer ist sie im Golf der am besten ausgestattete Platz für Schiffsbedarf. Von Mai bis Oktober kommt der Wind laut Betreiber vorwiegend aus NW. Der Flughafen Edremit liegt etwa 10 km entfernt. Tiefen in der Einfahrt und im Becken sind nicht belegt.
 
-Burhaniye-Marina, Westmolenkopf Feuer: Fl G 3s (Stand 2025; Höhe und Tragweite nicht verzeichnet).
+Burhaniye-Marina, Westmolenkopf Feuer: Fl.G 3 s (Stand 2025; Höhe und Tragweite nicht verzeichnet).

@@ -16,7 +16,7 @@ Den Ankerplatz vor Akçay, Kara Burnu und Altınoluk an der Nordseite des Golfs 
 
 ## Kurzbeschreibung
 
-Ankerplatz 13 bis 31 m Schlick etwa 0,8 sm SW von Akçay; Kara Burnu mit Feuer; Altınoluk mit Wellenbrecherfeuer; Häfen nicht beschrieben.
+Ankerplatz 13 bis 31 m Schlick etwa 0,8 sm SW von Akçay; Kara Burnu mit Feuer; Altınoluk mit Wellenbrecherfeuer; Häfen nicht belegt (Stand 12/2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -28,16 +28,16 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 ### Akçay
 
-Das Dorf Akçay liegt am Nordostufer des Golfkopfs. Ein guter Ankerplatz auf 13 bis 31 m über Schlick liegt etwa 0,8 sm SW des Ortes. Hafen und Liegeplätze sind hier noch nicht beschrieben.
+Das Dorf Akçay liegt am Nordostufer des Golfkopfs. Ein guter Ankerplatz auf 13 bis 31 m über Schlick liegt etwa 0,8 sm SW des Ortes. Hafen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Kara Burnu
 
 Die Spitze Kara Burnu liegt am Nordufer des Golfs zwischen Altınoluk und Akçay und trägt ein Feuer.
 
-Kara Burnu Feuer: Fl(3) W 10s, 14 m, 12 sm (Stand 2025).
+Kara Burnu Feuer: Fl(3)W 10 s, 14 m, 12 sm (Stand 2025).
 
 ### Altınoluk
 
-Der Ort Altınoluk liegt am Nordufer des Golfs unter dem Kaz Dağı. Der Hafen hat einen Wellenbrecher mit Feuer; Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Altınoluk liegt am Nordufer des Golfs unter dem Kaz Dağı. Der Hafen hat einen Wellenbrecher mit Feuer; Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
-Altınoluk, Wellenbrecher Feuer: F R, 10 m, 3 sm (Stand 2025).
+Altınoluk, Wellenbrecher Feuer: F.R, 10 m, 3 sm (Stand 2025).
