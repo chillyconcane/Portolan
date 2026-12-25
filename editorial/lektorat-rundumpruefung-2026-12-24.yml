@@ -6,7 +6,8 @@ befunde:
   schweregrad: mittel
   befund: '1.1 Mytilini: Ausführlichkeit „strecken“: Wichtigster Hafen des Bandes, aber ohne Angaben zu Wetterschutz im Südhafen, Versorgung (Wasser, Strom, Treibstoff) und Gastliegeplätzen der Marina; Ansteuerung, Regeln und Formalitäten sind vorhanden.'
   richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenamts- und Marinaverzeichnisquellen ergänzen, nie Fülltext; fehlt die Quelle, „nicht belegt (Stand 12/2026)“ setzen und als „knapp, Quellen ausgeschöpft“ vermerken. Danach nur 1.1 erneut Struktur.'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Versorgung der Marina nach Betreiber (Setur Marinas, 2026) ergänzt; Kraftstoff und Wetterschutz im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Pub. 132 ohne Angaben). Ausführlichkeit jetzt „knapp, Quellen ausgeschöpft“.'
 - id: b-002
   abschnitt: sec-04-01-ueberblick
   art: aufbau
