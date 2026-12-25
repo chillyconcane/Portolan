@@ -22,6 +22,8 @@ Inselchen Petra mit Felsen 3,5 m; Gavathas mit Feuer und Flachwasser; Kap Fourni
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.8, S. 297, und Abschn. 20.16, S. 301. Feuer Pub. 113 (Nov. 2025) Nr. 19748, 19754. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Kap Fournia). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.8, 20.16. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 19748 geprüft; für das Kap kein Eintrag (geprüft). Passierabstand und Strom nicht belegt; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Petra
@@ -34,7 +36,7 @@ Das felsige Inselchen Gavathas liegt etwa 0,8 sm vor der Küste, 6 sm westsüdwe
 
 ### Kap Fournia
 
-Kap Fournia (Ordymnos), 5 sm westlich von Gavathas, ist das Nordwestende der klippigen Nordwestküste.
+Kap Fournia (Ordymnos, 39°18′N 25°55′E), 5 sm westlich von Gavathas, ist das Nordwestende der klippigen, steilen Nordwestküste. Mit Baba Burnu an der türkischen Küste bildet es die westliche Einfahrt des Muselim-Kanals. Das Kap ist nicht befeuert; das nächste Feuer steht auf Gavathas.
 
 ### Makris Gialos
 
