@@ -16,7 +16,7 @@ Didim nennen und die Küste nördlich des Golfs von Güllük bis zur Mündung de
 
 ## Kurzbeschreibung
 
-Didim mit Marina noch nicht beschrieben, Grenzhafen; Menderes Burnu 7 sm nördlich von Tekağaç Burnu, niedrig und sumpfig mit Flussmündung; flache Küste mit Lagunen bis Samsun Dağı.
+Didim: Marina nicht belegt (Stand 12/2026), Grenzhafen; Menderes Burnu 7 sm nördlich von Tekağaç Burnu, niedrig und sumpfig mit Flussmündung; flache Küste mit Lagunen bis Samsun Dağı.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,7 +26,7 @@ Didim mit Marina noch nicht beschrieben, Grenzhafen; Menderes Burnu 7 sm nördli
 
 ### Didim
 
-Der Ort Didim liegt nordöstlich von Tekağaç Burnu an der Nordseite der Einfahrt zum Golf von Güllük. Er ist Grenzhafen für die Einreise in die Türkei. Hafen, Marina, Liegeplätze und Abfertigung sind hier noch nicht beschrieben.
+Der Ort Didim liegt nordöstlich von Tekağaç Burnu an der Nordseite der Einfahrt zum Golf von Güllük. Er ist Grenzhafen für die Einreise in die Türkei. Hafen, Marina, Liegeplätze und Abfertigung sind nicht belegt (Stand 12/2026).
 
 ### Menderes Burnu
 

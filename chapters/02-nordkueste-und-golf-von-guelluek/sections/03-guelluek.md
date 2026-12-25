@@ -16,7 +16,7 @@ Den Golf von Asın mit dem Ort und Hafen Güllük, der Burg und den Feuern besch
 
 ## Kurzbeschreibung
 
-Bucht an der Ostseite des Golfs, von Hügeln geschützt; Burg auf einem Vorsprung im Scheitel; Güllük an einer kleinen Bucht im SE; Erzpier 150 m für 8,5 m Tiefgang; İncegöl Burnu und weitere Feuer; Marina noch nicht beschrieben.
+Bucht an der Ostseite des Golfs, von Hügeln geschützt; Burg auf einem Vorsprung im Scheitel; Güllük an einer kleinen Bucht im SE; Erzpier 150 m für 8,5 m Tiefgang; İncegöl Burnu und weitere Feuer; Marina nicht belegt (Stand 12/2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,6 +26,6 @@ Bucht an der Ostseite des Golfs, von Hügeln geschützt; Burg auf einem Vorsprun
 
 ### Güllük
 
-Der Golf von Asın (Asen, 37°12′N 27°32′E) schneidet in die Ostseite des Golfs von Güllük ein und ist von den umgebenden Hügeln geschützt. Seine nordwestliche Einfahrtsspitze İncegöl Burnu (37°14′N 27°30′E) ist ein Sporn, der 0,7 sm ENE seines Endes auf 196 m ansteigt; auf ihr steht das Feuer auf einem auffälligen Turm. Auf dem Gipfel eines Vorsprungs im Scheitel steht eine auffällige Burg. Das Dorf Güllük liegt an der Nordostseite einer kleinen Bucht an der Südostseite des Golfs von Asın. Vom Scheitel dieser Bucht reicht ein Tiefwasserpier zum Erzverladen 150 m nach NW; dort werden Schiffe bis 8,5 m Tiefgang abgefertigt. Marina, Liegeplätze und Versorgung für Yachten sind hier noch nicht beschrieben.
+Der Golf von Asın (Asen, 37°12′N 27°32′E) schneidet in die Ostseite des Golfs von Güllük ein und ist von den umgebenden Hügeln geschützt. Seine nordwestliche Einfahrtsspitze İncegöl Burnu (37°14′N 27°30′E) ist ein Sporn, der 0,7 sm ENE seines Endes auf 196 m ansteigt; auf ihr steht das Feuer auf einem auffälligen Turm. Auf dem Gipfel eines Vorsprungs im Scheitel steht eine auffällige Burg. Das Dorf Güllük liegt an der Nordostseite einer kleinen Bucht an der Südostseite des Golfs von Asın. Vom Scheitel dieser Bucht reicht ein Tiefwasserpier zum Erzverladen 150 m nach NW; dort werden Schiffe bis 8,5 m Tiefgang abgefertigt. Marina, Liegeplätze und Versorgung für Yachten sind nicht belegt (Stand 12/2026).
 
-İncegöl Burnu Feuer: Fl W 3s, 13 m, 10 sm. Karaburun Feuer: Fl R 5s, 18 m, 5 sm. Yılan Ada Feuer: Fl G 5s, 14 m, 7 sm. Güllük Feuer: Fl(2) W 5s, 14 m, 18 sm. Nordostmolenkopf Feuer: Fl(2) Y 8s, 9 m, 5 sm (Stand 2025).
+İncegöl Burnu Feuer: Fl.W 3 s, 13 m, 10 sm. Karaburun Feuer: Fl.R 5 s, 18 m, 5 sm. Yılan Ada Feuer: Fl.G 5 s, 14 m, 7 sm. Güllük Feuer: Fl(2)W 5 s, 14 m, 18 sm. Nordostmolenkopf Feuer: Fl(2)Y 8 s, 9 m, 5 sm (Stand 2025).

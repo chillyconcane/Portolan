@@ -30,7 +30,7 @@ Der große Golf von Güllük (Mandalya Körfezi, 37°15′N 27°20′E) öffnet 
 
 **Vorsicht:** Der 6 m hohe, auffällige Felsen Wreck Rock (Gemitaşı) liegt 1,3 sm NNE von Ince Burnu und ist von unreinem Grund umgeben; er ist die nördlichste und äußerste Gefahr hier. Östlich von 27°19,5′E liegen im Golf zahlreiche Fischzuchtanlagen.
 
-Gemitaşı Feuer: Iso W 3s, 12 m, 7 sm (Stand 2025).
+Gemitaşı Feuer: Iso.W 3 s, 12 m, 7 sm (Stand 2025).
 
 ### Tekağaç Burnu
 
@@ -38,7 +38,7 @@ Tekağaç Burnu (37°21′N 27°13′E), die nordwestliche Einfahrtsspitze des G
 
 **Vorsicht:** Um Tekağaç Burnu liegt ein militärisches Sperrgebiet; die Einfahrt ist verboten (Stand 2026).
 
-Tekağaç Burnu Feuer: Fl W 15s, 15 m, 10 sm (Stand 2025).
+Tekağaç Burnu Feuer: Fl.W 15 s, 15 m, 10 sm (Stand 2025).
 
 ### Akbük
 
@@ -46,4 +46,4 @@ Die Bucht Akbük (Akbük Limanı, 37°21′N 27°21′E) schneidet in das Norduf
 
 **Vorsicht:** An der Küste der Bucht liegt ein kleines Marinesperrgebiet, in das kein Fahrzeug einfahren darf; seine Grenzen zeigt die Seekarte (Stand 2026).
 
-Panayır Adası Feuer: Fl(3) W 15s, 35 m, 10 sm (Stand 2025).
+Panayır Adası Feuer: Fl(3)W 15 s, 35 m, 10 sm (Stand 2025).
