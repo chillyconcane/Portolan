@@ -55,3 +55,66 @@ entries:
   by: chillyconcane
   commit: f02cfca0cce9d333d27b4820c16584c287d28c53
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=0c2e54ed3f804779686e85230cb246a9a6bf0dc5f342d7ee8154bf5323b89f8d
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: content_sha256=4dfadf2d318daa70900d5142a524f2dd9472f8f83c43fc598e8560c5897dce14
+- kind: section
+  id: sec-01-02-tourlis-und-aeussere-warteflaechen
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: content_sha256=4bfffa842a981d4074f0f4fedc853c890a605b2abd38b49453c99b501f5941c2
+- kind: chapter
+  id: ch-01-mesolongi
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: content_sha256=2fe270171b6905c9e543e4c31ee79960ad489bd6dcb68db59d2b1b4c20731791
+- kind: section
+  id: sec-02-02-wetter-strom-und-reede
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: content_sha256=1fd56d9aecece27ac43496939ea1a8e32b26841dab32d748d3bdd297567bf61a
+- kind: chapter
+  id: ch-02-patras
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: content_sha256=3d24383fbc286790c71f77801c6922ecc8a0c015539d84e6023a1369f7a705ac
+- kind: section
+  id: sec-03-02-verkehrsregelung-und-faehren
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: content_sha256=83ac753fa23f50545c3cc6afc64e7798ee08897a8fc5600d426028dda9cb2f54
+- kind: chapter
+  id: ch-03-die-meerenge-von-rio-antirrio
+  action: granted
+  at: '2026-12-25T16:17:04+00:00'
+  by: chat
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

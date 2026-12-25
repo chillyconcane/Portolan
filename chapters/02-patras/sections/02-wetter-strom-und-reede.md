@@ -2,11 +2,11 @@
 id: sec-02-02-wetter-strom-und-reede
 number: '2.2'
 title: 'Golf von Patras: Wind, Strom und Reede'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Golf von Patras: Wind, Strom und Reede
 
@@ -36,7 +36,7 @@ Im Golf weht neun Monate im Jahr vorherrschend Nordost. Im Sommer kommt gelegent
 
 #### Strom
 
-Am Südufer setzt ein Gegenstrom entgegen der Windrichtung, je nach Wind auf Patras zu oder von Patras weg. Südwestlich von Kap Araxos läuft der Strom mit 0,2 bis 0,4 kn ungefähr nach Nordwest, zwischen den Inseln stärker. Um Kap Araxos selbst erzeugt fast nur der Wind den Strom: Bei frischem Nordost setzt er mit 1,5 kn oder mehr nach West, bei Nordwest nach Ost.
+Am Südufer setzt ein Gegenstrom entgegen der Windrichtung, je nach Wind auf Patras zu oder von Patras weg. Südwestlich von Kap Araxos läuft der Strom mit 0,2 bis 0,4 kn ungefähr nach Nordwest, in den Durchfahrten zwischen den vorgelagerten Inseln stärker. Um Kap Araxos selbst erzeugt fast nur der Wind den Strom: Bei frischem Nordost setzt er mit 1,5 kn oder mehr nach West, bei Nordwest nach Ost.
 
 Der Tidenhub vor Patras beträgt bei Springzeit nur 0,5 m. Der Gezeitenstrom erreicht höchstens 0,5 kn und setzt meist bei Ebbe nach Südwest, bei Flut nach Nordost. Bei starkem Nordost kann vor dem Hafen gelegentlich ein kräftiger Strom gegen den Wind setzen.
 

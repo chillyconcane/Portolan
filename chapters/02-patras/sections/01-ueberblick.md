@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Araxos, Südufer und Patras
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Araxos, Südufer und Patras
 
@@ -48,7 +48,7 @@ Feuer (Stand 2025): Lakkopetra Fl.Y 3 s, Feuerhöhe 6 m, Tragweite 3 sm; Kato Ac
 
 ### Patras
 
-Die Stadt liegt am Südufer und ist von See aus gut auszumachen. Vor ihr liegen zwei große Hafenanlagen mit mehreren Becken, geschützt durch einen langen, frei liegenden Wellenbrecher. Man läuft direkt aus dem Golf an und fährt nördlich oder südlich um den jeweiligen Wellenbrecher ein. Die Hafengesellschaft unterscheidet Nordhafen und Südhafen und nennt eine Marina im Stadtzentrum. Die Handelskais für Stückgut, Ro-Ro-, Fähr- und Containerschiffe haben 6,5 bis 12 m Wassertiefe; sie sind kein Liegeplatzplan für Yachten. Eine ausgedehnte Marina mit eigenem Wellenbrecher liegt dicht nördlich des Haupthafens. Liegeplätze, Tiefen und Versorgung der Marina sind nicht belegt (Stand 12/2026).
+Die Stadt liegt am Südufer und ist von See aus gut auszumachen. Vor ihr liegen zwei große Hafenanlagen mit mehreren Becken, geschützt durch einen langen, frei liegenden Wellenbrecher. Man läuft direkt aus dem Golf an und fährt nördlich oder südlich um den jeweiligen Wellenbrecher ein. Die Hafengesellschaft unterscheidet Nordhafen und Südhafen. Die Handelskais für Stückgut, Ro-Ro-, Fähr- und Containerschiffe haben 6,5 bis 12 m Wassertiefe; sie sind kein Liegeplatzplan für Yachten. Die ausgedehnte Marina mit eigenem Wellenbrecher liegt dicht nördlich des Haupthafens und damit am Stadtzentrum. Liegeplätze, Tiefen und Versorgung der Marina sind nicht belegt (Stand 12/2026).
 
 Feuer (alle Stand 2025): Wellenbrecherkopf Fl.G 5 s, Feuerhöhe 9 m, Tragweite 8 sm; Astingos-Pier Fl.R 5 s, Feuerhöhe 10 m, Tragweite 8 sm; Kalavryta-Mole Fl.G 1,5 s, Feuerhöhe 8 m, Tragweite 3 sm; Agios-Andreas-Mole Fl.G 6 s, Feuerhöhe 8 m, Tragweite 10 sm; Knick des frei liegenden Wellenbrechers Fl.G 1,5 s, Feuerhöhe 4 m, Tragweite 3 sm.
 

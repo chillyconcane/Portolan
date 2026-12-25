@@ -4,36 +4,43 @@ befunde:
   abschnitt: sec-01-02-tourlis-und-aeussere-warteflaechen
   art: aufbau
   schweregrad: gering
-  befund: 'Am Ende von 1.2 (unter „Krioneri“) stehen die buchweiten Absätze „Redaktionsstand“ und „Positionsangaben dienen der räumlichen Zuordnung“. Sie betreffen den ganzen Band, nicht Krioneri.'
+  befund: Am Ende von 1.2 (unter „Krioneri“) stehen die buchweiten Absätze „Redaktionsstand“ und „Positionsangaben dienen der räumlichen Zuordnung“. Sie betreffen den ganzen Band, nicht Krioneri.
   richtung: 'In Vorwort oder Quellenverzeichnis des Bandes verlegen (Stelle: 1.2, letzte zwei Absätze).'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: bandweite Absätze aus 1.2 entfernt; stehen im Grundlagenband 1.2.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: mittel
-  befund: 'Lage der Marina Patras widersprüchlich: Die Hafengesellschaft nennt eine Marina „im Stadtzentrum“, der Text (nach Pub. 132) setzt sie „dicht nördlich des Haupthafens“. Beide Sätze stehen im Absatz „Patras“ nebeneinander ohne Erklärung.'
-  richtung: 'Prüfen, ob eine oder zwei Marinas gemeint sind (Hafengesellschaft, Pub. 132 Abschn. 7.17); dann Formulierung angleichen (Q8.4).'
-  frage: 'Gibt es in Patras eine Marina im Zentrum und eine nördlich des Haupthafens, oder dieselbe Anlage?'
-  status: offen
+  befund: 'Lage der Marina Patras widersprüchlich: Die Hafengesellschaft nennt eine Marina „im Stadtzentrum“, der Text (nach Pub. 132) setzt sie „dicht nördlich des Haupthafens“. Beide Sätze stehen im Absatz
+    „Patras“ nebeneinander ohne Erklärung.'
+  richtung: Prüfen, ob eine oder zwei Marinas gemeint sind (Hafengesellschaft, Pub. 132 Abschn. 7.17); dann Formulierung angleichen (Q8.4).
+  frage: Gibt es in Patras eine Marina im Zentrum und eine nördlich des Haupthafens, oder dieselbe Anlage?
+  status: erledigt
+  quelle: 'A.4 25.12.2026: eine Marina: Pub. 132 (2026) 7.17 „close N of the main harbor“ und Hafengesellschaft „Stadtzentrum“ beschreiben dieselbe Anlage; zu einem Satz zusammengeführt.'
 - id: b-003
   abschnitt: sec-02-02-wetter-strom-und-reede
   art: sprache
   schweregrad: gering
-  befund: 'Im Absatz „Strom“ steht „zwischen den Inseln stärker“; im Abschnitt wird keine Inselgruppe genannt, der Bezug ist unklar.'
-  richtung: 'Inseln benennen (Quelle Pub. 132 Abschn. 7.15) oder Halbsatz streichen.'
-  status: offen
+  befund: Im Absatz „Strom“ steht „zwischen den Inseln stärker“; im Abschnitt wird keine Inselgruppe genannt, der Bezug ist unklar.
+  richtung: Inseln benennen (Quelle Pub. 132 Abschn. 7.15) oder Halbsatz streichen.
+  status: erledigt
+  quelle: 'A.4 25.12.2026: nach Pub. 132 (2026) 7.15 „in the passages between the islands“ präzisiert.'
 - id: b-004
   abschnitt: sec-03-02-verkehrsregelung-und-faehren
   art: sprache
   schweregrad: gering
-  befund: 'Im Absatz „Meldepflicht“ erscheint nach „Rio Traffic“ und „Patrai Traffic“ plötzlich „die Verkehrszentrale Antirrio“ (Küstenwache, Kanäle 14 und 13). Unklar, ob es dieselbe Stelle wie Rio Traffic ist.'
-  richtung: 'Zuordnung erklären („dieselbe Stelle unter dem Namen der Küstenwache“) oder trennen; Quelle HCG VTS (Abruf 04.12.2026) prüfen.'
-  frage: 'Ist „Verkehrszentrale Antirrio“ dieselbe Stelle wie „Rio Traffic“?'
-  status: offen
+  befund: Im Absatz „Meldepflicht“ erscheint nach „Rio Traffic“ und „Patrai Traffic“ plötzlich „die Verkehrszentrale Antirrio“ (Küstenwache, Kanäle 14 und 13). Unklar, ob es dieselbe Stelle wie Rio Traffic
+    ist.
+  richtung: Zuordnung erklären („dieselbe Stelle unter dem Namen der Küstenwache“) oder trennen; Quelle HCG VTS (Abruf 04.12.2026) prüfen.
+  frage: Ist „Verkehrszentrale Antirrio“ dieselbe Stelle wie „Rio Traffic“?
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Zuordnung erklärt: Verkehrszentrale Antirrio der Küstenwache = Rio Traffic (Steno Riou-Antirriou VTS, Pub. 132 7.20).'
 - id: b-005
   abschnitt: sec-01-02-tourlis-und-aeussere-warteflaechen
   art: aufbau
   schweregrad: gering
-  befund: 'Das Ankergebiet 3,5 sm westlich von Kap Antirrio steht unter „Krioneri“, gehört aber nicht zum Ort Krioneri.'
-  richtung: 'Eigene Zwischenüberschrift oder Anschluss an „Kap Evinos“/Krioneri mit klarem Bezug (Q8.4).'
-  status: offen
+  befund: Das Ankergebiet 3,5 sm westlich von Kap Antirrio steht unter „Krioneri“, gehört aber nicht zum Ort Krioneri.
+  richtung: Eigene Zwischenüberschrift oder Anschluss an „Kap Evinos“/Krioneri mit klarem Bezug (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Bezug geklärt: Ankergebiet außerhalb der Bucht von Krioneri vor der Meerenge.'
