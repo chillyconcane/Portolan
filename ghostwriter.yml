@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Korfu und die Küste von Epirus: Straße von Korfu, Kerkyra und Gouvia, Nord- und Westküste, Südkorfu mit Lefkimmi, Igoumenitsa und Syvota, Parga.'
-  description: 'Korfu und die Küste von Epirus: Kapitel 1 – Die Straße von Korfu; Kapitel 2 – Kerkyra-Stadt und Gouvia; Kapitel 3 – Nord- und Westküste Korfus; Kapitel 4 – Südkorfu und Lefkimmi; Kapitel 5 – Igoumenitsa und Syvota; Kapitel 6 – Parga. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description: 'Der Band führt durch die Straße von Korfu zwischen der Insel und der Festlandküste von Epirus. Er beschreibt die südliche Einfahrt bei Kap Asprokavos und der Insel Syvota, die nördliche Enge vor der albanischen Küste und den Verkehrsdienst mit seinen Meldepflichten. Es folgen Kerkyra mit Hafen, Lotsen und Hindernissen, die Marina Gouvia und die Bucht von Ipsos, die Nord- und Westküste Korfus mit Kassiopi, Kap Arilla und den Inseln Mathraki, Othonoi und Erikousa, Südkorfu mit Lefkimmi und dem Küstenbogen bis Garitsa sowie auf dem Festland Igoumenitsa, Sagiada, Syvota und Parga mit den Nachbarbuchten. Feuer sind mit Kennung und Stand angegeben; Sperrgebiete, Liegeplätze und Verkehrsregeln sind vor der Fahrt zu prüfen. Wind, Strom und Formalitäten behandeln die Reviergrundlagen.'
   target_audience: 'Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Die Straße von Korfu
     path: chapters/01-die-strasse-von-korfu
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -102,7 +102,7 @@ structure:
     public: true
     title: Kerkyra-Stadt und Gouvia
     path: chapters/02-kerkyra-stadt-und-gouvia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -120,7 +120,7 @@ structure:
     public: true
     title: Nord- und Westküste Korfus
     path: chapters/03-nord-und-westkueste-korfus
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -138,7 +138,7 @@ structure:
     public: true
     title: Südkorfu und Lefkimmi
     path: chapters/04-suedkorfu-und-lefkimmi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -152,7 +152,7 @@ structure:
     public: true
     title: Igoumenitsa und Syvota
     path: chapters/05-igoumenitsa-und-syvota
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -166,7 +166,7 @@ structure:
     public: true
     title: Parga
     path: chapters/06-parga
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false

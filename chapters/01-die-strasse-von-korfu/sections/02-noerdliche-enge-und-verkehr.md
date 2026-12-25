@@ -2,11 +2,11 @@
 id: sec-01-02-noerdliche-enge-und-verkehr
 number: '1.2'
 title: Nördliche Enge und Verkehr
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Nördliche Enge und Verkehr
 
@@ -26,8 +26,6 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Im Nordteil verengt sich die Straße bei Kep i Skales auf der albanischen Seite. Auf der griechischen Seite liegt die weißliche Insel Peristerai bei 39°48′N, 19°58′E. Etwa 0,5 sm östlich davon liegt Barketa, ein fast überspülter Felsen auf einer Bank. Die NGA beschreibt außerdem ein Sperrgebiet entlang der Nordostküste Korfus und weitere militärische Beschränkungen auf der gegenüberliegenden Küste. Deren damalige Darstellung ist keine heutige Einlaufgenehmigung.
+Im Nordteil verengt sich die Straße bei Kep i Skales auf der albanischen Seite am stärksten. Auf der griechischen Seite liegt 2,4 sm nordnordwestlich davon die kleine, weißliche Insel Peristerai (39°48′N 19°58′E). Ein 10 m hohes Bauwerk trägt ihr Feuer: Fl.R 5 s, Feuerhöhe 23 m, Tragweite 8 sm (Stand 2025). Etwa 0,5 sm östlich der Insel liegt Barketa, ein fast überspülter Felsen auf einer Bank.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Entlang der Nordostküste Korfus zwischen der Bucht von Ipsos und Kap Agia Aikaterini liegt ein Sperrgebiet, das nur mit Genehmigung der Marine befahren werden darf (Abschnitt 3.3). Auf der Festlandseite gilt das Gleiche für die Küste zwischen der Insel Prasoudhi und der Bucht Ftelias an der albanischen Grenze (Abschnitt 5.2). Die Grenzen beider Gebiete stehen in der Seekarte.

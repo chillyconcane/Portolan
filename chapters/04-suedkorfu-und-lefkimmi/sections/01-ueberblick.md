@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Asprokavos und Lefkimmi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Asprokavos und Lefkimmi
 
@@ -28,6 +28,8 @@ Ergänzung aus Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025),
 
 ## Manuskript
 
-Asprokavos bildet die südöstliche Spitze Korfus mit hohen weißen Kliffs. Untiefen reichen rund 2,3 sm nach Osten und Südosten. Das Kap Lefkimmi liegt 6,3 sm nordnordwestlich davon und bildet das Nordende einer niedrigen sandigen Halbinsel, die sich aus See nur schwer abhebt. Die offene Bucht zwischen Lefkimmi und Voukari bezeichnet die NGA als guten Ankerraum auf 28–31 m; die Eignung gilt für den beschriebenen Quellenstand und die jeweilige Wetterlage.
+Kap Asprokavos (39°22′N 20°07′E) ist die Südostspitze Korfus und fällt mit hohen weißen Kliffs ab. Untiefen reichen rund 2,3 sm nach Osten und Südosten.
 
-Vor der Südküste Korfus westlich von Asprokavos liegt nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) ein Übungsgebiet der Marine für Minenkriegführung. Es wird nur zeitweise genutzt; Übungen werden 48 Stunden vorher bekanntgemacht. Die Grenzen stehen in der aktuellen Seekarte.
+Kap Lefkimmi liegt 6,3 sm nordnordwestlich davon. Es ist das Nordende einer niedrigen, sandigen Halbinsel, die sich von See aus nur schwer abhebt. Die kleine, offene Bucht zwischen Kap Lefkimmi und Kap Voukari, 3,5 sm westlich, bietet einen sehr guten Ankerplatz auf 28 bis 31 m.
+
+Vor der Südküste Korfus westlich von Kap Asprokavos liegt ein Übungsgebiet der Marine für Minenkriegführung. Es wird nur zeitweise genutzt; Übungen werden 48 Stunden vorher bekanntgemacht. Die Grenzen stehen in der Seekarte.

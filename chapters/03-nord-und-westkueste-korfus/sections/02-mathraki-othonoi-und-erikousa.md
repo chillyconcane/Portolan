@@ -2,11 +2,11 @@
 id: sec-03-02-mathraki-othonoi-und-erikousa
 number: '3.2'
 title: Mathraki, Othonoi und Erikousa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Mathraki, Othonoi und Erikousa
 
@@ -28,6 +28,16 @@ Ergänzung aus der 17. Aufl. 2026 am 15.12.2026 (Quellenabgleich Q6-ION-1, Issue
 
 ## Manuskript
 
-Mathraki ist stellenweise bis 1,5 sm vor der Küste von unreinem Grund umgeben. Eine abgesetzte Stelle mit 3,2 m liegt etwa 1,7 sm nordwestlich seines Nordendes. Die NGA rät ohne Ortskenntnis von der Durchfahrt zwischen Mathraki und Korfu ab. Othonoi hat im Westen steile Kliffs, Erikousa hohe Nord- und Westufer; beide Inseln besitzen vorgelagerte Gefahren bis etwa 1 sm Abstand. Unterseekabel verbinden die Inseln mit Korfu.
+### Mathraki
 
-Vor der Nord- und der Südostküste von Othonoi sind nach der Ausgabe 2026 der Pub. 132 Flächen für Wasserflugzeuge eingerichtet. Dort nicht ankern und bei Flugbetrieb Abstand halten.
+Mathraki, 155 m hoch, ist stellenweise bis 1,5 sm vor der Küste von unreinem Grund umgeben. Eine abgesetzte Stelle mit 3,2 m liegt etwa 1,7 sm nordwestlich des Nordendes. Die 28 m hohe Insel Trachia liegt auf einer Bank 1 sm südwestlich von Kap Sakki, der Nordspitze. Ohne Ortskenntnis fährt man nicht zwischen Mathraki und der Nordwestküste Korfus hindurch.
+
+### Othonoi
+
+Die bewaldete Insel liegt 7 sm nordwestlich von Mathraki und steigt im Nordwesten auf 315 m, im Südwesten auf 393 m; ihre Westseite fällt steil ab. Nahe Kap Kastri, der Nordostspitze, steht auf einem 10 m hohen Bauwerk das Feuer Fl.W 10 s, Feuerhöhe 103 m, Tragweite 18 sm; die Südspitze zeigt Fl(2)W 6 s, Feuerhöhe 21 m, Tragweite 6 sm, der Hafen Avlaki Fl.R 3 s, Feuerhöhe 7 m, Tragweite 3 sm (alle Stand 2025). Etwa 2,5 sm nordnordöstlich von Kap Kastri liegt eine Untiefe mit 11 m. Vor der Nord- und der Südostküste sind Flächen für Wasserflugzeuge eingerichtet; dort ankert man nicht und hält bei Flugbetrieb Abstand.
+
+### Erikousa
+
+Erikousa, 121 m hoch, liegt 7,5 sm nordnordöstlich von Mathraki; Nord- und Westseite sind hohe Kliffs. Nahe der Ostspitze, auf Kap Potamopoulo, steht das Feuer Fl(3)W 15 s, Feuerhöhe 49 m, Tragweite 6 sm (Stand 2025).
+
+Othonoi und Erikousa sind von Gefahren umgeben, die stellenweise bis 1 sm seewärts reichen. Unterwasserkabel verbinden die Nordwestküste Korfus mit den vorgelagerten Inseln. Liegeplätze und Versorgung auf den drei Inseln sind nicht belegt (Stand 12/2026).

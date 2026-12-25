@@ -6,60 +6,70 @@ befunde:
   schweregrad: wesentlich
   befund: 'Ausführlichkeit „strecken“: Kerkyra Hafen ohne Liegeplätze, Marina, Versorgung, Formalitäten.'
   richtung: 'Schreibauftrag mit Recherche (Q8.4): belegbare Angaben ergänzen oder „nicht belegt (Stand 12/2026)“ kennzeichnen.'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.1 neu gefasst nach Pub. 132 (2026) 8.24/8.25 und Pub. 113: Landmarken, Hafen, Kais, Hafenfeuer, Mandraki, Lotsenpflicht (Yachten ab 500 BRZ), Verweis Gouvia; Yachtliegeplätze
+    nach E11 nicht belegt.'
 - id: b-002
   abschnitt: sec-03-03-nord-und-nordostkueste
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit „strecken“: Kassiopi, Bolana ohne Hafen, Liegeplätze, Versorgung.'
-  richtung: 'Belegbare Angaben ergänzen oder kennzeichnen (Q8.4).'
-  status: offen
+  richtung: Belegbare Angaben ergänzen oder kennzeichnen (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Kassiopi/Bolana: Pub. 132 8.26 ausgeschöpft (nach A6.3 im Text); Hafen und Liegeplätze nach E11 gekennzeichnet. Knapp, Quellen ausgeschöpft.'
 - id: b-003
   abschnitt: sec-05-02-hafenbecken-und-syvota
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit „strecken“: Igoumenitsa Liegeplätze und Formalitäten, Syvota-Buchten fehlen.'
-  richtung: 'Belegbare Angaben ergänzen oder kennzeichnen (Q8.4).'
-  status: offen
+  richtung: Belegbare Angaben ergänzen oder kennzeichnen (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Igoumenitsa und Syvota: Pub. 132 8.27/8.28 ausgeschöpft (A6.3), Liegeplätze/Formalitäten und Syvota-Buchten nach E11 gekennzeichnet. Knapp, Quellen ausgeschöpft.'
 - id: b-004
   abschnitt: sec-06-01-ueberblick
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit „strecken“: Parga ohne Pier, Liegeplätze, Versorgung.'
-  richtung: 'Belegbare Angaben ergänzen oder kennzeichnen (Q8.4).'
-  status: offen
+  richtung: Belegbare Angaben ergänzen oder kennzeichnen (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Parga: Pub. 132 8.20 ausgeschöpft (A6.3), Liegeplätze nach E11 gekennzeichnet. Knapp, Quellen ausgeschöpft.'
 - id: b-005
   abschnitt: book
   art: sprache
   schweregrad: gering
-  befund: 'Fast jeder Abschnitt schließt mit einem Vorbehaltssatz nach dem Muster „ist keine aktuelle …“ oder „ersetzt … nicht“ (1.2, 2.1, 2.2, 3.3, 5.1, 5.2, 6.2).'
-  richtung: 'Beim Neufassen in den Fließtext ziehen oder je Kapitel bündeln.'
-  status: offen
+  befund: Fast jeder Abschnitt schließt mit einem Vorbehaltssatz nach dem Muster „ist keine aktuelle …“ oder „ersetzt … nicht“ (1.2, 2.1, 2.2, 3.3, 5.1, 5.2, 6.2).
+  richtung: Beim Neufassen in den Fließtext ziehen oder je Kapitel bündeln.
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Vorbehalts- und Quellensätze am Absatzende in 1.1, 1.2, 2.1, 2.3, 3.1, 3.2, 4.1, 5.1, 6.2 durch Neufassung entfernt.'
 - id: b-006
   abschnitt: sec-06-02-aussenreede-und-benachbarte-kueste
   art: aufbau
   schweregrad: gering
-  befund: 'Fanari-Ankerstelle (18 m, Sommer, Pub. 132 Abschn. 8.20) fehlt, Fanari nur als Ortsname.'
-  richtung: 'Ankerstelle ergänzen (Q8.4).'
-  status: offen
+  befund: Fanari-Ankerstelle (18 m, Sommer, Pub. 132 Abschn. 8.20) fehlt, Fanari nur als Ortsname.
+  richtung: Ankerstelle ergänzen (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Fanari mit Ankerstelle 18 m, Burgruine und Wrack (Pub. 132 8.20) in 6.2 ergänzt.'
 - id: b-007
   abschnitt: sec-03-03-nord-und-nordostkueste
   art: sprache
   schweregrad: gering
   befund: '„Östlich liegt Kassiopi“ ungenau: Kassiopi liegt 3,8 sm südöstlich von Agia Aikaterini.'
-  richtung: 'Richtung oder Bezug klären (Q8.4).'
-  status: offen
+  richtung: Richtung oder Bezug klären (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: bereits im Ausbau A6.3 berichtigt (3,8 sm südöstlich).'
 - id: b-008
   abschnitt: book
   art: aufbau
   schweregrad: gering
   befund: 'Gerüst des 1. Laufs: „Ziel des Abschnitts“ und „Kurzbeschreibung“ wiederholen nur den Titel, Recherchevermerk im Manuskriptkopf.'
-  richtung: 'Mit dem INITIAL-Punkt „Alle Abschnitte eigenständig neu fassen“ erledigen.'
-  status: offen
+  richtung: Mit dem INITIAL-Punkt „Alle Abschnitte eigenständig neu fassen“ erledigen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: „Ziel des Abschnitts“, „Kurzbeschreibung“ und Recherchevermerk stehen außerhalb des Manuskripts (Abschnittsformat der Bibliothek, nicht Lesetext); keine Änderung.'
 - id: b-009
   abschnitt: book
   art: aufbau
   schweregrad: gering
-  befund: 'Bandbeschreibung verspricht Wind- und Wetterlagen, Strom, Seezeichen und Formalitäten, die der Band nur punktuell behandelt.'
-  richtung: 'Inhalte ergänzen oder Beschreibung auf den Umfang kürzen (Q8.4).'
-  status: offen
+  befund: Bandbeschreibung verspricht Wind- und Wetterlagen, Strom, Seezeichen und Formalitäten, die der Band nur punktuell behandelt.
+  richtung: Inhalte ergänzen oder Beschreibung auf den Umfang kürzen (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Bandbeschreibung auf den Inhalt des Bandes neu gefasst (786 Zeichen, ohne interne Hinweise); Wind, Strom und Formalitäten als Teil der Reviergrundlagen benannt.'
