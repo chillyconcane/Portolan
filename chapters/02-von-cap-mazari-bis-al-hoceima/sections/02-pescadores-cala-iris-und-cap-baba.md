@@ -2,11 +2,11 @@
 id: sec-02-02-pescadores-cala-iris-und-cap-baba
 number: '2.2'
 title: Pescadores, Cala Iris und Cap Baba
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Pescadores, Cala Iris und Cap Baba
 
@@ -36,7 +36,7 @@ Feuer (Stand 2025): Pointe des Pêcheurs (Jebha) Fl(2)W 10 s, Feuerhöhe 38 m, T
 
 ### Isle Iris
 
-Die 38 m hohe, kahle Insel liegt etwa 15 sm ostsüdöstlich von Pointe des Pêcheurs. An ihrer Nordwestseite stehen weiße, senkrechte Kliffs, doch vor dem Hinterland ist sie schwer zu unterscheiden. Ein Riff mit weniger als 1,8 m verbindet sie mit dem Festland. 0,5 sm westsüdwestlich liegt der kleine Hafen Cala Iris für Fischer und Freizeitboote, dessen Einfahrt befeuert ist. In der Ensenada de Iris dicht westlich der Insel ankern kleine Fahrzeuge mit Ortskenntnis bei gutem, beständigem Wetter auf 6 bis 11 m über feinem Sand; dicht östlich der Insel finden sie Schutz vor Westwind.
+Die 38 m hohe, kahle Insel liegt etwa 15 sm ostsüdöstlich von Pointe des Pêcheurs. An ihrer Nordwestseite stehen weiße, senkrechte Kliffs, doch vor dem Hinterland ist sie schwer zu unterscheiden. Ein Riff mit weniger als 1,8 m verbindet sie mit dem Festland. 0,5 sm westsüdwestlich liegt der kleine Hafen Cala Iris für Fischer und Freizeitboote, dessen Einfahrt befeuert ist; die Kennung ist nicht belegt (Stand 12/2026), Pub. 113 führt das Hafenfeuer nicht. In der Ensenada de Iris (Baie d’Iris) dicht westlich der Insel ankern kleine Fahrzeuge mit Ortskenntnis bei gutem, beständigem Wetter auf 6 bis 11 m über feinem Sand; dicht östlich der Insel finden sie Schutz vor Westwind.
 
 ### Peñón de Vélez de la Gomera
 
@@ -46,7 +46,7 @@ Feuer (Stand 2025): Peñón de Vélez de la Gomera Fl(3)W 20 s, Feuerhöhe 47 m,
 
 ### Cap Baba
 
-Das markante, dunkle Kap liegt 0,8 sm ostnordöstlich des Peñón, ist steil und trägt die Ruine eines Marabout-Turms. Es fällt von einem Bergsporn ab, in dessen Kamm eine Scharte von Ost wie ein Loch aussieht. Vor dem Kap setzt häufig ein Strom nach West, der zuweilen 2 kn erreicht. Bei gutem Wetter können mittelgroße Fahrzeuge mit Ortskenntnis zwischen dem Peñón und Cap Baba vorübergehend ankern; beim Peñón landen Seekabel an. Zwischen der Baie d’Iris und Cap Baba liegen zahlreiche Meeresfarmen; auf diesem Küstenstück ist vorsichtig zu fahren.
+Das markante, dunkle Kap liegt 0,8 sm ostnordöstlich des Peñón, ist steil und trägt die Ruine eines Marabout-Turms. Es fällt von einem Bergsporn ab, in dessen Kamm eine Scharte von Ost wie ein Loch aussieht. Vor dem Kap setzt häufig ein Strom nach West, der zuweilen 2 kn erreicht. Bei gutem Wetter können mittelgroße Fahrzeuge mit Ortskenntnis zwischen dem Peñón und Cap Baba vorübergehend ankern; beim Peñón landen Seekabel an. Zwischen der Ensenada de Iris und Cap Baba liegen zahlreiche Meeresfarmen; auf diesem Küstenstück ist vorsichtig zu fahren.
 
 ### Pointe Khalou und Pointe Boussikour
 

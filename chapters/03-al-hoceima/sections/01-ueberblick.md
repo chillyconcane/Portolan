@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Bucht und Hafen Al Hoceïma
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Bucht und Hafen Al Hoceïma
 
@@ -38,7 +38,7 @@ Die Baie d’Al Hoceïma liegt zwischen Punta Morro Nuevo und Ras Sidi Chaib, 8 
 
 ### Al Hoceïma
 
-Der kleine Hafen, früher Puerto de Villa Sanjurjo, liegt an der Westseite der Bucht 0,5 sm südwestlich von Cabo Morro Nuevo. Er ist Fischerei- und Marinehafen und Einklarierungshafen. Ablandiger Wind ist selten; im Winter ist mit schweren Nordoststürmen zu rechnen, die früher große Schäden an Hafen und Schiffen angerichtet haben.
+Der kleine Hafen, früher Puerto de Villa Sanjurjo, liegt an der Westseite der Bucht 0,5 sm südwestlich von Cabo Morro Nuevo. Er ist Fischerei- und Marinehafen und Einklarierungshafen. Ablauf, zuständige Stellen und Gebühren der Einklarierung für Yachten sind nicht belegt (Stand 12/2026); die allgemeinen Regeln für Marokko stehen im Grundlagenband (Abschnitt 5.3). Ablandiger Wind ist selten; im Winter ist mit schweren Nordoststürmen zu rechnen, die früher große Schäden an Hafen und Schiffen angerichtet haben.
 
 #### Hafen
 
@@ -50,8 +50,8 @@ Der 330 m hohe Monte de Malmusi, 2 sm südwestlich von Cabo Morro Nuevo, hat auf
 
 #### Lotsen und Meldungen
 
-Für Handelsschiffe über 100 BRZ und Segelschiffe über 80 BRZ ist das Lotsen Pflicht. Die Lotsen sind auf UKW-Kanal 14 und 16 erreichbar und 1 Stunde vor Ankunft anzurufen; sie kommen etwa 0,4 sm nordnordöstlich der Hafeneinfahrt an Bord. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden.
+Für Handelsschiffe ab 100 BRZ und Segelschiffe ab 80 BRZ ist das Lotsen Pflicht. Die Lotsen sind auf UKW-Kanal 14 und 16 erreichbar und 1 Stunde vor Ankunft anzurufen; sie kommen etwa 0,4 sm nordnordöstlich der Hafeneinfahrt an Bord. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden.
 
 #### Feuer
 
-Feuer (alle Stand 2025): Richtfeuerlinie Nr. 2, Unterfeuer Oc.G 6 s, Feuerhöhe 27 m, Tragweite 6 sm; Oberfeuer 140 m in 330° Oc.G 6 s, Feuerhöhe 46 m, Tragweite 6 sm; Ostwellenbrecher Iso.G 4 s, Feuerhöhe 12 m, Tragweite 6 sm.
+Feuer (alle Stand 2025): Richtfeuerlinie Nr. 2, Unterfeuer Oc.G 6 s, Feuerhöhe 27 m, Tragweite 6 sm; Oberfeuer, nach Pub. 113 rund 140 m vom Unterfeuer in Richtung 330°, Oc.G 6 s, Feuerhöhe 46 m, Tragweite 6 sm; Ostwellenbrecher Iso.G 4 s, Feuerhöhe 12 m, Tragweite 6 sm.

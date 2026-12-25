@@ -331,3 +331,93 @@ checks:
     sec-05-02-moulouya-und-saidia: sha256:2da65f1aa32f9987
   report: editorial/lektorat-revier-marokko-und-algerien-marokkanische-mittelmeerkueste-2026-12-24.md
   notes: 0
+- id: pr-031
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-mdiq-und-cabo-negro
+  - sec-02-01-ueberblick
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+  - sec-03-01-ueberblick
+  - sec-03-02-reeden-und-sportbootbereich
+  - sec-04-01-ueberblick
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  - sec-05-01-ueberblick
+  - sec-05-02-moulouya-und-saidia
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 030a1f391f95db5f02ef87ecae9326fd3273cdcf
+  digests:
+    sec-01-01-ueberblick: sha256:f332a8dcdf11f87b
+    sec-01-02-mdiq-und-cabo-negro: sha256:2ab44154eb81e687
+    sec-02-01-ueberblick: sha256:ad7c58f7549e5854
+    sec-02-02-pescadores-cala-iris-und-cap-baba: sha256:42adff3f159ac07d
+    sec-03-01-ueberblick: sha256:d8f08d18b4d8d8b0
+    sec-03-02-reeden-und-sportbootbereich: sha256:e1cf1ab0ca41c6c9
+    sec-04-01-ueberblick: sha256:d71bbb05239ca50f
+    sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen: sha256:0d176dda45431efd
+    sec-05-01-ueberblick: sha256:0960382736c14ef2
+    sec-05-02-moulouya-und-saidia: sha256:6f960904e550749e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-032
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-mdiq-und-cabo-negro
+  - sec-02-01-ueberblick
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+  - sec-03-01-ueberblick
+  - sec-03-02-reeden-und-sportbootbereich
+  - sec-04-01-ueberblick
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  - sec-05-01-ueberblick
+  - sec-05-02-moulouya-und-saidia
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 030a1f391f95db5f02ef87ecae9326fd3273cdcf
+  digests:
+    sec-01-01-ueberblick: sha256:f332a8dcdf11f87b
+    sec-01-02-mdiq-und-cabo-negro: sha256:2ab44154eb81e687
+    sec-02-01-ueberblick: sha256:ad7c58f7549e5854
+    sec-02-02-pescadores-cala-iris-und-cap-baba: sha256:42adff3f159ac07d
+    sec-03-01-ueberblick: sha256:d8f08d18b4d8d8b0
+    sec-03-02-reeden-und-sportbootbereich: sha256:e1cf1ab0ca41c6c9
+    sec-04-01-ueberblick: sha256:d71bbb05239ca50f
+    sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen: sha256:0d176dda45431efd
+    sec-05-01-ueberblick: sha256:0960382736c14ef2
+    sec-05-02-moulouya-und-saidia: sha256:6f960904e550749e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-033
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-mdiq-und-cabo-negro
+  - sec-02-01-ueberblick
+  - sec-02-02-pescadores-cala-iris-und-cap-baba
+  - sec-03-01-ueberblick
+  - sec-03-02-reeden-und-sportbootbereich
+  - sec-04-01-ueberblick
+  - sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
+  - sec-05-01-ueberblick
+  - sec-05-02-moulouya-und-saidia
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 030a1f391f95db5f02ef87ecae9326fd3273cdcf
+  digests:
+    sec-01-01-ueberblick: sha256:f332a8dcdf11f87b
+    sec-01-02-mdiq-und-cabo-negro: sha256:2ab44154eb81e687
+    sec-02-01-ueberblick: sha256:ad7c58f7549e5854
+    sec-02-02-pescadores-cala-iris-und-cap-baba: sha256:42adff3f159ac07d
+    sec-03-01-ueberblick: sha256:d8f08d18b4d8d8b0
+    sec-03-02-reeden-und-sportbootbereich: sha256:e1cf1ab0ca41c6c9
+    sec-04-01-ueberblick: sha256:d71bbb05239ca50f
+    sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen: sha256:0d176dda45431efd
+    sec-05-01-ueberblick: sha256:0960382736c14ef2
+    sec-05-02-moulouya-und-saidia: sha256:6f960904e550749e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

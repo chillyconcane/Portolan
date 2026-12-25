@@ -2,11 +2,11 @@
 id: sec-04-02-melilla-und-nador-ein-zufahrtsraum-getrennte-haefen
 number: '4.2'
 title: Melilla und Nador
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Melilla und Nador
 
@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Melilla
 
-Der Hafen liegt an der Ostseite des Vorgebirges von Cap des Trois Fourches, 8 sm südlich von Los Farallones. Melilla ist die größte Stadt im Osten Marokkos und eine spanische Gemeinde; der Hafen dient Handel, Fischerei und Freizeitbooten und hat Anlagen für Container, Fahrgäste, Ro-Ro und Mineralölprodukte. Die befestigte Stadt ist an ihren vielen auffälligen Gebäuden gut zu erkennen. Sie steht zum Teil auf einer kleinen Felshalbinsel, die über eine 29 m hohe Landenge mit dem Festland verbunden ist, und reicht an der Westseite des Hafens nach Süden.
+Der Hafen liegt an der Ostseite des Vorgebirges von Cap des Trois Fourches, 8 sm südlich von Los Farallones. Melilla ist eine spanische Stadt an der marokkanischen Küste und die größte Stadt der Region; der Hafen dient Handel, Fischerei und Freizeitbooten und hat Anlagen für Container, Fahrgäste, Ro-Ro und Mineralölprodukte. Die befestigte Stadt ist an ihren vielen auffälligen Gebäuden gut zu erkennen. Sie steht zum Teil auf einer kleinen Felshalbinsel, die über eine 29 m hohe Landenge mit dem Festland verbunden ist, und reicht an der Westseite des Hafens nach Süden.
 
 #### Wind
 
@@ -46,11 +46,15 @@ Den Hafen schützt nach Norden der Dique del Nordeste, der etwa 600 m nach Ost u
 
 #### Lotsen und Meldungen
 
-Für Fahrzeuge über 50 t ist das Lotsen Pflicht. Der Lotse braucht 1 Stunde Vorlauf und kommt nahe der Einfahrt auf 35°17,5' N, 2°54,8' W an Bord. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden; vor der Ankunft meldet man sich bei der Hafenkontrolle auf UKW-Kanal 11, 12, 14 oder 16. Eine Signalstelle am Muelle de Ribera zeigt bei Bedarf Sturm- und Verkehrssignale.
+Für Fahrzeuge ab 50 t ist das Lotsen Pflicht. Der Lotse braucht 1 Stunde Vorlauf und kommt nahe der Einfahrt auf 35°17,5' N, 2°54,8' W an Bord. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden; vor der Ankunft meldet man sich bei der Hafenkontrolle auf UKW-Kanal 11, 12, 14 oder 16. Eine Signalstelle am Muelle de Ribera zeigt bei Bedarf Sturm- und Verkehrssignale.
 
 #### Reede und Gefahren
 
 Große Schiffe ankern auf 25 bis 40 m über Schlamm und Sand mit gutem Halt in einem rechteckigen Gebiet, dessen Mitte 0,8 sm östlich der Hafeneinfahrt liegt; die Reede ist gegen Nordost und Ost offen. Schiffe mit gefährlicher Ladung ankern in einem Kreis um einen Punkt 1,2 sm nordöstlich des Nordwellenbrecherkopfs. Innerhalb von 0,5 sm um den Kopf des Dique del Nordeste ist wegen Resten eines geräumten Wracks nicht zu ankern. Dicht nördlich des Hafens laufen mehrere Seekabel vom Ufer aus.
+
+#### Yachthafen
+
+Der Sportboothafen Puerto Noray (Puerto Deportivo de Melilla) liegt im Hafen von Melilla. Nach Hafenverzeichnissen (PredictWind, Noonsite; nicht amtlich) nimmt er Boote von 6 bis 24 m an Mooringleinen auf, hat bei mittlerem Niedrigwasser 3 m und mehr Wassertiefe, hört UKW-Kanal 9 und ist unter +34 952 69 10 17 erreichbar; eine Werft mit 65-t-Travellift ist vorhanden. Ankern ist im Yachthafen nicht erlaubt. Gastliegeplätze und Preise sind nicht belegt (Stand 12/2026). Melilla liegt außerhalb der EU-Zollunion; die Formalitäten beim Wechsel zwischen Melilla, Marokko und der EU stehen im Grundlagenband (Abschnitt 5.4).
 
 #### Feuer
 
@@ -60,6 +64,6 @@ Feuer (alle Stand 2025): Melilla Oc(2)W 6 s, Feuerhöhe 40 m, Tragweite 14 sm; M
 
 Port Nador grenzt an den Hafen von Melilla und ist der wichtigste marokkanische Hafen am Mittelmeer, ein Fischerei- und Handelshafen mit Anlagen für Stückgut, Schüttgut, Ro-Ro und Tanker. Die Stadt Nador liegt etwa 5 sm südlich. Nach Norden schützt der Dique Sur, der zugleich den Südteil des Hafens Melilla bildet; den Südostteil bildet der Dique Principal, der etwa 0,7 sm nach Nordost und dann 0,5 sm nach Nordnordwest reicht. Beide Häfen teilen die 625 m breite Einfahrt; das Fahrwasser ist auf 13,5 m gebaggert. Schiffe bis 60.000 tdw und 10,7 m Tiefgang können festmachen.
 
-Für Fahrzeuge über 100 BRZ ist das Lotsen Pflicht, erreichbar auf UKW-Kanal 16. Bis 150 m Länge kommt der Lotse etwa 0,5 sm nordöstlich des Dique Principal auf 35°17,7' N, 2°54,7' W an Bord, bei größeren Schiffen etwa 1 sm vor der Hauptmole. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden; 3 Stunden vor Ankunft meldet man sich bei der Hafenkontrolle auf Kanal 16, beim Lotsen in UKW-Reichweite und mindestens 1 Stunde vorher. 3 sm ostsüdöstlich der Hafeneinfahrt liegt eine befeuerte Wellenmessboje.
+Für Fahrzeuge ab 100 BRZ ist das Lotsen Pflicht, erreichbar auf UKW-Kanal 16. Bis 150 m Länge kommt der Lotse etwa 0,5 sm nordöstlich des Dique Principal auf 35°17,7' N, 2°54,7' W an Bord, bei größeren Schiffen etwa 1 sm vor der Hauptmole. Die Ankunftszeit ist 72, 48 und 24 Stunden vorher zu melden; 3 Stunden vor Ankunft meldet man sich bei der Hafenkontrolle auf Kanal 16, beim Lotsen in UKW-Reichweite und mindestens 1 Stunde vorher. 3 sm ostsüdöstlich der Hafeneinfahrt liegt eine befeuerte Wellenmessboje.
 
 Feuer (Stand 2025): Beni Enzar, Kopf Q(2)R 6 s, Feuerhöhe 9 m, Tragweite 8 sm.

@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Chafarinas und Ras el Ma
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Chafarinas und Ras el Ma
 
@@ -36,9 +36,9 @@ Die Restinga de Tofino, 11 sm südöstlich von Melilla, ist ein großer, auffäl
 
 ### Cap de l’Eau
 
-Das 40 m hohe Kap (Ras el Ma), 26 sm ostsüdöstlich von Melilla, ist eine flache Landspitze mit mehreren Gebäuden und Befestigungen; das Feuer steht auf einem 8 m hohen Bauwerk. An der Ostseite liegt der kleine Hafen Ras Kebdana hinter Wellenbrechern, den Fischer und Yachten nutzen. Etwa 6,7 sm südöstlich des Kaps steht ein auffälliger Radarturm.
+Das 40 m hohe Kap (Ras el Ma), 26 sm ostsüdöstlich von Melilla, ist eine flache Landspitze mit mehreren Gebäuden und Befestigungen; das Feuer steht auf einem 8 m hohen Bauwerk; seine Kennung ist nicht belegt (Stand 12/2026), kein Eintrag in Pub. 113 passt. An der Ostseite liegt der kleine Hafen Ras Kebdana hinter Wellenbrechern, den Fischer und Yachten nutzen. Liegeplätze, Tiefen und Formalitäten für Yachten sind nicht belegt (Stand 12/2026). Etwa 6,7 sm südöstlich des Kaps steht ein auffälliger Radarturm.
 
-Feuer (alle Stand 2025): Ras Kebdana, Nordwellenbrecher Fl.G; Ras Kebdana, Ostwellenbrecher Fl.R.
+Feuer (alle Stand 2025): Ras Kebdana, Nordwellenbrecher Fl.G; Ras Kebdana, Ostwellenbrecher Fl.R; Takt, Feuerhöhe und Tragweite nennt Pub. 113 nicht.
 
 ### Islas Chafarinas
 
