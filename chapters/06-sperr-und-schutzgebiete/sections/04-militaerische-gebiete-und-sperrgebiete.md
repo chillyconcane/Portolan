@@ -2,11 +2,11 @@
 id: sec-06-04-militaerische-gebiete-und-sperrgebiete
 number: '6.4'
 title: Militärische Gebiete und Sperrgebiete
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.4 Militärische Gebiete und Sperrgebiete

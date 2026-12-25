@@ -2,11 +2,11 @@
 id: sec-03-02-stromkabbelungen
 number: '3.2'
 title: Stromkabbelungen
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Stromkabbelungen

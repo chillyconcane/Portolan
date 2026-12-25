@@ -100,7 +100,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: ready_for_approval
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -130,7 +130,7 @@ structure:
     public: true
     title: Wind in der Straße von Gibraltar und im Alboránmeer
     path: chapters/02-wind-in-der-strasse-von-gibraltar-und-im-alboranmeer
-    status: ready_for_approval
+    status: approved
     sections:
     - id: sec-02-01-levante-und-poniente
       public: false
@@ -152,7 +152,7 @@ structure:
     public: true
     title: Strömung, Gezeiten und Seegang
     path: chapters/03-stroemung-gezeiten-und-seegang
-    status: ready_for_approval
+    status: approved
     sections:
     - id: sec-03-01-stroemung-in-der-meerenge
       public: false
@@ -231,7 +231,7 @@ structure:
     public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
-    status: review
+    status: approved
     sections:
     - id: sec-06-01-orcas-in-der-meerenge
       public: false

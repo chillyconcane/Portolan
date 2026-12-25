@@ -2,11 +2,11 @@
 id: sec-02-03-costa-del-sol-und-alboranmeer
 number: '2.3'
 title: Costa del Sol und Alboránmeer
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Costa del Sol und Alboránmeer

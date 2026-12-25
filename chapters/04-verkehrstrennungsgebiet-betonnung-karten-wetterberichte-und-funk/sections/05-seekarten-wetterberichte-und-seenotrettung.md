@@ -2,11 +2,11 @@
 id: sec-04-05-seekarten-wetterberichte-und-seenotrettung
 number: '4.5'
 title: Seekarten, Wetterberichte und Seenotrettung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.5 Seekarten, Wetterberichte und Seenotrettung

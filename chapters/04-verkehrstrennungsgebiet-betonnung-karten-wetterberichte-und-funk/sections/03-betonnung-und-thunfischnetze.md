@@ -2,11 +2,11 @@
 id: sec-04-03-betonnung-und-thunfischnetze
 number: '4.3'
 title: Betonnung und Thunfischnetze
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.3 Betonnung und Thunfischnetze

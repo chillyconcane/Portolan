@@ -12,15 +12,15 @@ Levante, Poniente, örtliche Böen, Seegang und Sicht als Grundlage der Wetterfe
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Levante und Poniente | `ready_for_approval` |
-| 2.2 | Gibraltar | `ready_for_approval` |
-| 2.3 | Costa del Sol und Alboránmeer | `ready_for_approval` |
-| 2.4 | Sicht | `ready_for_approval` |
+| 2.1 | Levante und Poniente | `approved` |
+| 2.2 | Gibraltar | `approved` |
+| 2.3 | Costa del Sol und Alboránmeer | `approved` |
+| 2.4 | Sicht | `approved` |
 
 ## Kapitelstatus
 
-`ready_for_approval`
+`approved`
 
 ## Kapitelzusammenführung
 
-Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 25. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 25. Dezember 2026 abgeschlossen.

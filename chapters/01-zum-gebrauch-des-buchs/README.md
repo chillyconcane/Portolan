@@ -12,17 +12,17 @@ Reviergrenzen, Zweck, Datenstände, Einheiten und Leistungsgrenzen des Überblic
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `ready_for_approval` |
-| 1.2 | Grundlage und Stand | `ready_for_approval` |
-| 1.3 | Einheiten und Richtungen | `ready_for_approval` |
-| 1.4 | Ortsnamen | `ready_for_approval` |
-| 1.5 | Was das Buch nicht beschreibt | `ready_for_approval` |
-| 1.6 | Nicht zur Navigation | `ready_for_approval` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage und Stand | `approved` |
+| 1.3 | Einheiten und Richtungen | `approved` |
+| 1.4 | Ortsnamen | `approved` |
+| 1.5 | Was das Buch nicht beschreibt | `approved` |
+| 1.6 | Nicht zur Navigation | `approved` |
 
 ## Kapitelstatus
 
-`ready_for_approval`
+`approved`
 
 ## Kapitelzusammenführung
 
-Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 25. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 25. Dezember 2026 abgeschlossen.

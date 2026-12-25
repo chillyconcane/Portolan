@@ -2,11 +2,11 @@
 id: sec-05-04-spanien-hafenabgaben-und-abwasser
 number: '5.4'
 title: 'Spanien: Hafenabgaben und Abwasser'
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Spanien: Hafenabgaben und Abwasser

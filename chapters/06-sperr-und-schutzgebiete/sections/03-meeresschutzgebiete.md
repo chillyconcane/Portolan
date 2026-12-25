@@ -2,11 +2,11 @@
 id: sec-06-03-meeresschutzgebiete
 number: '6.3'
 title: Meeresschutzgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Meeresschutzgebiete

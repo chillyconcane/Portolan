@@ -12,16 +12,16 @@ Veränderlicher Strom, Kabbelungen, getrennte Gezeitenhöhen und Tidenhübe sowi
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Strömung in der Meerenge | `ready_for_approval` |
-| 3.2 | Stromkabbelungen | `ready_for_approval` |
-| 3.3 | Gezeiten | `ready_for_approval` |
-| 3.4 | Ströme vor Gibraltar | `ready_for_approval` |
-| 3.5 | Seegang | `ready_for_approval` |
+| 3.1 | Strömung in der Meerenge | `approved` |
+| 3.2 | Stromkabbelungen | `approved` |
+| 3.3 | Gezeiten | `approved` |
+| 3.4 | Ströme vor Gibraltar | `approved` |
+| 3.5 | Seegang | `approved` |
 
 ## Kapitelstatus
 
-`ready_for_approval`
+`approved`
 
 ## Kapitelzusammenführung
 
-Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 25. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 25. Dezember 2026 abgeschlossen.

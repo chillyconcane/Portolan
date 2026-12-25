@@ -2,11 +2,11 @@
 id: sec-02-04-sicht
 number: '2.4'
 title: Sicht
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.4 Sicht
