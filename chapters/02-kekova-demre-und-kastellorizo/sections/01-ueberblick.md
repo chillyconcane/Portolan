@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: "Überblick: Kekova"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Überblick: Kekova
 
@@ -26,7 +26,7 @@ Lange, 183 m hohe Insel; Durchgang zum Festland mit Ankergrund auf 7 bis 42 m; F
 
 ### Kekova Adası
 
-Kekova Adası (36°11′N 29°53′E) ist eine lange, 183 m hohe Insel, die ein schmaler Durchgang vom Festland im Norden trennt. Die Südwestspitze trägt eine Säule mit Fl(2) W 5s, 55 m, 8 sm, die Ostspitze einen weißen Gittermast mit Fl W 5s, 35 m, 9 sm (Stand 2025). Die westliche Zufahrt weist ein Leitfeuer Fl WG 3s, 26 m, 7/4 sm mit schmalem weißem Sektor von 355° bis 358° (Stand 2025). Im Durchgang ankert man auf 7 bis 42 m mit gutem Halt; der günstigste Platz für große Fahrzeuge liegt etwa 0,3 sm vom Festland und 1,7 sm nordöstlich der Südwestspitze. In den Buchten westlich der Insel finden kleine Fahrzeuge mit Ortskenntnis Ankerplätze.
+Kekova Adası (36°11′N 29°53′E) ist eine lange, 183 m hohe Insel, die ein schmaler Durchgang vom Festland im Norden trennt. Die Südwestspitze trägt einen Gittermast mit Fl(2) W 5s, 55 m, 8 sm, die Ostspitze einen weißen Gittermast mit Fl W 5s, 35 m, 9 sm (Stand 2025). Die westliche Zufahrt weist ein Leitfeuer Fl WG 3s, 26 m, 7/4 sm mit schmalem weißem Sektor von 355° bis 358° (Stand 2025). Im Durchgang ankert man auf 7 bis 42 m mit gutem Halt; der günstigste Platz für große Fahrzeuge liegt etwa 0,3 sm vom Festland und 1,7 sm nordöstlich der Südwestspitze. In den Buchten westlich der Insel finden kleine Fahrzeuge mit Ortskenntnis Ankerplätze.
 
 ### Ic Ada
 

@@ -2,11 +2,11 @@
 id: sec-02-04-demre
 number: '2.4'
 title: "Demre (Çayağzı)"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Demre (Çayağzı)
 
@@ -28,8 +28,8 @@ Demre mit dem kleinen Fischereihafen Çayağzı am Ostende des Strands beim anti
 
 ### Demre
 
-Demre liegt östlich von Kekova in einer Küstenebene. Kein amtliches Seehandbuch und kein Feuerverzeichnis führt den Ort; alles Folgende beruht auf örtlichen Angaben (nicht amtlich).
+Demre liegt östlich von Kekova in einer Küstenebene. Der Ort ist amtlich nicht belegt (Stand 12/2026); alles Folgende beruht auf örtlichen Angaben (nicht amtlich).
 
 5 km südlich der Stadt lag an der Mündung des Kokar Çayı, des antiken Andrakos, Andriake, der Hafen des antiken Myra; das alte Becken ist verlandet und zum Moor geworden. Am Ostende des Strands von Çayağzı liegt heute ein kleiner Fischereihafen, von dem die Ausflugsboote nach Kekova ablegen, rund eine Stunde Fahrt bis zur versunkenen Stadt. Vor dem Strand bleibt das Wasser weit hinaus flach.
 
-Westlich des Hafens schließen Flussmündung und Schilfzonen der Feuchtgebiete von Andriake an. Auf dem Strand brüten Meeresschildkröten; im Sommer bleibt er nachts unbeleuchtet. Fahrrinne, Tiefen, Liegeplätze und Betrieb des Hafens prüft man vor dem Anlaufen nach der aktuellen Seekarte.
+Westlich des Hafens schließen Flussmündung und Schilfzonen der Feuchtgebiete von Andriake an. Auf dem Strand brüten Meeresschildkröten; im Sommer bleibt er nachts unbeleuchtet. Fahrrinne, Tiefen, Liegeplätze und Betrieb des Hafens sind nicht belegt (Stand 12/2026); man prüft sie vor dem Anlaufen nach der aktuellen Seekarte.

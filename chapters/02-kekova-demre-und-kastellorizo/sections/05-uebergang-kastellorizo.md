@@ -2,11 +2,11 @@
 id: sec-02-05-uebergang-kastellorizo
 number: '2.5'
 title: "Übergang nach Kastellorizo"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Übergang nach Kastellorizo
 
