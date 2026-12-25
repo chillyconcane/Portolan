@@ -2,11 +2,11 @@
 id: sec-03-03-skopea-limani-und-zwoelf-inseln
 number: '3.3'
 title: "Skopea Limanı und Zwölf Inseln"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Skopea Limanı und Zwölf Inseln
 

@@ -2,11 +2,11 @@
 id: sec-02-02-ekincik-und-my-marina
 number: '2.2'
 title: "Ekincik und My Marina"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Ekincik und My Marina
 

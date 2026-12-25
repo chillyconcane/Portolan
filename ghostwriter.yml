@@ -100,7 +100,7 @@ structure:
     public: true
     title: "Bucht von Marmaris"
     path: chapters/01-bucht-von-marmaris
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -118,7 +118,7 @@ structure:
     public: true
     title: "Von Ekincik bis Dalyan"
     path: chapters/02-von-ekincik-bis-dalyan
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: "Golf von Fethiye"
     path: chapters/03-golf-von-fethiye
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

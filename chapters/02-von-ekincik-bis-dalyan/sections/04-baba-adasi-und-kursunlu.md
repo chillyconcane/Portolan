@@ -2,11 +2,11 @@
 id: sec-02-04-baba-adasi-und-kursunlu
 number: '2.4'
 title: "Baba Adası und Kurşunlu"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Baba Adası und Kurşunlu
 

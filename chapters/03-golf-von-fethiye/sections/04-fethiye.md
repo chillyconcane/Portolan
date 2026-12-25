@@ -2,11 +2,11 @@
 id: sec-03-04-fethiye
 number: '3.4'
 title: "Fethiye: Stadthafen und Marinas"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.4 Fethiye: Stadthafen und Marinas
 

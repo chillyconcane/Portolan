@@ -2,11 +2,11 @@
 id: sec-02-03-dalyan-delta
 number: '2.3'
 title: "Dalyan-Delta und Kaunos"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Dalyan-Delta und Kaunos
 

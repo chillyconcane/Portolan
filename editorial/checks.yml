@@ -1,0 +1,102 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-marmaris
+  - sec-01-03-buchten-suedlich-von-marmaris
+  - sec-02-01-ueberblick
+  - sec-02-02-ekincik-und-my-marina
+  - sec-02-03-dalyan-delta
+  - sec-02-04-baba-adasi-und-kursunlu
+  - sec-03-01-ueberblick
+  - sec-03-02-goecek
+  - sec-03-03-skopea-limani-und-zwoelf-inseln
+  - sec-03-04-fethiye
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 29ae72294d2055a9dd969728f7318e3595db9ef2
+  digests:
+    sec-01-01-ueberblick: sha256:a1b619e350d536a2
+    sec-01-02-marmaris: sha256:2225287fba8ae6ac
+    sec-01-03-buchten-suedlich-von-marmaris: sha256:d4e0d8e784554f80
+    sec-02-01-ueberblick: sha256:08b40629791c05dc
+    sec-02-02-ekincik-und-my-marina: sha256:0e2de83e923fddcc
+    sec-02-03-dalyan-delta: sha256:aad46b718a2bf001
+    sec-02-04-baba-adasi-und-kursunlu: sha256:6ae57b7b3ddc3c9c
+    sec-03-01-ueberblick: sha256:1fa33e81a937118f
+    sec-03-02-goecek: sha256:599f53b0eb7e26db
+    sec-03-03-skopea-limani-und-zwoelf-inseln: sha256:eb2e225fdbe58807
+    sec-03-04-fethiye: sha256:f7b8c1b5778b795e
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-marmaris
+  - sec-01-03-buchten-suedlich-von-marmaris
+  - sec-02-01-ueberblick
+  - sec-02-02-ekincik-und-my-marina
+  - sec-02-03-dalyan-delta
+  - sec-02-04-baba-adasi-und-kursunlu
+  - sec-03-01-ueberblick
+  - sec-03-02-goecek
+  - sec-03-03-skopea-limani-und-zwoelf-inseln
+  - sec-03-04-fethiye
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 29ae72294d2055a9dd969728f7318e3595db9ef2
+  digests:
+    sec-01-01-ueberblick: sha256:a1b619e350d536a2
+    sec-01-02-marmaris: sha256:2225287fba8ae6ac
+    sec-01-03-buchten-suedlich-von-marmaris: sha256:d4e0d8e784554f80
+    sec-02-01-ueberblick: sha256:08b40629791c05dc
+    sec-02-02-ekincik-und-my-marina: sha256:0e2de83e923fddcc
+    sec-02-03-dalyan-delta: sha256:aad46b718a2bf001
+    sec-02-04-baba-adasi-und-kursunlu: sha256:6ae57b7b3ddc3c9c
+    sec-03-01-ueberblick: sha256:1fa33e81a937118f
+    sec-03-02-goecek: sha256:599f53b0eb7e26db
+    sec-03-03-skopea-limani-und-zwoelf-inseln: sha256:eb2e225fdbe58807
+    sec-03-04-fethiye: sha256:f7b8c1b5778b795e
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-marmaris
+  - sec-01-03-buchten-suedlich-von-marmaris
+  - sec-02-01-ueberblick
+  - sec-02-02-ekincik-und-my-marina
+  - sec-02-03-dalyan-delta
+  - sec-02-04-baba-adasi-und-kursunlu
+  - sec-03-01-ueberblick
+  - sec-03-02-goecek
+  - sec-03-03-skopea-limani-und-zwoelf-inseln
+  - sec-03-04-fethiye
+  date: '2026-12-25'
+  result: passed
+  time: '15:23'
+  commit: 29ae72294d2055a9dd969728f7318e3595db9ef2
+  digests:
+    sec-01-01-ueberblick: sha256:a1b619e350d536a2
+    sec-01-02-marmaris: sha256:2225287fba8ae6ac
+    sec-01-03-buchten-suedlich-von-marmaris: sha256:d4e0d8e784554f80
+    sec-02-01-ueberblick: sha256:08b40629791c05dc
+    sec-02-02-ekincik-und-my-marina: sha256:0e2de83e923fddcc
+    sec-02-03-dalyan-delta: sha256:aad46b718a2bf001
+    sec-02-04-baba-adasi-und-kursunlu: sha256:6ae57b7b3ddc3c9c
+    sec-03-01-ueberblick: sha256:1fa33e81a937118f
+    sec-03-02-goecek: sha256:599f53b0eb7e26db
+    sec-03-03-skopea-limani-und-zwoelf-inseln: sha256:eb2e225fdbe58807
+    sec-03-04-fethiye: sha256:f7b8c1b5778b795e
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
