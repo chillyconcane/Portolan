@@ -36,7 +36,7 @@ Feuer: Fl(3) W 10s, 85 m, 15 sm (Stand 2025).
 
 Capo Milazzo (38°16′N 15°14′E) ist das felsige Nordende einer niedrigen, schmalen Halbinsel mit Olivenhainen, die von W oder E gesehen wie eine Insel wirkt. Felsen und Untiefen säumen sie. Auf der Westseite, 1 sm südlich der Spitze, trägt der Monte Trinità (135 m) eine Kirche und einen Turm. Das Feuer steht auf einem weißen Turm an der Spitze.
 
-Um Capo Milazzo halten Wind und Sturm aus SE oft drei bis sechs Tage an. Westlich, nördlich und östlich des Kaps liegt ein Meeresschutzgebiet mit den Zonen A, B und C; östlich der Halbinsel sind wegen Seekabeln Ankern und Fischen in einem in der Karte eingetragenen Gebiet verboten (Stand 2025). Die Regeln des Schutzgebiets für Yachten sind hier noch nicht beschrieben.
+Um Capo Milazzo halten Wind und Sturm aus SE oft drei bis sechs Tage an. Westlich, nördlich und östlich des Kaps liegt ein Meeresschutzgebiet mit den Zonen A, B und C; östlich der Halbinsel sind wegen Seekabeln Ankern und Fischen in einem in der Karte eingetragenen Gebiet verboten (Stand 2025). Zonengrenzen und Regeln des Schutzgebiets für Yachten sind nicht belegt (Stand 12/2026); maßgeblich sind Zonenplan und Reglement des Schutzgebiets, allgemeine Regeln der Meeresschutzgebiete im Band „Reviergrundlagen“.
 
 Feuer: LFl W 6s, 90 m, 16 sm (Stand 2025).
 
@@ -46,6 +46,6 @@ Milazzo (38°13′N 15°15′E) liegt am Ansatz der Halbinsel. Die Altstadt zieh
 
 Zwei Molen schützen das Hafenbecken, ostsüdöstlich davon liegen drei Tanker- und Flüssiggasbrücken der Raffinerie, um die Fahren, Anhalten und Fischen verboten sind. Im Sommer stört starker Wind aus ESE gelegentlich das Liegen im Hafen, kurze Nordoststürme gefährden Fahrzeuge auf der Reede. Die Kaimauern der Molen und die Liegeplätze an der Westseite haben Unterwasservorsprünge, die bis 18 m hinausreichen.
 
-Ein- und Auslaufende fahren höchstens 5 kn und kreuzen die Einfahrt nicht gleichzeitig mit anderen; Auslaufende haben Vorrang. Im Umkreis von 0,5 sm um die Einfahrt halten Segel-, Ruder- und Sportboote andere Fahrzeuge frei, und jedes Fischen, auch vom Sportboot, ist verboten. Kleine Fahrzeuge ankern im Hafen; 0,75 sm ostsüdöstlich der Einfahrt ist Ankern verboten. Der Hafeninformationsdienst „Milazzo Ships Information Service“ ist auf UKW-Kanal 10 und 16 zu erreichen, die Hafenbehörde auf Kanal 12 und 16 (Stand 2025). Messina und Milazzo verwaltet die Hafenbehörde der Meerenge (Autorità di Sistema Portuale dello Stretto). Liegeplätze und Marinas für Yachten sind hier noch nicht beschrieben.
+Ein- und Auslaufende fahren höchstens 5 kn und kreuzen die Einfahrt nicht gleichzeitig mit anderen; Auslaufende haben Vorrang. Im Umkreis von 0,5 sm um die Einfahrt halten Segel-, Ruder- und Sportboote andere Fahrzeuge frei, und jedes Fischen, auch vom Sportboot, ist verboten. Kleine Fahrzeuge ankern im Hafen; 0,75 sm ostsüdöstlich der Einfahrt ist Ankern verboten. Der Hafeninformationsdienst „Milazzo Ships Information Service“ ist auf UKW-Kanal 10 und 16 zu erreichen, die Hafenbehörde auf Kanal 12 und 16 (Stand 2025). Messina und Milazzo verwaltet die Hafenbehörde der Meerenge (Autorità di Sistema Portuale dello Stretto). Angaben zu Yachtliegeplätzen und Marinas (Tiefen, UKW-Kanal) sind nicht belegt (Stand 12/2026).
 
 Nordmolenkopf Feuer: LFl G 5s, 12 m, 7 sm (Stand 2025).

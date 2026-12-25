@@ -30,7 +30,7 @@ Der Golf von Patti (38°10′N 15°05′E) öffnet sich zwischen Capo Calavà un
 
 ### Portorosa
 
-Portorosa liegt 1,7 sm östlich des Dorfes Falcone im Südteil des Golfs und ist durch innere und äußere Wellenbrecher geschützt. Falcone erkennt man an einer Fabrik mit hohem Schornstein und einer Kirche mit rotem Dach und spitzem Glockenturm. Liegeplätze und Tiefen sind hier noch nicht beschrieben.
+Portorosa liegt 1,7 sm östlich des Dorfes Falcone im Südteil des Golfs und ist durch innere und äußere Wellenbrecher geschützt. Falcone erkennt man an einer Fabrik mit hohem Schornstein und einer Kirche mit rotem Dach und spitzem Glockenturm. Liegeplätze, Tiefen und UKW-Kanal der Marina sind nicht belegt (Stand 12/2026).
 
 ### Capo Tindari
 
@@ -38,7 +38,7 @@ Capo Tindari (38°09′N 15°03′E) ist 279 m hoch und fällt nach E mit senkre
 
 ### Patti
 
-Patti liegt in einem grünen Tal am Scheitel des Golfs und hat eine große Kirche mit markantem Glockenturm. Dicht nördlich, am Ufer, liegt Marina di Patti mit einem roten Gebäude mit hohem Schornstein am Westende. Liegeplätze sind hier noch nicht beschrieben.
+Patti liegt in einem grünen Tal am Scheitel des Golfs und hat eine große Kirche mit markantem Glockenturm. Dicht nördlich, am Ufer, liegt Marina di Patti mit einem roten Gebäude mit hohem Schornstein am Westende. Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Capo Calavà
 
@@ -50,6 +50,6 @@ Zwischen Capo Calavà und Capo d'Orlando, 8 sm westsüdwestlich, ist die Küste 
 
 ### Capo d'Orlando
 
-Capo d'Orlando (38°10′N 14°45′E) ist ein felsiger Vorsprung von 100 m Höhe, der von NW kegelförmig aussieht. Auf dem Gipfel steht eine Kirche in einer alten Mauer, daneben das Feuer; dicht südlich, durch einen Sattel getrennt, erhebt sich ein fast gleich hoher Hügel mit einer Signalstation. Riffe reichen bis etwa 0,5 sm vor das Kap; dort treten plötzliche Böen und schwere See auf, und am Grund liegen Sprengkörper. Liegeplätze im Hafen von Capo d'Orlando sind hier noch nicht beschrieben.
+Capo d'Orlando (38°10′N 14°45′E) ist ein felsiger Vorsprung von 100 m Höhe, der von NW kegelförmig aussieht. Auf dem Gipfel steht eine Kirche in einer alten Mauer, daneben das Feuer; dicht südlich, durch einen Sattel getrennt, erhebt sich ein fast gleich hoher Hügel mit einer Signalstation. Riffe reichen bis etwa 0,5 sm vor das Kap; dort treten plötzliche Böen und schwere See auf, und am Grund liegen Sprengkörper. Liegeplätze, Tiefen und UKW-Kanal des Hafens von Capo d'Orlando sind nicht belegt (Stand 12/2026).
 
 Feuer: LFl(2) W 12s, 27 m, 16 sm (Stand 2025).
