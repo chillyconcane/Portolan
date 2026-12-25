@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Ausbau 25.12.2026 (A5.3):** Hafenkontakt berichtigt: die bisher genannte Nummer ist laut Kontakttabelle die Faxnummer; Telefonnummer ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.28. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Hafenfunk und E-Mail ergänzt. Beleg: NGA Pub. 131 Abschn. 8.28 (Kontakttabelle). Keine Freigabe.
+
 ## Manuskript
 
 ### Reede von Sfax
@@ -34,12 +36,8 @@ Auf der Reede ankert man geschützt in passender Tiefe; der Grund ist meist Schl
 
 #### Hafenbetrieb
 
-Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben. Er steigt etwa 1 sm südöstlich des Kanalbeginns über und steht rund um die Uhr bereit. Die Ankunft ist 4 Stunden vorher zu melden; wer nachts einlaufen will, bestätigt das spätestens 1 Stunde vor Sonnenuntergang. Nachts einzulaufen ist nicht ratsam, Tanker dürfen es nicht. Die Hafenverwaltung (OMMP) erreicht man unter +216 74 497 644, per Fax unter +216 74 497 102, den Hafenkapitän unter +216 74 225 040 (Stand 2025).
+Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben. Er steigt etwa 1 sm südöstlich des Kanalbeginns über und steht rund um die Uhr bereit. Die Ankunft ist 4 Stunden vorher zu melden; wer nachts einlaufen will, bestätigt das spätestens 1 Stunde vor Sonnenuntergang. Nachts einzulaufen ist nicht ratsam, Tanker dürfen es nicht. Die Hafenverwaltung (OMMP) erreicht man unter +216 74 497 644, per Fax unter +216 74 497 102, den Hafenkapitän unter +216 74 225 040, per E-Mail unter port.sfax@ommp.nat.tn. Der Hafenfunk hört auf UKW-Kanal 12, 14 und 16 sowie auf 2182 oder 1743 kHz (Stand 2025).
 
 #### Gefahren
 
 Dicht an der Nordseite des Kanals, rund 0,7 sm südöstlich der Hafeneinfahrt, liegt ein gefährliches Wrack, 1,2 sm ostsüdöstlich der Einfahrt ein Wrack auf 3,9 m. 1962 wurde rund 2,3 sm südlich der Einfahrt eine Untiefe mit 3 m gemeldet. Dicht südwestlich der Einfahrt führt ein Unterwasserkabel nach SO.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

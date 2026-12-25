@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.31, S. 150, 151, PDF-S. 159, 160; OMMP Gabès (src-ommp-gabes-west), abgerufen 04.12.2026; Feuer Pub. 113 (Nov. 2025) Nr. 21812, 21816, 21820, 21821, 21822. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Widerspruch zu 3.3 beseitigt (Nordmolenfeuer Nr. 21821 vorübergehend gelöscht). Befund b-004 (Kennung Hauptfeuer): Pub. 113 Nr. 21820 führt Oc(2+1) W 12s, im Text beibehalten. Keine Freigabe.
+
 ## Manuskript
 
 ### Ghannouche
@@ -36,7 +38,7 @@ Die Gezeit steigt bei Springzeit um etwa 2,1 m, bei Nippzeit um 1,3 m. Der Gezei
 
 ### Gabès
 
-Der Fischereihafen Gabès liegt 2 sm südlich von Ghannouche hinter einem gebogenen Wellenbrecher und hat 3 bis 4 m. Dicht westlich steht das Feuer auf einem 11 m hohen Bauwerk: Oc(2+1) W 12s, 13 m, 20 sm (Stand 2025). Die Molen des Fischereihafens zeigen Fl G 4s und Fl R 5s, je 10 m, 6 sm (Stand 2025).
+Der Fischereihafen Gabès liegt 2 sm südlich von Ghannouche hinter einem gebogenen Wellenbrecher und hat 3 bis 4 m. Dicht westlich steht das Feuer auf einem 11 m hohen Bauwerk: Oc(2+1) W 12s, 13 m, 20 sm (Stand 2025). Die Molen des Fischereihafens zeigen Fl G 4s und Fl R 5s, je 10 m, 6 sm (Stand 2025); das Feuer der Nordmole (Fl G 4s) ist nach dem Feuerverzeichnis (Nov. 2025) vorübergehend gelöscht (Abschnitt 3.3).
 
 #### Landmarken
 
