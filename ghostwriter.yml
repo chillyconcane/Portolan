@@ -89,7 +89,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: approved
+    status: in_progress
     sections:
     - id: sec-01-01-ueberblick
       public: true

@@ -317,3 +317,24 @@ entries:
   by: chillyconcane
   commit: 252e64db87c0ea1b29307cb893aca1a6ab6b22a7
   note: content_sha256=0772195c624e0ce3e712288273ba415f1d16a7bf35125bf6da971514cae06d4c
+- kind: section
+  action: revoked
+  id: sec-01-04-was-das-buch-nicht-leistet
+  at: '2026-12-25T14:30:00+00:00'
+  by: chat
+  commit: bc80d83743caff36d11c5d29c8bf73ec834fbe30
+  note: 'Für den Ausbau aus Quellenaussagen (A19.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: chapter
+  action: revoked
+  id: ch-01-zum-gebrauch-des-buchs
+  at: '2026-12-25T14:30:00+00:00'
+  by: chat
+  commit: bc80d83743caff36d11c5d29c8bf73ec834fbe30
+  note: 'Für den Ausbau aus Quellenaussagen (A19.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-05-07-anlaufen-von-haefen
+  at: '2026-12-25T14:30:00+00:00'
+  by: chat
+  commit: bc80d83743caff36d11c5d29c8bf73ec834fbe30
+  note: 'Für den Ausbau aus Quellenaussagen (A19.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
