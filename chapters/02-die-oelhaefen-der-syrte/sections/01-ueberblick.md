@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: 'Es Sider: offene Ladereede'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Es Sider: offene Ladereede
 
@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.17, S. 11, 12, 13, PDF-S. 22, 23, 24; Feuer Pub. 113 (Nov. 2025) Nr. 21615.5, 21621, 21621.5. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-003: Betriebsstand und Feuerzuordnung als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Es Sider
@@ -32,7 +34,7 @@ Es Sider (As Sidr) ist eine offene Reede mit einem Offshore-Ölterminal. Unter L
 
 #### Liegeplätze
 
-Vier Offshore-Liegeplätze sind über Rohrleitungen mit der Pumpstation verbunden. Liegeplatz 4 liegt 2,5 sm nordnordöstlich der Pumpstation, Liegeplatz 5 4 sm nordöstlich; beide sind Tankerbojen. Die Liegeplätze 1 und 3 sind aufgegeben, ihre Bojen liegen aber noch aus. Die Liegeplätze sind mit Leuchttonnen bezeichnet, eine Richtfeuerlinie führt heran. Sehr große Tanker werden nachts nicht festgemacht.
+Vier Offshore-Liegeplätze sind über Rohrleitungen mit der Pumpstation verbunden. Liegeplatz 4 liegt 2,5 sm nordnordöstlich der Pumpstation, Liegeplatz 5 4 sm nordöstlich; beide sind Tankerbojen. Die Liegeplätze 1 und 3 sind aufgegeben, ihre Bojen liegen aber noch aus; zwei Plätze führt die Hafentabelle als „geschlossen (2019)“. Den heutigen Betriebsstand der Liegeplätze und die Zuordnung der Feuer Nr. 21621 und 21621.5 zum Bootshafen belegt keine Quelle (Stand 12/2026). Die Liegeplätze sind mit Leuchttonnen bezeichnet, eine Richtfeuerlinie führt heran. Sehr große Tanker werden nachts nicht festgemacht.
 
 #### Landmarken und Feuer
 

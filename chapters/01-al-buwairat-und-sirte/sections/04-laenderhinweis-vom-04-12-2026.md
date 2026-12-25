@@ -2,11 +2,11 @@
 id: sec-01-04-laenderhinweis-vom-04-12-2026
 number: '1.4'
 title: Sicherheitslage an der Syrte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Sicherheitslage an der Syrte
 
@@ -24,8 +24,10 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Reisehinweis FCDO (src-fcdo-libya-west), aktualisiert 21.07.2026, abgerufen 04.12.2026. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-002: Zugang und Einklarierung als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Küste der Großen Syrte
 
-Für den Küstenraum der Großen Syrte außerhalb der gesondert genannten Städte rät das britische Außenministerium von jeder Reise ab (Stand 04.12.2026). Die Hafen-, Tiefen- und Reedenangaben dieses Bandes sagen nichts über die Sicherheit vor Ort oder den Zugang für Yachten. Wer hier einen Hafen oder eine Reede anlaufen will, klärt vorher mit den zuständigen Behörden, wer vor Ort zuständig ist, und verfolgt die Lage laufend.
+Für den Küstenraum der Großen Syrte außerhalb der gesondert genannten Städte rät das britische Außenministerium von jeder Reise ab (Stand 04.12.2026). Die Hafen-, Tiefen- und Reedenangaben dieses Bandes sagen nichts über die Sicherheit vor Ort oder den Zugang für Yachten. Wer hier einen Hafen oder eine Reede anlaufen will, klärt vorher mit den zuständigen Behörden, wer vor Ort zuständig ist, und verfolgt die Lage laufend. Zugang und Einklarierung für Yachten an der Syrte sind amtlich nicht belegt (Stand 12/2026).

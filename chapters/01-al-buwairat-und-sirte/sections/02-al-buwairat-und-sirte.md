@@ -2,11 +2,11 @@
 id: sec-01-02-al-buwairat-und-sirte
 number: '1.2'
 title: Bu'ayrat al Hasun und Sirte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Bu'ayrat al Hasun und Sirte
 
@@ -23,6 +23,8 @@ Bu'ayrat al Hasun mit weißem Fort, Ankerplatz auf 6 m und Wracks an der Küste 
 NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020; vom Nutzer bereitgestellte Fassung berichtigt bis 06.04.2024. Abschn. 1.14–1.23, gedruckte S. 9–17, PDF-S. 20–28. Die Orts-, Tiefen- und Hafenbeschreibungen sind dieser historische Quellenstand; zahlreiche Einzelmeldungen sind ausdrücklich älter. Keine heutige Betriebs-, Sicherheits- oder Yachtzugangszusage.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.16, S. 11, PDF-S. 22; Feuer Pub. 113 (Nov. 2025) Nr. 21624. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Befund b-001: Wind, Strom und Bu'ayrat al Hasun gegen Pub. 132 Abschn. 1.14 und 1.16 geprüft, stimmen überein; die Hafenmaße von Sirte sind nicht einzeln abgeglichen (nicht belegt, Stand 12/2026). Keine Freigabe.
 
 ## Manuskript
 
@@ -49,7 +51,3 @@ Ein Minarett, eine Burgruine, mehrere Funkmasten und ein Fort sind bis 10 sm see
 #### Reede
 
 Das ausgewiesene Ankergebiet liegt im Umkreis von 1 sm um 31°15,8' N, 16°40,9' O.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

@@ -2,11 +2,11 @@
 id: sec-02-04-brega-und-die-flache-innere-golfkueste
 number: '2.4'
 title: Von Ras al Ali bis Brega
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Von Ras al Ali bis Brega
 
