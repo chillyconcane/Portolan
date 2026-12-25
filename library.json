@@ -14455,7 +14455,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 8949,
+        "words": 9034,
         "sections": {
           "total": 38,
           "open": 0,
@@ -14512,20 +14512,23 @@
               "written": 38,
               "approved": 27
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 9034,
+            "sections": {
+              "total": 38,
+              "open": 0,
+              "written": 38,
+              "approved": 27
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 0,
-        "other": 1
-      },
-      "updated_at": "2026-12-24T18:44:46Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2026-12-25T06:22:13+01:00",
+      "last_commit": "#1314: Gargano-Abstandsregel auf Rechtsgrundlage gestellt (b-020)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
