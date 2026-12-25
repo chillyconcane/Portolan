@@ -22,6 +22,8 @@ Kap Saratsina steil mit Feuer, von Westen schwer auszumachen; Megalonisi mit wei
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.3, S. 295. Feuer Pub. 113 (Nov. 2025) Nr. 19732, 19736. Turmhöhe Megalonisi: Pub. 132 nennt 15 m, Pub. 113 13,1 m (Befund). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Sedousa gegen die Aussagenliste geprüft. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.3. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 19732 geprüft; für Sedousa kein Eintrag (geprüft). Position und Tiefen der Bank nicht belegt; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Saratsina
@@ -34,7 +36,7 @@ Megalonisi (Nisiopi, 39°13′N 25°50′E) ist 62 m hoch, ihre Westseite bilden
 
 ### Sedousa
 
-Sedousa, 43 m hoch, liegt 0,9 sm südwestlich von Megalonisi und ist von einer flachen Bank und zahlreichen Felsen umgeben.
+Sedousa, 43 m hoch, liegt 0,9 sm südwestlich von Megalonisi und ist von einer flachen Bank und zahlreichen Felsen umgeben. Die Insel ist nicht befeuert; Tiefen der Bank sind nicht belegt (Stand 12/2026).
 
 ### Sigri
 
