@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.16, S. 11, PDF-S. 22. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Ort Jabal al Mudawwar ergänzt (Lage zwischen den Kaps, Befeuerung). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`, Stand 29.10.2026) Abschn. 1.15, PDF-S. 21; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 21615.5; für Berg, Ras as Sultan und Ras al'Uwayja sowie die Küste bis As Sidr kein Eintrag (Feuerliste nach Position durchsucht). Entfernung zu As Sidr aus den amtlichen Positionen gerechnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Kraftwerk Al Khalij
@@ -40,7 +42,7 @@ Zwischen Ras as Sultan und Es Sider, 57 sm ostsüdöstlich, trifft man bis etwa 
 
 ### Jabal al Mudawwar
 
-Jabal al Mudawwar (30°50' N, 17°43' O) ist ein 121 m hoher Tafelberg, der von See aus gut zu sehen ist.
+Jabal al Mudawwar (30°50' N, 17°43' O) ist ein flacher, 121 m hoher Tafelberg, der landeinwärts zwischen Ras as Sultan und Ras al'Uwayja aufragt und von See aus gut zu sehen ist. Weder auf dem Berg noch auf den beiden Kaps steht ein Feuer, und für die ganze Küste von Ras as Sultan bis As Sidr ist keines verzeichnet. Das nächste Licht zeigt der Funkturm bei As Sidr, gut 30 sm ostsüdöstlich: Oc R 3s, 120 m, 8 sm, ein Flugfeuer (Stand 2025).
 
 ### Ras al'Uwayja
 
