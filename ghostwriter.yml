@@ -7,7 +7,7 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Golf von Cagliari und Südküste: Kapitel 1 – Cagliari; Kapitel 2 – Von Sarroch bis Capo Spartivento; Kapitel 3 – Golf von Teulada. Der Band begleitet die Planung und Durchführung eines Törns mit.'
+  description_short: 'Südküste Sardiniens von Capo Carbonara bis Capo Teulada: Yachthäfen und Hafenordnung von Cagliari, Sarroch, Pula, Capo Spartivento und die Sperrgebiete im Golf von Teulada.'
   description: 'Der Band beschreibt den Golf von Cagliari und die Südküste Sardiniens von Capo Carbonara bis Capo Teulada. Er erklärt das Meeresschutzgebiet Capo Carbonara mit Zonen und Ankerflächen, Marina Piccola und die Yachthäfen im Hafen von Cagliari mit Hafenordnung, Verkehrsdienst und Reeden, das Ölterminal Sarroch, Capo di Pula und Cala Verde, die Strände bis Capo Spartivento, Porto di Malfatano und den Golf von Teulada mit den Sperrgebieten des Übungsplatzes. Feuer, Tiefen, Sperrzeiten und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
@@ -89,7 +89,7 @@ structure:
     public: true
     title: Cagliari
     path: chapters/01-cagliari
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -99,7 +99,7 @@ structure:
     public: true
     title: Von Sarroch bis Capo Spartivento
     path: chapters/02-von-sarroch-bis-capo-spartivento
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -109,7 +109,7 @@ structure:
     public: true
     title: Golf von Teulada
     path: chapters/03-golf-von-teulada
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
