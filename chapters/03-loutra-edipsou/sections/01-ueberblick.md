@@ -30,7 +30,7 @@ Golf von Atalanti zwischen Kap Kerata und Kap Livanates; Insel Atalanti 125 m mi
 
 ### Golf von Atalanti
 
-Der große Golf von Atalanti (Kolpos Atalandis, 38°40′N 23°08′E) liegt an der Westseite des nördlichen Euböischen Golfs und öffnet sich zwischen Kap Kerata und Kap Livanates 5 sm westnordwestlich. Ehemalige Erzverladepiers ragen von der Südostseite des Inselchens Gaidharos und von der Südostseite der Bucht hinaus.
+Der große Golf von Atalanti (Kolpos Atalandis, 38°40′N 23°08′E) liegt an der Westseite des nördlichen Euböischen Golfs und öffnet sich zwischen Kap Kerata und Kap Livanates, 5 sm westnordwestlich von Kap Kerata. Ehemalige Erzverladepiers ragen von der Südostseite der Bucht und vom Inselchen Gaidharos (unten) hinaus.
 
 Guter Ankergrund liegt auf 11 bis 18 m festem Sand zwischen der Insel Atalanti und der Küste westlich davon. Die Reede ist nach Norden offen, aber vor den heftigen Böen geschützt, die vom hohen Land Euböas herabfallen.
 

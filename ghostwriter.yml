@@ -127,7 +127,7 @@ structure:
       path: chapters/04-stylida-und-der-malische-golf/sections/01-ueberblick.md
     - id: sec-04-02-stylida-altes-fahrwasser-und-quelle
       public: false
-      title: 'Stylida: altes Fahrwasser und Quelle'
+      title: 'Stylida: Hafen, Erzterminal und Rohrleitung'
       path: chapters/04-stylida-und-der-malische-golf/sections/02-stylida-altes-fahrwasser-und-quelle.md
     - id: sec-04-03-amtliche-baumeldung-von-2026
       public: false
