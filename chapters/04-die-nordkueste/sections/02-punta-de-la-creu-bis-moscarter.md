@@ -2,11 +2,11 @@
 id: sec-04-02-punta-de-la-creu-bis-moscarter
 number: '4.2'
 title: Punta de la Creu bis Moscarter
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Punta de la Creu bis Moscarter
 

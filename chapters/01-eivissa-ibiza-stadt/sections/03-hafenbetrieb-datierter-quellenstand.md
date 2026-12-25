@@ -2,11 +2,11 @@
 id: sec-01-03-hafenbetrieb-datierter-quellenstand
 number: '1.3'
 title: 'Hafenbetrieb: datierter Quellenstand'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Hafenbetrieb: datierter Quellenstand
 

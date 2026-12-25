@@ -1,0 +1,420 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  - sec-01-03-hafenbetrieb-datierter-quellenstand
+  - sec-02-01-ueberblick
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  - sec-03-01-ueberblick
+  - sec-03-02-ankern-und-aeussere-bucht
+  - sec-04-01-ueberblick
+  - sec-04-02-punta-de-la-creu-bis-moscarter
+  - sec-05-01-ueberblick
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:31'
+  commit: b655ad67febd32db84078a7aa3743172063cfb01
+  digests:
+    sec-01-01-ueberblick: sha256:576a7529adf07703
+    sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung: sha256:fae7a8c949fc9357
+    sec-01-03-hafenbetrieb-datierter-quellenstand: sha256:894a4679ba945066
+    sec-02-01-ueberblick: sha256:549109e0b199e93a
+    sec-02-02-es-vedra-und-die-westlichen-inseln: sha256:51688aeff51f40ed
+    sec-02-03-cala-vadella-und-die-kuestenbuchten: sha256:aa50a8964153e9ad
+    sec-03-01-ueberblick: sha256:14bc0b40e5bed3b8
+    sec-03-02-ankern-und-aeussere-bucht: sha256:46456fcd32658acd
+    sec-04-01-ueberblick: sha256:856f3d055f50f5dd
+    sec-04-02-punta-de-la-creu-bis-moscarter: sha256:b350e9e3c99bd650
+    sec-05-01-ueberblick: sha256:f1ca6d96f6994449
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:a18aa2c5336613ef
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  - sec-01-03-hafenbetrieb-datierter-quellenstand
+  - sec-02-01-ueberblick
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  - sec-03-01-ueberblick
+  - sec-03-02-ankern-und-aeussere-bucht
+  - sec-04-01-ueberblick
+  - sec-04-02-punta-de-la-creu-bis-moscarter
+  - sec-05-01-ueberblick
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:31'
+  commit: b655ad67febd32db84078a7aa3743172063cfb01
+  digests:
+    sec-01-01-ueberblick: sha256:576a7529adf07703
+    sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung: sha256:fae7a8c949fc9357
+    sec-01-03-hafenbetrieb-datierter-quellenstand: sha256:894a4679ba945066
+    sec-02-01-ueberblick: sha256:549109e0b199e93a
+    sec-02-02-es-vedra-und-die-westlichen-inseln: sha256:51688aeff51f40ed
+    sec-02-03-cala-vadella-und-die-kuestenbuchten: sha256:aa50a8964153e9ad
+    sec-03-01-ueberblick: sha256:14bc0b40e5bed3b8
+    sec-03-02-ankern-und-aeussere-bucht: sha256:46456fcd32658acd
+    sec-04-01-ueberblick: sha256:856f3d055f50f5dd
+    sec-04-02-punta-de-la-creu-bis-moscarter: sha256:b350e9e3c99bd650
+    sec-05-01-ueberblick: sha256:f1ca6d96f6994449
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:a18aa2c5336613ef
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  - sec-01-03-hafenbetrieb-datierter-quellenstand
+  - sec-02-01-ueberblick
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  - sec-03-01-ueberblick
+  - sec-03-02-ankern-und-aeussere-bucht
+  - sec-04-01-ueberblick
+  - sec-04-02-punta-de-la-creu-bis-moscarter
+  - sec-05-01-ueberblick
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:31'
+  commit: b655ad67febd32db84078a7aa3743172063cfb01
+  digests:
+    sec-01-01-ueberblick: sha256:576a7529adf07703
+    sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung: sha256:fae7a8c949fc9357
+    sec-01-03-hafenbetrieb-datierter-quellenstand: sha256:894a4679ba945066
+    sec-02-01-ueberblick: sha256:549109e0b199e93a
+    sec-02-02-es-vedra-und-die-westlichen-inseln: sha256:51688aeff51f40ed
+    sec-02-03-cala-vadella-und-die-kuestenbuchten: sha256:aa50a8964153e9ad
+    sec-03-01-ueberblick: sha256:14bc0b40e5bed3b8
+    sec-03-02-ankern-und-aeussere-bucht: sha256:46456fcd32658acd
+    sec-04-01-ueberblick: sha256:856f3d055f50f5dd
+    sec-04-02-punta-de-la-creu-bis-moscarter: sha256:b350e9e3c99bd650
+    sec-05-01-ueberblick: sha256:f1ca6d96f6994449
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:a18aa2c5336613ef
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:32'
+  commit: 152115d1976f07516de66f4e8fb9975bd5611457
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:d5a14710082b0adf
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:32'
+  commit: 152115d1976f07516de66f4e8fb9975bd5611457
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:d5a14710082b0adf
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:32'
+  commit: 152115d1976f07516de66f4e8fb9975bd5611457
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:d5a14710082b0adf
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung: sha256:a2fafc7098999226
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung: sha256:a2fafc7098999226
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-01-02-dado-malvi-und-die-suedliche-hafenumgebung: sha256:a2fafc7098999226
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-01-ueberblick: sha256:a4842078f89d5f7d
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-011
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-01-ueberblick: sha256:a4842078f89d5f7d
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-01-ueberblick: sha256:a4842078f89d5f7d
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-013
+  kind: structure
+  scope:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-02-es-vedra-und-die-westlichen-inseln: sha256:234d7e925c1d1329
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-014
+  kind: language
+  scope:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-02-es-vedra-und-die-westlichen-inseln: sha256:234d7e925c1d1329
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-015
+  kind: proofreading
+  scope:
+  - sec-02-02-es-vedra-und-die-westlichen-inseln
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-02-es-vedra-und-die-westlichen-inseln: sha256:234d7e925c1d1329
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-016
+  kind: structure
+  scope:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-03-cala-vadella-und-die-kuestenbuchten: sha256:a917e49a804fbfb0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-017
+  kind: language
+  scope:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-03-cala-vadella-und-die-kuestenbuchten: sha256:a917e49a804fbfb0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-018
+  kind: proofreading
+  scope:
+  - sec-02-03-cala-vadella-und-die-kuestenbuchten
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-02-03-cala-vadella-und-die-kuestenbuchten: sha256:a917e49a804fbfb0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-019
+  kind: structure
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-03-01-ueberblick: sha256:61d3453cfec8a665
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-020
+  kind: language
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-03-01-ueberblick: sha256:61d3453cfec8a665
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-021
+  kind: proofreading
+  scope:
+  - sec-03-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-03-01-ueberblick: sha256:61d3453cfec8a665
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-022
+  kind: structure
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-05-01-ueberblick: sha256:7cdf59e8f99b9964
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-023
+  kind: language
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-05-01-ueberblick: sha256:7cdf59e8f99b9964
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-024
+  kind: proofreading
+  scope:
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-05-01-ueberblick: sha256:7cdf59e8f99b9964
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-025
+  kind: structure
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:8c79a5c61952b560
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-026
+  kind: language
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:8c79a5c61952b560
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-027
+  kind: proofreading
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:35'
+  commit: 97caf698d986729bdc68ce258c414917a0d10c06
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:8c79a5c61952b560
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
