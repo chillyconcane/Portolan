@@ -2,11 +2,11 @@
 id: sec-03-02-tris-boukes-und-die-inselgefahren
 number: '3.2'
 title: Tris Boukes und die Inselgefahren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Tris Boukes und die Inselgefahren
 

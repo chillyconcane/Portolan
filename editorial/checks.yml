@@ -130,3 +130,69 @@ checks:
     sec-03-02-tris-boukes-und-die-inselgefahren: sha256:f058b97d9ae1b648
   report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
   notes: 2
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+  - sec-02-01-ueberblick
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  - sec-03-01-ueberblick
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 770713516297f71dd2b4c82ec50139671a5013d0
+  digests:
+    sec-01-01-ueberblick: sha256:4ded1333ea49ea91
+    sec-01-02-petries-und-das-noerdliche-vorfeld: sha256:61cb8324c5625f8b
+    sec-02-01-ueberblick: sha256:316995ac270a7a91
+    sec-02-02-prasouda-und-die-kuestenfortsetzung: sha256:7b3666d10e4094e1
+    sec-03-01-ueberblick: sha256:2f3fdf561e24f878
+    sec-03-02-tris-boukes-und-die-inselgefahren: sha256:98973c9a1b1161d7
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-011
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+  - sec-02-01-ueberblick
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  - sec-03-01-ueberblick
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 770713516297f71dd2b4c82ec50139671a5013d0
+  digests:
+    sec-01-01-ueberblick: sha256:4ded1333ea49ea91
+    sec-01-02-petries-und-das-noerdliche-vorfeld: sha256:61cb8324c5625f8b
+    sec-02-01-ueberblick: sha256:316995ac270a7a91
+    sec-02-02-prasouda-und-die-kuestenfortsetzung: sha256:7b3666d10e4094e1
+    sec-03-01-ueberblick: sha256:2f3fdf561e24f878
+    sec-03-02-tris-boukes-und-die-inselgefahren: sha256:98973c9a1b1161d7
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-petries-und-das-noerdliche-vorfeld
+  - sec-02-01-ueberblick
+  - sec-02-02-prasouda-und-die-kuestenfortsetzung
+  - sec-03-01-ueberblick
+  - sec-03-02-tris-boukes-und-die-inselgefahren
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 770713516297f71dd2b4c82ec50139671a5013d0
+  digests:
+    sec-01-01-ueberblick: sha256:4ded1333ea49ea91
+    sec-01-02-petries-und-das-noerdliche-vorfeld: sha256:61cb8324c5625f8b
+    sec-02-01-ueberblick: sha256:316995ac270a7a91
+    sec-02-02-prasouda-und-die-kuestenfortsetzung: sha256:7b3666d10e4094e1
+    sec-03-01-ueberblick: sha256:2f3fdf561e24f878
+    sec-03-02-tris-boukes-und-die-inselgefahren: sha256:98973c9a1b1161d7
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
