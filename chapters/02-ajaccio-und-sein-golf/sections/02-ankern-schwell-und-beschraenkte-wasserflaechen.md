@@ -2,11 +2,11 @@
 id: sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
 number: '2.2'
 title: Ankern, Schwell und beschränkte Wasserflächen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Ankern, Schwell und beschränkte Wasserflächen
 

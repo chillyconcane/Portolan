@@ -2,11 +2,11 @@
 id: sec-03-02-lava-und-sagone
 number: '3.2'
 title: Lava und Sagone
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Lava und Sagone
 

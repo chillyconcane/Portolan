@@ -2,11 +2,11 @@
 id: sec-02-03-ergaenzende-amtliche-einordnung
 number: '2.3'
 title: Yachthäfen Port Charles Ornano und Port Tino Rossi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Yachthäfen Port Charles Ornano und Port Tino Rossi
 
