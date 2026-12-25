@@ -2,11 +2,11 @@
 id: sec-03-02-sa-dragonera-und-der-freu
 number: '3.2'
 title: Sa Dragonera und der Freu
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Sa Dragonera und der Freu
 

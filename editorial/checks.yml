@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-wind-wasserstand-und-ansteuerung
+  - sec-02-01-ueberblick
+  - sec-02-02-cala-figuera-toro-und-santa-ponca
+  - sec-03-01-ueberblick
+  - sec-03-02-sa-dragonera-und-der-freu
+  - sec-04-01-ueberblick
+  - sec-04-02-port-de-soller
+  date: '2026-12-25'
+  result: passed
+  time: '14:37'
+  commit: ddfbae35a82dbc3ebb15b17a51c61794d2b87305
+  digests:
+    sec-01-01-ueberblick: sha256:4052bf63e5cef99f
+    sec-01-02-wind-wasserstand-und-ansteuerung: sha256:3fd3f718daac72bc
+    sec-02-01-ueberblick: sha256:3dcbfee1e2ceb609
+    sec-02-02-cala-figuera-toro-und-santa-ponca: sha256:6afcdd8cfc9a1ddc
+    sec-03-01-ueberblick: sha256:a7c60e3052b2f02d
+    sec-03-02-sa-dragonera-und-der-freu: sha256:df1a2255b48b651e
+    sec-04-01-ueberblick: sha256:6f24b538b2ed29a1
+    sec-04-02-port-de-soller: sha256:3e2612d87760a582
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-wind-wasserstand-und-ansteuerung
+  - sec-02-01-ueberblick
+  - sec-02-02-cala-figuera-toro-und-santa-ponca
+  - sec-03-01-ueberblick
+  - sec-03-02-sa-dragonera-und-der-freu
+  - sec-04-01-ueberblick
+  - sec-04-02-port-de-soller
+  date: '2026-12-25'
+  result: passed
+  time: '14:37'
+  commit: ddfbae35a82dbc3ebb15b17a51c61794d2b87305
+  digests:
+    sec-01-01-ueberblick: sha256:4052bf63e5cef99f
+    sec-01-02-wind-wasserstand-und-ansteuerung: sha256:3fd3f718daac72bc
+    sec-02-01-ueberblick: sha256:3dcbfee1e2ceb609
+    sec-02-02-cala-figuera-toro-und-santa-ponca: sha256:6afcdd8cfc9a1ddc
+    sec-03-01-ueberblick: sha256:a7c60e3052b2f02d
+    sec-03-02-sa-dragonera-und-der-freu: sha256:df1a2255b48b651e
+    sec-04-01-ueberblick: sha256:6f24b538b2ed29a1
+    sec-04-02-port-de-soller: sha256:3e2612d87760a582
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-wind-wasserstand-und-ansteuerung
+  - sec-02-01-ueberblick
+  - sec-02-02-cala-figuera-toro-und-santa-ponca
+  - sec-03-01-ueberblick
+  - sec-03-02-sa-dragonera-und-der-freu
+  - sec-04-01-ueberblick
+  - sec-04-02-port-de-soller
+  date: '2026-12-25'
+  result: passed
+  time: '14:37'
+  commit: ddfbae35a82dbc3ebb15b17a51c61794d2b87305
+  digests:
+    sec-01-01-ueberblick: sha256:4052bf63e5cef99f
+    sec-01-02-wind-wasserstand-und-ansteuerung: sha256:3fd3f718daac72bc
+    sec-02-01-ueberblick: sha256:3dcbfee1e2ceb609
+    sec-02-02-cala-figuera-toro-und-santa-ponca: sha256:6afcdd8cfc9a1ddc
+    sec-03-01-ueberblick: sha256:a7c60e3052b2f02d
+    sec-03-02-sa-dragonera-und-der-freu: sha256:df1a2255b48b651e
+    sec-04-01-ueberblick: sha256:6f24b538b2ed29a1
+    sec-04-02-port-de-soller: sha256:3e2612d87760a582
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
