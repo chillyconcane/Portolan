@@ -223,3 +223,99 @@ checks:
     sec-07-03-manfredonia: sha256:eab1c68133c771a6
   report: editorial/lektorat-apulien-2026-12-24.md
   note: 'Lektorat 24.12.2026 mit Nachtrag (Ergänzung PR #3464); Hinweise S-01 bis S-06 siehe Bericht'
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-03-03-porto-di-brindisi
+  - sec-05-02-ansteuerung
+  - sec-06-02-molfetta
+  - sec-06-05-barletta
+  - sec-07-03-manfredonia
+  date: '2026-12-25'
+  result: passed
+  time: '16:09'
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  digests:
+    sec-03-03-porto-di-brindisi: sha256:ac0e2e575e54b35c
+    sec-05-02-ansteuerung: sha256:fa17075925e79ff3
+    sec-06-02-molfetta: sha256:cf89de5669dadf77
+    sec-06-05-barletta: sha256:7a55be813fa97253
+    sec-07-03-manfredonia: sha256:488467a07135d199
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Nachtrag 25.12.2026: S-01 nach Peters Vorgabe „immer ab“ erledigt, Lotsenpflicht in 3.3 nach Pub. 131 (2025) 17.8 ergänzt'
+- id: pr-008
+  kind: structure
+  scope:
+  - sec-02-02-porto-di-otranto
+  date: '2026-12-25'
+  result: passed_with_notes
+  time: '16:09'
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  digests:
+    sec-02-02-porto-di-otranto: sha256:eaea74729173cedd
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Nachtrag 25.12.2026: S-01 nach Peters Vorgabe „immer ab“ erledigt, Lotsenpflicht in 3.3 nach Pub. 131 (2025) 17.8 ergänzt; S-02 offen'
+- id: pr-009
+  kind: language
+  scope:
+  - sec-03-03-porto-di-brindisi
+  - sec-05-02-ansteuerung
+  - sec-06-02-molfetta
+  - sec-06-05-barletta
+  - sec-07-03-manfredonia
+  date: '2026-12-25'
+  result: passed
+  time: '16:09'
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  digests:
+    sec-03-03-porto-di-brindisi: sha256:ac0e2e575e54b35c
+    sec-05-02-ansteuerung: sha256:fa17075925e79ff3
+    sec-06-02-molfetta: sha256:cf89de5669dadf77
+    sec-06-05-barletta: sha256:7a55be813fa97253
+    sec-07-03-manfredonia: sha256:488467a07135d199
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Nachtrag 25.12.2026: S-01 nach Peters Vorgabe „immer ab“ erledigt, Lotsenpflicht in 3.3 nach Pub. 131 (2025) 17.8 ergänzt'
+- id: pr-010
+  kind: language
+  scope:
+  - sec-02-02-porto-di-otranto
+  date: '2026-12-25'
+  result: passed_with_notes
+  time: '16:09'
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  digests:
+    sec-02-02-porto-di-otranto: sha256:eaea74729173cedd
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Nachtrag 25.12.2026: S-01 nach Peters Vorgabe „immer ab“ erledigt, Lotsenpflicht in 3.3 nach Pub. 131 (2025) 17.8 ergänzt; S-02 offen'
+- id: pr-011
+  kind: proofreading
+  scope:
+  - sec-03-03-porto-di-brindisi
+  - sec-05-02-ansteuerung
+  - sec-06-02-molfetta
+  - sec-06-05-barletta
+  - sec-07-03-manfredonia
+  date: '2026-12-25'
+  result: passed
+  time: '16:09'
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  digests:
+    sec-03-03-porto-di-brindisi: sha256:ac0e2e575e54b35c
+    sec-05-02-ansteuerung: sha256:fa17075925e79ff3
+    sec-06-02-molfetta: sha256:cf89de5669dadf77
+    sec-06-05-barletta: sha256:7a55be813fa97253
+    sec-07-03-manfredonia: sha256:488467a07135d199
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Nachtrag 25.12.2026: S-01 nach Peters Vorgabe „immer ab“ erledigt, Lotsenpflicht in 3.3 nach Pub. 131 (2025) 17.8 ergänzt'
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-02-02-porto-di-otranto
+  date: '2026-12-25'
+  result: passed_with_notes
+  time: '16:10'
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  digests:
+    sec-02-02-porto-di-otranto: sha256:eaea74729173cedd
+  report: editorial/lektorat-apulien-2026-12-24.md
+  note: 'Nachtrag 25.12.2026: S-01 nach Peters Vorgabe „immer ab“ erledigt, Lotsenpflicht in 3.3 nach Pub. 131 (2025) 17.8 ergänzt; S-02 offen'

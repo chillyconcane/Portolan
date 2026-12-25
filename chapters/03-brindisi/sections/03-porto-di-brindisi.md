@@ -2,11 +2,11 @@
 id: sec-03-03-porto-di-brindisi
 number: '3.3'
 title: Porto di Brindisi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.3 Porto di Brindisi
@@ -55,7 +55,7 @@ Es herrschen Winde aus SE und NE, Nordwestwind ist nicht selten. Der Hafen ist g
 
 #### Regeln
 
-Brindisi ist Marinestützpunkt; für Fahren, Festmachen und Ankern gelten eigene Vorschriften. Militärische Anlagen darf man ohne Erlaubnis nicht anlaufen. Im Porto Medio und Porto Esterno sind höchstens 10 kn erlaubt, im Canale Pigonati und im Porto Interno 6 kn.
+Brindisi ist Marinestützpunkt; für Fahren, Festmachen und Ankern gelten eigene Vorschriften. Militärische Anlagen darf man ohne Erlaubnis nicht anlaufen. Für Fahrzeuge ab 500 BRZ (Bruttoraumzahl) und für alle Tanker besteht Lotsenpflicht; die Lotsen steigen 1 sm vor der Einfahrt über. Im Porto Medio und Porto Esterno sind höchstens 10 kn erlaubt, im Canale Pigonati und im Porto Interno 6 kn.
 
 Den Verkehr im Canale Pigonati regelt das Hafenamt; auslaufende Fahrzeuge haben Vorrang. Im Porto Medio haben dagegen einlaufende Fahrzeuge Vorrang vor auslaufenden, Marineschiffe vor allen anderen. Der Porto Medio wird bei Tag und Nacht für Flugbetrieb genutzt. Weht an der Signalstation tagsüber eine grün-weiße Flagge, wartet man mit jeder Bewegung. Im Hafen liegen mehrere unbefeuerte Festmachetonnen.
 
@@ -63,7 +63,7 @@ Vor dem Hafen liegt ein Verkehrstrennungsgebiet, das nicht von der IMO angenomme
 
 #### Ankern und Gefahren
 
-Kleinen und mittleren Fahrzeugen wird das Ankergebiet NW empfohlen, mit der Mitte 2,5 sm WNW der Punta Penne auf 20 bis 50 m. Das Ankergebiet SE liegt 5 sm ESE von Capo Cavallo. Im Hafen und in der Einfahrt gelten zahlreiche Ankerverbote. An der Nordseite nahe dem Kopf der Diga di Punta Riso liegt ein Gebiet mit nicht explodierter Munition; nordwestlich und südöstlich des Hafens liegen Gebiete, die Handelsschiffe über 500 BRZ meiden müssen. Alle diese Gebiete zeigt die Seekarte.
+Kleinen und mittleren Fahrzeugen wird das Ankergebiet NW empfohlen, mit der Mitte 2,5 sm WNW der Punta Penne auf 20 bis 50 m. Das Ankergebiet SE liegt 5 sm ESE von Capo Cavallo. Im Hafen und in der Einfahrt gelten zahlreiche Ankerverbote. An der Nordseite nahe dem Kopf der Diga di Punta Riso liegt ein Gebiet mit nicht explodierter Munition; nordwestlich und südöstlich des Hafens liegen Gebiete, die Handelsschiffe ab 500 BRZ meiden müssen. Alle diese Gebiete zeigt die Seekarte.
 
 #### Hafen und Liegeplätze
 

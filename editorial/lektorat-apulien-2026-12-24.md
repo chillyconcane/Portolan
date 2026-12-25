@@ -116,3 +116,9 @@ Weiter offen (verhindern das Schließen):
 - S-01 Lotsenpflicht „ab“ oder „über 500 BRZ“: 2.2, 3.3, 5.2, 6.2, 6.5, 7.3.
 - S-02 (2.2), S-03 (4.1), S-04 (4.2), S-05 (5.4), S-06 (1.2).
 - Kein Kapitel geschlossen: Jedes Kapitel enthält mindestens einen offenen Abschnitt.
+
+## Nachtrag 25.12.2026: S-01 Lotsenpflicht
+
+Analyse: Alle Schwellen stammen aus Pub. 131 (2025), Abschn. 17.4, 17.8, 17.9, 17.12, 17.14, 17.17, 17.20. „gt“ ist die Bruttoraumzahl (BRZ), die Übersetzung ist richtig. Der Wechsel zwischen „ab“ und „über“ folgte dem Wortlaut der Quelle je Hafen; in 3.3 (Sperrgebiete) und 2.2 (Ankergebiet C) ging es nicht um Lotsen. Peters Vorgabe (25.12.2026): „immer ab“. Umgesetzt in 2.2, 3.3, 6.5 und 7.3; in 3.3 die fehlende Lotsenpflicht ergänzt (ab 500 BRZ und alle Tanker, Lotse 1 sm vor der Einfahrt; Pub. 131 17.8). Struktur, Sprache und Schlusskorrektur der geänderten Sätze bestanden. S-01 erledigt.
+
+Geschlossen: 3.3, 5.2, 6.2, 6.5, 7.3. 2.2 bleibt wegen S-02 offen.
