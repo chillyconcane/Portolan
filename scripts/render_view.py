@@ -1371,19 +1371,26 @@ def images_book_view(base, config):
     for c, ch in enumerate(config['structure']['chapters'], 1):
         for s, sec in enumerate(ch['sections'], 1):
             label[sec['id']] = f'{c}.{s} {sec["title"]}'
+    places = images.place_labels(base)
+
+    def place_text(meta):
+        return ', '.join(places.get(pid, pid) for pid in meta.get('places') or [])
+
     rows = [(label.get(v[0].get('section_id'), v[0].get('section_id') or '–'), iid, v[0].get('caption') or '–',
-             view_message('view.images.approved') if v[0].get('status') == 'approved' else view_message('view.images.draft'))
+             view_message('view.images.approved') if v[0].get('status') == 'approved' else view_message('view.images.draft'),
+             place_text(v[0]))
             for iid, v in images.all_images(base, config).items()]
     orphans = images.orphan_folders(base, config)
     for rel, _ in orphans:
         for meta_path in sorted((Path(base) / rel).glob('img-*.yml')):
             meta = yaml.safe_load(meta_path.read_text(encoding='utf-8')) or {}
             rows.append((f'⚠ {meta.get("section_id") or rel}', meta.get('id', meta_path.stem), meta.get('caption') or '–',
-                         view_message('view.images.approved') if meta.get('status') == 'approved' else view_message('view.images.draft')))
+                         view_message('view.images.approved') if meta.get('status') == 'approved' else view_message('view.images.draft'),
+                         place_text(meta)))
     lines = [view_message('view.images.book_images'), '']
     if rows:
-        lines += [view_message('view.images.book_table'), '|---|---|---|---|']
-        lines += [f'| {a} | `{b}` | {c} | {d} |' for a, b, c, d in rows]
+        lines += [view_message('view.images.book_table'), '|---|---|---|---|---|']
+        lines += [f'| {a} | `{b}` | {c} | {d} | {e or "–"} |' for a, b, c, d, e in rows]
     else:
         lines += [view_message('view.images.book_none')]
     for rel, guess in orphans:
@@ -1402,20 +1409,22 @@ def images_view(base, config, args):
     head = section_file(base, target)[0]
     used = set(images.refs_in(section_file(base, target)[3]))
     names = {c['id']: c['name'] for c in character_items(config)}
+    places = images.place_labels(base)
     style = images.settings(config)['style']
     rows = [{'I_ID': iid, 'I_CAPTION': v[0].get('caption', ''), 'I_STATE': v[0].get('status', 'draft'),
              'I_SOURCE': {'chat': view_message('view.images.generated_in_chat'), 'copy': view_message('view.images.copied_prompt'), 'own': view_message('view.images.own_image')}.get(v[0].get('source'), ''),
              'I_SIZE': f'{v[0]["width_px"]} × {v[0]["height_px"]} px' if v[0].get('width_px') else '',
              'I_IN_TEXT': '1' if iid in used else '',
+             'I_PLACES': ', '.join(places.get(p, p) for p in v[0].get('places') or []),
              'I_POSITION': v[0].get('position', ''), 'I_WIDTH': int(v[0].get('width_pct') or 100)} for iid, v in imgs]
     chars = [names.get(c, c) for c in head.get('characters') or []]
     if args.text:
         lines = [view_message('view.images.images', p_a=target["title"]), '',
                  view_message('view.images.book_image_style_characters_in_section', p_a=style or view_message('view.images.none_yet_images_style'), p_b=", ".join(chars) or "–"), '']
         if rows:
-            lines += [view_message('view.images.image_caption_status_source_in_text'), '|---|---|---|---|---|']
+            lines += [view_message('view.images.image_caption_status_source_in_text'), '|---|---|---|---|---|---|']
             lines += [f'| `{r["I_ID"]}` | {r["I_CAPTION"] or "–"} | {view_message('view.images.approved') if r["I_STATE"] == "approved" else view_message('view.images.draft')} | '
-                      f'{r["I_SOURCE"]} | {view_message('view.images.yes') if r["I_IN_TEXT"] else view_message('view.images.no')} |' for r in rows]
+                      f'{r["I_SOURCE"]} | {view_message('view.images.yes') if r["I_IN_TEXT"] else view_message('view.images.no')} | {r["I_PLACES"] or "–"} |' for r in rows]
         else:
             lines += [view_message('view.images.no_images_yet')]
         lines += ['', '---', menu([('BI', view_message('view.images.image_prompt_describe_the_scene_scene')), ('BH', view_message('view.images.upload_image_attach_a_file'))]
@@ -4396,6 +4405,16 @@ def character_talk_view(base, config, args):
     insights = []
     labels = TALK_FIELD_LABELS
     head = character_file(base, item)[0] if item else {}
+    sk = head.get('series_knowledge') or {}
+    import library
+    import series
+    try:
+        ser, band = library.book_series(base)
+        vols = series.volumes(ser) if ser else []
+    except Exception:                     # eine unlesbare Serie darf die Karte nicht verhindern
+        band, vols = None, []
+    sk_volumes = [{'SKV_N': str(n), 'SKV_LABEL': f'Band {n}' + (' (dieser Band)' if n == band else '')}
+                  for n in range(1, len(vols) + 1)]
     for n, ins in enumerate(draft.get('insights') or []):
         field = str(ins.get('field') or '')
         if field not in labels:
@@ -4408,16 +4427,25 @@ def character_talk_view(base, config, args):
               'TALK_PORTRAIT': next((f['F_PORTRAIT'] for f in figures if item and f['F_ID'] == item['id']), ''),
               'TALK_UNTIL': until, 'TALK_UNTIL_TEXT': until_text, 'TALK_KNOWLEDGE_TEXT': knowledge,
               'TALK_EVAL': '1' if draft.get('eval') else '', 'TALK_SAVE': '1' if draft.get('save') else '',
-              'TALK_TAKE': '1' if draft.get('take') else '', **fund}
+              'TALK_TAKE': '1' if draft.get('take') else '',
+              'SK_ENABLED': '1' if vols else '',
+              'SK_VOLUME_LIST': ','.join(str(v) for v in sk.get('volumes') or []),
+              'SK_BLOCKED': ', '.join(str(b) for b in sk.get('blocked') or []),
+              'SK_SAVED': '1' if draft.get('saved') else '', **fund}
     if not args.text:
-        return fill('figurengespraech.html', values, {'FIGURES': figures, 'PLACES': places, 'INSIGHTS': insights})
+        return fill('figurengespraech.html', values, {'FIGURES': figures, 'PLACES': places, 'INSIGHTS': insights, 'SK_VOLUMES': sk_volumes})
     name = item['name'] if item else ''
+    sk_hint = ('Restrict knowledge: ' if en else 'Wissen einschränken: ') + \
+              ('`python scripts/characters.py . update <id> \'{"series_knowledge": {"volumes": [1, 2], "blocked": ["keyword"]}}\'`' if en else
+               '`python scripts/characters.py . update <id> \'{"series_knowledge": {"volumes": [1, 2], "blocked": ["Stichwort"]}}\'`')
     if phase == 'start':
         out = ['### 💬 Character conversation' if en else '### 💬 Figurengespräch', '',
                ('Pick a character and, optionally, a position in the book: ' + ('`Talk to <Name> until <place>`' ) if en else
                 'Figur und, wenn gewünscht, eine Stelle im Buch wählen: `Figurengespräch <Name> bis <Stelle>`'), '']
         out += [f'- {f["F_NAME"]}' for f in figures] or ['- –']
         out += ['', ('Places: `2.3` (section), `2` (end of chapter 2).' if en else 'Stellen: `2.3` (Abschnitt), `2` (bis Ende Kapitel 2).')]
+        if vols:
+            out += ['', sk_hint]
     elif phase == 'active':
         out = [('### 💬 Conversation with ' if en else '### 💬 Gespräch mit ') + name, f'{"Knowledge up to" if en else "Wissensstand bis"}: {until_text}' + (f' · {knowledge}' if knowledge else ''), '',
                ('The conversation runs in the chat. Controls: `End conversation` · `Change position: until <place>` · `Talk to <Name> until <place>` (switch character).' if en else
