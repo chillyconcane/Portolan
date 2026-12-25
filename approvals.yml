@@ -34,3 +34,59 @@ entries:
   by: chillyconcane
   commit: 13c1ac94606fd80eba5455a2487b4f43a6e77824
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:59:02+00:00'
+  by: chat
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  note: content_sha256=417e9f8062556e300b9acfeefc3a176e4c156b9b530d2f40f22def4ac9f36877
+- kind: section
+  id: sec-01-02-finiki-tristomo-und-saria
+  action: granted
+  at: '2026-12-25T16:59:02+00:00'
+  by: chat
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  note: content_sha256=1e30f97f94a053b9f4057d319042ed991fa6bc77bf5efc58ce149d63bf861d34
+- kind: chapter
+  id: ch-01-karpathos
+  action: granted
+  at: '2026-12-25T16:59:02+00:00'
+  by: chat
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:59:02+00:00'
+  by: chat
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  note: content_sha256=63345fbc608cd558935b916d7884ac12bf1a70f5d3f2d9fffd03e82fd5510917
+- kind: chapter
+  id: ch-02-kasos
+  action: granted
+  at: '2026-12-25T16:59:02+00:00'
+  by: chat
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:59:02+00:00'
+  by: chat
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  note: content_sha256=3632bccbc77d9e7903525a3940650e92b01c3876e49c84d22d8fd7f8ba926b29
+- kind: section
+  id: sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  action: granted
+  at: '2026-12-25T16:59:02+00:00'
+  by: chat
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  note: content_sha256=a4fbc1900a1e3a6ab6740ed69db6eeabb693b57b468d1d04aaceae5e3fe5769d
+- kind: chapter
+  id: ch-03-kastellorizo
+  action: granted
+  at: '2026-12-25T16:59:02+00:00'
+  by: chat
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

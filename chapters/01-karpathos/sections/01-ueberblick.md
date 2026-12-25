@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: 'Karpathos: Pigadia und Ostküste'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Karpathos: Pigadia und Ostküste
 
@@ -48,7 +48,7 @@ Kap Volakas, 4 sm NE von Kap Liki, ist von Felsen gesäumt. Die Bucht Amorfos ö
 
 ### Pigadia
 
-Die Bucht Pigadia (35°31′N 27°14′E) öffnet sich 3 sm nördlich von Kap Volakas und ist ein Ankerplatz; das Dorf Pigadia steht an ihrem Südufer. In der Südwestecke liegen mehrere Felsinselchen, auf dem größten und äußersten, Despotiko, steht ein Feuer. Gewöhnlich wird auf 20 bis 28 m etwa 200 m östlich dieses Inselchens geankert, bei Nordwestwind besser auf 9 bis 18 m im Nordwestteil der Bucht. Vor dem Dorf liegt ein Hafen für Kleinfahrzeuge hinter einem Wellenbrecher. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die Bucht Pigadia (35°31′N 27°14′E) öffnet sich 3 sm nördlich von Kap Volakas und ist ein Ankerplatz; das Dorf Pigadia steht an ihrem Südufer. In der Südwestecke liegen mehrere Felsinselchen, auf dem größten und äußersten, Despotiko, steht ein Feuer. Gewöhnlich wird auf 20 bis 28 m etwa 200 m östlich dieses Inselchens geankert, bei Nordwestwind besser auf 9 bis 18 m im Nordwestteil der Bucht. Vor dem Dorf liegt ein Hafen für Kleinfahrzeuge hinter einem Wellenbrecher. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Wegen Seekabeln liegt im Nordwestteil der Bucht ein Ankerverbotsgebiet, das bis 1,5 sm vom Ufer nach NE reicht, am besten in der Karte zu sehen. Von einem Kraftwerk im Nordwestteil reichen zwei betonnte Unterwasserleitungen bis 300 m hinaus.
 

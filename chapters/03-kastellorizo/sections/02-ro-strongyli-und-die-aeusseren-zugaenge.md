@@ -2,11 +2,11 @@
 id: sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
 number: '3.2'
 title: Ro, Strongyli und die äußeren Zugänge
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Ro, Strongyli und die äußeren Zugänge
 
@@ -38,7 +38,7 @@ Strongyli Feuer: Fl W 5s, 107 m, 17 sm (Stand 2025).
 
 ### Port Vathi
 
-Port Vathi (36°12′N 29°40′E), ein Einschnitt auf türkischer Seite, liegt zwischen dem Festland und der Halbinsel Çukurbağ, die sich 2,7 sm nach WSW bis Ada Burnu erstreckt. Er bildet einen geschützten Hafen, ist 0,2 sm breit und hat im äußeren Teil mindestens 9 m, im inneren mindestens 12 m. Fahrzeuge mit Ortskenntnis ankern am Scheitel auf 12 m; der Platz ist geschützt, zeitweise fallen aber sehr starke Nordostwinde von den Bergen. Wer Port Vathi anläuft, verlässt den Schengen-Raum: Ausklariert wird vorher in Griechenland, einklariert in der Türkei; ein Zwischenstopp in türkischen Buchten ohne Einklarieren ist nicht erlaubt (siehe im Grundlagenband 6.7 und 7.4).
+Port Vathi (36°12′N 29°40′E), ein Einschnitt auf türkischer Seite, liegt zwischen dem Festland und der Halbinsel Çukurbağ, die sich 2,7 sm nach WSW bis Ada Burnu erstreckt. Er bildet einen geschützten Hafen, ist 0,2 sm breit und hat im äußeren Teil mindestens 9 m, im inneren mindestens 12 m. Fahrzeuge mit Ortskenntnis ankern am Scheitel auf 12 m; der Platz ist geschützt, zeitweise fallen aber sehr starke Nordostwinde von den Bergen. Wer Port Vathi anläuft, verlässt den Schengen-Raum: Ausklariert wird vorher in Griechenland, einklariert in der Türkei; ein Zwischenstopp in türkischen Buchten ohne Einklarieren ist nicht erlaubt (siehe Band „Reviergrundlagen“, 6.7 und 7.4).
 
 ### Ro
 
