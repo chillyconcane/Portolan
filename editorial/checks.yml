@@ -1,0 +1,81 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-05-ciovo
+  - sec-03-02-splitska-vrata
+  - sec-04-06-bracki-kanal
+  - sec-05-02-uvala-vrulja
+  - sec-05-04-makarska-riviera-bis-gradac
+  - sec-07-02-hvarski-kanal
+  date: '2026-12-25'
+  result: passed
+  time: '20:38'
+  commit: f3bf50d6af4d95e7de824acc3369244838f45e46
+  digests:
+    sec-01-05-ciovo: sha256:7deba6ce11208e42
+    sec-03-02-splitska-vrata: sha256:2e1817c5d8580663
+    sec-04-06-bracki-kanal: sha256:dc1d7273c7823a5a
+    sec-05-02-uvala-vrulja: sha256:9933f8cbc695116b
+    sec-05-04-makarska-riviera-bis-gradac: sha256:288451324c0860e0
+    sec-07-02-hvarski-kanal: sha256:e78804fb6431c5d4
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-05-ciovo
+  - sec-03-02-splitska-vrata
+  - sec-04-06-bracki-kanal
+  - sec-05-02-uvala-vrulja
+  - sec-05-04-makarska-riviera-bis-gradac
+  - sec-07-02-hvarski-kanal
+  date: '2026-12-25'
+  result: passed
+  time: '20:38'
+  commit: f3bf50d6af4d95e7de824acc3369244838f45e46
+  digests:
+    sec-01-05-ciovo: sha256:7deba6ce11208e42
+    sec-03-02-splitska-vrata: sha256:2e1817c5d8580663
+    sec-04-06-bracki-kanal: sha256:dc1d7273c7823a5a
+    sec-05-02-uvala-vrulja: sha256:9933f8cbc695116b
+    sec-05-04-makarska-riviera-bis-gradac: sha256:288451324c0860e0
+    sec-07-02-hvarski-kanal: sha256:e78804fb6431c5d4
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-05-ciovo
+  - sec-03-02-splitska-vrata
+  - sec-04-06-bracki-kanal
+  - sec-05-02-uvala-vrulja
+  - sec-05-04-makarska-riviera-bis-gradac
+  - sec-07-02-hvarski-kanal
+  date: '2026-12-25'
+  result: passed
+  time: '20:38'
+  commit: f3bf50d6af4d95e7de824acc3369244838f45e46
+  digests:
+    sec-01-05-ciovo: sha256:7deba6ce11208e42
+    sec-03-02-splitska-vrata: sha256:2e1817c5d8580663
+    sec-04-06-bracki-kanal: sha256:dc1d7273c7823a5a
+    sec-05-02-uvala-vrulja: sha256:9933f8cbc695116b
+    sec-05-04-makarska-riviera-bis-gradac: sha256:288451324c0860e0
+    sec-07-02-hvarski-kanal: sha256:e78804fb6431c5d4
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-02-02-split
+  date: '2026-12-25'
+  result: passed
+  time: '20:38'
+  commit: f3bf50d6af4d95e7de824acc3369244838f45e46
+  digests:
+    sec-02-02-split: sha256:0722d080f9be199e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

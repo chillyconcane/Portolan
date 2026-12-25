@@ -2,11 +2,11 @@
 id: sec-05-04-makarska-riviera-bis-gradac
 number: '5.4'
 title: Makarska-Riviera bis Gradac
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Makarska-Riviera bis Gradac
@@ -39,7 +39,7 @@ Der Hafen von Baška Voda liegt hinter einem Wellenbrecher mit rotem Feuer; die 
 
 ### Marina Ramova (Krvavica)
 
-Die Marina Ramova in Krvavica, 2,5 sm von Baška Voda, hat nach Angaben eines Revierportals rund 195 Liegeplätze im Wasser und 60 an Land. Amtliche Angaben zu Lage, Tiefen, Funk und Versorgung gibt es nicht, andere Portale nennen abweichende Zahlen und einen früheren Betriebsstillstand. Vor dem Anlaufen beim Betreiber nachfragen, ob und wie die Marina Gäste aufnimmt.
+Die Marina Ramova in Krvavica, 2,5 sm von Baška Voda, hat nach Angaben eines Revierportals rund 195 Liegeplätze im Wasser und 60 an Land. Amtliche Angaben zu Lage, Tiefen, Funk und Versorgung sind nicht belegt (Stand 12/2026); andere Portale nennen abweichende Zahlen und einen früheren Betriebsstillstand. Vor dem Anlaufen beim Betreiber nachfragen, ob und wie die Marina Gäste aufnimmt.
 
 ### Tučepi
 

@@ -2,11 +2,11 @@
 id: sec-01-05-ciovo
 number: '1.5'
 title: Čiovo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.5 Čiovo
@@ -41,7 +41,7 @@ Okrug Gornji zieht sich an der Westseite von Čiovo über dem östlichen Arm des
 
 ### Slatine
 
-Slatine liegt an der Ostspitze der Insel gegenüber Split. Der kleine Hafen dient der Schiffsverbindung nach Split; Gäste finden nur wenige Plätze längsseits. Am Molenkopf steht ein rotes Feuer (43°30,0'N, 16°20,4'E) Fl.R 3 s, 6 m, 3 sm (Stand 2025). Wassertiefen an der Mole und die zuständige Stelle für Liegeplätze sind amtlich nicht verzeichnet; vor dem Anlaufen am Ort erfragen.
+Slatine liegt an der Ostspitze der Insel gegenüber Split. Der kleine Hafen dient der Schiffsverbindung nach Split; Gäste finden nur wenige Plätze längsseits. Am Molenkopf steht ein rotes Feuer (43°30,0'N, 16°20,4'E) Fl.R 3 s, 6 m, 3 sm (Stand 2025). Wassertiefen an der Mole und die zuständige Stelle für Liegeplätze sind nicht belegt (Stand 12/2026); vor dem Anlaufen am Ort erfragen.
 
 ### Südküste
 

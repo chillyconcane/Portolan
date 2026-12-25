@@ -62,7 +62,7 @@ Split ist Einklarierungshafen. Die Hafenverwaltung (Lučka uprava Split) nennt f
 - **Port Operations Centre**, Verkehrsregelung im Hafengebiet: Kanal 9.
 - **Festmachen und Ablegen** für Schiffe, Yachten, Fischerei- und Sportboote: Kanal 12.
 - **Hafenamt** (Lučka kapetanija Split): Kanal 10 und 16.
-- **Lotsen**: Kanal 8; Lotsenpflicht für Schiffe über 500 BRZ (Bruttoraumzahl) und für Schiffe mit gefährlicher Ladung. Das Seehandbuch (Stand 2024) nennt für die Lotsen noch Kanal 12.
+- **Lotsen**: Kanal 8; Lotsenpflicht für Schiffe ab 500 BRZ (Bruttoraumzahl) und für Schiffe mit gefährlicher Ladung. Das Seehandbuch (Stand 2024) nennt für die Lotsen noch Kanal 12.
 - **Schlepper**: Kanal 14.
 
 Die Einfahrt in den Stadthafen zwischen dem Kopf der Ostmole und dem Wellenbrecher der ACI Marina ist 315 m breit; die Ostmole ist etwa 400 m lang. Die Reede liegt 0,5 sm vor dem Wellenbrecher in 43°29,6'N, 16°26,2'E auf 40 m. Der kroatische Verkehrsdienst (VTS) ist für die Berufsschifffahrt verbindlich: VTS Split auf Kanal 12 für die Zufahrten, Split Traffic auf Kanal 9 und 62 im Kaštelanski zaljev und vor dem Südhafen. Fähren, Katamarane und Kreuzfahrtschiffe haben im Hafen viel Manövrierraum nötig; Sportboote halten sich frei. Im Hafengebiet, in den Hafeneinfahrten und innerhalb von 300 m von der Küste gilt für Sportboote eine Höchstgeschwindigkeit von 8 kn; Gleitfahrt ist dort verboten. Die landesweiten Melde- und Einklarierungsregeln für Sportboote stehen im Grundlagenband.
