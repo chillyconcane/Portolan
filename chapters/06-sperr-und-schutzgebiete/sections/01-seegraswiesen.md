@@ -2,11 +2,11 @@
 id: sec-06-01-seegraswiesen
 number: '6.1'
 title: Seegraswiesen
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.1 Seegraswiesen

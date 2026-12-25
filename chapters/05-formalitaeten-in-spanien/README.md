@@ -13,10 +13,10 @@ Staatsangehörigkeit und Ankunftsroute von Flagge, Ansässigkeit, Nutzung und Ab
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 5.1 | Einreise und Papiere | `revision` |
-| 5.2 | Versicherung | `ready_for_approval` |
-| 5.3 | Steuern und Abgaben | `revision` |
-| 5.4 | Ankern und Bojenfelder | `ready_for_approval` |
-| 5.5 | Charter | `revision` |
+| 5.2 | Versicherung | `approved` |
+| 5.3 | Steuern und Abgaben | `approved` |
+| 5.4 | Ankern und Bojenfelder | `approved` |
+| 5.5 | Charter | `approved` |
 
 ## Kapitelstatus
 

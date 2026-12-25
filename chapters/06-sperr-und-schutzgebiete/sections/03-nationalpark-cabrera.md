@@ -2,11 +2,11 @@
 id: sec-06-03-nationalpark-cabrera
 number: '6.3'
 title: Nationalpark Cabrera
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Nationalpark Cabrera

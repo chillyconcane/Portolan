@@ -12,11 +12,11 @@ Navigationshilfen und Informationen mit ihrem Quellenstand verwenden; aktuellen 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Betonnung | `ready_for_approval` |
-| 4.2 | Wichtige Leuchtfeuer | `ready_for_approval` |
-| 4.3 | Seekarten und Bekanntmachungen | `ready_for_approval` |
-| 4.4 | Wetterberichte | `revision` |
-| 4.5 | Funk und Seenotrettung | `revision` |
+| 4.1 | Betonnung | `approved` |
+| 4.2 | Wichtige Leuchtfeuer | `approved` |
+| 4.3 | Seekarten und Bekanntmachungen | `approved` |
+| 4.4 | Wetterberichte | `approved` |
+| 4.5 | Funk und Seenotrettung | `approved` |
 
 ## Kapitelstatus
 
@@ -24,4 +24,4 @@ Navigationshilfen und Informationen mit ihrem Quellenstand verwenden; aktuellen 
 
 ## Kapitelzusammenführung
 
-Vollständiges Sachkapitel des Überblicksbands, überarbeitet und geprüft am 7. Dezember 2026. Offene amtliche Verfahrensnachweise siehe Prüfbericht; kein Abschluss ausgewiesen.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 25. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 25. Dezember 2026 abgeschlossen.

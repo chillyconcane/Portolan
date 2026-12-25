@@ -2,11 +2,11 @@
 id: sec-04-02-wichtige-leuchtfeuer
 number: '4.2'
 title: Wichtige Leuchtfeuer
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Wichtige Leuchtfeuer

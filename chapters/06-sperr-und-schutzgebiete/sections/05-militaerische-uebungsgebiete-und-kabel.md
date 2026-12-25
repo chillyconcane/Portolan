@@ -2,11 +2,11 @@
 id: sec-06-05-militaerische-uebungsgebiete-und-kabel
 number: '6.5'
 title: Militärische Übungsgebiete und Kabel
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.5 Militärische Übungsgebiete und Kabel
