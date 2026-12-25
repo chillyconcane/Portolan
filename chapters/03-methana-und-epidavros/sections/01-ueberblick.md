@@ -24,6 +24,8 @@ Methana gebirgig mit erloschenem Vulkan 743 m; Hafen mit Kais bis 6 m und Becken
 
 **Fakten Q6.2 24.12.2026:** Methana und Ägina: Marina- und Kaiangaben nach der PredictWind-Marinaliste (übernimmt Betreiber- und Revierführertexte, Fremdangabe). Hydra und Poros: Liegeplätze, Hafenmeister, UKW nicht belegt (Stand 12/2026); Angaben aus Revierportalen widersprechen sich.
 
+**Ausbau 25.12.2026 (A13.3):** Vathi nach Pub. 113 (Nov. 2025) Nr. 15276; Pub. 132 (2026) Abschn. 13.5 beschreibt keinen Hafen Vathi. Keine Freigabe.
+
 ## Manuskript
 
 ### Methana
@@ -36,7 +38,7 @@ Der Ort Methana an der Südostseite liegt hinter einem kleinen Hafen; die Kais h
 
 ### Vathi
 
-An der Westseite der Halbinsel steht bei Vathi ein Feuer F.R, 12 m, 3 sm (Stand 2025).
+An der Westseite der Halbinsel steht bei Vathi (37°35,6′N 23°20,2′E) auf einer weißen Betonsäule mit rotem Band ein Feuer F.R, 12 m, 3 sm (Stand 2025). Hafen- oder Ankerangaben für Vathi sind nicht belegt (Stand 12/2026). Die Passage Stenon Vathi bei Angistri ist ein anderer Ort.
 
 ### Straße von Methana
 

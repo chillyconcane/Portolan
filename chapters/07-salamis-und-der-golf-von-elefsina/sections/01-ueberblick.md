@@ -24,6 +24,8 @@ Salamis felsig bis 390 m; Kap Konkhi befeuert, Peristeria-Inselchen; Keratsini z
 
 **Fakten Q6.2 24.12.2026:** Navstathmos-Enge: Tiefgang 10,9 m, Tageslicht und Lotsenpflicht nach Hafeninformation der Cosmatos Group (Agent, Fremdangabe); Gegenprüfung beim Hafenamt Piräus nicht erreichbar, nicht belegt (Stand 12/2026).
 
+**Ausbau 25.12.2026 (A13.3):** Perama und Ambelakia nach Pub. 132 (2026) Abschn. 13.18, S. 213; Pier Khandris Pub. 113 (Nov. 2025) Nr. 15392 (privat). Megali Kira nach Abschn. 13.19 und Pub. 113 Nr. 15460 (Breite dort als 37°60,0′N geschrieben, im Text 38°00,0′N). Keine Freigabe.
+
 ## Manuskript
 
 ### Salamis
@@ -42,11 +44,11 @@ Die Salamis-Straße (Stenon Salaminos) an der Nordostseite besteht aus der Bucht
 
 ### Perama
 
-An der Nordseite von Keratsini liegen Perama mit Werften, Öllager und Fischerhafen sowie der Containerterminal von Piräus.
+Die Kleinstadt Perama (37°58′N 23°35′E) zieht sich am Westteil des Nordufers von Keratsini entlang und gilt als Nebenhafen von Piräus. Im Ostteil liegt ein Öllager mit Ölterminal, vor der Ortsmitte erstrecken sich große Werftanlagen, am Westende liegt ein kleiner Fischerhafen. Ebenfalls im Ostteil liegt der stark ausgebaute Containerterminal von Piräus mit einem Autoterminal. Liegeplätze oder Anlegestellen für Sportboote sind nicht belegt (Stand 12/2026).
 
 ### Ambelakia
 
-Im Südwestwinkel von Keratsini liegt die Marinebucht Ambelakia.
+Im Südwestwinkel von Keratsini liegt die kleine Bucht Ambelakia (Ormos Ambelakion, 37°57′N 23°33′E) mit Liegeplätzen und Reparaturanlagen der Marine. In der Einfahrt hat sie 6 bis 10 m, zum flachen, sandigen Buchtkopf nimmt die Tiefe gleichmäßig ab. Östlich der Einfahrt liegen entlang der Nordseite der Halbinsel Kinosoura mehrere Aufliegeplätze. Die private Pier Khandris in der Bucht zeigt 2 F.G übereinander, 5 m, 3 sm (37°57,0′N 23°32,9′E, Stand 2025). Ob Sportboote die Bucht befahren dürfen, ist nicht belegt (Stand 12/2026).
 
 ### Navstathmos-Enge
 
@@ -56,4 +58,4 @@ In der Enge gelten 6 kn Höchstgeschwindigkeit, ein Begegnungsverbot und jederze
 
 ### Megali Kira
 
-Megali Kira am Nordostende der Enge zeigt Fl.W 2,5 s, 7 m, 5 sm (Stand 2025).
+Megali Kira (18 m) am Nordostende der Enge zeigt Fl.W 2,5 s, 7 m, 5 sm von einem Gittermast (38°00,0′N 23°33,4′E, Stand 2025). Mit dem dicht südöstlich gelegenen Mikri Kira bildet sie die Farmakousai-Inseln; beide sind durch Dämme miteinander und mit dem Festland verbunden. Von Megali Kira reicht eine 100 m lange Pier nach Südost, von Mikri Kira eine 120 m lange nach Südsüdwest.

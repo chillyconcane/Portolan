@@ -24,6 +24,8 @@ Anavyssos Sommerankerplatz von 20 auf 8 m, im Winter unsicher; Küste bis Kap Zo
 
 **Lektoratsänderung 24.12.2026 (Q8a, b-003):** Faliro bis Voula: Häfen und Marinen mit den Einfahrtsfeuern nach Pub. 113 (Nov. 2025) Nr. 15536 bis 15586 ergänzt; Pub. 132 (2026) Abschn. 13.13 nennt die Marinen nur zusammen. Liegeplätze und Tiefen nicht belegt.
 
+**Ausbau 25.12.2026 (A13.3):** Fokaia nach Pub. 132 (2026) Abschn. 13.12; Mermingia nach Abschn. 13.13 und Pub. 113 (Nov. 2025) Nr. 15584; Faliro nach Abschn. 13.13. Die Zuordnung des Molenfeuers Limin Anavissou (Nr. 15598) zum Hafen Fokaia ist nicht belegt und nicht aufgenommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Anavyssos
@@ -32,7 +34,7 @@ Die Bucht Anavyssos (Ormos Anavissou), 2,7 sm nördlich von Kap Katafili, bietet
 
 ### Fokaia
 
-An der Ostseite der Bucht Anavyssos liegt der Ort Fokaia mit Hotels und einem Kleinfahrzeughafen.
+An der Ostseite der Bucht Anavyssos liegt der Ort Fokaia mit mehreren auffälligen Hotels und einem Kleinfahrzeughafen davor. Liegeplätze, Tiefen und Versorgung des Hafens sind nicht belegt (Stand 12/2026).
 
 ### Arsida
 
@@ -54,7 +56,7 @@ Kap Kavouri (37°49′N 23°46′E), 40 m hoch, ist die Westspitze einer bewalde
 
 ### Mermingia
 
-Die Felsgruppe Mermingia, 2 sm nordwestlich von Kap Kavouri, ist durch eine befeuerte Bake bezeichnet: Fl.W 3 s, 7 m, 4 sm (Stand 2025).
+Die Felsgruppe Mermingia, Felsen über und unter Wasser, liegt 2 sm nordwestlich von Kap Kavouri. Sie ist durch eine befeuerte Bake auf einer Metallsäule bezeichnet (37°50,4′N 23°43,9′E): Fl.W 3 s, 7 m, 4 sm (Stand 2025).
 
 ### Kap Kolias
 
@@ -62,7 +64,7 @@ Kap Kolias mit kleiner Kapelle liegt 5,2 sm nordwestlich von Kap Kavouri. **Eine
 
 ### Faliro
 
-Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Piräus-Halbinsel.
+Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Piräus-Halbinsel. An ihrer Küste und in den Buchten bis Kap Kolias liegen mehrere durch Wellenbrecher geschützte Bootshäfen und Yachtmarinen; ihre Einfahrtsfeuer stehen im folgenden Eintrag.
 
 ### Faliro bis Voula – Häfen und Feuer
 

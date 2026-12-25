@@ -22,11 +22,13 @@ Angistri bewaldet bis 292 m mit Kleinfahrzeughafen; Passage nach Dorousa 0,2 sm 
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.6 und 13.7, S. 205–206. Feuer Pub. 113 (Nov. 2025) Nr. 15248, 15300. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Angistri nach Pub. 132 (2026) Abschn. 13.6. Tiefen und Versorgung aus Revierportalen (cruiserswiki, greeka, navily) nicht aufgenommen, weil Tiefen nur amtlich übernommen werden. Dorousa, Kira und Stenon Vathi: Quellen ausgeschöpft, unverändert; für Dorousa kein Feuer in Pub. 113. Keine Freigabe.
+
 ## Manuskript
 
 ### Angistri
 
-Angistri (Nisis Angistri, 37°42′N 23°21′E) ist 292 m hoch und mit Kiefern bewachsen; der Ort Angistri an der Nordwestseite hat einen Kleinfahrzeughafen.
+Angistri (Nisis Angistri, 37°42′N 23°21′E) ist 292 m hoch und mit Kiefern bewachsen; der Ort Angistri an der Nordwestseite hat einen Kleinfahrzeughafen. Zufahrt, Tiefen, Liegeplätze, Versorgung und Hafenamt sind amtlich nicht belegt (Stand 12/2026).
 
 ### Dorousa
 

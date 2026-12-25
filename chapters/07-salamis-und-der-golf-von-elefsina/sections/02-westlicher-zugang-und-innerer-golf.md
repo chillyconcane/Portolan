@@ -22,6 +22,8 @@ Westküste mit Riffen bei Kap Kanakia und Mastif; Bucht von Salamis mit Ankerpl�
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.20 bis 13.26, S. 214–215. Feuer Pub. 113 (Nov. 2025) Nr. 15328, 15336, 15340, 15356, 15462, 15464. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Kap Petritis nach Pub. 132 (2026) Abschn. 13.20 und 13.15 (Lotsen); Bezug korrigiert: Pub. 132 misst 2,1 sm von Akra Kanakia, nicht von den Inselchen. Kap Karas nach Abschn. 13.20 und Pub. 113 (Nov. 2025) Nr. 15336. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Kanakia
@@ -30,7 +32,7 @@ Von Kap Konkhi verläuft die Westküste von Salamis felsig, gegliedert und meist
 
 ### Kap Petritis
 
-Kap Petritis, 2,1 sm nordnordöstlich der Kanakia-Inselchen, ist von Felsen gesäumt. **Rund 1 sm nördlich davon liegt das Felsriff Mastif mit 7,1 m.**
+Kap Petritis (37°56′N 23°24′E), 2,1 sm nordnordöstlich von Kap Kanakia, ist von Felsen gesäumt. Schiffe zu den Häfen westlich von Salamis oder durch Poros Megaron in den Golf von Elefsina können den Lotsen vor Kap Petritis übernehmen; wer das Gebiet zum ersten Mal befährt, nimmt ihn besser schon vor Piräus. Die Lotsen sind auf UKW-Kanal 12 erreichbar. **Rund 1 sm nördlich davon liegt das Felsriff Mastif mit 7,1 m.**
 
 ### Bucht von Salamis
 
@@ -38,7 +40,7 @@ Die Bucht von Salamis (Ormos Salaminos) öffnet sich zwischen Kap Petritis und K
 
 ### Kap Karas
 
-Kap Karas zeigt Fl.W 4 s, 8 m, 8 sm (Stand 2025).
+Kap Karas (37°57,4′N 23°25,0′E), die Westspitze des Nordteils von Salamis, begrenzt die Bucht von Salamis im Norden. Das Feuer auf einem Gittermast mit weißer Rundhütte zeigt Fl.W 4 s, 8 m, 8 sm (Stand 2025).
 
 ### Revithousa
 

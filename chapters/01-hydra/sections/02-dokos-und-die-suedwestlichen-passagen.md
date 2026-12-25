@@ -22,11 +22,13 @@ Dokos kahl bis 293 m, Ankerplatz in der Skindos-Bucht auf 13 bis 40 m; Petasi-Pa
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Wiederholungstexte (Redaktionsstand, Positionshinweis) aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.26, 12.27 und 12.29, S. 201–202; Dhrapi dort 38 m hoch, größte von drei Felsinseln. Feuer Pub. 113 (Nov. 2025) Nr. 15196. Einfahrverbot Skindos-Bucht der Ausgabe 2011 seit 2020 gestrichen, nicht übernommen (#556). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Pub. 132 (2026) Abschn. 12.27 und 12.28 nennt ein Feuer an der Südostspitze von Dokos; Pub. 113 (Nov. 2025) führt für Dokos nur Nr. 15196 (Nordseite Stenon Petasi, Sektoren übernommen). Die Kennung einer eigenen Südostspitze ist deshalb nicht aufgenommen, der Satz im Ort Dokos verweist auf Nr. 15196. Alexandos/Ventza nach 12.27. Skindos-Bucht: amtlich ausgeschöpft; Revierportale widersprechen sich in den Tiefen, nicht aufgenommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Dokos
 
-Dokos (Nisis Dhokos, 37°20′N 23°20′E) ist felsig und kahl, im Westteil 268 m, nahe der Südostspitze 293 m hoch; dort steht ein Leuchtfeuer.
+Dokos (Nisis Dhokos, 37°20′N 23°20′E) ist felsig und kahl, im Westteil 268 m, nahe der Südostspitze 293 m hoch. Ihr einziges verzeichnetes Feuer steht an der Nordseite der Petasi-Passage.
 
 ### Skindos-Bucht
 
@@ -34,7 +36,7 @@ Die Skindos-Bucht an der Nordküste von Dokos bietet sicheren Ankergrund auf 13 
 
 ### Petasi-Passage
 
-Zwischen Dokos und Hydra führt die Petasi-Passage (Stenon Petasi) nach Nordost in den Golf von Hydra. Sie ist tief und frei von Gefahren; nachts hält man die Nordseite. Die hohen, steilen Ufer erzeugen zeitweise schwere Böen aus wechselnder Richtung, und der Strom setzt in der Passage meist nach Osten, auch bei frischem Nordost. Das Feuer an der Nordseite der Passage auf Dokos zeigt Fl(2)WR 12 s, 23 m, 6/4 sm (Stand 2025).
+Zwischen Dokos und Hydra führt die Petasi-Passage (Stenon Petasi) nach Nordost in den Golf von Hydra. Sie ist tief und frei von Gefahren; nachts hält man die Nordseite. Die hohen, steilen Ufer erzeugen zeitweise schwere Böen aus wechselnder Richtung, und der Strom setzt in der Passage meist nach Osten, auch bei frischem Nordost. Das Feuer an der Nordseite der Passage auf Dokos (37°19,9′N 23°21,3′E) steht auf einem Rundturm mit Wohnhaus und zeigt Fl(2)WR 12 s, 23 m, 6/4 sm, weiß 219° bis 341° und 026° bis 063°, rot 341° bis 026° (Peilungen von See, Stand 2025).
 
 ### Dokos-Passage
 
@@ -50,7 +52,7 @@ Südlich und südwestlich von Hydra liegen zahlreiche kleine Inseln, Felsen und 
 
 ### Alexandos
 
-Alexandos (73 m) liegt 0,6 sm vor dem Südende Hydras.
+Alexandos (73 m) liegt 0,6 sm vor dem Südende Hydras und 0,5 sm nordnordöstlich der 20 m hohen Insel Ventza, die ihrerseits 1,2 sm ostsüdöstlich von Karteli liegt. Feuer sind für beide Inseln nicht verzeichnet.
 
 ### Kap Bisti
 
