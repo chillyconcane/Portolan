@@ -2,11 +2,11 @@
 id: sec-02-02-calp-und-ifac
 number: '2.2'
 title: Ensenada de Calp und Penyal d’Ifac
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Ensenada de Calp und Penyal d’Ifac
 
@@ -36,7 +36,7 @@ Die Bucht öffnet sich zwischen Cabo Toix, 5 sm nordöstlich von Punta de l’Al
 
 ### Penyal d’Ifac
 
-Punta Ifach ist das Ostende des Monte Ifach, einer Halbinsel, die ein wenig an den Felsen von Gibraltar erinnert. Seine Seeseiten bilden hohe, rötliche Klippen; das Land nordwestlich davon ist sehr niedrig. Von SW oder NE gesehen wirkt er wie eine Insel.
+Punta Ifach ist das Ostende des Monte Ifach, einer Halbinsel, die ein wenig an den Felsen von Gibraltar erinnert. Seine Seeseiten bilden hohe, rötliche Klippen; das Land nordwestlich davon ist sehr niedrig. Von SW oder NO gesehen wirkt er wie eine Insel.
 
 #### Playa de la Fossa
 

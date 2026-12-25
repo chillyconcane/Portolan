@@ -2,11 +2,11 @@
 id: sec-03-02-xabia-und-sant-antoni
 number: '3.2'
 title: Xàbia und Cap de Sant Antoni
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Xàbia und Cap de Sant Antoni
 
@@ -28,7 +28,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Xàbia
 
-Der kleine Hafen Xàbia (Jávea) liegt in einer Bucht 2,4 sm nordnordwestlich von Cap de Sant Martí. Zwei Wellenbrecher schützen ihn; er dient kleinen Fahrzeugen und Yachten. Der Kopf der Außenmole zeigt Fl G 11s, 11 m, 5 sm, der Kopf der Innenmole Fl(4) R 11s, 9 m, 3 sm (Stand 2025). Östlich des Hafens ankert man auf 14 bis 20 m über Sand. Von einem Punkt dicht südlich des Hafens führen Seekabel nach E.
+Der kleine Hafen Xàbia (Jávea) liegt in einer Bucht 2,4 sm nordnordwestlich von Cap de Sant Martí. Zwei Wellenbrecher schützen ihn; er dient kleinen Fahrzeugen und Yachten. Der Kopf der Außenmole zeigt Fl G 11s, 11 m, 5 sm, der Kopf der Innenmole Fl(4) R 11s, 9 m, 3 sm (Stand 2025). Östlich des Hafens ankert man auf 14 bis 20 m über Sand. Von einem Punkt dicht südlich des Hafens führen Seekabel nach O.
 
 ### Cap de Sant Antoni
 
@@ -36,8 +36,8 @@ Cap de Sant Antoni, 0,7 sm ostnordöstlich von Xàbia, ist ein hohes, flaches Vo
 
 #### Meeresschutzgebiet
 
-Um Cap de Sant Antoni ist ein Meeresschutzgebiet eingerichtet. Es umfasst den Küstenstreifen bis zur 20-m-Tiefenlinie von einem Punkt 0,6 sm nördlich der Cala Fontana bis zum Hafen von Dénia.
+Um Cap de Sant Antoni ist ein Meeresschutzgebiet eingerichtet. Es umfasst den Küstenstreifen bis zur 20-m-Tiefenlinie von einem Punkt 0,6 sm nördlich der Cala Fontana bis zum Hafen von Dénia. Die Auflagen im Einzelnen sind nicht belegt (Stand 12/2026).
 
 ### Montgó
 
-Der Montgó, 752 m hoch, hat einen kegelförmigen Gipfel. Er ist auffällig und wirkt aus der Ferne wie eine Insel. Bei Wind aus E oder NE hüllt er sich meist in Wolken.
+Der Montgó, 752 m hoch, hat einen kegelförmigen Gipfel. Er ist auffällig und wirkt aus der Ferne wie eine Insel. Bei Wind aus O oder NO hüllt er sich meist in Wolken.

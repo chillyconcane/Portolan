@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Dénia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Dénia
 
@@ -40,4 +40,4 @@ Ein Richtfeuer am Kopf einer Pier bezeichnet den Zufahrtskanal: Dir Fl WRG 2.5s,
 
 #### Lotsen
 
-Für Fahrzeuge über 50 BRZ ist das Lotsen Pflicht. Die Lotsen sind über UKW-Kanal 16 erreichbar; die Ankunftszeit ist mindestens 6 Stunden vorher zu melden, der Lotse wird in Gandia angefordert.
+Für Fahrzeuge ab 50 BRZ ist das Lotsen Pflicht. Die Lotsen sind über UKW-Kanal 16 erreichbar; die Ankunftszeit ist mindestens 6 Stunden vorher zu melden, der Lotse wird in Gandia angefordert.

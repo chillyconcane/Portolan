@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-insel-untiefe-und-serra-gelada
+  - sec-02-01-ueberblick
+  - sec-02-02-calp-und-ifac
+  - sec-03-01-ueberblick
+  - sec-03-02-xabia-und-sant-antoni
+  - sec-04-01-ueberblick
+  - sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+  date: '2026-12-25'
+  result: passed
+  time: '16:53'
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  digests:
+    sec-01-01-ueberblick: sha256:9bf6eec4fe4dab05
+    sec-01-02-insel-untiefe-und-serra-gelada: sha256:1d758d37bbff98cb
+    sec-02-01-ueberblick: sha256:0288c1c4bb48a174
+    sec-02-02-calp-und-ifac: sha256:e16069865cd5ec3f
+    sec-03-01-ueberblick: sha256:2b7098e43df1170f
+    sec-03-02-xabia-und-sant-antoni: sha256:18f97fa1e633ccfa
+    sec-04-01-ueberblick: sha256:3d587db3ed18bb08
+    sec-04-02-aeussere-reede-und-algar-de-lalmadrava: sha256:b93585d69c1c53d3
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-insel-untiefe-und-serra-gelada
+  - sec-02-01-ueberblick
+  - sec-02-02-calp-und-ifac
+  - sec-03-01-ueberblick
+  - sec-03-02-xabia-und-sant-antoni
+  - sec-04-01-ueberblick
+  - sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+  date: '2026-12-25'
+  result: passed
+  time: '16:53'
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  digests:
+    sec-01-01-ueberblick: sha256:9bf6eec4fe4dab05
+    sec-01-02-insel-untiefe-und-serra-gelada: sha256:1d758d37bbff98cb
+    sec-02-01-ueberblick: sha256:0288c1c4bb48a174
+    sec-02-02-calp-und-ifac: sha256:e16069865cd5ec3f
+    sec-03-01-ueberblick: sha256:2b7098e43df1170f
+    sec-03-02-xabia-und-sant-antoni: sha256:18f97fa1e633ccfa
+    sec-04-01-ueberblick: sha256:3d587db3ed18bb08
+    sec-04-02-aeussere-reede-und-algar-de-lalmadrava: sha256:b93585d69c1c53d3
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-insel-untiefe-und-serra-gelada
+  - sec-02-01-ueberblick
+  - sec-02-02-calp-und-ifac
+  - sec-03-01-ueberblick
+  - sec-03-02-xabia-und-sant-antoni
+  - sec-04-01-ueberblick
+  - sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+  date: '2026-12-25'
+  result: passed
+  time: '16:53'
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  digests:
+    sec-01-01-ueberblick: sha256:9bf6eec4fe4dab05
+    sec-01-02-insel-untiefe-und-serra-gelada: sha256:1d758d37bbff98cb
+    sec-02-01-ueberblick: sha256:0288c1c4bb48a174
+    sec-02-02-calp-und-ifac: sha256:e16069865cd5ec3f
+    sec-03-01-ueberblick: sha256:2b7098e43df1170f
+    sec-03-02-xabia-und-sant-antoni: sha256:18f97fa1e633ccfa
+    sec-04-01-ueberblick: sha256:3d587db3ed18bb08
+    sec-04-02-aeussere-reede-und-algar-de-lalmadrava: sha256:b93585d69c1c53d3
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

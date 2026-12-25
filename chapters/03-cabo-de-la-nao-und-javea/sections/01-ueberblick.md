@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Moraira und Cap de la Nau
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Moraira und Cap de la Nau
 
@@ -32,11 +32,11 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Cap Blanc
 
-Cap Blanc (38°40′N 0°07′E), 3 sm nordöstlich von Punta Ifach, fällt steil zur See ab. Das hohe Land über dem Kap trägt einen Turm. Ein eigenes Feuer hat das Kap nicht; das nächste zeigt die Mole an der Cala Canaret rund 1,5 sm westlich (Abschnitt 2.2).
+Cap Blanc (38°40′N 0°07′O), 3 sm nordöstlich von Punta Ifach, fällt steil zur See ab. Das hohe Land über dem Kap trägt einen Turm. Ein eigenes Feuer hat das Kap nicht; das nächste zeigt die Mole an der Cala Canaret rund 1,5 sm westlich (Abschnitt 2.2).
 
 ### Moraira
 
-Die Ensenada de Moraira liegt zwischen Cap Blanc und Cap de Moraira 1,7 sm ostnordöstlich davon. Dicht westlich von Cap de Moraira liegt ein Yachthafen hinter Wellenbrechern. Die Bucht schützt vor Wind aus W, N und E. Etwa 0,5 sm westnordwestlich von Cap de Moraira ankert man auf 16 m über Sand oder Schlick.
+Die Ensenada de Moraira liegt zwischen Cap Blanc und Cap de Moraira 1,7 sm ostnordöstlich davon. Dicht westlich von Cap de Moraira liegt ein Yachthafen hinter Wellenbrechern. Die Bucht schützt vor Wind aus W, N und O. Etwa 0,5 sm westnordwestlich von Cap de Moraira ankert man auf 16 m über Sand oder Schlick.
 
 #### Landmarke Monte Isabela
 
