@@ -147,6 +147,14 @@ places:
   kind: Bucht
   sections:
   - sec-02-01-ueberblick
+  position:
+    lat: 35.85167
+    lon: -5.67333
+    accuracy: 0.4
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 1.19: 35°51.1''N., 5°40.4''W. Punktzweck: Mitte des Ankerkreises „A or Cala Grande“
+      der Großschifffahrt (Radius 0,4 sm) vor der Bucht; kein Ankerwegpunkt für Yachten. Eingetragen A.4 am 2026-12-25.'
 - id: pl-ras-cires
   name: Ras Cires
   kind: Kap
@@ -168,6 +176,11 @@ places:
 - id: pl-isla-perejil
   name: Isla Perejil
   kind: Insel
+  sections:
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+- id: pl-ras-leona
+  name: Ras Leona
+  kind: Kap
   sections:
   - sec-02-02-tanger-med-und-die-oestlichen-kaps
 - id: pl-jebel-moussa-und-punta-benzu

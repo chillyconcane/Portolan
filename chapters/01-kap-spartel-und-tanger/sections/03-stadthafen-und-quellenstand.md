@@ -2,11 +2,11 @@
 id: sec-01-03-stadthafen-und-quellenstand
 number: '1.3'
 title: Hafen Tanger
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Hafen Tanger
 
@@ -36,7 +36,11 @@ Der Hafen liegt an der Südwestseite der Bucht und wird von einem Außenwellenbr
 
 #### Wind
 
-Von Oktober bis Mai weht der Wind meist aus West bis Südwest, von Mai bis Oktober aus Ost bis Nordost, dann oft sehr stark.
+Im Winterhalbjahr, von Oktober bis Mai, weht der Wind meist aus West bis Südwest. Im Sommerhalbjahr, etwa von Mai bis Oktober, herrscht Wind aus Ost bis Nordost vor, der Levante, der dann oft sehr stark wird. Mai und Oktober sind Übergangsmonate, in denen beide Lagen vorkommen.
+
+#### Gezeiten
+
+Der mittlere Springtidenhub beträgt in Tanger etwa 1,9 m: mittleres Springhochwasser 2,3 m, mittleres Springniedrigwasser 0,4 m über Kartennull, höchster astronomischer Wasserstand 2,5 m (Pub. 131, Abschn. 1.17).
 
 #### Landmarken
 
@@ -44,7 +48,11 @@ Die Westseite der Bucht prägen Hafen und Stadt. Auffällig sind ein Wasserturm 
 
 #### Lotsen und Meldungen
 
-Für alle Fahrzeuge über 100 BRZ und für Segelschiffe über 50 BRZ besteht beim Ein- und Auslaufen auf Reede und im Hafen Lotsenpflicht. Die Lotsen sind auf UKW-Kanal 11 oder 16 erreichbar und kommen auf 35°48,9' N, 5°47,4' W an Bord. Die Ankunftszeit ist mindestens 6 Stunden vorher zu melden und 1 Stunde vorher zu bestätigen; vor Verholen oder Auslaufen meldet man sich mindestens 1 Stunde vorher bei den Lotsen.
+Für alle Fahrzeuge ab 100 BRZ und für Segelschiffe ab 50 BRZ besteht beim Ein- und Auslaufen auf Reede und im Hafen Lotsenpflicht. Nach dem Text von Pub. 131 sind die Lotsen auf UKW-Kanal 11 oder 16 erreichbar, die Kontakttabelle derselben Quelle nennt für „Pilotage Tanger“ Kanal 12; der Hafenmeister hört Kanal 11 und 16 und ist unter +212 539 33 28 57 erreichbar (Pub. 131, Abschn. 1.17). Welcher Kanal gilt, ist nicht belegt (Stand 12/2026). Die Lotsen kommen auf 35°48,9' N, 5°47,4' W an Bord. Die Ankunftszeit ist mindestens 6 Stunden vorher zu melden und 1 Stunde vorher zu bestätigen; vor Verholen oder Auslaufen meldet man sich mindestens 1 Stunde vorher bei den Lotsen.
+
+#### Hafensignale
+
+Am Flaggenmast des Hafenbüros können Signale gesetzt werden: Rot bedeutet Hafen offen, Gelb Hafen geschlossen, Blau schlechtes Wetter erwartet (Pub. 131, Abschn. 1.17).
 
 #### Reeden
 
@@ -56,7 +64,7 @@ Buoree Rock mit 0,9 m geringster Tiefe liegt etwa 1 sm östlich des Wellenbreche
 
 #### Tanja Marina Bay
 
-Die Marina besteht aus zwei Becken mit zusammen mehr als 1.400 Liegeplätzen: einem neuen Becken mit etwa 800 Plätzen für Boote von 7 bis 90 m und dem umgebauten ehemaligen Fischereihafen am Fuß der Medina mit etwa 600 Plätzen für Boote von 7 bis 30 m (Tanger City Port, Marina-Karte; Hafenführer, nicht amtlich). Die Marina führt UKW-Kanal 11, Telefon +212 539 33 17 17 (Dockwalk-Hafenverzeichnis, nicht amtlich). Zu Tiefen am Liegeplatz, Gastliegeplatzpreisen und dem Ablauf der Einklarierung für Yachten gehen die Quellen auseinander oder schweigen; sie sind nicht belegt (Stand 12/2026). Vor dem Einlaufen die Marina anfunken oder anrufen.
+Die Marina besteht aus zwei Becken mit zusammen mehr als 1.400 Liegeplätzen: einem neuen Becken mit etwa 800 Plätzen für Boote von 7 bis 90 m und dem umgebauten ehemaligen Fischereihafen am Fuß der Medina mit etwa 600 Plätzen für Boote von 7 bis 30 m (Tanger City Port, Marina-Karte; Hafenführer, nicht amtlich). Die Marina führt UKW-Kanal 11, Telefon +212 539 33 17 17 (Dockwalk-Hafenverzeichnis, nicht amtlich). Zu Tiefen am Liegeplatz, Gastliegeplatzpreisen und dem Ablauf der Einklarierung für Yachten gehen die Quellen auseinander oder schweigen; sie sind nicht belegt (Stand 12/2026). Der alte Yachtkai im Stadthafen (152 m) wird in Pub. 131 als geschlossen geführt. Vor dem Einlaufen die Marina anfunken oder anrufen.
 
 #### Feuer
 

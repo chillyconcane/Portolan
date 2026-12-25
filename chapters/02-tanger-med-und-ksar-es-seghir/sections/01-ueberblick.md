@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Ksar es-Seghir und die Zwischenküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Ksar es-Seghir und die Zwischenküste
 
@@ -34,7 +34,7 @@ Punta Altares liegt 1,5 sm nordöstlich von Pointe Malabata und endet in einem s
 
 ### Cala Grande
 
-Die Bucht öffnet sich 1,7 sm östlich von Punta Alboassa. Kleine Fahrzeuge mit Ortskenntnis können etwa 0,5 sm vor dem Strand am Ende der Bucht auf 16 bis 18 m vorübergehend ankern. Gegen ablandigen Wind gibt es keinen Schutz, und der Gezeitenstrom ist stark. 2,5 sm südsüdöstlich steht der 246 m hohe Monte San Simonito mit zwei Gipfeln, an seiner Form gut von den umliegenden Bergen zu unterscheiden.
+Die Bucht öffnet sich 1,7 sm östlich von Punta Alboassa. Kleine Fahrzeuge mit Ortskenntnis können etwa 0,5 sm vor dem Strand am Ende der Bucht auf 16 bis 18 m vorübergehend ankern. Gegen ablandigen Wind gibt es keinen Schutz, und der Gezeitenstrom ist stark. Vor der Bucht liegt der westliche Ankerplatz des Hafens Tanger Med, „A“ oder Cala Grande genannt: ein Kreis von 0,4 sm Radius um 35°51,1' N, 5°40,4' W, in dem ein großes Containerschiff bis zu 24 Stunden ankern kann (Pub. 131, Abschn. 1.19). Eine Yacht ankert nicht in diesem Kreis. 2,5 sm südsüdöstlich steht der 246 m hohe Monte San Simonito mit zwei Gipfeln, an seiner Form gut von den umliegenden Bergen zu unterscheiden.
 
 ### Ksar es-Seghir
 
