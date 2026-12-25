@@ -38,7 +38,7 @@ Ein Richtfeuer am Kopf der Bucht bezeichnet das Fahrwasser. Dicht östlich der I
 
 #### Lotsen und Ankern
 
-Für Fahrzeuge über 50 BRZ ist das Lotsen Pflicht; die Lotsen sind über UKW-Kanal 9 erreichbar und steigen etwa 0,5 sm südlich der Einfahrt über. Wer zwischen Mitternacht und 7 Uhr ankommt, ankert außerhalb des Wellenbrechers. Dort ankert man auf 13 bis 20 m über Sand bei mäßigem Haltegrund; kleine Fahrzeuge können im Hafen ankern.
+Für Fahrzeuge ab 50 BRZ ist das Lotsen Pflicht; die Lotsen sind über UKW-Kanal 9 erreichbar und steigen etwa 0,5 sm südlich der Einfahrt über. Wer zwischen Mitternacht und 7 Uhr ankommt, ankert außerhalb des Wellenbrechers. Dort ankert man auf 13 bis 20 m über Sand bei mäßigem Haltegrund; kleine Fahrzeuge können im Hafen ankern.
 
 ### Cala de Sant Pol
 

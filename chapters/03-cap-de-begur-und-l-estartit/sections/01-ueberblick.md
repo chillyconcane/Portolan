@@ -50,7 +50,7 @@ Cap de Begur liegt 4 sm nordnordöstlich von Cap de Sant Sebastià und trägt ei
 
 #### Cala de Sa Tuna
 
-Die kleine Bucht 1 sm nördlich von Cap de Begur schützt kleine Fahrzeuge vor Wind zwischen E und S. Mit Ortskenntnis ankert man darin auf 16 bis 18 m.
+Die kleine Bucht 1 sm nördlich von Cap de Begur schützt kleine Fahrzeuge vor Wind zwischen O und S. Mit Ortskenntnis ankert man darin auf 16 bis 18 m.
 
 ### Platja de Pals
 

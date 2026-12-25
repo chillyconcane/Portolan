@@ -34,7 +34,7 @@ Punta dels Farallons, 2,5 sm westnordwestlich von Cap de Creus, endet in einem w
 
 #### El Golfet
 
-Die Bucht dicht westlich von Punta dels Farallons bietet Ankergrund mit Schutz vor Wind aus E über S bis W. Gegen den Nordwind, der im Winter weht, ist sie offen und wird dann gefährlich.
+Die Bucht dicht westlich von Punta dels Farallons bietet Ankergrund mit Schutz vor Wind aus O über S bis W. Gegen den Nordwind, der im Winter weht, ist sie offen und wird dann gefährlich.
 
 ### El Port de la Selva
 

@@ -32,7 +32,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Golf de Roses
 
-Der Golf (42°11′N 3°11′E) liegt zwischen Punta Trenca Braços, 3,5 sm nordnordwestlich von Punta Guixeras, und Cap Norfeu 9 sm nordöstlich davon. An seiner Südwestseite liegen die Buchten Cala de Montgó und Cala de la Clota, im Nordwesten die Muga-Mündung und die Kanalhäfen Empuriabrava und Santa Margarida, im Nordosten liegt Roses (Abschnitt 4.2). Die Tramontana weht hier besonders heftig und oft ohne Vorwarnung (Band Grundlagen, Abschnitt 2.3).
+Der Golf (42°11′N 3°11′O) liegt zwischen Punta Trenca Braços, 3,5 sm nordnordwestlich von Punta Guixeras, und Cap Norfeu 9 sm nordöstlich davon. An seiner Südwestseite liegen die Buchten Cala de Montgó und Cala de la Clota, im Nordwesten die Muga-Mündung und die Kanalhäfen Empuriabrava und Santa Margarida, im Nordosten liegt Roses (Abschnitt 4.2). Die Tramontana weht hier besonders heftig und oft ohne Vorwarnung (Band Grundlagen, Abschnitt 2.3).
 
 ### Cala de Montgó
 
