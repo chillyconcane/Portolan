@@ -22,6 +22,8 @@ Kleine Insel bis 298 m, von Felsen und Untiefen gesäumt; Kap Tripiti mit Feuer;
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.17, S. 301. Feuer Pub. 113 (Nov. 2025) Nr. 16924, 16925, 16928. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Kap Tripiti). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.17. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 16928 geprüft (Position und Bauwerk übernommen). Gestalt und Strom am Kap nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Agios Efstratios
@@ -30,7 +32,7 @@ Agios Efstratios (39°32′N 25°02′E) ist eine kleine Insel, von Felsen und U
 
 ### Kap Tripiti
 
-Kap Tripiti, das Südende der Insel, zeigt Fl(2)W 10 s, 41 m, 8 sm (Stand 2025).
+Kap Tripiti (39°27,8′N 24°59,2′E), das Südende der Insel, trägt auf einem Gittergerüst mit weißer Rundhütte das Feuer Fl(2)W 10 s, 41 m, 8 sm (Stand 2025). Wie die übrige Küste ist auch das Kap von Felsen und Untiefen gesäumt; Gestalt und Strom am Kap sind nicht belegt (Stand 12/2026).
 
 ### Hafen Agios Efstratios
 
