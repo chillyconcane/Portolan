@@ -174,3 +174,10 @@ entries:
   by: chat
   commit: 203b92501209708c94e2905a85b779711c49a422
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-02-torrox-und-nerja
+  action: granted
+  at: '2026-12-25T14:29:04+00:00'
+  by: chat
+  commit: 9be6b5b6389d759be1fa46ff1f69456bf6ffd03a
+  note: content_sha256=4414722f9c1dca218017fd9562e8edd62c0d9200a78b9210dce1dc72f0158265
