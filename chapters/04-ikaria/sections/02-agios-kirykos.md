@@ -2,11 +2,11 @@
 id: sec-04-02-agios-kirykos
 number: '4.2'
 title: Agios Kirykos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Agios Kirykos
 

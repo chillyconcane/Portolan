@@ -204,3 +204,81 @@ checks:
     sec-05-02-korseon-und-enger-innerer-weg: sha256:94f1f0e8d88e283b
   report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
   notes: 0
+- id: pr-016
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-marathokampos-und-fallboeen
+  - sec-04-01-ueberblick
+  - sec-04-02-agios-kirykos
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  digests:
+    sec-01-01-ueberblick: sha256:98c67ba5dc0b2ae1
+    sec-02-01-ueberblick: sha256:85a23760af07fb4c
+    sec-03-01-ueberblick: sha256:a575ad9ee24f16b5
+    sec-03-02-marathokampos-und-fallboeen: sha256:19eb661728ecf7f6
+    sec-04-01-ueberblick: sha256:5b4d6d7671886b9f
+    sec-04-02-agios-kirykos: sha256:6fa7df80339206cf
+    sec-05-01-ueberblick: sha256:20c6aeda87927049
+    sec-05-02-korseon-und-enger-innerer-weg: sha256:94f1f0e8d88e283b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-017
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-marathokampos-und-fallboeen
+  - sec-04-01-ueberblick
+  - sec-04-02-agios-kirykos
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  digests:
+    sec-01-01-ueberblick: sha256:98c67ba5dc0b2ae1
+    sec-02-01-ueberblick: sha256:85a23760af07fb4c
+    sec-03-01-ueberblick: sha256:a575ad9ee24f16b5
+    sec-03-02-marathokampos-und-fallboeen: sha256:19eb661728ecf7f6
+    sec-04-01-ueberblick: sha256:5b4d6d7671886b9f
+    sec-04-02-agios-kirykos: sha256:6fa7df80339206cf
+    sec-05-01-ueberblick: sha256:20c6aeda87927049
+    sec-05-02-korseon-und-enger-innerer-weg: sha256:94f1f0e8d88e283b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-018
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-marathokampos-und-fallboeen
+  - sec-04-01-ueberblick
+  - sec-04-02-agios-kirykos
+  - sec-05-01-ueberblick
+  - sec-05-02-korseon-und-enger-innerer-weg
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: e89c23f94b9fb151e5b15e3aa7bf9d302cd70716
+  digests:
+    sec-01-01-ueberblick: sha256:98c67ba5dc0b2ae1
+    sec-02-01-ueberblick: sha256:85a23760af07fb4c
+    sec-03-01-ueberblick: sha256:a575ad9ee24f16b5
+    sec-03-02-marathokampos-und-fallboeen: sha256:19eb661728ecf7f6
+    sec-04-01-ueberblick: sha256:5b4d6d7671886b9f
+    sec-04-02-agios-kirykos: sha256:6fa7df80339206cf
+    sec-05-01-ueberblick: sha256:20c6aeda87927049
+    sec-05-02-korseon-und-enger-innerer-weg: sha256:94f1f0e8d88e283b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

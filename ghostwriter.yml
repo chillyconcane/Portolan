@@ -89,7 +89,7 @@ structure:
     public: true
     title: Vathy
     path: chapters/01-vathy
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -99,7 +99,7 @@ structure:
     public: true
     title: Pythagorio
     path: chapters/02-pythagorio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -109,7 +109,7 @@ structure:
     public: true
     title: Karlovasi und Marathokampos
     path: chapters/03-karlovasi-und-marathokampos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -123,7 +123,7 @@ structure:
     public: true
     title: Ikaria
     path: chapters/04-ikaria
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -137,7 +137,7 @@ structure:
     public: true
     title: Fourni
     path: chapters/05-fourni
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-03-02-marathokampos-und-fallboeen
 number: '3.2'
 title: Marathokampos und Fallböen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Marathokampos und Fallböen
 
