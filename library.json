@@ -2320,9 +2320,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-golf-von-patras",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 6,
-      "sections_approved": 0,
+      "sections_approved": 6,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -2332,12 +2332,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 1618,
+        "words": 1564,
         "sections": {
           "total": 6,
           "open": 0,
           "written": 6,
-          "approved": 0
+          "approved": 6
         },
         "history": [
           {
@@ -2389,13 +2389,23 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1564,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 6
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:24:28Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T17:20:59+01:00",
+      "last_commit": "Merge pull request #3739 from chillyconcane/claude/project-thread-xqjzt0-patras",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2790,6 +2800,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-25T14:20:28+01:00",
       "last_commit": "Merge pull request #3640 from chillyconcane/claude/project-thread-4uyzfh-kef",
       "editions": [],
@@ -3032,9 +3049,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-messenien-und-die-mani",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -3044,12 +3061,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 1811,
+        "words": 1771,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -3101,20 +3118,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1771,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 10
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T08:25:16Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T17:20:56+01:00",
+      "last_commit": "Merge pull request #3738 from chillyconcane/claude/project-thread-xqjzt0-messenien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
