@@ -27,3 +27,45 @@ entries:
   by: chillyconcane
   commit: bd98e9b944d19ca7745702c9fd746f2b175600c9
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:39:04+00:00'
+  by: chat
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  note: content_sha256=66ceeac4ff34dee035372011a89a11731506c156c4176ae3b28ef13dc8bb0461
+- kind: section
+  id: sec-01-02-bucht-von-pollenca-exposition-und-innenbereiche
+  action: granted
+  at: '2026-12-25T14:39:04+00:00'
+  by: chat
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  note: content_sha256=9691ebc6f232360cabb9ef3946ceab0db210841e5a00f4504acb5f46def797b1
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:39:04+00:00'
+  by: chat
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  note: content_sha256=ea08feab7d65299135211cded550a4bed61ce1368867e41e1aa19c2d8dc95485
+- kind: section
+  id: sec-02-02-hafen-und-vorgelagerte-gewaesser
+  action: granted
+  at: '2026-12-25T14:39:04+00:00'
+  by: chat
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  note: content_sha256=9a0ea19e2b6f427032aee495fbce921f816ba27de432be18e9109fa0829daca6
+- kind: chapter
+  id: ch-01-cap-de-formentor-und-pollenca
+  action: granted
+  at: '2026-12-25T14:39:04+00:00'
+  by: chat
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-alcudia
+  action: granted
+  at: '2026-12-25T14:39:04+00:00'
+  by: chat
+  commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
