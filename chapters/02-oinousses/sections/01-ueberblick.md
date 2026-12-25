@@ -22,6 +22,8 @@ Zwei Inseln und mehrere Inselchen an der Nordeinfahrt der Chios-Straße; Pasas m
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen, Wiederholungstexte (Redaktionsstand, Positionshinweis) entfernt; sie stehen im Vorwort. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.17, S. 278. Feuer Pub. 113 (Nov. 2025) Nr. 19952 bis 19960, 19968; die Positionsspalte dieser Nummern ist im Auszug verschoben und nicht verwendet. Hafentiefen offen (Befund). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Egri-Liman-Kanal). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.17, S. 278. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 19968 geprüft (Nisidha Pasas = Feuer auf Pasas; Kennung, Höhe, Reichweite und Lage passen). Verkehrstrennung und Hoheitsfragen nicht belegt, nicht ergänzt. Keine Freigabe.
+
 ## Manuskript
 
 ### Oinousses
@@ -50,4 +52,4 @@ Zwischen der Westseite von Oinousses und der Nordostküste von Chios führt der 
 
 ### Egri-Liman-Kanal
 
-Östlich der Gruppe verläuft zwischen Pasas und dem türkischen Festland der Egri-Liman-Kanal, 3,5 sm breit und tief; ihn nutzt der Durchgangsverkehr.
+Östlich der Gruppe verläuft zwischen Pasas und dem türkischen Festland der Egri-Liman-Kanal (38°31′N 26°20′E), 3,5 sm breit und tief; ihn nutzt der Durchgangsverkehr. Nachts kennzeichnet das Feuer am Südostende von Pasas die Westseite. Südlich schließt die Chios-Straße an, deren Strom Abschnitt 1.1 beschreibt.

@@ -22,6 +22,8 @@ Kleiner flacher Hafen mit Wellenbrecher und drei Molenfeuern, Außenmolenfeuer v
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.11, S. 277. Feuer Pub. 113 (Nov. 2025) Nr. 19908, 19911, 19911.5, 19912; Nr. 19911 „Temporarily extinguished (2023)“. Ankertiefe und zuständige Behörde Volissos offen (Befund). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Kap Anapomera). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.11, S. 277. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 19908 geprüft; unter Anapomera kein Eintrag (geprüft). Passierabstand und Höhe des Kaps nicht belegt; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Volissos
@@ -36,7 +38,7 @@ Kap Melanios, die Nordwestspitze von Chios, ist von einer Küstenbank gesäumt u
 
 ### Kap Anapomera
 
-Kap Anapomera, die Nordspitze der Insel, bildet das Ende eines Ausläufers, der vom Gipfel nach Norden zieht.
+Kap Anapomera (38°36′N 26°00′E), die Nordspitze der Insel, bildet das Ende eines Ausläufers, der vom Gipfel nach Norden zieht. Das Kap selbst ist nicht befeuert; nachts zeigt das Feuer auf Gertis, 1 sm östlich, die Nordküste an.
 
 ### Gertis
 
