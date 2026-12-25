@@ -2,11 +2,11 @@
 id: sec-06-02-malta
 number: '6.2'
 title: Malta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Malta

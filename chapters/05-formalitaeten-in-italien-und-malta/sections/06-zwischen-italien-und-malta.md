@@ -2,11 +2,11 @@
 id: sec-05-06-zwischen-italien-und-malta
 number: '5.6'
 title: Zwischen Italien und Malta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.6 Zwischen Italien und Malta

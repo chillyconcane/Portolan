@@ -2,11 +2,11 @@
 id: sec-03-04-strasse-von-messina
 number: '3.4'
 title: Straße von Messina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.4 Straße von Messina

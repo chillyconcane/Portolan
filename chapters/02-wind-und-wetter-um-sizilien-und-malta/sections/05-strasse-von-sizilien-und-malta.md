@@ -2,11 +2,11 @@
 id: sec-02-05-strasse-von-sizilien-und-malta
 number: '2.5'
 title: Straße von Sizilien und Malta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.5 Straße von Sizilien und Malta

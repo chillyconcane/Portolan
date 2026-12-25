@@ -2,11 +2,11 @@
 id: sec-05-03-papiere-an-bord
 number: '5.3'
 title: Papiere an Bord
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Papiere an Bord

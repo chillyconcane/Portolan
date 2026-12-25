@@ -2,11 +2,11 @@
 id: sec-05-05-gebuehren-und-steuern
 number: '5.5'
 title: Gebühren und Steuern
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Gebühren und Steuern

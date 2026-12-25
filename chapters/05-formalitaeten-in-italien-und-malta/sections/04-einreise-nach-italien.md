@@ -2,11 +2,11 @@
 id: sec-05-04-einreise-nach-italien
 number: '5.4'
 title: Einreise nach Italien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Einreise nach Italien

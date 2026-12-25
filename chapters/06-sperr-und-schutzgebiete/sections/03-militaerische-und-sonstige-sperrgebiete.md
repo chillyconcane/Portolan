@@ -2,11 +2,11 @@
 id: sec-06-03-militaerische-und-sonstige-sperrgebiete
 number: '6.3'
 title: Militärische und sonstige Sperrgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Militärische und sonstige Sperrgebiete

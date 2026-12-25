@@ -2,11 +2,11 @@
 id: sec-04-04-wetterberichte
 number: '4.4'
 title: Wetterberichte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.4 Wetterberichte

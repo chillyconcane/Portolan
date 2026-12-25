@@ -2,11 +2,11 @@
 id: sec-02-01-jahreszeiten-an-der-nordkueste
 number: '2.1'
 title: Jahreszeiten an der Nordküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Jahreszeiten an der Nordküste
