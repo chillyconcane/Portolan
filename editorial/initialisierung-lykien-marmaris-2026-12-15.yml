@@ -4,40 +4,39 @@ befunde:
   abschnitt: sec-01-02-marmaris
   art: fakt
   schweregrad: wesentlich
-  befund: 'Marinas Marmaris (Netsel, Marmaris Yacht Marina, Albatros u. a.): Lage, Liegeplätze, Tiefen, Funk fehlen; Feuer
-    der Hafenanlagen in der Liste teils unter falschen Gruppennamen.'
+  befund: 'Marinas Marmaris (Netsel, Marmaris Yacht Marina, Albatros u. a.): Lage, Liegeplätze, Tiefen, Funk fehlen; Feuer der Hafenanlagen in der Liste teils unter falschen Gruppennamen.'
   richtung: Betreiberseiten auswerten, Marinas mit Stand beschreiben, Feuerzuordnung prüfen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis Netsel Marmaris Marina: UKW 72 „Port Marmaris“, 701 Liegeplätze, Tiefen 3,5 bis 18 m, bis 90 m Länge (Setur laut dailynautica.com, marenauta.com); Albatros Marina 44 Plätze UKW 73. Marmaris Yacht Marina nicht ermittelt; Feuerzuordnung nicht geprüft."
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Teilergebnis Netsel Marmaris Marina: UKW 72 „Port Marmaris“, 701 Liegeplätze, Tiefen 3,5 bis 18 m, bis 90 m Länge (Setur laut dailynautica.com, marenauta.com); Albatros Marina 44 Plätze UKW 73. Marmaris Yacht Marina nicht ermittelt; Feuerzuordnung nicht geprüft. A.4 25.12.2026: Netsel und Albatros Marina nach Fremdseiten ergänzt (nicht amtlich), Feuer der Hafenanlagen nach Pub. 113 neu zugeordnet; Marmaris Yacht Marina nicht ermittelt, im Text gekennzeichnet.'
 - id: b-002
   abschnitt: sec-01-03-buchten-suedlich-von-marmaris
   art: fakt
   schweregrad: wesentlich
   befund: Turunç, Kumlubük, Çiftlik und İçmeler ohne Tiefen, Ankergrund und Stege; Abschnitt 82 Wörter.
   richtung: Revierquellen (Hafenhandbuch, Betreiber) auswerten und Buchten einzeln beschreiben.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Turunç, Kumlubük, Çiftlik, İçmeler: nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-003
   abschnitt: sec-03-02-goecek
   art: fakt
   schweregrad: wesentlich
-  befund: 'Göcek: die Marinas (u. a. D-Marin, Skopea, Club, Village Port) und die Buchten der Zwölf Inseln (3.3) ohne Liegeplätze,
-    Tiefen und Bojenfelder.'
+  befund: 'Göcek: die Marinas (u. a. D-Marin, Skopea, Club, Village Port) und die Buchten der Zwölf Inseln (3.3) ohne Liegeplätze, Tiefen und Bojenfelder.'
   richtung: Betreiberseiten und TÜÇA-Bojenplan auswerten.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis: Skopea Marina Göcek 80 bis 85 Liegeplätze, UKW 72 (Fremdseiten goceq.com, marinareservation.com). D-Marin Göcek, Club, Village Port und TÜÇA-Bojenplan nicht ermittelt."
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Teilergebnis: Skopea Marina Göcek 80 bis 85 Liegeplätze, UKW 72 (Fremdseiten goceq.com, marinareservation.com). D-Marin Göcek, Club, Village Port und TÜÇA-Bojenplan nicht ermittelt. A.4 25.12.2026: Skopea Marina ergänzt (Fremdseiten, nicht amtlich), Position Göcek Adası korrigiert; D-Marin, Club, Village Port und Bojenfelder nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-004
   abschnitt: sec-02-02-ekincik-und-my-marina
   art: fakt
   schweregrad: wesentlich
   befund: Ekincik/My Marina und Kurşunlu (2.4) ohne Hafenangaben; Lage von Ekincik nur aus Kartenkenntnis, nicht aus der Quelle.
   richtung: Betreiberseite My Marina und Revierquellen auswerten, Lage bestätigen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ekincik/My Marina und Kurşunlu: nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-005
   abschnitt: sec-02-03-dalyan-delta
   art: fakt
   schweregrad: gering
-  befund: Fahrrinne in den Dalyan und Regeln des Schutzgebiets Köyceğiz-Dalyan fehlen; Positionen Kaunos, Kurşunlu, Skopea
-    Limanı, Akça Burun, Kurdoğlu Burnu fehlen.
+  befund: Fahrrinne in den Dalyan und Regeln des Schutzgebiets Köyceğiz-Dalyan fehlen; Positionen Kaunos, Kurşunlu, Skopea Limanı, Akça Burun, Kurdoğlu Burnu fehlen.
   richtung: 'Schutzgebietsverwaltung und Seekarte auswerten. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Browser-Nachlauf 23.12.2026: Position Kaunos ergänzt (OpenStreetMap, Nominatim, ODbL, Abruf 23.12.2026; archäologische Stätte, 500 m, nicht gegen Seekarte geprüft). Nicht ermittelt: Kurşunlu, Skopea Limanı, Akça Burun und Kurdoğlu Burnu (in OSM unter diesen Namen nicht gefunden), Fahrrinne in den Dalyan und Regeln des Schutzgebiets Köyceğiz-Dalyan (Suche nach amtlicher Quelle ohne Treffer).'
   status: entschieden

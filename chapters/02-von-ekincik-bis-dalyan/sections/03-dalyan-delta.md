@@ -2,11 +2,11 @@
 id: sec-02-03-dalyan-delta
 number: '2.3'
 title: "Dalyan-Delta und Kaunos"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Dalyan-Delta und Kaunos
 
@@ -26,4 +26,4 @@ Fluss mündet dicht nordöstlich von Delikada; Ruinen von Kaunos 2 sm landeinwä
 
 ### Kaunos
 
-Dicht nordöstlich der Insel Delikada mündet der Dalyan in den Köyceğiz Limanı. 2 sm landeinwärts stehen am Westufer des Flusses die auffälligen Mauern und Gräber der antiken Stadt Kaunos. Die Insel trägt das Feuer Fl(2) W 5s, 35 m, 10 sm (Stand 2025). Im Sommer ankert man vor Delikada auf 5 bis 16 m über Sand und Schlamm. Fahrrinne und Tiefen in der Flussmündung sowie die Regeln des Schutzgebiets Köyceğiz-Dalyan sind vor der Einfahrt bei der zuständigen Stelle zu erfragen.
+Dicht nordöstlich der Insel Delikada mündet der Dalyan in den Köyceğiz Limanı. 2 sm landeinwärts stehen am Westufer des Flusses die auffälligen Mauern und Gräber der antiken Stadt Kaunos. Die Insel trägt das Feuer Fl(2) W 5s, 35 m, 10 sm (Stand 2025). Im Sommer ankert man vor Delikada auf 5 bis 16 m über Sand und Schlamm. Fahrrinne und Tiefen in der Flussmündung sowie die Regeln des Schutzgebiets Köyceğiz-Dalyan sind nicht belegt (Stand 12/2026) und vor der Einfahrt bei der zuständigen Stelle zu erfragen.

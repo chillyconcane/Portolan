@@ -2,11 +2,11 @@
 id: sec-03-04-fethiye
 number: '3.4'
 title: "Fethiye: Stadthafen und Marinas"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.4 Fethiye: Stadthafen und Marinas
 
@@ -28,6 +28,6 @@ Vollständig geschützte Bucht mit Inseln in der Anfahrt; Kai von 193 m mit 10 b
 
 Fethiye (36°38′N 29°06′E) liegt in einer kleinen Bucht an der Südostseite des Golfs. Die Bucht ist im Osten niedrig und sumpfig, gibt aber vollen Schutz; mehrere Inseln in der tiefen Anfahrt schirmen sie nach Westen ab. Die Zufahrt bezeichnen Feuer auf dem Paçarız Burnu (Fl G 3s, 14 m, 4 sm) und an der Südspitze von Megri Adası (Fl R 3s, 17 m, 7 sm) (Stand 2025).
 
-Ein 193 m langer Kai mit 10 bis 11 m Wassertiefe nimmt Schiffe bis 15.000 dwt auf; ein zweiter, 127 m langer Kai mit 1 bis 4 m dient kleinen Fahrzeugen und Yachten. Die Wellenbrecherköpfe des Hafens zeigen Fl R 5s und Fl G 5s, 6 m, 4 sm (Stand 2025). Für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht; der Lotse wird über Izmir bestellt und steigt bei 36°39′N 29°05′E über.
+Ein 193 m langer Kai mit 10 bis 11 m Wassertiefe nimmt Schiffe bis 15.000 dwt auf; ein zweiter, 127 m langer Kai mit 1 bis 4 m dient kleinen Fahrzeugen und Yachten. Die Wellenbrecherköpfe des Hafens zeigen Fl R 5s und Fl G 5s, 6 m, 4 sm, dazu steht ein gelbes Feuer Iso Y 3s, 8 m, 3 sm (Stand 2025). Für ausländische Schiffe über 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht; der Lotse wird über Izmir bestellt und steigt bei 36°39′N 29°05′E über.
 
 Der Ankerplatz Nr. 1 liegt um 36°38,9′N 29°06,5′E auf 14 bis 18 m über Schlamm und Sand, der Ankerplatz Nr. 4 für Sportboote um 36°37,8′N 29°06,6′E. Vor dem Ostufer liegt eine flache Bank, die mit Leuchttonnen bezeichnet ist.

@@ -4,35 +4,39 @@ befunde:
   abschnitt: sec-01-03-buchten-suedlich-von-marmaris
   art: fakt
   schweregrad: mittel
-  befund: "Turunç, Kumlubük, Çiftlik und İçmeler sind in Pub. 132 nicht beschrieben; Tiefen und Liegeplätze fehlen."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Turunç, Kumlubük, Çiftlik und İçmeler sind in Pub. 132 nicht beschrieben; Tiefen und Liegeplätze fehlen.
+  richtung: Primärquelle und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Turunç, Kumlubük, Çiftlik, İçmeler nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-002
   abschnitt: sec-02-02-ekincik-und-my-marina
   art: fakt
   schweregrad: mittel
-  befund: "Bucht und Marina von Ekincik sind nicht beschrieben."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  befund: Bucht und Marina von Ekincik sind nicht beschrieben.
+  richtung: Betreiberangaben mit Stand erheben.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ekincik und My Marina nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-003
   abschnitt: sec-02-03-dalyan-delta
   art: fakt
   schweregrad: mittel
-  befund: "Durchfahrt und Regeln im Dalyan-Delta sind nicht belegt."
-  richtung: "Zuständige Stelle und Schutzgebietsregeln prüfen."
-  status: offen
+  befund: Durchfahrt und Regeln im Dalyan-Delta sind nicht belegt.
+  richtung: Zuständige Stelle und Schutzgebietsregeln prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Dalyan-Delta nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-004
   abschnitt: sec-03-02-goecek
   art: fakt
   schweregrad: mittel
-  befund: "Göcek und seine Marinas sind nicht beschrieben."
-  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Göcek und seine Marinas sind nicht beschrieben.
+  richtung: Betreiberangaben und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Göcek und Marinas nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-005
   abschnitt: sec-03-03-skopea-limani-und-zwoelf-inseln
   art: fakt
   schweregrad: gering
-  befund: "Die Zwölf Inseln sind nicht einzeln beschrieben; Tiefen und Ankergründe fehlen."
+  befund: Die Zwölf Inseln sind nicht einzeln beschrieben; Tiefen und Ankergründe fehlen.
   richtung: 'Seekarte und Ortskenntnis im Nachlauf ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026, Abschn. 5.27) nennt zu Skopea Limanı nur „zu tief zum Ankern“ und beschreibt die Zwölf Inseln nicht einzeln; Tiefen und Ankergründe sind in keiner vorhandenen Quelle belegt.'
   status: entschieden
@@ -40,8 +44,7 @@ befunde:
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: >-
-    Ortsregister: Positionen der Orte fehlten; für 9 von 12 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 3 Orte bleiben ohne Position (Baba Adası, Kurşunlu, Skopea Limanı).
+  befund: 'Ortsregister: Positionen der Orte fehlten; für 9 von 12 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 3 Orte bleiben ohne Position (Baba Adası, Kurşunlu, Skopea Limanı).'
   richtung: 'Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt. Baba Adası hat inzwischen eine Position (Pub. 113 Nr. 20520 stimmt mit dem Eintrag überein); Kurşunlu und Skopea Limanı bleiben ohne.'
   status: entschieden
