@@ -1,0 +1,135 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-estepona
+  - sec-02-01-ueberblick
+  - sec-02-02-marbella-und-cabopino
+  - sec-03-01-ueberblick
+  - sec-03-02-benalmadena
+  - sec-04-01-ueberblick
+  - sec-04-02-zufahrten-und-reeden
+  - sec-05-01-ueberblick
+  - sec-05-02-torrox-und-nerja
+  date: '2026-12-25'
+  result: passed
+  time: '14:26'
+  commit: 203b92501209708c94e2905a85b779711c49a422
+  digests:
+    sec-01-01-ueberblick: sha256:f1edf6b518e16375
+    sec-01-02-estepona: sha256:76e4073e203bb94d
+    sec-02-01-ueberblick: sha256:cb27b13ba2e5f22e
+    sec-02-02-marbella-und-cabopino: sha256:fde27dd26b37f21e
+    sec-03-01-ueberblick: sha256:0f49b947fba07d02
+    sec-03-02-benalmadena: sha256:ad87bf23ce743b9d
+    sec-04-01-ueberblick: sha256:6e40f0cd10dbaf33
+    sec-04-02-zufahrten-und-reeden: sha256:5637881916f2d100
+    sec-05-01-ueberblick: sha256:4a2bdb09102f7c34
+    sec-05-02-torrox-und-nerja: sha256:94aa39ed7a7fd775
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-estepona
+  - sec-02-01-ueberblick
+  - sec-02-02-marbella-und-cabopino
+  - sec-03-01-ueberblick
+  - sec-03-02-benalmadena
+  - sec-04-01-ueberblick
+  - sec-04-02-zufahrten-und-reeden
+  - sec-05-01-ueberblick
+  - sec-05-02-torrox-und-nerja
+  date: '2026-12-25'
+  result: passed
+  time: '14:26'
+  commit: 203b92501209708c94e2905a85b779711c49a422
+  digests:
+    sec-01-01-ueberblick: sha256:f1edf6b518e16375
+    sec-01-02-estepona: sha256:76e4073e203bb94d
+    sec-02-01-ueberblick: sha256:cb27b13ba2e5f22e
+    sec-02-02-marbella-und-cabopino: sha256:fde27dd26b37f21e
+    sec-03-01-ueberblick: sha256:0f49b947fba07d02
+    sec-03-02-benalmadena: sha256:ad87bf23ce743b9d
+    sec-04-01-ueberblick: sha256:6e40f0cd10dbaf33
+    sec-04-02-zufahrten-und-reeden: sha256:5637881916f2d100
+    sec-05-01-ueberblick: sha256:4a2bdb09102f7c34
+    sec-05-02-torrox-und-nerja: sha256:94aa39ed7a7fd775
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-estepona
+  - sec-02-01-ueberblick
+  - sec-02-02-marbella-und-cabopino
+  - sec-03-01-ueberblick
+  - sec-03-02-benalmadena
+  - sec-04-01-ueberblick
+  - sec-04-02-zufahrten-und-reeden
+  - sec-05-01-ueberblick
+  - sec-05-02-torrox-und-nerja
+  date: '2026-12-25'
+  result: passed
+  time: '14:26'
+  commit: 203b92501209708c94e2905a85b779711c49a422
+  digests:
+    sec-01-01-ueberblick: sha256:f1edf6b518e16375
+    sec-01-02-estepona: sha256:76e4073e203bb94d
+    sec-02-01-ueberblick: sha256:cb27b13ba2e5f22e
+    sec-02-02-marbella-und-cabopino: sha256:fde27dd26b37f21e
+    sec-03-01-ueberblick: sha256:0f49b947fba07d02
+    sec-03-02-benalmadena: sha256:ad87bf23ce743b9d
+    sec-04-01-ueberblick: sha256:6e40f0cd10dbaf33
+    sec-04-02-zufahrten-und-reeden: sha256:5637881916f2d100
+    sec-05-01-ueberblick: sha256:4a2bdb09102f7c34
+    sec-05-02-torrox-und-nerja: sha256:94aa39ed7a7fd775
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-05-02-torrox-und-nerja
+  date: '2026-12-25'
+  result: passed
+  time: '14:29'
+  commit: 9be6b5b6389d759be1fa46ff1f69456bf6ffd03a
+  digests:
+    sec-05-02-torrox-und-nerja: sha256:4414722f9c1dca21
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung 5.2 nach Entfernen eines doppelten Absatzes
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-05-02-torrox-und-nerja
+  date: '2026-12-25'
+  result: passed
+  time: '14:29'
+  commit: 9be6b5b6389d759be1fa46ff1f69456bf6ffd03a
+  digests:
+    sec-05-02-torrox-und-nerja: sha256:4414722f9c1dca21
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung 5.2 nach Entfernen eines doppelten Absatzes
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-05-02-torrox-und-nerja
+  date: '2026-12-25'
+  result: passed
+  time: '14:29'
+  commit: 9be6b5b6389d759be1fa46ff1f69456bf6ffd03a
+  digests:
+    sec-05-02-torrox-und-nerja: sha256:4414722f9c1dca21
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung 5.2 nach Entfernen eines doppelten Absatzes
+  notes: 0

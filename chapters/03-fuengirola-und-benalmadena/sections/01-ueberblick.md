@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Fuengirola
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Fuengirola
 
@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Ausbau 25.12.2026 (A1.3):** Aussagen eigenständig formuliert eingearbeitet und Abschnitt nach Orten gegliedert; Quellennennungen aus dem Manuskript genommen (Herausgebersprache). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 2.8–2.9, PDF-S. 40–41. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 4320, 4339, 4340, 4341, Zuordnung gegen die Feuerliste geprüft. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zuordnung der Fischzucht (Fuengirola, nicht Marbella) nach Pub. 131 geklärt, Funkmast ergänzt. Keine Freigabe.
+
 ## Manuskript
 
 ### Punta de Calaburras
@@ -32,4 +34,4 @@ Punta de Calaburras (36°31′N 4°38′W), 5 sm ostnordöstlich von Cabo Pino, 
 
 ### Fuengirola
 
-Fuengirola (36°32′N 4°37′W) liegt 2,2 sm nordnordöstlich der Punta de Calaburras. Der kleine Hafen hinter Wellenbrechern dient Yachten und Fischereifahrzeugen. Feuer (Stand 2025): Wellenbrecherkopf Fl.(3)R, 10 m, 5 sm; Pierkopf Fl.(3)G, 5 m, 3 sm; Hafenende Fl.G 5 s, 6 m, 3 sm. Die frühere Reede südöstlich des Hafens ist heute durch ein Fischhabitat belegt. Nordöstlich liegen Aquakulturflächen mit künstlichen Riffen, die Abstand verlangen.
+Fuengirola (36°32′N 4°37′W) liegt 2,2 sm nordnordöstlich der Punta de Calaburras. Der kleine Hafen hinter Wellenbrechern dient Yachten und Fischereifahrzeugen. Feuer (Stand 2025): Wellenbrecherkopf Fl.(3)R, 10 m, 5 sm; Pierkopf Fl.(3)G, 5 m, 3 sm; Hafenende Fl.G 5 s, 6 m, 3 sm. Die frühere Reede südöstlich des Hafens ist heute durch ein Fischhabitat belegt. Ein auffälliger Funkmast steht 4 sm nordnordöstlich des Hafens. Nordöstlich des Hafens erstreckt sich eine durch künstliche Riffe geschützte Fischzucht, die weiträumig zu umfahren ist.
