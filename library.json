@@ -2546,6 +2546,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-25T14:17:14+01:00",
       "last_commit": "Merge pull request #3637 from chillyconcane/claude/ionisch-grundlagen-a63",
       "editions": [],
@@ -2818,9 +2825,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 6,
       "sections_total": 15,
-      "sections_approved": 0,
+      "sections_approved": 15,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -2830,12 +2837,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2385,
+        "words": 3048,
         "sections": {
           "total": 15,
           "open": 0,
           "written": 15,
-          "approved": 0
+          "approved": 15
         },
         "history": [
           {
@@ -2900,27 +2907,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2385,
+            "words": 3048,
             "sections": {
               "total": 15,
               "open": 0,
               "written": 15,
-              "approved": 0
+              "approved": 15
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T14:20:21+01:00",
-      "last_commit": "Merge pull request #3638 from chillyconcane/claude/project-thread-4uyzfh-korfu",
+      "updated_at": "2026-12-25T17:29:53+01:00",
+      "last_commit": "Merge pull request #3741 from chillyconcane/claude/project-thread-xqjzt0-korfu",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
