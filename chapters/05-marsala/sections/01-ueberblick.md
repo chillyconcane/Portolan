@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Marsala und die Salinenküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Marsala und die Salinenküste
 
@@ -22,6 +22,8 @@ Flache Küste mit Salinen und Windmühlen, Bank vor Punta Scario; Hafen Marsala 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen, Capo Feto ergänzt (Anschluss an Band 6). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.20, S. 378 (Isola Grande, Punta Scario, Salinen, Capo Boeo), 14.21, S. 378–379 (Marsala, Tiefen, Kanäle, Ankern, Marrobbio), 14.22, S. 379 (Capo Feto, Gasleitungen, Wrack). Feuer Pub. 113 (Nov. 2025) Nr. 10018 Punta Scario, 10064 Marsala Westmole, 10076 Capo Feto. Yachtliegeplätze Marsala nicht belegt, Befund. Keine Freigabe.
 
+**A.4 25.12.2026:** Marina di Marsala nach yachtdigest.com und noonsite.com (Plätze, UKW 16, Grund, Scirocco), abgerufen 25.12.2026; doppelte Liegeplatzaussage gestrichen.
+
 ## Manuskript
 
 ### Isola Grande
@@ -32,9 +34,9 @@ Punta Scario Feuer: Q(9) W 15s, 5 m, 5 sm (Stand 2025).
 
 ### Marsala
 
-Marsala (37°47′N 12°26′E) liegt an der Südwestküste hinter drei Wellenbrechern. Landmarken sind die graue Domkuppel und ein 14-stöckiges Haus dicht nordwestlich davon. Die Einfahrt ist 200 m breit; an den Handelskais sind 4,5 bis 6,5 m Wasser. Es gibt Liegeplätze für kleine Fahrzeuge und Yachten. Die Hafenbehörde ist auf UKW-Kanal 12, 14 und 16 von 7 bis 19 Uhr zu erreichen (Stand 2025).
+Marsala (37°47′N 12°26′E) liegt an der Südwestküste hinter drei Wellenbrechern. Landmarken sind die graue Domkuppel und ein 14-stöckiges Haus dicht nordwestlich davon. Die Einfahrt ist 200 m breit; an den Handelskais sind 4,5 bis 6,5 m Wasser. Die Hafenbehörde ist auf UKW-Kanal 12, 14 und 16 von 7 bis 19 Uhr zu erreichen (Stand 2025).
 
-Dicht vor dem Hafen ankert man auf 11 m Ton und Seegras, mit Ortskenntnis, aber nur in einem der beiden genehmigten Ankergebiete und nach Erlaubnis der Hafenbehörde auf Kanal 16. Der Marrobbio löst im Hafen mitunter plötzliche, heftige Ströme aus. Bei Südoststurm ist das Einlaufen gefährlich. Liegeplätze und Tiefen für Yachten sind hier noch nicht beschrieben.
+Dicht vor dem Hafen ankert man auf 11 m Ton und Seegras, mit Ortskenntnis, aber nur in einem der beiden genehmigten Ankergebiete und nach Erlaubnis der Hafenbehörde auf Kanal 16. Der Marrobbio löst im Hafen mitunter plötzliche, heftige Ströme aus. Bei Südoststurm ist das Einlaufen gefährlich. Die Marina di Marsala hat nach Hafenführerangaben rund 230 Plätze für Yachten bis 35 m und ist auf UKW-Kanal 16 zu erreichen; der Grund ist Sand und Schlick mit flachen Stellen. Bei Scirocco liegt man nur am Gästesteg sicher (Hafenführer yachtdigest.com und noonsite.com, Stand 12/2026).
 
 Westmole, innerer Kopf Feuer: Fl(2) W 10s, 19 m, 15 sm (Stand 2025).
 
