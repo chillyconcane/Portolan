@@ -30,13 +30,13 @@ Drei Becken hinter Wellenbrechern; Mandraki mit 720 m Kai und 3 bis 6 m für Kle
 
 Der Hafen Rhodos (36°27′N 28°14′E) besteht aus drei Becken, die Wellenbrecher schützen. Die ummauerte Altstadt steigt wie ein Amphitheater sanft vom Ufer an, um sie herum ist die Neustadt mit Kathedrale und Gouverneurspalast gebaut. Auffällige Landmarken sind das Marktgebäude mit grünem Dach und Mittelkuppel an der Südwestseite von Mandraki, ein Glockenturm 250 m nördlich davon, das Fort Agios Nikolaos auf dem südöstlichen Wellenbrecher von Mandraki, 250 m östlich des Glockenturms, der 27 m hohe Turm Agios Angelos auf der Pier 0,4 sm SE des Forts und drei Windmühlen auf dem Wellenbrecher 200 m südlich des Forts. Auf einem Turm des Forts steht das Hafenfeuer.
 
-Für alle ausländischen Schiffe gilt Lotsenpflicht; die Lotsen sind über UKW-Kanal 12 erreichbar und kommen meist etwa 1 sm vor der Hafeneinfahrt an Bord. Auch das Hafenamt hört UKW-Kanal 12 (Stand 2026).
+Für alle ausländischen Schiffe gilt Lotsenpflicht; ob sie auch Yachten einschließt, ist nicht belegt (Stand 12/2026). Die Lotsen sind über UKW-Kanal 12 erreichbar und kommen meist etwa 1 sm vor der Hafeneinfahrt an Bord. Auch das Hafenamt hört UKW-Kanal 12 (Stand 2026).
 
 Agios Nikolaos Feuer: Fl(2) W 12s, 24 m, 11 sm (Stand 2025).
 
 ### Mandraki
 
-Mandraki ist das westliche, innere Becken. Es hat insgesamt 720 m Kai mit 3 bis 6 m Wasser und wird meist von Kleinfahrzeugen und Yachten genutzt. Liegeplätze, Vergabe und Gebühren für Yachten sind hier noch nicht beschrieben.
+Mandraki ist das westliche, innere Becken. Es hat insgesamt 720 m Kai mit 3 bis 6 m Wasser und wird meist von Kleinfahrzeugen und Yachten genutzt. Liegeplätze, Vergabe und Gebühren für Yachten sind nicht belegt (Stand 12/2026).
 
 ### Emborikos
 

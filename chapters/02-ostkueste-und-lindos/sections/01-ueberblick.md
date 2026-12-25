@@ -28,7 +28,7 @@ Naturhafen Lindos nördlich von Kap Soumani mit 5 bis 7,3 m nur für ortskundige
 
 ### Lindos
 
-Der Naturhafen Lindos (36°06′N 28°05′E) ist ein Einschnitt, dessen Einfahrt 0,9 sm nördlich von Kap Soumani liegt. Zwei Inselchen liegen dicht unter Land an der Nordseite der Zufahrt; im Scheitel zweigen zwei kleine Buchten nach NW und SW ab. Im Hafen sind 5 bis 7,3 m Wasser, er ist aber nur kleinen Fahrzeugen mit Ortskenntnis zugänglich. Das Dorf Lindos steht an der Nord- und Westseite eines Felsbergs südlich des Hafens, auf seinem Gipfel eine auffällige Burg. Liegeplätze und Ankergrund im Hafen sind hier noch nicht beschrieben.
+Der Naturhafen Lindos (36°06′N 28°05′E) ist ein Einschnitt, dessen Einfahrt 0,9 sm nördlich von Kap Soumani liegt. Zwei Inselchen liegen dicht unter Land an der Nordseite der Zufahrt; im Scheitel zweigen zwei kleine Buchten nach NW und SW ab. Im Hafen sind 5 bis 7,3 m Wasser, er ist aber nur kleinen Fahrzeugen mit Ortskenntnis zugänglich. Das Dorf Lindos steht an der Nord- und Westseite eines Felsbergs südlich des Hafens, auf seinem Gipfel eine auffällige Burg. Liegeplätze und Ankergrund im Hafen sind nicht belegt (Stand 12/2026).
 
 ### Pendanisos
 
@@ -42,6 +42,6 @@ Paximada Feuer: Fl WR 4s, 24 m (Stand 2025).
 
 ### Lardos
 
-Die Bucht Lardos ist nach S offen und öffnet sich zwischen Kap Merminga und Kap Lindos, 6 sm E. Das auffällige Kap Gennadi mit einigen Häusern liegt 1,7 sm WNW von Kap Lindos. Liegeplätze am Hafen Lardos sind hier noch nicht beschrieben.
+Die Bucht Lardos ist nach S offen und öffnet sich zwischen Kap Merminga und Kap Lindos, 6 sm E. Das auffällige Kap Gennadi mit einigen Häusern liegt 1,7 sm WNW von Kap Lindos. Liegeplätze am Hafen Lardos sind nicht belegt (Stand 12/2026).
 
 Lardos Feuer: Fl G 3s, 9 m, 3 sm (Stand 2025).

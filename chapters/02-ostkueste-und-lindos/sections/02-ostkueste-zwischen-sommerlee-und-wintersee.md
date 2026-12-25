@@ -44,7 +44,7 @@ Die Bucht Afandou öffnet sich zwischen Kap Vagia und Kap Ladiko, 4,5 sm NNE, un
 
 ### Kalithea
 
-Die Bucht Kalithea öffnet sich nördlich von Kap Ladiko. Ihr Südteil ist mit flachen Felsflecken durchsetzt, eine einzelne Untiefe mit 12 m liegt etwa 2 sm NNE von Kap Ladiko. In der Bucht liegt ein kleiner Hafen zwischen zwei Molen mit Feuern. Zufahrt, Tiefen und Liegeplätze sind hier noch nicht beschrieben.
+Die Bucht Kalithea öffnet sich nördlich von Kap Ladiko. Ihr Südteil ist mit flachen Felsflecken durchsetzt, eine einzelne Untiefe mit 12 m liegt etwa 2 sm NNE von Kap Ladiko. In der Bucht liegt ein kleiner Hafen zwischen zwei Molen mit Feuern. Zufahrt, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Kalithea, Innenmolenkopf Feuer: Fl G 3s, 8 m, 3 sm. Außenmolenkopf Feuer: Fl R 3s, 8 m, 3 sm (Stand 2025).
 
