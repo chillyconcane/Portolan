@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 3.40, 3.41, S. 77–78, PDF-S. 87–88; Feuer Pub. 113 (Nov. 2025) Nr. 5972, 5976. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A7.3):** Cap Norfeu um Position und nächstes Feuer ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 3.41, PDF-S. 92; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 5984. Name der Insel vor dem Kap nicht in den Quellen. Keine Freigabe.
+
 ## Manuskript
 
 ### Roses
@@ -40,4 +42,4 @@ Für Fahrzeuge über 500 BRZ ist das Lotsen Pflicht; die Lotsen kommen aus Palam
 
 ### Cap Norfeu
 
-Das Kap ist hoch und steil und trägt die Ruine eines Wasserturms. Vor seiner Südostspitze liegt eine hohe Insel.
+Cap Norfeu (42°14′N 3°16′E) ist hoch und steil und trägt die Ruine eines Wasserturms. Vor seiner Südostspitze liegt eine hohe Insel. Ein Feuer steht auf dem Kap nicht; das nächste zeigt Punta de Cala Nans 2 sm nordnordöstlich (Kapitel 5).
