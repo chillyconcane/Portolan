@@ -124,6 +124,16 @@ references:
   author:
   - literal: Boletín Oficial del Estado
   URL: https://www.boe.es/eli/es/l/1992/12/28/38/con
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
   accessed:
     date-parts:
     - - 2026
@@ -275,3 +285,28 @@ references:
       - 7
   gw:
     kind: web
+      - 15
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Am 15.12.2026 genutzt für Abschnitt 4.5 (Verkehrstrennungsgebiete Spanien, PDF-S. 708). Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub113-2025-11
+  type: book
+  title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
+    Black Sea and Azovskoye More'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  issued:
+    date-parts:
+    - - 2025
+      - 11
+  publisher: National Geospatial-Intelligence Agency
+  URL: https://msi.nga.mil/Publications/NGALOL
+  note: Ausgabe November 2025; elektronisch ausgewertet, Abgleich je Band in research/feuerabgleich-<datum>.yml.
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt

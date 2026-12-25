@@ -19,7 +19,9 @@ Geprüft werden:
 - Vor- und Nachspann (structure.front_matter/back_matter, #57): Datei vorhanden,
   Kopf gegen schemas/matter.schema.json, ID, Art und Titel wie in ghostwriter.yml,
   ID passt zur Art (mat-widmung …), Datei unter matter/, jede Art höchstens einmal;
-  Verfasser und Ort/Datum nur bei Vorwort und Nachwort; Glossar ohne doppelte Begriffe
+  Verfasser und Ort/Datum nur bei Vorwort und Nachwort; Glossar ohne doppelte Begriffe.
+  Teile aus Plugins (kind: plugin, #1825) haben keine eigene Datei: eigene ID, mehrere
+  Teile je Plugin erlaubt, Plugin eingeschaltet und mit Hook back_matter (scripts/blocks.py)
 - Figuren (characters, #53): Datei, Kopf gegen schemas/character.schema.json,
   ID und Name wie in ghostwriter.yml, Beziehungen und `characters` in Abschnitten
   bzw. Teilen verweisen auf bekannte Figuren
@@ -42,6 +44,8 @@ Geprüft werden:
   schemas/findings.schema.json bzw. schemas/notes-review.schema.json, IDs eindeutig, Abschnitte bekannt
 - assistant.yml (falls vorhanden, #136) gegen schemas/assistant.schema.json; der
   persönliche Skill .claude/skills/<skill>/SKILL.md passt dazu (scripts/assistant.py check)
+- profil/<login>.yml (falls vorhanden, #1448) gegen schemas/profile.schema.json:
+  nur design und updated, Dateiname der klein geschriebene Login
 - Plugins (ghostwriter-plugins#2, docs/PLUGINS.md): plugins.<name> gegen das Schema aus
   .ghostwriter/plugins/<name>/plugin.yml (settings), eingespieltes Plugin im gültigen Format
 - approvals.yml (falls vorhanden) gegen schemas/approvals.schema.json, IDs bekannt
@@ -83,6 +87,7 @@ COSTS = validator('costs.schema.json')
 APPROVALS = validator('approvals.schema.json')
 MATTER_HEAD = validator('matter.schema.json')
 CHARACTER_HEAD = validator('character.schema.json')
+PROFILE = validator('profile.schema.json')
 IMAGE_META = validator('image.schema.json')
 REFERENCE_IMAGE_META = validator('reference-image.schema.json')
 IMAGE_STYLE = validator('image-style.schema.json')
@@ -90,6 +95,7 @@ FIGURE_IMAGES = validator('figure-images.schema.json')
 PLACES = validator('places.schema.json')
 TIMELINE = validator('timeline.schema.json')
 CHRONOLOGY = validator('chronology.schema.json')
+CUTPLAN = validator('cutplan.schema.json')
 HINTS = validator('hints.schema.json')
 CHECKS = validator('checks.schema.json')
 JOB = validator('job.schema.json')
@@ -128,6 +134,11 @@ def known_services():
             for s in data.get(section) or []}
 
 
+# Zugangskennungen des Zugangsmodells (ai.accesses, #1322a): gültige Anbieter einer Rolle, auch wenn sie nicht in
+# `ai_providers.available` oder `providers.yml` stehen (#1436).
+ACCESS_PROVIDERS = frozenset({'openhands', 'anthropic', 'google', 'openai', 'local'})
+
+
 def provider_errors(config, config_path):
     errors, known = [], known_services()
     ap = config.get('ai_providers') or {}
@@ -142,7 +153,8 @@ def provider_errors(config, config_path):
             errors.append(f'{config_path}: ai_providers.services.{sid}: Dienst steht nicht in available')
     if not available:
         return errors
-    allowed = set(available) | {'chat', ''}
+    accesses = set((config.get('ai') or {}).get('accesses') or {})
+    allowed = set(available) | ACCESS_PROVIDERS | accesses | {'chat', ''}
     for role, entry in ap.items():
         if role in ('available', 'rules', 'services') or not isinstance(entry, dict):
             continue
@@ -207,6 +219,15 @@ def story_errors(base, config):
         for ev in chronology.timeline_events(base):
             if ev.get('chronology') and ev['chronology'] not in known_chr:
                 errors.append(f'{tl}: {ev.get("id")}: Chronologie-Eintrag {ev["chronology"]} unbekannt')
+    path = base / 'story' / 'schnittplan.yml'   # Schnittplan (#802): Schema, Figuren, Altersstufen, Ausgabeordner
+    if path.is_file():
+        data = load_yaml(path, errors)
+        if data is not None:
+            errs = schema_errors(CUTPLAN, data, path)
+            errors += errs
+            if not errs:
+                import cutplan
+                errors += cutplan.semantic_errors(base, config, data)
     return errors
 
 
@@ -246,6 +267,13 @@ def check_project(project_dir):
     if (base / 'assistant.yml').is_file():   # Assistenten-Profil und persönlicher Skill (#136)
         import assistant
         errors += [f'{base}/{e}' for e in assistant.check(base)]
+    if (base / 'profil').is_dir():   # persönliche Designvorgabe je Login (#1448)
+        for path in sorted((base / 'profil').glob('*.yml')):
+            if not re.fullmatch(r'[a-z0-9-]+', path.stem):
+                errors.append(f'{path}: Dateiname muss der klein geschriebene GitHub-Login sein')
+            data = load_yaml(path, errors)
+            if data is not None:
+                errors += schema_errors(PROFILE, data, path)
 
     if config.get('plugins') or (base / 'plugins').is_dir():   # Plugins (ghostwriter-plugins#2)
         import plugins
@@ -261,6 +289,8 @@ def check_project(project_dir):
             errors += [f'{base}/{e}' for e in citations.problems(base, config)[0]]
     except sources.LevelError as error:
         errors.append(f'{base}/{error}')
+    import rechte   # Rechte-Prüfung (#650): standardmäßig Hinweise, mit rights.block: true sperren hohe Befunde
+    errors += [f'{base}/{e}' for e in rechte.problems(base, config)[0]]
     import place_refs   # Ortsverweise [](ort:…) (Q33): unbekannter Ort, mehrere Orte je Unterabschnitt
     errors += [f'{base}/{e}' for e in place_refs.problems(base, config)]
     import blocks   # Bausteine im Text (Q27, #791): Name, Form und Attribute prüfen (ohne Bausteine im Text nichts zu tun)
@@ -269,6 +299,12 @@ def check_project(project_dir):
     if (base / 'checkouts.yml').is_file():   # Bereiche zum Gegenlesen (#572)
         import checkout
         errors += [f'{base}/{e}' for e in checkout.problems(base, config)]
+
+    if (base / 'feedback').is_dir() or config.get('feedback'):   # Leser-Feedback (#1073, Teil A)
+        import feedback
+        errors += [f'{base}/{e}' for e in feedback.problems(base, config)[0]]
+        import feedback_mail   # Feedback aus E-Mail-Stapeln (#657)
+        errors += [f'{base}/{e}' for e in feedback_mail.problems(base, config)[0]]
 
     if (base / 'quellen').is_dir():   # eingebrachtes Material (#574)
         import material
@@ -328,6 +364,8 @@ def check_project(project_dir):
         if mid in matter_ids:
             errors.append(f'{config_path}: Vor-/Nachspann-ID doppelt: {mid}')
         matter_ids.add(mid)
+        if kind == 'plugin':   # Plugin-Teil (#1825): keine Datei, keine Artregel; Plugin und Hook prüft blocks.py
+            continue
         if kind in seen_kinds:
             errors.append(f'{config_path}: {MATTER[kind][1]} steht mehrfach im Vor-/Nachspann')
         seen_kinds.add(kind)
@@ -425,7 +463,7 @@ def check_project(project_dir):
             if r['to'] not in char_ids:
                 errors.append(f'{path}: Beziehung zu unbekannter Figur {r["to"]}')
     refs = [(base / s['path']) for ch in config['structure']['chapters'] for s in ch['sections']] + \
-           [(base / i['path']) for _, i in matter_items(config)]
+           [(base / i['path']) for _, i in matter_items(config) if i.get('path')]
     for path in refs:
         if not path.is_file():
             continue
@@ -517,6 +555,7 @@ def check_project(project_dir):
     # Projektweite Referenzbilder bleiben von Buchillustrationen getrennt.
     reference_dir = base / 'reference-images'
     reference_ids = set()
+    reference_meta = {}
     if reference_dir.is_dir():
         for meta_path in sorted(reference_dir.glob('ref-img-*.yml')):
             meta = load_yaml(meta_path, errors)
@@ -529,6 +568,7 @@ def check_project(project_dir):
             if meta['id'] in reference_ids:
                 errors.append(f'{meta_path}: Referenzbild-ID doppelt: {meta["id"]}')
             reference_ids.add(meta['id'])
+            reference_meta[meta['id']] = meta
             if meta_path.stem != meta['id']:
                 errors.append(f'{meta_path}: Dateiname passt nicht zur ID {meta["id"]}')
             if not (reference_dir / meta['file']).is_file():
@@ -540,6 +580,30 @@ def check_project(project_dir):
                     errors.append(f'{meta_path}: unbekanntes Kapitel {link["id"]}')
                 if link['kind'] == 'section' and link['id'] not in section_ids:
                     errors.append(f'{meta_path}: unbekannter Abschnitt {link["id"]}')
+
+    # Figuren-Kennungen und Altersstufen (#801): Referenzbild vorhanden, freigegeben und der Figur zugeordnet;
+    # jede Kennung mit Stufe nennt eine vorhandene Stufe.
+    for item in config.get('characters') or []:
+        cid = item['id']
+        stage_ids = [s['id'] for s in item.get('age_stages') or []]
+        if len(stage_ids) != len(set(stage_ids)):
+            errors.append(f'{config_path}: Figur {cid}: Altersstufen-IDs doppelt')
+        for s in item.get('age_stages') or []:
+            ref = s['reference']
+            if ref not in reference_ids:
+                errors.append(f'{config_path}: Figur {cid}, Altersstufe {s["id"]}: Referenzbild {ref} fehlt')
+                continue
+            meta = reference_meta.get(ref) or {}
+            if 'visual_reference' not in (meta.get('roles') or []):
+                errors.append(f'{config_path}: Figur {cid}, Altersstufe {s["id"]}: {ref} ist keine visuelle Referenz')
+            if meta.get('status') != 'approved':
+                errors.append(f'{config_path}: Figur {cid}, Altersstufe {s["id"]}: {ref} ist nicht freigegeben')
+            if not any(link.get('kind') == 'person' and link.get('id') == cid for link in meta.get('links') or []):
+                errors.append(f'{config_path}: Figur {cid}, Altersstufe {s["id"]}: {ref} ist nicht der Figur zugeordnet')
+        for provider, entries in (item.get('provider_names') or {}).items():
+            for e in entries:
+                if e.get('stage') and e['stage'] not in stage_ids:
+                    errors.append(f'{config_path}: Figur {cid}, Kennung {e.get("name")} bei {provider}: Altersstufe {e["stage"]} fehlt')
 
     wf = config['workflow']
     if wf['current_chapter_id'] and wf['current_chapter_id'] not in chapter_ids:
@@ -578,6 +642,8 @@ def check_project(project_dir):
     errors += checks_errors(base, config)
     import section_notes   # Hinweisliste je Abschnitt (#1031)
     errors += section_notes.problems(base, config)
+    import variants   # Varianten je Abschnitt oder Kapitel (#646)
+    errors += variants.problems(base, config)
     import hinweise   # Befunde und Hinweisdurchsicht (#367)
     errors += hinweise.errors(base, config)
     import rules   # Grundregeln: Lockerung nur mit Bestätigung, Untergrenzen (#300)
@@ -639,6 +705,8 @@ def check_project(project_dir):
                         elif record and record.get('action') == 'granted':
                             errors.append(f'{section["path"]}: Abschnittsfreigabe in approvals.yml nicht zurückgenommen')
                 for _, item in matter_items(config):
+                    if not item.get('path'):   # Plugin-Teil (#1825): Freigabe führt das Plugin, nicht der Kern
+                        continue
                     head, _, _, manuscript = section_file(base, item)
                     record = latest.get(('matter', item['id']))
                     if head.get('status') == 'approved':
@@ -740,6 +808,17 @@ def sources_warnings(project_dir):
         return []
 
 
+def rights_warnings(project_dir):
+    """Hinweise der Rechte-Prüfung (#650): nie sperrend, außer `rights.block: true` macht hohe Befunde zu Fehlern."""
+    base = Path(project_dir)
+    try:
+        import rechte
+        config = yaml.safe_load((base / 'ghostwriter.yml').read_text(encoding='utf-8')) or {}
+        return rechte.problems(base, config)[1]
+    except Exception:   # noqa: BLE001 - Hinweise dürfen die Prüfung nie stören
+        return []
+
+
 def image_warnings(project_dir):
     """Hinweis ohne Fehler (#684): Bildordner, die zu keinem Abschnitt bzw. Teil mehr passen (z. B. nach dem Umbenennen eines
     Abschnitts). Das Bild wäre sonst in keiner Ansicht mehr erreichbar."""
@@ -798,6 +877,8 @@ def main(argv):
         for w in plugin_warnings(project_dir):
             print(f'  ⚠ {w}')
         for w in sources_warnings(project_dir):
+            print(f'  ⚠ {w}')
+        for w in rights_warnings(project_dir):
             print(f'  ⚠ {w}')
     return 1 if failed else 0
 

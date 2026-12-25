@@ -23,4 +23,4 @@ Wind und Wetter an der Ostküste so beschreiben, dass der Skipper den Abschnitt 
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.

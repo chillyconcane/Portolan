@@ -13,15 +13,15 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt legt Einheiten und Richtungsangaben fest.
 
 ## Kurzbeschreibung
 
-Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind.
+Kurse und Peilungen, Wind- und Stromrichtung, Entfernungen, Tiefen, Höhen und Positionen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 

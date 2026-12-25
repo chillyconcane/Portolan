@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Veröffentlichte NAVTEX- und UKW-Küstenfunkpläne der Ostküste, getrennt von Produktzeiten und SAR-Diensten.
+Der Abschnitt nennt Quellen, Kanäle und Sendezeiten der Seewetterberichte.
 
 ## Kurzbeschreibung
 
@@ -21,7 +21,7 @@ Veröffentlichte NAVTEX- und UKW-Küstenfunkpläne der Ostküste, getrennt von P
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Gezielter Abgleich gemeinsamer Grundlagen: `editorial/gemeinsame-grundlagen-2026-12-07.md`; interne Fundstellen: `research/gemeinsame-grundlagen-2026-12-07.yml`. Vorhandene Originalbelege aus übernommenen Balearen-/Costa-Abgleichen wiederverwendet. Keine vollständige Erstprüfung des Bands.
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 

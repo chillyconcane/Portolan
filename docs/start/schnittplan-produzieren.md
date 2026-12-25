@@ -1,0 +1,4 @@
+### Schnittplan produzieren (#802)
+
+`story/schnittplan.yml` (Schema `schemas/cutplan.schema.json`) plant Buchtrailer und Filmsequenzen: je Einstellung Nummer, Dauer, Bildbeschreibung, Figuren mit Altersstufe, Ort, Kamera, Modell, Seed und Ton/Musik. `python3 scripts/cutplan.py . produce` zeigt Anzahl, Modell und geschätzte Kosten und reiht nichts ein; erst `--confirm` bestätigt den ganzen Lauf. Dann entsteht je Einstellung ein `media`-Auftrag in `jobs/`, den die Warteschlange `media.yml` abarbeitet. Jeder Auftrag wird genau einmal gesendet, die `request_id` sofort gesichert. `status` zeigt wartet/läuft/fertig mit Ergebnisdatei und `request_id`; `--shots shot-001,2 --force` erzeugt eine Einstellung gezielt neu. Figurennamen kommen über `provider_names`/`age_stages` aus #801; fehlt eine Angabe, bricht der Lauf ab. Der Plan selbst erzeugt nichts und gibt nichts frei.
+

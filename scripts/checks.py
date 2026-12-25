@@ -49,14 +49,14 @@ LABELS = {
 }
 ANALYSIS_LABELS = {
     'de': {'characters': 'Figuren', 'summaries': 'Kurzbeschreibungen', 'style': 'Stil', 'places': 'Schauplätze',
-           'timeline': 'Zeitleiste', 'continuity': 'Widersprüche', 'language': 'Sprache', 'chronology': 'Chronologie',
-           'portraits': 'Personenbilder'},
+           'timeline': 'Zeitleiste', 'continuity': 'Widersprüche', 'language': 'Sprache',
+           'tension': 'Spannung und Tempo', 'chronology': 'Chronologie', 'portraits': 'Personenbilder'},
     'en': {'characters': 'Characters', 'summaries': 'Summaries', 'style': 'Style', 'places': 'Places',
-           'timeline': 'Timeline', 'continuity': 'Continuity', 'language': 'Language', 'chronology': 'Chronology',
-           'portraits': 'Character images'},
+           'timeline': 'Timeline', 'continuity': 'Continuity', 'language': 'Language',
+           'tension': 'Tension and pace', 'chronology': 'Chronology', 'portraits': 'Character images'},
 }
 ANALYSIS_SHORT = {'characters': 'AF', 'summaries': 'AK', 'style': 'ASt', 'places': 'AO', 'timeline': 'AZ',
-                  'continuity': 'AW', 'language': 'ASp', 'chronology': 'AC', 'portraits': 'AP'}
+                  'continuity': 'AW', 'language': 'ASp', 'tension': 'ASPK', 'chronology': 'AC', 'portraits': 'AP'}
 RESULT_MARK = {'passed': '✓', 'passed_with_notes': '✓·', 'failed': '✗', 'incomplete': '…', 'unknown': '?'}
 RESULT_TEXT = {
     'de': {'passed': 'bestanden', 'passed_with_notes': 'bestanden mit Hinweisen', 'failed': 'nicht bestanden',
@@ -153,7 +153,7 @@ def manuscript(base, config, sid):
         if s['id'] == sid:
             return section_file(Path(base), s)[3]
     for i in matter(config):
-        if i['id'] == sid:
+        if i['id'] == sid and i.get('path'):   # Plugin-Teil hat keine Datei (#1860)
             p = Path(base) / i['path']
             if p.is_file():
                 text = p.read_text(encoding='utf-8')
@@ -178,7 +178,7 @@ def digests(base, config, ids):
 def digests_at(base, config, ids, commit):
     """Fingerabdrücke der Fassung in commit (#406): Manuskript wie section_file, aus git show gelesen."""
     paths = {s['id']: s['path'] for _, s in sections(config)}
-    paths.update({i['id']: i['path'] for i in matter(config)})
+    paths.update({i['id']: i['path'] for i in matter(config) if i.get('path')})   # Plugin-Teile haben keine Datei (#1860)
     out = {}
     for sid in ids:
         if sid not in paths:

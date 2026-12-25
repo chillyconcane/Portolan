@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt erklärt den Schutz der Posidonia-Wiesen beim Ankern.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,12 @@ Hafensperrgebiete, Meeresschutzgebiete wie Columbretes, Illes Medes und Cap de C
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+**Initialisierung 16.12.2026:** Metasatz entfernt; Regeln Katalonien und Murcia als Befund offen. Keine Freigabe.
+
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
+
+**Geringe Befunde 23.12.2026:** Ankerregeln zu Posidonia für Katalonien und Murcia: keine regionale Verordnung gefunden; Hinweis auf den Real Decreto des Ministeriums vom März 2026 (Text im BOE zu prüfen), Text unverändert. Befund b-011 bleibt offen. Keine Freigabe.
 
 ## Manuskript
 
-Auch an der Festlandküste stehen die Seegraswiesen aus Posidonia oceanica unter Schutz. Ankern auf Sand ist schonender und hält meist besser. In der Region Valencia verbietet das Decreto 64/2022 vom 20. Mai 2022 Ankern und Muringsteine auf Posidonia und anderen wertvollen Seegraswiesen, sofern sie nicht genehmigt sind; zulässig sind nur genehmigte, schonende Festmachersysteme. Das Verbot greift, sobald die amtliche Kartierung der Wiesen beschlossen ist. Für Katalonien und Murcia wurde eine vergleichbare allgemeine Regel nicht ermittelt.
+Auch an der Festlandküste stehen die Seegraswiesen aus Posidonia oceanica unter Schutz. Ankern auf Sand ist schonender und hält meist besser. In der Region Valencia verbietet das Decreto 64/2022 vom 20. Mai 2022 Ankern und Muringsteine auf Posidonia und anderen wertvollen Seegraswiesen, sofern sie nicht genehmigt sind; zulässig sind nur genehmigte, schonende Festmachersysteme. Das Verbot greift, sobald die amtliche Kartierung der Wiesen beschlossen ist.

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt zeigt, wie Wind und Luftdruck den Wasserstand in den Häfen verändern.
 
 ## Kurzbeschreibung
 
@@ -21,8 +21,10 @@ Nordostwärts setzender Küstenstrom, Seegang bei Levante, Wellenbrecher und Bar
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+**Initialisierung 16.12.2026:** Angaben in Pub. 131 (2025) 3.8, 3.15, 3.28 und 3.30 bestätigt; Vermerk auf Stand 2025. Keine Freigabe.
+
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-Der Tidenhub ist an dieser Küste vernachlässigbar; in Alicante nennt die Vorlage die Gezeit unbedeutend. Wind und Luftdruck bestimmen den Wasserstand. In Tarragona kann er je nach Wind um bis zu 0,9 m steigen oder fallen. In Barcelona hebt auflandiger Wind den Wasserstand um bis zu 0,9 m, ablandiger senkt ihn um bis zu 0,3 m; bei gutem Sommerwetter treten im Hafen zudem wechselnde Ströme mit Schwankungen des Wasserspiegels auf. Starker Südostwind erzeugt in der Hafeneinfahrt von Barcelona unregelmäßige Ströme (alle Angaben Stand 2011).
+Der Tidenhub ist an dieser Küste vernachlässigbar; in Alicante und Valencia ist die Gezeit unbedeutend. Wind und Luftdruck bestimmen den Wasserstand. In Tarragona kann er je nach Wind um bis zu 0,9 m steigen oder fallen. In Barcelona hebt auflandiger Wind den Wasserstand um bis zu 0,9 m, ablandiger senkt ihn um bis zu 0,3 m; bei gutem Sommerwetter treten im Hafen zudem wechselnde Ströme mit Schwankungen des Wasserspiegels auf. Starker Südostwind erzeugt in der Hafeneinfahrt von Barcelona unregelmäßige Ströme (Stand 2025).

@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt nennt plötzliche Winddrehungen, Winterlagen und Herbstunwetter an der Ostküste.
 
 ## Kurzbeschreibung
 
@@ -21,17 +21,14 @@ Levante und Garbí, Mistral und Tramontana im Golf von Roses, Gewitter und Stark
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+**Initialisierung 16.12.2026:** Quellenreferate und Metasatz zur DANA-Statistik entfernt (Befund); Barcelona und Montgó in Pub. 131 (2025) 3.30 S. 68 und 3.11 S. 53 bestätigt. Keine Freigabe.
+
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-Im Winter dreht der Wind vor Barcelona nach der Vorlage oft sehr plötzlich. Die Kreuzsee, die dabei entsteht, ist für kleine Fahrzeuge gefährlich. Wind zwischen NO und SO bringt im Winter Regen und bei Stärke schwere See; Südsturm ist selten, richtet in Hafen und Reede aber Schaden an.
+Im Winter dreht der Wind vor Barcelona oft sehr plötzlich. Die Kreuzsee, die dabei entsteht, ist für kleine Fahrzeuge gefährlich. Wind zwischen NO und SO bringt im Winter Regen und bei Stärke schwere See; Südsturm ist selten, richtet in Hafen und Reede aber Schaden an.
 
-Im Herbst können Kaltlufttropfen in der Höhe (DANA, Gota fría) über der warmen See Gewitter mit sehr starkem Regen auslösen, besonders zwischen Valencia und Alicante. Solche Lagen kündigen die Warnungen der AEMET an. Eine Statistik zur Häufigkeit und die Einzelheiten der Warnstufen für die See wurden nicht ermittelt; die Seewetterhandbücher der AEMET behandeln das Thema nicht.
+Im Herbst können Kaltlufttropfen in der Höhe (DANA, Gota fría) über der warmen See Gewitter mit sehr starkem Regen auslösen, besonders zwischen Valencia und Alicante. Solche Lagen kündigen die Warnungen der AEMET an.
 
-Bei Wind aus O oder NO hüllt sich der Montgó bei Dénia (752 m) nach der Vorlage meist in Wolken.
-
-### Quellen
-
-- NGA, Pub. 131 (2011), Barcelona und Tarragona, Winds—Weather; 3.1, Tides—Currents; 3.13 (Montgó) (Sektor 3).
-- AEMET, Guía de meteorología marítima: https://web2.aemet.es/documentos/es/conocermas/maritima/guiamaritima.pdf (Juni 2016; enthält keine Angaben zu Tramontana, Mistral vor dem Ebrodelta oder DANA-Lagen).
+Bei Wind aus O oder NO hüllt sich der Montgó bei Dénia (752 m) meist in Wolken.

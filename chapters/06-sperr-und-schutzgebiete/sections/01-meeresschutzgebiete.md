@@ -13,7 +13,7 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Aus dem Quellabschnitt übernommen; strukturelle Erprobung.
+Der Abschnitt nennt die Meeresschutzgebiete der Küste und ihre Regeln für Ankern, Fischen und Tauchen.
 
 ## Kurzbeschreibung
 
@@ -21,11 +21,13 @@ Hafensperrgebiete, Meeresschutzgebiete wie Columbretes, Illes Medes und Cap de C
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-Siehe EXTRAKTION.json und die Quellmaterialien.
+**Initialisierung 16.12.2026:** Quellenreferat entfernt; Schutzgebiete in Pub. 131 (2025) 3.2, 3.3, 3.6, 3.11 und 3.39 bestätigt; Sierra Gelada (3.9) als Ergänzung im Befund; Regeln Cap de Creus als Befund offen. Keine Freigabe.
+
+Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht editorial/initialisierung-revier-spaniens-ostkueste-grundlagen.yml.
 
 ## Manuskript
 
-Entlang dieser Küste liegen mehrere Meeresschutzgebiete, in denen Fischen und Ankern verboten oder stark eingeschränkt sind. Die Vorlage nennt 2011:
+Entlang dieser Küste liegen mehrere Meeresschutzgebiete, in denen Fischen und Ankern verboten oder stark eingeschränkt sind. Die wichtigsten, mit ihren Grenzen in der Seekarte eingetragen:
 
 - **Islas Hormigas und Cabo de Palos:** Ein Schutzgebiet umgibt die Inseln vor dem Kap und ist mit Leuchttonnen markiert; es soll gemieden werden. Etwa 1,2 sm nördlich des Kaps liegt ein weiteres Gebiet mit Anker- und Fischereiverbot.
 - **Illa de Tabarca:** Die Gewässer um die Insel sind Schutzgebiet, die Grenzen mit Leuchttonnen bezeichnet.
@@ -39,4 +41,4 @@ Für Columbretes und die Illes Medes gelten heute eigene Regeln mit Bojen und Ge
 
 **Illes Medes** regelt der Nutzungsplan (PRUG) von 2008 in der Fassung von 2017. Danach wird an den Bojen des Plans festgemacht; zum Schutz des Grundes ist Ankern ein schwerer Verstoß. Für Boote unter 9 m liegen 75 rote oder orange Bojen aus, für größere 15 weiße. In der Regel liegt ein Boot an einer Boje, im Juli und August dürfen es zwei sein. Im Reservat und im Randbereich bis 200 m vor der Küste gilt höchstens 3 kn. Für Gerätetauchen ist eine Lizenz nötig, die Zahl der Tauchgänge ist begrenzt; Speerfischen ist verboten.
 
-**Cap de Creus** ist als Naturpark mit Meeresteil geschützt. Die aktuellen Regeln für Ankern, Bojen und Tauchen dort wurden nicht ermittelt; ein neuer Nutzungsplan war 2022 in der öffentlichen Beteiligung.
+**Cap de Creus** ist als Naturpark mit Meeresteil geschützt. Der neue Nutzungs- und Verwaltungsplan (PRUG) ist seit dem 30. Juli 2025 veröffentlicht. Er erlaubt freies Ankern außerhalb der Bojenfelder, der Sperrsektoren und der Reserven; Einzelheiten stehen im Band Costa Brava. Auch der Naturpark Serra Gelada bei Benidorm hat einen geschützten Meeresteil; seine Regeln stehen im Band Costa Blanca.

@@ -23,4 +23,4 @@ Strömung und Seegang so beschreiben, dass der Skipper den Abschnitt der Route s
 
 ## Kapitelzusammenführung
 
-Aus dem Quellabschnitt extrahierter Strukturversuch.
+Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
