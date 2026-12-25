@@ -2,11 +2,11 @@
 id: sec-01-06-nicht-zur-navigation
 number: '1.6'
 title: Nicht zur Navigation
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: false
-  section: true
+  section: false
 ---
 
 # 1.6 Nicht zur Navigation

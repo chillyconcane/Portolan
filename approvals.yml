@@ -209,3 +209,24 @@ entries:
   by: chat
   commit: bfca6b21771b060682e83a8ea3ae9a23defd8e0d
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026; offen als nicht belegt gekennzeichnete Punkte gelten nach Peter (25.12.2026) als erledigt.'
+- kind: section
+  id: sec-01-03-einheiten-und-richtungen
+  action: revoked
+  at: '2026-12-25T16:03:22+00:00'
+  by: chat
+  commit: 2b64b28304608e6044ee1cbe66eec0cef519853c
+  note: 'Freigabe zurückgenommen für die Zusammenlegung (A.4, Strukturempfehlung 1.3/1.4 und 1.5/1.6).'
+- kind: section
+  id: sec-01-04-ortsnamen
+  action: revoked
+  at: '2026-12-25T16:03:22+00:00'
+  by: chat
+  commit: 2b64b28304608e6044ee1cbe66eec0cef519853c
+  note: 'Freigabe zurückgenommen für die Zusammenlegung (A.4, Strukturempfehlung 1.3/1.4 und 1.5/1.6).'
+- kind: section
+  id: sec-01-06-nicht-zur-navigation
+  action: revoked
+  at: '2026-12-25T16:03:22+00:00'
+  by: chat
+  commit: 2b64b28304608e6044ee1cbe66eec0cef519853c
+  note: 'Freigabe zurückgenommen für die Zusammenlegung (A.4, Strukturempfehlung 1.3/1.4 und 1.5/1.6).'

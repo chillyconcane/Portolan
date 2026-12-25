@@ -2,11 +2,11 @@
 id: sec-01-04-ortsnamen
 number: '1.4'
 title: Ortsnamen
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: false
-  section: true
+  section: false
 ---
 
 # 1.4 Ortsnamen
