@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Mazarrón und La Azohía
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Mazarrón und La Azohía
 

@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: 'Carboneras: getrennte Häfen'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Carboneras: getrennte Häfen
 
@@ -40,7 +40,7 @@ Feuer (Stand 2025): Kopf des Südwellenbrechers Fl.(2)G 10 s, 12 m, 5 sm; sein K
 
 ### Hornos Ibéricos
 
-Ein weiterer kleiner Industriehafen, Hornos Ibéricos, liegt hinter einem stark abgewinkelten Wellenbrecher und dient Zement- und Gipsfrachtern. Am Nordkai liegen 9 m, am Ostkai 13 m. Die Lagebeschreibung „0,5 sm südlich von Puerto de Carboneras“ widerspricht der zugehörigen Breitenangabe 36°59′N, die nördlich des Handelshafens liegt. Lage und heutige Nutzung dieses Beckens sind deshalb mit amtlichen Hafenplänen abzugleichen.
+Ein weiterer kleiner Industriehafen, Hornos Ibéricos, liegt hinter einem stark abgewinkelten Wellenbrecher und dient Zement- und Gipsfrachtern. Am Nordkai liegen 9 m, am Ostkai 13 m. Die Quellen nennen die Lage widersprüchlich: einmal 0,5 sm südlich von Puerto de Carboneras, die Breitenangabe 36°59′N liegt dagegen nördlich des Handelshafens. Die genaue Lage und die heutige Nutzung des Beckens sind amtlich nicht belegt (Stand 12/2026); maßgeblich ist der aktuelle Hafenplan.
 
 ### Mesa de Roldán
 

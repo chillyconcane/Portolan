@@ -2,11 +2,11 @@
 id: sec-03-02-calabardina-und-cope
 number: '3.2'
 title: Calabardina und Cope
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Calabardina und Cope
 

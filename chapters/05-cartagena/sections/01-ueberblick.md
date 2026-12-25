@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Naturhafen und getrennte Zufahrten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Naturhafen und getrennte Zufahrten
 
@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Cartagena (37°35′N 0°59′W) ist ein Naturhafen für die Handelsschifffahrt und zugleich Marinestützpunkt. Die Einfahrt öffnet sich zwischen Punta de la Podadera, einer steilen Spitze mit Fort, und Bajo de Santa Ana. Zwei Wellenbrecher schützen sie: Dique de Navidad reicht vom Westufer 150 m nach Südosten, Dique de la Curra vom Ostufer 700 m nach Westen. Dazwischen ist die Einfahrt 250 m breit und bei niedrigstem Niedrigwasser 11,5 m tief. Feuer (Stand 2025): Dique de Navidad Fl.(2)R 10 s, 15 m, 10 sm; Dique de la Curra Fl.(3)G 14 s, 14 m, 5 sm.
 
-Aus See erkennt man den Hafen an der Lücke, mit der der Gebirgsrand zum Hafen abfällt. Die ummauerte Stadt nördlich des Hafenendes ist gut zu sehen, ebenso im Süden der Stadt ein runder Hügel mit der Ruine des Castillo de la Concepción. Castillo de Galeras, Castillo de Atalaya und Castillo de San Julián stehen 0,5 sm nordwestlich, 1,5 sm nordwestlich und 1 sm östlich der Punta de la Podadera. Weitere Landmarken sind zwei je 100 m hohe Schornsteine 0,5 sm nordöstlich von Bajo de Santa Ana.
+Aus See erkennt man den Hafen an der Lücke im Gebirgsrand, der zum Hafen hin abfällt. Die ummauerte Stadt nördlich des Hafenendes ist gut zu sehen, ebenso im Süden der Stadt ein runder Hügel mit der Ruine des Castillo de la Concepción. Castillo de Galeras, Castillo de Atalaya und Castillo de San Julián stehen 0,5 sm nordwestlich, 1,5 sm nordwestlich und 1 sm östlich der Punta de la Podadera. Weitere Landmarken sind zwei je 100 m hohe Schornsteine 0,5 sm nordöstlich von Bajo de Santa Ana.
 
 Wer Cartagena anläuft, steuert zunächst den Landfall Point auf 37°32′N 1°00′W an, 1,6 sm südlich der Lotsenübernahme. Melde- und Funkregeln stehen in 5.2.
 

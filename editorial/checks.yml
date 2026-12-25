@@ -1,0 +1,108 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-san-jose-und-die-schutzkueste
+  - sec-02-01-ueberblick
+  - sec-02-02-garrucha-und-die-reede
+  - sec-03-01-ueberblick
+  - sec-03-02-calabardina-und-cope
+  - sec-04-01-ueberblick
+  - sec-04-02-tinoso-und-die-vorgelagerten-gefahren
+  - sec-05-01-ueberblick
+  - sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt
+  - sec-06-01-ueberblick
+  - sec-06-02-bis-cap-de-palos
+  date: '2026-12-25'
+  result: passed
+  time: '14:20'
+  commit: 791eac3c90f056dacc58e2015fde4dab11463c7e
+  digests:
+    sec-01-01-ueberblick: sha256:16ca955907491ffc
+    sec-01-02-san-jose-und-die-schutzkueste: sha256:86c4d21155303f31
+    sec-02-01-ueberblick: sha256:08f534e46a269587
+    sec-02-02-garrucha-und-die-reede: sha256:53241756569f03ab
+    sec-03-01-ueberblick: sha256:8ef097c5e66f1dbc
+    sec-03-02-calabardina-und-cope: sha256:5c4fb757ee35ffb8
+    sec-04-01-ueberblick: sha256:3e0c2e76b113ee80
+    sec-04-02-tinoso-und-die-vorgelagerten-gefahren: sha256:dde153e709dce680
+    sec-05-01-ueberblick: sha256:3223488d52bc5235
+    sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt: sha256:5600cbcacce72f41
+    sec-06-01-ueberblick: sha256:12dbbeed05a2fbbe
+    sec-06-02-bis-cap-de-palos: sha256:002afb6eb96ecd38
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-san-jose-und-die-schutzkueste
+  - sec-02-01-ueberblick
+  - sec-02-02-garrucha-und-die-reede
+  - sec-03-01-ueberblick
+  - sec-03-02-calabardina-und-cope
+  - sec-04-01-ueberblick
+  - sec-04-02-tinoso-und-die-vorgelagerten-gefahren
+  - sec-05-01-ueberblick
+  - sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt
+  - sec-06-01-ueberblick
+  - sec-06-02-bis-cap-de-palos
+  date: '2026-12-25'
+  result: passed
+  time: '14:20'
+  commit: 791eac3c90f056dacc58e2015fde4dab11463c7e
+  digests:
+    sec-01-01-ueberblick: sha256:16ca955907491ffc
+    sec-01-02-san-jose-und-die-schutzkueste: sha256:86c4d21155303f31
+    sec-02-01-ueberblick: sha256:08f534e46a269587
+    sec-02-02-garrucha-und-die-reede: sha256:53241756569f03ab
+    sec-03-01-ueberblick: sha256:8ef097c5e66f1dbc
+    sec-03-02-calabardina-und-cope: sha256:5c4fb757ee35ffb8
+    sec-04-01-ueberblick: sha256:3e0c2e76b113ee80
+    sec-04-02-tinoso-und-die-vorgelagerten-gefahren: sha256:dde153e709dce680
+    sec-05-01-ueberblick: sha256:3223488d52bc5235
+    sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt: sha256:5600cbcacce72f41
+    sec-06-01-ueberblick: sha256:12dbbeed05a2fbbe
+    sec-06-02-bis-cap-de-palos: sha256:002afb6eb96ecd38
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-san-jose-und-die-schutzkueste
+  - sec-02-01-ueberblick
+  - sec-02-02-garrucha-und-die-reede
+  - sec-03-01-ueberblick
+  - sec-03-02-calabardina-und-cope
+  - sec-04-01-ueberblick
+  - sec-04-02-tinoso-und-die-vorgelagerten-gefahren
+  - sec-05-01-ueberblick
+  - sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt
+  - sec-06-01-ueberblick
+  - sec-06-02-bis-cap-de-palos
+  date: '2026-12-25'
+  result: passed
+  time: '14:20'
+  commit: 791eac3c90f056dacc58e2015fde4dab11463c7e
+  digests:
+    sec-01-01-ueberblick: sha256:16ca955907491ffc
+    sec-01-02-san-jose-und-die-schutzkueste: sha256:86c4d21155303f31
+    sec-02-01-ueberblick: sha256:08f534e46a269587
+    sec-02-02-garrucha-und-die-reede: sha256:53241756569f03ab
+    sec-03-01-ueberblick: sha256:8ef097c5e66f1dbc
+    sec-03-02-calabardina-und-cope: sha256:5c4fb757ee35ffb8
+    sec-04-01-ueberblick: sha256:3e0c2e76b113ee80
+    sec-04-02-tinoso-und-die-vorgelagerten-gefahren: sha256:dde153e709dce680
+    sec-05-01-ueberblick: sha256:3223488d52bc5235
+    sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt: sha256:5600cbcacce72f41
+    sec-06-01-ueberblick: sha256:12dbbeed05a2fbbe
+    sec-06-02-bis-cap-de-palos: sha256:002afb6eb96ecd38
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

@@ -2,11 +2,11 @@
 id: sec-04-02-tinoso-und-die-vorgelagerten-gefahren
 number: '4.2'
 title: Tiñoso und die vorgelagerten Gefahren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Tiñoso und die vorgelagerten Gefahren
 
@@ -32,7 +32,7 @@ Cabo Tiñoso (37°32′N 1°06′W) ist hoch, schroff und rötlich. Ein 10 m hoh
 
 Ein Meeresreservat umfasst den Küstenraum von Isla Plana über Tiñoso bis Cala Mojarra, wie in der Seekarte eingetragen. Für die Einfahrt gelten zahlreiche Beschränkungen, über die die örtlichen Behörden Auskunft geben. Weiter draußen liegen ein großes Übungsgebiet für U-Boote, dessen Mitte etwa 25 sm südlich des Kaps liegt, und rund 7,5 sm südöstlich eine stillgelegte Versenkungsfläche für Sprengstoff. Die Grenzen sind aus aktuellen amtlichen Karten zu entnehmen.
 
-Cala Salitrona, 1,2 sm nordwestlich des Kaps, schützt gut vor Winden zwischen Nordwest und Südwest. Kleine Fahrzeuge mit Ortskenntnis können in der Bucht ankern; ob das nach den Regeln des Reservats zulässig ist, ist vorher zu klären.
+Cala Salitrona, 1,2 sm nordwestlich des Kaps, schützt gut vor Winden zwischen Nordwest und Südwest. Kleine Fahrzeuge mit Ortskenntnis können in der Bucht ankern; ob das nach den Regeln des Reservats zulässig ist, ist amtlich nicht belegt (Stand 12/2026) und vorher bei der zuständigen Behörde zu klären.
 
 ### Isla de las Palomas bis Algameca
 
