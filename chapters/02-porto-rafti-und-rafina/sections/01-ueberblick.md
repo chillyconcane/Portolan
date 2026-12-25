@@ -22,6 +22,8 @@ Petalischer Golf zwischen Kap Sounion und Kap Mandili bis Kap Marathonas; Porto 
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.6, S. 233–234. Feuer Pub. 113 (Nov. 2025) Nr. 16252. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Perati um Lage zum Oros Perati und den Hinweis auf fehlende Tiefen ergänzt. Beleg: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.6, S. 233. Übrige Aussagen der Liste (Ankerplätze, Raftis) standen schon im Abschnitt. Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Petalischer Golf
@@ -44,7 +46,7 @@ Die 93 m hohe Insel Raftis liegt in der Einfahrt, 0,3 sm nordnordöstlich von Ka
 
 ### Perati
 
-Das kleine Inselchen Perati liegt rund 0,4 sm vor der Küste, 1,3 sm nördlich der nördlichen Einfahrtsspitze von Porto Rafti.
+Das kleine Inselchen Perati liegt rund 0,4 sm vor der Küste, 1,3 sm nördlich der nördlichen Einfahrtsspitze von Porto Rafti, unterhalb des Oros Perati. Tiefen im Durchgang zwischen Inselchen und Küste sind nicht belegt (Stand 12/2026).
 
 ### Pounda
 
