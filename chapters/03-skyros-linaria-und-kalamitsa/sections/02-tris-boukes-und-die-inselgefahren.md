@@ -22,6 +22,8 @@ Gut geschützte Bucht an der Südseite mit drei Zugängen, Böen bei Sturm; Akra
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvergleich aus dem Text genommen; Marina Achili nach Pub. 113 ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.5, S. 253; Abschn. 16.6, S. 253. Feuer Pub. 113 (Nov. 2025) Nr. 16443, 16443.1, 16444, 16445, 16446, 16447, 16456, 16460. Keine Freigabe.
 
+**A.4 25.12.2026:** Rupert Brooke: Sterbedatum und Grab nach der Commonwealth War Graves Commission (cwgc.org, Eintrag Brooke, Rupert Chawner, „Skyros (Isolated Grave)“), Schiff Duguay-Trouin und Lage des Grabs an der Bucht Tris Boukes nach IWM (iwm.org.uk, Rupert Brooke Centenary), abgerufen 25.12.2026.
+
 ## Manuskript
 
 ### Bucht Tris Boukes
@@ -30,7 +32,7 @@ Die Bucht Tris Boukes (Ormos Tris Boukes, 38°46′N 24°35′E) schneidet die S
 
 Akra Marmara zeigt Fl(2)W 10 s, 9 m, 7 sm, Sarakino Fl.W 4 s, 63 m, 7 sm, und in der Bucht steht Fl.G 3 s, 8 m, 6 sm (Stand 2025).
 
-Die Bucht bietet ausgezeichneten Schutz, doch bei Sturm fallen schwere Böen von den Bergen ein. Bei Nordsturm liegt man am besten auf 29 m, etwa 1 sm nordnordöstlich des Südostendes von Plati. Im April 1915 lag in der Bucht ein französisches Lazarettschiff vor Anker, auf dem der englische Dichter Rupert Brooke starb; sein Grab liegt nahe der Bucht.
+Die Bucht bietet ausgezeichneten Schutz, doch bei Sturm fallen schwere Böen von den Bergen ein. Bei Nordsturm liegt man am besten auf 29 m, etwa 1 sm nordnordöstlich des Südostendes von Plati. Am 23. April 1915 starb der englische Dichter Rupert Brooke an Bord des französischen Lazarettschiffs Duguay-Trouin, das in der Bucht vor Anker lag; sein Grab liegt in einem Olivenhain nahe der Bucht.
 
 ### Akra Lithari (Skyros)
 
