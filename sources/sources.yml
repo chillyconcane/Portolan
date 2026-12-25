@@ -54,3 +54,48 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-boe-rd-191-2026
+  type: legislation
+  title: Real Decreto 191/2026, de 11 de marzo, para la conservación de praderas de fanerógamas marinas en aguas marinas del Mediterráneo español
+  author:
+  - literal: Ministerio para la Transición Ecológica y el Reto Demográfico
+  issued:
+    date-parts:
+    - - 2026
+      - 3
+      - 13
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  publisher: Boletín Oficial del Estado
+  URL: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5877
+  note: BOE Nr. 64 vom 13.03.2026 (BOE-A-2026-5877), in Kraft seit 02.04.2026. Genutzt Art. 4.1 a, 5.1 bis 5.3 für Abschnitt 6.2 (A7.3).
+  gw:
+    kind: decree
+    license: Amtliches Werk; Rechtsnormen frei
+    attribution: Boletín Oficial del Estado
+    version_date: '2026-03-13'
+- id: src-dogv-decreto-64-2022
+  type: legislation
+  title: Decreto 64/2022, de 20 de mayo, del Consell, de regulación de la conservación de las praderas de fanerógamas marinas en la Comunitat Valenciana
+  author:
+  - literal: Generalitat Valenciana
+  issued:
+    date-parts:
+    - - 2022
+      - 5
+      - 20
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  publisher: Diari Oficial de la Generalitat Valenciana
+  note: DOGV 2022/4708. Genutzt Art. 4, 7 und 12 für Abschnitt 6.2 (Aussagen aus A7.2, Abruf 25.12.2026).
+  gw:
+    kind: decree
+    license: Amtliches Werk; Rechtsnormen frei
+    attribution: Diari Oficial de la Generalitat Valenciana
+    version_date: '2022-05-20'
