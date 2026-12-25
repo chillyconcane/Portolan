@@ -2,11 +2,11 @@
 id: sec-02-02-sommer-nordwest-und-tagesgang
 number: '2.2'
 title: 'Sommer: Nordwest und Tagesgang'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.2 Sommer: Nordwest und Tagesgang

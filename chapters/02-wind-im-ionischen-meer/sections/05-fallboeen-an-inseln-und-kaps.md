@@ -2,11 +2,11 @@
 id: sec-02-05-fallboeen-an-inseln-und-kaps
 number: '2.5'
 title: Fallböen an Inseln und Kaps
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.5 Fallböen an Inseln und Kaps
@@ -29,6 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 - **Kefalonia, Golf von Argostoli:** Im Winter herrschen Nordost und Südost, im Sommer Nordwest; dazu kommen im Winter häufig schwere Böen.
 - **Ithaka, Bucht von Vathi:** Im Winter treten oft heftige Böen aus West und Nordwest auf.
+- **Mani, Bucht Vathi bei Kap Tenaro:** Die schmale Bucht dicht nördlich von Kap Kisternes ist schweren Böen aus allen Richtungen ausgesetzt.
 
 Unter den hohen Inseln Kefalonia, Ithaka und Lefkas und vor der Mani gilt im Sommer wie im Winter: früh reffen, Abstand vom Ufer halten und damit rechnen, dass der Wind hinter dem nächsten Kap aus einer ganz anderen Richtung kommt.
 
@@ -39,4 +40,4 @@ Für Yachten nennen neuere Revierbeschreibungen vor allem diese Stellen:
 - **Meerenge von Kalamos:** bei Nordwest für heftige Böen bekannt; zwischen Kastos und Kalamos wird der Wind kanalisiert und steht als kräftiger Nordost oder Südwest durch, vor Kastos fallen Böen aus Nordost von den Hängen. Auch an der Nord- und Westseite von Kalamos werden Düsen beschrieben.
 - **Zwischen Kefalonia und Ithaka:** Düse bei sommerlichem Nordwest.
 
-Im Lee von Kaps können Böen nach einer dieser Quellen 10 bis 20 kn über dem Wind auf freier See liegen. Für den Meganisi-Kanal und Kap Tenaro wurden keine eigenen Angaben ermittelt.
+Im Lee von Kaps können Böen nach einer dieser Quellen 10 bis 20 kn über dem Wind auf freier See liegen. Für den Meganisi-Kanal sind eigene Angaben nicht belegt (Stand 12/2026).

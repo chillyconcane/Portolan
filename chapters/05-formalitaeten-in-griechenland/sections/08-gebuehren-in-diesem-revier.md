@@ -2,11 +2,11 @@
 id: sec-05-08-gebuehren-in-diesem-revier
 number: '5.8'
 title: Gebühren in diesem Revier
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.8 Gebühren in diesem Revier
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Neben den Liegegebühren der Häfen und Marinas ist die Durchfahrt durch den Kanal von Korinth gebührenpflichtig. Der Kanal war nach Hangrutschungen mehrfach gesperrt und wurde am 17. Juni 2026 wieder für die Schifffahrt geöffnet. Am 3. November 2026 hat der Betreiber die Schifffahrt erneut ausgesetzt, um die Böschungen zu sichern; ein Termin für die Wiedereröffnung ist nicht belegt (Stand 12/2026, Einzelheiten im Band „Kanal von Korinth und Golf von Korinth“, Kapitel 4). Nach der Preisliste 2026 der Kanalgesellschaft kostet die Durchfahrt für private Sportboote von 6 bis 9 m Länge 100 €; von 9 bis 15 m kommen für jeden Meter über 9 m 30 € hinzu, von 15 bis 25 m 34 € je Meter. Eine 12-m-Yacht zahlt danach 190 €. Die Beträge verstehen sich ohne Mehrwertsteuer. Bezahlt wird vorab über einen Zahlungslink oder am Kundenschalter in Isthmia an der Ostseite, der täglich von 8 bis 22 Uhr geöffnet ist; die Durchfahrt dauert etwa 40 Minuten. Einen Tag je Woche ist der Kanal für Unterhaltsarbeiten gesperrt: Die Kanalordnung des Betreibers nennt 6 bis 20 Uhr und lässt den Wochentag offen, Pub. 132 (2026) nennt dienstags von 6 bis 18 Uhr (Abschn. 7.27). Eine Revierseite empfiehlt, sich etwa eine Stunde vor der Einfahrt auf UKW-Kanal 11 bei der Kanalverwaltung zu melden (Stand Mai 2024); der Betreiber selbst nennt diesen Kanal nicht.
+Neben den Liegegebühren der Häfen und Marinas ist die Durchfahrt durch den Kanal von Korinth gebührenpflichtig. Der Kanal war nach Hangrutschungen mehrfach gesperrt und wurde am 17. Juni 2026 wieder für die Schifffahrt geöffnet. Am 3. November 2026 hat der Betreiber die Schifffahrt erneut ausgesetzt, um die Böschungen zu sichern; ein Termin für die Wiedereröffnung ist nicht belegt (Stand 12/2026, Einzelheiten im Band „Kanal von Korinth und Golf von Korinth“, Kapitel 4). Nach dem Tarif 2026 der Kanalgesellschaft (gültig seit Juli 2026) richtet sich die Gebühr für private Sportboote nach der Länge über alles laut Messbrief: unter 6 m 70 €, von 6 bis 9 m 100 €. Darüber kommen zu den 100 € für jeden Meter über 9 m bei Booten bis 15 m 30 € hinzu, bei 15 bis 25 m 34 €. Eine 12-m-Yacht zahlt danach 190 €, eine 18-m-Yacht 406 €. Die Beträge verstehen sich ohne Mehrwertsteuer. Bezahlt wird vorab über einen Zahlungslink oder am Kundenschalter in Isthmia an der Ostseite, der täglich von 8 bis 22 Uhr geöffnet ist; die Durchfahrt dauert etwa 40 Minuten. Einen Tag je Woche ist der Kanal für Unterhaltsarbeiten gesperrt: Die Kanalordnung des Betreibers nennt 6 bis 20 Uhr und lässt den Wochentag offen, Pub. 132 (2026) nennt dienstags von 6 bis 18 Uhr (Abschn. 7.27). Die Kanalverwaltung ist auf UKW-Kanal 11 erreichbar; über diesen Kanal lässt sich nach dem Tarif auch die Bezahlung an der Kanalstation absprechen. Eine Revierseite empfiehlt, sich etwa eine Stunde vor der Einfahrt dort zu melden (Stand Mai 2024).

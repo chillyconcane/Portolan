@@ -2,11 +2,11 @@
 id: sec-04-04-wetterberichte
 number: '4.4'
 title: Wetterberichte
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.4 Wetterberichte
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Der griechische Wetterdienst gibt Seewetterberichte für festgelegte Seegebiete heraus. Für dieses Revier sendet die Küstenfunkstelle Kerkyra über NAVTEX auf 518 kHz die Berichte für die Gebiete Südliche Adria, Nördliches und Südliches Ionisches Meer, Golf von Patras, Golf von Korinth und das Meer um Kythira, mehrmals täglich im Abstand von vier Stunden. Die Küstenfunkstelle Olympia Radio sendet Wetterberichte in Griechisch und Englisch über UKW-Relaisstationen, für dieses Revier unter anderem über Korfu (Kanal 02), Kefalonia (Kanal 27), Patras (Kanal 85) und Petalidi im Südwesten der Peloponnes (Kanal 83); Sturmwarnungen gibt es auf Anfrage auch über Kanal 16.
 
-In der Liste der Internationalen Fernmeldeunion steht Kerkyra mit dem Kennbuchstaben K und den Sendezeiten 01:40, 05:40, 09:40, 13:40, 17:40 und 21:40 UTC. Olympia Radio hört ständig auf Kanal 16. Die genannten UKW-Relaiskanäle stammen aus einem Segelportal. Das Verzeichnis der Fernmeldeunion führt für die Relaisstationen nur den DSC-Kanal 70; eine amtliche Bestätigung der Sprechkanäle wurde nicht ermittelt.
+In der Liste der Internationalen Fernmeldeunion steht Kerkyra mit dem Kennbuchstaben K und den Sendezeiten 01:40, 05:40, 09:40, 13:40, 17:40 und 21:40 UTC. Olympia Radio hört ständig auf Kanal 16. Die genannten UKW-Relaiskanäle stammen aus einem Segelportal. Das Verzeichnis der Fernmeldeunion führt für die Relaisstationen nur den DSC-Kanal 70; eine amtliche Bestätigung der Sprechkanäle ist nicht belegt (Stand 12/2026).

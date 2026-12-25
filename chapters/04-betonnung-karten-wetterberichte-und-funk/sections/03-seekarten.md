@@ -2,11 +2,11 @@
 id: sec-04-03-seekarten
 number: '4.3'
 title: Seekarten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.3 Seekarten
@@ -36,4 +36,4 @@ Im Katalog des griechischen Hydrographischen Dienstes finden sich für das Revie
 - **Kefalonia bis Patras:** 030 Kefalonia, Ithaka, Echinaden und Vorgolf von Patras sowie 40 Golf von Patras von Kyllini bis Aigio (je 1:100.000); 2311 Ansteuerung der Brücke Rio-Antirrio (1:50.000).
 - **Golf von Korinth:** 232 Kap Psaromyta bis Kanal von Korinth (1:100.000).
 
-Die meisten dieser Blätter beruhen auf dem Bezugssystem ED50, die Karte 2311 auf WGS 84. Ob seither neue Ausgaben erschienen sind und welche privaten Kartenwerke derzeit für das Ionische Meer angeboten werden, wurde nicht ermittelt.
+Die meisten dieser Blätter beruhen auf dem Bezugssystem ED50, die Karte 2311 auf WGS 84. Ob seither neue Ausgaben erschienen sind und welche privaten Kartenwerke derzeit für das Ionische Meer angeboten werden, ist nicht belegt (Stand 12/2026).

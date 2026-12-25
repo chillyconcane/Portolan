@@ -2,11 +2,11 @@
 id: sec-05-06-versicherung-und-papiere-an-bord
 number: '5.6'
 title: Versicherung und Papiere an Bord
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.6 Versicherung und Papiere an Bord
@@ -31,4 +31,4 @@ Für Yachten in griechischen Gewässern gilt eine Pflicht zur Haftpflichtversich
 
 Die Mindestsummen legt für Sportboote unter 300 BRZ das Gesetz 4926/2022 fest: für Personenschäden 150.000 € je Person und 700.000 € je Ereignis, für Sachschäden und für Meeresverschmutzung jeweils 150.000 €. Die Versicherungsbestätigung muss auf Griechisch oder Englisch an Bord sein. Fehlt sie bei der Ankunft, werden nach Berichten 150 € fällig. Weil andere Quellen die Summen anders aufschlüsseln, empfiehlt sich vor der Reise eine schriftliche Bestätigung des Versicherers.
 
-Als Befähigungsnachweis des Skippers nennt ein Segelportal etwa das International Certificate of Competence (ICC). Mindestens ein Besatzungsmitglied braucht ein Funkzeugnis, und die Funkgenehmigung des Schiffs gehört an Bord. Ob die Behörden für Eigner- und Charteryachten unterschiedliche Anforderungen stellen, wurde in amtlichen Quellen nicht ermittelt.
+Als Befähigungsnachweis des Skippers nennt ein Segelportal etwa das International Certificate of Competence (ICC). Mindestens ein Besatzungsmitglied braucht ein Funkzeugnis, und die Funkgenehmigung des Schiffs gehört an Bord. Ob die Behörden für Eigner- und Charteryachten unterschiedliche Anforderungen stellen, ist amtlich nicht belegt (Stand 12/2026).

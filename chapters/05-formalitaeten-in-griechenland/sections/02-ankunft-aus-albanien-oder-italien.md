@@ -2,11 +2,11 @@
 id: sec-05-02-ankunft-aus-albanien-oder-italien
 number: '5.2'
 title: Ankunft aus Albanien oder Italien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Ankunft aus Albanien oder Italien
