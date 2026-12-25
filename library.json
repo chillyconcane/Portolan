@@ -4567,7 +4567,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2265,
+        "words": 2318,
         "sections": {
           "total": 15,
           "open": 0,
@@ -4604,13 +4604,23 @@
               "written": 15,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2318,
+            "sections": {
+              "total": 15,
+              "open": 0,
+              "written": 15,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:27:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:00:47+01:00",
+      "last_commit": "Merge pull request #3633 from chillyconcane/claude/project-thread-8tb23g",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4885,7 +4895,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1140,
+        "words": 1444,
         "sections": {
           "total": 9,
           "open": 0,
@@ -4912,20 +4922,23 @@
               "written": 9,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1444,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T08:28:12Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T13:57:59+01:00",
+      "last_commit": "Merge pull request #3632 from chillyconcane/claude/project-thread-8tb23g",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -11595,7 +11608,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1042,
+        "words": 1832,
         "sections": {
           "total": 14,
           "open": 0,
@@ -11622,20 +11635,23 @@
               "written": 14,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1832,
+            "sections": {
+              "total": 14,
+              "open": 0,
+              "written": 14,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T08:37:34Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T13:57:58+01:00",
+      "last_commit": "Merge pull request #3626 from chillyconcane/claude/project-thread-7h0h32-bozburun",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12114,7 +12130,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2846,
+        "words": 3253,
         "sections": {
           "total": 10,
           "open": 0,
@@ -12161,20 +12177,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3253,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T08:38:16Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T13:58:36+01:00",
+      "last_commit": "Merge pull request #3628 from chillyconcane/claude/project-thread-18cofq-cap-bon-und-golf-von-hammamet",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -12203,7 +12222,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2908,
+        "words": 3180,
         "sections": {
           "total": 12,
           "open": 0,
@@ -12250,20 +12269,23 @@
               "written": 12,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3180,
+            "sections": {
+              "total": 12,
+              "open": 0,
+              "written": 12,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T08:38:23Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T13:58:38+01:00",
+      "last_commit": "Merge pull request #3629 from chillyconcane/claude/project-thread-18cofq-golf-von-gabes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -12394,7 +12416,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4137,
+        "words": 4964,
         "sections": {
           "total": 31,
           "open": 0,
@@ -12461,20 +12483,23 @@
               "written": 31,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 4964,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T08:38:38Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:03:26+01:00",
+      "last_commit": "Merge pull request #3634 from chillyconcane/claude/libyen-grundlagen-179820355514120",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -12717,7 +12742,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3482,
+        "words": 3857,
         "sections": {
           "total": 17,
           "open": 0,
@@ -12764,20 +12789,23 @@
               "written": 17,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3857,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T08:39:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T13:58:40+01:00",
+      "last_commit": "Merge pull request #3630 from chillyconcane/claude/project-thread-18cofq-tunesische-nordkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
