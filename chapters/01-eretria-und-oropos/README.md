@@ -1,4 +1,4 @@
-# Kapitel 1 – Eretria und Oropos
+# Kapitel 1 – Oropos und Eretria
 
 ## Abschnitte
 

@@ -87,7 +87,7 @@ structure:
   chapters:
   - id: ch-01-eretria-und-oropos
     public: true
-    title: Eretria und Oropos
+    title: Oropos und Eretria
     path: chapters/01-eretria-und-oropos
     status: in_progress
     sections:
