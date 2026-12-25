@@ -12,9 +12,9 @@ Gebiete nennen, die gesperrt oder geschützt sind oder besondere Vorsicht verlan
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Militärische Sperr- und Übungsgebiete | `revision` |
-| 6.2 | Weitere Verbots- und Kontrollzonen | `revision` |
-| 6.3 | Schutzgebiete | `revision` |
+| 6.1 | Militärische Sperr- und Übungsgebiete | `approved` |
+| 6.2 | Weitere Verbots- und Kontrollzonen | `approved` |
+| 6.3 | Schutzgebiete | `approved` |
 
 ## Kapitelstatus
 

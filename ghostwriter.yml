@@ -84,12 +84,23 @@ structure:
     kind: foreword
     title: Vorwort
     path: matter/vorwort.md
+  retired:
+  - id: sec-01-04-ortsnamen
+    title: Ortsnamen
+    action: merged
+    merged_into: sec-01-03-einheiten-und-richtungen
+    at: '2026-12-25'
+  - id: sec-01-06-nicht-zur-navigation
+    title: Nicht zur Navigation
+    action: merged
+    merged_into: sec-01-05-was-das-buch-weglaesst
+    at: '2026-12-25'
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,18 +114,10 @@ structure:
       public: false
       title: Einheiten und Richtungen
       path: chapters/01-zum-gebrauch-des-buchs/sections/03-einheiten-und-richtungen.md
-    - id: sec-01-04-ortsnamen
-      public: false
-      title: Ortsnamen
-      path: chapters/01-zum-gebrauch-des-buchs/sections/04-ortsnamen.md
     - id: sec-01-05-was-das-buch-weglaesst
       public: false
       title: Was das Buch weglässt
       path: chapters/01-zum-gebrauch-des-buchs/sections/05-was-das-buch-weglaesst.md
-    - id: sec-01-06-nicht-zur-navigation
-      public: false
-      title: Nicht zur Navigation
-      path: chapters/01-zum-gebrauch-des-buchs/sections/06-nicht-zur-navigation.md
   - id: ch-02-wind-und-wetter-an-der-suedkueste-und-um-zypern
     public: true
     title: Wind und Wetter an der Südküste und um Zypern

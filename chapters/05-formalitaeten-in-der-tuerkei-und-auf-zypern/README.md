@@ -12,11 +12,11 @@ Einreise und Grenzfragen so darstellen, dass der Skipper weiß, was vor dem Tör
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Einreise in die Türkei | `revision` |
-| 5.2 | Abwasser | `revision` |
-| 5.3 | Kastellorizo | `revision` |
-| 5.4 | Zypern: eine geteilte Insel | `revision` |
-| 5.5 | Britische Hoheitsgebiete | `revision` |
+| 5.1 | Einreise in die Türkei | `approved` |
+| 5.2 | Abwasser | `approved` |
+| 5.3 | Kastellorizo | `approved` |
+| 5.4 | Zypern: eine geteilte Insel | `approved` |
+| 5.5 | Britische Hoheitsgebiete | `approved` |
 
 ## Kapitelstatus
 

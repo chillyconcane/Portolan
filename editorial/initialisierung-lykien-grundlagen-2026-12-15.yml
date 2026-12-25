@@ -23,7 +23,8 @@ befunde:
   befund: Formabschnitte 1.3 bis 1.6 sehr kurz (je um 40 Wörter); 1.2 und 1.6 wiederholen sich teilweise mit dem Vorwort.
   richtung: Zusammenlegen oder in das Vorwort überführen (Peter entscheidet).
   frage: 'Nicht ermittelt (23.12.2026): Zusammenlegen oder Verschieben ins Vorwort ist eine Strukturentscheidung des Autors (Befund: „Peter entscheidet“), keine Quellenfrage; bleibt offen.'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.3/1.4 und 1.5/1.6 zusammengelegt, Text ergänzt.'
 - id: b-004
   abschnitt: sec-05-05-britische-hoheitsgebiete
   art: fakt
