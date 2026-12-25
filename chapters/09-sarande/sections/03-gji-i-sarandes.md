@@ -2,11 +2,11 @@
 id: sec-09-03-gji-i-sarandes
 number: '9.3'
 title: Sarandë und Gji i Sarandës
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.3 Sarandë und Gji i Sarandës
@@ -41,13 +41,13 @@ Der Gji i Sarandës (39°51'N, 20°00'E), eine kleine Bucht, öffnet sich zwisch
 
 ![](bild:img-08-09-sarande-hafenplan)
 
-Das Feuerverzeichnis von November 2025 führt keinen eigenen Eintrag für den Hafen Sarandë. Unter Kep i Qefalit steht ein Feuer „SE. side“ (39°50,7'N, 20°01,3'E) Fl(4)W 12 s, 37 m, 6 sm, auf einem runden Metallgerüst, das nach seiner Lage an der Südostseite der Bucht steht.
+Das Feuerverzeichnis von November 2025 führt keinen eigenen Eintrag für den Hafen Sarandë. Unter Kep i Qefalit steht ein Feuer „SE. side“ (39°50,7'N, 20°01,3'E) Fl(4)W 12 s, 37 m, 6 sm, auf einem runden Metallgerüst an der Südostseite der Bucht; die Zuordnung zum Hafen Sarandë ergibt sich nur aus der Lage, amtlich ist sie nicht belegt (Stand 12/2026).
 
 ### Hafen
 
-Die Stadt Sarandë liegt am Nordende der Bucht. Der Hafen dient Fähren und Ausflugsschiffen. Nach Seglerberichten den Hafen meiden, solange ein Kreuzfahrtschiff dort liegt. Eine Marina gibt es nicht; am Fährkai sind einige Plätze für Yachten mit dem Heck zum Kai frei gehalten, dort stehen Schwell und Lärm (Seglerbericht, aktualisiert November 2024). Die Festmachebojen im Hafen fehlten nach Bewertungen im April 2026 (noforeignland). Nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) machen Yachten am Fährkai fest; für kleinere Fahrzeuge gibt es einen eigenen Kai für bis zu fünf Einrumpfboote, meist mit Buganker und dem Heck zum Kai. Man kann auch in der Bucht ankern. Von den Bojen rät die Agentur ab, sie seien nicht sicher. Diesel wird per Tankwagen geliefert; nach einem Bericht von 2019 in der Nachbarbucht beim Fischereihafen.
+Die Stadt Sarandë liegt am Nordende der Bucht. Der Hafen dient Fähren und Ausflugsschiffen. Nach Seglerberichten den Hafen meiden, solange ein Kreuzfahrtschiff dort liegt. Eine Marina gibt es nicht; am Fährkai sind einige Plätze für Yachten mit dem Heck zum Kai frei gehalten, dort stehen Schwell und Lärm (Seglerbericht, aktualisiert November 2024). Die Festmacherbojen im Hafen fehlten nach Bewertungen im April 2026 (noforeignland). Nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) machen Yachten am Fährkai fest; für kleinere Fahrzeuge gibt es einen eigenen Kai für bis zu fünf Einrumpfboote, meist mit Buganker und dem Heck zum Kai. Man kann auch in der Bucht ankern. Von den Bojen rät die Agentur ab, sie seien nicht sicher. Diesel wird per Tankwagen geliefert; nach einem Bericht von 2019 in der Nachbarbucht beim Fischereihafen.
 
-Die Hafenverwaltung (Porti Detar Sarandë, Tel. +355 69 207 3215, portidetarsarande@gmail.com) berechnet ausländischen Fahrzeugen unter 100 BRZ, auch Yachten und Segelbooten, 10 € je Tag Liegegebühr, über 100 BRZ 0,07 € je BRZ. Für den Aufenthalt nach Ende einer gewerblichen Tätigkeit gelten 3 € je Meter Länge über alles und Tag. Strom kostet 0,15 € je kWh, Wasser 1,50 € je m³ (Tarife nach Beschluss Nr. 12 vom 06.09.2023 und Anordnung Nr. 142 vom 29.12.2023). Die Agentur Saranda Summer Tours & Yachting nennt für den Liegeplatz am Kai 27 €, ohne Zeitraum; wer in der Bucht ankert, zahlt nach ihrer Auskunft nur die Agenturgebühr (Dezember 2026). Wie sich die 27 € zum Tarif verhalten, ist offen.
+Die Hafenverwaltung (Porti Detar Sarandë, Tel. +355 69 207 3215, portidetarsarande@gmail.com) berechnet ausländischen Fahrzeugen unter 100 BRZ, auch Yachten und Segelbooten, 10 € je Tag Liegegebühr, ab 100 BRZ 0,07 € je BRZ. Für den Aufenthalt nach Ende einer gewerblichen Tätigkeit gelten 3 € je Meter Länge über alles und Tag. Strom kostet 0,15 € je kWh, Wasser 1,50 € je m³ (Tarife nach Beschluss Nr. 12 vom 06.09.2023 und Anordnung Nr. 142 vom 29.12.2023). Die Agentur Saranda Summer Tours & Yachting nennt für den Liegeplatz am Kai 27 €, ohne Zeitraum; wer in der Bucht ankert, zahlt nach ihrer Auskunft nur die Agenturgebühr (Dezember 2026). Wie sich die 27 € zum Tarif verhalten, ist nicht belegt (Stand 12/2026).
 
 ### Einklarieren, Agenten und Lotsen
 

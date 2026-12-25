@@ -2,11 +2,11 @@
 id: sec-01-01-bojana
 number: '1.1'
 title: Gebrauch, Einreise und Bojana
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.1 Gebrauch, Einreise und Bojana
@@ -86,4 +86,4 @@ Das Yachtportal Blauwasser (Oktober 2025) nennt vier militärische Sperrgebiete:
 
 Die Bojana mündet 10 sm WNW von Shëngjin in die Drin-Bucht. Ihre Mündung teilt sich in zwei Arme. Deren Tiefen wechseln stark und häufig, je nach Jahreszeit und Wind zwischen 1,5 und 30 m. Etwa 15 sm flussaufwärts hat der Fluss noch 4 m Wasser; ihn befahren kleine Fahrzeuge und Lastkähne. Die Grenze zwischen Montenegro und Albanien folgt dem untersten Flusslauf und dem östlichen Mündungsarm.
 
-Die Bojana ist kein Grenzübergang. Die amtliche Liste führt mit Montenegro nur die Landübergänge Hani i Hotit, Muriqan und Bashkim sowie den Eisenbahnübergang am Bahnhof Bajzë; an der Mündung gibt es keine Grenzabfertigung. Wer aus Montenegro einläuft, klariert deshalb in Shëngjin ein. Ob Sportboote den Grenzfluss darüber hinaus befahren dürfen, ist nicht belegt. Die Mündung und die Flussdeltas der Drin-Bucht nicht dicht anlaufen (siehe 2.1).
+Die Bojana ist kein Grenzübergang. Die amtliche Liste führt mit Montenegro nur die Landübergänge Hani i Hotit, Muriqan und Bashkim sowie den Eisenbahnübergang am Bahnhof Bajzë; an der Mündung gibt es keine Grenzabfertigung. Wer aus Montenegro einläuft, klariert deshalb in Shëngjin ein. Ob Sportboote den Grenzfluss darüber hinaus befahren dürfen, ist nicht belegt (Stand 12/2026). Die Mündung und die Flussdeltas der Drin-Bucht nicht dicht anlaufen (siehe 2.1).

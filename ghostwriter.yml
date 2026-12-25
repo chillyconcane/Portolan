@@ -7,11 +7,8 @@ project:
   author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: 'Revierband der Serie Adria: Albanien.'
-  description: Die albanische Küste von der Bojana an der Grenze zu Montenegro über Shëngjin,
-    Durrës, Vlorë, Sazan und Karaburun und die Riviera bis Sarandë, Ksamil und Butrint an der
-    Grenze zu Griechenland. Eigenständige Revierbeschreibung mit Ortsgliederung, Einreise und
-    Zuständigkeiten, Skizzen und interner Belegführung; variable Angaben mit ausgewiesenen Prüfgrenzen.
+  description_short: "Revierband der Serie Adria: Albanien."
+  description: "Die albanische Küste von der Bojana an der Grenze zu Montenegro über Shëngjin, Kap Rodon, Durrës, die flache Küste bis zur Vjosa und Vlorë bis zur Insel Sazan und zur Halbinsel Karaburun, weiter entlang der Riviera mit Porto Palermo und Himarë bis Sarandë, Ksamil und Butrint an der Grenze zu Griechenland. Mit Einreise über die Seegrenzübergänge, Agenten und Gebühren, Zuständigkeiten der Hafenkapitanate, Ankerplätzen, Schutz- und Sperrgebieten; veränderliche Angaben tragen ihren Stand."
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: draft
@@ -85,7 +82,7 @@ structure:
     public: true
     title: Bojana und die Grenze zu Montenegro
     path: chapters/01-bojana-und-die-grenze-zu-montenegro
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-bojana
       public: false
@@ -143,7 +140,7 @@ structure:
     public: true
     title: Durrës
     path: chapters/04-durres
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-gji-i-durresit
       public: false
@@ -161,7 +158,7 @@ structure:
     public: true
     title: Von Durrës bis zur Vjosa
     path: chapters/05-von-durres-bis-zur-vjosa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -205,7 +202,7 @@ structure:
     public: true
     title: Sazan und Karaburun
     path: chapters/07-sazan-und-karaburun
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-karaburun
       public: false
@@ -219,7 +216,7 @@ structure:
     public: true
     title: Die albanische Riviera
     path: chapters/08-die-albanische-riviera
-    status: in_progress
+    status: approved
     sections:
     - id: sec-08-01-ueberblick
       public: false
@@ -245,7 +242,7 @@ structure:
     public: true
     title: Sarandë
     path: chapters/09-sarande
-    status: in_progress
+    status: approved
     sections:
     - id: sec-09-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-02-03-shengjin
 number: '2.3'
 title: Shëngjin
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Shëngjin
@@ -45,7 +45,7 @@ Etwa 0,8 sm westlich der Hafeneinfahrt soll ein gefährliches Wrack liegen. Am H
 
 ### Hafen
 
-Der kleine Hafen hat bis 6,5 m Tiefe und wird von Küstenschiffen genutzt; ein 60 m langer Anleger hat 1,8 bis 5,5 m. Betreiber ist die Hafengesellschaft Porti Detar Shëngjin (Büro montags bis freitags 8 bis 16 Uhr, info@portidetarshengjin.al); ihr Tarif von 2022 berechnet Yachten wie Ro-Ro- und Passagierschiffe nach der Bruttoraumzahl. Eigene Liegeplätze für Gastyachten nennt sie nicht; einen Platz über den Agenten anfragen.
+Der kleine Hafen hat bis 6,5 m Tiefe und wird von Küstenschiffen genutzt; ein 60 m langer Anleger hat 1,8 bis 5,5 m. Betreiber ist die Hafengesellschaft Porti Detar Shëngjin (Büro montags bis freitags 8 bis 16 Uhr, info@portidetarshengjin.al); ihr Tarif von 2022 berechnet Yachten wie Ro-Ro- und Passagierschiffe nach der Bruttoraumzahl. Eigene Liegeplätze für Gastyachten sind nicht belegt (Stand 12/2026); einen Platz über den Agenten anfragen.
 
 ### Einklarieren und Lotsen
 

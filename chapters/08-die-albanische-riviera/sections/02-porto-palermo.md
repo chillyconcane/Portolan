@@ -2,11 +2,11 @@
 id: sec-08-02-porto-palermo
 number: '8.2'
 title: Porto Palermo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.2 Porto Palermo
@@ -39,7 +39,7 @@ Porto Palermo (Portë e Palermos, 40°03'N, 19°47'E) ist eine kleine Bucht, die
 
 ![](bild:img-08-08-porto-palermo-hafenplan)
 
-Am besten ankert man etwa 0,2 sm vor dem Ende der Armarida-Bucht, des nördlichen Arms, auf 18 bis 55 m, Schlick; reichlich Kette bereithalten. Das Yachtportal Blauwasser (Oktober 2025) nennt das Nordende der Bucht als militärisches Sperrgebiet. In der Bucht liegt ein 1969 in den Hang gebauter Stollen für Schnellboote; nach einem Forumsbericht von 2022 ist die Anlage mit Tor und Wache gesichert, der Seglerführer noforeignland (Juni 2026) beschreibt den Stollen dagegen als mit dem Beiboot erreichbar. Nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) ist das Ankern dicht an der U-Boot-Basis nicht erlaubt; sie rät, nahe dem Kai zu ankern. Wo die Sperrzone genau endet, sagt keine der Quellen. Vor dem Ankern in der Armarida-Bucht beim Agenten nachfragen.
+Am besten ankert man etwa 0,2 sm vor dem Ende der Armarida-Bucht, des nördlichen Arms, auf 18 bis 55 m, Schlick; reichlich Kette bereithalten. Das Yachtportal Blauwasser (Oktober 2025) nennt das Nordende der Bucht als militärisches Sperrgebiet. In der Bucht liegt ein 1969 in den Hang gebauter Stollen für Schnellboote; nach einem Forumsbericht von 2022 ist die Anlage mit Tor und Wache gesichert, der Seglerführer noforeignland (Juni 2026) beschreibt den Stollen dagegen als mit dem Beiboot erreichbar. Nach Auskunft der Yachtagentur Saranda Summer Tours & Yachting (Dezember 2026) ist das Ankern dicht an der U-Boot-Basis nicht erlaubt; sie rät, nahe dem Kai zu ankern. Die Grenzen der Sperrzone sind nicht belegt (Stand 12/2026). Vor dem Ankern in der Armarida-Bucht beim Agenten nachfragen.
 
 Am Kai der Bucht kann man nach Seglerberichten vom 1. Juli bis 31. Oktober kostenlos längsseits liegen; die Kaimauer ist hoch, lange Leinen und gute Fender sind nötig. Abends können Fallwinde von den Bergen auftreten (noforeignland, Juni 2026).
 

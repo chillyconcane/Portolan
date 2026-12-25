@@ -223,3 +223,105 @@ checks:
     sec-09-04-ksamil-und-butrint: sha256:85cedc7f6a2cff38
   report: editorial/lektorat-albanien-2026-12-24.md
   notes: 8
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-02-02-kep-i-shengjinit
+  - sec-02-03-shengjin
+  - sec-03-01-kep-i-rodonit
+  - sec-03-02-gji-i-lalzit
+  - sec-05-05-kep-i-lagit
+  - sec-08-04-rruge-e-bardhe
+  - sec-09-02-kep-i-kefali
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 76999d343515a6a34c5dad64d619a8002e0c8b1c
+  digests:
+    sec-02-02-kep-i-shengjinit: sha256:de91b00e09774f89
+    sec-02-03-shengjin: sha256:bea7498e62a57659
+    sec-03-01-kep-i-rodonit: sha256:fb6bf82e04402938
+    sec-03-02-gji-i-lalzit: sha256:dc84549e1937cd89
+    sec-05-05-kep-i-lagit: sha256:ff38f1df2ec252a9
+    sec-08-04-rruge-e-bardhe: sha256:deb08b415bda096a
+    sec-09-02-kep-i-kefali: sha256:025c9e30d35e87d0
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-02-02-kep-i-shengjinit
+  - sec-02-03-shengjin
+  - sec-03-01-kep-i-rodonit
+  - sec-03-02-gji-i-lalzit
+  - sec-05-05-kep-i-lagit
+  - sec-08-04-rruge-e-bardhe
+  - sec-09-02-kep-i-kefali
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 76999d343515a6a34c5dad64d619a8002e0c8b1c
+  digests:
+    sec-02-02-kep-i-shengjinit: sha256:de91b00e09774f89
+    sec-02-03-shengjin: sha256:bea7498e62a57659
+    sec-03-01-kep-i-rodonit: sha256:fb6bf82e04402938
+    sec-03-02-gji-i-lalzit: sha256:dc84549e1937cd89
+    sec-05-05-kep-i-lagit: sha256:ff38f1df2ec252a9
+    sec-08-04-rruge-e-bardhe: sha256:deb08b415bda096a
+    sec-09-02-kep-i-kefali: sha256:025c9e30d35e87d0
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-02-02-kep-i-shengjinit
+  - sec-02-03-shengjin
+  - sec-03-01-kep-i-rodonit
+  - sec-03-02-gji-i-lalzit
+  - sec-05-05-kep-i-lagit
+  - sec-08-04-rruge-e-bardhe
+  - sec-09-02-kep-i-kefali
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 76999d343515a6a34c5dad64d619a8002e0c8b1c
+  digests:
+    sec-02-02-kep-i-shengjinit: sha256:de91b00e09774f89
+    sec-02-03-shengjin: sha256:bea7498e62a57659
+    sec-03-01-kep-i-rodonit: sha256:fb6bf82e04402938
+    sec-03-02-gji-i-lalzit: sha256:dc84549e1937cd89
+    sec-05-05-kep-i-lagit: sha256:ff38f1df2ec252a9
+    sec-08-04-rruge-e-bardhe: sha256:deb08b415bda096a
+    sec-09-02-kep-i-kefali: sha256:025c9e30d35e87d0
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-bojana
+  - sec-03-04-kueste-bis-durres
+  - sec-04-02-durres
+  - sec-05-04-seman-und-shkumbin
+  - sec-06-02-vlore
+  - sec-07-01-karaburun
+  - sec-08-02-porto-palermo
+  - sec-08-03-gryk-e-spiles
+  - sec-09-01-ueberblick
+  - sec-09-03-gji-i-sarandes
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 76999d343515a6a34c5dad64d619a8002e0c8b1c
+  digests:
+    sec-01-01-bojana: sha256:577515e1390e25c1
+    sec-03-04-kueste-bis-durres: sha256:7866f19a4d084533
+    sec-04-02-durres: sha256:6452157b38f9829a
+    sec-05-04-seman-und-shkumbin: sha256:6344cd17b1698202
+    sec-06-02-vlore: sha256:92ab42c43bf3197e
+    sec-07-01-karaburun: sha256:e77a73b7ff96711b
+    sec-08-02-porto-palermo: sha256:c4d9abad13b56c14
+    sec-08-03-gryk-e-spiles: sha256:1df003b51a466482
+    sec-09-01-ueberblick: sha256:06c8570bf4490d5b
+    sec-09-03-gji-i-sarandes: sha256:654e1162931c8e75
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
