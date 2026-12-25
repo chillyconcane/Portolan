@@ -16,7 +16,7 @@ Den Foça Limanı mit Eski Foça, Fener Adası und Deve Burnu, die Venedik Kayal
 
 ## Kurzbeschreibung
 
-Foça Limanı 4,3 sm südlich vom Aslan Burnu, Küste mit Inselchen und Untiefen bis 1 sm; Fener Adası mit Feuer; Bank im Inneren, Kai an der Nordostseite; Ankern auf 18 m; Feuer am Südufer; Deve Burnu; Marinesperrgebiet bis etwa 3 sm; Yeni Foça nicht beschrieben; Venedik Kayaları mit Feuer; Leventler Limanı mit Jettys und Befahrensverbot vor der Einfahrt.
+Foça Limanı 4,3 sm südlich vom Aslan Burnu, Küste mit Inselchen und Untiefen bis 1 sm; Fener Adası mit Feuer; Bank im Inneren, Kai an der Nordostseite; Ankern auf 18 m; Feuer am Südufer; Deve Burnu; Marinesperrgebiet bis etwa 3 sm; Yeni Foça im Golf von Çandarlı mit Fischereihafen und Marina (Betreiberangaben); Venedik Kayaları mit Feuer; Leventler Limanı mit Jettys und Befahrensverbot vor der Einfahrt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,6 +27,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.22, S. 280 (Foça, Fener Adası, Ankerplatz, Deve Burnu, Venedik Kayaları); 19.23, S. 280 (Leventler Limanı); 19.26, S. 280–281 (Befahrensverbot vor Leventler Limanı). Sperrgebiet Foça wie im Quellenabgleich Q6 (Issue #2308). Feuer Pub. 113 (Nov. 2025) Nr. 19840 (dort „Foca, Oglak Adasi“), 19844 (Değirmen Burnu), 19856 (dort „Azaplar Kayalari“), 19848, 19852. Yeni Foça nicht belegt, Befund. Keine Freigabe.
 
 **Geringe Befunde 23.12.2026:** Fener Adası = Pub. 113 (Nov. 2025) Nr. 19840 „Foca, Oglak Adasi“ (38°40,5′N 26°42,8′E, Fl W, 25 m, 10 sm); Venedik Kayaları = Nr. 19856 „Azaplar Kayalari“ (38°37,1′N 26°44,7′E, Fl(2) W, 10 m, 5 sm). Lage und Kennung passen; Verzeichnisnamen im Text ergänzt. Befund b-013 erledigt. Keine Freigabe.
+
+**Ausbau 25.12.2026 (A2.3):** Yeni Foça eigenständig formuliert ausgebaut, Lage berichtigt (östlich vom Aslan Burnu im Golf von Çandarlı statt „nördlich von Foça zum Aslan Burnu hin“). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.9, S. 287 (Golf von Çandarlı). Fischereihafen: Liste der Fischereihäfen des Landwirtschaftsministeriums (Stand 2025). Marina: Betreiber oasismarina.com.tr (abgerufen 25.12.2026; Eröffnung 2023, UKW 73, Muring), ergänzt nach Coast Guide TR („Oasis Marina Yeni Foça“) als Revierführerangabe. Befund: Plätze 330 (230/100) nach Ministerium und Presse, 245/100 nach Coast Guide; Yachtlänge 8–100 m (Betreiber) bzw. 8–30 m (ältere Betreiberangabe, Coast Guide); keine Zahl übernommen. Betreiberposition nicht übernommen. Das Marinesperrgebiet Foça betrifft Eski Foça, nicht Yeni Foça. Angaben zum alten Fischerhafen (2016), Regattameldung und Grenzabfertigung (nur Coast Guide, Rechtsangabe nicht amtlich) weggelassen. Keine Freigabe.
 
 ## Manuskript
 
@@ -42,7 +44,9 @@ Fener Adası Feuer (im Feuerverzeichnis „Oglak Adasi“): Fl W 5s, 25 m, 10 sm
 
 ### Yeni Foça
 
-Der Ort Yeni Foça liegt an der Küste nördlich von Foça zum Aslan Burnu hin. Hafen, Ankerplätze und Liegeplätze sind hier noch nicht beschrieben.
+Yeni Foça liegt nicht mehr im Golf von İzmir, sondern östlich vom Aslan Burnu im Südteil des Golfs von Çandarlı. Der Fischereihafen des Ortes steht auf der amtlichen Liste der Fischereihäfen (Stand 2025).
+
+Daneben hat 2023 die Oasis-Marina eröffnet. Laut Betreiber hört sie auf UKW-Kanal 73; festgemacht wird an Muringleinen, und die Plätze haben Strom und Wasser. Laut Revierführer gibt es eine Tankstelle und eine Entsorgungsstation. Die Zahl der Liegeplätze und die größte zugelassene Yachtlänge geben Betreiber, Ministerium und Revierführer unterschiedlich an. Amtliche Tiefen fehlen. Zu Einfahrt und Wind im Golf von Çandarlı siehe 2.4.
 
 ### Venedik Kayaları
 
