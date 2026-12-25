@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: La Spezia, Lerici und die innere Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 La Spezia, Lerici und die innere Reede
 
@@ -50,22 +50,18 @@ Hinter Bergen und Wellenbrecher bietet die Reede ausgezeichneten Schutz; der Gru
 
 Im Handelshafen werden die Liegeplätze an der Calata Paita zu einem Kreuzfahrtanleger mit zwei Kais von 393 und 339 m umgebaut; die bisherigen Liegeplätze dort sind als geschlossen gemeldet (Stand August 2026). Baustellen- und Sperrflächen gibt die Capitaneria La Spezia bekannt.
 
-Feuer (alle Stand 2025): Wellenbrecher Südwestkopf Fl G 4s, Feuerhöhe 11 m, Tragweite 9 sm; Ostkopf Fl(2) R 6s, Feuerhöhe 10 m, Tragweite 8 sm; Punta Santa Teresa Fl(2) G 6s, Feuerhöhe 10 m, Tragweite 8 sm; Porto Lotti, Einfahrt Fl G 3s und Fl R 3s, Feuerhöhe 7 m, Tragweite 5 sm.
+Feuer (alle Stand 2025): Wellenbrecher Südwestkopf Fl.G 4 s, Feuerhöhe 11 m, Tragweite 9 sm; Ostkopf Fl(2)R 6 s, Feuerhöhe 10 m, Tragweite 8 sm; Punta Santa Teresa Fl(2)G 6 s, Feuerhöhe 10 m, Tragweite 8 sm; Porto Lotti, Einfahrt Fl.G 3 s und Fl.R 3 s, Feuerhöhe 7 m, Tragweite 5 sm.
+
+#### Yachthäfen
+
+In La Spezia liegen Porto Mirabello an der Uferpromenade und Porto Lotti weiter östlich. Porto Mirabello hat 407 Liegeplätze für Fahrzeuge bis 135 m und meldet sich auf UKW-Kanal 73; die Tiefen werden mit 8 bis 10 m angegeben. Porto Lotti hat rund 500 Liegeplätze und antwortet auf UKW-Kanal 9. Die Angaben stammen von Betreiber- und Revierseiten. Liegeplätze in Lerici und ob Pflichtrouten und Schießgebiete auch für Sportboote gelten, sind nicht belegt (Stand 12/2026).
 
 ### Lerici
 
 Lerici liegt an der Ostseite des Golfs zwischen Tellaro und der Punta Santa Teresa, die 2,5 sm nordwestlich von Tellaro liegt. Vor Lerici nehmen Lotsen Schiffe auf der Ostroute auf.
 
-Feuer Lerici: 2 F G übereinander, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
+Feuer Lerici: 2 F.G übereinander, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
 
 ### Capo Corvo
 
 Das Ostkap der Golfeinfahrt ist das Südende eines felsigen Sporns; vorgelagerte Felsen sind mit einer Bake markiert. Das Dorf Tellaro liegt auf einer Felsspitze 2 sm nordwestlich, der 412 m hohe Monte Rocchetta 2,5 sm nordwestlich des Kaps. Beim Anlaufen helfen der Glockenturm von Montemarcello 0,5 sm nördlich und der 360 m hohe Monte Murlo mit einem hellen Gebäude 1,2 sm nordnordwestlich des Kaps.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
-
-### Yachthäfen von La Spezia
-
-In La Spezia liegen Porto Mirabello an der Uferpromenade und Porto Lotti weiter östlich. Porto Mirabello hat 407 Liegeplätze für Fahrzeuge bis 135 m und meldet sich auf UKW-Kanal 73; die Tiefen werden mit 8 bis 10 m angegeben. Porto Lotti hat rund 500 Liegeplätze und antwortet auf UKW-Kanal 9. Die Angaben stammen von Betreiber- und Revierseiten. Zu Lerici sowie zu Pflichtrouten und Schießgebieten für Sportboote hat das Buch nichts ermittelt.

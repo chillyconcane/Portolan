@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Marina di Carrara
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Marina di Carrara
 
@@ -42,4 +42,4 @@ Der 45 m hohe gelbe Glockenturm der Stadtkirche ist von See aus gut zu sehen; na
 
 Die Region Toskana ordnet Marina di Carrara zusammen mit La Spezia der Hafenbehörde des östlichen Ligurischen Meers zu; dort liegen die Zuständigkeiten für Tiefen, Liegeplätze und bauliche Veränderungen.
 
-Feuer (alle Stand 2025): Molo di Ponente Fl W 3s, Feuerhöhe 22 m, Tragweite 17 sm; Kopf der Diga Foranea Iso R 2s, Feuerhöhe 13 m, Tragweite 16 sm; Molo di Levante Iso G 2s, Feuerhöhe 10 m, Tragweite 16 sm.
+Feuer (alle Stand 2025): Molo di Ponente Fl.W 3 s, Feuerhöhe 22 m, Tragweite 17 sm; Kopf der Diga Foranea Iso.R 2 s, Feuerhöhe 13 m, Tragweite 7 sm; Molo di Levante Iso.G 2 s, Feuerhöhe 10 m, Tragweite 7 sm.
