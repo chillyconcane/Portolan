@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: caed3790280f66a36936ac079ab89854dd9bf7d3
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: content_sha256=d043ee3d4eda7fe4aeeff3652c47a111c696ac90e206a5c7ddfe53ca5373d5fc
+- kind: section
+  id: sec-01-02-reede-und-cap-tenes
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: content_sha256=b796b1a034d9ac511377ef11fee2e818cd45c6cbece8aa216bc6d6ea2f8dc7b1
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: content_sha256=21039e01659a2c100d350da6cd42506b2f65abb1c76cb61625e10a8828d29671
+- kind: section
+  id: sec-02-02-chenoua-und-tipasa
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: content_sha256=4482c2e04d8eae2bd79c1afa98b0405ec54cd66fc1667053ee2cb0bb3f250b16
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: content_sha256=874dde717ad83d907e9c004baa09e4c2dfbbc0fb1a6202664f2c8b30d69711df
+- kind: section
+  id: sec-03-02-pointe-pescade-und-windstrom
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: content_sha256=2d2292c60eb0a775448b6e66fde801865981ff135dca083a23b37857f10f03cc
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: content_sha256=27485a3aabc8653724201571125fb10ca721344c9684bcb07bde9a55d6431c3e
+- kind: section
+  id: sec-04-02-wasserstand-reeden-und-verkehr
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: content_sha256=83e969bb7724c902ffc08fe236d5627f9d91f841c2cbbc7713a9a4ae0575ae31
+- kind: chapter
+  id: ch-01-tenes
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-cherchell-und-tipasa
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-03-sidi-fredj
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-04-algier
+  action: granted
+  at: '2026-12-25T20:39:47+00:00'
+  by: chat
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

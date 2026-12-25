@@ -2,11 +2,11 @@
 id: sec-01-02-reede-und-cap-tenes
 number: '1.2'
 title: Von Cap Ténès bis Novi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Von Cap Ténès bis Novi
 
@@ -30,7 +30,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Cap Ténès, 1,7 sm nordöstlich von Ténès, reicht von seiner Westspitze 2 sm nach Osten. Es ist felsig und wird vom 642 m hohen Sidi Merouane überragt. Von West oder Ost wirkt das Kap aus der Ferne steilwandig mit rundem Rücken und scharfer Spitze, von Norden niedriger, als es ist. Der 786 m hohe Djebel Taznount, 4 sm südöstlich, ist auffällig.
 
-Feuer (Stand 2025): Cap Ténès Fl(2)W 10 s, Feuerhöhe 94 m, Tragweite 30 sm, weißer quadratischer Turm auf einem Gebäude am Westende des Kaps.
+Feuer (Stand 2025): Cap Ténès Fl(2)W 10 s, Feuerhöhe 94 m, Tragweite 30 sm, weißer quadratischer Turm auf einem Gebäude am Westende des Kaps; nach Pub. 113 zeitweise als Festfeuer F.W gezeigt (Meldung 2025).
 
 ### Baie de Terarenia
 
@@ -61,7 +61,3 @@ Das Dorf Gouraya, 5 sm östlich von Villebourg, ist an seinen weißen Häusern v
 ### Îlot Taourira und Novi
 
 Das kleine, rundrückige, 10 m hohe Îlot Taourira liegt dicht vor der Küste, 7 sm östlich von Pointe Teska. Das Dorf Novi, 3,2 sm weiter östlich, ist von See gut zu sehen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

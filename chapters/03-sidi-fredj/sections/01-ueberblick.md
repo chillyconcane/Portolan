@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Sidi Fredj, Ras Acrata und Aïn Benian
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Sidi Fredj, Ras Acrata und Aïn Benian
 
@@ -38,7 +38,7 @@ Der Oued Mazafran mündet 4,5 sm südwestlich von Cap Sidi Ferruch. Nordwestwind
 
 Cap Sidi Ferruch (Sidi Fredj) wird von einer kleinen Halbinsel gebildet, der mehrere Inselchen vorgelagert sind. An der Nordostseite der Halbinsel liegt ein Hafen für Kleinfahrzeuge, die Marina Sidi Fredj. Sie untersteht dem Tourismusministerium und hat nach Angaben der Hafenverwaltung (über PredictWind, nicht amtlich) etwa 400 Liegeplätze an drei Kais (Hauptkai 200 m, Nebenkai 80 m, Kai A 280 m) auf 3,1 ha Wasserfläche; eine Tankstelle liegt im Hafen, und ein Kai nimmt Boote auf Zwischenstopp oder mit technischem Schaden auf. Tiefen, Funk und Preise sind nicht belegt (Stand 12/2026). Etwa 0,5 sm südwestlich eines großen Felsens dicht vor der Westspitze des Kaps wird auf 18 m geankert.
 
-Feuer (alle Stand 2025): Sidi Ferruch Fl(3)W 12 s, Feuerhöhe 42 m, Tragweite 13 sm, weißes Haus; Hafen, Hauptmole, Kopf Iso.WG 4 s, Feuerhöhe 14 m, Tragweite weiß 11 sm, grün 8 sm, weiß 190°–129°, grün 129°–190°.
+Feuer (alle Stand 2025): Sidi Ferruch Fl(3)W 12 s, Feuerhöhe 42 m, Tragweite 13 sm, weißes Haus; Hafen, Hauptmole, Kopf Iso.WG 4 s, Feuerhöhe 14 m, Tragweite weiß 12 sm, grün 9 sm, weiß 190°–129°, grün 129°–190°.
 
 ### Ras Acrata
 

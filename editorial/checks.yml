@@ -79,3 +79,81 @@ checks:
     sec-04-02-wasserstand-reeden-und-verkehr: sha256:165a06239e021187
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-und-cap-tenes
+  - sec-02-01-ueberblick
+  - sec-02-02-chenoua-und-tipasa
+  - sec-03-01-ueberblick
+  - sec-03-02-pointe-pescade-und-windstrom
+  - sec-04-01-ueberblick
+  - sec-04-02-wasserstand-reeden-und-verkehr
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  digests:
+    sec-01-01-ueberblick: sha256:d043ee3d4eda7fe4
+    sec-01-02-reede-und-cap-tenes: sha256:b796b1a034d9ac51
+    sec-02-01-ueberblick: sha256:21039e01659a2c10
+    sec-02-02-chenoua-und-tipasa: sha256:4482c2e04d8eae2b
+    sec-03-01-ueberblick: sha256:874dde717ad83d90
+    sec-03-02-pointe-pescade-und-windstrom: sha256:2d2292c60eb0a775
+    sec-04-01-ueberblick: sha256:27485a3aabc86537
+    sec-04-02-wasserstand-reeden-und-verkehr: sha256:83e969bb7724c902
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-und-cap-tenes
+  - sec-02-01-ueberblick
+  - sec-02-02-chenoua-und-tipasa
+  - sec-03-01-ueberblick
+  - sec-03-02-pointe-pescade-und-windstrom
+  - sec-04-01-ueberblick
+  - sec-04-02-wasserstand-reeden-und-verkehr
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  digests:
+    sec-01-01-ueberblick: sha256:d043ee3d4eda7fe4
+    sec-01-02-reede-und-cap-tenes: sha256:b796b1a034d9ac51
+    sec-02-01-ueberblick: sha256:21039e01659a2c10
+    sec-02-02-chenoua-und-tipasa: sha256:4482c2e04d8eae2b
+    sec-03-01-ueberblick: sha256:874dde717ad83d90
+    sec-03-02-pointe-pescade-und-windstrom: sha256:2d2292c60eb0a775
+    sec-04-01-ueberblick: sha256:27485a3aabc86537
+    sec-04-02-wasserstand-reeden-und-verkehr: sha256:83e969bb7724c902
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-und-cap-tenes
+  - sec-02-01-ueberblick
+  - sec-02-02-chenoua-und-tipasa
+  - sec-03-01-ueberblick
+  - sec-03-02-pointe-pescade-und-windstrom
+  - sec-04-01-ueberblick
+  - sec-04-02-wasserstand-reeden-und-verkehr
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 074d20f5319700a1aa8225bb3f8e08a790d60f9c
+  digests:
+    sec-01-01-ueberblick: sha256:d043ee3d4eda7fe4
+    sec-01-02-reede-und-cap-tenes: sha256:b796b1a034d9ac51
+    sec-02-01-ueberblick: sha256:21039e01659a2c10
+    sec-02-02-chenoua-und-tipasa: sha256:4482c2e04d8eae2b
+    sec-03-01-ueberblick: sha256:874dde717ad83d90
+    sec-03-02-pointe-pescade-und-windstrom: sha256:2d2292c60eb0a775
+    sec-04-01-ueberblick: sha256:27485a3aabc86537
+    sec-04-02-wasserstand-reeden-und-verkehr: sha256:83e969bb7724c902
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

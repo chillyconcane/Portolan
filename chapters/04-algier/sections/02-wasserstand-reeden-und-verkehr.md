@@ -2,11 +2,11 @@
 id: sec-04-02-wasserstand-reeden-und-verkehr
 number: '4.2'
 title: 'Algier: Lotsen, Reeden und Cap Matifou'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Algier: Lotsen, Reeden und Cap Matifou
 
@@ -16,7 +16,7 @@ Der Abschnitt beschreibt für Algier Wasserstand, Lotsen, Zufahrtskanal und Verk
 
 ## Kurzbeschreibung
 
-Kaum Gezeiten, Wasserstand bis 0,9 m windabhängig, Lotsenpflicht über 1500 t nur bei Tag, Anmeldung 24 Stunden, Zufahrtskanal mit Vorrang für Auslaufende und Ankerverbot, VTS, Signalstation Bouzaréah, vier Reeden, Bauarbeiten an den Wellenbrecherköpfen, Kabel-Ankerverbot, Wracks, Rohrleitungen, Cap Matifou mit Feuer, Ausläufer, Banc de Matifou, Fahrtaussetzung östlich von 3°15'E.
+Kaum Gezeiten, Wasserstand bis 0,9 m windabhängig, Lotsenpflicht ab 1500 t nur bei Tag, Anmeldung 24 Stunden, Zufahrtskanal mit Vorrang für Auslaufende und Ankerverbot, VTS, Signalstation Bouzaréah, vier Reeden, Bauarbeiten an den Wellenbrecherköpfen, Kabel-Ankerverbot, Wracks, Rohrleitungen, Cap Matifou mit Feuer, Ausläufer, Banc de Matifou, Fahrtaussetzung östlich von 3°15'E.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,13 +34,15 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Algier
 
+Dieser Abschnitt ergänzt die Hafenbeschreibung von Algier in Abschnitt 4.1 um Wasserstand, Lotsen, Verkehr und Reeden.
+
 #### Wasserstand
 
 Gezeiten sind praktisch nicht vorhanden, der größte gemeldete Hub liegt bei etwa 0,7 m. Westwind kann den Wasserstand im Hafen heben, Ostwind ihn senken; der Unterschied kann 0,9 m erreichen.
 
 #### Lotsen und Anmeldung
 
-Für Schiffe über 1500 t besteht Lotsenpflicht; Lotsen gibt es meist nur bei Tag. Sie kommen gewöhnlich etwa 0,25 sm östlich des Südkopfs des abgesetzten Wellenbrechers auf 36°45'40,2"N, 3°05'21,6"E an Bord. Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden.
+Für Schiffe ab 1500 t besteht Lotsenpflicht; Lotsen gibt es meist nur bei Tag. Sie kommen gewöhnlich etwa 0,25 sm östlich des Südkopfs des abgesetzten Wellenbrechers auf 36°45'40,2"N, 3°05'21,6"E an Bord. Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden.
 
 #### Zufahrtskanal und Verkehr
 

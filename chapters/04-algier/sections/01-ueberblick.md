@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Bucht und Hafen Algier
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Bucht und Hafen Algier
 
@@ -52,4 +52,4 @@ Die Kirche Notre-Dame d'Afrique steht etwa 0,3 sm landeinwärts, 1,5 sm nordwest
 
 #### Feuer
 
-Feuer (alle Stand 2025): Écueil M'Tahem Q(3)W 10 s, Feuerhöhe 12 m, Tragweite 8 sm, Ost-Kardinalzeichen mit Radarreflektor; Passe Nord Fl(2)W 3 s, Feuerhöhe 23 m, Tragweite 20 sm, weißer Turm, sichtbar 154°–055°, Nebelsignal; Jetée Waiter, Sporn Fl.G 4 s, Feuerhöhe 10 m, Tragweite 11 sm; Jetée de l'Est, Nordkopf Fl.R 4 s, Feuerhöhe 10 m, Tragweite 12 sm; Jetée Mustapha, Sporn Iso.G 4 s, Feuerhöhe 12 m, Tragweite 12 sm; Brise-Lames Est Oc.R 4 s, Feuerhöhe 12 m, Tragweite 13 sm. An den Einfahrten des Bassin de l'Agha und der Môle Amiral Mouchez stehen weitere Festfeuer (Pub. 113 Nr. 22408 bis 22420).
+Feuer (alle Stand 2025): Écueil M'Tahem Q(3)W 10 s, Feuerhöhe 12 m, Tragweite 10 sm, Ost-Kardinalzeichen mit Radarreflektor, nach Pub. 113 zeitweise gelöscht (Meldung 2023); Passe Nord Fl(2)W 3 s, Feuerhöhe 23 m, Tragweite 14 sm, weißer Turm, sichtbar 154°–055°, Nebelsignal, nach Pub. 113 zeitweise gelöscht (Meldung 2025); Jetée Waiter, Sporn Fl.G 4 s, Feuerhöhe 10 m, Tragweite 8 sm; Jetée de l'Est, Nordkopf Fl.R 4 s, Feuerhöhe 10 m, Tragweite 8 sm; Jetée Mustapha, Sporn Iso.G 4 s, Feuerhöhe 12 m, Tragweite 8 sm; Brise-Lames Est Oc.R 4 s, Feuerhöhe 12 m, Tragweite 8 sm. An den Einfahrten des Bassin de l'Agha und der Môle Amiral Mouchez stehen weitere Blinkfeuer (Pub. 113 Nr. 22408 bis 22420).

@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Von Cap Ivi bis Ténès
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Von Cap Ivi bis Ténès
 
@@ -32,7 +32,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Cap Ivi (Ras Ouillis) ist selbst keine auffällige Landmarke, hat aber Berge im Hintergrund. Von Südwest und Nordost erscheint es als 20 m hohes, steil ins Meer abfallendes Plateau. Dicht westlich steht auf einer großen weißen Sanddüne ein 31 m hoher Fleck dunkler Vegetation. Der 294 m hohe Djebel Korima, 1,5 sm südöstlich, trägt einen markanten rötlichen Wachturm; an seinem Nordosthang liegt ein Dorf.
 
-Feuer (Stand 2025): Cap Ivi Fl.W 5 s, Feuerhöhe 118 m, Tragweite 31 sm, gelber achteckiger Turm auf rotem Gebäude, sichtbar 064°–244°.
+Feuer (Stand 2025): Cap Ivi Fl(4)W 15 s, Feuerhöhe 118 m, Tragweite 38 sm, gelber achteckiger Turm mit Wohnhaus, sichtbar 064°–244°; nach Pub. 113 zeitweise gelöscht (Meldung 2025).
 
 ### Kef el Asfer bis Cap Kramis
 
@@ -46,7 +46,7 @@ Cap Kramis, 1 sm nordöstlich des Oued Khamis, fällt mit steilen Kliffs ab, die
 
 Pointe Colombi liegt 15 sm nordöstlich von Cap Kramis. Die 29 m hohe Île Colombi (Îlot Nadji) liegt etwa 0,3 sm vor der Küste, 1 sm westsüdwestlich der Spitze, und ist mit einer Feuerbake bezeichnet.
 
-Feuer (alle Stand 2025): Pointe Colombi Fl(3)W 15 s, Feuerhöhe 60 m, Tragweite 26 sm, gelber quadratischer Turm auf rotem Gebäude; Île Colombi Oc(2)G 6 s, Feuerhöhe 29 m, Tragweite 5 sm.
+Feuer (alle Stand 2025): Pointe Colombi Fl(3)W 15 s, Feuerhöhe 60 m, Tragweite 22 sm (Reservefeuer 17 sm), quadratischer gemauerter Turm; Île Colombi Oc(2)G 6 s, Feuerhöhe 29 m, Tragweite 5 sm.
 
 ### Pointe Rouge und Cap Kalah
 
@@ -66,7 +66,7 @@ Auf der Südwestmole steht ein auffälliges, 47 m hohes Getreidesilo. Die Stadt 
 
 #### Lotsen
 
-Für Schiffe über 100 NRZ besteht Lotsenpflicht, über 500 BRZ Schlepperpflicht. Der Hafen ist auf UKW-Kanal 14 oder 16 erreichbar; ein privater Lotse soll verfügbar sein. Ortskenntnis wird empfohlen.
+Für Schiffe ab 100 NRZ besteht Lotsenpflicht, ab 500 BRZ Schlepperpflicht; Pub. 131 nennt die beiden Grenzen so, einmal in Netto-, einmal in Bruttoraumzahl. Der Hafen ist auf UKW-Kanal 14 oder 16 erreichbar; ein privater Lotse soll verfügbar sein. Ortskenntnis wird empfohlen.
 
 #### Reede
 
@@ -78,7 +78,7 @@ Ein Wrack liegt etwa auf 36°31'33"N, 1°18'51"E, ein gestrandetes Wrack etwa au
 
 #### Feuer
 
-Feuer (alle Stand 2025): Abgesetzter Wellenbrecher, Westkopf Q.W, Feuerhöhe 10 m, Tragweite 10 sm; Ostkopf Iso.G 4 s, Feuerhöhe 10 m, Tragweite 6 sm; Mole, Nordostkopf Oc(2)R 6 s, Feuerhöhe 10 m, Tragweite 8 sm; Mole, Nordwestkopf Oc(2)G 6 s, Feuerhöhe 10 m, Tragweite 7 sm; Richtfeuer Dir.F.WG, Tragweite 8 sm, Steinhütte, weißer Sektor 1°.
+Feuer (alle Stand 2025): Abgesetzter Wellenbrecher, Westkopf Q.W, Feuerhöhe 10 m, Tragweite 9 sm; Ostkopf Iso.G 4 s, Feuerhöhe 10 m, Tragweite 10 sm; Mole, Nordostkopf Oc(2)R 6 s, Feuerhöhe 10 m, Tragweite 9 sm, sichtbar 193°–096°; Mole, Nordwestkopf Oc(2)G 6 s, Feuerhöhe 10 m, Tragweite 7 sm, sichtbar 226°–116°; Leitfeuer Fl.W 4 s, Feuerhöhe 40 m, Tragweite 8 sm, Gebäude, weißer Sektor 1°.
 
 ### Sportboote und Gastliegeplätze im Band
 

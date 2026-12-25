@@ -2,11 +2,11 @@
 id: sec-02-02-chenoua-und-tipasa
 number: '2.2'
 title: Chenoua, Tipasa und Bou Haroun
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Chenoua, Tipasa und Bou Haroun
 

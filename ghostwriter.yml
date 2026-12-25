@@ -84,7 +84,7 @@ structure:
     public: true
     title: Ténès
     path: chapters/01-tenes
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Cherchell und Tipasa
     path: chapters/02-cherchell-und-tipasa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Sidi Fredj
     path: chapters/03-sidi-fredj
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Algier
     path: chapters/04-algier
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

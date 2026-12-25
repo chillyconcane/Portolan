@@ -4,100 +4,118 @@ befunde:
   abschnitt: book
   art: zeichensetzung
   schweregrad: gering
-  befund: 'Doppelter Punkt „Hafenregeln.. Ergänzende“ im Recherche-Block aller 8 Abschnitte.'
-  richtung: 'Ein Punkt. Umgesetzt (Q5.3).'
+  befund: Doppelter Punkt „Hafenregeln.. Ergänzende“ im Recherche-Block aller 8 Abschnitte.
+  richtung: Ein Punkt. Umgesetzt (Q5.3).
   status: erledigt
 - id: b-102
   abschnitt: book
   art: sprache
   schweregrad: gering
-  befund: '28 Feuerkennungen in den Abschnitten 1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 4.1 und 4.2 in alter Form (Fl W 5s, Fl(3) W 15s, F R, Q W).'
-  richtung: 'Zielform nach templates/qa/feuerkennungen.yml (Fl.W 5 s, Fl(3)W 15 s, F.R, Q.W). Umgesetzt (Q5.3).'
+  befund: 28 Feuerkennungen in den Abschnitten 1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 4.1 und 4.2 in alter Form (Fl W 5s, Fl(3) W 15s,
+    F R, Q W).
+  richtung: Zielform nach templates/qa/feuerkennungen.yml (Fl.W 5 s, Fl(3)W 15 s, F.R, Q.W). Umgesetzt (Q5.3).
   status: erledigt
 - id: b-103
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: 'Ténès: Hafenabsatz ohne Vermerk zu Sportbootliegeplätzen; der Hinweis steht nur im Schlussblock „Sportboote und Gastliegeplätze im Band“.'
-  richtung: 'Vermerk „nicht belegt (Stand 12/2026)“ im Hafenabsatz ergänzt (E11). Umgesetzt (Q5.3).'
+  befund: 'Ténès: Hafenabsatz ohne Vermerk zu Sportbootliegeplätzen; der Hinweis steht nur im Schlussblock „Sportboote und
+    Gastliegeplätze im Band“.'
+  richtung: Vermerk „nicht belegt (Stand 12/2026)“ im Hafenabsatz ergänzt (E11). Umgesetzt (Q5.3).
   status: erledigt
 - id: b-104
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Cherchell: gleicher Fall wie b-103.'
-  richtung: 'Vermerk im Hafenabsatz ergänzt (E11). Umgesetzt (Q5.3).'
+  richtung: Vermerk im Hafenabsatz ergänzt (E11). Umgesetzt (Q5.3).
   status: erledigt
 - id: b-105
   abschnitt: sec-01-02-reede-und-cap-tenes
   art: satzbau
   schweregrad: gering
   befund: '„Pointe Teska, 0,8 sm östlich, endet …“: Bezugspunkt unklar.'
-  richtung: '„0,8 sm östlich des Dorfs“. Umgesetzt (Q5.3).'
-  alt: 'Pointe Teska, 0,8 sm östlich, endet'
-  neu: 'Pointe Teska, 0,8 sm östlich des Dorfs, endet'
+  richtung: „0,8 sm östlich des Dorfs“. Umgesetzt (Q5.3).
+  alt: Pointe Teska, 0,8 sm östlich, endet
+  neu: Pointe Teska, 0,8 sm östlich des Dorfs, endet
   status: erledigt
 - id: b-106
   abschnitt: sec-03-01-ueberblick
   art: satzbau
   schweregrad: gering
-  befund: 'Ras Acrata: Klammer „(Gastliegeplätze und Versorgung nicht belegt, Stand 12/2026)“ unterbricht den Satz zwischen Kap und Beschreibung.'
-  richtung: 'Vermerk ans Ende des Hafensatzes. Umgesetzt (Q5.3).'
+  befund: 'Ras Acrata: Klammer „(Gastliegeplätze und Versorgung nicht belegt, Stand 12/2026)“ unterbricht den Satz zwischen
+    Kap und Beschreibung.'
+  richtung: Vermerk ans Ende des Hafensatzes. Umgesetzt (Q5.3).
   status: erledigt
 - id: b-107
   abschnitt: sec-04-01-ueberblick
   art: aufbau
   schweregrad: gering
-  befund: 'Im Absatz „Becken“ unterbricht der Vermerk zum Vieux Port die Aufzählung der drei Becken.'
-  richtung: 'Becken zuerst, Vermerk zu Sportbooten am Ende. Umgesetzt (Q5.3).'
+  befund: Im Absatz „Becken“ unterbricht der Vermerk zum Vieux Port die Aufzählung der drei Becken.
+  richtung: Becken zuerst, Vermerk zu Sportbooten am Ende. Umgesetzt (Q5.3).
   status: erledigt
 - id: b-108
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
   art: fakt
   schweregrad: gering
-  befund: 'Bauarbeiten an den Wellenbrecherköpfen und Bau am Südufer ohne Altersvermerk im Text, obwohl b-005 des Initialisierungsberichts als „nicht belegt“ geschlossen wurde.'
-  richtung: 'Angabe von 2021, seither nicht bestätigt (Stand 12/2026) im Text vermerkt. Umgesetzt (Q5.3).'
+  befund: Bauarbeiten an den Wellenbrecherköpfen und Bau am Südufer ohne Altersvermerk im Text, obwohl b-005 des Initialisierungsberichts
+    als „nicht belegt“ geschlossen wurde.
+  richtung: Angabe von 2021, seither nicht bestätigt (Stand 12/2026) im Text vermerkt. Umgesetzt (Q5.3).
   status: erledigt
 - id: b-109
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
   art: fakt
   schweregrad: gering
-  befund: 'Cap Matifou: „das ist die Höhe des Turms … ein Widerspruch besteht nicht“ gibt die Lesart als Tatsache wieder; Q5.2 hat sie nur als Turmhöhe gelesen, nicht amtlich bestätigt.'
-  richtung: 'Auf „vermutlich … nicht amtlich bestätigt“ abgeschwächt, Leuchtturmverzeichnis als Gegenprobe genannt. Umgesetzt (Q5.3).'
+  befund: 'Cap Matifou: „das ist die Höhe des Turms … ein Widerspruch besteht nicht“ gibt die Lesart als Tatsache wieder;
+    Q5.2 hat sie nur als Turmhöhe gelesen, nicht amtlich bestätigt.'
+  richtung: Auf „vermutlich … nicht amtlich bestätigt“ abgeschwächt, Leuchtturmverzeichnis als Gegenprobe genannt. Umgesetzt
+    (Q5.3).
   status: erledigt
 - id: b-110
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
   art: ton
   schweregrad: gering
-  befund: '„… dazu fand die Suche am 24.12.2026 nicht“ erzählt den Rechercheweg im Buchtext.'
-  richtung: '„… ist nicht bekannt“, Stand-Vermerk bleibt. Umgesetzt (Q5.3).'
+  befund: „… dazu fand die Suche am 24.12.2026 nicht“ erzählt den Rechercheweg im Buchtext.
+  richtung: „… ist nicht bekannt“, Stand-Vermerk bleibt. Umgesetzt (Q5.3).
   status: erledigt
 - id: b-111
   abschnitt: book
   art: aufbau
   schweregrad: gering
-  befund: 'Der Block „Sportboote und Gastliegeplätze im Band“ (Ende 1.1) und die bandweiten Hinweise „Redaktionsstand“ und „Positionsangaben“ (Ende 1.2) gelten für den ganzen Band, stehen aber in 1.1 und 1.2.'
+  befund: Der Block „Sportboote und Gastliegeplätze im Band“ (Ende 1.1) und die bandweiten Hinweise „Redaktionsstand“ und
+    „Positionsangaben“ (Ende 1.2) gelten für den ganzen Band, stehen aber in 1.1 und 1.2.
   richtung: 'Q5.4: im Grundlagenband bündeln, in 1.1 und 1.2 den Verweis oder die Ortsvermerke behalten.'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Redaktionsstand und Positionsangaben aus 1.2 entfernt (stehen im Grundlagenband 1.2); der Sportboot-Block
+    bleibt als Bandhinweis in 1.1.'
 - id: b-112
   abschnitt: sec-03-02-pointe-pescade-und-windstrom
   art: aufbau
   schweregrad: mittel
-  befund: 'Ausführlichkeit 3.2: strecken. Der Titel „Pointe Pescade und Windstrom“ verspricht Wind und Strom, der Text beschreibt Cap Caxine, Raïs Hamidou und Pointe Pescade ohne Wind- oder Stromangabe (nur 346 Wörter, Bandmedian 458). Der Absatz zum Hafen Raïs Hamidou steht vor der Beschreibung des Kaps, zu dem er gehört.'
-  richtung: 'Q5.4: Pub. 131 Abschn. 6.24 und 6.25 auf Wind- und Stromangaben für Cap Caxine bis Algier prüfen und belegt ergänzen, sonst Titel ändern; Reihenfolge Landmarke vor Hafen.'
-  status: offen
+  befund: 'Ausführlichkeit 3.2: strecken. Der Titel „Pointe Pescade und Windstrom“ verspricht Wind und Strom, der Text beschreibt
+    Cap Caxine, Raïs Hamidou und Pointe Pescade ohne Wind- oder Stromangabe (nur 346 Wörter, Bandmedian 458). Der Absatz zum
+    Hafen Raïs Hamidou steht vor der Beschreibung des Kaps, zu dem er gehört.'
+  richtung: 'Q5.4: Pub. 131 Abschn. 6.24 und 6.25 auf Wind- und Stromangaben für Cap Caxine bis Algier prüfen und belegt ergänzen,
+    sonst Titel ändern; Reihenfolge Landmarke vor Hafen.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel war schon „Cap Caxine und Pointe Pescade“; Raïs Hamidou hinter die Landmarke gestellt; vermerkt,
+    dass Pub. 131 Abschn. 6.24/6.25 keine Wind- und Stromangaben für das Vorgebirge enthält.'
 - id: b-113
   abschnitt: sec-04-02-wasserstand-reeden-und-verkehr
   art: aufbau
   schweregrad: gering
-  befund: 'Die Überschrift „### Algier“ steht in 4.1 und 4.2 gleich.'
+  befund: Die Überschrift „### Algier“ steht in 4.1 und 4.2 gleich.
   richtung: 'Q5.4: in 4.2 „### Algier: Verkehr und Reeden“.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Überschrift bleibt (Ortsregister pl-algier); 4.2 beginnt mit einem Satz, der den Abschnitt als
+    Fortsetzung von 4.1 einordnet.'
 - id: b-114
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Lotsenpflicht „über 100 NRZ“, Schlepperpflicht „über 500 BRZ“: zwei verschiedene Maße im selben Satz.'
   richtung: 'Frage: Pub. 131 6.18 prüfen, ob beide Werte so stehen. Frage an Q5.4.'
-  frage: 'Gilt die Lotsenpflicht nach Nettoraumzahl und die Schlepperpflicht nach Bruttoraumzahl, oder ist eine Angabe falsch übertragen?'
-  status: offen
+  frage: Gilt die Lotsenpflicht nach Nettoraumzahl und die Schlepperpflicht nach Bruttoraumzahl, oder ist eine Angabe falsch
+    übertragen?
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Pub. 131 Abschn. 6.18 nennt beide Maße so (100 nt, 500 gt); im Text vermerkt, „ab“ statt „über“.'
