@@ -97,7 +97,7 @@ structure:
       path: chapters/01-strymonischer-golf/sections/01-ueberblick.md
     - id: sec-01-02-kavanas-stavros-und-strymon
       public: false
-      title: Kavanas, Stavros und Strymon
+      title: Kavkanas, Stavros und Strymon
       path: chapters/01-strymonischer-golf/sections/02-kavanas-stavros-und-strymon.md
   - id: ch-02-kavala
     public: true
@@ -149,7 +149,7 @@ structure:
     sections:
     - id: sec-05-01-ueberblick
       public: false
-      title: Porto Lagos und Fanari
+      title: Porto Lagos, Fanari und die Küste bis Makri
       path: chapters/05-porto-lagos-und-fanari/sections/01-ueberblick.md
   - id: ch-06-alexandroupolis
     public: true

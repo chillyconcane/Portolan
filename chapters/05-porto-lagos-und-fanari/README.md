@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Porto Lagos und Fanari | `revision` |
+| 5.1 | Porto Lagos, Fanari und die Küste bis Makri | `revision` |
 
 ## Kapitelstatus
 

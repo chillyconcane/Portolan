@@ -1,14 +1,14 @@
 ---
 id: sec-01-02-kavanas-stavros-und-strymon
 number: '1.2'
-title: Kavanas, Stavros und Strymon
+title: Kavkanas, Stavros und Strymon
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 1.2 Kavanas, Stavros und Strymon
+# 1.2 Kavkanas, Stavros und Strymon
 
 ## Ziel des Abschnitts
 
