@@ -2,11 +2,11 @@
 id: sec-04-03-seekarten-und-bekanntmachungen
 number: '4.3'
 title: Seekarten und Bekanntmachungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.3 Seekarten und Bekanntmachungen

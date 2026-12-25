@@ -2,11 +2,11 @@
 id: sec-03-01-stroemung
 number: '3.1'
 title: Strömung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.1 Strömung
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Vor Cabo de Palos setzt der Strom nach NO. Zwischen Cabo de Palos und Cabo de San Antonio teilt er sich: Ein Zweig läuft nach OSO und zieht südlich an den Balearen vorbei, der andere setzt nach NO in den Golf von Valencia. Wer den Golf bei Ostwind quert, vor allem von N nach S, muss damit rechnen, auf die Küste versetzt zu werden; der Strom erreicht dann zeitweise 3 kn.
 
-Für die Küste nördlich des Ebrodeltas beschreiben ozeanographische Darstellungen einen nach SW setzenden Strom, der aus dem Golfe du Lion kommt. Vor Ort zeigen Treibgut und die Lage von Bojen, wohin es setzt.
+Für die Küste nördlich des Ebrodeltas beschreiben ozeanographische Darstellungen einen nach SW setzenden Strom, der aus dem Golfe du Lion kommt; eine amtliche Angabe zu Richtung und Stärke ist nicht belegt (Stand 12/2026). Vor Ort zeigen Treibgut und die Lage von Bojen, wohin es setzt.

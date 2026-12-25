@@ -2,11 +2,11 @@
 id: sec-06-03-sperrgebiete
 number: '6.3'
 title: Sperrgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.3 Sperrgebiete
@@ -27,6 +27,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-- Bei 40°23,7' N, 0°42,6' O liegt ein kreisförmiges Gebiet mit 0,5 sm Radius, in dem Befahren, Fischen und Ankern verboten sind.
-- Rund 22 sm östlich von Cabo Tortosa steht die Förderanlage Afortunada, eine Plattform mit mehreren Bohrungen und zwei Rohrleitungen; eine weitere Leitung führt rund 25 sm nach N. Um die Anlage gelten Sperrbereiche (Stand 2025). Die Förderplattform Casablanca rund 44 km vor Tarragona hat die Ölförderung im Juni 2021 eingestellt und soll später stillgelegt werden.
+- Ältere Unterlagen nennen bei 40°23,7' N, 0°42,6' O ein kreisförmiges Gebiet mit 0,5 sm Radius, in dem Befahren, Fischen und Ankern verboten sind. Pub. 131 (2025) führt es nicht mehr; ob es noch besteht, ist nicht belegt (Stand 12/2026). Maßgeblich ist die aktuelle Seekarte.
+- Rund 22 sm östlich von Cabo Tortosa steht die Förderanlage Afortunada, eine Plattform mit mehreren Bohrungen und zwei Rohrleitungen; eine weitere Leitung führt rund 25 sm nach N. Anlage und Leitungen stehen in der Seekarte (Pub. 131, 2025). Die Förderplattform Casablanca rund 44 km vor Tarragona hat die Ölförderung im Juni 2021 eingestellt; der Stand ihrer Stilllegung ist nicht belegt (Stand 12/2026).
 - Vor Tarragona und anderen Industriehäfen liegen Ankerverbotsgebiete über Rohrleitungen; ihre Grenzen stehen in der Seekarte.

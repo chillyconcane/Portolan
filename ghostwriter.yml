@@ -84,7 +84,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Wind und Wetter an der Ostküste
     path: chapters/02-wind-und-wetter-an-der-ostkueste
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-wind-ueber-das-jahr
       public: false
@@ -136,7 +136,7 @@ structure:
     public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-stroemung
       public: false
@@ -158,7 +158,7 @@ structure:
     public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-betonnung
       public: false
@@ -184,7 +184,7 @@ structure:
     public: true
     title: Formalitäten in Spanien
     path: chapters/05-formalitaeten-in-spanien
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-einreise-und-papiere
       public: false
@@ -206,7 +206,7 @@ structure:
     public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-meeresschutzgebiete
       public: false
