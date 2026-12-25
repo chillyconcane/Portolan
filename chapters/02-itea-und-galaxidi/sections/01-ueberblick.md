@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Golf von Itea und Itea
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Golf von Itea und Itea
 
@@ -16,7 +16,7 @@ Der Abschnitt beschreibt das Nordufer zwischen Psaromita und Andromachi, den Gol
 
 ## Kurzbeschreibung
 
-Eratini und Panormos, Kap Andromachi, Golf von Itea zwischen Andromachi und Makri-Nikolaos, unmarkierte Passagen im Westteil, Itea mit Pier, Erzanlegern, Ankerplatz, Aufliegergebiet, Leitungen, Lotsen.
+Eratini und Panormos, Kap Andromachi, Golf von Itea zwischen Andromachi und Makri-Nikolaos, unmarkierte Passagen im Westteil, Itea mit Pier, Erzanlegern, Ankerplatz, Aufliegergebiet, Leitungen, Lotsen und Marina.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -50,10 +50,8 @@ Feuer Kap Makri-Nikolaos: Fl.W 4,5 s, Feuerhöhe 18 m, Tragweite 5 sm (Stand 202
 
 Der kleine Erzhafen liegt am Kopf des Golfs. Vor dem Ort liegt ein Stückgutpier mit zwei Liegeplätzen und 6,3 bis 7,5 m Wassertiefe; zwei Bauxit-Anleger aus kurzen Piers liegen gesondert im Hafenraum. Einen guten Ankerplatz findet man etwa 0,3 sm südwestlich des Piers auf 18 m über Schlick. Den größten Teil des Südwestteils der Bucht nimmt ein Ankergebiet für aufgelegte Schiffe ein. Mehrere Abwasserleitungen liegen im Hafenbereich. Ankergebiet und Leitungen sind in der Seekarte eingetragen.
 
-Lotsenpflicht gilt für ausländische Schiffe und griechische Schiffe über 500 BRZ; die Lotsen sind auf UKW-Kanal 12 erreichbar. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
+Lotsenpflicht gilt für ausländische Schiffe und griechische Schiffe ab 500 BRZ; die Lotsen sind auf UKW-Kanal 12 erreichbar.
+
+Für Yachten gibt es im Ort eine Marina mit rund 146 Liegeplätzen für Fahrzeuge bis 30 m Länge. Das Becken hat etwa 5 m Wassertiefe; drei T-förmige Stege von 75 m Länge, ein kleiner Travellift und eine Slipanlage im Westteil gehören dazu (Angaben des staatlichen Verwertungsfonds HRADF, Stand 2022).
 
 Feuer (Stand 2025): Pier, T-Kopf Q.R, Feuerhöhe 7 m, Tragweite 5 sm; Pierkopf Fl.RG 3 s, Feuerhöhe 9 m, Tragweite 4 sm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

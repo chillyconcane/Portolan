@@ -93,3 +93,81 @@ checks:
   report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
   note: Q8.3 Rundumprüfung
   notes: 8
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  - sec-03-01-ueberblick
+  - sec-03-02-loutraki-und-kabelgebiet
+  - sec-04-01-ueberblick
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  - sec-04-03-betriebsstand-vom-04-12-2026
+  date: '2026-12-25'
+  result: passed
+  time: '16:37'
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  digests:
+    sec-01-01-ueberblick: sha256:7e26b26ab9e053e5
+    sec-02-01-ueberblick: sha256:495987804e5bc6be
+    sec-02-02-galaxidi-und-seine-vorgelagerten-inseln: sha256:1dd870b7c3a85779
+    sec-03-01-ueberblick: sha256:a155881f52b74d90
+    sec-03-02-loutraki-und-kabelgebiet: sha256:e5095285b95a4e4b
+    sec-04-01-ueberblick: sha256:6c4054d0fb42b737
+    sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln: sha256:f648d0a5eceac93a
+    sec-04-03-betriebsstand-vom-04-12-2026: sha256:98315eab2427f6b7
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  - sec-03-01-ueberblick
+  - sec-03-02-loutraki-und-kabelgebiet
+  - sec-04-01-ueberblick
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  - sec-04-03-betriebsstand-vom-04-12-2026
+  date: '2026-12-25'
+  result: passed
+  time: '16:37'
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  digests:
+    sec-01-01-ueberblick: sha256:7e26b26ab9e053e5
+    sec-02-01-ueberblick: sha256:495987804e5bc6be
+    sec-02-02-galaxidi-und-seine-vorgelagerten-inseln: sha256:1dd870b7c3a85779
+    sec-03-01-ueberblick: sha256:a155881f52b74d90
+    sec-03-02-loutraki-und-kabelgebiet: sha256:e5095285b95a4e4b
+    sec-04-01-ueberblick: sha256:6c4054d0fb42b737
+    sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln: sha256:f648d0a5eceac93a
+    sec-04-03-betriebsstand-vom-04-12-2026: sha256:98315eab2427f6b7
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  - sec-03-01-ueberblick
+  - sec-03-02-loutraki-und-kabelgebiet
+  - sec-04-01-ueberblick
+  - sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  - sec-04-03-betriebsstand-vom-04-12-2026
+  date: '2026-12-25'
+  result: passed
+  time: '16:37'
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  digests:
+    sec-01-01-ueberblick: sha256:7e26b26ab9e053e5
+    sec-02-01-ueberblick: sha256:495987804e5bc6be
+    sec-02-02-galaxidi-und-seine-vorgelagerten-inseln: sha256:1dd870b7c3a85779
+    sec-03-01-ueberblick: sha256:a155881f52b74d90
+    sec-03-02-loutraki-und-kabelgebiet: sha256:e5095285b95a4e4b
+    sec-04-01-ueberblick: sha256:6c4054d0fb42b737
+    sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln: sha256:f648d0a5eceac93a
+    sec-04-03-betriebsstand-vom-04-12-2026: sha256:98315eab2427f6b7
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

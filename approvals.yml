@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: 6ba786bd12e242a287e7670731ec998bb7cac117
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: content_sha256=7e26b26ab9e053e56b6b50aef33b9d9d8122b123b775808efab1ce12bd2eb05b
+- kind: chapter
+  id: ch-01-nafpaktos
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: content_sha256=495987804e5bc6beab2501218af4d3392ea9c46d9276e41d4625f458ba5986ff
+- kind: section
+  id: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: content_sha256=1dd870b7c3a85779be6ff15964ea3338fed65c7ea218f39e073361ca85b71a39
+- kind: chapter
+  id: ch-02-itea-und-galaxidi
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: content_sha256=a155881f52b74d90ae88e588b99c7998f4299cf5020d0f06e50d3071a186e0d4
+- kind: section
+  id: sec-03-02-loutraki-und-kabelgebiet
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: content_sha256=e5095285b95a4e4b445cd44c82db94c4bd88ea3e0773b0b8fb7edf84bb21d084
+- kind: chapter
+  id: ch-03-korinth-und-loutraki
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: content_sha256=6c4054d0fb42b7376bc90c01b43d498eaa1407f0650a71ee3757637cffaa9a55
+- kind: section
+  id: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: content_sha256=f648d0a5eceac93ad54c7096cc3b911db75985eb1e90036ef3bbc0752a8dcd7e
+- kind: section
+  id: sec-04-03-betriebsstand-vom-04-12-2026
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: content_sha256=98315eab2427f6b79f76859fcbdeb78614db0b3649ebdf34c9924528c5460dfd
+- kind: chapter
+  id: ch-04-der-kanal-von-korinth
+  action: granted
+  at: '2026-12-25T16:37:33+00:00'
+  by: chat
+  commit: 70760f41cb7e9fa6612d089ac55dad3b4d13c02c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

@@ -2,11 +2,11 @@
 id: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
 number: '4.2'
 title: Einfahrten und Durchfahrtsregeln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Einfahrten und Durchfahrtsregeln
 
@@ -16,7 +16,7 @@ Der Abschnitt beschreibt die beiden Kanaleinfahrten und die Durchfahrtsregeln na
 
 ## Kurzbeschreibung
 
-Nordwesteinfahrt bei Posidonia mit Feuern, Südosteinfahrt bei Isthmia, Nordwind, Fallwinde, Geschwindigkeit, Wartungstag, Schleppen, Gebühren und Anmeldung, UKW 11 (nicht belegt), Hinweis auf die Sperrung.
+Nordwesteinfahrt bei Posidonia mit Feuern, Südosteinfahrt bei Isthmia, Nordwind, Fallwinde, Geschwindigkeit, Wartungstag, Schleppen, Signal an der Nordwesteinfahrt, Anmeldung über UKW 11, Tarif 2026 und Warteliegeplätze, Hinweis auf die Sperrung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,13 +34,15 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Hinweis: Der Kanal ist seit dem 03.11.2026 gesperrt; ein Wiedereröffnungstermin ist nicht belegt (Stand 12/2026, Abschnitt 4.3). Die Regeln gelten für den Betrieb nach einer Wiedereröffnung.
+Hinweis: Der Kanal ist seit dem 03.11.2026 gesperrt (Abschnitt 4.3). Die Regeln gelten für den Betrieb nach einer Wiedereröffnung.
 
 ### Nordwesteinfahrt
 
 Die Nordwesteinfahrt liegt zwischen zwei gebogenen Wellenbrechern bei Posidonia, 1,5 sm nordöstlich von Korinth. Bei Nordwind ist hier besondere Vorsicht geboten.
 
 Feuer (Stand 2025): Nordseite Iso.R 2 s, Südseite Iso.G 2 s, beide Feuerhöhe 10 m, Tragweite 10 sm.
+
+An einem Flaggenmast zeigt ein weißes Licht, dass Fahrzeuge einlaufen dürfen; zwei weiße Lichter verbieten das Einlaufen (Stand 2025).
 
 ### Südosteinfahrt
 
@@ -68,4 +70,19 @@ Segelboote ohne Maschine oder mit zu schwacher Maschine müssen sich schleppen l
 
 #### Gebühren und Anmeldung
 
-Für Gebühren und Voranmeldung verweist der Betreiber auf seine Online-Dienste (Gebührenrechner, Ankunftsmeldung); der Gebührentarif gilt seit 04.07.2026 neu. UKW-Kanal 11 und die Anmeldung mit Schiffsdaten stammen nur aus Pub. 132 und sind beim Betreiber nicht belegt (Stand 12/2026). Ob der Kanal gerade befahrbar ist, steht in Abschnitt 4.3.
+Anmeldung, Gebührenrechner und Zahlung laufen über die Online-Dienste des Betreibers. Bezahlen kann man auch an der Kanaleinfahrt nach Absprache mit dem Personal über UKW-Kanal 11 oder telefonisch, bar oder mit Karte.
+
+Der Tarif von Juli 2026 berechnet private Sportboote nach der Länge über alles laut Messbrief (Beträge ohne Mehrwertsteuer):
+
+- bis 6 m: 70 €
+- über 6 bis 9 m: 100 €
+- über 9 bis 15 m: 100 € plus 30 € je Meter über 9 m
+- über 15 bis 25 m: 100 € plus 34 € je Meter über 9 m
+- über 25 bis 45 m: 100 € plus 42 € je Meter über 9 m
+- über 45 m: 100 € plus 48 € je Meter über 9 m
+
+Eine 12-m-Yacht zahlt danach 190 €. Für Fahrzeuge mit mehr als 3° Krängung gilt ein Zuschlag von 20 %.
+
+#### Warteliegeplätze
+
+An den Anlegern des Betreibers, dem Pier auf der Peloponnes-Seite und dem Wellenbrecher auf der Festlandseite, sind die ersten drei Stunden frei. Danach kostet der Tag bis 9 m 20 €, bis 15 m 30 €, bis 25 m 40 € und darüber 60 € (Tarif Juli 2026). Ob der Kanal gerade befahrbar ist, steht in Abschnitt 4.3.

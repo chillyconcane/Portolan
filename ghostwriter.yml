@@ -84,7 +84,7 @@ structure:
     public: true
     title: Nafpaktos
     path: chapters/01-nafpaktos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Itea und Galaxidi
     path: chapters/02-itea-und-galaxidi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Korinth und Loutraki
     path: chapters/03-korinth-und-loutraki
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: Der Kanal von Korinth
     path: chapters/04-der-kanal-von-korinth
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

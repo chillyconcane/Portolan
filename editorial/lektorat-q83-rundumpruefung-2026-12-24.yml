@@ -6,53 +6,63 @@ befunde:
   schweregrad: mittel
   befund: 'Ausführlichkeit strecken: Liegeplätze und Versorgung für Yachten in Nafpaktos, Trizonia und Aigio fehlen (im Text als nicht belegt gekennzeichnet).'
   richtung: Nachlauf 16.12.2026 (nafpaktos.gr, trizonia.guide, Hafenagenturen) auswerten; belegbare Angaben ergänzen, sonst „knapp, Quellen ausgeschöpft“ vermerken (Q8.4).
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Nafpaktos (Gemeinde) und Trizonia-Marina (Revierberichte) ergänzt; Aigio-Yachtteil nicht belegt (Stand 12/2026).'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit strecken: Itea ohne Angaben zu Yachtliegeplätzen und Versorgung; Eratini, Kap Andromachi und Panormos sehr knapp.'
   richtung: Hafenseite und weitere Quellen prüfen, belegbare Angaben ergänzen oder „knapp, Quellen ausgeschöpft“ (Q8.4).
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Marina Itea nach HRADF (146 Plätze, bis 30 m, 5 m) ergänzt; Eratini, Andromachi knapp, Quellen ausgeschöpft; Lotsen „ab 500 BRZ“.'
 - id: b-003
   abschnitt: sec-02-02-galaxidi-und-seine-vorgelagerten-inseln
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit strecken: Stadthafen Galaxidi und Hafen Antikyra ohne Liegeplatz- und Versorgungsangaben.'
   richtung: Nachlauf 16.12.2026 b-005 (Längsseits am Betonpier, Tiefen am Kai etwa 3 m, Einfahrt zwischen Apsifia und Ag. Georgios 8 bis 10 m, Zweitquellen) einarbeiten, als Zweitquelle kennzeichnen (Q8.4).
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Einfahrt Apsifia/Agios Georgios 8–10 m, Betonpier 3 m, Strom/Wasser als Revierberichte eingearbeitet; Antikyra ohne weitere Quelle.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit strecken: Kiato und Korinth ohne Yachtliegeplätze, Versorgung und Gebühren.'
   richtung: Hafengebühren Isthmia und Korinth aus dem Nachlauf 16.12.2026 prüfen und einarbeiten; weitere Quellen für Kiato (Q8.4).
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Knapp, Quellen ausgeschöpft (Pub. 132 2026, 7.21/7.26); Liegeplätze Kiato/Korinth nicht belegt (Stand 12/2026).'
 - id: b-005
   abschnitt: sec-03-02-loutraki-und-kabelgebiet
   art: aufbau
   schweregrad: mittel
   befund: 'Ausführlichkeit strecken: Loutraki nur Ankerplatz und Ankerverbot, Hafen und Liegeplätze fehlen; Häfen im Alkyonischen Golf nur über Feuer belegt.'
   richtung: Hafen von Loutraki recherchieren und ergänzen oder als „nicht belegt“ stehen lassen (Q8.4).
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Knapp, Quellen ausgeschöpft (Pub. 132 2026, 7.25/7.26, kein Hafenfeuer in Pub. 113); Hafen Loutraki nicht belegt.'
 - id: b-006
   abschnitt: sec-04-01-ueberblick
   art: aufbau
   schweregrad: mittel
-  befund: 'Ausführlichkeit strecken: Vorprüfung nennt Quellstellen im Bandauszug 1293 Wörter gegen Text 155; Betreiberangaben zu Kanal und Brücken sowie Vorgeschichte der Sperrung (gesperrt 10.2025, wieder offen 17.06.2026) fehlen.'
+  befund: 'Ausführlichkeit strecken: Vorprüfung nennt Quellstellen im Bandauszug 1293 Wörter gegen Text 155; Betreiberangaben zu Kanal und Brücken sowie Vorgeschichte der Sperrung (gesperrt 10.2025, wieder
+    offen 17.06.2026) fehlen.'
   richtung: Betreiberseite und Bandauszug auswerten, belegbare Angaben ergänzen (Q8.4).
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Vorgeschichte Sperrung 2025 bis 17.06.2026 und Betreiber ergänzt; Hinweis ohne Vorbehaltssatz.'
 - id: b-007
   abschnitt: sec-04-02-enger-einschnitt-und-aeltere-betriebsregeln
   art: aufbau
   schweregrad: mittel
-  befund: 'Ausführlichkeit strecken: Yachttarif 2026, Krängungszuschlag, Verkehrssignal am Nordwesteingang (Pub. 113 Nr. 14852: ein weißes Licht frei, zwei weiße Lichter gesperrt) und Feuer der Südosteinfahrt (Pub. 113 Nr. 15316: Iso.G 2 s, 8 m, 10 sm) fehlen.'
+  befund: 'Ausführlichkeit strecken: Yachttarif 2026, Krängungszuschlag, Verkehrssignal am Nordwesteingang (Pub. 113 Nr. 14852: ein weißes Licht frei, zwei weiße Lichter gesperrt) und Feuer der Südosteinfahrt
+    (Pub. 113 Nr. 15316: Iso.G 2 s, 8 m, 10 sm) fehlen.'
   richtung: Preisliste Juli 2026 am PDF gegenprüfen und Tarif einarbeiten; Signal und Feuer mit Quellenstand ergänzen (Q8.4).
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Tarif Juli 2026 am PDF geprüft, Krängungszuschlag 20 %, UKW 11 laut Tarif Nr. 11, Einlaufsignal (Pub. 113 Nr. 14852), Warteliegeplätze; Feuer Südost stand bereits.'
 - id: b-008
   abschnitt: sec-04-03-betriebsstand-vom-04-12-2026
   art: fakt
   schweregrad: gering
   befund: Zieltermine „innerhalb 2027“ und „Ende März 2027“ stammen nur aus sozialen Medien und Presse, nicht amtlich; im Text bewusst nicht übernommen.
   richtung: Bei neuer Betreibermitteilung Abschnitt aktualisieren.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ziel „2027 ohne Datum“ aus Betreiberkanälen aufgenommen, Pressetermin März 2027 nicht übernommen.'
