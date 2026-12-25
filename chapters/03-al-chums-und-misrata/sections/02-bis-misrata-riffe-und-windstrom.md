@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.12, 1.13, 1.14, S. 9, 10, PDF-S. 20, 21; Feuer Pub. 113 (Nov. 2025) Nr. 21628, 21632. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Ort Sidi Muftah ergänzt (Einordnung zwischen Nachbarmarken, Verwechslung, Befeuerung, Thunfischnetze). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`, Stand 29.10.2026) Abschn. 1.11–1.13, PDF-S. 18–20; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`, Stand 24.09.2026), Libya, Tunny Net Areas, PDF-S. 425; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 21632, 21636. Position des Bauwerks nicht amtlich, daher nicht genannt. Keine Freigabe.
+
 ## Manuskript
 
 ### Kraftwerk Al-Chums
@@ -32,7 +34,9 @@ Das Kraftwerk (32°38' N, 14°20' O) liegt 1,5 sm südöstlich von Sidi Barku un
 
 ### Sidi Muftah
 
-Das auffällige weiße Kuppelgebäude vor Palmen steht 7 sm südöstlich von Al-Chums.
+Das auffällige weiße Kuppelgebäude vor Palmen steht 7 sm südöstlich von Al-Chums; die Seekarte führt es als Marabout. Zwischen den vier Schornsteinen des Kraftwerks im NW und dem Kegelhügel Al Qalb 10,5 sm im SO ist es bei Tag gut einzuordnen. Ähnlich benannte Marken stehen weiter nordwestlich: der Marabout Sidi Abd al Ghani bei Ras al Hallab und der Kegelhügel Sidi Barku mit Fortruine bei Al-Chums (Abschnitt 3.1). Am Bauwerk selbst steht kein Feuer. Nachts orientiert man sich an den Feuern von Al-Chums und Al Qalb.
+
+Die See vor Sidi Muftah ist eines der Gebiete, in denen zu bestimmten Jahreszeiten ausgedehnte Thunfischnetze stehen. Sie reichen zuweilen über 5 sm in See und sind vor Tripolitanien nicht immer vorschriftsmäßig bezeichnet, bei Tag mit zwei Bällen übereinander, rot über weiß, nachts mit zwei Lichtern in denselben Farben. Wo Netze ausliegen, hält man mindestens 6 sm Abstand von der Küste.
 
 ### Al Qalb
 

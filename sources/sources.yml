@@ -70,12 +70,47 @@ references:
     - - 2026
       - 12
       - 4
-  note: Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026. Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.
+  note: Aktualisiert 21.07.2026, gültig und abgerufen 04.12.2026; erneut geprüft 25.12.2026 („Still current at“ 25.12.2026, Inhalt unverändert). Differenzierter Länderhinweis; keine Hafen- oder Yachtzugangsfreigabe.
   issued:
     date-parts:
     - - 2026
       - 7
       - 21
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Libya-Teil (PDF-S. 424–428): Meldesystem, Anmeldepunkte, militärische Operationen, Thunfischnetze, Reisehinweis USA. Planungsleitfaden für die Berufsschifffahrt, kein Beleg für Yachtverfahren.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-aa-libyen
+  type: webpage
+  title: 'Libyen: Reise- und Sicherheitshinweise'
+  author:
+  - literal: Auswärtiges Amt
+  URL: https://www.auswaertiges-amt.de/de/service/laender/libyen-node/libyensicherheit-219624
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  issued:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Stand 25.12.2026, unverändert gültig seit 31.08.2026 (Reisewarnung); abgerufen 25.12.2026. Länderhinweis, keine libysche Vorschrift und keine Hafen- oder Yachtzugangsfreigabe.
 - id: src-nga-pub113-2025-11
   type: book
   title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
