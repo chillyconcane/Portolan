@@ -2,11 +2,11 @@
 id: sec-02-01-sommer
 number: '2.1'
 title: Sommer
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Sommer

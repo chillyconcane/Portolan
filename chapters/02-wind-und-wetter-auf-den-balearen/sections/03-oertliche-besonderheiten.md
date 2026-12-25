@@ -2,11 +2,11 @@
 id: sec-02-03-oertliche-besonderheiten
 number: '2.3'
 title: Örtliche Besonderheiten
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Örtliche Besonderheiten

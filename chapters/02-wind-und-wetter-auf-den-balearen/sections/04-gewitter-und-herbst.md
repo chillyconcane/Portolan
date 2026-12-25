@@ -2,11 +2,11 @@
 id: sec-02-04-gewitter-und-herbst
 number: '2.4'
 title: Gewitter und Herbst
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.4 Gewitter und Herbst

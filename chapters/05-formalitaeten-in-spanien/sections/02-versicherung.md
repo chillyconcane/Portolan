@@ -2,11 +2,11 @@
 id: sec-05-02-versicherung
 number: '5.2'
 title: Versicherung
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Versicherung

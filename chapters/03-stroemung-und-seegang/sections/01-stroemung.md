@@ -2,11 +2,11 @@
 id: sec-03-01-stroemung
 number: '3.1'
 title: Strömung
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.1 Strömung

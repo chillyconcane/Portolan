@@ -12,16 +12,16 @@ Zulässige Nutzung und geeigneten Liegeplatz anhand des konkreten Gebietsregimes
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Seegraswiesen | `ready_for_approval` |
-| 6.2 | Bojenfelder | `ready_for_approval` |
-| 6.3 | Nationalpark Cabrera | `ready_for_approval` |
-| 6.4 | Meeresschutzgebiete | `ready_for_approval` |
-| 6.5 | Militärische Übungsgebiete und Kabel | `ready_for_approval` |
+| 6.1 | Seegraswiesen | `approved` |
+| 6.2 | Bojenfelder | `approved` |
+| 6.3 | Nationalpark Cabrera | `approved` |
+| 6.4 | Meeresschutzgebiete | `approved` |
+| 6.5 | Militärische Übungsgebiete und Kabel | `approved` |
 
 ## Kapitelstatus
 
-`ready_for_approval`
+`approved`
 
 ## Kapitelzusammenführung
 
-Vollständiges Sachkapitel des Überblicksbands, überarbeitet und geprüft am 7. Dezember 2026. Zur Autorenprüfung vorbereitet; keine Autorenfreigabe erteilt.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 25. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 25. Dezember 2026 abgeschlossen.

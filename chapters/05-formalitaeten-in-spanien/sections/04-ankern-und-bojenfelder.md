@@ -2,11 +2,11 @@
 id: sec-05-04-ankern-und-bojenfelder
 number: '5.4'
 title: Ankern und Bojenfelder
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Ankern und Bojenfelder
