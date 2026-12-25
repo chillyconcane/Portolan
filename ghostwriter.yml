@@ -100,7 +100,7 @@ structure:
     public: true
     title: "Südküste: Paphos bis Limassol"
     path: chapters/01-suedkueste-paphos-bis-limassol
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: "Südostküste: Vasilikos bis Kap Greco"
     path: chapters/02-suedostkueste-vasilikos-bis-kap-greco
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -148,7 +148,7 @@ structure:
     public: true
     title: "Ost- und Nordküste: Famagusta bis Morphou"
     path: chapters/03-ost-und-nordkueste-famagusta-bis-morphou
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

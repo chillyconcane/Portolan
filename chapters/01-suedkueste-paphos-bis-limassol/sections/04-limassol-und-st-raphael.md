@@ -2,11 +2,11 @@
 id: sec-01-04-limassol-und-st-raphael
 number: '1.4'
 title: "Limassol und St Raphael"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Limassol und St Raphael
 
@@ -34,8 +34,12 @@ Limassol VTS wird 12 sm vor der Einfahrt auf UKW 9 gerufen. Ein Lotse ist vorges
 
 Vor dem Hafen ankert man 0,4 bis 0,8 sm vor der Küste auf 10 bis 70 m mit gutem Halt; vier Ankerplätze sind ausgewiesen. Im Sommer erreicht der vorherrschende Wind nachmittags manchmal Sturmstärke. Etwa 0,8 sm ostnordöstlich der Einfahrt zum neuen Hafen liegt ein gefährliches Wrack. Östlich und südöstlich der Stadt liegen in der Bucht Meeresschutzgebiete bei 34°42,2′N 33°08,6′E und 34°40,8′N 33°05,0′E (Stand 2025). 7,5 sm nordöstlich liegen vor Moni zwei Tankerliegeplätze an Bojen.
 
-Etwa 1,3 sm nordöstlich des Hafens liegt hinter Wellenbrechern die größere der beiden Marinas. Liegeplätze, Tiefen und Funk der Limassol Marina sind hier noch nicht beschrieben.
+
+
+### Limassol Marina
+
+Etwa 1,3 sm nordöstlich des Hafens (34°40,0′N 33°02,4′E) liegt hinter Wellenbrechern die größere der beiden Marinas. Nach Angaben des Betreibers (nicht amtlich) ist sie Einreisehafen, hat rund 650 Liegeplätze für Yachten bis 115 m Länge und hört auf UKW 12. Tiefen sind nicht belegt (Stand 12/2026).
 
 ### St Raphael Marina
 
-Die zweite Marina liegt hinter Wellenbrechern etwa 7,5 sm nordöstlich des Hafens bei Pyrgos. Ihr Feuer zeigt Fl(2) W 10s, 9 m, 10 sm (Stand 2025). Liegeplätze, Tiefen und Funk sind hier noch nicht beschrieben.
+Die zweite Marina liegt hinter Wellenbrechern rund 6,5 sm ostnordöstlich des Hafens bei Pyrgos (34°42,5′N 33°10,1′E); die Feuerliste führt sie als Pyrgos Marina. Ihr Feuer zeigt Fl(2) W 10s, 9 m, 10 sm (Stand 2025). Die Zuordnung zum Namen St Raphael sowie Liegeplätze, Tiefen und Funk sind nicht belegt (Stand 12/2026).

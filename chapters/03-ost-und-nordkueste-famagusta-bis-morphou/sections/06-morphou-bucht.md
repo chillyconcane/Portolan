@@ -2,11 +2,11 @@
 id: sec-03-06-morphou-bucht
 number: '3.6'
 title: "Morphou-Bucht"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.6 Morphou-Bucht
 

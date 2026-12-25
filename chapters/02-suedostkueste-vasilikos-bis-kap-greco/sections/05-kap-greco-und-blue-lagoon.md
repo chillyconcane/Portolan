@@ -2,11 +2,11 @@
 id: sec-02-05-kap-greco-und-blue-lagoon
 number: '2.5'
 title: "Kap Greco und Blue Lagoon"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Kap Greco und Blue Lagoon
 
@@ -32,4 +32,4 @@ Westlich und nordwestlich des Kaps liegen Meeresschutzgebiete (Stand 2025); ihre
 
 ### Blue Lagoon
 
-An der Südseite des Isthmus liegt eine kleine Bucht mit felsigen Ufern und Sandgrund mit Seegrasflecken. Ob das die als Blue Lagoon bekannte Bucht ist, sowie Tiefen und Ankerhalt sind hier noch nicht beschrieben.
+An der Südseite des Isthmus liegt eine kleine Bucht mit felsigen Ufern und Sandgrund mit Seegrasflecken. Ob das die als Blue Lagoon bekannte Bucht ist, sowie Tiefen und Ankerhalt sind nicht belegt (Stand 12/2026).

@@ -2,11 +2,11 @@
 id: sec-02-02-zygi
 number: '2.2'
 title: "Zygi"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Zygi
 
@@ -28,8 +28,8 @@ Kleiner Fischereischutzhafen dicht östlich von Vasilikos; Feuer der Nordmole, F
 
 ### Zygi
 
-Zygi liegt an der Südküste zwischen Limassol und Larnaca, etwa 1,5 sm ostnordöstlich des Industriehafens Vasilikos. Das Feuer auf der Nordmole (34°43,6′N 33°20,5′E) zeigt Fl(2) G 8s, 11 m, 3 sm (Stand 2025) und steht auf einem weißen Betonturm.
+Zygi liegt an der Südküste zwischen Limassol und Larnaca, etwa 1,5 sm ostnordöstlich des Industriehafens Vasilikos. Das Feuer auf der Nordmole (34°43,6′N 33°20,5′E) zeigt Fl(2) G 8s, 11 m, 3 sm und steht auf einem weißen Betonturm; die Südmole trägt Fl(2) R 8s, 11 m, 3 sm (Stand 2025).
 
-Der Hafen ist einer der Fischereischutzhäfen der Republik Zypern. Er wird vom Fischereiamt (Department of Fisheries and Marine Research) unterhalten, das im Ort eine Bezirksstelle hat (Stand 2026). Tiefen, Liegeplätze und Versorgung sind amtlich nicht verzeichnet. Ob und wo eine Yacht festmachen darf, ist vorher beim Fischereiamt zu erfragen. Zygi ist kein Einklarierungshafen; ein- und ausklariert wird nur in Limassol, Larnaca oder Paphos (Stand 2026).
+Der Hafen ist einer der Fischereischutzhäfen der Republik Zypern. Er wird vom Fischereiamt (Department of Fisheries and Marine Research) unterhalten, das im Ort eine Bezirksstelle hat (Stand 2026). Tiefen, Liegeplätze und Versorgung sind nicht belegt (Stand 12/2026). Ob und wo eine Yacht festmachen darf, ist vorher beim Fischereiamt zu erfragen. Zygi ist kein Einklarierungshafen; ein- und ausklariert wird nur in Limassol, Larnaca oder Paphos (Stand 2026).
 
 Für die Ansteuerung gelten die Angaben zu Vasilikos in Abschnitt 2.1. Südlich von Vasilikos liegt ein Schießgebiet. Von einem Küstenpunkt 4,5 sm ostnordöstlich von Vasilikos, also östlich von Zygi, führt ein Seekabel nach Südsüdost; dort wird nicht geankert.

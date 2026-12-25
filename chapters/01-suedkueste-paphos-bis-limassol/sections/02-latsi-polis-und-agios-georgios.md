@@ -2,11 +2,11 @@
 id: sec-01-02-latsi-polis-und-agios-georgios
 number: '1.2'
 title: "Latsi, Polis und Agios Georgios Pegeias"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Latsi, Polis und Agios Georgios Pegeias
 
@@ -30,7 +30,7 @@ Das Kap Arnauti (Akamas, 35°06′N 32°17′E) ist die Nordwestspitze Zyperns, 
 
 ### Latsi
 
-Latsi liegt 3 sm westlich von Mavroli und hat ein Zollhaus und mehrere Lagerhäuser. Vor dem Ort liegt ein 42 m langer Steg mit 1,5 m am Kopf, den Leichter nutzen. Liegeplätze und Tiefen im Hafen Latsi sind hier noch nicht beschrieben.
+Latsi liegt 3 sm westlich von Mavroli und hat ein Zollhaus und mehrere Lagerhäuser. Vor dem Ort liegt ein 42 m langer Steg mit 1,5 m am Kopf, den Leichter nutzen. Liegeplätze und Tiefen im Hafen Latsi sowie Polis sind nicht belegt (Stand 12/2026).
 
 ### Mavroli
 
@@ -38,4 +38,8 @@ Das kleine Dorf Mavroli liegt 8,5 sm südwestlich des Pomos Point; vor ihm liege
 
 ### Pomos Point
 
-Der Pomos Point (35°10′N 32°33′E) ist ein niedriger, sandiger Vorsprung mit vorgelagerten Felsen; dahinter steigen hohe Gipfel steil an. Im Sommer ankert man auf mäßiger Tiefe bei gutem Halt zwischen dem Pomos Point und der Insel Kakoskaliou. Agios Georgios Pegeias an der Westküste mit seinem kleinen Hafen ist hier noch nicht beschrieben.
+Der Pomos Point (35°10′N 32°33′E) ist ein niedriger, sandiger Vorsprung mit vorgelagerten Felsen; dahinter steigen hohe Gipfel steil an. Im Sommer ankert man auf mäßiger Tiefe bei gutem Halt zwischen dem Pomos Point und der Insel Kakoskaliou. 
+
+### Agios Georgios Pegeias
+
+Agios Georgios Pegeias an der Westküste mit seinem kleinen Hafen ist nicht belegt (Stand 12/2026).

@@ -4,33 +4,34 @@ befunde:
   abschnitt: sec-01-04-limassol-und-st-raphael
   art: fakt
   schweregrad: wesentlich
-  befund: Limassol Marina und St Raphael Marina ohne Liegeplätze, Tiefen, Funk; Zuordnung der zweiten Marina zu St Raphael
-    nur nach Feuerposition.
+  befund: Limassol Marina und St Raphael Marina ohne Liegeplätze, Tiefen, Funk; Zuordnung der zweiten Marina zu St Raphael nur nach Feuerposition.
   richtung: Im Nachlauf beide Marinas mit Liegeplätzen, UKW, Tiefen und Einklarierung ergänzen und Zuordnung prüfen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Teilergebnis Limassol Marina: UKW 12, 34°40,0′N 033°02,4′E, Einreisehafen, 650 Liegeplätze bis 115 m (limassolmarina.com, Betreiber; Fremdliste 643). St Raphael Marina und Zuordnung nicht ermittelt."
+  status: erledigt
+  quelle: 'Q7/E12 24.12.2026: Teilergebnis Limassol Marina: UKW 12, 34°40,0′N 033°02,4′E, Einreisehafen, 650 Liegeplätze bis 115 m (limassolmarina.com, Betreiber; Fremdliste 643). St Raphael Marina und Zuordnung nicht ermittelt. A.4 25.12.2026: Limassol Marina mit Betreiberangaben (nicht amtlich) ergänzt; St Raphael Marina und Zuordnung nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-002
   abschnitt: sec-02-02-zygi
   art: fakt
   schweregrad: wesentlich
   befund: Zygi, Latsi (Hafen), Agios Georgios Pegeias, Paralimni und Protaras ohne Hafen- und Ankerangaben.
   richtung: Im Nachlauf die kleinen Häfen der Südküste und der Westküste ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Zygi, Latsi, Agios Georgios Pegeias, Paralimni, Protaras nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-003
   abschnitt: sec-02-04-agia-napa-paralimni-und-protaras
   art: fakt
   schweregrad: wesentlich
   befund: Marina Agia Napa nur als Bauwerk beschrieben, Betriebsstand offen; Blue Lagoon nicht sicher zugeordnet.
   richtung: Im Nachlauf Betrieb, Liegeplätze und Funk der Marina Agia Napa sowie Lage und Ankerhalt der Blue Lagoon klären.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Marina Agia Napa (Betriebsstand) und Blue Lagoon nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-004
   abschnitt: sec-03-04-karpaz-gate-und-esentepe
   art: fakt
   schweregrad: wesentlich
-  befund: 'Nordteil: Karpaz Gate Marina, Esentepe und Yachtplätze Famagusta ohne Angaben; Einreisepraxis für Yachten im Norden
-    ungeklärt.'
+  befund: 'Nordteil: Karpaz Gate Marina, Esentepe und Yachtplätze Famagusta ohne Angaben; Einreisepraxis für Yachten im Norden ungeklärt.'
   richtung: Im Nachlauf Marinas im Norden und die Praxis der Ein- und Ausreise für Yachten (Nord/Süd/Türkei) ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Karpaz Gate Marina, Esentepe, Yachtplätze Famagusta, Einreisepraxis im Norden nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-005
   abschnitt: sec-01-02-latsi-polis-und-agios-georgios
   art: fakt
