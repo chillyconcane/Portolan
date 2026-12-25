@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Zakynthos und die Westküste der Peloponnes: Kapitel 1 – Zakynthos-Stadt; Kapitel 2 – Küsten von Zakynthos und der Meeresnationalpark; Kapitel 3 – Kyllini; Kapitel 4 – Katakolo; Kapitel 5 – Kyparissia.'
-  description: 'Zakynthos und die Westküste der Peloponnes: Kapitel 1 – Zakynthos-Stadt; Kapitel 2 – Küsten von Zakynthos und der Meeresnationalpark; Kapitel 3 – Kyllini; Kapitel 4 – Katakolo; Kapitel 5 – Kyparissia und die Strofaden. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description_short: 'Zakynthos mit Hafen und Meeresnationalpark, Kyllini, Katakolo, Strofaden, Proti und Kyparissia.'
+  description: 'Der Band beschreibt Zakynthos und die gegenüberliegende Westküste der Peloponnes. Er führt in den Hafen von Zakynthos-Stadt mit Reede, Kabeln und Wasserflugzeugflächen, um die Kaps der Insel und in die Bucht von Laganas mit dem Meeresnationalpark. Auf dem Festland folgen Kap Kyllini mit dem Fährhafen, die Gefahren zwischen Kap Tripiti und Kap Araxos, Kap und Hafen Katakolo, die weit vorgelagerten Strofaden, die Insel Proti vor Kap Marathos und Kyparissia. Feuer stehen mit Kennung und Stand; Schutzgebietsregeln und Liegeplätze sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn im Ionischen Meer, an der Westküste der Peloponnes oder im Golf von Korinth selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -106,7 +106,7 @@ structure:
       path: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/01-ueberblick.md
     - id: sec-02-02-nationalpark-zustaendige-stelle
       public: false
-      title: 'Nationalpark: zuständige Stelle'
+      title: Meeresnationalpark Zakynthos
       path: chapters/02-kuesten-von-zakynthos-und-der-meeresnationalpark/sections/02-nationalpark-zustaendige-stelle.md
   - id: ch-03-kyllini
     public: true
@@ -144,7 +144,7 @@ structure:
       path: chapters/05-kyparissia-und-die-strofaden/sections/01-ueberblick.md
     - id: sec-05-02-kyparissia-quellenluecke
       public: false
-      title: 'Kyparissia: Quellenlücke'
+      title: Kyparissia
       path: chapters/05-kyparissia-und-die-strofaden/sections/02-kyparissia-quellenluecke.md
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
@@ -169,7 +169,7 @@ sources:
   bibliography:
     title: Für die Recherche verwendete Quellen
 public:
-  show: true
+  show: false
 cover:
   image: cover/front.png
   front: cover/front.png

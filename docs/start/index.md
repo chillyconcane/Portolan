@@ -23,6 +23,7 @@ Nur die zur aktuellen Aufgabe passende Datei laden.
 - [Programmfehler melden und Anforderungen einordnen (#330, #569)](programmfehler-melden-und-anforderungen-einordnen.md)
 - [Manuskript-Editor der eigenen Web-App](manuskript-editor-der-eigenen-web-app.md)
 - [Gespräch und Manuskriptarbeit (#315)](gesprach-und-manuskriptarbeit.md)
+- [Beratungsmodus (verbindlich, #1353)](beratungsmodus.md)
 - [Standabgleich (verbindlich, #179)](standabgleich.md)
 - [Begriffe für Bucharbeit und Datenstand (verbindlich)](begriffe-fur-bucharbeit-und-datenstand.md)
 - [Versionsplanung bis v1.0](versionsplanung-bis-v1-0.md)

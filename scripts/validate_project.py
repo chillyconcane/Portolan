@@ -19,7 +19,9 @@ Geprüft werden:
 - Vor- und Nachspann (structure.front_matter/back_matter, #57): Datei vorhanden,
   Kopf gegen schemas/matter.schema.json, ID, Art und Titel wie in ghostwriter.yml,
   ID passt zur Art (mat-widmung …), Datei unter matter/, jede Art höchstens einmal;
-  Verfasser und Ort/Datum nur bei Vorwort und Nachwort; Glossar ohne doppelte Begriffe
+  Verfasser und Ort/Datum nur bei Vorwort und Nachwort; Glossar ohne doppelte Begriffe.
+  Teile aus Plugins (kind: plugin, #1825) haben keine eigene Datei: eigene ID, mehrere
+  Teile je Plugin erlaubt, Plugin eingeschaltet und mit Hook back_matter (scripts/blocks.py)
 - Figuren (characters, #53): Datei, Kopf gegen schemas/character.schema.json,
   ID und Name wie in ghostwriter.yml, Beziehungen und `characters` in Abschnitten
   bzw. Teilen verweisen auf bekannte Figuren
@@ -42,6 +44,8 @@ Geprüft werden:
   schemas/findings.schema.json bzw. schemas/notes-review.schema.json, IDs eindeutig, Abschnitte bekannt
 - assistant.yml (falls vorhanden, #136) gegen schemas/assistant.schema.json; der
   persönliche Skill .claude/skills/<skill>/SKILL.md passt dazu (scripts/assistant.py check)
+- profil/<login>.yml (falls vorhanden, #1448) gegen schemas/profile.schema.json:
+  nur design und updated, Dateiname der klein geschriebene Login
 - Plugins (ghostwriter-plugins#2, docs/PLUGINS.md): plugins.<name> gegen das Schema aus
   .ghostwriter/plugins/<name>/plugin.yml (settings), eingespieltes Plugin im gültigen Format
 - approvals.yml (falls vorhanden) gegen schemas/approvals.schema.json, IDs bekannt
@@ -83,6 +87,7 @@ COSTS = validator('costs.schema.json')
 APPROVALS = validator('approvals.schema.json')
 MATTER_HEAD = validator('matter.schema.json')
 CHARACTER_HEAD = validator('character.schema.json')
+PROFILE = validator('profile.schema.json')
 IMAGE_META = validator('image.schema.json')
 REFERENCE_IMAGE_META = validator('reference-image.schema.json')
 IMAGE_STYLE = validator('image-style.schema.json')
@@ -129,6 +134,11 @@ def known_services():
             for s in data.get(section) or []}
 
 
+# Zugangskennungen des Zugangsmodells (ai.accesses, #1322a): gültige Anbieter einer Rolle, auch wenn sie nicht in
+# `ai_providers.available` oder `providers.yml` stehen (#1436).
+ACCESS_PROVIDERS = frozenset({'openhands', 'anthropic', 'google', 'openai', 'local'})
+
+
 def provider_errors(config, config_path):
     errors, known = [], known_services()
     ap = config.get('ai_providers') or {}
@@ -143,7 +153,8 @@ def provider_errors(config, config_path):
             errors.append(f'{config_path}: ai_providers.services.{sid}: Dienst steht nicht in available')
     if not available:
         return errors
-    allowed = set(available) | {'chat', ''}
+    accesses = set((config.get('ai') or {}).get('accesses') or {})
+    allowed = set(available) | ACCESS_PROVIDERS | accesses | {'chat', ''}
     for role, entry in ap.items():
         if role in ('available', 'rules', 'services') or not isinstance(entry, dict):
             continue
@@ -256,6 +267,13 @@ def check_project(project_dir):
     if (base / 'assistant.yml').is_file():   # Assistenten-Profil und persönlicher Skill (#136)
         import assistant
         errors += [f'{base}/{e}' for e in assistant.check(base)]
+    if (base / 'profil').is_dir():   # persönliche Designvorgabe je Login (#1448)
+        for path in sorted((base / 'profil').glob('*.yml')):
+            if not re.fullmatch(r'[a-z0-9-]+', path.stem):
+                errors.append(f'{path}: Dateiname muss der klein geschriebene GitHub-Login sein')
+            data = load_yaml(path, errors)
+            if data is not None:
+                errors += schema_errors(PROFILE, data, path)
 
     if config.get('plugins') or (base / 'plugins').is_dir():   # Plugins (ghostwriter-plugins#2)
         import plugins
@@ -346,6 +364,8 @@ def check_project(project_dir):
         if mid in matter_ids:
             errors.append(f'{config_path}: Vor-/Nachspann-ID doppelt: {mid}')
         matter_ids.add(mid)
+        if kind == 'plugin':   # Plugin-Teil (#1825): keine Datei, keine Artregel; Plugin und Hook prüft blocks.py
+            continue
         if kind in seen_kinds:
             errors.append(f'{config_path}: {MATTER[kind][1]} steht mehrfach im Vor-/Nachspann')
         seen_kinds.add(kind)
@@ -443,7 +463,7 @@ def check_project(project_dir):
             if r['to'] not in char_ids:
                 errors.append(f'{path}: Beziehung zu unbekannter Figur {r["to"]}')
     refs = [(base / s['path']) for ch in config['structure']['chapters'] for s in ch['sections']] + \
-           [(base / i['path']) for _, i in matter_items(config)]
+           [(base / i['path']) for _, i in matter_items(config) if i.get('path')]
     for path in refs:
         if not path.is_file():
             continue
@@ -685,6 +705,8 @@ def check_project(project_dir):
                         elif record and record.get('action') == 'granted':
                             errors.append(f'{section["path"]}: Abschnittsfreigabe in approvals.yml nicht zurückgenommen')
                 for _, item in matter_items(config):
+                    if not item.get('path'):   # Plugin-Teil (#1825): Freigabe führt das Plugin, nicht der Kern
+                        continue
                     head, _, _, manuscript = section_file(base, item)
                     record = latest.get(('matter', item['id']))
                     if head.get('status') == 'approved':

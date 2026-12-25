@@ -14,6 +14,12 @@ Aufruf (im Repository, braucht alle Branches: git fetch origin '+refs/heads/*:re
                                                 Buch-Branches und bei Auflagen-Tags
   python scripts/library.py is <branch> [--dir .]  Ist dieser Branch ein Buch? (Exit 0 ja, 1 nein; liest
                                                 ghostwriter.yml aus --dir, z. B. in einer Action)
+  python scripts/library.py site show|set …     Website-Einstellungen (Block public) ansehen und setzen,
+                                                ohne die Datei von Hand zu ändern (#1768): --site an|aus,
+                                                --site-repo owner/name, --site-title "<Titel>", --shelf-sort,
+                                                --theme, --search, --feedback, --standalone an|aus (#1792,
+                                                nur für ein Buch in einer Reihe); --write schreibt.
+                                                Kommentare der Datei bleiben, Schlüssel nur als Name.
   python scripts/library.py new "<Arbeitstitel>" [--short K] [--author A] [--create]
                                                 Neues Buch (#38): prüft den Namen und zeigt den
                                                 Branch; mit --create Branch buch/<slug> vom
@@ -208,6 +214,142 @@ def duplicates(book_list):
         if b['slug']:
             seen.setdefault(b['slug'], []).append(b['branch'])
     return {k: v for k, v in seen.items() if len(v) > 1}
+
+
+SITE_REPO = re.compile(r'^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?/[A-Za-z0-9._-]{1,100}$')
+
+
+def own_repo(path='.'):
+    """owner/name des Remotes origin; leer, wenn nicht erkennbar (kein Remote, keine GitHub-Adresse)."""
+    try:
+        url = subprocess.run(['git', '-C', str(path), 'remote', 'get-url', 'origin'],
+                             capture_output=True, text=True).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return ''
+    m = re.search(r'github\.com[:/]+([^/]+)/(.+?)(?:\.git)?$', url)
+    return f'{m.group(1)}/{m.group(2)}' if m else ''
+
+
+def current_branch(cwd=ROOT):
+    """Aktueller Branch im Ordner (leer, wenn nicht erkennbar, z. B. außerhalb eines Git-Repositorys)."""
+    return git('rev-parse', '--abbrev-ref', 'HEAD', cwd=cwd).strip()
+
+
+def book_series(repo=ROOT):
+    """(Serie, Bandnummer) des Buchs im Ordner `repo`; (None, None), wenn es in keiner Reihe steht (#1792).
+
+    Die Reihen liegen auf dem Standard-Branch (`series/`); `series.load_all` liest sie auch von einem Buch-Branch aus.
+    """
+    import series
+    try:
+        return series.of(series.load_all(repo), current_branch(repo))
+    except (OSError, subprocess.SubprocessError):
+        return None, None
+
+
+def effective_site_title(cfg, own=''):
+    """Wirksamer Seitentitel (#1790): public.site_title, sonst der Name des Repositorys, sonst der Titel der Bibliothek.
+    Rückgabe: (Titel, Herkunft als Text)."""
+    pub = (cfg or {}).get('public')
+    wanted = pub.get('site_title') if isinstance(pub, dict) else None
+    if isinstance(wanted, str) and wanted.strip():
+        return wanted.strip(), 'public.site_title'
+    name = (own or '').split('/')[-1]
+    if name:
+        return name, 'Name des Repositorys'
+    return ((cfg or {}).get('project') or {}).get('title') or 'GhostWriter', 'Titel der Bibliothek'
+
+
+def site_repo_problems(cfg, own=''):
+    """`public.site_repo` (#925): Meldungen zu Name und Gebrauch; fehlt die Angabe, ist alles in Ordnung."""
+    pub = (cfg or {}).get('public')
+    value = pub.get('site_repo') if isinstance(pub, dict) else None
+    if value is None:
+        return [], []
+    if isinstance(value, str) and value.strip() != value:
+        return [f'public.site_repo „{value}“ hat Leerzeichen am Rand; die Form ist owner/name ohne Leerzeichen (#1782)'], []
+    if not isinstance(value, str) or not SITE_REPO.match(value) or value.endswith('.git') \
+            or value.split('/', 1)[1] in ('.', '..'):
+        return [f'public.site_repo „{value}“ ist kein Repo-Name der Form owner/name '
+                '(Buchstaben, Ziffern, - im Besitzer; Buchstaben, Ziffern, . _ - im Namen)'], []
+    warnings = []
+    if pub.get('site') is not True:
+        warnings.append(f'public.site_repo {value} gilt nur mit public.site: true')
+    if own and value.lower() == own.lower():
+        warnings.append(f'public.site_repo {value} zeigt auf die Bibliothek selbst: dann erscheint die Seite '
+                        'aus der Bibliothek statt aus einem eigenen Seiten-Repo')
+    return [], warnings
+
+
+SITE_KEYS = ('SITE_DEPLOY_KEY', 'SITE_TOKEN')
+
+
+def public_field_schema(field):
+    """Regel eines Feldes aus dem Block public (schemas/ghostwriter.schema.json); {} ohne lesbares Schema."""
+    try:
+        schema = json.loads((ROOT / 'schemas' / 'ghostwriter.schema.json').read_text(encoding='utf-8'))
+        return schema['properties']['public']['properties'].get(field) or {}
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+
+
+def site_keys(previous=None):
+    """{Secret-Name: True|False|None} für die Schlüssel des Seiten-Repos; None = Stand unbekannt (ohne SECRETS_PRESENT)."""
+    import secret_check
+    present = secret_check.presence()
+    if present is None:
+        return {n: (previous or {}).get(n) for n in SITE_KEYS}
+    return {n: present.get(n) is True for n in SITE_KEYS}
+
+
+def site_state(cfg, own='', previous=None, repo=None):
+    """Zustand der Website in der Bibliothek (#1768): Werte, Vorhandensein der Schlüssel, Befunde.
+
+    Schlüsselwerte werden nie gelesen; `key` nennt nur den Namen des gefundenen Secrets.
+    `repo` (Ordner des Buchs) ergänzt die Reihe und `public.standalone` für die Darstellung als Einzelbuch (#1792).
+    """
+    pub = (cfg or {}).get('public')
+    pub = pub if isinstance(pub, dict) else {}
+    errors, warnings = site_repo_problems(cfg, own=own)
+    known = site_keys(previous)
+    title, title_origin = effective_site_title(cfg, own)
+    ser, volume = book_series(repo) if repo else (None, None)
+    standalone = pub.get('standalone') is True
+    if standalone and ser is None:
+        warnings.append('public.standalone ist gesetzt, dieser Branch gehört aber zu keiner Reihe: er erscheint ohnehin '
+                        'als Einzelbuch im Regal; der Wert wirkt, sobald das Buch Band einer Reihe ist')
+    return {'site': pub.get('site') is True, 'site_repo': str(pub.get('site_repo') or ''),
+            'theme': str(pub.get('theme') or public_field_schema('theme').get('default') or 'neutral'),
+            'site_title': str(pub.get('site_title') or ''),
+            'site_title_effective': title, 'site_title_origin': title_origin,
+            'shelf_sort': str(pub.get('shelf_sort') or (public_field_schema('shelf_sort').get('enum') or ['reihe'])[0]),
+            'standalone': standalone,
+            'series': {'id': ser.get('id', ''), 'title': ser.get('title', ''), 'volume': volume} if ser else None,
+            'search': pub.get('search') is True,
+            'feedback': str(pub.get('feedback') or 'off'),
+            'key': next((n for n in SITE_KEYS if known.get(n)), ''),
+            'keys': {n: known.get(n) for n in SITE_KEYS},
+            'errors': errors, 'warnings': warnings}
+
+
+def site_values(values):
+    """Werte prüfen und für den Block public übersetzen; ValueError nennt den erlaubten Wert."""
+    out = {}
+    for field, value in (values or {}).items():
+        if field == 'site_repo':
+            pattern = public_field_schema('site_repo').get('pattern') or SITE_REPO.pattern
+            if value and (not re.match(pattern, value) or value.endswith('.git')):
+                raise ValueError(f'Seiten-Repo „{value}“ ist kein Name der Form owner/name')
+        elif field in ('theme', 'feedback', 'shelf_sort'):
+            allowed = public_field_schema(field).get('enum') or ()
+            if value not in allowed:
+                raise ValueError(f'{field} „{value}“ ist nicht erlaubt: {", ".join(allowed)}')
+        elif field == 'site_title' and not (value or '').strip():
+            raise ValueError('site_title darf nicht leer sein; ohne Angabe gilt der Name des Repositorys')
+        elif field == 'standalone' and not isinstance(value, bool):
+            raise ValueError(f'standalone „{value}“ ist kein Wahrheitswert: an oder aus')
+        out[field] = value
+    return out
 
 
 def name_check(title_short, book_list, manifest=None):
@@ -531,6 +673,13 @@ def build_library(namespace='refs/remotes/origin', cwd=ROOT, manifest=None, pull
     ser = series_entries(cwd, out)
     if ser:
         data['series'] = ser
+    try:   # Dynamische Sammelbände (#1579): nur wenn das Plugin sammelband eingeschaltet ist
+        import build_collection as gw_collections
+        cols = gw_collections.shelf_entries(cwd)
+        if cols:
+            data['collections'] = cols
+    except Exception:   # noqa: BLE001 – ein kaputter Sammelband verhindert das Regal nicht
+        pass
     return data
 
 
@@ -620,13 +769,23 @@ def set_project_fields(text, fields):
 
 def set_structure_fields(text, fields):
     """Felder im Block structure setzen; fehlende Felder hinter den vorhandenen einfügen (#707)."""
+    return set_block_fields_new(text, 'structure', fields)
+
+
+def set_public_fields(text, fields):
+    """Felder im Block public setzen; fehlt der Block, ihn anlegen (#1768)."""
+    return set_block_fields_new(text, 'public', fields)
+
+
+def set_block_fields_new(text, top, fields):
+    """Felder im Block `top` setzen; fehlt der Block, ihn mit diesen Feldern anlegen."""
     lines = text.splitlines(keepends=True)
-    start = next((i for i, line in enumerate(lines) if re.match(r'^structure:\s*(#.*)?$', line)), None)
+    start = next((i for i, line in enumerate(lines) if re.match(rf'^{re.escape(top)}:\s*(#.*)?$', line)), None)
     if start is None:
         if not fields:
             return text
         body = ''.join(f'  {key}: {json.dumps(value, ensure_ascii=False)}\n' for key, value in fields.items())
-        return text.rstrip('\n') + '\nstructure:\n' + body
+        return text.rstrip('\n') + f'\n{top}:\n' + body
     end = start + 1
     while end < len(lines) and (not lines[end].strip() or re.match(r'^\s', lines[end]) or re.match(r'^-\s', lines[end])):
         end += 1
@@ -801,9 +960,105 @@ def load_manifest():
     return yaml.safe_load((ROOT / MANIFEST).read_text(encoding='utf-8'))
 
 
+def site_command(ap, a):
+    """`site show|set` (#1768): Website der Bibliothek ansehen und einstellen, ohne die Datei von Hand zu ändern.
+
+    Schlüssel werden nur als vorhanden oder fehlend genannt, nie ausgegeben. Je Buch setzt `--standalone`
+    `public.standalone` (#1792): nur für ein Buch, das Band einer Reihe ist.
+    """
+    cfg_file = Path(a.repo, 'ghostwriter.yml')
+    text = cfg_file.read_text(encoding='utf-8') if cfg_file.is_file() else ''
+    cfg = (yaml.safe_load(text) or {}) if text.strip() else {}
+    action = a.title or 'show'
+    if action == 'show':
+        data = site_state(cfg, own=own_repo(a.repo), repo=a.repo)
+        if a.json:
+            print(json.dumps(data, ensure_ascii=False, indent=2))
+        else:
+            if data['key']:
+                key_line = f'{data["key"]} vorhanden'
+            elif any(data['keys'].values()):
+                key_line = 'vorhanden: ' + ', '.join(n for n, v in data['keys'].items() if v)
+            elif all(v is None for v in data['keys'].values()):
+                key_line = 'Stand unbekannt (SECRETS_PRESENT fehlt)'
+            else:
+                key_line = 'kein Schlüssel gefunden: Secret SITE_DEPLOY_KEY (Deploy-Key) oder SITE_TOKEN anlegen'
+            print(f'Website: {"an" if data["site"] else "aus"}')
+            print(f'Seiten-Repo: {data["site_repo"] or "–"}')
+            print(f'Seitentitel: {data["site_title_effective"]} ({data["site_title_origin"]}) · Regal: {data["shelf_sort"]}')
+            print(f'Darstellung: {site_display_text(data)}')
+            print(f'Thema: {data["theme"]} · Suche: {"an" if data["search"] else "aus"} · Rückmeldung: {data["feedback"]}')
+            print(f'Schlüssel: {key_line}')
+            for w in data['warnings']:
+                print(f'⚠ {w}')
+            for e in data['errors']:
+                print(f'✗ {e}')
+        return 1 if data['errors'] else 0
+    if action != 'set':
+        ap.error('site show | site set')
+    values = {}
+    if a.site:
+        values['site'] = a.site == 'an'
+    if a.site_repo is not None:
+        values['site_repo'] = a.site_repo.strip()
+    if a.theme:
+        values['theme'] = a.theme
+    if a.site_title is not None:
+        values['site_title'] = a.site_title.strip()
+    if a.shelf_sort:
+        values['shelf_sort'] = a.shelf_sort
+    if a.search:
+        values['search'] = a.search == 'an'
+    if a.feedback:
+        values['feedback'] = 'issue-form' if a.feedback == 'an' else 'off'
+    if a.standalone:
+        values['standalone'] = a.standalone == 'an'
+    if not values:
+        ap.error('site set braucht mindestens eine Angabe: --site, --site-repo, --site-title, --shelf-sort, '
+                 '--theme, --search, --feedback, --standalone')
+    try:
+        checked = site_values(values)
+    except ValueError as error:
+        print(f'✗ {error}')
+        return 1
+    if checked.get('standalone') is True:
+        ser, volume = book_series(a.repo)
+        if ser is None:
+            print('ⓘ public.standalone gilt nur für ein Buch in einer Reihe: Dieser Branch gehört zu keiner Reihe und '
+                  'erscheint schon als Einzelbuch im Regal; die Bände einer Reihe stehen in series/<ser-id>/series.yml '
+                  'auf dem Standard-Branch. Nichts geändert.')
+            return 1
+        print(f'ⓘ {ser.get("title", ser.get("id", ""))}, Band {volume}: Das Buch bleibt in der Reihe und erscheint auf '
+              'der Website als Einzelbuch.')
+    new = set_public_fields(text, checked)
+    problems, _ = site_repo_problems(yaml.safe_load(new) or {}, own=own_repo(a.repo))
+    if problems:
+        print('✗ ' + '; '.join(problems))
+        return 1
+    if not a.write:
+        sys.stdout.write(new)
+        return 0
+    cfg_file.write_text(new, encoding='utf-8')
+    print('✓ gespeichert: ' + ', '.join(f'{k}: {json.dumps(v, ensure_ascii=False)}' for k, v in checked.items()))
+    print('Commit: Website-Einstellungen der Bibliothek gespeichert')
+    return 0
+
+
+def site_display_text(data):
+    """Darstellung im Regal (#1792) in Worten: Einzelbuch, Band einer Reihe oder keine Reihe."""
+    ser = data.get('series') or {}
+    if data.get('standalone'):
+        if ser:
+            return f'Einzelbuch im Regal (public.standalone); in der Bibliothek weiter Band {ser.get("volume")} der Reihe „{ser.get("title")}“'
+        return 'Einzelbuch im Regal (public.standalone); keine Reihe'
+    if ser:
+        return f'Band {ser.get("volume")} der Reihe „{ser.get("title")}“ (in der Reihenkachel)'
+    return 'Einzelbuch im Regal; keine Reihe'
+
+
 def main(argv):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('cmd', choices=['list', 'name', 'check', 'build', 'new', 'is', 'check-program', 'sessions'])
+    ap.add_argument('cmd', choices=['list', 'name', 'check', 'build', 'new', 'is', 'check-program', 'sessions', 'site'])
     ap.add_argument('title', nargs='?')
     ap.add_argument('--json', action='store_true')
     ap.add_argument('--namespace', default='refs/remotes/origin', help='Git-Namespace der Branches (Tests: refs/heads)')
@@ -816,6 +1071,16 @@ def main(argv):
     ap.add_argument('--create', action='store_true', help='bei new: Branch lokal anlegen und committen')
     ap.add_argument('--series', default='', help='bei new --create: als nächster Band in diese Serie (ser-…, #116)')
     ap.add_argument('--subsections', action='store_true', help='bei new --create: Feingliederung einschalten (Unterabschnitte, ein Medium je Unterabschnitt, #707)')
+    ap.add_argument('--site', choices=['an', 'aus'], help='bei site set: Website veröffentlichen')
+    ap.add_argument('--site-repo', help='bei site set: Seiten-Repo owner/name (leer = Angabe entfernen)')
+    ap.add_argument('--theme', help='bei site set: Thema der Website (Werte aus dem Schema)')
+    ap.add_argument('--site-title', help='bei site set: Seitentitel der Website (leer = Name des Repositorys)')
+    ap.add_argument('--shelf-sort', help='bei site set: Reihenfolge des Regals (Werte aus dem Schema)')
+    ap.add_argument('--search', choices=['an', 'aus'], help='bei site set: Suche auf der Website')
+    ap.add_argument('--feedback', choices=['an', 'aus'], help='bei site set: Rückmeldung als Issue-Formular')
+    ap.add_argument('--standalone', choices=['an', 'aus'],
+                    help='bei site set: Buch auf der Website als Einzelbuch zeigen statt in der Reihenkachel (#1792); nur für ein Buch in einer Reihe')
+    ap.add_argument('--write', action='store_true', help='bei site set: ghostwriter.yml schreiben')
     a = ap.parse_args(argv[1:])
     manifest = load_manifest()
     if a.cmd == 'check-program':
@@ -835,6 +1100,8 @@ def main(argv):
         yes = is_book(a.title or '', cfg, manifest, default_branch(a.repo))
         print(f'{a.title}: {"Buch" if yes else "kein Buch"}')
         return 0 if yes else 1
+    if a.cmd == 'site':
+        return site_command(ap, a)
     pulls = json.loads(Path(a.pulls).read_text(encoding='utf-8')) if a.pulls else None
     if a.cmd == 'sessions':
         print(json.dumps(session_backups(a.namespace, a.repo, pulls), ensure_ascii=False, indent=2))
@@ -895,13 +1162,20 @@ def main(argv):
     dup = duplicates(found)
     for s, br in dup.items():
         print(f'✗ Kurztitel „{s}“ mehrfach: {", ".join(br)} – Auflagen-Tags wären nicht eindeutig')
+    cfg_file = Path(a.repo, 'ghostwriter.yml')
+    cfg = (yaml.safe_load(cfg_file.read_text(encoding='utf-8')) or {}) if cfg_file.is_file() else {}
+    site_errors, site_warnings = site_repo_problems(cfg, own=own_repo(a.repo))
+    for w in site_warnings:
+        print(f'⚠ {w}')
+    for e in site_errors:
+        print(f'✗ {e}')
     if not dup:
         print(f'✓ {len(found)} Bücher, Kurztitel eindeutig')
     import series   # Serien: nur vorhandene Bücher, jedes in höchstens einer Serie (#116)
     ser = series.problems(a.repo, books={b['branch'] for b in found}) if Path(a.repo, 'series').is_dir() else []
     for e in ser:
         print(f'✗ {e}')
-    return 1 if dup or ser else 0
+    return 1 if dup or ser or site_errors else 0
 
 
 if __name__ == '__main__':

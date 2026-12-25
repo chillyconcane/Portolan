@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Außenreede und Kabel.
+Der Abschnitt beschreibt den Ankerplatz vor dem Hafen von Zakynthos und die Einschränkungen durch Kabel und Wasserflugzeuge.
 
 ## Kurzbeschreibung
 
-Außenreede und Kabel.
+Außenreede vor Zakynthos, Kabel, Wasserflugzeug-Betriebsflächen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,9 +24,15 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.11–7.12, S. 123–124: 3 von 3 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst. Belege: Pub. 132 (2020) Abschn. 7.12, S. 123–124. Keine Freigabe.
+
 ## Manuskript
 
-Nordöstlich des nördlichen Wellenbrecherkopfs nennt die NGA etwa 0,5 sm entfernt eine Reede auf 18–22 m. Westlich davon verhindern Unterseekabel das beliebige Verlegen eines Ankerplatzes. In der Hafenanfahrt verzeichnet die NGA-Unterlagen Wasserflugzeugflächen. Nördlich Krioneri ist außerdem eine 1988 gemeldete Stelle mit 4,8 m genannt. Diese ältere Meldung und die ehemaligen Reedegrenzen werden als Quellenstand wiedergegeben, ohne eine heutige Freigabe zu behaupten.
+### Reede vor Zakynthos
+
+Etwa 0,5 sm nordöstlich des Nordwellenbrecherkopfs liegt eine Reede auf 18 bis 22 m, auf der Frachtschiffe über Leichter laden. Westlich dieser Stelle liegen Unterwasserkabel; dort ankert man nicht.
+
+In der Hafenanfahrt liegen zwei Betriebsflächen für Wasserflugzeuge, eine nach Nordnordwest ausgerichtet 0,6 sm vor der Einfahrt, die andere nach Ostnordost 0,5 sm davor. Wer hier ankert oder kreuzt, achtet auf Flugbetrieb.
 
 Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
 

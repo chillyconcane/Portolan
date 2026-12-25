@@ -1,0 +1,53 @@
+bericht: editorial/initialisierung-revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-02-nationalpark-zustaendige-stelle
+  art: fakt
+  schweregrad: wesentlich
+  befund: Zonierung und Ankerregeln im Meeresnationalpark Zakynthos (Laganas) ohne amtliche Karte; nur Verwaltungszuständigkeit
+    belegt.
+  richtung: 'Nachlauf: NECCA bzw. Parkverwaltung Zakynthos, Zonenkarte und Regeln für Yachten.'
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Amtliche Zonenkarte nicht erreichbar (nmp-zak.org gesperrt); Zonen nach Revierangaben im Text 2.2 gekennzeichnet, Wortlaut nicht belegt (Stand 12/2026) (E11)."
+- id: b-002
+  abschnitt: sec-05-02-kyparissia-quellenluecke
+  art: fakt
+  schweregrad: wesentlich
+  befund: Kyparissia ohne Hafenbeschreibung; Pub. 132 beschreibt den Hafen nicht.
+  richtung: 'Nachlauf: amtliche bzw. Hafenquelle (Einfahrt, Tiefen, Liegeplätze).'
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine Hafenquelle für Kyparissia erreichbar; Text 5.2 kennzeichnet nicht belegt (Stand 12/2026) (E11)."
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Zakynthos-Stadt: Yachtliegeplätze und Versorgung ohne Beleg.'
+  richtung: 'Nachlauf: Hafenamt Zakynthos. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.12 nennt Handelskai (500 m, 5 bis 6,7 m) und Hafentiefen von 2 bis 4 m; Yachtliegeplätze und Versorgung stehen nicht darin.'
+  status: entschieden
+- id: b-004
+  abschnitt: sec-03-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Kyllini: Hafentiefen, Liegeplätze und Fährbetrieb ohne Beleg.'
+  richtung: 'Nachlauf: Hafenamt Kyllini. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.13 beschreibt Limin Killinis nur als Kleinfahrzeughafen mit Wellenbrecher und Ankerplatz auf 9 bis 11 m; Hafentiefen, Liegeplätze und Fährbetrieb fehlen.'
+  status: entschieden
+- id: b-005
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Katakolo: Yachtliegeplätze ohne Beleg.'
+  richtung: 'Nachlauf: Hafenquelle. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 132 (2026), Abschn. 7.10 nennt für Katakolo 600 m Handelsliegeplatz mit 3 bis 8 m; Yachtliegeplätze fehlen.'
+  status: entschieden
+- id: b-006
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; Pub. 132 (17. Aufl. 2026) nicht abgeglichen; Feuer 14879 in Pub. 113 unter
+    Korinthos einsortiert.
+  richtung: Nachlauf und Abgleich Pub. 132 (2026).
+  frage: 'Teilweise (23.12.2026): Feuer Nr. 14879 gehört zu Kyllini (Nordmole, Fl G 3 s, 37°56,2′N 21°09,0′E, neben 14878 Südmole 37°56,1′N 21°09,0′E), nicht zum Golf von Korinth; der Auszug des Verzeichnisses führt es unter der Gruppe Korinthiakos Kolpos. Nicht ermittelt: Abgleich mit Pub. 132 (2026) und amtliche Zweitquelle je Abschnitt.'
+  status: entschieden
+  quelle: "Q8.2 24.12.2026: Keine amtliche Zweitquelle je Abschnitt erreichbar; Pub. 132 (2026) und Pub. 113 (2025) bleiben maßgeblich, Zweitquellenlücke nicht belegt (Stand 12/2026) (E11). Feuer 14879: Zuordnung in Pub. 113 unter Korinthos unverändert."

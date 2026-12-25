@@ -17,6 +17,9 @@ Aufrufe:
       --check: nur prüfen, ob die Hüllen dem Stand entsprechen (Handänderung, veraltet).
   python scripts/plugins.py list [<buch>] [--json]
       Eingeschaltete Plugins mit Stand.
+  python scripts/plugins.py library [<bibliothek>] [--core-version X.Y.Z] [--json]
+      Bibliotheksweite Plugins (`level: library`) aus assistant.yml der Bibliothek (Standard-Branch, #1579):
+      eingeschaltet, aus, nicht eingespielt oder fehlerhaft; Mindestversion aus plugin.yml wird geprüft.
   python scripts/plugins.py commands [<buch>] [--language de|en] [--json]
       Befehle und Kürzel der eingeschalteten Plugins (Wiedereinstieg, Befehlsübersicht; #812-a).
   python scripts/plugins.py templates [<buch>] [--for book|section] [--json]
@@ -156,6 +159,8 @@ def check(folder, core=None):
                 errors.append(f'plugin.yml: pdf_styles.{name}: {error}')
     if data.get('data_levels') and 'data' not in kinds:
         errors.append('plugin.yml: data_levels nur mit Art „data“ in kinds')
+    if data.get('level') == 'library' and data.get('data_levels') and 'library' not in data['data_levels']:
+        errors.append('plugin.yml: level „library“ verlangt „library“ in data_levels (#1579)')
     for where, rel in _referenced_files(data):
         if '..' in Path(rel).parts or Path(rel).is_absolute() or '\\' in rel:
             errors.append(f'plugin.yml: {where}: Pfad „{rel}“ liegt nicht im Plugin-Ordner')
@@ -310,6 +315,73 @@ def status(book, core=None):
             pass
         out.append({'name': name, 'state': 'fehlerhaft' if errors else 'ok', 'version': version, 'errors': errors})
     return out
+
+
+# ---------- Bibliotheksweite Plugins (#1579, Stufe 1): Einschaltstelle im Profil der Bibliothek ----------
+
+LIBRARY_PROFILE = 'assistant.yml'
+
+
+def library_entries(library):
+    """{name: {enabled: bool, ...}} aus `plugins` in assistant.yml der Bibliothek; leer, wenn nichts eingetragen ist.
+    Ein Buch schaltet Plugins in `ghostwriter.yml` ein; bibliotheksweite Plugins (`level: library`) gelten für die
+    Standard-Branch-Bibliothek als Ganzes und stehen deshalb im Profil auf dem Standard-Branch."""
+    path = Path(library, LIBRARY_PROFILE)
+    if not path.is_file():
+        return {}
+    try:
+        data = yaml.safe_load(path.read_text(encoding='utf-8')) or {}
+    except yaml.YAMLError:
+        return {}
+    entries = data.get('plugins') if isinstance(data, dict) else None
+    return entries if isinstance(entries, dict) else {}
+
+
+def library_status(library, core=None):
+    """[{name, state, version, errors}] für jedes in assistant.yml eingetragene bibliotheksweite Plugin;
+    state: ok | aus | fehlt | fehlerhaft. `aus` = `enabled` nicht true (Eintrag vorbereitet, aber nicht eingeschaltet).
+    Fehlerhaft ist, was kein bibliotheksweites Plugin ist: falscher Name, `level: book`, Kernversion zu alt."""
+    library = Path(library)
+    if not core:
+        core = core_version(library) if Path(library, 'ghostwriter-manifest.yml').is_file() else core_version()
+    out = []
+    for name, entry in sorted(library_entries(library).items()):
+        if not NAME_RE.fullmatch(str(name)):      # nie einen Pfad aus dem Profil bauen (#812-b)
+            out.append({'name': name, 'state': 'fehlerhaft', 'version': '',
+                        'errors': ['ungültiger Plugin-Name (erlaubt: Kleinbuchstaben, Ziffern, Bindestrich)']})
+            continue
+        if not isinstance(entry, dict) or entry.get('enabled') is not True:
+            out.append({'name': name, 'state': 'aus', 'version': '', 'errors': []})
+            continue
+        folder = library / INSTALL_DIR / name
+        if not (folder / 'plugin.yml').is_file():
+            out.append({'name': name, 'state': 'fehlt', 'version': '',
+                        'errors': [f'{name}: nicht eingespielt (erwartet: {INSTALL_DIR / name})']})
+            continue
+        errors = check(folder, core)
+        data = {}
+        try:
+            data = load(folder) or {}
+        except yaml.YAMLError:
+            pass
+        level = str(data.get('level') or 'book')
+        if level != 'library':
+            errors.append(f'{name}: plugin.yml meldet level „{level}“; in assistant.yml sind nur bibliotheksweite Plugins erlaubt (#1579)')
+        out.append({'name': name, 'state': 'fehlerhaft' if errors else 'ok',
+                    'version': str(data.get('version', '')), 'errors': errors})
+    return out
+
+
+def library_enabled(library, core=None):
+    """[{name, version}] der eingeschalteten, eingespielten und gültigen bibliotheksweiten Plugins, nach Name sortiert."""
+    return [{'name': st['name'], 'version': st['version']} for st in library_status(library, core) if st['state'] == 'ok']
+
+
+def library_wanted(library):
+    """Namen der in assistant.yml eingeschalteten bibliotheksweiten Plugins (`enabled: true`), nach Name sortiert.
+    Unabhängig davon, ob das Programm schon eingespielt ist – der Update-Lauf braucht die Liste zum Einspielen (#1579)."""
+    return sorted(str(name) for name, entry in library_entries(library).items()
+                  if isinstance(entry, dict) and entry.get('enabled') is True and NAME_RE.fullmatch(str(name)))
 
 
 # ---------- Registry (B0, #812): ein Weg zu den eingeschalteten, gültigen Plugins ----------
@@ -1117,6 +1189,10 @@ def main(argv=None):
     p = sub.add_parser('list')
     p.add_argument('book', nargs='?', default='.')
     p.add_argument('--json', action='store_true')
+    p = sub.add_parser('library', help='Eingeschaltete bibliotheksweite Plugins einer Bibliothek (assistant.yml auf dem Standard-Branch, #1579)')
+    p.add_argument('library', nargs='?', default='.')
+    p.add_argument('--core-version', help='Kernversion für die Prüfung (Vorgabe: ghostwriter-manifest.yml des Ordners)')
+    p.add_argument('--json', action='store_true')
     p = sub.add_parser('commands', help='Befehle und Kürzel der eingeschalteten Plugins')
     p.add_argument('book', nargs='?', default='.')
     p.add_argument('--language', choices=('de', 'en'), default='de')
@@ -1136,6 +1212,21 @@ def main(argv=None):
     p.add_argument('--json', action='store_true')
     args = ap.parse_args(argv)
 
+    if args.cmd == 'library':
+        states = library_status(args.library, args.core_version)
+        errors = [e for st in states for e in st['errors']]
+        if args.json:
+            print(json.dumps({'plugins': states, 'errors': errors}, ensure_ascii=False, indent=2))
+            return 1 if errors else 0
+        if not states:
+            print('Keine bibliotheksweiten Plugins eingetragen (assistant.yml → plugins).')
+            return 0
+        for st in states:
+            text = {'ok': 'eingeschaltet', 'aus': 'aus', 'fehlt': 'nicht eingespielt'}.get(st['state'], 'fehlerhaft')
+            print(f'{st["name"]}{" " + st["version"] if st["version"] else ""}: {text}')
+        for e in errors:
+            print(f'  {e}', file=sys.stderr)
+        return 1 if errors else 0
     if args.cmd == 'handover':
         items = handovers(args.book)
         if args.json:

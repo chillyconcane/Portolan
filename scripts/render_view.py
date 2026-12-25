@@ -11,6 +11,8 @@ Aufruf:
   python scripts/render_view.py <projektordner> chapter-edit | section-create | section-reorder <kapitel> [--text]
   python scripts/render_view.py <projektordner> capabilities [--language de|en]
                                      Fähigkeits-Matrix der Chat-Clients als Text (#555, Stufe 1)
+  python scripts/render_view.py <projektordner> website [--text]
+                                     Chat-Menü der Website: wirksamer Seitentitel und je Buch Einzelbuch (#1790, #1792)
 
 Ohne --text wird der Widget-Code ausgegeben: Ladezeile für ghostwriter-ui (fester
 Commit aus templates/ui/ghostwriter-ui.yml) plus GW.render mit den Daten. Mit
@@ -208,6 +210,18 @@ def matter_id(kind):
     return 'mat-' + MATTER[kind][2][:-3]
 
 
+def is_plugin_part(item):
+    """Teil, den ein Plugin liefert (structure.back_matter, kind: plugin, #1825); er hat keine Datei."""
+    return (item or {}).get('kind') == 'plugin'
+
+
+def matter_head(base, item):
+    """Kopf eines Vor-/Nachspannteils; ein Plugin-Teil hat keine Datei und keinen Abschluss."""
+    if is_plugin_part(item):
+        return {'status': 'plugin', 'approvals': {'writing': False, 'section': False}}
+    return section_file(base, item)[0]
+
+
 def matter_items(config, area=None):
     """Teile von Vor- und Nachspann in Buchreihenfolge: [(bereich, eintrag)]; area = 'front' oder 'back'."""
     st = config.get('structure') or {}
@@ -222,7 +236,8 @@ def find_matter(config, key):
     """Eintrag nach Art (dedication), ID (mat-widmung), Dateiname (widmung) oder Titel (Widmung)."""
     k = (key or '').strip().lower()
     for _, item in matter_items(config):
-        if k in (item['kind'], item['id'], item['id'][4:], item['title'].lower(), view_matter_kind(item['kind']).lower()):
+        label = view_matter_kind(item['kind']) if item.get('kind') in MATTER else str(item.get('part') or '')
+        if k in (item['kind'], item['id'], item['id'][4:], item['title'].lower(), label.lower()):
             return item
     return None
 
@@ -1196,6 +1211,11 @@ def checkout_blocks(base, config, chapter_id=None):
 def matter_rows(base, config):
     rows = []
     for area, item in matter_items(config):
+        if is_plugin_part(item):
+            rows.append({'MATTER_ID': item['id'], 'MATTER_KIND': item['kind'], 'MATTER_AREA': area,
+                         'MATTER_TITLE': item['title'], 'MATTER_STATUS': 'plugin',
+                         'MATTER_STALE_TEXT': '', 'MATTER_STALE_HINT': '', 'MATTER_MARKERS': '0'})
+            continue
         head, _, _, ms = section_file(base, item)
         rows.append({'MATTER_ID': item['id'], 'MATTER_KIND': item['kind'], 'MATTER_AREA': area,
                      'MATTER_TITLE': item['title'], 'MATTER_STATUS': head['status'],
@@ -1216,18 +1236,25 @@ def matter_view(base, config, args):
             for kind, (area, title, _) in MATTER.items():
                 i = have.get(kind)
                 parts.append({'PART_KIND': kind, 'PART_TITLE': (i['title'] + (f" ⚠ {view_message('stale_marker')}"
-                                                                              if section_file(base, i)[0].get('stale') else ''))
+                                                                              if matter_head(base, i).get('stale') else ''))
                               if i else view_matter_kind(kind), 'PART_AREA': area,
-                              'PART_ID': i['id'] if i else '', 'PART_STATUS': section_file(base, i)[0]['status'] if i else '',
+                              'PART_ID': i['id'] if i else '', 'PART_STATUS': matter_head(base, i)['status'] if i else '',
                               'PART_HINT': view_labels('MATTER_HINTS')[kind]})
+            for _, i in matter_items(config, 'back'):   # Teile aus Plugins (#1825): kein Formular, kein Abschluss
+                if is_plugin_part(i):
+                    parts.append({'PART_KIND': 'plugin', 'PART_TITLE': i['title'], 'PART_AREA': 'back', 'PART_ID': i['id'],
+                                  'PART_STATUS': 'plugin', 'PART_HINT': view_message('view.matter.plugin_part_hint')})
             return fill('vor-nachspann.html', {'PROJECT_TITLE_SHORT': short}, {'PARTS': parts})
         lines = [view_message('view.matter.front_and_back_matter'), '', view_message('view.matter.part_area_status'), '|---|---|---|']
         for kind, (area, title, _) in MATTER.items():
             i = have.get(kind)
-            state = display_status(section_file(base, i)[0]['status']) if i else view_message('view.matter.not_created')
-            if i and section_file(base, i)[0].get('stale'):   # #510
+            state = display_status(matter_head(base, i)['status']) if i else view_message('view.matter.not_created')
+            if i and matter_head(base, i).get('stale'):   # #510
                 state += f" ⚠ {view_message('stale_marker')}"
             lines.append(f'| {i["title"] if i else view_matter_kind(kind)} | {view_message('view.matter.front_matter') if area == "front" else view_message('view.matter.back_matter')} | {state} |')
+        for _, i in matter_items(config, 'back'):   # Teile aus Plugins (#1825)
+            if is_plugin_part(i):
+                lines.append(f'| {i["title"]} | {view_message('view.matter.back_matter')} | {view_message('view.matter.plugin_part', p_a=i.get("plugin") or "", p_b=i.get("part") or "")} |')
         lines += ['', view_message('view.matter.only_approved_parts_enter_an_edition_you'), '', '---']
         items = [(i['title'], view_message('view.matter.open')) for _, i in matter_items(config)]
         items += [(f'+ {view_matter_kind(kind)}', view_message('view.matter.create')) for kind, (_, title, _) in MATTER.items() if kind not in have]
@@ -1237,6 +1264,11 @@ def matter_view(base, config, args):
     if not item:
         have = ', '.join(i['title'] for _, i in matter_items(config)) or view_message('view.matter.none')
         return (view_message('view.matter.the_book_does_not_yet_contain_available', p_a=args.where, p_b=have))
+    if is_plugin_part(item):   # Teil aus einem Plugin (#1825): Text kommt vom Plugin, kein Manuskript, keine Freigabe
+        return '\n'.join([f'### 📜 {item["title"]}', f'{view_message("view.matter.back_matter")} · '
+                           + view_message('view.matter.plugin_part', p_a=item.get('plugin') or '', p_b=item.get('part') or ''),
+                           '', view_message('view.matter.plugin_part_hint'), '', '---',
+                           menu([('Ü', view_message('view.matter.back_to_overview'))])]) + '\n'
     head, goal, _, ms = section_file(base, item)
     kind = item['kind']
     area = view_message('view.matter.front_matter') if MATTER[kind][0] == 'front' else view_message('view.matter.back_matter')
@@ -1860,7 +1892,7 @@ def project_view(base, config, args):
             items.append(('S', f'Serie „{ser["title"]}“'))
         items += [(ANALYSIS_KEY.get(a['A_KIND'], 'AN'), f'{a["A_TEXT"].split(" vom ")[0]} aus dem Hintergrundlauf') for a in analyses]
         items += [(m['MATTER_TITLE'], 'öffnen') for m in front + back]
-        items += [('D', 'KI-Dienste'), ('P', 'Projektdaten bearbeiten'), ('N', 'Neues Kapitel'), ('R', 'Kapitelreihenfolge'),
+        items += [('D', 'KI-Dienste'), ('P', 'Buchdaten bearbeiten'), ('N', 'Neues Kapitel'), ('R', 'Kapitelreihenfolge'),
                   ('V', 'Vor- und Nachspann'), ('FI', f'Figuren ({n_chars})' if n_chars else 'Figuren'), ('FV', '👤 Figuren aus dem Text vorschlagen'),
                   ('A', 'Neue Auflage'), ('E', 'Einstellungen')]
         lines += [menu(items)]
@@ -2211,7 +2243,7 @@ def project_values(config):
 def project_edit_view(base, config, args):
     values = project_values(config)
     if args.text:
-        return '\n'.join(['### 📝 Projektdaten bearbeiten', ''] + field_table([
+        return '\n'.join(['### 📝 Buchdaten bearbeiten', ''] + field_table([
             ('Titel', values['PROJECT_TITLE']), ('Untertitel', values['PROJECT_SUBTITLE']), ('Kurztitel', values['PROJECT_TITLE_SHORT']),
             ('Autor', values['PROJECT_AUTHOR']), ('Kurzbeschreibung', values['PROJECT_DESCRIPTION_SHORT']),
             ('Beschreibung', values['PROJECT_DESCRIPTION']), ('Sprache', values['PROJECT_LANGUAGE']),
@@ -2564,6 +2596,8 @@ def approval_view(base, config, args, kind):
             effect = view_message('the_chapter_becomes_approved_you_confirm_the_assembled_chapter_in_this_version')
     else:
         item = None if re.fullmatch(r'\d+\.\d+', args.where or '') else find_matter(config, args.where)
+        if item and is_plugin_part(item):   # Plugin-Teil (#1825): kein Manuskript, keine Freigabe
+            raise SystemExit(view_message('view.matter.plugin_part', p_a=item.get('plugin') or '', p_b=item.get('part') or ''))
         if item:   # Vor- oder Nachspann (#57): Schreibfreigabe und Freigabe des Teils wie bei einem Abschnitt
             sec, ch, c, s_ = item, {'status': '', 'path': ''}, 0, 0
             head, goal, summary, ms = section_file(base, item)
@@ -2832,7 +2866,7 @@ TYPESETTING_DEFAULT = {'page_size': 'a5', 'font': 'serif', 'font_size': 11, 'tit
                       'hyphenation': True, 'chapter_start': 'any', 'running_heads': 'sections',
                       'page_numbers': 'header', 'initials': False, 'formats': ['pdf', 'docx', 'epub'],
                       'glossary_marks': 'arrow', 'title_style': 'classic', 'proof_mark': 'line',
-                      'pdf_cover': 'proof'}
+                      'pdf_cover': 'proof', 'number_headings': True}
 # Werte → deutsche Bezeichnung (Formular „Ausgabe“, Textfassung)
 OUTPUT_LABELS = {
     'page_size': ('Seitenformat', {'a6': 'A6 (10,5 × 14,8 cm)', 'a5': 'A5 (14,8 × 21 cm)', '12x19': '12 × 19 cm', '13.5x21.5': '13,5 × 21,5 cm', 'a4': 'A4'}),
@@ -2876,6 +2910,12 @@ RULE_GROUPS = {'facts': 'Stufe Faktentreue', 'creativity': 'Stufe Kreativität u
 RULE_LEVELS = {'nonfiction': 'Sachbuch', 'fiction': 'Erzählung', 'careful': 'Zurückhaltend', 'balanced': 'Ausgewogen', 'free': 'Frei',
                'strict': 'Streng', 'quick': 'Zügig'}
 FC_TEXT = {'disabled': 'aus', 'optional': 'optional', 'requested': 'angefordert'}
+
+
+def number_headings(config):
+    """Nummer in Abschnitts- und Kapitelüberschriften (#1400): `typesetting.number_headings`, Vorgabe `true`.
+    `false` lässt sie in Vorlage, Website, Auflage und beim Neuschreiben weg; Abschnitts-ID und Listen behalten sie."""
+    return (config.get('typesetting') or {}).get('number_headings') is not False
 
 
 def chapter_number(config, where):
@@ -3573,12 +3613,20 @@ def library_view(base, config, args):
             out += ['*Hier steht noch kein Buch.*']
         if empty_series:
             out += ['', 'Serien ohne Band: ' + ', '.join(f'„{s["S_TITLE"]}“ (`{s["S_KEY"]}`)' for s in empty_series)]
+        cols = data.get('collections') or []
+        if cols:   # Dynamische Sammelbände (#1579): Verweise auf Quellbücher, kein eigener Branch
+            out += ['', '**Sammelbände** (Plugin sammelband, Verweise auf Quellbücher)']
+            for c in cols:
+                ed = c.get('latest_edition')
+                stand = 'letzte Auflage der Quellbücher' if c.get('source') == 'edition' else 'aktueller Quellstand'
+                out.append(f'- **{c.get("title") or c.get("slug")}** · {c.get("parts", 0)} Teile · Stand: {stand}'
+                           + (f' · Auflage {ed["number"]}' if ed else ' · noch keine Auflage'))
         items = ([('1' if len(rows) == 1 else f'1–{len(rows)}', 'Buch öffnen')] if rows else [])
         if editions:
             items.append((edition_keys(editions), view_message('library.edition_open')))
         if ser:
             items.append(('S1' if len(ser) == 1 else f'S1–S{len(ser)}', 'Serie öffnen'))
-        items += [('N', 'Neues Buch'), ('NS', 'Neue Serie'), ('D', 'Daten')]
+        items += [('N', 'Neues Buch'), ('NS', 'Neue Serie'), ('D', 'Daten'), ('W', 'Website: Seitentitel und Einzelbuch')]
         out += ['', '---', menu(items)]
         return '\n'.join(out) + '\n'
     blocks = {'BOOKS': rows}
@@ -3624,6 +3672,59 @@ def library_slice(wanted, values, blocks, rows, editions, empty_series):
 
 
 SERIES_KIND_DE = {'continuous': 'durchgehende Handlung', 'standalone': 'eigenständige Bände'}
+
+
+def book_standalone(base, branch, namespace='refs/remotes/origin'):
+    """`public.standalone` eines Buchs (#1792) aus der ghostwriter.yml seines Branches; False, wenn nicht lesbar."""
+    for ref in (f'{namespace}/{branch}', branch):
+        shown = subprocess.run(['git', '-C', str(base), 'show', f'{ref}:ghostwriter.yml'], capture_output=True, text=True)
+        if shown.returncode != 0:
+            continue
+        try:
+            pub = (yaml.safe_load(shown.stdout) or {}).get('public')
+        except yaml.YAMLError:
+            return False
+        return isinstance(pub, dict) and pub.get('standalone') is True
+    return False
+
+
+def website_view(base, config, args):
+    """Chat-Menü „Website“ (#1790, #1792): wirksamer Seitentitel der Bibliothek und je Buch die Darstellung als
+    Einzelbuch im Regal. Nur Text; gespeichert wird mit `library.py site set` (der Assistent führt den Befehl aus)."""
+    import library
+    pub = config.get('public') if isinstance(config.get('public'), dict) else {}
+    title, origin = library.effective_site_title(config, args.repo if getattr(args, 'repo_known', True) else '')
+    data = library_data(base, args)
+    books = data.get('books') or []
+    series = {s['id']: s for s in library_series(base, data)}
+    shelf = pub.get('shelf_sort') or 'reihe'
+    out = ['### 🌐 Website', '',
+           f'{repo_label(args)} · Website: {"an" if pub.get("site") is True else "aus"} · '
+           f'Seiten-Repo: {pub.get("site_repo") or "–"} · Regal: {shelf}', '',
+           f'**Seitentitel:** {title} ({origin})', '',
+           'Der Seitentitel gilt für die ganze Bibliothek; leer gilt der Name des Repositorys. '
+           'Ob ein Buch einer Reihe in der Reihenkachel oder als Einzelbuch erscheint, gilt je Buch; '
+           'in der Bibliothek bleibt es in beiden Fällen Band seiner Reihe.', '']
+    rows, items = [], []
+    for i, b in enumerate(books, start=1):
+        ser = series.get(b.get('series') or '')
+        vol = b.get('volume') or 0
+        series_text = f'{ser["title"]}, Band {vol}' if ser else 'keine Reihe'
+        standalone = book_standalone(base, b['branch']) if ser else False
+        shown = 'Einzelbuch' if standalone else ('Reihenkachel' if ser else 'Einzelbuch')
+        rows.append(f'| {i} | **{b.get("title") or b.get("title_short") or b["branch"]}** | {series_text} | {shown} |')
+        if ser:
+            if standalone:
+                items.append((f'Reihe {i}', 'wieder in die Reihenkachel'))
+            else:
+                items.append((f'Einzelbuch {i}', 'als Einzelbuch im Regal zeigen'))
+    if rows:
+        out += ['| # | Buch | Reihe | Regal |', '|--:|---|---|---|'] + rows + ['']
+    else:
+        out += ['*Hier steht noch kein Buch.*', '']
+    out += ['---', menu([('Seitentitel: <Titel>', 'Seitentitel setzen; `Seitentitel: leer` = Name des Repositorys')]
+                        + items + [('W', 'neu laden'), ('Ü', 'Bücherregal')])]
+    return '\n'.join(out) + '\n'
 
 
 def find_series(base, data, key):
@@ -4218,6 +4319,41 @@ def anecdotes_view(base, config, args):
     return '\n'.join(out) + '\n'
 
 
+TALK_FIELD_LABELS = {'traits': ('Eigenschaften', 'Traits'), 'voice': ('Sprechweise', 'Voice'), 'short': ('Ein Satz', 'One sentence'),
+                      'appearance': ('Aussehen', 'Appearance'), 'age': ('Alter', 'Age'), 'description': ('Beschreibung', 'Description'),
+                      'notes': ('Notizen', 'Notes'), 'relation': ('Beziehung', 'Relationship')}
+TALK_FUND_KINDS = {'anekdote': ('Anekdote', 'Anecdote'), 'eigenschaft': ('Figur-Eigenschaft', 'Character trait'),
+                   'chronologie': ('Chronologie', 'Chronology'), 'widerspruch': ('Widerspruch', 'Contradiction'),
+                   'recherche': ('Recherche', 'Research')}
+TALK_FUND_TARGETS = {'anekdoten/': ('anekdoten/', 'anekdoten/'),
+                     'story/timeline.yml': ('story/timeline.yml (Vorschlag)', 'story/timeline.yml (suggestion)'),
+                     'widerspruch': ('Widerspruchsnotiz', 'contradiction note'), 'recherche': ('recherche/', 'recherche/')}
+
+
+def fund_values(fund, item, en):
+    """Fundstück der Phase `fund` (#1508): Art, Ziel, Quelle und der vom Assistenten extrahierte, im Formular änderbare Inhalt.
+    Geschrieben wird nichts; die Entscheidung des Autors kommt als Nachricht der Karte zurück."""
+    from datetime import date
+    fund = fund or {}
+    kind = str(fund.get('kind') or 'anekdote')
+    if kind not in TALK_FUND_KINDS:
+        raise SystemExit(f'fund.kind: {", ".join(TALK_FUND_KINDS)}')
+    default = {'anekdote': 'anekdoten/', 'eigenschaft': '', 'chronologie': 'story/timeline.yml',
+               'widerspruch': 'widerspruch', 'recherche': 'recherche/'}[kind]
+    target = str(fund.get('target') or default)
+    if target in TALK_FUND_TARGETS:
+        target_text = TALK_FUND_TARGETS[target][1 if en else 0]
+    elif target in TALK_FIELD_LABELS:
+        target_text = TALK_FIELD_LABELS[target][1 if en else 0]
+    else:
+        target_text = target or ('field of the character' if en else 'Feld der Figur')
+    name = item['name'] if item else ''
+    source = str(fund.get('source') or (f'Conversation with {name}, {date.today():%d.%m.%Y}' if en else
+                                        f'Gespräch mit {name}, {date.today():%d.%m.%Y}'))
+    return {'FUND_KIND': kind, 'FUND_KIND_TEXT': TALK_FUND_KINDS[kind][1 if en else 0], 'FUND_TARGET': target,
+            'FUND_TARGET_TEXT': target_text, 'FUND_SOURCE': source, 'FUND_TEXT': str(fund.get('text') or '')}
+
+
 def character_talk_view(base, config, args):
     """Steuerkarte für das Figurengespräch (#431, Vorlage figurengespraech): Start, Knöpfe während des Gesprächs, Karte „Erkenntnisse“.
     Aufruf `character-talk [<Figur>] [--draft {phase, until, insights:[{field, text}]}]`. Nur lesend; die Antworten der Figur stehen
@@ -4229,8 +4365,8 @@ def character_talk_view(base, config, args):
         draft = read_json_arg(raw)
     en = UI.get('language') == 'en'
     phase = draft.get('phase') or ('active' if args.where else 'start')
-    if phase not in ('start', 'active', 'insights'):
-        raise SystemExit('phase: start, active oder insights')
+    if phase not in ('start', 'active', 'insights', 'fund'):
+        raise SystemExit('phase: start, active, insights oder fund')
     items = character_items(config)
     figures = []
     for i in items:
@@ -4258,9 +4394,7 @@ def character_talk_view(base, config, args):
                          f'{plural(len(events), "Ereignis", "Ereignisse")} ({sure} belegt, {near} angenähert)') if events else \
                         ('no events up to here' if en else 'keine Ereignisse bis hierher')
     insights = []
-    labels = {'traits': ('Eigenschaften', 'Traits'), 'voice': ('Sprechweise', 'Voice'), 'short': ('Ein Satz', 'One sentence'),
-              'appearance': ('Aussehen', 'Appearance'), 'age': ('Alter', 'Age'), 'description': ('Beschreibung', 'Description'),
-              'notes': ('Notizen', 'Notes'), 'relation': ('Beziehung', 'Relationship')}
+    labels = TALK_FIELD_LABELS
     head = character_file(base, item)[0] if item else {}
     for n, ins in enumerate(draft.get('insights') or []):
         field = str(ins.get('field') or '')
@@ -4269,10 +4403,13 @@ def character_talk_view(base, config, args):
         cur = head.get(field)
         cur = ', '.join(cur) if isinstance(cur, list) else ('' if cur is None else str(cur))
         insights.append({'I_IDX': n, 'I_FIELD': field, 'I_FIELD_TEXT': labels[field][1 if en else 0], 'I_TEXT': str(ins.get('text') or ''), 'I_CURRENT': cur or '–'})
+    fund = fund_values(draft.get('fund'), item, en)
+    values = {'TALK_PHASE': phase, 'TALK_FIGURE_ID': item['id'] if item else '', 'TALK_FIGURE_NAME': item['name'] if item else '',
+              'TALK_PORTRAIT': next((f['F_PORTRAIT'] for f in figures if item and f['F_ID'] == item['id']), ''),
+              'TALK_UNTIL': until, 'TALK_UNTIL_TEXT': until_text, 'TALK_KNOWLEDGE_TEXT': knowledge,
+              'TALK_EVAL': '1' if draft.get('eval') else '', 'TALK_SAVE': '1' if draft.get('save') else '',
+              'TALK_TAKE': '1' if draft.get('take') else '', **fund}
     if not args.text:
-        values = {'TALK_PHASE': phase, 'TALK_FIGURE_ID': item['id'] if item else '', 'TALK_FIGURE_NAME': item['name'] if item else '',
-                  'TALK_PORTRAIT': next((f['F_PORTRAIT'] for f in figures if item and f['F_ID'] == item['id']), ''),
-                  'TALK_UNTIL': until, 'TALK_UNTIL_TEXT': until_text, 'TALK_KNOWLEDGE_TEXT': knowledge}
         return fill('figurengespraech.html', values, {'FIGURES': figures, 'PLACES': places, 'INSIGHTS': insights})
     name = item['name'] if item else ''
     if phase == 'start':
@@ -4285,12 +4422,24 @@ def character_talk_view(base, config, args):
         out = [('### 💬 Conversation with ' if en else '### 💬 Gespräch mit ') + name, f'{"Knowledge up to" if en else "Wissensstand bis"}: {until_text}' + (f' · {knowledge}' if knowledge else ''), '',
                ('The conversation runs in the chat. Controls: `End conversation` · `Change position: until <place>` · `Talk to <Name> until <place>` (switch character).' if en else
                 'Das Gespräch läuft im Chat. Steuerung: `Gespräch beenden` · `Stelle ändern: bis <Stelle>` · `Figurengespräch <Name> bis <Stelle>` (Figur wechseln).')]
+    elif phase == 'fund':
+        out = [('### 💬 Finding from the conversation with ' if en else '### 💬 Fundstück aus dem Gespräch mit ') + name, '',
+               ('%s: %s · %s: %s' % ('Kind' if en else 'Art', fund['FUND_KIND_TEXT'], 'Target' if en else 'Ziel', fund['FUND_TARGET_TEXT'])), '',
+               fund['FUND_TEXT'] or ('(no content)' if en else '(kein Inhalt)'), '',
+               f'{("Source" if en else "Quelle")}: {fund["FUND_SOURCE"]}', '',
+               ('1 Apply · 2 Keep in conversation only · 3 Later · 4 Discard' if en else
+                '1 Übernehmen · 2 Nur im Gespräch lassen · 3 Später · 4 Verwerfen'), '',
+               ('Only "Apply" writes anything.' if en else 'Nur „Übernehmen“ schreibt etwas.')]
     else:
-        out = [('### 💬 Insights from the conversation with ' if en else '### 💬 Erkenntnisse aus dem Gespräch mit ') + name, '',
-               ('Suggestions only: nothing is applied. Reply with the numbers to apply, then confirm.' if en else
-                'Nur Vorschläge, nichts ist übernommen. Mit den Nummern antworten, die übernommen werden sollen, danach bestätigen.'), '']
+        out = [('### 💬 Results of the conversation with ' if en else '### 💬 Ausbeute aus dem Gespräch mit ') + name, '',
+               ('Two independent options, nothing is checked: **Save conversation** (session hand-over as branch/PR, the next session continues '
+                'at character and place) and **Apply insights** (writes only the checked fields into the character profile).' if en else
+                'Zwei unabhängige Optionen, nichts ist vorangehakt: **Gespräch sichern** (Sitzungssicherung als Branch/PR, die nächste Sitzung setzt '
+                'an Figur und Stelle fort) und **Erkenntnisse übernehmen** (schreibt nur die angekreuzten Felder ins Figurenprofil).'), '']
         out += [f'{n + 1}. {i["I_FIELD_TEXT"]}: {i["I_TEXT"]} ({"so far" if en else "bisher"}: {i["I_CURRENT"]})' for n, i in enumerate(insights)] or \
                [('No insights to apply.' if en else 'Keine Erkenntnisse zum Übernehmen.')]
+        out += ['', ('Reply with the numbers and the options (e.g. "1 and 2, insights only"); without a choice nothing is saved and nothing is applied.'
+                     if en else 'Mit den Nummern und den Optionen antworten (z. B. „1 und 2, nur Erkenntnisse“); ohne Auswahl wird nichts gesichert und nichts übernommen.')]
     return '\n'.join(out) + '\n'
 
 
@@ -4868,7 +5017,7 @@ def resolve_repo(base, args):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('project')
-    ap.add_argument('view', choices=['project', 'chapter', 'section', 'matter', 'characters', 'images', 'library', 'data', 'series', 'timeline', 'map', 'notes-review', 'settings-overview', 'queue', 'checkin', 'capabilities', 'variants'] + list(FORMS))
+    ap.add_argument('view', choices=['project', 'chapter', 'section', 'matter', 'characters', 'images', 'library', 'data', 'series', 'timeline', 'map', 'notes-review', 'settings-overview', 'queue', 'checkin', 'capabilities', 'variants', 'website'] + list(FORMS))
     ap.add_argument('where', nargs='?')
     ap.add_argument('--text', action='store_true')
     ap.add_argument('--scheibe', help='bei project, library, chapter (Widget): nur diese Scheibe ausgeben (#674): kopf, kapitel:N | buch:N | abschnitt:N, ende; „liste“ nennt sie alle')
@@ -5013,6 +5162,8 @@ def main():
     elif args.view == 'capabilities':   # Fähigkeits-Matrix der Chat-Clients (#555, Stufe 1): nur Text
         import client_capabilities
         out = client_capabilities.text_view(language)
+    elif args.view == 'website':   # Chat-Menü der Website (#1790, #1792): Seitentitel und Einzelbuch, nur Text
+        out = website_view(base, config, args)
     elif args.view == 'variants':   # Varianten eines Abschnitts oder Kapitels (#646): nur Text
         import variants
         out = variants.text_view(base, config, args.where, language)

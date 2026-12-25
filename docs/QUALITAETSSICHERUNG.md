@@ -95,6 +95,10 @@ Die gepflegte Liste mit Erkennungsmustern für Deutsch und Englisch steht in [`t
 
 Die Regel steht in allen Anweisungen, mit denen GhostWriter eine KI Buchtext formulieren oder prüfen lässt: `CLAUDE.md`, `AGENTS.md`, `START.md` (Grundregeln, Schreiben, Kapitelüberarbeitung) und der daraus erzeugte Einstieg samt Open-WebUI-Einstieg sowie die Chat-Analysen „Klappentext“ und „Sprache“. Die Hintergrundanalysen Figuren, Kurzbeschreibungen, Stilprofil, Schauplätze, Zeitleiste, Widersprüche und Spannung/Tempo werten nur aus und formulieren keinen Buchtext; sie bekommen die Regel nicht.
 
+## KI-Kennzeichnung am Commit (#1828)
+
+Jede Änderung am Buchtext nennt im Commit-Text `KI: <dienst-modell>` und `KI-Art: korrektur|sprache|inhalt|bild` (Regel und Schreibweise: `START.md`, „Schreiben ins Repository“, „KI-Kennzeichnung am Commit“). Die Zeilen sagen dem Verlag und dem Entstehungsprotokoll, ob eine KI nur geprüft oder Text erzeugt hat und womit. Eine Handänderung ohne KI steht mit `KI: keine`; kennt der Assistent sein Modell nicht, schreibt er `KI: unbekannt` und rät nicht. Fehlende Zeilen in älteren Commits sind kein Prüffehler und werden nicht nachgetragen. Die Kennzeichnung ändert nichts an der redaktionellen Prüfung oder an einer Freigabe.
+
 ## Neues Material und Erkenntnis-Abgleich
 
 Für nachgereichte Anekdoten, Notizen, Quellen und Erkenntnisse gilt
@@ -187,7 +191,32 @@ Jede dokumentierte Prüfung enthält mindestens:
 
 Ein Abschnitt oder Kapitel darf nicht als redaktionell bestanden bezeichnet werden, solange blockierende oder wesentliche ungelöste Probleme bestehen. Ein positives Prüfergebnis setzt die formale GhostWriter-Freigabe nicht automatisch.
 
-Gespeicherte Prüfungen kommen zusätzlich ins Prüfprotokoll `editorial/checks.yml` (#331, `scripts/checks.py record`, Felder in [DATA-MODEL](DATA-MODEL.md#prüfprotokoll-331)): Prüfart `quality_correction` für Qualitätskorrekturen, die Lektoratsarten wie in der [Lektoratsanleitung](LEKTORAT.md). Die Ansichten zeigen daraus Tags; ein Tag ist keine Freigabe. Jeder Eintrag bekommt `--notes <n>` mit der Zahl der offenen Hinweise (0, wenn keine offen sind); die Projektübersicht zeigt sie je Kapitel (#362). Die Textfassung der Projektübersicht nennt unter **Handlungsbedarf** (#538) nur, was jetzt zu tun ist: je Kapitel nicht bestandene Prüfungen, Prüfungen mit seit der Prüfung geändertem Text (Stern im Tag) und offene Hinweise; ein buchweiter Eintrag, dessen Text sich seit der Prüfung in einem Abschnitt geändert hat, erscheint als **„Buch neu prüfen (<Prüfart>)“**; ohne Bedarf entfällt die Zeile. Die Kopfzeile „Letzte Prüfungen“ erscheint nur noch in der Darstellung „erweitert“. Die Prüfhistorie bleibt in den Prüfdetails und der Kapitelansicht. Ein Tag zeigt nur den letzten Stand je Prüfart; ältere Läufe stehen in Kapitelansicht und Abschnittsformular unter „Frühere Prüfungen“ (#340). Berichte aus der Zeit vor dem Prüfprotokoll listet `scripts/checks.py import <buch>` als Vorschlag zum Nachtragen; eingetragen wird erst mit `--apply` und ohne erfundene Ergebnisse (sonst „Ergebnis unbekannt“). Vor dem Eintragen jede Vorschlagszeile mit dem Bericht vergleichen, denn eingetragene Werte lassen sich nicht mehr ändern: einzelne Berichte mit `--skip <bericht>` auslassen, Umfang oder Ergebnis mit `--only <bericht> --scope … --result …` berichtigen (#347). Nicht erkannte Berichte von Hand mit `record … --report <bericht> --date <tag>` nachtragen: Mit einem Datum vor heute bekommt der Eintrag keinen Fingerabdruck des heutigen Stands (#344). Eine fehlende Uhrzeit ergänzt `checks.py set <buch> pr-NNN --time HH:MM` (#345).
+Gespeicherte Prüfungen kommen zusätzlich ins Prüfprotokoll `editorial/checks.yml` (#331, `scripts/checks.py record`, Felder in [DATA-MODEL](DATA-MODEL.md#prüfprotokoll-331)): Prüfart `quality_correction` für Qualitätskorrekturen, die Lektoratsarten wie in der [Lektoratsanleitung](LEKTORAT.md). Die Ansichten zeigen daraus Tags; ein Tag ist keine Freigabe. Jeder Eintrag bekommt `--notes <n>` mit der Zahl der offenen Hinweise (0, wenn keine offen sind); die Projektübersicht zeigt sie je Kapitel (#362). Die Textfassung der Projektübersicht nennt unter **Handlungsbedarf** (#538) nur, was jetzt zu tun ist: je Kapitel nicht bestandene Prüfungen, Prüfungen mit seit der Prüfung geändertem Text (Stern im Tag) und offene Hinweise; ein buchweiter Eintrag, dessen Text sich seit der Prüfung in einem Abschnitt geändert hat, erscheint als **„Buch neu prüfen (<Prüfart>)“**; ohne Bedarf entfällt die Zeile. Die Projektübersicht der Web-App zeigt denselben Handlungsbedarf und dieselben offenen Hinweise aus dem Prüfprotokoll; sie berechnet sie mit denselben Regeln und erfindet keine Zahl, wenn `notes` fehlt (#1035, Stufe 1). Die Kopfzeile „Letzte Prüfungen“ erscheint nur noch in der Darstellung „erweitert“. Die Prüfhistorie bleibt in den Prüfdetails und der Kapitelansicht. Ein Tag zeigt nur den letzten Stand je Prüfart; ältere Läufe stehen in Kapitelansicht und Abschnittsformular unter „Frühere Prüfungen“ (#340). Berichte aus der Zeit vor dem Prüfprotokoll listet `scripts/checks.py import <buch>` als Vorschlag zum Nachtragen; eingetragen wird erst mit `--apply` und ohne erfundene Ergebnisse (sonst „Ergebnis unbekannt“). Vor dem Eintragen jede Vorschlagszeile mit dem Bericht vergleichen, denn eingetragene Werte lassen sich nicht mehr ändern: einzelne Berichte mit `--skip <bericht>` auslassen, Umfang oder Ergebnis mit `--only <bericht> --scope … --result …` berichtigen (#347). Nicht erkannte Berichte von Hand mit `record … --report <bericht> --date <tag>` nachtragen: Mit einem Datum vor heute bekommt der Eintrag keinen Fingerabdruck des heutigen Stands (#344). Eine fehlende Uhrzeit ergänzt `checks.py set <buch> pr-NNN --time HH:MM` (#345).
+
+## Nachprüfung als Gruppe (#1035, Stufe 2)
+
+Nach einer Korrektur ist selten nur eine Prüfart betroffen. Die Kapitelansicht der Web-App bündelt deshalb, was jetzt fällig ist, zu **einer Nachprüfung**: ein Lesedurchgang, je Prüfart ein Eintrag.
+
+- **Fällig** ist eine Prüfart, wenn ihr Text seit der Prüfung geändert ist oder sie nicht bestanden hat. Maßgeblich sind allein die Fingerabdrücke im Prüfprotokoll (`stateOf`, wie `scripts/checks.py`); „Stand unbekannt“ zählt nicht als fällig, und ohne Prüfeintrag gibt es keine Nachprüfung (dann fehlt die erste Prüfung).
+- **Gebündelt** werden Sprache, Schlusskorrektur, Qualität und Buchgedächtnis. Hat sich Text geändert, gehören Schlusskorrektur und Qualität dazu, auch wenn dafür noch kein Eintrag steht ([Lektoratsanleitung](LEKTORAT.md), Schritt 6); ist eine davon schon aktuell, wird sie nicht wiederholt.
+- **Eigene Schritte** sind Strukturlektorat und Analysen. Sie stehen daneben, werden nicht mitgezählt und nicht ersetzt.
+- Die Gruppe nennt Prüfarten, betroffene Abschnitte und Grund. „Für den Chat merken“ füllt die [Merkliste](BEDIENGLOSSAR.md#merkliste) mit der Handliste vor.
+- **Eingetragen wird nichts von selbst.** Erst der Durchgang und danach `checks.py record` je Prüfart schreiben den Stand; der Klick merkt nur vor. Ein Prüfabschluss ist keine Autorenfreigabe.
+
+### Testkapitel-Durchlauf
+
+Der Weg von der Recherche bis zur Entscheidung über den Abschluss lässt sich an einem Testkapitel durchspielen; `apps/web/tests/testkapitel-durchlauf.test.cjs` geht ihn Schritt für Schritt durch:
+
+1. Recherche und Manuskript stehen, geprüft ist nichts: keine Nachprüfung, kein erfundener Bedarf.
+2. Struktur- und Sprachlektorat sind eingetragen und aktuell: nichts zu tun.
+3. Ein Hinweis ist erledigt, der Text von Abschnitt 1.2 hat sich geändert: die Gruppe nennt Sprache, Schlusskorrektur und Qualität für 1.2; die überholte Strukturprüfung steht als eigener Schritt.
+4. „Für den Chat merken“ füllt nur die Merkliste; das Prüfprotokoll bleibt unverändert.
+5. Nachprüfung gelesen und eingetragen: der Durchgang ist erledigt, Schlusskorrektur und Qualität werden nicht erneut verlangt; offen bleibt die Strukturprüfung.
+6. Strukturprüfung nicht bestanden: eigener Schritt, kein Durchgang.
+7. Strukturlektorat nachgeholt: alles aktuell.
+8. Altbestand ohne Fingerabdruck: „Stand unbekannt“, keine Behauptung und kein Bedarf.
+
+Die Nachprüfung ersetzt keine Prüfung und keine Freigabe: Sie zeigt nur, was nach den vorhandenen Einträgen zu tun ist.
 
 ## Individuelles Buchprofil
 
@@ -282,6 +311,17 @@ Der Benutzer kann den Antwortmodus jederzeit im Chat umschalten:
 **„Kurz und klar an“ / „Kurz und klar aus“ (#698):** Antwortstil, unabhängig vom Antwortmodus: Ergebnis zuerst, höchstens 3–5 Punkte, eine Frage als Auswahl, Entscheidungen einzeln, eine eigene Zeile „👉 Du: …“, Alltagssprache, bei Recherchen die Empfehlung zuerst. Der Ablauf steht im Skill `ghostwriter-kurz-und-klar` (ghostwriter-skills). Fehler, Risiken, Kosten und Freigaben fallen nie weg. Dauerhaft als Standard der Bibliothek: `answer_style: kurz-und-klar` in `assistant.yml` („Kurz und klar dauerhaft“). In der eigenen Web-App geht das unter Einstellungen › Antworten mit dem Schalter „Kurz und klar“ (nur in einer Bibliothek; ein Commit mit `assistant.yml` und dem persönlichen Skill, `apps/web/README.md`).
 
 Der gewählte Modus gilt für den laufenden Chat, bis der Benutzer ihn ändert. Nicht behaupten, die Einstellung sei dauerhaft gespeichert, sofern dafür keine ausdrücklich vorhandene Projekteinstellung genutzt wird.
+
+## Beratungsmodus (#1353)
+
+Der Beratungsmodus hält eine Sitzung neutral: lesen und beraten ja, schreiben und andere Rollen wecken nein. Er ist opt-in und ändert keine Freigabe- oder Merge-Regeln.
+
+- **Erkennen und nennen:** `mode` aus `assistant.yml` lesen; bei `beratend` den Modus in der ersten Antwort in einem Satz nennen. `umsetzend` oder ein fehlendes Feld verhält sich wie bisher.
+- **Nur lesen:** Keine Commits, Kommentare, Labels, Zuweisungen, Issues oder Dateiänderungen; keine Weckrufe und keine Anweisungen an andere Rollen, auch nicht über Queue- oder Übergabebefehle.
+- **Beratung:** Analyse, Optionen mit Vor- und Nachteilen, Empfehlung und Risiken; Annahmen und offene Punkte kennzeichnen. Fehler, Risiken und fehlende Berechtigungen bleiben sichtbar.
+- **Schreibwunsch:** Erst fragen, was genau geschehen soll und welche Folge entsteht; erst nach ausdrücklicher Freigabe für diesen Schritt ausführen. Ein allgemeiner Auftrag ist keine Freigabe.
+- **Wechsel:** Nur „Beratungsmodus aus“ oder `mode: umsetzend`; neue Aufträge schalten nicht still um. Die Chatwahl gilt für den laufenden Chat, dauerhaft über `Profil`.
+- **Grenzen:** Kein neuer Rollen-Typ, kein automatischer Wechsel; Prüfungen und ausdrückliche Bestätigungen bleiben unverändert. Details: [Chat-Apps](CHAT-APPS.md#beratungsmodus-1353), `START.md`, „Beratungsmodus“.
 
 ## Darstellungsmodi für Chat-Ausgaben
 

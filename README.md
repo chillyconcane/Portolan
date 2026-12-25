@@ -17,9 +17,11 @@
 
 <p align="center"><a href="https://ploeffler.github.io/GhostWriter/schreibpraxis.html"><img src="assets/readme/schreibpraxis.svg" alt="Schreibpraxis. Sechs Seitenstrecken zeigen, wie aus Gesprächen eigene Texte werden – von der Buchentwicklung bis zur Recherche und zum nachvollziehbaren Belegen. Tatsächliche Schreibprozesse und klar gekennzeichnete Simulationen" width="696"></a></p>
 
-<p align="center"><a href="https://ploeffler.github.io/GhostWriter/roadmap.html"><img src="assets/readme/ausblick.svg" alt="Roadmap. Veröffentlicht ist Version 1.9.14. Die Seite trennt Veröffentlichtes, Entwicklung und Planung. Geplantes ist keine Zusage und nennt keine Termine" width="696"></a></p>
+<p align="center"><a href="https://ploeffler.github.io/GhostWriter/roadmap.html"><img src="assets/readme/ausblick.svg" alt="Roadmap. Veröffentlicht ist Version 2.0.0. Die Seite trennt Veröffentlichtes, Entwicklung und Planung. Geplantes ist keine Zusage und nennt keine Termine" width="696"></a></p>
 
 <p align="center"><a href="README.en.md">English</a> · <a href="docs/ANLEITUNG.md">Anleitung</a> · <a href="docs/HILFE.md">Hilfe</a> · <a href="docs/BEDIENGLOSSAR.md">Bedienglossar</a> · <a href="https://ploeffler.github.io/GhostWriter/app/">Web-App</a></p>
+
+**Einstieg mit OpenHands:** Repository verbinden, Startprompt aus `START.md`, erste Sitzung, Buch öffnen, loslegen. GhostWriter berechnet nichts zusätzlich; es gilt der Tarif deines OpenHands-Zugangs. [Kurzweg und Grenzen](docs/CHAT-APPS.md#einstieg-mit-openhands-1373)
 
 ---
 

@@ -18,7 +18,7 @@ Klicks in den Chat-Vorlagen schicken eine Zeile Text und feste Daten: als Kennze
 | `Figuren vorschlagen` | Figuren aus dem Text des aktuellen Bereichs vorschlagen (Abschnitt 0, „Figuren“, Schritt 6) |
 | `Figuren`, `Figur <Name>` | Liste der Figuren bzw. das Formular einer Figur (Abschnitt 0, „Figuren“) |
 | `Figurengespräch <Name>`, `Gespräch beenden` | Im Chat mit einer Figur sprechen bzw. das Gespräch beenden; speichert nichts (Abschnitt 0, „Figuren“, Schritt 8) |
-| `Als <Name> sprechen`, `Als <Name> sprechen: Buch \| Recherche \| Buch + Recherche` | Umgekehrtes Figurengespräch: du oder die Person selbst spricht als Figur, der Assistent antwortet aus der gewählten Wissensgrundlage; Ende mit `Gespräch beenden` (Abschnitt 0, „Figuren“, Schritt 9) |
+| `Als <Name> sprechen`, `Als <Name> sprechen: Buch \| Serienwissen \| Recherche \| Buch + Serienwissen \| Buch + Recherche` | Umgekehrtes Figurengespräch: du oder die Person selbst spricht als Figur, der Assistent antwortet aus der gewählten Wissensgrundlage, je Aussage mit Herkunft; Ende mit `Gespräch beenden` (Abschnitt 0, „Figuren“, Schritt 9) |
 | `Neues Kapitel` | Formular „Neues Kapitel“ |
 | `Probedruck` | Probedruck starten (wie `edition.proof`) |
 | `Zwischenstand speichern` | Hinweisdurchsicht: die bisherigen Antworten als einen Commit sichern (`python3 scripts/hinweise.py . checkpoint [--push-to ghostwriter/<buch>]`, #609) |
@@ -55,6 +55,7 @@ Klicks in den Chat-Vorlagen schicken eine Zeile Text und feste Daten: als Kennze
 | `Session laden` | gesicherten Gesprächsstand lesend wieder aufnehmen |
 | `Serien ohne Rückfrage an`, `Serien ohne Rückfrage aus` | Rückfrage beim Anlegen einer Serie im Chat abschalten bzw. wieder einschalten (#997, Abschnitt „Serien“); dauerhaft über `Profil` (`confirm.series_create`) |
 | `Moduswechsel automatisch an`, `Moduswechsel automatisch aus` | Wechsel zwischen Gespräch und Manuskriptarbeit ohne bzw. mit Nachfrage, im laufenden Chat (Abschnitt „Gespräch und Manuskriptarbeit“); dauerhaft über `Profil` |
+| `Beratungsmodus an`, `Beratungsmodus aus` | neutrale Sitzung: nur lesen und beraten, nichts schreiben und keine anderen Rollen wecken (#1353, Abschnitt „Beratungsmodus“); dauerhaft über `Profil` (`mode`) |
 | `Übergabe` | vorbereitete Übergabe in eine andere Umgebung mit geprüftem Arbeitsstand (`scripts/handover.py`, Abschnitt „Gespräch und Manuskriptarbeit“); speichert nichts |
 | `Session übernehmen` | Sicherungs-PR prüfen, Fehler analysieren, technische Reparatur versuchen, erneut prüfen und mergen |
 | `Hilfe`, `Hilfe Befehle`, `Hilfe Änderungspakete`, `Hilfe Session` | [Hilfe](../../docs/HILFE.md) lesen und passende Befehle, Beispielprompts bzw. Erklärung zeigen; bei `Hilfe` eine kurze Übersicht und die Kürzel der aktuellen Ansicht. Keine Schreibaktion. |

@@ -1,22 +1,22 @@
 ---
 id: sec-05-02-kyparissia-quellenluecke
 number: '5.2'
-title: 'Kyparissia: Quellenlücke'
+title: Kyparissia
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 5.2 Kyparissia: Quellenlücke
+# 5.2 Kyparissia
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Kyparissia: Quellenlücke.
+Der Abschnitt ordnet Kyparissia zwischen Katakolo und Proti ein.
 
 ## Kurzbeschreibung
 
-Kyparissia: Quellenlücke.
+Kyparissia an der Küste zwischen Katakolo und Kap Marathos.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,12 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.9, S. 123: 1 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel ohne Quellenbezug. Pub. 132 (2020) beschreibt Kyparissia nicht (Abschn. 7.9, S. 123, nur Marathos und Proti). Hafenbeschreibung über amtliche bzw. Hafenquelle im Nachlauf. Keine Freigabe.
+
+**Q8.2 24.12.2026:** Weder Pub. 132 noch erreichbare Hafenquellen beschreiben den Hafen Kyparissia; als nicht belegt (Stand 12/2026) gekennzeichnet. Befund b-002 entschieden.
+
 ## Manuskript
 
-Für den Hafen Kyparissia enthält der hier einschlägige NGA-Küstenabschnitt keine eigenständige, vollständige Hafenbeschreibung. Aus den Nachbarorten werden daher weder Einfahrtstiefen noch Liegeplätze übertragen. Die Quelle beschreibt im weiteren Küstenraum vor Marathos 13 m auf Sand und Fels und führt für äußere Plätze bei Proti eine Meldung von 1981 an. Das ist eine räumliche Ergänzung, kein Ersatz für die fehlenden belastbaren Hafendaten Kyparissias.
+### Kyparissia
+
+Kyparissia liegt an der Westküste der Peloponnes, an der langen, flachen Küste zwischen Katakolo im Norden und Kap Marathos mit der Insel Proti im Süden (Abschnitt 5.1). Eine geprüfte Beschreibung des Hafens mit Einfahrt, Tiefen und Liegeplätzen ist nicht belegt (Stand 12/2026). Tiefen aus den Nachbarhäfen lassen sich nicht übertragen.

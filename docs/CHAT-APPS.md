@@ -61,11 +61,39 @@ Die eigene Web-App hat für kurze Aufträge einen direkten Weg: „Gleich jetzt�
 
 Die Einstellungen zeigen die geltende KI-Konfiguration mit Herkunft je Feld. Kanonisch ist `ai.yml` auf dem Standard-Branch der Bibliothek (`ai.default_provider`, `ai.default_model`, `ai.roles.<aufgabe>`, `ai.limits`). `series/<ser-id>/series.yml` darf `ai_providers` mit denselben Rollen und `limits` führen, `ghostwriter.yml` bleibt die Buch-Ebene. Aufgelöst wird feldweise Buch → Serie → Repository → Programm; ein Modell wird nur vom selben Anbieter geerbt. Ältere Angaben in `ghostwriter.yml` werden weiter gelesen, sind aber Buch-Ebene. Fehlende Dateien blockieren nichts; kaputtes YAML und unbekannte Felder erscheinen als Warnung. Schlüssel stehen in keiner dieser Dateien, nur Secret-Namen.
 
+## Denkmodus lokaler Modelle (#1391)
+
+Lokale Modelle mit Denkmodus, etwa `qwen3`, denken mit, wenn man sie über die OpenAI-Schnittstelle anspricht: Ein Absatz dauert auf der CPU dann rund 40 s statt 3 s. Über die Schnittstelle lässt sich das nicht abschalten, nur im Server (Open WebUI: Arbeitsbereich › Modelle, `think: false`). Das Formular der lokalen Verbindung nennt den Hinweis, und die Messseite sagt ihn, wenn ein Lauf auffällig lange dauert – statt nur die Dauer zu zeigen. Beispiel und Modellname: `docs/PROVIDERS.md`, „Denkmodus lokaler Modelle“.
+
 ## Lektorat-Fundstellen und Faktencheck (#1161)
 
 Der Tab „Lektorat“ in den KI-Aktionen liest den neuesten Sprachlauf `analysis/language/run-NNN.json` als strukturierte Liste. Jede Fundstelle zeigt Stelle, Befund, ALT-Zitat und die Entscheidung; „Übernehmen“ legt sie als Hinweis in `story/hints.yml` ab, „Verwerfen“ lässt sie stehen. Der Manuskripttext wird nie automatisch geändert. Widersprüche aus `analysis/continuity` stehen getrennt. Der Faktencheck ist eine eigene Zeile: Er startet nur mit einem Anbieter mit Websuche und weist Quellen aus; ohne einen solchen bleibt der Weg über die Warteschlange.
 
+**Ganze Läufe übernehmen (`analysis.apply`, 2.0.0, #1873):** „Alle N übernehmen“ übernimmt die offenen Vorschläge eines Laufs in einem Änderungspaket – wie `python3 scripts/analyze.py . apply run-NNN --kind <art> <auswahl>` im Chat: Die Hinweise der gelesenen Abschnitte werden ersetzt, der Rest bleibt, und der Lauf steht danach in `analysis/<art>/applied.yml` (Commit „Analyse übernommen: Sprache (N Hinweise)“). Das gilt für Sprache und für die Spannungs- und Tempobefunde aus `analysis/tension` (Quelle `tension`, eigener Abschnitt „Spannung und Tempo“). Kurzbeschreibungen, Stilprofil, Orte, Glossar, Zeitleiste, Widersprüche und Chronologie übernimmt weiter der Chat; die App sagt das, wenn ein Widget sie schickt.
 
+## Anekdoten: Einbau in der Web-App (#1873)
+
+Die Ansicht „Anekdoten“ hält den Einbau fest: Fassung (anonymisiert, abgewandelt, original), Wahrheitsgehalt, Ersetzungen („Original=Im Buch“, je Zeile) und Einverständnis echter Personen (anonymisiert, liegt vor, nicht nötig mit Begründung). Geprüft wird wie in `scripts/anekdoten.py use`: kein zweiter Einbau in denselben Abschnitt, „original“ nicht mit „anonymisiert“, „nicht nötig“ nur mit Begründung; eine frühere Verwendung wird als Hinweis genannt. Der Eintrag unter `anekdoten/<id>.yml` bekommt die Verwendung mit Datum, die Vormerkung fällt weg. Der Text im Abschnitt entsteht als Vorschlag im Chat; die App schreibt kein Manuskript und zeigt den Originaltext nicht in Leser-Ansichten.
+
+## Einstieg mit OpenHands (#1373)
+
+OpenHands ist der agentische Zugang: Es arbeitet direkt im Repository, liest und schreibt Dateien, öffnet Pull Requests und führt Tests aus. Eine lokale Installation ist dafür nicht nötig; du brauchst ein GitHub-Konto, ein Repository aus der GhostWriter-Vorlage und einen OpenHands-Zugang.
+
+**In fünf Schritten:**
+
+1. **Repository verbinden:** Öffne das Buch-Repository in OpenHands und gib nur dieses Repository frei.
+2. **Startprompt aus `START.md`:** Schicke den Link zum Repository. Der Assistent liest `START.md` und nennt, was er in dieser Sitzung kann.
+3. **Erste Sitzung:** Beginne mit `Neues Buch: <Titel>` oder öffne ein vorhandenes Buch. Die erste Antwort zeigt das Bücherregal und die nächsten Schritte.
+4. **Buch öffnen:** Wähle das Buch und den Abschnitt. Ohne Schreibrecht liest der Assistent nur und gibt Änderungen als Dateien aus.
+5. **Loslegen:** Arbeite im Chat oder in der Web-App. Jede Freigabe und jeder Speicherauftrag bleibt ein eigener, bestätigter Schritt.
+
+**Was OpenHands übernimmt:** Chat und Verlauf, Dateien lesen und schreiben, GitHub (Branch, Commit, Pull Request), Tests und Vorschauen. Die Arbeit läuft in einer Sandbox; das Repository bleibt die Quelle.
+
+**Rollen:** `GW-PLAN` plant und pflegt die Queue, `GW-CODEBOSS` führt eine Code-Sitzung, `GW-CODE` und weitere Code-Spuren setzen je Issue einen Pull Request um, `GW-MERGE` mergt nach ausdrücklicher Freigabe. Für den Einstieg reicht: Du sprichst mit dem Assistenten, Freigaben gibst du selbst.
+
+**Kosten:** GhostWriter selbst berechnet keine zusätzlichen Kosten. Es gilt der Tarif deines OpenHands-Zugangs; Verbrauch und Guthaben zeigt OpenHands, die Web-App zeigt die Kosten der Sitzung. Eine pauschale Aussage „alles kostenlos“ wäre falsch, wenn OpenHands selbst abgerechnet wird.
+
+**Grenzen:** Ohne OpenHands oder eine andere GitHub-Verbindung bleibt die Arbeit im Chat mit Dateiausgabe. Lesen ist ohne Schreibrecht möglich, Änderungen und Pull Requests nicht. Buchinhalte und Secrets gehören nicht in den Chat; Freigaben nur mit ausdrücklicher Bestätigung.
 
 ## OpenHands ohne Anbieterschlüssel (#1173)
 
@@ -135,6 +163,18 @@ Bucharbeit wechselt zwischen **Gespräch** (Ideen, Figuren, Szenen, Recherche be
 * Bei Work Mode ist eine lokale Shell nicht gleichbedeutend mit angemeldetem Git. Der beobachtete Fall #764 konnte über den Connector lesen, aber nicht lokal klonen; die tatsächliche Verfügbarkeit kann je Sitzung variieren.
 
 Ein Wechsel der Oberfläche selbst (z. B. vom ChatGPT-Chat nach Work) liegt beim Anbieter; GhostWriter schaltet sie nicht um. Der Assistent sagt diese Grenze in einem Satz und bietet den Befehl `Übergabe` an: `python scripts/handover.py . --section 3.2 --mode manuskript` erzeugt einen kopierfertigen Text mit Starttext, geprüftem Stand (Repository, Buch-Branch und Commit, Arbeitsbranch, Pull Request, Abschnitt mit Prüfsumme, offene Abschnitte, Gesprächssicherungen) und einem JSON-Block. Aus den Sicherungen – übernommenen im Buch und noch offenen `ghostwriter/chat/*` – übernimmt sie die gespeicherten **Entscheidungen** und **offenen Aufgaben** (Thema Planung), je Sicherung auf 600 Zeichen gekürzt und mit Herkunft; das ist gespeicherter Stand, keine Freigabe (#315, Teil 2). Der Assistent ergänzt, was nur im Chat steht, ausdrücklich als nicht gespeichert. In der anderen Umgebung prüft `python scripts/handover.py . check <übergabe>` vor dem ersten Schreiben: `✓` unverändert, `ⓘ` neuere Fassung (erst neu lesen), `✗` Konflikt (nicht schreiben). Das Skript liest nur.
+
+## Beratungsmodus (#1353)
+
+Der Beratungsmodus ist eine neutrale Sitzung: Der Assistent liest Repository, Issues, Pull Requests und Läufe, ändert aber nichts und weckt keine anderen Rollen. Er ist **opt-in**; ohne `mode` bzw. mit `mode: umsetzend` bleibt der bisherige Ablauf unverändert.
+
+- **Einschalten:** `mode: beratend` in `assistant.yml` auf dem Standard-Branch oder im Chat „Beratungsmodus an“. Dauerhaft über `Profil`; die Chatwahl gilt bis zur nächsten Änderung.
+- **Startvertrag:** Der Assistent nennt den Modus in der ersten Antwort in einem Satz. Bei `umsetzend` oder fehlendem Feld gibt es keine zusätzliche Zeile.
+- **Erlaubt:** Lesen, Analyse, Optionen mit Vor- und Nachteilen, eine Empfehlung und die Risiken; Annahmen und offene Punkte werden gekennzeichnet.
+- **Nicht erlaubt:** Commit, Kommentar, Label, Zuweisung, Issue, Dateiänderung und jeder Weckruf oder jede Anweisung an andere Rollen. Ein Vorschlag ist keine Ausführung.
+- **Schreibwunsch:** Der Assistent fragt zuerst, was genau geschehen soll, und nennt die Folge (Datei, Commit, Kommentar, Label, Zuweisung oder Weckruf). Ausgeführt wird erst nach ausdrücklicher Freigabe des Benutzers für diesen Schritt.
+- **Ende:** nur auf „Beratungsmodus aus“ oder mit `mode: umsetzend`; ein neuer Auftrag schaltet nicht still um.
+- **Grenzen:** Kein neuer Rollen-Typ in der Queue, kein automatischer Wechsel und keine Änderung an Freigabe- oder Merge-Regeln. Der Modus ersetzt keine Prüfung und keine Bestätigung. Regeln und Startvertrag: `START.md`, „Beratungsmodus“; Verhalten im Chat: [Qualitätssicherung](QUALITAETSSICHERUNG.md#beratungsmodus-1353).
 
 ## Standabgleich zwischen Chats und Apps (#179)
 

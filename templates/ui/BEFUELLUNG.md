@@ -373,7 +373,13 @@ Aktionen: `figurenbild.stil.save` (`style` mit den gefüllten Feldern; Speichern
 
 ### `figurengespraech.html`
 
-Steuerkarte neben dem Chat für das Figurengespräch (#431, UI 0.73.0; `render_view.py character-talk [<Figur>] [--draft '<json>']`, `START.md`, „Figuren“, Schritt 8). Das Widget **steuert** das Gespräch, die Antworten der Figur stehen im Chat (ein Widget kann Nachrichten senden, aber den Chat nicht lesen). Drei Stufen mit `--draft '{"phase": "start|active|insights", "until": "2.3", "insights": [{"field": "traits", "text": "…"}]}'`: `start` (ohne Figur: Auswahl von Figur und Stelle), `active` (mit Figur: „Gespräch beenden“, „Stelle ändern“, „Figur wechseln“), `insights` (Karte „Erkenntnisse“ nach dem Gespräch). Textfassung mit `--text` (de/en), auch in Clients ohne Widgets.
+Steuerkarte neben dem Chat für das Figurengespräch (#431, UI 0.73.0; `render_view.py character-talk [<Figur>] [--draft '<json>']`, `START.md`, „Figuren“, Schritt 8). Das Widget **steuert** das Gespräch, die Antworten der Figur stehen im Chat (ein Widget kann Nachrichten senden, aber den Chat nicht lesen). Vier Stufen mit `--draft '{"phase": "start|active|insights|fund", "until": "2.3", "insights": [{"field": "traits", "text": "…"}], "eval": 1, "fund": {"kind": "anekdote", "text": "…"}}'`: `start` (ohne Figur: Auswahl von Figur und Stelle), `active` (mit Figur: „Gespräch beenden“, „Stelle ändern“, „Figur wechseln“, Schalter „Gespräch für das Buch auswerten“), `insights` (Ausbeute am Ende, #1508: zwei unabhängige Schalter „Gespräch sichern“ und „Erkenntnisse übernehmen“, je Erkenntnis eine Checkbox, „Ausführen“ führt die angekreuzten Optionen aus; ohne Haken wird nichts gesichert und nichts übernommen), `fund` (Fundstück aus dem Gespräch, #1508: Inhalt prüfen, dann „Übernehmen“ · „Nur im Gespräch lassen“ · „Später“ · „Verwerfen“). Textfassung mit `--text` (de/en), auch in Clients ohne Widgets.
+
+Die Phase `fund` und der Schalter stehen ab ghostwriter-ui#122 bereit, die Ausbeute mit den zwei Schaltern ab ghostwriter-ui#123 (#1508 Stufe 2); der feste Commit in `ghostwriter-ui.yml` folgt beim nächsten Release. Bis dahin bleibt es bei den drei Stufen.
+
+**Wissen einschränken (#1624, ab ghostwriter-ui#139):** In der Phase `start` steht unter der Auswahl ein Feld „Wissen einschränken“ mit den Bänden der Reihe und einem Textfeld für gesperrte Abschnitte oder Stichwörter der Figur. Angekreuzt sind die Bände aus `series_knowledge.volumes`, das Textfeld zeigt `series_knowledge.blocked` mit Komma getrennt; nichts ist von selbst angekreuzt, gespeichert wird erst nach Klick auf „Einschränkung speichern“ (`character.update`). Die Einschränkung gilt ab dem nächsten Gespräch: `series_knowledge.py … --figure <Name>` lädt gesperrte Abschnitte nicht und nennt sie nicht mit Titel.
+
+In der Ausbeute (`insights`) ist „Erkenntnisse übernehmen“ die **Erlaubnis**, nicht die Auswahl: Erst wenn sie angekreuzt ist, lassen sich die Erkenntnisse einzeln ankreuzen; „Alle/keine“ ist reine Auswahlhilfe. „Ausführen“ führt die angekreuzten Optionen in fester Reihenfolge aus – erst Profilübernahme (`character.talk.apply`), dann Sitzungssicherung (`character.talk.save`) – und meldet beide Ergebnisse getrennt; schlägt eines fehl, gilt das andere trotzdem als ausgeführt.
 
 | Platzhalter | Quelle |
 |---|---|
@@ -383,8 +389,33 @@ Steuerkarte neben dem Chat für das Figurengespräch (#431, UI 0.73.0; `render_v
 | Block `FIGURES`: `F_ID`, `F_NAME`, `F_PORTRAIT` | alle Figuren des Buchs (und der Serie) |
 | Block `PLACES`: `P_VALUE`, `P_LABEL` | „bis Ende Kapitel N: Titel“ und je Abschnitt „N.M Titel“ |
 | Block `INSIGHTS`: `I_IDX`, `I_FIELD`, `I_FIELD_TEXT`, `I_TEXT`, `I_CURRENT` | Vorschläge des Assistenten aus dem Gespräch (Feld: `traits`, `voice`, `short`, `appearance`, `age`, `description`, `notes`, `relation`), mit bisherigem Wert; nichts vorangehakt |
+| `TALK_EVAL` | `1` = „Gespräch für das Buch auswerten“ ist an (`active`); Vorgabe aus, nie vorangehakt |
+| `TALK_SAVE`, `TALK_TAKE` | `1` = „Gespräch sichern“ bzw. „Erkenntnisse übernehmen“ ist angekreuzt (`insights`); Vorgabe `0`, nie vorangehakt |
+| `SK_ENABLED` | `1` = Serienwissen der Figur vorhanden, zeigt „Wissen einschränken“ (`start`, #1624) |
+| `SK_VOLUME_LIST`, `SK_BLOCKED`, `SK_SAVED` | angekreuzte Bände als Liste („1,2“), gesperrte Abschnitte oder Stichwörter mit Komma, `1` = gerade gespeichert (`start`) |
+| Block `SK_VOLUMES`: `SKV_N`, `SKV_LABEL` | Bände der Reihe zur Auswahl (`start`) |
+| `FUND_KIND`, `FUND_KIND_TEXT`, `FUND_TARGET`, `FUND_TARGET_TEXT`, `FUND_SOURCE`, `FUND_TEXT` | Fundstück (`fund`, #1508): Art (`anekdote`, `eigenschaft`, `chronologie`, `widerspruch`, `recherche`) mit Anzeigename, Ziel (`anekdoten/`, Feld der Figur, `story/timeline.yml`, Widerspruchsnotiz) mit Anzeigename, Quelle („Gespräch mit <Figur>, <Datum>“) und der vom Assistenten extrahierte Inhalt, im Formular änderbar |
 
-Aktionen: `character.talk.start|end|until|switch|apply` (siehe unten), `form.cancel`.
+Aktionen: `character.talk.start|end|until|switch|apply|capture|evaluate|save` (siehe unten), `character.update` für „Wissen einschränken“, `anecdote.capture` für Anekdoten, `form.cancel`.
+
+### `gespraechsansicht.html`
+
+Gesprächsansicht für ein geführtes Figurengespräch (#431, ab UI 1.9.31). Kein eigener Befehl: Der Assistent gibt sie mit `GW.render("gespraechsansicht", …)` aus, wenn der Benutzer den Verlauf mit der Ausbeute sehen will. Anzeige mit Aktionsleiste: Verlauf, Profilbild, Figur, Stelle und Wissensstand, danach dieselbe Ausbeute wie in der Steuerkarte. Ein Widget kann die Chatbeiträge nicht lesen; den Verlauf liefert der Assistent als Daten. Nichts wird von selbst gesichert oder ins Figurenprofil übernommen.
+
+| Platzhalter | Quelle |
+|---|---|
+| `TA_FIGURE_ID`, `TA_FIGURE_NAME`, `TA_PORTRAIT` | Figur des Gesprächs; Profilbild als kleine Ableitung des freigegebenen Referenzbilds (#417), leer = Anfangsbuchstabe |
+| `TA_UNTIL`, `TA_UNTIL_TEXT` | Stelle als Eingabewert (`2.3`) und als Text („Kapitel 2“); leer = ganzes Buch |
+| `TA_KNOWLEDGE_TEXT` | Herkunft des Wissensstands („7 Ereignisse, 5 belegt, 2 angenähert“), wie in der Steuerkarte |
+| `TA_DATE_TEXT` | „Gespräch vom 24.12.2026“, sprachgerecht vom Assistenten |
+| `TA_SAVED` | `1` = Gespräch ist gesichert (Branch/PR); zeigt den Hinweis im Kopf |
+| `TA_EMPTY` | `1` = keine Beiträge; zeigt den Leerhinweis |
+| Block `TURNS`: `T_ROLE`, `T_NAME`, `T_TEXT` | Verlauf: Rolle (`author` \| `figure`), Sprecher und Beitrag; der Assistent übernimmt sie aus dem Gespräch |
+| Block `INSIGHTS`: `I_IDX`, `I_FIELD`, `I_FIELD_TEXT`, `I_TEXT`, `I_CURRENT` | Vorschläge wie in `figurengespraech`; nichts vorangehakt |
+| Block `FIGURES`: `F_ID`, `F_NAME` | Auswahl für „Figur wechseln“ |
+| Block `PLACES`: `P_VALUE`, `P_LABEL` | Auswahl für „Stelle ändern“ |
+
+Aktionen: `character.talk.start` („Gespräch fortsetzen“), `character.talk.until` („Stelle ändern“), `character.talk.switch` („Figur wechseln“), `character.talk.apply` und `character.talk.save` (Ausbeute), `form.cancel` – dieselben Aktionen wie in der Steuerkarte. „Ausführen“ übernimmt erst die angekreuzten Erkenntnisse, dann die Sitzungssicherung; ohne Haken wird nichts gesichert und nichts übernommen.
 
 ### `figuren-vorschlag.html`
 
@@ -737,10 +768,10 @@ Auswahlkarten für feste Antwortmöglichkeiten im Einstiegsdialog (`START.md`, A
 
 | Platzhalter | Quelle |
 |---|---|
-| `APPROVAL_KIND` | `writing`, `section` oder `chapter` aus `approval.open` |
+| `APPROVAL_KIND` | `writing`, `section`, `chapter` oder `image` aus `approval.open` bzw. `approval.confirm` |
 | `APPROVAL_REVOKE` | `true` beim Zurücknehmen (`revoke` in `approval.open`), sonst leer |
 | `APPROVAL_TITLE`, `APPROVAL_BUTTON`, `APPROVAL_EFFECT` | Überschrift, Knopf und Satz zur Wirkung, je nach Art (Muster: `render_view.py approval-…`). Der Knopf nennt die Aktion: „Abschließen“/„Wieder öffnen“ bei Abschnitt, Kapitel und Vor-/Nachspann, „Schreiben erlauben“/„Schreiben sperren“ beim Schreiben; „Freigeben“/„Zurücknehmen“ nur beim Bild (#292) |
-| `TARGET_ID`, `TARGET_LABEL` | Abschnitts- bzw. Kapitel-ID und „Abschnitt N.M „Titel““ bzw. „Kapitel N „Titel““ |
+| `TARGET_ID`, `TARGET_LABEL` | Abschnitts-, Kapitel- oder Bild-ID und „Abschnitt N.M „Titel““, „Kapitel N „Titel““ bzw. „Bild „Bildunterschrift““ |
 | `HEAD_SHA`, `HEAD_SHORT` | gelesener Stand, voll und mit 7 Zeichen; er landet als `commit` in `approvals.yml` |
 | Block `CHECKS`: `CHECK_STATE`, `CHECK_TEXT` | Prüfpunkte nach `START.md`, „Freigaben“, Schritt 2: `ok`, `warn` oder `block`; bei `block` ist Bestätigen gesperrt |
 
@@ -909,7 +940,7 @@ Welche Werte in die Kennzeile und welche in Feldzeilen kommen, entscheidet `GW.m
 | `view.characters` | – | Liste der Figuren zeigen (#53, Befehl `Figuren`) | Vorlage `figuren` (`render_view.py characters`) | `GET /v1/projects/{owner}/{repo}` |
 | `view.character` | `character_id` | Formular einer Figur zeigen | Vorlage `figur-bearbeiten` (`render_view.py characters <id>`) | `GET /v1/projects/{owner}/{repo}` |
 | `character.create` | `name`, `role`, `expected_head_sha` | Figur anlegen | `python scripts/characters.py . add "<Name>" --role <role>`, Commit nach `START.md`, „Figuren“; danach das Formular der neuen Figur | `POST …/characters` |
-| `character.update` | `character_id`, `name`, `role`, `short`, `age`, `appearance`, `traits` (Liste), `voice`, `visual`, `relations` (Liste `{to, kind}`), `description`, `notes`, `expected_head_sha` | Figur speichern | `python scripts/characters.py . update <id> '<json>'`, ein Commit; danach das Formular | `PATCH …/characters/{character_id}` |
+| `character.update` | `character_id`, `name`, `role`, `short`, `age`, `appearance`, `traits` (Liste), `voice`, `visual`, `series_knowledge` (Objekt `{volumes: [N], blocked: ["…"]}`, #1624), `relations` (Liste `{to, kind}`), `description`, `notes`, `expected_head_sha` | Figur speichern | `python scripts/characters.py . update <id> '<json>'`, ein Commit; danach das Formular | `PATCH …/characters/{character_id}` |
 | `matter.create` | `kind` (`dedication` \| `foreword` \| `prologue` \| `epilogue` \| `afterword` \| `glossary` \| `acknowledgments`), `title` (optional), `expected_head_sha` | Teil anlegen | `python scripts/matter.py . add <art> [--title …]`, Commit nach `START.md`, „Vor- und Nachspann“; danach der neue Teil | `POST …/matter` |
 | `matter.update` | `matter_id`, `title`, `goal`, `manuscript`, bei Vorwort und Nachwort `byline`, `place_date`, `expected_head_sha` (nie `approvals`) | Teil speichern | Datei in `matter/` (und bei neuem Titel `ghostwriter.yml`) schreiben, danach der Teil | `PATCH …/matter/{matter_id}` |
 | `character.suggest` | `scope` (`book`, Kapitelnummer, `N.M`, `mat-…` bzw. `ser-…`) | Figuren aus dem Text vorschlagen | `python scripts/characters.py . scan <scope>` (Serie: `scripts/series.py . scan <ser-id>`), Teil für Teil lesen, Vorschläge als JSON (`START.md`, „Figuren“, Schritt 6), dann Vorlage `figuren-vorschlag` (`render_view.py character-suggest --draft …`) | – |
@@ -930,10 +961,13 @@ Welche Werte in die Kennzeile und welche in Feldzeilen kommen, entscheidet `GW.m
 | `anecdote.plan` | `id`, `section` (`N.M`) | für den Abschnitt einplanen (erst nach zweitem Klick) | `anekdoten.py . plan <id> --section <N.M>`, ein Commit; schreibend, mit `expected_head_sha` |
 | `anecdote.use` | `id`, `section` (`N.M`) | Einbau beginnen | nichts schreiben: Fassung, Wahrheitsgehalt, Ersetzungen und Einverständnis im Chat klären, Text als Vorschlag, erst nach Bestätigung `anekdoten.py . use …` (`START.md`, „Anekdoten“, Schritt 3) |
 | `character.talk.start` | `figure` (Name oder ID), optional `until` (`N.M`, `N`) | Figurengespräch beginnen (Steuerkarte `figurengespraech`) | Klartext `Figurengespräch <Name> [bis <Stelle>]` bzw. `Talk to <Name> [until <place>]`: `START.md`, „Figuren“, Schritt 8; danach die Karte `character-talk <Figur> --draft '{"phase":"active","until":…}'` zeigen | – |
-| `character.talk.end` | – | Gespräch beenden | wie `Gespräch beenden` (Schritt 8.4, 8.5); danach Karte `phase: insights` mit den Erkenntnissen zeigen, als Vorschläge ohne Haken | – |
+| `character.talk.end` | – | Gespräch beenden | wie `Gespräch beenden` (Schritt 8.4, 8.5); danach die Ausbeute zeigen: Karte `phase: insights` mit allen gesammelten Fundstücken und Erkenntnissen, beide Schalter und jede Checkbox ohne Haken | – |
 | `character.talk.until` | `until` (`N.M`, `N` oder `book`) | Stelle im laufenden Gespräch ändern | `characters.py . interview <Figur> --bis <Stelle>` neu lesen und mit der neuen Grenze weiterführen; Karte erneuern | – |
 | `character.talk.switch` | `figure`, optional `until` | Figur wechseln | wie `character.talk.start`; das alte Gespräch endet, Erkenntnisse der alten Figur nicht übernehmen, bevor sie bestätigt wurden | – |
-| `character.talk.apply` | `figure`, `choices` (Liste `{index, field, text}` der angekreuzten Erkenntnisse) | Ausgewählte Erkenntnisse ins Profil übernehmen (eigene Bestätigung auf der Karte) | nur die gewählten Felder mit `characters.py . update <id> '<json>'`, ein Commit (Listenfelder `traits` ergänzen, Textfelder nur nach Ersetzen-Hinweis); nichts anderes ändern, kein Manuskript | `PATCH …/characters/{character_id}` |
+| `character.talk.apply` | `figure`, `choices` (Liste `{index, field, text}` der angekreuzten Erkenntnisse) | Ausgewählte Erkenntnisse ins Profil übernehmen (Klick auf „Ausführen“ in der Ausbeute) | nur die gewählten Felder mit `characters.py . update <id> '<json>'`, ein Commit (Listenfelder `traits` ergänzen, Textfelder nur nach Ersetzen-Hinweis); nichts anderes ändern, kein Manuskript | `PATCH …/characters/{character_id}` |
+| `character.talk.capture` | `figure`, `kind`, `target`, `text`, `decision` (`apply` \| `keep` \| `later` \| `discard`) | Fundstück aus dem Gespräch (#1508) | nur bei `apply` schreiben: Anekdote über `anekdoten.py . add`, Feld der Figur über `characters.py . update`, Chronologie als Vorschlag, Widerspruch als Notiz; `keep`, `later` und `discard` schreiben nichts, `later` legt das Fundstück in die Ausbeute. Nie von selbst, immer erst nach dem Klick im Formular | – |
+| `character.talk.evaluate` | `evaluate` (`true` \| `false`) | Schalter „Gespräch für das Buch auswerten“ in der Steuerkarte | eine Nachricht je Wechsel: an → „Werte dieses Gespräch für das Buch aus; schlage Fundstücke vor, schreibe nichts ohne Bestätigung.“, aus → „Keine Auswertung mehr; nur Rollenspiel.“; gesammelte Fundstücke bleiben für die Ausbeute | – |
+| `character.talk.save` | `figure` | „Gespräch sichern“ in der Ausbeute (#1508) | eine Sitzungssicherung als Übergabe in Git anlegen (Branch/PR mit Figur, Stelle `until` und den gesammelten Fundstücken); die nächste Sitzung setzt dort fort, die alte OpenHands-Konversation wird nicht wieder aufgenommen. Nur nach dem Klick, kein Löschen der Konversation (#1509). Ergebnis getrennt von der Profilübernahme melden | – |
 | `character.suggest.apply` | `scope`, `choices` (Liste `{index, name, role, short, merge_into?, target?}`), optional `run` (Hintergrundlauf; nach dem Übernehmen `characters.py apply … --run run-NNN`, auch beim Verwerfen als erledigt vermerken: `analyze.py applied run-NNN`) | Ausgewählte Vorschläge übernehmen | Auswahl mit der eigenen JSON-Datei zusammenführen (`selected`, geänderte Namen, `merge_into`, `target: series`), dann `python scripts/characters.py . apply <datei>` (bei `target: series` mit `--series-repo`; Serienebene: `scripts/series.py . apply-characters <ser-id> <datei>`); ein Commit im Buch, ggf. einer auf dem Standard-Branch; danach die Figurenliste | `POST /v1/projects/{owner}/{repo}/characters/suggestions` |
 | `character.series.update` | `series_id`, `character_id` und die Felder wie bei `character.update`, `expected_head_sha` | Figur der Serie speichern (gilt für alle Bände ohne eigene Kopie, #116) | `python scripts/characters.py <standard> series-update <ser-id> <id> '<json>'`, ein Commit auf dem Standard-Branch; danach das Formular | `PATCH /v1/projects/{owner}/{repo}/series/{series_id}/characters/{character_id}` |
 | `character.detach` | `character_id` | Kopie einer Figur der Serie nur für dieses Buch | `python scripts/characters.py . detach <id>`, ein Commit im Buch; danach das Formular | `POST /v1/projects/{owner}/{repo}/characters/{character_id}/detach` |

@@ -12,6 +12,10 @@ Three dedicated pages provide the visual workflows:
 
 **For text-led books, not photo books or picture-led collections:** One scene corresponds to one section, with at most one media item. With the [detailed outline](MEDIA-LAYOUT.en.md#detailed-outline) switched on, the limit is one media item per subsection (#707). See [media within a section](MEDIA-LAYOUT.en.md) for planned positions, wrapping and size controls.
 
+## Getting started with OpenHands
+
+OpenHands is an agentic path that works directly in the repository. The short route in five steps: connect the repository, send the start prompt from `START.md`, start the first session, open the book and begin. OpenHands handles chat, files, GitHub, tests and previews without a local installation. GhostWriter charges nothing extra; your OpenHands plan applies. Details, roles and limits: [Chat apps → Getting started with OpenHands](CHAT-APPS.en.md#getting-started-with-openhands-1373).
+
 ## 1. Create a repository
 
 1. Open the [GhostWriter repository](https://github.com/ploeffler/GhostWriter) and select **Use this template → Create a new repository**.
@@ -39,6 +43,8 @@ writing_goals:
 ```
 
 Without `writing_goals`, progress stays visible without a target. There are no reminders; the display is only a hint. Details: [Data model](DATA-MODEL.md).
+
+**Private library, public site (`public.site_repo`):** If only the site should be public and not the repository, add `site_repo: owner/name` under `public` in `ghostwriter.yml` (the public site repository). `site.yml` then keeps building in the private library and puts only the finished `_site` as a new state on `gh-pages` of the site repository (`scripts/site_publish.py`); set Pages in the site repository to “GitHub Actions” once. Write access for that one repository only: either a deploy key (secret `SITE_DEPLOY_KEY` with the private key; in the site repository under Settings → Deploy keys with “Allow write access”) or a fine-grained token (secret `SITE_TOKEN`, only “Contents: read and write” for the site repository). If the key is missing, expired, or the repository does not exist, the run says so in plain text; the key never appears in the log. While the library is private, the site leaves out the links that lead into the library repository (editions and “report an error”) – visitors could not open them. After pushing, the run checks whether Pages in the site repository is set to “GitHub Actions” and names the address in the run summary; a wrong source does not turn the run red. The run then fetches the address and compares it with the published `site-status.json`, so the summary says whether this build is really live or Pages is still building. Dry run: `python scripts/site_publish.py _site --repo owner/name --dry-run`; `library.py check` validates the name and warns if `site_repo` points at the library itself.
 
 ## 4. Create a book
 
@@ -99,7 +105,11 @@ It uses the merged book version. Merge pending changes first if you want them in
 **Emoji in the PDF:** The PDF typesetting fonts have no emoji. Since 1.8.9 the PDF typesetting leaves out emoji and symbols in headings and table rows (table of contents, work status) and reports them in a message instead of setting empty boxes. In running text, and in EPUB and Word, they stay unchanged; if you need them in the PDF, write them as a word.
 
 **Public website, draft view and license:** With `public.content: draft` in the book, the library website shows every section with text; unfinished ones are marked “Entwurf” (draft), no approval entries are created, and downloads and editions stay unchanged. Without it the default `approved` applies (only finished sections). The license from the book’s `public.license` appears in the footer of the book page and the reading pages. If you delete a book branch, the bookshelf restarts the website so the book disappears; `site.yml` still decides whether anything is published. Details: [Data model](DATA-MODEL.md).
+**Book text in a public repository:** A public website does not make the repository private. If the library sits publicly on GitHub, every book branch is readable there, with all drafts and earlier versions – including books without `public.show`. `python3 scripts/site_exposure.py --repo <owner>/<name>` checks this and reports per book how many words the website shows and how many exist only in the repository; it never prints manuscript text. Without `--public` or `--private` the script asks the GitHub API for the visibility; if that stays unknown it does not warn. Exit code 1 means hidden text exists. The script only checks and changes nothing. If you want private books and still a public site, keep the library private and set `public.site_repo` (see above, #925).
+
 **RSS feed and change history:** Once the site is published, `scripts/build_site.py` writes `rss.xml` and `aenderungen.html` next to the shelf and points to the feed from every page head via `<link rel="alternate">`. The feed reports changes, not books: an entry appears when the visible text of a book differs from the last published state; several changed sections of one run share a single message. A plain rebuild creates no message, a failed deploy does not count, and hidden sections or books with `public.show: false` never appear. The ID hangs on the content and the date stays stable; when a book returns to earlier text, no new message appears. The feed keeps at most 30 messages. The build reads the last published state from the site's `feed-state.json` (`--feed-state-url`); if it is unreachable, the first run applies and announces the visible volumes once as new. Locally: `python3 scripts/build_site.py . -o _site --base-url https://… --feed-state previous.json`. Without `--base-url` the feed stays off. **Per-series feeds (stage 2):** Every series with a published volume gets its own feed at `reihe/reihe-<id>/rss.xml`, linked from the home page below the shelf. It lists only that series' messages, with the volume reference (“Volume 2: …”), drawn from the same history as the library feed. The state keeps up to 30 matching events per series so a quiet series does not drop out of its feed.
+
+**Showing a volume of a series as a standalone book (`public.standalone`):** A volume that belongs to a series can appear on the website like a standalone book (#1792). To do that, put `standalone: true` under `public` in the book branch's `ghostwriter.yml` – or set it without editing a file with `python scripts/library.py site set --standalone on` (`off` to revert), in the web app with the switch “Show on the shelf as a standalone book” in the book settings, which appears only for a book in a series. The build then gives it its own tile on the shelf instead of the series tile, search hits under its own title, no volume number, no series reference in the breadcrumb and no entry in the series feed. The series stays for the remaining volumes and counts only them; in the library the book remains a volume of the series (volume number, order, series knowledge). Outside a series, `site set --standalone on` declines with an explanation, because the book already stands alone there. The RSS link in the page head is built per page with that page's prefix, also on book and section pages; if a `${…}` placeholder is left over during the build, the build aborts with an error instead of publishing a broken page (#1791).
 
 
 ## Choose a PDF style
@@ -206,6 +216,10 @@ When you open the web app (`https://ploeffler.github.io/GhostWriter/app/`) in a 
 
 Every step can be skipped; “End setup” goes to the previous start page. Only what you click is saved (language, checked token, chosen library). Restart: **Settings › Connections › Einrichtung erneut starten** or **Geführte Einrichtung starten** on the start page. Not yet validated on a real device.
 
+### Local models with thinking mode
+
+Models with a thinking mode, such as `qwen3`, answer through the OpenAI-compatible interface with thinking switched on; on a CPU one paragraph then takes about 40 s instead of 3 s. That interface cannot switch thinking off. Create a separate model with `think: false` in the server - in Open WebUI under **Workspace › Models** - and pick exactly that model in the app; LM Studio and Ollama have their own switches. The settings repeat the hint at the model field (#1391).
+
 ## Switching plugins on and off
 
 Under **Library settings › Plugins in the book** you see the plugins the open book can use, with a description and their state (on or off). A click switches them; the app asks before saving and names what changes. Saving commits `ghostwriter.yml` and needs the right to change plugins. A plugin you switch off only loses its entry and settings - the data under `plugins/<name>/` stays in the book. The next update run fetches a plugin you switch on. For an enabled plugin, **Configure** opens a form generated from `settings` in `plugin.yml` (text, switches, choices, numbers, required fields); empty fields are not written. Saving validates the schema, asks first and writes only the changed fields as one change package in `ghostwriter.yml`, keeping comments. Without write permission the form is read-only.
@@ -222,9 +236,17 @@ The outbox assigns each new change to the account under which it was created. It
 
 ### Several accounts on one device
 
-Since 1.8.9 the web app remembers several GitHub accounts. The header shows the active account; a click opens **Konten auf diesem Gerät** (accounts on this device). Each account lists its login, GitHub ID and, when known, the token expiry. **Wechseln** (switch) changes account without signing out, **Konto hinzufügen** (add account) starts the guided setup at the “Token” step, and **Entfernen** (remove) deletes that account’s token and offline store from this device. Pending changes stay even then and are uploaded only under their own account. Switching is blocked during an upload.
+Since 1.8.9 the web app remembers several GitHub accounts. The header shows the active account; a click opens **Konten auf diesem Gerät** (accounts on this device). Each account lists its login, GitHub ID and, when known, the token expiry. **Wechseln** (switch) changes account without signing out, **Konto hinzufügen** (add account) starts the guided setup at the “Token” step, and **Entfernen** (remove) deletes that account’s token, repository history and offline store from this device. Pending changes stay even then and are uploaded only under their own account. Switching is blocked during an upload.
 
 The offline store is separate per account; the store of the older version belongs to the first account. Every additional token lives in this device’s browser: choose a short expiry and do not share the device. Tokens are never displayed. In the **Bevollmächtigungen** (delegations) view, **Zum Eigentümer-Konto wechseln** (switch to the owner account) goes to the owner’s account without signing out, if it is stored on the device.
+
+### Open recent repositories
+
+On “GhostWriter öffnen”, **Bekannte Repositories** lists up to ten repositories per active GitHub account. The list is saved in this browser on this device and fills itself when a repository opens successfully. The most recently opened repository is selected. Click **Öffnen** (Open) to load it. Choose **Anderes Repository …** (Other repository) to enter any `owner/repo` manually.
+
+To add a repository you have never opened, go to **Settings › Konto › Bekannte Repositories**: type `owner/repo` into the field and press **Zur Liste hinzufügen** (Add to list). A full GitHub address is shortened to `owner/repo`, spaces are dropped. The app first checks whether the signed-in account can read the repository; otherwise it shows a message and leaves the list unchanged. An entry that already exists moves to the top instead of appearing twice. With an eleventh entry the oldest drops out. Added does not mean opened: the repository is not loaded.
+
+If access fails, the app displays the error. Use **Aus Liste entfernen** (Remove from list) to clear the entry from your list. The repository stays on GitHub. After switching accounts, the start screen shows the newly selected account’s history. The guided setup is still available in settings.
 
 ## Web app: more views
 

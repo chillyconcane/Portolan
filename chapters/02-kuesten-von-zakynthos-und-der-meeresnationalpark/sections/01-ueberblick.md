@@ -12,11 +12,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Küstencharakter und Laganas.
+Der Abschnitt beschreibt die Küsten von Zakynthos und die Bucht von Laganas aus nautischer Sicht.
 
 ## Kurzbeschreibung
 
-Küstencharakter und Laganas.
+Küstencharakter, Bucht von Laganas, Kap Keri.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -24,6 +24,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Skriptabgleich an NGA Pub. 132 (2020), Abschn. 7.11, S. 123: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Keine Freigabe.
 
+**Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 7.11, S. 123; Feuer Pub. 113 (Nov. 2025) Nr. 14740. Keine Freigabe.
+
 ## Manuskript
 
-Der Westen von Zakynthos ist bergig, der Osten besteht aus einer bewaldeten und kultivierten Ebene. Kap Skinari im Nordwesten bildet ein 61 m hohes, oben flaches Kap; südlich davon steigt das Inselinnere auf 676 m. Laganas schneidet die Südostseite ein. Die NGA bezeichnet die Bucht wegen Felsen, Untiefen und felsigem Grund als wenig genutzt. Diese ältere nautische Bewertung sagt nichts über die dortigen heutigen Naturschutz- und Verkehrsregeln.
+Der Westen von Zakynthos ist bergig und fällt steil ab; der Osten ist eine bewaldete, bebaute Ebene. Kap Skinari im Nordwesten ist 61 m hoch und oben flach.
+
+### Bucht von Laganas
+
+Die Bucht schneidet in die Südostseite der Insel ein. Felsen, Untiefen und felsiger Grund machen sie nautisch wenig brauchbar; Ankergrund mit gutem Halt ist hier nicht zu erwarten. Die Bucht gehört zum Meeresnationalpark von Zakynthos, dessen Regeln Abschnitt 2.2 behandelt.
+
+### Kap Keri
+
+Kap Keri bildet die Südspitze der Insel und den westlichen Eckpunkt der Bucht von Laganas. Das Feuer steht auf einem runden Turm auf einem Wohnhaus, hoch über dem Wasser: Fl.W 10 s, Feuerhöhe 194 m, Tragweite 17 sm (Stand 2025).

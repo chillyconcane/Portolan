@@ -56,6 +56,10 @@ The own web app offers a direct path for short jobs: “Gleich jetzt” in the c
 
 The settings show the effective AI configuration with the origin of each field. The canonical repository level is `ai.yml` on the library's default branch (`ai.default_provider`, `ai.default_model`, `ai.roles.<task>`, `ai.limits`). `series/<ser-id>/series.yml` may carry `ai_providers` with the same roles and `limits`; `ghostwriter.yml` remains the book level. Resolution is field by field, book → series → repository → programme, and a model is never inherited from a different provider. Older values in `ghostwriter.yml` are still read, but they are book level. Missing files do not block anything; broken YAML and unknown fields appear as a warning. No key is stored in any of these files, only secret names.
 
+## Thinking mode of local models (#1391)
+
+Local models with a thinking mode, such as `qwen3`, think along when addressed through the OpenAI interface: on a CPU, one paragraph then takes around 40 s instead of 3 s. It cannot be switched off through the interface, only in the server (Open WebUI: Workspace › Models, `think: false`). The form for the local connection states this, and the measurement page says it when a run takes conspicuously long, instead of only showing the duration. Example and model name: `docs/PROVIDERS.en.md`, “Thinking mode of local models”.
+
 ## Editorial findings and fact check (#1161)
 
 The “Lektorat” tab in the AI actions reads the latest language run `analysis/language/run-NNN.json` as a structured list. Each finding shows the place, the finding, the old quote and the decision; “Apply” stores it as a hint in `story/hints.yml`, “Discard” leaves it. The manuscript text is never changed automatically. Contradictions from `analysis/continuity` are shown separately. The fact check is its own row: it starts only with a provider that has web search and shows sources; without one, the queue remains the path.
@@ -80,6 +84,26 @@ With “Display: extended”, keep the extended section view in the chat: chapte
 The [official OpenAI file documentation](https://learn.chatgpt.com/docs/artifacts-viewer) distinguishes desktop, Work on the web, CLI and IDE capabilities. It does not establish identical side panels in every client. The concrete Codex call depends on its available tool. Verification on 15 November 2026 confirmed local generation and same-file updates. The Codex tool returned only `queued`; the user then confirmed readable rendering and automatic refresh of the same file without reopening it. This visual verification applies to the tested Codex session. ChatGPT Work remains untested in practice.
 
 The `lesefassung/<book>` branch only holds the latest reading copies per chapter or section and is never merged. The file shows the state when the action started; after a change it is only refreshed if the action runs again. Each run costs about one Actions minute (no TeX).
+
+## Getting started with OpenHands (#1373)
+
+OpenHands is the agentic path: it works directly in the repository, reads and writes files, opens pull requests and runs tests. No local installation is needed; you need a GitHub account, a repository created from the GhostWriter template and an OpenHands plan.
+
+**In five steps:**
+
+1. **Connect the repository:** Open the book repository in OpenHands and grant access to that repository only.
+2. **Start prompt from `START.md`:** Send the repository link. The assistant reads `START.md` and states what it can do in this session.
+3. **First session:** Start with `New book: <title>` or open an existing book. The first answer shows the bookshelf and the next steps.
+4. **Open the book:** Choose the book and the section. Without write access the assistant only reads and supplies changes as files.
+5. **Start writing:** Work in the chat or in the web app. Every approval and every save request remains a separate, confirmed step.
+
+**What OpenHands handles:** Chat and history, reading and writing files, GitHub (branch, commit, pull request), tests and previews. Work runs in a sandbox; the repository remains the source of truth.
+
+**Roles:** `GW-PLAN` plans and maintains the queue, `GW-CODEBOSS` leads a code session, `GW-CODE` and further code tracks implement one pull request per issue, and `GW-MERGE` merges only after explicit approval. For getting started you only need to talk to the assistant and give your own approvals.
+
+**Cost:** GhostWriter itself charges nothing extra. Your OpenHands plan applies; OpenHands shows usage and credit, and the web app shows the cost of a session. A blanket claim that everything is free would be wrong when OpenHands itself is billed.
+
+**Limits:** Without OpenHands or another GitHub connection, work stays in the chat with file output. Reading works without write access; changes and pull requests do not. Do not put book content or secrets into the chat; approvals require explicit confirmation.
 
 ## OpenHands without a provider key (#1173)
 
@@ -126,6 +150,18 @@ Book work alternates between **conversation** (discussing ideas, characters, sce
 * In Work Mode, a local shell does not imply that Git is authenticated. In the observed #764 case, the connector could read the repository but local cloning failed; availability may vary by session.
 
 Switching the interface itself (for example from a ChatGPT chat to Work) is up to the provider; GhostWriter does not switch it. The assistant states this limit in one sentence and offers the `Handover` command: `python scripts/handover.py . --section 3.2 --mode manuskript` produces copy-ready text with a start prompt, the verified state (repository, book branch and commit, work branch, pull request, section with checksum, open sections, conversation backups) and a JSON block. From the backups – accepted ones in the book and still open `ghostwriter/chat/*` – it carries over the saved **decisions** and **open tasks** (planning topic), shortened to 600 characters per backup and with their origin; this is saved state, not an approval (#315, part 2). The assistant adds what exists only in the chat, explicitly marked as not saved. In the other environment, `python scripts/handover.py . check <handover>` checks before the first write: `✓` unchanged, `ⓘ` newer version (re-read first), `✗` conflict (do not write). The script only reads.
+
+## Advisory mode (#1353)
+
+Advisory mode is a neutral session: the assistant reads the repository, issues, pull requests and runs but changes nothing and wakes no other roles. It is **opt-in**; without `mode` or with `mode: umsetzend`, the previous behaviour is unchanged.
+
+- **Turning it on:** `mode: beratend` in `assistant.yml` on the default branch or “Advisory mode on” in the chat. Persist it through `Profil` (profile); the chat choice lasts until changed.
+- **Start contract:** The assistant names the mode in the first answer in one sentence. With `umsetzend` or no field, there is no additional line.
+- **Allowed:** Reading, analysis, options with pros and cons, a recommendation and the risks; assumptions and open points are marked.
+- **Not allowed:** Commit, comment, label, assignment, issue, file change and any wake-up call or instruction to other roles. A proposal is not an execution.
+- **Write request:** The assistant first asks what exactly should happen and names the consequence (file, commit, comment, label, assignment or wake-up call). It executes only after the user's explicit approval for that step.
+- **End:** Only on “Advisory mode off” or with `mode: umsetzend`; a new task does not switch it silently.
+- **Limits:** No new role type in the queue, no automatic switch and no change to approval or merge rules. The mode replaces neither a check nor a confirmation. Rules and start contract: `START.md`, “Beratungsmodus”; chat behaviour: [quality assurance](QUALITY-ASSURANCE.en.md#advisory-mode-1353).
 
 ## Keeping chats and apps in step (#179)
 

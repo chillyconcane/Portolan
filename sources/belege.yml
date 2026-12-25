@@ -1,0 +1,98 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Hafen von Zakynthos: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.11, S. 123; 7.12, S. 123–124
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Hafen von Zakynthos: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14728, 14736, 14737, 14724, 14726, 14740
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Außenreede und Kabel: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.12, S. 123–124
+  certainty: likely
+  sections:
+  - sec-01-02-aussenreede-und-kabel
+- id: bel-0004
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Küstencharakter und Laganas: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.11, S. 123
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub113-2025-11
+  claim: 'Küstencharakter und Laganas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14740
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0006
+  src: src-necca-contact-20261204
+  claim: 'Meeresnationalpark Zakynthos: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-02-02-nationalpark-zustaendige-stelle
+- id: bel-0007
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Kyllini und das flache Vorfeld: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.13, S. 124
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub113-2025-11
+  claim: 'Kyllini und das flache Vorfeld: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14880
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Äußere Gefahren: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.13, S. 124; 7.14, S. 124
+  certainty: likely
+  sections:
+  - sec-03-02-aeussere-gefahren
+- id: bel-0010
+  src: src-nga-pub113-2025-11
+  claim: 'Äußere Gefahren: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14884, 14744, 14888
+  certainty: confirmed
+  sections:
+  - sec-03-02-aeussere-gefahren
+- id: bel-0011
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Katakolo und seine Reede: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.9, S. 123; 7.10, S. 123
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0012
+  src: src-nga-pub113-2025-11
+  claim: 'Katakolo und seine Reede: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14892, 14896
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0013
+  src: src-nga-pub132-2020-stand2024
+  claim: 'Strofaden und vorgelagerte Inseln: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 7.9, S. 123
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0014
+  src: src-nga-pub113-2025-11
+  claim: 'Strofaden und vorgelagerte Inseln: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 14900, 14904
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
