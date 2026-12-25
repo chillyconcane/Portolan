@@ -34,13 +34,13 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Kara Burun (38°40′N 26°22′E) ist die Nordwestspitze der Karaburun-Halbinsel, eines großen Vorgebirges mit hohen, steilen Küsten an der Nordostseite der Straße von Chios. Vor der Spitze liegen Felsen. Das Feuer steht auf einem auffälligen, 13 m hohen Bauwerk und hat eine Radarantwortbake. Kömür Burnu, 2,8 sm NE, ist die Nordspitze der Halbinsel, das Ostende eines steilen Kliffs, ebenfalls mit vorgelagerten Felsen. Kanlıkaya Burnu, eine hohe, dunkle Spitze, liegt 2,7 sm östlich von Kömür Burnu und bildet die Westseite der Einfahrt in den Golf von İzmir.
 
-Kara Burun Feuer: Fl(4) W 20s, 97 m, 12 sm (Stand 2025).
+Kara Burun Feuer: Fl(4)W 20 s, 97 m, 12 sm (Stand 2025).
 
 ### Büyükada
 
 Das 45 m hohe Inselchen Büyükada (38°40′N 26°31′E) liegt 2,2 sm ESE von Kanlıkaya Burnu vor der Küste; an seinem Südwestende fällt ein steiles weißes Kliff auf. Das Feuer steht auf einem 10 m hohen Bauwerk an der Nordostseite. Bei Saip İskelesi wehen Südostwinde manchmal kräftig aus dem Golf heraus.
 
-Büyükada Feuer (im Feuerverzeichnis „Eski Saip“): Fl(2) W 10s, 25 m, 10 sm (Stand 2025).
+Büyükada Feuer (im Feuerverzeichnis „Eski Saip“): Fl(2)W 10 s, 25 m, 10 sm (Stand 2025).
 
 ### Karaburun
 
@@ -50,4 +50,4 @@ Der Ort Karaburun liegt an der Nordostküste der Halbinsel hinter Büyükada. Ei
 
 Der Ort Mordoğan liegt an der Ostküste der Karaburun-Halbinsel gegenüber der Uzan Ada. Der Hafen hat zwei Wellenbrecher, deren Köpfe Feuer tragen; südlich davon liegt ein Fischerhafen, ebenfalls mit befeuerten Wellenbrechern. Laut Revierführer liegen im Becken vor allem Fischerboote, und Yachten ankern meist; Diesel kommt mit dem Tankwagen, im Hafen hat die Küstenwache eine Station. Amtliche Tiefen und Liegeplätze fehlen. Der Mordoğan Geçidi führt westlich der Uzan Ada nach Süden in den Gülbahçe Körfezi; für das Ankerverbot an der Uzan Ada und die Böen im Gülbahçe Körfezi siehe 1.3.
 
-Mordoğan, Westwellenbrecherkopf Feuer: Fl G 5s, 8 m, 5 sm. Ostwellenbrecherkopf Feuer: Fl R 5s, 8 m, 5 sm. Fischerhafen, Westwellenbrecherkopf Feuer: F R, 10 m, 3 sm. Ostwellenbrecherkopf Feuer: F G, 10 m, 3 sm (Stand 2025).
+Mordoğan, Westwellenbrecherkopf Feuer: Fl.G 5 s, 8 m, 5 sm. Ostwellenbrecherkopf Feuer: Fl.R 5 s, 8 m, 5 sm. Fischerhafen, Westwellenbrecherkopf Feuer: F.R, 10 m, 3 sm. Ostwellenbrecherkopf Feuer: F.G, 10 m, 3 sm (Stand 2025).

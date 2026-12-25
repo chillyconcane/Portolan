@@ -36,7 +36,7 @@ Eğribucak Burnu (39°17′N 26°37′E) ist die Südwestspitze einer hügeligen
 
 Das Südende des Inselchens Çıplakada liegt 1,3 sm WNW von Eğribucak Burnu. Die Insel ist von Untiefen umgeben und trägt an ihrer Ostseite ein Feuer. Fahrzeuge mit Ortskenntnis finden in der Anfahrt nach Ayvalık geschützten Ankerplatz auf 27 bis 31 m über Schlick in der Nordhälfte des Kanals zwischen Çıplakada und dem Festland.
 
-Çıplakada Feuer: Fl W 3s, 18 m, 5 sm (Stand 2025).
+Çıplakada Feuer: Fl.W 3 s, 18 m, 5 sm (Stand 2025).
 
 ### Tatlısu Körfezi
 
@@ -44,15 +44,15 @@ Die Bucht Tatlısu Körfezi liegt SE von Eğribucak Burnu und bietet Schutz vor 
 
 ### Ayvalık
 
-Der Ayvalık Limanı (39°19′N 26°42′E) ist eine kleine, landumschlossene Bucht am Nordostende der Straße von Mytilini und bildet einen natürlichen Hafen. Eingefahren wird von W durch den Dalyan Boğazı, einen engen Kanal zwischen dem Nordende der Halbinsel, die von Eğribucak Burnu nach NE reicht, und Alibey Adası. Das gebaggerte Fahrwasser ist 37 m breit und mindestens 2,7 m tief (Stand 1990); Ortskenntnis wird empfohlen. Die kleine Stadt Ayvalık liegt auf dem Festland an der Südostseite der Bucht; ihr Hafen für kleine Fahrzeuge wird überwiegend von Yachten genutzt. Liegeplätze und Versorgung sind hier noch nicht beschrieben.
+Der Ayvalık Limanı (39°19′N 26°42′E) ist eine kleine, landumschlossene Bucht am Nordostende der Straße von Mytilini und bildet einen natürlichen Hafen. Eingefahren wird von W durch den Dalyan Boğazı, einen engen Kanal zwischen dem Nordende der Halbinsel, die von Eğribucak Burnu nach NE reicht, und Alibey Adası. Das gebaggerte Fahrwasser ist 37 m breit und mindestens 2,7 m tief (Stand 1990); Ortskenntnis wird empfohlen. Die kleine Stadt Ayvalık liegt auf dem Festland an der Südostseite der Bucht; ihr Hafen für kleine Fahrzeuge wird überwiegend von Yachten genutzt. Liegeplätze und Versorgung sind nicht belegt (Stand 12/2026).
 
-Korkut Burnu Feuer: Fl W 3s, 18 m, 7 sm. Dalyan Boğazı, Südkardinalbake Feuer: VQ(6)+LFl W 15s, 5 m, 7 sm. Yachthafen Feuer: Fl G 5s, 10 m, 5 sm. Turm Feuer: Fl R 5s, 10 m, 5 sm (Stand 2025).
+Korkut Burnu Feuer: Fl.W 3 s, 18 m, 7 sm. Dalyan Boğazı, Südkardinalbake Feuer: VQ(6)+LFl.W 15 s, 5 m, 7 sm. Yachthafen Feuer: Fl.G 5 s, 10 m, 5 sm. Turm Feuer: Fl.R 5 s, 10 m, 5 sm (Stand 2025).
 
 ### Cunda
 
-Alibey Adası (Cunda) ist die größte einer Gruppe kleiner Inseln und Inselchen vor der Nordosteinfahrt der Straße von Mytilini. Der Ferienort Alibey liegt an der Südseite der Insel an der Nordwestseite der Bucht von Ayvalık. Vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen mit 2 bis 6 m, den kleine Fahrzeuge und örtliche Fähren nutzen. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Alibey Adası (Cunda) ist die größte einer Gruppe kleiner Inseln und Inselchen vor der Nordosteinfahrt der Straße von Mytilini. Der Ferienort Alibey liegt an der Südseite der Insel an der Nordwestseite der Bucht von Ayvalık. Vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen mit 2 bis 6 m, den kleine Fahrzeuge und örtliche Fähren nutzen. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
-Alibey Adası Feuer: F R, 10 m, 3 sm (Stand 2025).
+Alibey Adası Feuer: F.R, 10 m, 3 sm (Stand 2025).
 
 ### Maden Adası
 
@@ -62,4 +62,4 @@ Maden Adası (39°23′N 26°35′E) ist das nordwestliche Inselchen der Gruppe;
 
 Das kleine, steile Inselchen Yumurta Adası (39°19′N 26°31′E) liegt 4,8 sm NW von Eğribucak Burnu und ist das westliche, äußere Inselchen vor der Nordosteinfahrt der Straße. Ihm sind Felsen vorgelagert; das Feuer steht an seinem Westende. Die einzelne Untiefe Güneş Kayası mit 5,6 m liegt etwa 0,8 sm südlich des Feuers. Das Hauptfahrwasser der Straße führt westlich an diesen Gefahren vorbei. Güneş Adası, 45 m hoch, liegt dicht NE von Yumurta Adası, ist von unreinem Grund und Felsen umgeben und trägt an der Südseite ein Feuer.
 
-Yumurta Adası Feuer: Fl(2) W 10s, 19 m, 5 sm. Güneş Adası Feuer: Fl W 3s, 66 m, 8 sm (Stand 2025).
+Yumurta Adası Feuer: Fl(2)W 10 s, 19 m, 5 sm. Güneş Adası Feuer: Fl.W 3 s, 66 m, 8 sm (Stand 2025).

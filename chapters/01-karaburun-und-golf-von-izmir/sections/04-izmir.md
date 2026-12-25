@@ -32,7 +32,7 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge a
 
 Der Hafen İzmir (Smyrna, 38°26′N 27°08′E) liegt am Ostende des İzmir Limanı, einer Bucht, die sich 10 sm östlich vom Çalı Burnu erstreckt. Die Stadt und ihre Vororte stehen an der Südseite des Buchtkopfs, die Stadt Karşıyaka an der Nordseite. Die Stadt ist auffällig und liegt am Fuß eines 186 m hohen Hügels mit einer markanten Burg; an der Südwestseite des Handelshafens steht ein großer, auffälliger Getreidesilo.
 
-Der alte Innenhafen vor der Westseite der Stadt ist durch eine freistehende Mole geschützt und hat bis 7,9 m an den Kais; ihn nutzen kleine Fahrzeuge und Küstenfahrer. Der neue Handelshafen Alsancak an der Nordseite der Stadt besteht aus mehreren großen Piers; eine etwa 1 sm lange Zufahrt ist auf 12 m gebaggert (Stand 1980). Das Ölterminal Turan am Nordufer hat zwei Jettys für Heckfestmacher; 1 sm SW davon liegt ein Ölliegeplatz an Tonnen mit 10 m Tiefe für Tanker bis 9,8 m Tiefgang. An der Südseite bei Göztepe liegt eine Marina mit befeuerten Molen; Liegeplätze und Betrieb sind hier noch nicht beschrieben.
+Der alte Innenhafen vor der Westseite der Stadt ist durch eine freistehende Mole geschützt und hat bis 7,9 m an den Kais; ihn nutzen kleine Fahrzeuge und Küstenfahrer. Der neue Handelshafen Alsancak an der Nordseite der Stadt besteht aus mehreren großen Piers; eine etwa 1 sm lange Zufahrt ist auf 12 m gebaggert (Stand 1980). Das Ölterminal Turan am Nordufer hat zwei Jettys für Heckfestmacher; 1 sm SW davon liegt ein Ölliegeplatz an Tonnen mit 10 m Tiefe für Tanker bis 9,8 m Tiefgang. An der Südseite bei Göztepe liegt eine Marina mit befeuerten Molen; Liegeplätze und Betrieb sind nicht belegt (Stand 12/2026).
 
 Der Tidenhub beträgt etwa 0,8 m bei Springzeit und 0,1 m bei Nippzeit. Südwind kann den Wasserstand um bis zu 1,1 m heben, Nordwind ihn um ebenso viel senken.
 
@@ -40,4 +40,4 @@ Für ausländische Schiffe über 500 BRZ gilt Lotsenpflicht; die Lotsen steigen 
 
 **Vorsicht:** Im äußeren Hafen ist zwischen Karşıyaka und der Göztepe Koyu das Ankern und Fischen verboten. Um die Werft Alaybey am Nordufer am Buchtkopf liegt ein Sperrgebiet. Mehrere Unterwasserkabel queren den İzmir Limanı, und eine Fähre pendelt zwischen Nord- und Südufer des mittleren Hafens.
 
-İzmir, Wellenbrecher Nordkopf Feuer: Fl G 3s, 8 m, 2 sm. Südkopf Feuer: Fl(2) R 6s, 8 m, 2 sm. Alsancak Limanı Feuer: Fl(2+1) G 12s, 9 m, 5 sm. Marina Göztepe, Westmole Feuer: Fl(2) G 5s, 9 m, 3 sm. Ostmole Feuer: Fl(2) R 5s, 8 m, 3 sm (Stand 2025).
+İzmir, Wellenbrecher Nordkopf Feuer: Fl.G 3 s, 8 m, 2 sm. Südkopf Feuer: Fl(2)R 6 s, 8 m, 2 sm. Alsancak Limanı Feuer: Fl(2+1)G 12 s, 9 m, 5 sm. Marina Göztepe, Westmole Feuer: Fl(2)G 5 s, 9 m, 3 sm. Ostmole Feuer: Fl(2)R 5 s, 8 m, 3 sm (Stand 2025).

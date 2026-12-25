@@ -36,11 +36,11 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Die kleine Stadt Foça (Eski Foça, 38°40′N 26°45′E) liegt an der Ostseite des Foça Limanı, einer kleinen Bucht an der Ostseite des Golfs von İzmir 4,3 sm südlich vom Aslan Burnu. Der Küste dazwischen sind mehrere Inselchen und Untiefen bis etwa 1 sm vorgelagert. Das Inselchen Fener Adası an der Nordseite der Buchteinfahrt, 4,2 sm SSW vom Aslan Burnu, trägt an seiner Westseite ein Feuer. Deve Burnu an der Südseite der Einfahrt ist eine 34 m hohe, kleine, dunkle und steile Halbinsel; ein niedriger, sandiger Isthmus verbindet sie mit dem Festland, sodass sie wie eine Insel aussieht.
 
-Die Ufer im inneren Teil der Bucht säumt eine flache Bank, die Nordostseite ist mit Kai befestigt. Kleine Fahrzeuge und Fischerboote mit Ortskenntnis ankern in der Bucht auf 18 m. Ein Feuer steht an der Nordspitze eines kleinen Vorsprungs am Südufer. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die Ufer im inneren Teil der Bucht säumt eine flache Bank, die Nordostseite ist mit Kai befestigt. Kleine Fahrzeuge und Fischerboote mit Ortskenntnis ankern in der Bucht auf 18 m. Ein Feuer steht an der Nordspitze eines kleinen Vorsprungs am Südufer. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Vor Foça liegt ein Marinesperrgebiet, das von der Küste bei der Stadt nach W und S bis etwa 3 sm in den Foça Limanı reicht (Stand 2026). Fahrzeuge dürfen nicht hineinfahren. Die Grenzen zeigt die Seekarte; vor dem Ankern in der Bucht ist die Lage danach zu prüfen.
 
-Fener Adası Feuer (im Feuerverzeichnis „Oglak Adasi“): Fl W 5s, 25 m, 10 sm. Değirmen Burnu Feuer: Fl W 5s, 17 m, 8 sm (Stand 2025).
+Fener Adası Feuer (im Feuerverzeichnis „Oglak Adasi“): Fl.W 5 s, 25 m, 10 sm. Değirmen Burnu Feuer: Fl.W 5 s, 17 m, 8 sm (Stand 2025).
 
 ### Yeni Foça
 
@@ -52,10 +52,10 @@ Daneben hat 2023 die Oasis-Marina eröffnet. Laut Betreiber hört sie auf UKW-Ka
 
 Das gefährliche Riff Venedik Kayaları (38°37′N 26°45′E) liegt 0,6 sm vor der Küste, 2,3 sm SSE von Deve Burnu. Teile ragen über Wasser; das Riff ist befeuert.
 
-Venedik Kayaları Feuer (im Feuerverzeichnis „Azaplar Kayalari“): Fl(2) W 10s, 10 m, 5 sm (Stand 2025).
+Venedik Kayaları Feuer (im Feuerverzeichnis „Azaplar Kayalari“): Fl(2)W 10 s, 10 m, 5 sm (Stand 2025).
 
 ### Leventler Limanı
 
 Die kleine Bucht Leventler Limanı (38°38′N 26°45′E) öffnet sich dicht NE der Venedik Kayaları. Am Kopf ragen mehrere Jettys mit 3,8 bis 6 m Wassertiefe vom Ufer vor. Vor der Einfahrt liegt ein Gebiet, in dem das Befahren ohne Erlaubnis verboten ist; die Grenzen zeigt die Seekarte.
 
-Leventler Limanı Feuer: F R, 8 m, 2 sm. Turm Feuer: F G, 8 m, 2 sm (Stand 2025).
+Leventler Limanı Feuer: F.R, 8 m, 2 sm. Turm Feuer: F.G, 8 m, 2 sm (Stand 2025).

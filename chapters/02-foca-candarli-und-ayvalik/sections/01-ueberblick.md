@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: "Überblick: Küste von Foça bis Ayvalık"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Überblick: Küste von Foça bis Ayvalık
 
@@ -30,7 +30,7 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Aslan Burnu (38°45′N 26°44′E) ist das steile Ende eines hohen Landrückens, der etwa 3 sm SSE auf 380 m ansteigt. Die Spitze trennt den Golf von İzmir vom Golf von Çandarlı und trägt ein Feuer. Zwischen dem Aslan Burnu und Ayvalık ist die Küste stark gegliedert, mit mehreren Golfen, Buchten und vorgelagerten Inseln.
 
-Aslan Burnu Feuer: Fl(2) W 10s, 40 m, 10 sm (Stand 2025).
+Aslan Burnu Feuer: Fl(2)W 10 s, 40 m, 10 sm (Stand 2025).
 
 ### Straße von Mytilini
 
