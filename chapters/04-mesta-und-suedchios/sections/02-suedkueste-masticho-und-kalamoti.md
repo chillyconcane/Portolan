@@ -2,11 +2,11 @@
 id: sec-04-02-suedkueste-masticho-und-kalamoti
 number: '4.2'
 title: Südküste, Masticho und Kalamoti
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Südküste, Masticho und Kalamoti
 
@@ -26,7 +26,7 @@ Kap Masticho hoch und steil, Strom unbeständig; Venetiko mit Feuer und Vogelsch
 
 ### Kap Masticho
 
-Kap Masticho, die Südspitze von Chios, ist eine hohe, steile Landspitze, die sich auch nachts gut abhebt. Vor dem Südende ist der Strom kräftig und in der Richtung unbeständig; in Ormos Kalamotis und an der Westseite der Insel setzt er meist nach Norden.
+Kap Masticho, die Südspitze von Chios, ist eine hohe, steile Landspitze, die sich auch nachts gut abhebt. Vor dem Südende ist der Strom kräftig und in der Richtung unbeständig; in der Bucht von Kalamoti und an der Westseite der Insel setzt er meist nach Norden.
 
 ### Venetiko
 
@@ -38,13 +38,15 @@ Venetiko ist als eigenes Natura-2000-Gebiet GR4130004 geschützt. Auf dem Felsen
 
 Kap Nenita liegt 6,2 sm südsüdwestlich von Kap Agia Eleni. Es besteht aus steilen weißen Klippen mit flachen Kuppen und trägt an der Südseite eine Turmruine.
 
-### Ormos Kalamotis
+### Bucht von Kalamoti
 
-Ormos Kalamotis liegt 4 sm südwestlich von Kap Nenita. Ankern kann man in seinem nördlichen Teil auf 26 bis 29 m, Sand und Bewuchs. 3 sm nordnordöstlich von Kap Masticho, der südwestlichen Einfahrtsspitze der Bucht, steht ein auffälliger kegelförmiger Hügel mit einer Klosterruine.
+Die Bucht von Kalamoti (Ormos Kalamotis) liegt 4 sm südwestlich von Kap Nenita. Ankern kann man in seinem nördlichen Teil auf 26 bis 29 m, Sand und Bewuchs. 3 sm nordnordöstlich von Kap Masticho, der südwestlichen Einfahrtsspitze der Bucht, steht ein auffälliger kegelförmiger Hügel mit einer Klosterruine.
 
 ### Megalos Limnionas
 
 Nördlich von Kap Nenita öffnet sich die große Bucht Megalos Limnionas. Kleinen Fahrzeugen, die bei starkem Nordwind nicht durch die Chios-Straße kommen, dient sie als Ankerplatz; im Nordteil sind es 15 bis 18 m, Sand und Bewuchs.
+
+### Häfen der Südostküste
 
 An der Südostküste zeigen die Molen von Vokaria Fl.G 3 s, 9 m, von Kataraktis Fl.R 3 s, 11 m, und von Agia Ermioni Fl.G 3 s, 8 m, und Fl.R 3 s, 9 m, alle 3 sm (Stand 2025). Tiefen und Liegeplätze dieser Häfen sind nicht belegt (Stand 12/2026).
 

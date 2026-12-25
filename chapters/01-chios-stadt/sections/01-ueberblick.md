@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Chios-Stadt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Chios-Stadt
 
@@ -44,7 +44,7 @@ Kap Vamvakas an der Nordostküste liegt 5,3 sm ostsüdöstlich von Gertis. 0,5 s
 
 ### Ormos Marmaro
 
-Die kleine Bucht Ormos Marmaro öffnet sich 1 sm westlich von Kap Vamvakas; an ihrem Kopf liegt ein 70 m langer Kai mit Tiefen bis 4 m. Ankern ist auf 13 m möglich, doch die Bucht meidet man außer im Notfall: Sie liegt sehr offen, und es fallen heftige Böen ein. Dicht vor der östlichen Einfahrtsspitze liegt das Inselchen Margarita mit einem Feuer an der Nordwestseite, Fl.W 3 s, 31 m, 5 sm (Stand 2025). Der Pier von Kardamyla zeigt Fl.G 2 s, 7 m, 3 sm (Stand 2025).
+Die kleine Bucht Ormos Marmaro öffnet sich 1 sm westlich von Kap Vamvakas; an ihrem Kopf liegt ein 70 m langer Kai mit Tiefen bis 4 m. Ankern ist auf 13 m möglich, doch die Bucht meidet man außer im Notfall: Sie liegt sehr offen, und es fallen heftige Böen ein. Dicht vor der östlichen Einfahrtsspitze liegt das Inselchen Margarita mit einem Feuer an der Nordwestseite, Fl.W 3 s, 31 m, 5 sm (Stand 2025). An der Bucht liegt der Ort Kardamyla; sein Pier zeigt Fl.G 2 s, 7 m, 3 sm (Stand 2025).
 
 ### Strovilo
 

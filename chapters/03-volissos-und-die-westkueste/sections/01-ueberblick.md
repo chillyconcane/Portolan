@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Volissos und Nordwestküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Volissos und Nordwestküste
 
@@ -43,5 +43,7 @@ Kap Anapomera (38°36′N 26°00′E), die Nordspitze der Insel, bildet das Ende
 ### Gertis
 
 1 sm östlich von Kap Anapomera liegt 0,4 sm vor der Küste das kleine felsige Inselchen Gertis (Gevtis) mit Fl(3)W 12 s, 33 m, 11 sm (Stand 2025).
+
+### Schutzgebiete im Norden
 
 Der gebirgige Norden von Chios bildet das Natura-2000-Gebiet GR4130003, rund 32.600 ha Land, wichtig vor allem für Brutvögel; mit dem Küstenmeer und Oinousses gehört er außerdem zu GR4130001. Als Gefährdung gilt der Vogelfang mit Leimruten, der hier eine alte Gewohnheit ist.

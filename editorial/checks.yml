@@ -87,3 +87,75 @@ checks:
   report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
   note: Q7.3, Feuerkennungen angeglichen
   notes: 8
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  - sec-05-01-ueberblick
+  - sec-05-02-antipsara-lageangabe-der-quelle
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  digests:
+    sec-01-01-ueberblick: sha256:48607f17aba5cd3a
+    sec-02-01-ueberblick: sha256:93e21f88a7025232
+    sec-03-01-ueberblick: sha256:057d75ccf09182a1
+    sec-04-01-ueberblick: sha256:639141e2d3d0affe
+    sec-04-02-suedkueste-masticho-und-kalamoti: sha256:6bd134e4ee1dba0d
+    sec-05-01-ueberblick: sha256:5269cd3544243ead
+    sec-05-02-antipsara-lageangabe-der-quelle: sha256:96c51f3742a652ca
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  - sec-05-01-ueberblick
+  - sec-05-02-antipsara-lageangabe-der-quelle
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  digests:
+    sec-01-01-ueberblick: sha256:48607f17aba5cd3a
+    sec-02-01-ueberblick: sha256:93e21f88a7025232
+    sec-03-01-ueberblick: sha256:057d75ccf09182a1
+    sec-04-01-ueberblick: sha256:639141e2d3d0affe
+    sec-04-02-suedkueste-masticho-und-kalamoti: sha256:6bd134e4ee1dba0d
+    sec-05-01-ueberblick: sha256:5269cd3544243ead
+    sec-05-02-antipsara-lageangabe-der-quelle: sha256:96c51f3742a652ca
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-suedkueste-masticho-und-kalamoti
+  - sec-05-01-ueberblick
+  - sec-05-02-antipsara-lageangabe-der-quelle
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  digests:
+    sec-01-01-ueberblick: sha256:48607f17aba5cd3a
+    sec-02-01-ueberblick: sha256:93e21f88a7025232
+    sec-03-01-ueberblick: sha256:057d75ccf09182a1
+    sec-04-01-ueberblick: sha256:639141e2d3d0affe
+    sec-04-02-suedkueste-masticho-und-kalamoti: sha256:6bd134e4ee1dba0d
+    sec-05-01-ueberblick: sha256:5269cd3544243ead
+    sec-05-02-antipsara-lageangabe-der-quelle: sha256:96c51f3742a652ca
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

@@ -48,3 +48,87 @@ entries:
   by: chillyconcane
   commit: 907329ce04e608607338b34cc031fe9824349fe0
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: content_sha256=48607f17aba5cd3a51f09cbc3064ec34453b26b60b2ae421fd958c9786e80ed8
+- kind: chapter
+  id: ch-01-chios-stadt
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: content_sha256=93e21f88a7025232fbc115f6911017df0202e1b29b2022b51684d451b6773e3e
+- kind: chapter
+  id: ch-02-oinousses
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: content_sha256=057d75ccf09182a1ffed443fc91a39430287e696ebb1b36155cb8a6e8fe1f19b
+- kind: chapter
+  id: ch-03-volissos-und-die-westkueste
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: content_sha256=639141e2d3d0affeac380b401e20fb38d5f12df9a7561a85ce494dd594fe96b3
+- kind: section
+  id: sec-04-02-suedkueste-masticho-und-kalamoti
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: content_sha256=6bd134e4ee1dba0dffeae64d70e243d19da6893c44b15508bab2a80e5706d66e
+- kind: chapter
+  id: ch-04-mesta-und-suedchios
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: content_sha256=5269cd3544243ead12e13e5f86036dbf53fc530d8091e60b78aad5a558f6bee6
+- kind: section
+  id: sec-05-02-antipsara-lageangabe-der-quelle
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: content_sha256=96c51f3742a652ca43adbdf3ef7d90a05b1afe303ec7d5e64d4743cd06ea190d
+- kind: chapter
+  id: ch-05-psara-und-antipsara
+  action: granted
+  at: '2026-12-25T20:41:45+00:00'
+  by: chat
+  commit: 4c73623e8756419ae1a00a255afcfaa41bd87940
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

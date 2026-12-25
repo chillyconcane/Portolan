@@ -1,14 +1,14 @@
 ---
 id: sec-05-02-antipsara-lageangabe-der-quelle
 number: '5.2'
-title: 'Antipsara: Lageangabe der Quelle'
-status: revision
+title: Antipsara und Schutzgebiet
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 5.2 Antipsara: Lageangabe der Quelle
+# 5.2 Antipsara und Schutzgebiet
 
 ## Ziel des Abschnitts
 

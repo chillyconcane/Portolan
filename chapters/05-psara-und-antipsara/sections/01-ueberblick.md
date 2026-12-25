@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Psara und seine Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Psara und seine Reede
 
@@ -28,7 +28,7 @@ Kleine Insel, Gipfel 531 m; Kap Agios Georgios mit Leuchtturm; Bucht Limin Psara
 
 Psara (38°35′N 25°35′E) ist eine kleine Insel; ihr Gipfel von 531 m steht nahe dem Nordende. Die Hellenische Küstenwache unterhält hier eine eigene Dienststelle.
 
-Nördlich von Psara kann der Strom sehr kräftig setzen; man rundet diese Seite der Insel weiträumig. An der Ostküste setzt er meist nach Norden, an der Westküste nach Süden. Beides kann sich umkehren, an der Westküste läuft er sogar häufig nach Norden.
+Nördlich von Psara kann der Strom sehr kräftig setzen; man rundet diese Seite der Insel weiträumig. An der Ostküste setzt er meist nach Norden. An der Westküste ist er unbeständig: Er setzt nach Süden, läuft aber häufig auch nach Norden; an beiden Küsten kann er sich umkehren.
 
 ### Kap Agios Georgios
 
