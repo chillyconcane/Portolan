@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Imperia, Diano Marina und Cervo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Imperia, Diano Marina und Cervo
 
@@ -34,9 +34,9 @@ Kräftiger Südost- und Ostwind erzeugt schwere Brandung im Hafen und verändert
 
 Landmarken sind das Kloster Santa Chiara mit einer langen Bogenreihe dicht nördlich der Punta Chiappe und die helle Kathedrale von Porto Maurizio mit großer Kuppel 0,2 sm nördlich davon, am Westende von Oneglia eine Gruppe von Schornsteinen und zwischen beiden Orten das vierstöckige Rathaus mit Vierkantturm.
 
-Vor Imperia liegen drei kreisförmige Reedegebiete mit 500 m Radius auf 11 bis 13 m über Sand mit gutem Halt; Zone A ist Schiffen über 10 000 BRZ vorbehalten. Von der Impero-Mündung reicht eine Leitung 1,2 sm seewärts, um sie herum ist Ankern verboten. In den Zufahrten liegen mehrere Schleppnetzverbotsgebiete. Von Mitte April bis Ende Oktober ist tagsüber die Fläche nördlich der Linie zwischen den Köpfen der inneren Wellenbrecher beider Häfen dem Wasserski vorbehalten, meist mit Tonnen markiert; Fahren, Ankern und Fischen sind dort verboten.
+Vor Imperia liegen drei kreisförmige Reedegebiete mit 500 m Radius auf 11 bis 13 m über Sand mit gutem Halt; Zone A ist Schiffen ab 10 000 BRZ vorbehalten. Von der Impero-Mündung reicht eine Leitung 1,2 sm seewärts, um sie herum ist Ankern verboten. In den Zufahrten liegen mehrere Schleppnetzverbotsgebiete. Von Mitte April bis Ende Oktober ist tagsüber die Fläche nördlich der Linie zwischen den Köpfen der inneren Wellenbrecher beider Häfen dem Wasserski vorbehalten, meist mit Tonnen markiert; Fahren, Ankern und Fischen sind dort verboten.
 
-Feuer (alle Stand 2025): Imperia Ponente Iso W 4s, Feuerhöhe 11 m, Tragweite 16 sm; Südmole Fl R 3s, Feuerhöhe 9 m, Tragweite 8 sm; Nordmole F G, Feuerhöhe 7 m, Tragweite 2 sm; Imperia Levante, Ostmole Fl(2) G 6s, Feuerhöhe 14 m, Tragweite 8 sm; Westmole F R, Feuerhöhe 8 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Imperia Ponente Iso.W 4 s, Feuerhöhe 11 m, Tragweite 16 sm; Südmole Fl.R 3 s, Feuerhöhe 9 m, Tragweite 8 sm; Nordmole F.G, Feuerhöhe 7 m, Tragweite 2 sm; Imperia Levante, Ostmole Fl(2)G 6 s, Feuerhöhe 14 m, Tragweite 8 sm; Westmole F.R, Feuerhöhe 8 m, Tragweite 3 sm.
 
 ### Capo Berta
 
@@ -46,7 +46,7 @@ Das abgerundete Kap liegt 1,5 sm östlich des Ostbeckens von Imperia, im unteren
 
 Das Dorf liegt dicht nördlich von Capo Berta und ist am hohen Glockenturm mit kleiner roter Kuppel zu erkennen; nordnordwestlich von Diano Castello steht der 989 m hohe Picco d’Evigno. Etwa 0,5 sm ostsüdöstlich des Dorfs ankert man gut auf 15 m über Sand, kleine Fahrzeuge näher am Ufer auf 6 m. 1,5 sm ostsüdöstlich liegt ein historisches Wrack mit Anker-, Fischerei- und Tauchverbot.
 
-Feuer Diano Marina, Außenmole: F G, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).
+Feuer Diano Marina, Außenmole: F.G, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).
 
 ### Capo Cervo
 
