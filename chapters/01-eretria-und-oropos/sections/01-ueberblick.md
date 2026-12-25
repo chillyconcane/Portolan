@@ -30,7 +30,7 @@ Der südliche Euböische Golf (Notios Evvoikos Kolpos, 38°20′N 23°55′E) is
 
 ### Kavaliani
 
-Kavaliani (Nisis Kavaliani) ist ein großes, 173 m hohes Inselchen, von einer flachen Bank gesäumt. Auf einem Hügel am Südwestende steht eine auffällige Ruine.
+Kavaliani (Nisis Kavaliani) ist ein großes, 173 m hohes Inselchen, von einer flachen Bank gesäumt. Auf einem Hügel am Südwestende steht eine auffällige Ruine. Kap Paliofanaro auf Kavaliani (38°13,0′N 24°05,8′E) bildet mit Kap Agia Marina die Nordgrenze des Gebiets von Rafina Traffic; wer südlich davon fährt, hört UKW-Kanal 11 mit (Band Attika und der Petalische Golf, Abschnitt 2.2). Ein Ankerplatz bei Kavaliani ist nicht belegt (Stand 12/2026).
 
 ### Oropos
 
@@ -47,3 +47,5 @@ Eretria (Nea Psara, 38°23′N 23°48′E) ist ein kleiner Ferienort an der Nord
 Die kleine Bucht Lefkandi (Ormos Levkandi, 38°25′N 23°40′E) liegt in der Nordwestecke des Golfs. Von der Nordwestseite des Buchtkopfs reicht eine Pier einer Ziegelei hinaus, mit einem 60 m langen Liegeplatz und 7 m Tiefe. Man ankert auf 15 m rund 100 m südöstlich des Pierkopfs. Die Bucht liegt im Lotsenbezirk Chalkis; für Berufsschiffe besteht Lotsenpflicht.
 
 Die Feuer von Amarynthos und Agioi Apostoloi (Nr. 16295, 16294) sowie von Almyropotamos und Boufalo (Nr. 16286, 16287) verzeichnet Pub. 113 (Nov. 2025); eigene Ortsbeschreibungen dazu gibt es in diesem Band nicht, sie gehören zur Küste des Petalischen Golfs.
+
+**Ausbau 25.12.2026 (A13.3):** Kavaliani um die Grenze des Verkehrsdienstes Rafina ergänzt. Belege: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.6, S. 234, und 15.9, S. 235. Ankern bei Kavaliani nicht in den Quellen. Keine Freigabe.
