@@ -31,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Maßgeblich sind die Seekarten des griechischen Hydrographischen Dienstes. Sperr- und Ankerverbotsflächen, Kabeltrassen, Übungsgebiete und Verkehrstrennungsgebiete sind der aktuellen Karte zu entnehmen (siehe Kapitel 6).
 
-Der Katalog des griechischen Hydrographischen Dienstes führt für das Revier unter anderem diese Blätter:
+Der Katalog des griechischen Hydrographischen Dienstes (Stand 2017; eine neuere Ausgabe ist nicht belegt, Stand 12/2026) führt für das Revier unter anderem diese Blätter:
 
 - **Saronischer Golf:** Übersegler 412 (1:100.000) mit Detailkarten für den Golf von Megara, Keratsini bis Salamis-Straße, Ägina und die Metopi-Straße, Poros, den Golf von Elefsina und die Marinas an der Küste von Athen (412/1 bis 412/9, 1:10.000 bis 1:20.000).
 - **Argolischer Golf:** 130 Argolischer Golf und Meer von Ermioni (1:75.000), 414 Poros bis Monemvasia (1:100.000), Pläne für Tolo (132), Nafplio (414/1) und die Ankerplätze im Argolischen Golf und vor Hydra (135).
