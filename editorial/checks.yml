@@ -142,3 +142,81 @@ checks:
     sec-03-02-cannes-und-pierre-canto: sha256:5964ed721ba7171d
   report: editorial/lektorat-nachpruefung-q14-2026-12-24.md
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  - sec-04-01-ueberblick
+  - sec-04-02-zwischenraum-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: 1c2f69bf4d9589202f91c7a81a463cf8453656e6
+  digests:
+    sec-01-01-ueberblick: sha256:d3b2fa46faa1f012
+    sec-01-02-saint-raphael: sha256:4b0601b279668748
+    sec-02-01-ueberblick: sha256:a19733c99d1e4129
+    sec-02-02-rote-kaps-bis-theoule: sha256:67cb4ca2c998eb86
+    sec-03-01-ueberblick: sha256:5eb408a7cf45dd04
+    sec-03-02-cannes-und-pierre-canto: sha256:3fbb3ae5c5c1dfaf
+    sec-04-01-ueberblick: sha256:528956bb62b3f662
+    sec-04-02-zwischenraum-und-kabel: sha256:74d45d231946d96b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  - sec-04-01-ueberblick
+  - sec-04-02-zwischenraum-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: 1c2f69bf4d9589202f91c7a81a463cf8453656e6
+  digests:
+    sec-01-01-ueberblick: sha256:d3b2fa46faa1f012
+    sec-01-02-saint-raphael: sha256:4b0601b279668748
+    sec-02-01-ueberblick: sha256:a19733c99d1e4129
+    sec-02-02-rote-kaps-bis-theoule: sha256:67cb4ca2c998eb86
+    sec-03-01-ueberblick: sha256:5eb408a7cf45dd04
+    sec-03-02-cannes-und-pierre-canto: sha256:3fbb3ae5c5c1dfaf
+    sec-04-01-ueberblick: sha256:528956bb62b3f662
+    sec-04-02-zwischenraum-und-kabel: sha256:74d45d231946d96b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-saint-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-rote-kaps-bis-theoule
+  - sec-03-01-ueberblick
+  - sec-03-02-cannes-und-pierre-canto
+  - sec-04-01-ueberblick
+  - sec-04-02-zwischenraum-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: 1c2f69bf4d9589202f91c7a81a463cf8453656e6
+  digests:
+    sec-01-01-ueberblick: sha256:d3b2fa46faa1f012
+    sec-01-02-saint-raphael: sha256:4b0601b279668748
+    sec-02-01-ueberblick: sha256:a19733c99d1e4129
+    sec-02-02-rote-kaps-bis-theoule: sha256:67cb4ca2c998eb86
+    sec-03-01-ueberblick: sha256:5eb408a7cf45dd04
+    sec-03-02-cannes-und-pierre-canto: sha256:3fbb3ae5c5c1dfaf
+    sec-04-01-ueberblick: sha256:528956bb62b3f662
+    sec-04-02-zwischenraum-und-kabel: sha256:74d45d231946d96b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
