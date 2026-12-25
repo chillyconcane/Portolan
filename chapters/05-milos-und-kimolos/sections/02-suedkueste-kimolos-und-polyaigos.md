@@ -58,7 +58,7 @@ Agios Efstathios Feuer: Fl(3) W 15s, 26 m, 6 sm (Stand 2025).
 
 ### Kimolos
 
-Kimolos (36°47′N 24°34′E) ist überwiegend bergig und kahl; der Gipfel Paleokastro, 345 m, steht im Norden. Dicht vor den Ufern liegen stellenweise Inselchen und Felsen, vor der Nordwestküste die Felsgruppe Thermo, 0,2 sm vor der Ostküste das felsige Inselchen Klima. Kap Poloni, die Südspitze, trägt eine auffällige kleine Kirche. Liegeplätze für Yachten auf Kimolos sind hier noch nicht beschrieben.
+Kimolos (36°47′N 24°34′E) ist überwiegend bergig und kahl; der Gipfel Paleokastro, 345 m, steht im Norden. Dicht vor den Ufern liegen stellenweise Inselchen und Felsen, vor der Nordwestküste die Felsgruppe Thermo, 0,2 sm vor der Ostküste das felsige Inselchen Klima. Kap Poloni, die Südspitze, trägt eine auffällige kleine Kirche. Liegeplätze für Yachten auf Kimolos sind nicht belegt (Stand 12/2026).
 
 Kimolos Süd Feuer: Q(6)+LFl W 15s, 6 m, 5 sm. Bucht Semina Feuer: Fl G 5s, 11 m, 5 sm (Stand 2025).
 

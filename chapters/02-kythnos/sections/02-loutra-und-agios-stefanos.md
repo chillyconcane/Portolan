@@ -28,13 +28,13 @@ Kap Kefalos mit Feuer; Loutra mit 84 m Kai hinter Mole, Ankerplatz 25 bis 35 m, 
 
 Kap Kefalos (37°29′N 24°26′E), die Nordspitze von Kythnos, trägt ein Feuer; dicht SW davon steht ein 168 m hoher, auffälliger Hügel.
 
-Feuer: Fl W 4s, 54 m, 9 sm (Stand 2025).
+Kap Kefalos Feuer: Fl W 4s, 54 m, 9 sm (Stand 2025).
 
 ### Loutra
 
-Die Bucht Loutra (37°26′N 24°26′E) schneidet in die Nordostseite der Insel ein; die Häuser des früheren Badeorts im Scheitel sind von See zu sehen. Vor dem Ort liegt ein 84 m langer Kai hinter einer Mole, dicht nördlich eine kleine Mole einer alten Feldbahn. Kleine Fahrzeuge ankern in der Buchtmitte auf 25 bis 35 m. Von den Ufern springen zahlreiche Untiefen vor; beim Einlaufen ist Vorsicht und Ortskenntnis nötig. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die Bucht Loutra (37°26′N 24°26′E) schneidet in die Nordostseite der Insel ein; die Häuser des früheren Badeorts im Scheitel sind von See zu sehen. Vor dem Ort liegt ein 84 m langer Kai hinter einer Mole, dicht nördlich eine kleine Mole einer alten Feldbahn. Kleine Fahrzeuge ankern in der Buchtmitte auf 25 bis 35 m. Von den Ufern springen zahlreiche Untiefen vor; beim Einlaufen ist Vorsicht und Ortskenntnis nötig. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
-Loutra Feuer: Fl W 1.5s, 14 m, 5 sm. Wellenbrecher, Kopf Feuer: Fl G 3s, 8 m, 3 sm (Stand 2025).
+Loutra Feuer: Fl W 1,5s, 14 m, 5 sm. Wellenbrecher, Kopf Feuer: Fl G 3s, 8 m, 3 sm (Stand 2025).
 
 ### Agios Stefanos
 
