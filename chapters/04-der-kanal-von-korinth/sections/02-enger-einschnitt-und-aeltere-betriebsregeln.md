@@ -30,6 +30,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Q8.2 24.12.2026:** Betreiberseite corinthcanal.com: Kanalordnung (Art. 1, 3, 4), Yachting transits, Ankündigungen; Quelle `src-web-corinthcanal-kanalordnung`. 6-kn-Grenze, wöchentlicher Wartungstag (06:00–20:00) und Schlepppflicht für Segler ohne ausreichende Maschine bestätigt; 3 kn beim Einlaufen, UKW-Kanal 11 und Anmeldeverfahren nicht belegt (Stand 12/2026), im Text gekennzeichnet. Befund b-002 entschieden.
 
+**Ausbau 25.12.2026 (A6.3), Ort Südosteinfahrt:** NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`, Stand 29.10.2026) Abschn. 7.27 und 13.10, PDF-S. 137, 216; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 15312, 15316, Zuordnung über die Lage an der Südosteinfahrt geprüft. Tiefe, Breite, Strom und Brücken stehen in 4.1, Geschwindigkeit und Gebühren weiter unten; nicht doppelt aufgenommen. Keine Freigabe.
+
 ## Manuskript
 
 Hinweis: Der Kanal ist seit dem 03.11.2026 gesperrt; ein Wiedereröffnungstermin ist nicht belegt (Stand 12/2026, Abschnitt 4.3). Die Regeln gelten für den Betrieb nach einer Wiedereröffnung.
@@ -42,7 +44,11 @@ Feuer (Stand 2025): Nordseite Iso.R 2 s, Südseite Iso.G 2 s, beide Feuerhöhe 1
 
 ### Südosteinfahrt
 
-Die Südosteinfahrt liegt bei Isthmia, zwischen einem gebogenen Nordwellenbrecher und dem Ufer dicht westlich.
+Die Südosteinfahrt liegt bei Isthmia, zwischen einem gebogenen Nordwellenbrecher und dem Ufer dicht westlich. Ort und Hafen Isthmia liegen an der Nordseite der Einfahrt; der Hafen hört UKW-Kanal 12, 19 und 21 (Stand 2026). An der Westseite der Ansteuerung stehen mehrere weiße Erdhügel, die von See aus auffallen.
+
+Feuer (Stand 2025): Mole Kalamaki, Westseite Iso.R 2 s, Feuerhöhe 10 m, Tragweite 10 sm; Wellenbrecher, Nordostkopf Iso.G 2 s, Feuerhöhe 8 m, Tragweite 10 sm.
+
+Wer auf die Durchfahrt wartet, ankert im ausgewiesenen Wartegebiet, das bis 0,7 sm südöstlich der Einfahrt reicht; die Grenzen stehen in der Seekarte. Es hat 11 bis 31 m Wasser, in der Mitte Sand, ufernah Schlick und Sand, und guten Halt. Die Ansteuerung der Einfahrt bleibt dabei frei.
 
 ### Durchfahrt
 
