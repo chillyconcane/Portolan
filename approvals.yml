@@ -461,3 +461,31 @@ entries:
   by: claude
   commit: 17370437a74f7554b977b320f1ae72f537676878
   note: 'Q7.2 Nordägäis: Text ergänzt (Vermerk nicht belegt), Abschnittsfreigabe zurückgenommen'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: revoked
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 5c389bd76fd33365fb9bd3eb93201ce76b65aeea
+  note: 'Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag 25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: revoked
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 5c389bd76fd33365fb9bd3eb93201ce76b65aeea
+  note: 'Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag 25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.'
+- kind: section
+  id: sec-03-02-vardaris-im-thermaischen-golf
+  action: revoked
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 5c389bd76fd33365fb9bd3eb93201ce76b65aeea
+  note: 'Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag 25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.'
+- kind: chapter
+  id: ch-02-meltemi
+  action: revoked
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 5c389bd76fd33365fb9bd3eb93201ce76b65aeea
+  note: 'Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag 25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.'

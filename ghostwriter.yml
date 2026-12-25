@@ -111,7 +111,7 @@ structure:
     public: true
     title: Meltemi
     path: chapters/02-meltemi
-    status: approved
+    status: in_progress
     sections:
     - id: sec-02-01-ueberblick
       public: true
