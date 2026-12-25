@@ -89,7 +89,7 @@ structure:
     public: true
     title: Larymna
     path: chapters/01-larymna
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -99,7 +99,7 @@ structure:
     public: true
     title: Limni
     path: chapters/02-limni
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -109,7 +109,7 @@ structure:
     public: true
     title: Loutra Edipsou
     path: chapters/03-loutra-edipsou
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -119,7 +119,7 @@ structure:
     public: true
     title: Stylida und der Malische Golf
     path: chapters/04-stylida-und-der-malische-golf
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -137,7 +137,7 @@ structure:
     public: true
     title: Oreoi-Kanal und Oreoi
     path: chapters/05-oreoi-kanal-und-oreoi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

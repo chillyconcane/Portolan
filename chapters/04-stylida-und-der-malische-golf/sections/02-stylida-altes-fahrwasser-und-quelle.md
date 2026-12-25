@@ -2,11 +2,11 @@
 id: sec-04-02-stylida-altes-fahrwasser-und-quelle
 number: '4.2'
 title: 'Stylida: Hafen, Erzterminal und Rohrleitung'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Stylida: Hafen, Erzterminal und Rohrleitung
 
