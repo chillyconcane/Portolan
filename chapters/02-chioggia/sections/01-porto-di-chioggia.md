@@ -51,11 +51,11 @@ Der Tidenhub beträgt gewöhnlich 0,3 bis 0,7 m. Bei starkem Südost kann das Wa
 
 Kleinere Fahrzeuge ankern um 45°14'N, 12°23'E, frei von den betonnten Muschelbänken. Etwa 1 sm südöstlich der Einfahrt liegt auf 12 bis 15 m eine Umschlagreede unter Aufsicht des Hafenamts, 6,5 sm südöstlich ein ausgewiesenes Ankergebiet für die Großschifffahrt. In den Hafenfahrwassern liegen Seekabel, an Land mit Tafeln bezeichnet; dort ist Ankern verboten.
 
-Chioggia ist auch Frachthafen mit Kais von 4,7 bis 6,3 m Wassertiefe und einem Fluss-See-Terminal bei Val da Rio. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht; die Lotsen steigen etwa 1,5 sm östlich der Einfahrt über. Lotsen und Schlepper arbeiten auf UKW-Kanal 14, die Lotsen auch auf 16 (Stand 2025).
+Chioggia ist auch Frachthafen mit Kais von 4,7 bis 6,3 m Wassertiefe und einem Fluss-See-Terminal bei Val da Rio. Für Fahrzeuge ab 500 BRZ besteht Lotsenpflicht; die Lotsen steigen etwa 1,5 sm östlich der Einfahrt über. Lotsen und Schlepper arbeiten auf UKW-Kanal 14, die Lotsen auch auf 16 (Stand 2025).
 
 #### Liegeplätze für Yachten
 
-Die Darsena Mosella liegt in Sottomarina im Ortsteil San Felice, dicht an der Einfahrt. Sie hat rund 300 Plätze für Boote bis 40 m an sieben Schwimmstegen, Strom und Wasser am Steg sowie eine Slipanlage bis 5 t (Stand 2026). Man erreicht sie aus dem Avamporto, indem man das Forte San Felice an Backbord rundet und langsam im bezeichneten Kanal vor dem Fort weiterläuft, die Festmachetonnen an Steuerbord. Außerhalb des Kanals liegen Schlick- und Sandbänke; die Tiefen in der Darsena betragen 2 bis 3,5 m.
+Die Darsena Mosella liegt in Sottomarina im Ortsteil San Felice, dicht an der Einfahrt. Sie hat rund 300 Plätze für Boote bis 40 m an sieben Schwimmstegen, Strom und Wasser am Steg sowie eine Slipanlage bis 5 t (Stand 2026). Man erreicht sie aus dem Avamporto, indem man das Forte San Felice an Backbord rundet und langsam im bezeichneten Kanal vor dem Fort weiterläuft, die Festmachertonnen an Steuerbord. Außerhalb des Kanals liegen Schlick- und Sandbänke; die Tiefen in der Darsena betragen 2 bis 3,5 m.
 
 Die Marina di Chioggia hat 200 Plätze für Motorboote bis 15 m an 1.800 m Kai, einen Kran bis 60 t und Abstellplätze an Land (Stand 2026). Die Darsena Le Saline hört UKW-Kanal 9 ab (Stand 2017).
 

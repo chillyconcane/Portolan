@@ -37,3 +37,17 @@ checks:
     sec-03-02-kanaele-zur-stadt: sha256:f53676127e0e6bfc
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-02-01-porto-di-chioggia
+  - sec-03-01-porto-di-lido
+  date: '2026-12-25'
+  result: passed
+  time: '20:29'
+  commit: 500be689a1ddc8780f4796de5aee19a0633b788b
+  digests:
+    sec-02-01-porto-di-chioggia: sha256:555bcdba2112db58
+    sec-03-01-porto-di-lido: sha256:43037c35f1e97329
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
