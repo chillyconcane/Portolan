@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.20, 8.21, S. 145, 146, PDF-S. 154, 155; Feuer Pub. 113 (Nov. 2025) Nr. 21952, 21956, 21960, 21964. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Hafenkontakt berichtigt: die bisher genannte Nummer ist laut Kontakttabelle die Faxnummer; Telefonnummer ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.21. Keine Freigabe.
+
 ## Manuskript
 
 ### Sousse
@@ -40,7 +42,7 @@ Zeitweise fallen schwere Böen aus NW von den Bergen. Im Winter weht der Wind me
 
 #### Hafenbetrieb
 
-Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben; er ist auf UKW-Kanal 12 oder 16 erreichbar und steigt etwa 1 sm vor dem Hafen über. Die Hafenverwaltung (OMMP) erreicht man unter +216 73 224 923 (Stand 2025).
+Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben; er ist auf UKW-Kanal 12 oder 16 erreichbar und steigt etwa 1 sm vor dem Hafen über. Die Hafenverwaltung (OMMP) erreicht man unter +216 73 224 401 oder +216 73 225 755, per Fax unter +216 73 224 923 (Stand 2025).
 
 #### Reede
 
