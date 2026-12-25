@@ -89,7 +89,7 @@ structure:
     public: true
     title: Samothraki
     path: chapters/01-samothraki
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: 'Limnos: Myrina'
     path: chapters/02-limnos-myrina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -113,7 +113,7 @@ structure:
     public: true
     title: 'Limnos: Moudros'
     path: chapters/03-limnos-moudros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -127,7 +127,7 @@ structure:
     public: true
     title: Agios Efstratios
     path: chapters/04-agios-efstratios
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

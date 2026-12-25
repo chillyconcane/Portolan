@@ -41,3 +41,73 @@ entries:
   by: chillyconcane
   commit: ede6f6eb674a3ce46b1b04e5eb2d8dcd1ee60967
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: content_sha256=a053f500ceca32c5b03fc14398e4c9e32bdaa488a8a213a252b2fde261647786
+- kind: section
+  id: sec-01-02-zourafa-und-entfernungstaeuschung
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: content_sha256=cea772e1a4b15de502f712eb5571fb8e428cb1c2cf67169f9a14d1caef4c37d5
+- kind: chapter
+  id: ch-01-samothraki
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: content_sha256=6888071569ac49b90ec17f7961d8397baa5774d36861d9f82f357d5bd83d8027
+- kind: chapter
+  id: ch-02-limnos-myrina
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: content_sha256=8eeee730a8f7d6566b60cf033c7152d8da2ba225e36bd6a02505939dd909c4c9
+- kind: section
+  id: sec-03-02-ankergrund-sperrraum-und-ostgefahren
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: content_sha256=cc0b64c6356b317a6cd2b63c23313f9f0dae08bd7c94d918cbc4a625b864e89f
+- kind: chapter
+  id: ch-03-limnos-moudros
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: content_sha256=da6516199a9505b7208148dda34aa3e4e58cb7b3c6ac7836e6331c2b445717a6
+- kind: chapter
+  id: ch-04-agios-efstratios
+  action: granted
+  at: '2026-12-25T20:40:51+00:00'
+  by: chat
+  commit: 18cba914892122aa1a14244ac5b9e2614f990b38
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

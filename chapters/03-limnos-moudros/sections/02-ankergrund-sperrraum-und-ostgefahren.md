@@ -2,11 +2,11 @@
 id: sec-03-02-ankergrund-sperrraum-und-ostgefahren
 number: '3.2'
 title: Ankergrund, Sperrraum und Ostgefahren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Ankergrund, Sperrraum und Ostgefahren
 
