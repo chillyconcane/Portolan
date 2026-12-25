@@ -30,18 +30,10 @@ Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschn. 4.2, gedruckte Se
 
 La Savina liegt an der Nordwestseite Formenteras. Die flache Isla Sabina liegt unmittelbar vor der Küste; ein Wellenbrecher verbindet sie mit der Hauptinsel und schließt die Cala Sabina als Hafenraum ein. Westlich davon liegt die Marina, östlich ein kurzer Schutzmolenarm. Der Hafen übernimmt den Personen- und Güterverkehr der Insel. Daneben bestehen Bereiche für Freizeitboote und Fischerei. Die Hafenbehörde führt einen eigenen Hafenplan mit Stand 2025.
 
-Die Zufahrt erfolgt von Westen über die offene Cala Sabina. Außerhalb der Hafenanlagen liegt der Grund überwiegend auf Sand; in größeren Tiefen folgen Seegras und felsige Stellen. Auf der Isla Sabina steht ein Feuer auf einem 10 m hohen Turm. Die vorliegende Liste führt es unter Punta Cala Sabina und nennt vier weiße Blitze in 16 s, Feuerhöhe 13 m, Tragweite 7 sm. Die Kennung ist vor der Nutzung an der aktuellen Liste zu prüfen.
+Die Zufahrt erfolgt von Westen über die offene Cala Sabina. Außerhalb der Hafenanlagen liegt der Grund überwiegend auf Sand; in größeren Tiefen folgen Seegras und felsige Stellen. Auf der Isla Sabina steht ein Feuer auf einem 10 m hohen Turm. Es zeigt Fl.(4)W 16 s, 13 m, 7 sm; das Wellenbrecherfeuer des Hafens zeigt Fl.(2)G 6 s, 11 m, 3 sm (Stand 2025, Pub. 113 Nr. 4752, 4756).
 
-Die Cala Sabina bietet bei ablandigem Wind Schutz. Diese Angabe bezeichnet eine Windrichtung und keine allgemeine Sicherheit bei wechselndem Wetter. Die Hafenordnung von 2025 setzt in den abgegrenzten Hafengewässern I und II ein grundsätzliches Ankerverbot. Außerhalb dieser Grenzen bleibt die Nutzung nach dem amtlichen Plan und der aktuellen Hafenanweisung zu prüfen.
+Die Cala Sabina bietet bei ablandigem Wind Schutz; das ist eine Windrichtung und keine allgemeine Sicherheit bei wechselndem Wetter. Die Hafenordnung von 2025 setzt in den abgegrenzten Hafengewässern I und II ein grundsätzliches Ankerverbot. Außerhalb dieser Grenzen bleibt die Nutzung nach dem amtlichen Plan und der aktuellen Hafenanweisung zu prüfen.
 
-### Cala Sabina
+### Cala Sabina und Ensenada del Cabrito
 
-Die Cala Sabina ist der von Isla Sabina und Wellenbrecher gebildete Hafenraum. Für ortskundige Fahrzeuge nennt die Quelle einen Ankerplatz auf 11 m. Der Grund besteht überwiegend aus Sand; in größeren Tiefen treten Seegras und Felsstellen hinzu. Die Marina liegt im Westteil der Bucht, der Schutzmolenarm erstreckt sich nach Osten von der Ostseite der Isla Sabina.
-
-Der Ankerplatz liegt innerhalb eines Hafenraums, für den die Hafenordnung eigene Verkehrs- und Ankerregeln aufstellt. Eine Ankerempfehlung aus einem Seehandbuch ist keine Erlaubnis. Vor dem Ankern sind die Grenzen der Hafengewässer, die ausgewiesenen Fahrwasser und die aktuelle Anweisung der Hafenbehörde maßgeblich.
-
-### Ensenada del Cabrito
-
-Die Ensenada del Cabrito liegt zwischen Punta Pedreras und Punta Sabina, 0,7 sm östlich von Punta Pedreras. Die Quelle nennt für ortskundige Fahrzeuge einen Ankerplatz im Westteil der Bucht auf 7 m. Eine Schutzangabe für andere Windrichtungen enthält sie nicht.
-
-Die Bucht liegt außerhalb der im Hafenplan abgegrenzten Hafengewässer. Die aktuelle Ankerregel und die Grenzen angrenzender Schutzgebiete sind vor dem Ankern zu prüfen. Die Zufahrt erfolgt zwischen den beiden Landspitzen; die Küste zwischen Punta Gavina und Punta Pedreras ist steil und klippig.
+Beide Buchten stehen mit Ankertiefen, Schutz und Ankerregeln in Abschnitt 1.3; die Hafenordnung mit den abgegrenzten Hafengewässern I und II steht in Abschnitt 1.2. Die Marina liegt im Westteil der Cala Sabina, der kurze Schutzmolenarm erstreckt sich nach Osten von der Isla Sabina.

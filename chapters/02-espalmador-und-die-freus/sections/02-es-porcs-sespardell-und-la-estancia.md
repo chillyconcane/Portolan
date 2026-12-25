@@ -30,16 +30,16 @@ Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschn. 4.5, S. 83, PDF 9
 
 Es Porcs, auch Isla de los Puercos, ist eine niedrige Insel nördlich von s’Espalmador. Untiefen verbinden sie mit dem Nordende von s’Espalmador; seewärts setzt sich unreiner Grund fort. Die Insel liegt etwa 38°47,9′ N, 1°25,3′ E.
 
-An der Nordwestspitze steht ein Feuer auf einem 25 m hohen Turm. Die vorliegende Liste nennt drei weiße Blitze und einen weiteren weißen Blitz in 20 s, Feuerhöhe 28 m, Tragweite 10 sm (List of Lights, Pub. 113, Ausgabe November 2025, dort „Los Puercos“). Bekanntmachungen für Seefahrer nach diesem Stand sind vor der Nutzung zu prüfen. Der seewärtige Bereich der Insel ist wegen der Untiefen nicht als Passage zu nutzen.
+An der Nordwestspitze steht ein Feuer auf einem 25 m hohen Turm. Das Feuer zeigt Fl.(3+1)W 20 s, 28 m, 10 sm (Stand 2025, Pub. 113 Nr. 4772, dort „Los Puercos“). Der seewärtige Bereich der Insel ist wegen der Untiefen nicht als Passage zu nutzen.
 
 ### s’Espardell
 
 s’Espardell liegt etwa 2,3 sm östlich von s’Espalmador, bei 38°48′ N, 1°29′ E. Die Insel erreicht 29 m Höhe und ist unbewohnt. Nord- und Ostseite sind steil und klippig; die Westseite fällt flacher ab und ist zugänglich.
 
-Nahe der Nordspitze steht ein Feuer auf einem 16 m hohen Turm. Die vorliegende Liste nennt drei weiße Blitze in 7,5 s, Feuerhöhe 37 m, Tragweite 7 sm (List of Lights, Pub. 113, Ausgabe November 2025). Bekanntmachungen für Seefahrer nach diesem Stand sind vor der Nutzung zu prüfen. s’Espardell grenzt an die Kernzone des Meeresschutzgebiets; Ankern, Sportfischerei und Tauchen sind dort ohne ausdrückliche Erlaubnis nicht zulässig.
+Nahe der Nordspitze steht ein Feuer auf einem 16 m hohen Turm. Das Feuer zeigt Fl.(3)W 7,5 s, 37 m, 7 sm (Stand 2025, Pub. 113 Nr. 4768). s’Espardell grenzt an die Kernzone des Meeresschutzgebiets; Ankern, Sportfischerei und Tauchen sind dort ohne ausdrückliche Erlaubnis nicht zulässig.
 
 ### La Estancia
 
-La Estancia ist der Kanal zwischen s’Espardell und s’Espalmador. Die Quelle nennt keine Tiefen und keine Kennzeichnung für die Durchfahrt. Für die Passage sind die Seekarte und die aktuellen Berichtigungen maßgeblich; die Inseln und die umgebenden Untiefen lassen keinen Rückschluss auf eine sichere Fahrrinne zu.
+La Estancia ist der Kanal zwischen s’Espardell und s’Espalmador. Tiefen und eine Kennzeichnung der Durchfahrt sind nicht belegt (Stand 12/2026). Für die Passage sind die Seekarte und die aktuellen Berichtigungen maßgeblich; die Inseln und die umgebenden Untiefen lassen keinen Rückschluss auf eine sichere Fahrrinne zu.
 
 Der Kanal liegt im Bereich der Meeresschutzgebiete. Die Regeln der Reserva Marina des Freus und die Kernzone an s’Espardell sind vor der Durchfahrt zu prüfen. Ein Ankern im Kanal ist nicht belegt und nach den Schutzregeln nicht ohne Weiteres zulässig.

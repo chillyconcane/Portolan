@@ -34,6 +34,6 @@ Die Bank ist kein Ankerplatz. Für die Passage sind die großräumige Position u
 
 ### Bank östlich der Insel
 
-Eine weitere Bank liegt etwa 11 sm ostnordöstlich der Ostspitze Formenteras. Für sie nennt die Quelle Tiefen von 76 bis 118 m. Sie liegt zwischen der Küste und dem offenen Meer.
+Eine weitere Bank liegt etwa 11 sm ostnordöstlich der Ostspitze Formenteras. Dort liegen Tiefen von 76 bis 118 m. Sie liegt zwischen der Küste und dem offenen Meer.
 
-Die Bank ist kein Ankerplatz und kein Schutzraum. Die Durchfahrt erfolgt nach Seekarte; die Quelle nennt keine Fahrrinne über die Bank. Für die Passage sind die Positionen der Ostspitze und die aktuellen Berichtigungen maßgeblich.
+Die Bank ist kein Ankerplatz und kein Schutzraum. Die Durchfahrt erfolgt nach Seekarte; eine Fahrrinne über die Bank ist nicht belegt. Für die Passage sind die Positionen der Ostspitze und die aktuellen Berichtigungen maßgeblich.

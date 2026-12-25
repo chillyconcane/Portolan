@@ -30,7 +30,7 @@ Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025, Abschn. 4.2 und 4.5, S. 8
 
 Los Trocados ist eine schmale, niedrige Landzunge aus Sand, Dünen und einzelnen Felsstücken, die nach Norden ausgreift. An mehreren Stellen ist sie so niedrig, dass die See bei schlechtem Wetter darüber bricht. Die Landzunge bildet die Westseite des nördlichen Inselteils und trennt die offene See von den flachen Gewässern bei La Savina.
 
-Bei gutem Wetter lässt sich zwischen Punta Pedreras und dem Nordende von Los Trocados auf 10 bis 25 m ankern. Der Grund ist überwiegend Seegras mit Sand, Fels oder Kies. In Tiefen unter 10 m überwiegt im Osten Sand, im Süden Fels. Eine Schutzangabe für wechselndes Wetter enthält die Quelle nicht; die Landzunge ist kein Wellenbrecher.
+Bei gutem Wetter lässt sich zwischen Punta Pedreras und dem Nordende von Los Trocados auf 10 bis 25 m ankern. Der Grund ist überwiegend Seegras mit Sand, Fels oder Kies. In Tiefen unter 10 m überwiegt im Osten Sand, im Süden Fels. Bei wechselndem Wetter bietet sie keinen belegten Schutz; sie ist kein Wellenbrecher.
 
 ### s’Espalmador
 
@@ -40,4 +40,4 @@ Nahe der Südwestspitze Punta Gastabí steht ein auffälliger Turm von 9 m Höhe
 
 ### Flache Bank und Riff
 
-Die Bank zwischen Los Trocados und s’Espalmador ist keine Durchfahrt. Das Riff liegt in dem flachen Rücken, über den die See bei schlechtem Wetter durchgehend bricht. Die Wassertiefen der Bank sind aus der Seekarte zu prüfen; die Quelle nennt für den Übergang keine sichere Fahrrinne. Die Durchfahrt ist nach Seekarte zu wählen.
+Die Bank zwischen Los Trocados und s’Espalmador ist keine Durchfahrt. Das Riff liegt in dem flachen Rücken, über den die See bei schlechtem Wetter durchgehend bricht. Die Wassertiefen der Bank sind aus der Seekarte zu prüfen; eine sichere Fahrrinne über den Rücken ist nicht belegt (Stand 12/2026). Die Durchfahrt ist nach Seekarte zu wählen.

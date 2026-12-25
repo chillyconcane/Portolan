@@ -36,7 +36,7 @@ Auf einer auffälligen Anhöhe von 33 m steht 0,3 sm südlich der Spitze ein Tur
 
 Die Bucht von Es Pujols, auch Cala Pujols, liegt am Kopf einer Bucht, die westlich von Punta Prima einfährt. Die Bucht ist nach Norden offen und wird von Fischereifahrzeugen genutzt. Die Ufer sind unrein; mehrere Felsinseln sind durch Sandzungen mit dem Ufer verbunden, außerdem liegen überspülte Felsen im Innenbereich.
 
-Die Quelle nennt keinen Ankerplatz in der Bucht. Die Hindernisse im Innenbereich und die offene Nordseite verlangen eine Prüfung des gewählten Platzes vor Ort. Für die Einfahrt sind Seekarte und aktuelle Berichtigungen maßgeblich.
+Ein Ankerplatz in der Bucht ist nicht belegt. Die Hindernisse im Innenbereich und die offene Nordseite verlangen eine Prüfung des gewählten Platzes vor Ort. Für die Einfahrt sind Seekarte und aktuelle Berichtigungen maßgeblich.
 
 ### Ensenada de Tramontana
 
