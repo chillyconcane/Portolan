@@ -44,7 +44,7 @@ Vor dem kleinen Ferienort, 1,5 sm ostnordöstlich von El Masnou, liegt ein klein
 
 ### Vilassar de Mar
 
-Das Dorf Sant Joan de Vilassar steht 1,5 sm ostnordöstlich von Premià; die Küste dazwischen säumt eine Felsbank. Geschützt vor Wind zwischen NW und NE ankert man etwa 200 m vor dem Ort auf 7 m. Zwischen Vilassar und der Mündung der Riera de Argentona 1,5 sm nordöstlich ankert man nicht; wegen mehrerer Seekabel reicht vor Vilassar ein Gebiet mit Anker- und Fischverbot seewärts, dessen Grenzen in der Seekarte stehen.
+Das Dorf Sant Joan de Vilassar steht 1,5 sm ostnordöstlich von Premià; die Küste dazwischen säumt eine Felsbank. Geschützt vor Wind zwischen NW und NO ankert man etwa 200 m vor dem Ort auf 7 m. Zwischen Vilassar und der Mündung der Riera de Argentona 1,5 sm nordöstlich ankert man nicht; wegen mehrerer Seekabel reicht vor Vilassar ein Gebiet mit Anker- und Fischverbot seewärts, dessen Grenzen in der Seekarte stehen.
 
 #### Landmarken
 

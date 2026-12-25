@@ -16,8 +16,9 @@ befunde:
   befund: Yachthäfen Barcelonas (Port Vell, Port Olímpic, Port Fòrum, Badalona) ohne Zufahrt, Plätze und Funk; Durchfahrtsregeln
     für Sportboote in den Hafeneinfahrten nicht beschrieben.
   richtung: Mit Port de Barcelona und Betreiberseiten ergänzen.
-  status: offen
+  status: entschieden
   quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Marina Port Vell 151 Liegeplätze, Tiefe 8 m, bis 190 m, UKW 68; Port Olímpic bis 30 m, UKW 9; Anmeldung bei Barcelona Traffic UKW 10 und Port Control UKW 14 (turismoencatalunya.es, navigatorsyachtclub.com, sphynxbcn.com). Nicht ermittelt: Port Fòrum, Badalona, amtliche Durchfahrtsregeln der Hafenbehörde.'
+  frage: 'A.4 25.12.2026: Port Vell und Port Olímpic belegt, Meldung über UKW 10 und 14 nach Pub. 131 (3.2); Port Fòrum und Badalona im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Regel E11).'
 - id: b-003
   abschnitt: sec-03-02-wind-wasserstand-und-ansteuerungsverkehr
   art: fakt

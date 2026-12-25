@@ -32,11 +32,11 @@ Tarragona liegt 3 sm nordöstlich von Cap de Salou. Der Hafen wird von einem Wel
 
 #### Wind und Wasserstand
 
-Der Hafen schützt sehr gut vor Ostwind, aber nicht vor Westwind. Wind aus W und besonders aus NW weht im Winter kräftig. Südwest steht zuweilen direkt in die Einfahrt und wirft schwere See auf. Je nach Wind kann der Wasserstand im Hafen um bis zu 0,9 m steigen oder fallen.
+Der Hafen schützt sehr gut vor Ostwind, aber nicht vor Westwind. Wind aus W und besonders aus NW weht im Winter kräftig. Südwestwind steht zuweilen direkt in die Einfahrt und wirft schwere See auf. Je nach Wind kann der Wasserstand im Hafen um bis zu 0,9 m steigen oder fallen.
 
 #### Ölanlagen
 
-Die Ölpier Asesa reicht 0,5 sm nach SE von einem Punkt 1,1 sm nordnordwestlich des Wellenbrecherkopfs, die Ölpier Repsol 0,7 sm nach SE von einem Punkt 1,1 sm westnordwestlich davon. 0,8 sm südsüdöstlich des Wellenbrecherkopfs liegt eine Einzelpunkt-Festmachertonne mit schwimmender Ölsperre, die außerhalb des Betriebs mit dem Strom treibt. Von ihr führt eine Rohrleitung nach NW zum Kopf der Repsol-Pier.
+Die Ölpier Asesa reicht 0,5 sm nach SO von einem Punkt 1,1 sm nordnordwestlich des Wellenbrecherkopfs, die Ölpier Repsol 0,7 sm nach SO von einem Punkt 1,1 sm westnordwestlich davon. 0,8 sm südsüdöstlich des Wellenbrecherkopfs liegt eine Einzelpunkt-Festmachertonne mit schwimmender Ölsperre, die außerhalb des Betriebs mit dem Strom treibt. Von ihr führt eine Rohrleitung nach NW zum Kopf der Repsol-Pier.
 
 #### Landmarken und Feuer
 

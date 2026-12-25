@@ -38,8 +38,4 @@ Vor den Molenköpfen stehen starke Wirbel; beim Einlaufen ist Vorsicht nötig. B
 
 #### Rohrleitungen und Wracks
 
-Wegen Rohrleitungen liegen in der Ansteuerung Ankerverbotsgebiete, deren Grenzen in der Seekarte stehen. Eine Rohrleitung führt von der Nähe des Hafens 25 sm nach S zu einem ausgedehnten Ölförderkomplex vor der Küste. Wracks mit 25,5 m und 30,5 m liegen bei 41°06,0′ N 1°15,5′ E und 41°05,5′ N 1°15,5′ E. Im Hafen wird umfangreich gebaut; am Muelle de Lérida entsteht ein neues Passagierterminal.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Wegen Rohrleitungen liegen in der Ansteuerung Ankerverbotsgebiete, deren Grenzen in der Seekarte stehen. Eine Rohrleitung führt von der Nähe des Hafens 25 sm nach S zu einem ausgedehnten Ölförderkomplex vor der Küste. Wracks mit 25,5 m und 30,5 m liegen bei 41°06,0′ N 1°15,5′ O und 41°05,5′ N 1°15,5′ O. Im Hafen wird umfangreich gebaut; am Muelle de Lérida entsteht ein neues Passagierterminal.
