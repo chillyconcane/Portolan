@@ -2,11 +2,11 @@
 id: sec-07-05-grenzgewaesser-zur-tuerkei
 number: '7.5'
 title: Grenzgewässer zur Türkei
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.5 Grenzgewässer zur Türkei

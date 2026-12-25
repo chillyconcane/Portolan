@@ -2,11 +2,11 @@
 id: sec-06-04-bootsdokumente-dekpa-und-transit-log
 number: '6.4'
 title: 'Bootsdokumente: DEKPA und Transit Log'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.4 Bootsdokumente: DEKPA und Transit Log
@@ -31,4 +31,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Yachten unter EU-Flagge erhalten bei der ersten Einreise ein griechisches Verkehrsdokument (DEKPA). Yachten unter einer anderen Flagge benötigen ein Transit Log und legen es in jedem angelaufenen Hafen vor.
 
-Ausgestellt wird das Transit Log seit August 2024 elektronisch über das Portal myAADE der Zollverwaltung, und zwar für private Sportboote über 7 m. Wie lange es gilt, bestimmen Flagge, Wohnsitz des Eigners und Zollstatus des Boots. Nach der Neuregelung von 2022 sind es 18 Monate, eine Verlängerung ist möglich. Die Hafenbehörde jedes angelaufenen Hafens stempelt es ab; fehlt der Stempel, drohen 500 € Bußgeld. Seit 2025 wird das Transit Log schon vor der Ankunft beantragt; in einzelnen Häfen wurden 300 € Bußgeld verlangt (Stand 2025). Voraussetzung für Transit Log und DEKPA ist eine bezahlte TEPAI zumindest für den laufenden Monat. Zu Kosten und heutigem Verfahren für das DEKPA liegen keine gesicherten Angaben vor.
+Ausgestellt wird das Transit Log seit August 2024 elektronisch über das Portal myAADE der Zollverwaltung, und zwar für private Sportboote über 7 m. Nach der Neuregelung von 2022 gilt es 18 Monate, eine Verlängerung ist möglich; ob Flagge, Wohnsitz des Eigners oder Zollstatus des Boots die Frist im Einzelfall ändern, ist nicht belegt (Stand 12/2026). Die Hafenbehörde jedes angelaufenen Hafens stempelt es ab; fehlt der Stempel, drohen 500 € Bußgeld. Seit 2025 wird das Transit Log schon vor der Ankunft beantragt; in einzelnen Häfen wurden 300 € Bußgeld verlangt (Stand 2025). Voraussetzung für Transit Log und DEKPA ist eine bezahlte TEPAI zumindest für den laufenden Monat. Kosten und heutiges Verfahren für das DEKPA sind nicht belegt (Stand 12/2026).

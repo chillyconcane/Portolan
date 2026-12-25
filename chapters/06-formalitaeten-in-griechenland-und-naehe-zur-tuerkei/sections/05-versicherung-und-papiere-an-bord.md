@@ -2,11 +2,11 @@
 id: sec-06-05-versicherung-und-papiere-an-bord
 number: '6.5'
 title: Versicherung und Papiere an Bord
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.5 Versicherung und Papiere an Bord

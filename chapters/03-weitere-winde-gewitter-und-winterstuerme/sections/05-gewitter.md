@@ -2,11 +2,11 @@
 id: sec-03-05-gewitter
 number: '3.5'
 title: Gewitter
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.5 Gewitter
@@ -31,4 +31,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Der Sommer ist auf den Inseln der Nordägäis meist sonnig und trocken, und der wenige Niederschlag fällt als Schauer aus Quellwolken, über den Bergen gelegentlich als Gewitter. Die Hauptzeit der Gewitter liegt im östlichen Mittelmeer aber nicht im Sommer. In der westlichen Ägäis häufen sie sich im Herbst; Piräus zählt im Oktober im Mittel vier Gewittertage. In der östlichen Ägäis sind Gewitter im Winter am häufigsten. Im Herbst, wenn das Meer noch sehr warm ist, kommen Schauer und Gewitter oft mit Warmfronten. Auch ein Scirocco, der an den Gebirgen der Nordküsten gehoben wird, kann Gewitter auslösen. Zahlen für Chalkidiki, Athos, Thasos und die Sporaden selbst liegen nicht vor. Gewitterwarnungen enthalten die Seewetterberichte (siehe 5.4).
+Der Sommer ist auf den Inseln der Nordägäis meist sonnig und trocken, und der wenige Niederschlag fällt als Schauer aus Quellwolken, über den Bergen gelegentlich als Gewitter. Die Hauptzeit der Gewitter liegt im östlichen Mittelmeer aber nicht im Sommer. In der westlichen Ägäis häufen sie sich im Herbst; Piräus zählt im Oktober im Mittel vier Gewittertage. In der östlichen Ägäis sind Gewitter im Winter am häufigsten. Im Herbst, wenn das Meer noch sehr warm ist, kommen Schauer und Gewitter oft mit Warmfronten. Auch ein Scirocco, der an den Gebirgen der Nordküsten gehoben wird, kann Gewitter auslösen. Zahlen für Chalkidiki, Athos, Thasos und die Sporaden selbst sind nicht belegt (Stand 12/2026). Gewitterwarnungen enthalten die Seewetterberichte (siehe 5.4).

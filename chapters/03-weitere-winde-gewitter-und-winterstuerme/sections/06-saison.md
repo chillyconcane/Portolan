@@ -2,11 +2,11 @@
 id: sec-03-06-saison
 number: '3.6'
 title: Saison
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.6 Saison
@@ -33,4 +33,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Wegen der Winterlagen ist die Segelsaison im Norden kürzer als in der Südägäis. Wer früh im Jahr losfährt, findet vor Limnos von April bis Juni wechselhafte Winde und im März und April einen kräftigen Strom aus dem Thermaischen Golf (siehe 4.3). Auch das Wasser bleibt im Norden länger kalt. Um die Nördlichen Sporaden, Thasos, Lesbos und Limnos sowie an der nordöstlichen Festlandsküste ist das Meer im Langzeitmittel im Mai fast 4 °C kälter als im Dodekanes, im August noch 2 bis 3 °C kälter; flache, geschützte Buchten sind bis zu 2 °C wärmer als das offene Wasser.
 
-Drei Häfen mit Grenzkontrollstelle – Petra und Plomari auf Lesbos und Karlovasi auf Samos – sind nur im Sommer geöffnet (siehe 6.6). Einzelne Marinas arbeiten das ganze Jahr, etwa Porto Carras an der Westküste von Sithonia, die auch Winterliegeplätze anbietet (Band „Chalkidiki“, Kapitel 2 „Neos Marmaras und Toroni“). Zu den Saisonzeiten der Charterbasen in Volos und auf Lesbos liegen keine Angaben vor.
+Drei Häfen mit Grenzkontrollstelle – Petra und Plomari auf Lesbos und Karlovasi auf Samos – sind nur im Sommer geöffnet (siehe 6.6). Einzelne Marinas arbeiten das ganze Jahr, etwa Porto Carras an der Westküste von Sithonia, die auch Winterliegeplätze anbietet (Band „Chalkidiki“, Kapitel 2 „Neos Marmaras und Toroni“). Die Saisonzeiten der Charterbasen in Volos und auf Lesbos sind nicht belegt (Stand 12/2026).

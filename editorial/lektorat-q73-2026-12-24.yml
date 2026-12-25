@@ -6,28 +6,32 @@ befunde:
   schweregrad: gering
   befund: 'Ausführlichkeit „strecken“: Gewitterhäufigkeit für Chalkidiki, Athos, Thasos und Sporaden fehlt.'
   richtung: 'Klimadaten HNMS/meteo.gr auswerten und belegbare Zahlen ergänzen (Q7.4).'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“; die Lücke steht im Text als „nicht belegt (Stand 12/2026)“, nicht in allen Abschnitten des Bandes. Nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-002
   abschnitt: sec-03-06-saison
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit „strecken“: Saisonzeiten der Charterbasen Volos und Lesbos fehlen; Wassertemperaturen nur als Langzeitmittel einer Segelseite.'
   richtung: 'Betreiberseiten und amtliche Meerestemperaturen (HNMS, Copernicus) auswerten (Q7.4).'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“; die Lücke steht im Text als „nicht belegt (Stand 12/2026)“, nicht in allen Abschnitten des Bandes. Nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-003
   abschnitt: sec-06-02-hafenbehoerden
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit „strecken“: Hafenämter Mytilini, Chios, Vathy, Myrina, Skiathos ohne Kontaktangaben.'
   richtung: 'hcg.gr-Verzeichnis im Browser auswerten (Q7.4).'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“; die Lücke steht im Text als „nicht belegt (Stand 12/2026)“, nicht in allen Abschnitten des Bandes. Nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-004
   abschnitt: sec-06-08-gebuehren
   art: aufbau
   schweregrad: gering
   befund: 'Ausführlichkeit „strecken“: Liegegebühren und Gemeindegebühren fehlen.'
   richtung: 'Tarife der Hafenbetreiber (thpa.gr, Marinas) auswerten (Q7.4).'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“; die Lücke steht im Text als „nicht belegt (Stand 12/2026)“, nicht in allen Abschnitten des Bandes. Nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-005
   abschnitt: sec-07-07-weitere-schutzgebiete
   art: aufbau
@@ -35,7 +39,8 @@ befunde:
   befund: '„das gilt auch für Fourni“ nennt ein Gebiet, das vorher nicht eingeführt wird.'
   richtung: 'Schutzstatus Fourni belegen und einführen, sonst Halbsatz streichen (Q7.4).'
   frage: 'Ist für Fourni ein Schutzgebiet belegbar (Natura 2000, Meeresschutzgebiet)?'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Fourni über die Natura-2000-Gebiete GR4120004 und GR4120006 eingeführt (wie Band Samos, Ikaria und Fourni, 5.1).'
 - id: b-006
   abschnitt: sec-06-04-bootsdokumente-dekpa-und-transit-log
   art: sprache
@@ -43,7 +48,8 @@ befunde:
   befund: '„Wie lange es gilt, bestimmen Flagge, Wohnsitz des Eigners und Zollstatus des Boots. Nach der Neuregelung von 2022 sind es 18 Monate“: Die Aussage bleibt offen (immer 18 Monate oder je nach Fall?).'
   richtung: 'Nach der Faktenprüfung (Gültigkeit je Fall) eindeutig formulieren.'
   frage: 'Gilt das Transit Log nach der Neuregelung einheitlich 18 Monate, oder hängt die Dauer weiter von Flagge, Wohnsitz und Zollstatus ab?'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Eindeutig gefasst: 18 Monate nach der Neuregelung 2022; ob Flagge, Wohnsitz oder Zollstatus im Einzelfall abweichen lassen, im Text als „nicht belegt (Stand 12/2026)“.'
 - id: b-007
   abschnitt: sec-03-06-saison
   art: satzbau

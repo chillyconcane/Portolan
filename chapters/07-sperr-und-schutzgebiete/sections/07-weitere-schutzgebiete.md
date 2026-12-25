@@ -2,11 +2,11 @@
 id: sec-07-07-weitere-schutzgebiete
 number: '7.7'
 title: Weitere Schutzgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.7 Weitere Schutzgebiete
@@ -29,4 +29,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Vor Kalochori bei Thessaloniki ist ein besonders empfindliches Meeresgebiet ausgewiesen. An der thrakischen Küste und auf Samothraki verwaltet die staatliche Naturschutzagentur NECCA zwei Nationalparks mit Natura-2000-Gebieten. Die Verwaltung des Nationalparks Nestos-Delta, Vistonida und Ismarida sitzt in Porto Lagos; zu ihren Gebieten gehören das Nestos-Delta, die Seen Vistonida und Ismarida mit den Lagunen von Porto Lagos und die Lagunen Thrakiens mit ihrer Küstenzone. Die Verwaltung des Nationalparks Evros-Delta und Dadia sitzt in Alexandroupolis; zu ihren Gebieten gehören das Evros-Delta und auf Samothraki der Berg Fengari mit der Ostküste, dem Felsen Zourafa und einer Meereszone. Regeln für Yachten in diesen Gebieten, etwa zum Ankern, sind nicht gesichert belegt (Stand 12/2026); das gilt auch für Fourni und für Ankerverbote über Seegraswiesen. Hinweise gibt die aktuelle Seekarte; im Zweifel kann die örtliche Hafenpolizei Auskunft geben.
+Vor Kalochori bei Thessaloniki ist ein besonders empfindliches Meeresgebiet ausgewiesen. An der thrakischen Küste und auf Samothraki verwaltet die staatliche Naturschutzagentur NECCA zwei Nationalparks mit Natura-2000-Gebieten. Die Verwaltung des Nationalparks Nestos-Delta, Vistonida und Ismarida sitzt in Porto Lagos; zu ihren Gebieten gehören das Nestos-Delta, die Seen Vistonida und Ismarida mit den Lagunen von Porto Lagos und die Lagunen Thrakiens mit ihrer Küstenzone. Die Verwaltung des Nationalparks Evros-Delta und Dadia sitzt in Alexandroupolis; zu ihren Gebieten gehören das Evros-Delta und auf Samothraki der Berg Fengari mit der Ostküste, dem Felsen Zourafa und einer Meereszone. Regeln für Yachten in diesen Gebieten, etwa zum Ankern, sind nicht belegt (Stand 12/2026); das gilt auch für die Natura-2000-Gebiete um Ikaria und Fourni (GR4120004, GR4120006) und für Ankerverbote über Seegraswiesen. Hinweise gibt die aktuelle Seekarte; im Zweifel kann die örtliche Hafenpolizei Auskunft geben.

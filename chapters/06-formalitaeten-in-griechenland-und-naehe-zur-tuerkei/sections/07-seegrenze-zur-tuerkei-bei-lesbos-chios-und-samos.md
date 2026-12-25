@@ -2,11 +2,11 @@
 id: sec-06-07-seegrenze-zur-tuerkei-bei-lesbos-chios-und-samos
 number: '6.7'
 title: Seegrenze zur Türkei bei Lesbos, Chios und Samos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.7 Seegrenze zur Türkei bei Lesbos, Chios und Samos
