@@ -2,11 +2,11 @@
 id: sec-03-02-le-brusc-embiez-und-rouveau
 number: '3.2'
 title: Le Brusc, Embiez, Rouveau und Cap Sicié
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Le Brusc, Embiez, Rouveau und Cap Sicié
 

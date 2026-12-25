@@ -2,11 +2,11 @@
 id: sec-02-02-bandol-und-bendor
 number: '2.2'
 title: Bandol und Bendor
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Bandol und Bendor
 

@@ -2,11 +2,11 @@
 id: sec-01-02-reede-und-haltegrund
 number: '1.2'
 title: Reede von La Ciotat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Reede von La Ciotat
 

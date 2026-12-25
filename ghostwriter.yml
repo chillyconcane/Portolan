@@ -84,7 +84,7 @@ structure:
     public: true
     title: La Ciotat
     path: chapters/01-la-ciotat
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Les Lecques und Bandol
     path: chapters/02-les-lecques-und-bandol
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Sanary-sur-Mer und Le Brusc
     path: chapters/03-sanary-sur-mer-und-le-brusc
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
