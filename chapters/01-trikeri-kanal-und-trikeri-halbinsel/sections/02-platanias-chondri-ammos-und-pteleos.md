@@ -2,11 +2,11 @@
 id: sec-01-02-platanias-chondri-ammos-und-pteleos
 number: '1.2'
 title: Platanias, Chondri Ammos und Pteleos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Platanias, Chondri Ammos und Pteleos
 

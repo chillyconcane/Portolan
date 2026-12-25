@@ -62,3 +62,87 @@ entries:
   by: chillyconcane
   commit: 32eefdd152ce19dd2a2346454e8ec0f42faa918c
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=57ade4957593196580b9852baaff65362f68a13d22f199b08433dcf81f1abf93
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: content_sha256=50384407a06068ed422e8868475cd056dd85d813a0aeed5bfab438a2d630beb0
+- kind: section
+  id: sec-01-02-platanias-chondri-ammos-und-pteleos
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: content_sha256=ffb604357ebc20e6dea65c335f58320cec0cbcf5a05ab955ef68e7a777f99f36
+- kind: chapter
+  id: ch-01-trikeri-kanal-und-trikeri-halbinsel
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: content_sha256=91357bd1e1468f2e1dbf6ffabb5245a4e350f19d78be6fbcbacb5419cb83ffba
+- kind: section
+  id: sec-02-02-sourpi-und-das-niedrige-westufer
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: content_sha256=102bc63d2160b14db2da6f263518067951f8bbb186d598735a46c5263092a28e
+- kind: chapter
+  id: ch-02-amaliapoli-und-die-westseite
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: content_sha256=9d994d8a385b1cf0af363ed39a5580c7c6910ee4ee13b87b43800403d0fb826f
+- kind: chapter
+  id: ch-03-milina-und-die-ostseite
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: content_sha256=762a6f2f933cc36a5801d6b397e97ef3f344a49924717cbb69f1d8220d954076
+- kind: section
+  id: sec-04-02-einfahrt-wetter-und-aeussere-reede
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: content_sha256=bfb9584e9d7af4b9494aadffb544d92d978aa4427bf8a93cacafa76ea436a819
+- kind: section
+  id: sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: content_sha256=2d904360e11af11aab1862eb4b41362e7667e2690880e13efe6d5907ce62459e
+- kind: chapter
+  id: ch-04-volos-und-agria
+  action: granted
+  at: '2026-12-25T20:39:30+00:00'
+  by: chat
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

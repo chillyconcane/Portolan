@@ -181,3 +181,81 @@ checks:
   report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
   note: Q7.3
   notes: 1
+- id: pr-013
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+  - sec-02-01-ueberblick
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+  - sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  digests:
+    sec-01-01-ueberblick: sha256:50384407a06068ed
+    sec-01-02-platanias-chondri-ammos-und-pteleos: sha256:ffb604357ebc20e6
+    sec-02-01-ueberblick: sha256:91357bd1e1468f2e
+    sec-02-02-sourpi-und-das-niedrige-westufer: sha256:102bc63d2160b14d
+    sec-03-01-ueberblick: sha256:9d994d8a385b1cf0
+    sec-04-01-ueberblick: sha256:762a6f2f933cc36a
+    sec-04-02-einfahrt-wetter-und-aeussere-reede: sha256:bfb9584e9d7af4b9
+    sec-04-03-veraenderte-tiefen-nach-den-unwettern: sha256:2d904360e11af11a
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-014
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+  - sec-02-01-ueberblick
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+  - sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  digests:
+    sec-01-01-ueberblick: sha256:50384407a06068ed
+    sec-01-02-platanias-chondri-ammos-und-pteleos: sha256:ffb604357ebc20e6
+    sec-02-01-ueberblick: sha256:91357bd1e1468f2e
+    sec-02-02-sourpi-und-das-niedrige-westufer: sha256:102bc63d2160b14d
+    sec-03-01-ueberblick: sha256:9d994d8a385b1cf0
+    sec-04-01-ueberblick: sha256:762a6f2f933cc36a
+    sec-04-02-einfahrt-wetter-und-aeussere-reede: sha256:bfb9584e9d7af4b9
+    sec-04-03-veraenderte-tiefen-nach-den-unwettern: sha256:2d904360e11af11a
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-015
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-platanias-chondri-ammos-und-pteleos
+  - sec-02-01-ueberblick
+  - sec-02-02-sourpi-und-das-niedrige-westufer
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-einfahrt-wetter-und-aeussere-reede
+  - sec-04-03-veraenderte-tiefen-nach-den-unwettern
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 24011d4d3e59225a5d978e7a1b3f9dc32ccf5a4c
+  digests:
+    sec-01-01-ueberblick: sha256:50384407a06068ed
+    sec-01-02-platanias-chondri-ammos-und-pteleos: sha256:ffb604357ebc20e6
+    sec-02-01-ueberblick: sha256:91357bd1e1468f2e
+    sec-02-02-sourpi-und-das-niedrige-westufer: sha256:102bc63d2160b14d
+    sec-03-01-ueberblick: sha256:9d994d8a385b1cf0
+    sec-04-01-ueberblick: sha256:762a6f2f933cc36a
+    sec-04-02-einfahrt-wetter-und-aeussere-reede: sha256:bfb9584e9d7af4b9
+    sec-04-03-veraenderte-tiefen-nach-den-unwettern: sha256:2d904360e11af11a
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

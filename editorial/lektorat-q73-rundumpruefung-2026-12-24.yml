@@ -7,7 +7,8 @@ befunde:
   befund: Titel „Milina, Alatas und Vathoudi“ nennt nicht die Bucht von Trikeri, Prasouda und Kato Gatzea, die der Text ebenfalls behandelt.
   richtung: Titel um „Trikeri“ erweitern oder den Abschnitt teilen.
   frage: Titel erweitern oder Abschnitt teilen?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel auf „Milina, Alatas, Vathoudi und die Bucht von Trikeri“ erweitert.'
 - id: b-002
   abschnitt: sec-04-01-ueberblick
   art: aufbau
@@ -15,7 +16,8 @@ befunde:
   befund: Landeflächen für Wasserflugzeuge stehen in 4.1 (nach Kap Sesklo) und in 4.2 (nach Wellenbrecher); ob dieselben Flächen gemeint sind, ist nicht belegt.
   richtung: In 4.1 streichen oder auf 4.2 verweisen, sobald die Seekarte geprüft ist.
   frage: Sind es dieselben Flächen?
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Pub. 132 (2026) führt beide Angaben getrennt (Kap Sesklo: seaplane operating areas; Hafen Volos: landing areas). Beide bleiben, 4.1 verweist für die Hafenflächen auf 4.2; ob sie sich decken, wird nicht behauptet.'
 - id: b-003
   abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
   art: fakt
@@ -23,11 +25,13 @@ befunde:
   befund: „wird westlich der Halbinsel angelaufen“ lässt offen, welche Halbinsel gemeint ist.
   richtung: Gegen Pub. 132 Abschn. 16.13 klären und die Halbinsel nennen.
   frage: Welche Halbinsel ist gemeint?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Nach Pub. 132 (2026) „entered W of Khersonisos Almiros“: „westlich der Almyros-Halbinsel“.'
 - id: b-004
   abschnitt: sec-02-02-sourpi-und-das-niedrige-westufer
   art: fakt
   schweregrad: gering
   befund: Das Feuer von Mamidhakis (2 F.R senkrecht) ist in Pub. 113 Nr. 16532 als privat vermerkt; der Text sagt es nicht.
   richtung: „privat“ ergänzen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: „das Feuer ist privat“ nach Pub. 113 Nr. 16532 ergänzt.'

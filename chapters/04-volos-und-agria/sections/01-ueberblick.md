@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: 'Volos und Agria: Hafenlandschaft'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Volos und Agria: Hafenlandschaft
 
@@ -32,7 +32,7 @@ Die Bucht von Volos (Ormos Volou, 39°19′N 22°59′E) schneidet in den Kopf d
 
 Vor dem Zementwerk liegen zwei Anleger: der östliche, 130 m lang, mit 20 m am Kopf und einer kleinen unreinen Stelle dicht südlich, der westliche, 200 m lang, mit 13 m; am Pierkopf Tsimenta steht Fl(2)W 10 s, 19 m, 12 sm (Stand 2025). Rund 150 m von der Südwestecke des Anlegers liegt ein Wrack mit 4,5 m Wasser darüber.
 
-Zwei Landeflächen für Wasserflugzeuge liegen 0,3 sm nördlich und 0,5 sm nordöstlich von Kap Sesklo.
+Zwei Landeflächen für Wasserflugzeuge liegen 0,3 sm nördlich und 0,5 sm nordöstlich von Kap Sesklo; die beiden Landeflächen im Hafen von Volos stehen in 4.2.
 
 ### Agria
 

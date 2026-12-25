@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Milina, Alatas und Vathoudi | `revision` |
+| 3.1 | Milina, Alatas, Vathoudi und die Bucht von Trikeri | `revision` |
 
 ## Kapitelstatus
 

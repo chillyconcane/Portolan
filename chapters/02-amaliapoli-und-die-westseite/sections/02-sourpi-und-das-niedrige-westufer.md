@@ -2,11 +2,11 @@
 id: sec-02-02-sourpi-und-das-niedrige-westufer
 number: '2.2'
 title: Sourpi und das niedrige Westufer
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Sourpi und das niedrige Westufer
 
@@ -26,7 +26,7 @@ Niedriges, sumpfiges Westufer mit Nea Anchialos; Zementwerk und Leitung bei Kap 
 
 ### Bucht von Almyros
 
-Die Bucht von Almyros öffnet sich zwischen Kap Almyros, der Nordspitze der Almyros-Halbinsel, und dem 7 sm nordnordöstlich gelegenen Kap Angistri. Ihr Westufer ist niedrig und sumpfig; in der Nordwestecke steht die auffällige Stadt Nea Anchialos. Am Pier von Mamidhakis an der Nordseite zeigen zwei feste rote Lichter übereinander den Kopf, 5 m, 3 sm (Stand 2025).
+Die Bucht von Almyros öffnet sich zwischen Kap Almyros, der Nordspitze der Almyros-Halbinsel, und dem 7 sm nordnordöstlich gelegenen Kap Angistri. Ihr Westufer ist niedrig und sumpfig; in der Nordwestecke steht die auffällige Stadt Nea Anchialos. Am Pier von Mamidhakis an der Nordseite zeigen zwei feste rote Lichter übereinander den Kopf, 5 m, 3 sm; das Feuer ist privat (Stand 2025).
 
 ### Kap Angistri
 
@@ -34,6 +34,6 @@ Dicht westlich von Kap Angistri führt eine Unterwasserleitung 0,4 sm nach Süde
 
 ### Bucht von Sourpi
 
-Die Bucht von Sourpi im Südwestteil der Almyros-Bucht wird westlich der Halbinsel angelaufen. Die Siedlung Tsingeli an ihrer Südwestseite erkennt man an einem Haus mit auffälligem rotem Dach; vor ihr liegt ein Anleger mit 3,5 m am Kopf. Rund 0,4 sm östlich davon ankert man auf 12 m. Ein Wrack mit 7 m Wasser darüber liegt 0,4 sm, eine Untiefe mit 8 m 0,7 sm ostnordöstlich des Anlegerkopfs. Dicht nördlich von Tsingeli hat eine Fabrik einen 500 m langen Pier. Den Ankerplatz wählt man nach der Karte, nicht allein nach der Uferform.
+Die Bucht von Sourpi im Südwestteil der Almyros-Bucht wird westlich der Almyros-Halbinsel angelaufen. Die Siedlung Tsingeli an ihrer Südwestseite erkennt man an einem Haus mit auffälligem rotem Dach; vor ihr liegt ein Anleger mit 3,5 m am Kopf. Rund 0,4 sm östlich davon ankert man auf 12 m. Ein Wrack mit 7 m Wasser darüber liegt 0,4 sm, eine Untiefe mit 8 m 0,7 sm ostnordöstlich des Anlegerkopfs. Dicht nördlich von Tsingeli hat eine Fabrik einen 500 m langen Pier. Den Ankerplatz wählt man nach der Karte, nicht allein nach der Uferform.
 
 Am Pier von Myloi steht Fl.R 4 s, 7 m, 3 sm, am Pierkopf von Sourpi Fl.G 3 s, 8 m, 5 sm (Stand 2025).
