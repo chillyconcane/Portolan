@@ -40,4 +40,4 @@ Die Bucht Kapari (37°23′N 23°15′E) öffnet sich zwischen Kap Steno und dem
 
 ### Ermioni
 
-Ermioni mit mehreren auffälligen weißen Gebäuden zieht sich über die niedrige Landzunge, deren Ostspitze Kap Kastri bildet; das Kap zeigt Fl.W 1,5 s, 22 m, 4 sm (Stand 2025). An der Nordseite der Landzunge liegt die kleine Bucht Kastri mit 5 bis 15 m. Ein Kai und zwei Piers an ihrer Südseite haben nur 1 bis 3,5 m und dienen Fähren und kleinen Fahrzeugen mit Ortskenntnis. Im Hafen wird gebaut (Stand 2023). Zuständig ist das Hafenamt Ermioni.
+Ermioni mit mehreren auffälligen weißen Gebäuden zieht sich über die niedrige Landzunge, deren Ostspitze Kap Kastri bildet; das Kap zeigt Fl.W 1,5 s, 22 m, 4 sm (Stand 2025). An der Nordseite der Landzunge liegt die kleine Bucht Kastri mit 5 bis 15 m. Ein Kai und zwei Piers an ihrer Südseite haben nur 1 bis 3,5 m und dienen Fähren und kleinen Fahrzeugen mit Ortskenntnis. Im Hafen wird seit 2023 gebaut; Baugebiet, geplante Marina und Liegeplätze für Yachten stehen in Abschnitt 5.2. Zuständig ist das Hafenamt Ermioni.

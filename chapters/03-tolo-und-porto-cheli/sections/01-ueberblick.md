@@ -30,7 +30,7 @@ Insel Tolo steil, Feuer an West- und Südostende; Passage an der Nordseite mit m
 
 ### Insel Tolo
 
-Die Insel Tolo (Romvi, 37°30′N 22°52′E) ist steil und felsig, im Westteil 154 m, im Ostteil 87 m hoch. Kap Megali am Westende zeigt Fl.W 2 s, 25 m, 3 sm (Stand 2025); auch am Südostende steht ein Feuer. Zwischen der Nordseite der Insel und dem Festland führt eine enge Passage mit mindestens 12,8 m. Etwa 0,8 sm südöstlich des Südostendes der Insel liegt das Tolo-Riff mit 3,6 m.
+Die Insel Tolo (Romvi, 37°30′N 22°52′E) ist steil und felsig, im Westteil 154 m, im Ostteil 87 m hoch. Kap Megali am Westende zeigt Fl.W 2 s, 25 m, 3 sm, Kap Skala am Südostende Fl(2)WR 10 s, 23 m, 6/4 sm (Stand 2025). Zwischen der Nordseite der Insel und dem Festland führt eine enge Passage mit mindestens 12,8 m. Etwa 0,8 sm südöstlich des Südostendes der Insel liegt das Tolo-Riff mit 3,6 m.
 
 ### Daskalia
 
@@ -38,11 +38,11 @@ Die 52 m hohe Daskalia mit Festungsruine und Kirche liegt in der Einfahrt einer 
 
 ### Tolo
 
-Der Badeort Tolo liegt auf dem Festland 0,3 sm nordwestlich der Nordspitze der Insel, mit einem Kleinfahrzeughafen davor; das Inselchen Koronisi liegt 0,3 sm östlich davon. Der Pierkopf zeigt 2 F.R übereinander, 6 m, 3 sm (Stand 2025); das rote Feuer am Kopf des Hafenwellenbrechers ist außer Betrieb (Stand Dezember 2026). Tiefen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026). Das Feuer Akra Skala (Nr. 15144) liegt rund 1 sm ostsüdöstlich von Tolo am Südostende des Tolo-Gebiets; seine Kennung ist nicht belegt (Stand 12/2026).
+Der Badeort Tolo liegt auf dem Festland 0,3 sm nordwestlich der Nordspitze der Insel, mit einem Kleinfahrzeughafen davor; das Inselchen Koronisi liegt 0,3 sm östlich davon. Der Pierkopf zeigt 2 F.R übereinander, 6 m, 3 sm (Stand 2025); das rote Feuer am Kopf des Hafenwellenbrechers ist außer Betrieb (Stand Dezember 2026). Tiefen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 ### Drepano
 
-Drepano, 3,4 sm östlich von Tolo, ist eine kleine Bucht mit hohem Ufer, die gegen alle Winde schützt. Die 0,3 sm breite Einfahrt ist schwer zu erkennen; auf der westlichen Einfahrtsspitze steht eine Festungsruine, die östliche trägt ein Feuer und eine kleine Kapelle. Das Feuer Limin Khaidhari (Nr. 15152) liegt rund 2 sm ostsüdöstlich von Drepano und nicht bei Drepano; seine Kennung ist nicht belegt (Stand 12/2026).
+Drepano, 3,4 sm östlich von Tolo, ist eine kleine Bucht mit hohem Ufer, die gegen alle Winde schützt. Die 0,3 sm breite Einfahrt ist schwer zu erkennen; auf der westlichen Einfahrtsspitze steht eine Festungsruine, die östliche trägt ein Feuer und eine kleine Kapelle. Das Feuer Limin Khaidhari liegt rund 2 sm ostsüdöstlich von Drepano und gehört nicht zu dieser Bucht; es zeigt Fl(3)WR 15 s, 12 m, 5/3 sm (Stand 2025).
 
 ### Platia
 

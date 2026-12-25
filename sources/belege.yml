@@ -1,14 +1,14 @@
 belege:
 - id: bel-0001
   src: src-nga-pub113-2025-11
-  claim: 'Leonidio und Kyparissi: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Kyparissi und Leonidio: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 15108, 15112, 15116, 15117, 15120
   certainty: confirmed
   sections:
   - sec-01-01-ueberblick
 - id: bel-0002
   src: src-nga-pub132-2026
-  claim: 'Leonidio und Kyparissi: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Kyparissi und Leonidio: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-01-01-ueberblick

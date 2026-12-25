@@ -87,13 +87,13 @@ structure:
   chapters:
   - id: ch-01-leonidio-und-kyparissi
     public: true
-    title: Leonidio und Kyparissi
+    title: Kyparissi und Leonidio
     path: chapters/01-leonidio-und-kyparissi
     status: in_progress
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Leonidio und Kyparissi
+      title: Kyparissi und Leonidio
       path: chapters/01-leonidio-und-kyparissi/sections/01-ueberblick.md
     - id: sec-01-02-kuestenbuchten-und-sommerlicher-wind
       public: false
