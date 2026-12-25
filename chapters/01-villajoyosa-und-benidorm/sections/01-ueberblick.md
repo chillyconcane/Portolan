@@ -44,7 +44,7 @@ Der kleine Vorsprung (38°31′N 0°10′W) 2,8 sm ostnordöstlich von La Vila J
 
 ### Benidorm
 
-Die Ensenada de Benidorm liegt zwischen Cabezo del Tosal und Punta de la Escaleta 3 sm östlich davon und schützt vor Wind aus NW und NE. Der Ferienort Benidorm am Kopf der Bucht hat zahlreiche Hochhäuser und umschließt eine felsige Spitze mit einer auffälligen Kirche mit blauer Kuppel. Der Kopf des Hafenwellenbrechers zeigt Fl G 3s, 8 m, 5 sm (Stand 2025).
+Die Ensenada de Benidorm liegt zwischen Cabezo del Tosal und Punta de la Escaleta 3 sm östlich davon und schützt vor Wind aus NW und NO. Der Ferienort Benidorm am Kopf der Bucht hat zahlreiche Hochhäuser und umschließt eine felsige Spitze mit einer auffälligen Kirche mit blauer Kuppel. Der Kopf des Hafenwellenbrechers zeigt Fl G 3s, 8 m, 5 sm (Stand 2025).
 
 #### Ankern
 

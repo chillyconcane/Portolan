@@ -38,11 +38,11 @@ Die Insel liegt 2 sm südwestlich von Punta de la Escaleta vor der Bucht von Ben
 
 ### Serra Gelada
 
-Die Hügelkette der Serra Gelada (Sierra Helada) zieht 3 sm nordöstlich von Punta de la Escaleta. Von SW oder NE gesehen fällt sie seewärts steil und landeinwärts sanft ab. Die Illa Mitjana liegt dicht unter Land, 1,5 sm nordöstlich von Punta de la Escaleta, und ist vor den Klippen meist erst aus der Nähe zu erkennen.
+Die Hügelkette der Serra Gelada (Sierra Helada) zieht 3 sm nordöstlich von Punta de la Escaleta. Von SW oder NO gesehen fällt sie seewärts steil und landeinwärts sanft ab. Die Illa Mitjana liegt dicht unter Land, 1,5 sm nordöstlich von Punta de la Escaleta, und ist vor den Klippen meist erst aus der Nähe zu erkennen.
 
 #### Meeresschutzgebiet und Thunfischnetze
 
-Um Benidorm und die Serra Gelada ist ein Meeresschutzgebiet eingerichtet. Für das Befahren gelten zahlreiche Auflagen, über die die örtlichen Behörden Auskunft geben. Im Ostteil der Bucht von Benidorm werden jedes Jahr Thunfischnetze ausgelegt.
+Um Benidorm und die Serra Gelada ist ein Meeresschutzgebiet eingerichtet. Für das Befahren gelten zahlreiche Auflagen, über die die örtlichen Behörden Auskunft geben; die Auflagen im Einzelnen sind nicht belegt (Stand 12/2026). Im Ostteil der Bucht von Benidorm werden jedes Jahr Thunfischnetze ausgelegt.
 
 ### Punta de l’Albir
 
@@ -50,8 +50,4 @@ Punta de l’Albir liegt 2 sm nordöstlich der Illa Mitjana. Auf der Spitze steh
 
 #### Landmarke Puig Campana
 
-Der Puig Campana, 1436 m hoch, 7 sm westnordwestlich von Punta de l’Albir, ist der auffälligste Berg dieses Küstenabschnitts. Von SSE erkennt man ihn an der Cuchillada de Roldán, einer großen, tiefen Kerbe zwischen dem Gipfel und einem 1366 m hohen Nebengipfel 0,5 sm südwestlich.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Der Puig Campana, 1436 m hoch, 7 sm westnordwestlich von Punta de l’Albir, ist der auffälligste Berg dieses Küstenabschnitts. Von SSO erkennt man ihn an der Cuchillada de Roldán, einer großen, tiefen Kerbe zwischen dem Gipfel und einem 1366 m hohen Nebengipfel 0,5 sm südwestlich.
