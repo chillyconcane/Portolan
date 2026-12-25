@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Gozo und Comino
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Gozo und Comino
 
@@ -22,6 +22,8 @@ Steilküste Gozos mit Feuer Giordan; Mgarr als Fährhafen mit vorübergehender R
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 14.8, S. 366 (Gozo, Giordan, Küste, Mgarr, Reede, Munitionsgebiet, Kabel, Schutzgebiete), 14.9, S. 366 (Comino, Kanäle, Durchfahrtsbeschränkung, Kemmunett, Strom, Sultan Rock, Il Mats, Kabel). Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`) S. 425 (Durchfahrtsverbot für Handelsschiffe und Fahrzeuge über 50 m). Örtliche Bekanntmachungen Transport Malta (`src-tm-notices-2026`) für Comino 2026, einzeln nicht ausgewertet, Befund. Feuer Pub. 113 (Nov. 2025) Nr. 10504, 10508, 10512, 10516. Liegeplätze Mgarr nicht belegt, Befund. Keine Freigabe.
 
+**A.4 25.12.2026:** Hörwache Mgarr nach Transport Malta, Bekanntmachung „Communications Mgarr LPS“ vom 08.04.2025 (transport.gov.mt); Marina nach noonsite.com, cruiserswiki.org, skipper.adac.de (Platzzahlen widersprüchlich, als Spanne), abgerufen 25.12.2026. Comino-Bekanntmachungen 2026: Hinweis auf Transport Malta bleibt.
+
 ## Manuskript
 
 ### Gozo
@@ -34,7 +36,7 @@ Giordan Feuer: Fl W 7.5s, 180 m, 20 sm (Stand 2025).
 
 ### Mgarr
 
-Mgarr, der kleine Fährhafen Gozos, liegt 1,5 sm WSW von Ras il-Qala. 0,3 sm WSW von Ras il-Qala liegt das 22 m hohe Inselchen Ġebel tal-Ħalfa; zwischen Ras il-Qala und Ras il-Newhela, der Südspitze Gozos, liegen zahlreiche Felsen über Wasser, und Tiefen unter 18 m reichen quer durch den Nordkanal bis Comino. Vor dem Hafen kann vorübergehend auf 18 m über Sand geankert werden; der Platz ist offen nach S und SW, und Ostwind weht durch den Nordkanal herein. Mgarr ist Lotsenpflichthafen, Yachten sind von der Lotsenpflicht ausgenommen (Stand 2025). Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Mgarr, der kleine Fährhafen Gozos, liegt 1,5 sm WSW von Ras il-Qala. 0,3 sm WSW von Ras il-Qala liegt das 22 m hohe Inselchen Ġebel tal-Ħalfa; zwischen Ras il-Qala und Ras il-Newhela, der Südspitze Gozos, liegen zahlreiche Felsen über Wasser, und Tiefen unter 18 m reichen quer durch den Nordkanal bis Comino. Vor dem Hafen kann vorübergehend auf 18 m über Sand geankert werden; der Platz ist offen nach S und SW, und Ostwind weht durch den Nordkanal herein. Mgarr ist Lotsenpflichthafen, Yachten sind von der Lotsenpflicht ausgenommen (Stand 2025). Alle Fahrzeuge im Hafen Mgarr und auf dem Weg dorthin halten Hörwache auf UKW-Kanal 10 (Transport Malta, Bekanntmachung 2025). Die Yachtmarina im Hafen hat nach Hafenführerangaben rund 200 bis 270 Plätze; Gastplätze mit Wasser und Strom liegen nahe der Einfahrt, Hilfe beim Anlegen gibt es nur während der Bürozeiten (Hafenführer noonsite.com, cruiserswiki.org, skipper.adac.de, Stand 12/2026).
 
 Hauptwellenbrecher Feuer: Fl R 4s, 4 m, 2 sm. Nordwellenbrecher, Kopf Feuer: Fl G 5s, 5 m, 2 sm (Stand 2025).
 

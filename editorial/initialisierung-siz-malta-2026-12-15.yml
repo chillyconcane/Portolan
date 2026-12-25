@@ -8,15 +8,22 @@ befunde:
     belegt.'
   richtung: Bekanntmachungen von Transport Malta zu Comino und Gozo lesen und Sperrflächen mit Datum eintragen; Gastplätze
     Mgarr ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.1: Hörwache Mgarr (UKW 10, Transport Malta 2025) und Yachtmarina Mgarr nach Hafenführern ergänzt;
+    Comino-Bekanntmachungen 2026 bleiben mit Verweis auf Transport Malta vor dem Ankern (Stand 2026), kein Einzelwert im Text.
+    Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Yachtliegeplätze im Grand Harbour (Marinas, Betreiber, Tiefen) nicht belegt.
-  richtung: 'Marinas im Grand Harbour mit Liegeplätzen, Tiefen und Funk ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
+  richtung: 'Marinas im Grand Harbour mit Liegeplätzen, Tiefen und Funk ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung
+    E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen,
+    Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor.
+    Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag
+    nötig.'
   status: entschieden
 - id: b-003
   abschnitt: sec-03-01-ueberblick
@@ -24,23 +31,34 @@ befunde:
   schweregrad: wesentlich
   befund: 'Marsamxett und Msida: Betreiber, Liegeplätze, Tiefen und aktuelle Pontonlage nicht belegt.'
   richtung: Angaben der Marina Msida und Ta' Xbiex sowie die laufenden Bekanntmachungen zu Pontons mit Datum einarbeiten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 3.1: Msida & Ta’ Xbiex Marina nach Betreiberseite steht im Text; Sliema und Lazaretto Creek sowie
+    Tiefen als „nicht belegt (Stand 12/2026)“ gekennzeichnet, Pontonlage mit Verweis auf Transport Malta (Peters Regel vom
+    25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal)
+    dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf
+    nötig.'
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Nordküste: Ankerverbote, Badezonen und Bojenfelder in Mellieha, St Paul''s und St George''s nicht belegt.'
-  richtung: 'Örtliche Regeln der Buchten bei Transport Malta prüfen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Die Schwimmbereiche 2026 stehen in Transport Malta, Local Notices to Mariners Nr. 76/2026 (siehe Grundlagenband, 6.2); der Wortlaut mit den Zonen von Mellieha, St Paul''s und St George''s ist nicht gelesen, Bojenfelder sind nicht belegt.'
+  richtung: 'Örtliche Regeln der Buchten bei Transport Malta prüfen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung
+    E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Die Schwimmbereiche 2026 stehen in Transport Malta, Local Notices to Mariners Nr.
+    76/2026 (siehe Grundlagenband, 6.2); der Wortlaut mit den Zonen von Mellieha, St Paul''s und St George''s ist nicht gelesen,
+    Bojenfelder sind nicht belegt.'
   status: entschieden
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Marsaxlokk und Birzebbuga: Liegeplätze für Yachten nicht belegt.'
-  richtung: 'Prüfen, ob und wo Yachten in Marsaxlokk liegen können, und eintragen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
+  richtung: 'Prüfen, ob und wo Yachten in Marsaxlokk liegen können, und eintragen. Entschieden 24.12.2026 (Peter, Entscheidung
+    E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen,
+    Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor.
+    Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag
+    nötig.'
   status: entschieden
 - id: b-006
   abschnitt: sec-04-01-ueberblick
@@ -48,6 +66,9 @@ befunde:
   schweregrad: gering
   befund: Mehrere Positionen genähert (Salina Bay, Wied iz-Zurrieq, Filfla, Ghajn Tuffieha, vorhandene Orte); St George's
     Point im Seehandbuch mit falscher Breite.
-  richtung: 'Positionen im Nachlauf an der Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): St George''s Point ist im Text mit 35°56′N berichtigt (Pub. 131 druckt 36°56′N); die übrigen Positionen (Salina Bay, Wied iz-Zurrieq, Filfla, Ghajn Tuffieha) brauchen die Seekarte, die im Projekt nicht vorliegt.'
+  richtung: 'Positionen im Nachlauf an der Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als
+    Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft);
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): St George''s Point ist im Text mit 35°56′N berichtigt (Pub. 131 druckt 36°56′N); die
+    übrigen Positionen (Salina Bay, Wied iz-Zurrieq, Filfla, Ghajn Tuffieha) brauchen die Seekarte, die im Projekt nicht vorliegt.'
   status: entschieden

@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Marsamxett und Msida
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Marsamxett und Msida
 
@@ -30,8 +30,8 @@ Marsamxett, der nördliche Hafen von Valletta, wird zwischen Tigné Point und St
 
 ### Sliema
 
-Sliema Creek öffnet sich an der Nordwestseite von Marsamxett hinter Tigné Point, gegenüber der Altstadt von Valletta; Lazaretto Creek folgt weiter innen an der Insel Manoel. Liegeplätze und Tiefen in beiden Creeks sind hier noch nicht beschrieben.
+Sliema Creek öffnet sich an der Nordwestseite von Marsamxett hinter Tigné Point, gegenüber der Altstadt von Valletta; Lazaretto Creek folgt weiter innen an der Insel Manoel. Liegeplätze und Tiefen in beiden Creeks sind nicht belegt (Stand 12/2026).
 
 ### Msida
 
-Msida Creek und Pietà Creek bilden den inneren Teil von Marsamxett; hier liegt die große Yachtanlage des Hafens. Transport Malta verlegt dort laufend Pontons und gibt Änderungen bekannt; Liegeplatzzuweisung und Einlaufplan sind deshalb vor dem Anlaufen nach aktuellem Stand zu klären (Stand 2026). Die Msida & Ta' Xbiex Marina (35°53,8'N 14°29,5'E) betreibt Creek Developments Plc; sie hat 720 Liegeplätze für Yachten bis 22 m Länge, davon die meisten für 10 bis 17 m, und liegt gegen die vorherrschenden Nordwestwinde geschützt, gegen Nordostschwell durch einen Wellenbrecher. Die Marina ist auf UKW-Kanal 13 erreichbar (Rufname Msida Marina). Besucher sollen vorher im Büro anrufen (+356 2133 7049, außerhalb der Bürozeiten +356 7933 7249); vorzulegen sind Versicherung, Registrierung und Pass oder Ausweis, bei Firmenbooten die Gesellschaftsunterlagen, bei Charterbooten der Chartervertrag. Wer schon in einem anderen maltesischen Hafen einklariert hat, muss das nicht wiederholen (Stand der Betreiberseite, Dezember 2026; Teile der Seite stammen aus der Corona-Zeit). Tiefen sind nicht belegt.
+Msida Creek und Pietà Creek bilden den inneren Teil von Marsamxett; hier liegt die große Yachtanlage des Hafens. Transport Malta verlegt dort laufend Pontons und gibt Änderungen bekannt; Liegeplatzzuweisung und Einlaufplan sind deshalb vor dem Anlaufen nach aktuellem Stand zu klären (Stand 2026). Die Msida & Ta' Xbiex Marina (35°53,8'N 14°29,5'E) betreibt Creek Developments Plc; sie hat 720 Liegeplätze für Yachten bis 22 m Länge, davon die meisten für 10 bis 17 m, und liegt gegen die vorherrschenden Nordwestwinde geschützt, gegen Nordostschwell durch einen Wellenbrecher. Die Marina ist auf UKW-Kanal 13 erreichbar (Rufname Msida Marina). Besucher sollen vorher im Büro anrufen (+356 2133 7049, außerhalb der Bürozeiten +356 7933 7249); vorzulegen sind Versicherung, Registrierung und Pass oder Ausweis, bei Firmenbooten die Gesellschaftsunterlagen, bei Charterbooten der Chartervertrag. Wer schon in einem anderen maltesischen Hafen einklariert hat, muss das nicht wiederholen (Stand der Betreiberseite, Dezember 2026; Teile der Seite stammen aus der Corona-Zeit). Tiefen sind nicht belegt (Stand 12/2026).

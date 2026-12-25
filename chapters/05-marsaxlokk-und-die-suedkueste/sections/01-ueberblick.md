@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Marsaxlokk und die Südküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Marsaxlokk und die Südküste
 
@@ -44,7 +44,7 @@ Marsaxlokk (Marsa Scirocco, 35°49′N 14°33′E) ist eine weite Bucht zwischen
 
 Marsaxlokk Port Control arbeitet auf UKW-Kanal 14 und 16 (Stand 2025). Beim LNG-Terminal südlich des Kraftwerks Delimara ist das Befahren gesperrt, solange das Lagerschiff dort liegt oder ein Gastanker längsseits ist; Abstand halten und den Anweisungen der Wachboote oder von Marsaxlokk VTS folgen. Um die Rohrleitung zum Ölterminal San Lucian ist Ankern verboten, und in der Bucht liegen mehrere unbeleuchtete Muringtonnen. Nach mehreren Tagen Südostwind setzt etwa 1 sm vor der Einfahrt oft ein sehr starker Strom nach NE, der meist nach zwei Tagen Westwind aufhört.
 
-Die Bucht ist außer bei Südwind geschützt und hat guten Haltegrund aus feinem Sand und Schlick zwischen harten, bewachsenen Flecken; bei starkem Nordost, wenn Valletta nicht anzulaufen ist, suchen Schiffe hier Schutz. Kleine Fahrzeuge ankern meist vor dem Ostufer, ESE von Fort St Lucian. Liegeplätze in Marsaxlokk und Birżebbuġa sind hier noch nicht beschrieben.
+Die Bucht ist außer bei Südwind geschützt und hat guten Haltegrund aus feinem Sand und Schlick zwischen harten, bewachsenen Flecken; bei starkem Nordost, wenn Valletta nicht anzulaufen ist, suchen Schiffe hier Schutz. Kleine Fahrzeuge ankern meist vor dem Ostufer, ESE von Fort St Lucian. Liegeplätze in Marsaxlokk und Birżebbuġa sind nicht belegt (Stand 12/2026).
 
 Wellenbrecher, Kopf Feuer: Fl R 3s, 18 m, 6 sm. Tankdalben Feuer: Fl W 2s (Stand 2025).
 
