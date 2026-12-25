@@ -16,7 +16,7 @@ Der Abschnitt nennt Ankerplatz, Lotsenregeln und die Gefahren in der Ansteuerung
 
 ## Kurzbeschreibung
 
-Geschützte Reede mit gutem Halt nordöstlich des Kanalbeginns; Lotsenpflicht über 100 BRZ, Meldung 4 Stunden vorher, nachts nicht empfohlen, für Tanker verboten; Wracks, Untiefe und Kabel.
+Geschützte Reede mit gutem Halt nordöstlich des Kanalbeginns; Lotsenpflicht ab 100 BRZ, Meldung 4 Stunden vorher, nachts nicht empfohlen, für Tanker verboten; Wracks, Untiefe und Kabel.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -36,7 +36,7 @@ Auf der Reede ankert man geschützt in passender Tiefe; der Grund ist meist Schl
 
 #### Hafenbetrieb
 
-Für Fahrzeuge über 100 BRZ ist ein Lotse vorgeschrieben. Er steigt etwa 1 sm südöstlich des Kanalbeginns über und steht rund um die Uhr bereit. Die Ankunft ist 4 Stunden vorher zu melden; wer nachts einlaufen will, bestätigt das spätestens 1 Stunde vor Sonnenuntergang. Nachts einzulaufen ist nicht ratsam, Tanker dürfen es nicht. Die Hafenverwaltung (OMMP) erreicht man unter +216 74 497 644, per Fax unter +216 74 497 102, den Hafenkapitän unter +216 74 225 040, per E-Mail unter port.sfax@ommp.nat.tn. Der Hafenfunk hört auf UKW-Kanal 12, 14 und 16 sowie auf 2182 oder 1743 kHz (Stand 2025).
+Für Fahrzeuge ab 100 BRZ ist ein Lotse vorgeschrieben. Er steigt etwa 1 sm südöstlich des Kanalbeginns über und steht rund um die Uhr bereit. Die Ankunft ist 4 Stunden vorher zu melden; wer nachts einlaufen will, bestätigt das spätestens 1 Stunde vor Sonnenuntergang. Nachts einzulaufen ist nicht ratsam, Tanker dürfen es nicht. Die Hafenverwaltung (OMMP) erreicht man unter +216 74 497 644, per Fax unter +216 74 497 102, den Hafenkapitän unter +216 74 225 040, per E-Mail unter port.sfax@ommp.nat.tn. Der Hafenfunk hört auf UKW-Kanal 12, 14 und 16 sowie auf 2182 oder 1743 kHz (Stand 2025).
 
 #### Gefahren
 
