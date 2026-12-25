@@ -2,17 +2,17 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Küsten und innere Aufteilung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Küsten und innere Aufteilung
 
 ## Ziel des Abschnitts
 
-Der Abschnitt gibt einen Überblick über den Amvrakischen Golf: Form des Wasserraums, Ufer, Untiefen am Zugang und die Teilung des Westteils.
+Der Abschnitt gibt einen Überblick über den Amvrakischen Golf: Form des Wasserraums, Ufer, Untiefen und Feuer am Zugang und die Teilung des Westteils.
 
 ## Kurzbeschreibung
 
@@ -26,4 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Amvrakische Golf bildet einen weitgehend abgeschlossenen Wasserraum mit stark gegliederten Ufern. Süd- und Ostseite fallen meist steiler ab; im Norden liegen sumpfige Niederungen und Lagunen. Die Einfahrt in den Golf liegt nördlich von Akra Akra am Nordostende der Straße von Preveza; dort liegen zahlreiche Untiefen und Flächen unter 5 m, eine Tonne markiert die Nordgrenze der Untiefen. Eine vom Nordufer nach Südosten vorspringende Halbinsel teilt den Westteil; zwischen ihr und dem von Süden vorspringenden Kap Panagia öffnet sich das Hauptbecken.
+Der Amvrakische Golf (38°58′N 20°58′E) ist ein weites, fast ganz von Land umschlossenes Binnengewässer. Seine Ufer sind stark gegliedert; Süd- und Ostküste fallen steil ab, das Nordufer bilden Sumpfland und Lagunen. Die Dörfer am Ufer haben nur örtliche Bedeutung.
+
+### Einfahrt bei Kap Akra
+
+Man läuft nördlich von Kap Akra am Nordostende der Straße von Preveza in den Golf ein. Vor der Nordküste des Kaps liegen zahlreiche Untiefen und Flächen unter 5 m; eine Tonne bezeichnet ihre Nordgrenze. Kap Akra trägt LFl.W 7,5 s, Feuerhöhe 4 m, Tragweite 5 sm (Stand 2025).
+
+### Westteil und Hauptbecken
+
+Eine große Halbinsel springt nördlich von Preveza nach Südosten vor und teilt den Westteil des Golfs. Zwischen ihr und Kap Panagia, dem Ende einer steilen Landzunge vom Südufer, öffnet sich das Hauptbecken. Feuer am Weg dorthin (alle Stand 2025): Agios Thomas Fl.R 2 s, Feuerhöhe 7 m, Tragweite 3 sm; Kap Laskara Fl(2)R 6 s, Feuerhöhe 12 m, Tragweite 5 sm; Kap Panagia LFl.G 7,5 s, Feuerhöhe 6 m, Tragweite 3 sm.
+
+Die Winde des Reviers behandeln die Reviergrundlagen in Kapitel 2. Ein großer Teil des Golfs gehört zum Nationalpark (Abschnitt 3.4).

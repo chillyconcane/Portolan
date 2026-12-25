@@ -2,17 +2,17 @@
 id: sec-03-03-vonitsa-loutraki-und-amfilochia
 number: '3.3'
 title: Vonitsa, Loutraki und Amfilochia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Vonitsa, Loutraki und Amfilochia
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Buchten der Süd- und Südwestseite des Golfs: Vonitsa, Loutraki mit Palaiomilos und Amfilochia, jeweils mit Ankertiefen und Landmarken.
+Der Abschnitt beschreibt die Buchten der Süd- und Südwestseite des Golfs: Vonitsa, Loutraki mit Palaiomilou und Amfilochia, jeweils mit Ankertiefen und Landmarken.
 
 ## Kurzbeschreibung
 
@@ -26,4 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Vonitsa liegt am Kopf einer außen tiefen Bucht im Südwesten. Eine Festung auf dem Hügel westlich des Ortes und das nach Süden ziehende Tal kennzeichnen die Lage. Die NGA nennt einen Ankerplatz auf 10–14 m, rund 0,2 sm nördlich des Orts. Die Bucht Loutraki besitzt einen tiefen Mittelteil und einen engen inneren Einschnitt, in dem kleine Fahrzeuge vor dem Dorf auf 4–6 m ankern. An der Westseite liegt Palaiomilos mit Ankergrund auf 6–8 m Schlick. Amfilochia bildet den langgezogenen Südostarm; vor dem Ort nennt die NGA einen Ankerplatz auf 15–20 m.
+### Vonitsa
+
+Die Bucht von Vonitsa (39°01′N 20°58′E) liegt im Südwestteil des Golfs und ist außen tief. Am Buchtende liegt die Stadt Vonitsa mit einem kleinen Hafen für Sportboote hinter einer Mole; auf einem Hügel dicht westlich steht eine auffällige Festung, nach Süden zieht ein weites Tal zwischen steilen Bergen. Der Kopf des Anlegers zeigt Fl.G 1,5 s, Feuerhöhe 7 m, Tragweite 4 sm (Stand 2025). Etwa 0,2 sm nördlich der Stadt ankert man auf 10 bis 14 m. Liegeplätze und Versorgung im Hafen sind nicht belegt (Stand 12/2026).
+
+### Loutraki und Palaiomilou
+
+Die Bucht Loutraki (38°54′N 21°04′E), 7,5 sm östlich der Bucht von Vonitsa, ist die größte der Südküste und in der Mitte tief. Das Dorf Loutraki liegt an der Westseite eines engen inneren Einschnitts; kleine Fahrzeuge ankern davor auf 4 bis 6 m. An der Westseite der Bucht liegt die Bucht Palaiomilou mit gutem Ankergrund etwa 0,3 sm südlich ihrer nördlichen Einfahrtsspitze auf 6 bis 8 m Schlick. Kap Chondri Miti trägt Fl.W 5 s, Feuerhöhe 11 m, Tragweite 4 sm (Stand 2025).
+
+### Amfilochia
+
+Die lange, schmale und fast überall tiefe Bucht von Amfilochia (38°54′N 21°09′E) schneidet in die Südostecke des Golfs ein. Am Buchtende vor der Stadt Amfilochia (Karvasaras) ankert man auf 15 bis 20 m. Feuer (Stand 2025): Agios Georgios Fl.G 3 s, Feuerhöhe 6 m, Tragweite 4 sm; Amfilochia Fl.G 2 s, Feuerhöhe 5 m, Tragweite 3 sm. Nördlich der Bucht ist die Ostküste des Golfs steil und bergig, ohne Orte oder Buchten von Bedeutung.

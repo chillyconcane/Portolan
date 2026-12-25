@@ -2,11 +2,11 @@
 id: sec-03-04-nationalpark-und-nutzung
 number: '3.4'
 title: Nationalpark und Nutzung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.4 Nationalpark und Nutzung
 
@@ -28,6 +28,17 @@ Amtlicher Nachlauf am 13.12.2026: Amvrakikos: Schutzzonen und zuständige Parkve
 
 ## Manuskript
 
-Der Nationalpark reicht vom Golf in die Lagunen und Flussmündungen an seinem Nordufer. Die Parkverwaltung unterscheidet vier Schutzstufen. Zur strengeren Zone A gehören neben Landflächen auch Teile des Meeres und der Lagunen. Für Tätigkeiten in Zone A und in den besonders geregelten Bereichen der Zone B verlangt die Verwaltung ihre Zustimmung.
+Der Nationalpark Amvrakischer Golf besteht seit dem 21. März 2008 (Gemeinsamer Ministerialerlass 11989/2008). Er reicht vom Golf in die Lagunen und Flussmündungen an seinem Nordufer. Die zuständige Verwaltungseinheit der Naturschutzbehörde NECCA hat ihren Sitz in Salaora bei Arta.
 
-Wer im Golf einen Ankerplatz sucht, klärt dessen Lage zur Schutzgrenze vorab mit der zuständigen Stelle der Parkverwaltung (NECCA) in Salaora bei Arta. Die in den Abschnitten 3.2 und 3.3 genannten Ankerstellen aus älteren Revierangaben geben dafür eine Orientierung. Welche Nutzung am jeweiligen Ort zulässig ist, ergibt sich aus der geltenden Zonierung.
+### Zonen
+
+Die Parkverwaltung unterscheidet vier Zonen:
+
+- **Zone A, Naturschutzgebiete** (rund 18.250 ha): Land-, Meeres- und Lagunenflächen sowie ständig oder zeitweise überflutete Bereiche. Hier gelten die strengsten Auflagen; jede Tätigkeit braucht die Zustimmung der Verwaltung.
+- **Zone A1, besondere Wasserbewirtschaftung** (rund 460 ha): Auflagen für bestehende Aquakulturbetriebe an Land, nach Zustimmung der Verwaltung.
+- **Zone B, Gebiete besonderer Regelung** (rund 10.500 ha): Für jede menschliche Tätigkeit ist die Zustimmung der Verwaltung nötig.
+- **Umweltkontrollzone** (rund 178.000 ha): das weitere Schutzgebiet mit den mildesten Auflagen.
+
+### Für Yachten
+
+Ausdrückliche Regeln für Fahrt, Ankern und Festmachen von Sportbooten sind nicht belegt (Stand 12/2026), ebenso eine frei zugängliche Karte der Zonen. Wer in den Lagunen oder dicht vor dem Nordufer ankern will, fragt deshalb vorher bei der Verwaltungseinheit in Salaora nach. Die Ankerplätze der Abschnitte 3.2 und 3.3 liegen überwiegend im offenen Golf.

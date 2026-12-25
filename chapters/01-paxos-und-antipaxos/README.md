@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Paxos: Küstenbild und Gefahren | `revision` |
+| 1.1 | Paxos mit Gaios und Lakka | `revision` |
 | 1.2 | Mongonisi, Longos und Antipaxos | `revision` |
 
 ## Kapitelstatus

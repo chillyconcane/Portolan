@@ -89,3 +89,81 @@ checks:
     sec-03-04-nationalpark-und-nutzung: sha256:4509efb9def7430b
   report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
   notes: 13
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-mongonisi-longos-und-antipaxos
+  - sec-02-01-ueberblick
+  - sec-02-02-strom-und-hafen
+  - sec-03-01-ueberblick
+  - sec-03-02-salaora-und-die-nordseite
+  - sec-03-03-vonitsa-loutraki-und-amfilochia
+  - sec-03-04-nationalpark-und-nutzung
+  date: '2026-12-25'
+  result: passed
+  time: '16:34'
+  commit: 6c1490ba5c54d9eacc88d8d777860f9f1d41889f
+  digests:
+    sec-01-01-ueberblick: sha256:77e85542b2774ff4
+    sec-01-02-mongonisi-longos-und-antipaxos: sha256:a0c44babfe8f824a
+    sec-02-01-ueberblick: sha256:5ccbf187fbc85176
+    sec-02-02-strom-und-hafen: sha256:e0a5fd80452924d8
+    sec-03-01-ueberblick: sha256:9bb59bea31d27140
+    sec-03-02-salaora-und-die-nordseite: sha256:abf40d55aa25aa05
+    sec-03-03-vonitsa-loutraki-und-amfilochia: sha256:395051f21c8c693c
+    sec-03-04-nationalpark-und-nutzung: sha256:094b95c3738c48d3
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-mongonisi-longos-und-antipaxos
+  - sec-02-01-ueberblick
+  - sec-02-02-strom-und-hafen
+  - sec-03-01-ueberblick
+  - sec-03-02-salaora-und-die-nordseite
+  - sec-03-03-vonitsa-loutraki-und-amfilochia
+  - sec-03-04-nationalpark-und-nutzung
+  date: '2026-12-25'
+  result: passed
+  time: '16:34'
+  commit: 6c1490ba5c54d9eacc88d8d777860f9f1d41889f
+  digests:
+    sec-01-01-ueberblick: sha256:77e85542b2774ff4
+    sec-01-02-mongonisi-longos-und-antipaxos: sha256:a0c44babfe8f824a
+    sec-02-01-ueberblick: sha256:5ccbf187fbc85176
+    sec-02-02-strom-und-hafen: sha256:e0a5fd80452924d8
+    sec-03-01-ueberblick: sha256:9bb59bea31d27140
+    sec-03-02-salaora-und-die-nordseite: sha256:abf40d55aa25aa05
+    sec-03-03-vonitsa-loutraki-und-amfilochia: sha256:395051f21c8c693c
+    sec-03-04-nationalpark-und-nutzung: sha256:094b95c3738c48d3
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-mongonisi-longos-und-antipaxos
+  - sec-02-01-ueberblick
+  - sec-02-02-strom-und-hafen
+  - sec-03-01-ueberblick
+  - sec-03-02-salaora-und-die-nordseite
+  - sec-03-03-vonitsa-loutraki-und-amfilochia
+  - sec-03-04-nationalpark-und-nutzung
+  date: '2026-12-25'
+  result: passed
+  time: '16:34'
+  commit: 6c1490ba5c54d9eacc88d8d777860f9f1d41889f
+  digests:
+    sec-01-01-ueberblick: sha256:77e85542b2774ff4
+    sec-01-02-mongonisi-longos-und-antipaxos: sha256:a0c44babfe8f824a
+    sec-02-01-ueberblick: sha256:5ccbf187fbc85176
+    sec-02-02-strom-und-hafen: sha256:e0a5fd80452924d8
+    sec-03-01-ueberblick: sha256:9bb59bea31d27140
+    sec-03-02-salaora-und-die-nordseite: sha256:abf40d55aa25aa05
+    sec-03-03-vonitsa-loutraki-und-amfilochia: sha256:395051f21c8c693c
+    sec-03-04-nationalpark-und-nutzung: sha256:094b95c3738c48d3
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

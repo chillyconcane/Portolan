@@ -2,11 +2,11 @@
 id: sec-03-02-salaora-und-die-nordseite
 number: '3.2'
 title: Salaora und die Nordseite
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Salaora und die Nordseite
 
@@ -26,4 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-In der Bucht von Salaora reicht eine Bank mit weniger als 8 m bis zu 2 sm vom Nordufer nach Süden. Rund 0,7 sm südlich des Kaps Salaora nennt die NGA einen Ankerplatz auf 6–7 m. Auch weiter östlich begleiten vorspringende Untiefen das niedrige, von Flüssen und Kanälen durchzogene Ufer. Im Nordosten liegt Kopraina mit Aliki und Menidi; eine beschriebene Ankerstelle liegt dort auf 12–18 m Schlick. Die weiten Lagunenflächen sind damit nicht als frei befahrbare Fortsetzung des Golfs zu verstehen.
+### Bucht von Salaora
+
+Die große, recht tiefe Bucht von Salaora (39°01′N 20°48′E) liegt im Nordwestteil des Golfs. Vor ihrem Nordufer liegt eine Bank mit weniger als 8 m, die bis 2 sm nach Süden reicht. Kap Salaora ist die Südspitze einer inselartigen Halbinsel vom Nordufer; der Molenkopf von Salaora zeigt Fl.G 8 s, Feuerhöhe 6 m, Tragweite 5 sm (Stand 2025). Etwa 0,7 sm südlich des Kaps ankert man auf 6 bis 7 m.
+
+### Nordufer
+
+Östlich der Bucht von Salaora ist dem Nordufer fast durchgehend eine Folge vorspringender Untiefen vorgelagert. Dahinter liegt niedriges Sumpfland, von Flüssen und Kanälen durchzogen, die für die Schifffahrt keine Bedeutung haben. Die Lagunen gehören zum Nationalpark (Abschnitt 3.4).
+
+### Bucht von Kopraina
+
+Die offene Bucht Kopraina (39°01′N 21°06′E) bildet die Nordostecke des Golfs. Im Nordwestteil liegt das kleine Dorf Aliki, in der Nordostecke der Ferienort Menidi. Etwa 0,7 sm nordöstlich der westlichen Einfahrtsspitze ankert man auf 12 bis 18 m Schlick. Kap Kopraina trägt Fl(2)WR 16 s, Feuerhöhe 9 m, Tragweite weiß 5 sm, rot 3 sm (Stand 2025).

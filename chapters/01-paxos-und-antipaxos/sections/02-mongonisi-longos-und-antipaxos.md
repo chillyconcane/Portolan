@@ -2,17 +2,17 @@
 id: sec-01-02-mongonisi-longos-und-antipaxos
 number: '1.2'
 title: Mongonisi, Longos und Antipaxos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Mongonisi, Longos und Antipaxos
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt den Südteil von Paxos und die Nachbarinsel: Ankerraum bei Mongonisi, Schutz bei Longos, die Durchfahrt nach Antipaxos, die Inselchen von Daskalia und die Unterseekabel.
+Der Abschnitt beschreibt den Südteil von Paxos und die Nachbarinsel: Ankerraum bei Mongonisi, Schutz bei Longos, die Durchfahrt nach Antipaxos, Kap Ovoros und die Inselchen von Daskalia.
 
 ## Kurzbeschreibung
 
@@ -26,8 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Mongonisi ist mit dem Südostende von Paxos verbunden. Der dadurch gebildete Einschnitt bietet nach der NGA kleinen Fahrzeugen mit Ortskenntnis Ankerraum auf 2–4 m. Longos an der Ostküste ist durch einen Wellenbrecher geschützt. Antipaxos liegt jenseits einer etwa 1 sm breiten Durchfahrt; die Insel steigt im Nordwesten auf 118 m. Rund 0,8 sm südlich ihres Südostkaps Ovoros liegen die Inselchen und Felsen von Daskalia. Von der Ostseite von Paxos laufen Unterseekabel seewärts. Für Gaios und Lakka enthält die benutzte NGA-Unterlage keine vollständigen Hafenpläne.
+### Mongonisi
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Das Inselchen Mongonisi hängt am Südostende von Paxos. Der so gebildete Einschnitt bietet kleinen Fahrzeugen mit Ortskenntnis einen Ankerplatz auf 2 bis 4 m.
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+### Longos
+
+Die kleine Bucht Longos an der Ostküste schützt ein Wellenbrecher; kleine Fahrzeuge liegen dort gut geschützt. Der Wellenbrecherkopf zeigt Fl.G 2 s, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
+
+### Antipaxos
+
+Antipaxos liegt südlich von Paxos jenseits einer 1 sm breiten Durchfahrt. Die Insel ist überwiegend eben und steigt im Nordwesten auf 118 m. Kap Ovoros an der Südostspitze trägt auf einem 11 m hohen Bauwerk das Feuer Fl.WR 5 s, Feuerhöhe 41 m, Tragweite weiß 20 sm, rot 15 sm (Stand 2025). Etwa 0,8 sm südlich des Kaps liegt die kleine Gruppe der Inselchen und Felsen von Daskalia.
