@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: proofreading
+  scope:
+  - sec-04-04-wetterberichte
+  date: '2026-12-07'
+  result: passed
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  digests:
+    sec-04-04-wetterberichte: sha256:8bd39218bca5a7ee
+  report: editorial/gemeinsame-grundlagen-2026-12-07.md
+  note: Gezielt überarbeiteten Abschnitt vollständig manuell gelesen; Zeiten, Quellenumfang und Fachbegriffe abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-002
+  kind: proofreading
+  scope:
+  - sec-04-05-funk-und-seenotrettung
+  date: '2026-12-07'
+  result: passed
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  digests:
+    sec-04-05-funk-und-seenotrettung: sha256:e3884d5270ac01cf
+  report: editorial/gemeinsame-grundlagen-2026-12-07.md
+  note: Gezielt überarbeiteten Abschnitt vollständig manuell gelesen; Zeiten, Quellenumfang und Fachbegriffe abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-05-03-steuern-und-abgaben
+  date: '2026-12-07'
+  result: passed
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  digests:
+    sec-05-03-steuern-und-abgaben: sha256:f18be0ec4a4b8165
+  report: editorial/gemeinsame-grundlagen-2026-12-07.md
+  note: Gezielt überarbeiteten Abschnitt vollständig manuell gelesen; Zeiten, Quellenumfang und Fachbegriffe abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-004
+  kind: proofreading
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-07'
+  result: passed
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:e2b31d65d4ba6267
+  report: editorial/gemeinsame-grundlagen-2026-12-07.md
+  note: Gezielt überarbeiteten Abschnitt vollständig manuell gelesen; Zeiten, Quellenumfang und Fachbegriffe abgeglichen. Keine automatische Grammatikprüfung.
+- id: pr-005
+  kind: analysis:fact_check
+  scope:
+  - book
+  date: '2026-12-07'
+  result: incomplete
+  commit: 43932c10f7592f238f1c2c57332b46cc1f68d28f
+  digests:
+    sec-01-01-ueberblick: sha256:fdc774efaba89914
+    sec-01-02-grundlage-und-stand: sha256:8781a5ba5651d973
+    sec-01-03-einheiten-und-richtungen: sha256:17fb73c0e973ba66
+    sec-01-04-ortsnamen: sha256:af0ea5ea83a6b77f
+    sec-01-05-was-das-buch-nicht-beschreibt: sha256:68d7f14551b10080
+    sec-01-06-nicht-zur-navigation: sha256:6372da33ca34df52
+    sec-02-01-wind-ueber-das-jahr: sha256:60f14a034db7dc88
+    sec-02-02-levante: sha256:1921d3d86727c40a
+    sec-02-03-tramontana-und-mistral: sha256:d510efa2d1c5ebbc
+    sec-02-04-wetterumschwuenge-und-unwetter: sha256:728c93d3bf4a762b
+    sec-03-01-stroemung: sha256:062fcd95a14198df
+    sec-03-02-gezeiten-und-wasserstand: sha256:906c240b0f53d551
+    sec-03-03-seegang: sha256:0b6661b5dab19e83
+    sec-03-04-ebrodelta: sha256:d5f356c7fbece99d
+    sec-04-01-betonnung: sha256:fb0040b8b068b235
+    sec-04-02-wichtige-leuchtfeuer: sha256:1d5c4d41cb2ec0dd
+    sec-04-03-seekarten-und-bekanntmachungen: sha256:cbf0e2041e8f09fb
+    sec-04-04-wetterberichte: sha256:8bd39218bca5a7ee
+    sec-04-05-funk-und-seenotrettung: sha256:e3884d5270ac01cf
+    sec-05-01-einreise-und-papiere: sha256:e2b31d65d4ba6267
+    sec-05-02-versicherung: sha256:5e31c2cb9cc80bce
+    sec-05-03-steuern-und-abgaben: sha256:f18be0ec4a4b8165
+    sec-05-04-haefen-und-liegeplaetze: sha256:879e41fe57134281
+    sec-06-01-meeresschutzgebiete: sha256:6039ed7f767628cb
+    sec-06-02-seegras: sha256:760154af226ac626
+    sec-06-03-sperrgebiete: sha256:52b2d5b228ad33d9
+  report: editorial/gemeinsame-grundlagen-2026-12-07.md
+  note: Gezielter gemeinsamer Grundlagenabgleich in4Abschnitten; übrige22Abschnitte nicht vollständig neu geprüft. Vier dokumentierte Restbefunde, keine vollständige Gesamtinventur.
+  notes: 4

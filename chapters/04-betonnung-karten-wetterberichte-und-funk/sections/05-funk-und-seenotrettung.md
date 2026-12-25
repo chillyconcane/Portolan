@@ -5,7 +5,7 @@ title: Funk und Seenotrettung
 status: revision
 fact_check: requested
 approvals:
-  writing: false
+  writing: true
   section: false
 ---
 
@@ -17,7 +17,7 @@ Der Abschnitt nennt Seenotleitstellen, Notrufwege und die Verkehrstrennungsgebie
 
 ## Kurzbeschreibung
 
-IALA-Region A, spanische Seekarten, Wetterberichte, Küstenfunkstellen und Salvamento Marítimo.
+Not-/Anrufsprechfunk, DSC und Hafenfunk getrennt; vollständiger aktueller SAR-Plan bleibt offen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -31,6 +31,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Für Notfälle auf See ist Salvamento Marítimo zuständig. Die AEMET nennt an dieser Küste Leitstellen in Cartagena, Valencia, Tarragona und Barcelona. Die Leitstellen hören auf UKW-Kanal 16 und DSC-Kanal 70. Als Notrufnummer von Salvamento Marítimo gilt 900 202 202 (so auch die balearische Hafenbehörde, Stand 2022), außerdem die europäische Notrufnummer 112.
 
-Häfen und Marinas rufen auf UKW Kanal 9 oder auf einem eigenen Kanal; die Angaben stehen in den Hafenkapiteln.
+Wetterfunk der Küstenfunkstellen, Verkehrsdienste, Seenotrettung und Hafenfunk sind verschiedene Dienste. Die in Abschnitt 4.4 genannten Wetterfunkkanäle dürfen deshalb nicht als allgemeine Arbeitskanäle der Rettungsleitstellen verwendet werden. Die Auswahl der zuständigen Stelle und aktuelle Erreichbarkeit sind vor der Reise für das befahrene Seegebiet abzugleichen. Ein vollständiger heutiger SAR-Stations- und Betriebsplan der gesamten Ostküste ist hier noch nicht bestätigt.
 
 An dieser Küste liegen die von der IMO angenommenen Verkehrstrennungsgebiete vor Cabo de Palos und vor Cabo de la Nao sowie ein staatliches Verkehrstrennungsgebiet in der Ansteuerung von Castellón; weiter südlich liegen die vor Cabo de Gata und in der Straße von Gibraltar. Yachten queren die Fahrspuren auf kürzestem Weg und hören auf Kanal 16 mit.

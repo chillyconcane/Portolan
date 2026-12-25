@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet.'
-  description: 'Aufbau, Reihenfolge der Kapitel, Vorlage Pub. 131 von 2011 und wie geprüfte Angaben gekennzeichnet sind. Levante und Garbí, Mistral und Tramontana im Golf von Roses, Gewitter und Starkregen im Herbst. Nordostwärts setzender Küstenstrom, Seegang bei Levante, Wellenbrecher und Barren vor flachen Küsten. IALA-Region A, spanische Seekarten, Wetterberichte, Küstenfunkstellen und Salvamento Marítimo. Papiere, Befähigungsnachweise, Steuern und Abgaben, Regeln für Ankern und Liegeplätze. Hafensperrgebiete, Meeresschutzgebiete wie Columbretes, Illes Medes und Cap de Creus, Seegraswiesen.'
+  description_short: 'Grundlagen der spanischen Ostküste mit Wetter, Strömung, Navigation, Formalitäten und Schutzgebieten.'
+  description: 'Grundlagen für die spanische Mittelmeerküste von Cabo de Palos bis zur französischen Grenze. Wind und Wetter, Strömung und Seegang werden im Zusammenhang mit der offenen Küste und ihren Hafenzufahrten erläutert. Karten, Wetterberichte und Küstenfunk ergänzen die Kapitel zu spanischen Formalitäten und Sperr- und Schutzgebieten. Die Regionalbände beschreiben die einzelnen Küsten, Häfen, Ankerplätze und Ansteuerungen.'
   target_audience: 'Skipper, die einen Törn an der spanischen Mittelmeerküste zwischen Cabo de Palos und der französischen Grenze selbst planen und verantworten, auch als Überführung entlang der Küste. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -79,6 +79,11 @@ typesetting:
   toc_depth: 1
 structure:
   subsections: true
+  front_matter:
+  - id: mat-vorwort
+    kind: foreword
+    title: Vorwort
+    path: matter/vorwort.md
   chapters:
   - id: ch-01-zum-gebrauch-des-buchs
     public: true

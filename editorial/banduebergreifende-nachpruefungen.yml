@@ -1,7 +1,7 @@
-bericht: editorial/banduebergreifende-nachpruefungen.md
+bericht: editorial/gemeinsame-grundlagen-2026-12-07.md
 befunde:
 - id: b-001
-  abschnitt: book
+  abschnitt: sec-05-01-einreise-und-papiere
   art: fakt
   schweregrad: wesentlich
   befund: '[np-20261207-eu-grundlagen] Gemeinsame EU-Zoll- und Schengen-Grundlagen: Betroffenheit und
@@ -13,7 +13,7 @@ befunde:
   status: erledigt
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen; Ergebnis E1 24.12.2026 siehe editorial/banduebergreifende-nachpruefungen.md#e1--eu-zoll--und-schengen-grundlagen-ergebnis-24122026
 - id: b-002
-  abschnitt: book
+  abschnitt: sec-04-04-wetterberichte
   art: fakt
   schweregrad: wesentlich
   befund: '[np-20261207-spanien-wetterfunk] Spanischer Wetterfunk und NAVTEX: Prüfen, ob Funkkennungen,
@@ -24,7 +24,7 @@ befunde:
   status: offen
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-spanien-wetterfunk
 - id: b-003
-  abschnitt: book
+  abschnitt: sec-05-01-einreise-und-papiere
   art: fakt
   schweregrad: wesentlich
   befund: '[np-20261207-gibraltar-phasen] Gibraltar: Abkommens- und Zollphasen für Yachtfahrten: Zuerst
@@ -34,3 +34,33 @@ befunde:
   richtung: 'Zentrale Prüfung 24.12.2026 (Q2). Der Band enthält nur eine beiläufige Gibraltar-Aussage ohne Aussage zu Abkommens- oder Zollphase; kein Widerspruch zum zentralen Stand. Verweis: Band Costa del Sol, Grundlagen, Abschnitt 5.5 Gibraltar. Offene Phasenfrage dort geführt.'
   status: erledigt
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-gibraltar-phasen
+- id: b-004
+  abschnitt: sec-05-01-einreise-und-papiere
+  art: fakt
+  schweregrad: wesentlich
+  befund: 'Örtliche Privatyacht-Grenzabfertigung der Ostküste noch nicht vollständig bestätigt: zugelassener
+    Anlauf, Einreichungskanal, zuständige Stelle und Verkehrsstunden.'
+  richtung: Mit den zuständigen Hafen-/Grenzstellen für die behandelten Fälle belegen. Keine Behördennachricht
+    aus diesem Auftrag ableiten.
+  status: offen
+  quelle: editorial/gemeinsame-grundlagen-2026-12-07.md
+- id: b-005
+  abschnitt: sec-04-05-funk-und-seenotrettung
+  art: fakt
+  schweregrad: wesentlich
+  befund: Vollständiger heutiger SAR-Stations-/Betriebsplan der gesamten Ostküste nicht bestätigt. Wetterfunkplan
+    schließt diese Lücke nicht.
+  richtung: Aktuelle dienstbezogene Zuständigkeiten/Arbeitskanäle/Betriebsdaten gezielt amtlich nachprüfen.
+  status: offen
+  quelle: editorial/gemeinsame-grundlagen-2026-12-07.md
+- id: b-006
+  abschnitt: book
+  art: buchweit
+  schweregrad: wesentlich
+  befund: 'Vollständige Erstprüfung des Grundlagenbands ausstehend: übrige22Abschnitte einschließlich
+    Versicherung, restlicher Kapitelzusammenhang und weitere sichtbare Quellenlisten noch nicht vollständig
+    bearbeitet.'
+  richtung: Band abschnittsweise nach dem Serienarbeitsplan weiterbearbeiten. Diese Befundliste ist keine
+    vollständige Inventur aller noch möglichen Fachlücken.
+  status: offen
+  quelle: editorial/gemeinsame-grundlagen-2026-12-07.md
