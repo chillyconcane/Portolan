@@ -1,0 +1,126 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-latsi-polis-und-agios-georgios
+  - sec-01-03-paphos
+  - sec-01-04-limassol-und-st-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-zygi
+  - sec-02-03-larnaca
+  - sec-02-04-agia-napa-paralimni-und-protaras
+  - sec-02-05-kap-greco-und-blue-lagoon
+  - sec-03-01-ueberblick
+  - sec-03-02-famagusta
+  - sec-03-03-bogaz-und-salamis
+  - sec-03-04-karpaz-gate-und-esentepe
+  - sec-03-05-kyrenia
+  - sec-03-06-morphou-bucht
+  date: '2026-12-25'
+  result: passed
+  time: '15:27'
+  commit: 5300bc2ead3e88c7803a6fd5fa9f2bc6e5726829
+  digests:
+    sec-01-01-ueberblick: sha256:2d44b283b72551fc
+    sec-01-02-latsi-polis-und-agios-georgios: sha256:a9a43a34a4b53be2
+    sec-01-03-paphos: sha256:c793a66977b8961d
+    sec-01-04-limassol-und-st-raphael: sha256:e7b1332a09bd17cc
+    sec-02-01-ueberblick: sha256:40949174b3bf4e8a
+    sec-02-02-zygi: sha256:be7b130ebf70ded0
+    sec-02-03-larnaca: sha256:4b5461edb31ce1eb
+    sec-02-04-agia-napa-paralimni-und-protaras: sha256:27c93d7645aba370
+    sec-02-05-kap-greco-und-blue-lagoon: sha256:5805b51e0b9f3a85
+    sec-03-01-ueberblick: sha256:161d369569be85d4
+    sec-03-02-famagusta: sha256:9bff77fe37c33b5b
+    sec-03-03-bogaz-und-salamis: sha256:92d61b676a3c0eb4
+    sec-03-04-karpaz-gate-und-esentepe: sha256:55205ab6e523b8f5
+    sec-03-05-kyrenia: sha256:f47486233001c005
+    sec-03-06-morphou-bucht: sha256:8db068ed2cec20ab
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-latsi-polis-und-agios-georgios
+  - sec-01-03-paphos
+  - sec-01-04-limassol-und-st-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-zygi
+  - sec-02-03-larnaca
+  - sec-02-04-agia-napa-paralimni-und-protaras
+  - sec-02-05-kap-greco-und-blue-lagoon
+  - sec-03-01-ueberblick
+  - sec-03-02-famagusta
+  - sec-03-03-bogaz-und-salamis
+  - sec-03-04-karpaz-gate-und-esentepe
+  - sec-03-05-kyrenia
+  - sec-03-06-morphou-bucht
+  date: '2026-12-25'
+  result: passed
+  time: '15:27'
+  commit: 5300bc2ead3e88c7803a6fd5fa9f2bc6e5726829
+  digests:
+    sec-01-01-ueberblick: sha256:2d44b283b72551fc
+    sec-01-02-latsi-polis-und-agios-georgios: sha256:a9a43a34a4b53be2
+    sec-01-03-paphos: sha256:c793a66977b8961d
+    sec-01-04-limassol-und-st-raphael: sha256:e7b1332a09bd17cc
+    sec-02-01-ueberblick: sha256:40949174b3bf4e8a
+    sec-02-02-zygi: sha256:be7b130ebf70ded0
+    sec-02-03-larnaca: sha256:4b5461edb31ce1eb
+    sec-02-04-agia-napa-paralimni-und-protaras: sha256:27c93d7645aba370
+    sec-02-05-kap-greco-und-blue-lagoon: sha256:5805b51e0b9f3a85
+    sec-03-01-ueberblick: sha256:161d369569be85d4
+    sec-03-02-famagusta: sha256:9bff77fe37c33b5b
+    sec-03-03-bogaz-und-salamis: sha256:92d61b676a3c0eb4
+    sec-03-04-karpaz-gate-und-esentepe: sha256:55205ab6e523b8f5
+    sec-03-05-kyrenia: sha256:f47486233001c005
+    sec-03-06-morphou-bucht: sha256:8db068ed2cec20ab
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-latsi-polis-und-agios-georgios
+  - sec-01-03-paphos
+  - sec-01-04-limassol-und-st-raphael
+  - sec-02-01-ueberblick
+  - sec-02-02-zygi
+  - sec-02-03-larnaca
+  - sec-02-04-agia-napa-paralimni-und-protaras
+  - sec-02-05-kap-greco-und-blue-lagoon
+  - sec-03-01-ueberblick
+  - sec-03-02-famagusta
+  - sec-03-03-bogaz-und-salamis
+  - sec-03-04-karpaz-gate-und-esentepe
+  - sec-03-05-kyrenia
+  - sec-03-06-morphou-bucht
+  date: '2026-12-25'
+  result: passed
+  time: '15:27'
+  commit: 5300bc2ead3e88c7803a6fd5fa9f2bc6e5726829
+  digests:
+    sec-01-01-ueberblick: sha256:2d44b283b72551fc
+    sec-01-02-latsi-polis-und-agios-georgios: sha256:a9a43a34a4b53be2
+    sec-01-03-paphos: sha256:c793a66977b8961d
+    sec-01-04-limassol-und-st-raphael: sha256:e7b1332a09bd17cc
+    sec-02-01-ueberblick: sha256:40949174b3bf4e8a
+    sec-02-02-zygi: sha256:be7b130ebf70ded0
+    sec-02-03-larnaca: sha256:4b5461edb31ce1eb
+    sec-02-04-agia-napa-paralimni-und-protaras: sha256:27c93d7645aba370
+    sec-02-05-kap-greco-und-blue-lagoon: sha256:5805b51e0b9f3a85
+    sec-03-01-ueberblick: sha256:161d369569be85d4
+    sec-03-02-famagusta: sha256:9bff77fe37c33b5b
+    sec-03-03-bogaz-und-salamis: sha256:92d61b676a3c0eb4
+    sec-03-04-karpaz-gate-und-esentepe: sha256:55205ab6e523b8f5
+    sec-03-05-kyrenia: sha256:f47486233001c005
+    sec-03-06-morphou-bucht: sha256:8db068ed2cec20ab
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

@@ -2,11 +2,11 @@
 id: sec-01-04-limassol-und-st-raphael
 number: '1.4'
 title: "Limassol und St Raphael"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Limassol und St Raphael
 

@@ -2,11 +2,11 @@
 id: sec-02-04-agia-napa-paralimni-und-protaras
 number: '2.4'
 title: "Agia Napa, Paralimni und Protaras"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Agia Napa, Paralimni und Protaras
 

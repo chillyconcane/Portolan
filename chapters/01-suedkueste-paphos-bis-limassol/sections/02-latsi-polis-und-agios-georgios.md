@@ -2,11 +2,11 @@
 id: sec-01-02-latsi-polis-und-agios-georgios
 number: '1.2'
 title: "Latsi, Polis und Agios Georgios Pegeias"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Latsi, Polis und Agios Georgios Pegeias
 

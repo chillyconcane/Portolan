@@ -2,11 +2,11 @@
 id: sec-02-05-kap-greco-und-blue-lagoon
 number: '2.5'
 title: "Kap Greco und Blue Lagoon"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Kap Greco und Blue Lagoon
 

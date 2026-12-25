@@ -2,11 +2,11 @@
 id: sec-03-04-karpaz-gate-und-esentepe
 number: '3.4'
 title: "Karpaz Gate und Esentepe"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.4 Karpaz Gate und Esentepe
 
