@@ -2,11 +2,11 @@
 id: sec-02-04-ost-und-suedostwind
 number: '2.4'
 title: Ost- und Südostwind
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.4 Ost- und Südostwind

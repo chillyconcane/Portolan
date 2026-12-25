@@ -2,11 +2,11 @@
 id: sec-04-04-verkehrsdienste-und-funk
 number: '4.4'
 title: Verkehrsdienste und Funk
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.4 Verkehrsdienste und Funk

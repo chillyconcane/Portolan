@@ -2,11 +2,11 @@
 id: sec-06-06-kuenstliche-riffe-und-fischgruende
 number: '6.6'
 title: Künstliche Riffe und Fischgründe
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.6 Künstliche Riffe und Fischgründe

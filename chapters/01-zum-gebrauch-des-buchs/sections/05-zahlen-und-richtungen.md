@@ -2,11 +2,11 @@
 id: sec-01-05-zahlen-und-richtungen
 number: '1.5'
 title: Zahlen und Richtungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 1.5 Zahlen und Richtungen

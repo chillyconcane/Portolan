@@ -2,11 +2,11 @@
 id: sec-02-06-etang-de-berre
 number: '2.6'
 title: Étang de Berre
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.6 Étang de Berre

@@ -2,11 +2,11 @@
 id: sec-06-07-militaerische-gebiete
 number: '6.7'
 title: Militärische Gebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.7 Militärische Gebiete

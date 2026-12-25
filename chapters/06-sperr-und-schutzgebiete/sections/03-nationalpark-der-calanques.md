@@ -2,11 +2,11 @@
 id: sec-06-03-nationalpark-der-calanques
 number: '6.3'
 title: Nationalpark der Calanques
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.3 Nationalpark der Calanques

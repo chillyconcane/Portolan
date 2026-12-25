@@ -2,11 +2,11 @@
 id: sec-02-03-tramontane
 number: '2.3'
 title: Tramontane
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.3 Tramontane

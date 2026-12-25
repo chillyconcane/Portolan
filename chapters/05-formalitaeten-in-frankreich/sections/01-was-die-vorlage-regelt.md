@@ -2,11 +2,11 @@
 id: sec-05-01-was-die-vorlage-regelt
 number: '5.1'
 title: Einreise, Zoll und Papiere
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.1 Einreise, Zoll und Papiere
@@ -53,6 +53,6 @@ Eine Haftpflichtversicherung für Sportboote ist in Frankreich nach Service-Publ
 
 #### Gebühren und Kanalvignette
 
-Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die Häfen des Languedoc und der Provence ist nicht belegt (Stand 12/2026), die Regionalbände nennen Preise nur, wo eine Betreiberseite sie liefert.
+Die Liegeplatzgebühren legt jeder Hafen in einer eigenen Tarifliste fest; eine Übersicht für die Häfen des Languedoc und der Provence ist nicht belegt (Stand 12/2026). Die Regionalbände nennen Preise nur, wo eine Betreiberseite sie liefert.
 
 Wer über den Canal du Rhône à Sète oder den Canal du Midi ins Binnenland fährt, braucht die Navigationsgebühr (Vignette) der Wasserstraßenverwaltung VNF. Es gibt Tarife für einen Tag, sieben Tage, 30 aufeinanderfolgende Tage und das Jahr; der Preis ergibt sich aus der Bootslänge. Nach dem VNF-Tarif ab 1. Januar 2026 kostet für Boote von 8 m bis unter 11 m Länge der Tag 4,00 Euro je Meter plus 20,60 Euro, die Woche 5,10 Euro je Meter plus 28,00 Euro, 30 Tage 9,30 Euro je Meter plus 48,20 Euro und das Jahr 10,60 Euro je Meter plus 237,70 Euro. Für ein 10-m-Boot sind das 60,60 Euro, 79,00 Euro, 141,20 Euro und 343,70 Euro. Für kürzere und längere Boote gelten andere Festbeträge; der Tarif von VNF nennt sie. Die Vignette ist von außen sichtbar anzubringen. Die Regeln zum Mastlegen und zur Durchfahrtshöhe auf beiden Kanälen sind nicht belegt (Stand 12/2026); sie sind vor der Einfahrt bei VNF zu erfragen.
