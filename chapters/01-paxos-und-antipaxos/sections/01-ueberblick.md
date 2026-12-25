@@ -1,22 +1,22 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: 'Paxos: Küstenbild und Gefahren'
-status: revision
+title: Paxos mit Gaios und Lakka
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 1.1 Paxos: Küstenbild und Gefahren
+# 1.1 Paxos mit Gaios und Lakka
 
 ## Ziel des Abschnitts
 
-Der Abschnitt zeigt, wie sich Paxos von See aus darstellt: Lage vor dem Festland, Küstenform, auffällige Landmarken, das Feuer am Nordkap und das vorgelagerte Riff Panagia.
+Der Abschnitt zeigt, wie sich Paxos von See aus darstellt: Lage vor dem Festland, Küstenform, auffällige Landmarken, das vorgelagerte Riff Panagia sowie die Zufahrten nach Lakka und Gaios mit ihren Feuern.
 
 ## Kurzbeschreibung
 
-Lage, Küste, Landmarken und Gefahren von Paxos.
+Lage, Küste und Gefahren von Paxos, Lakka und Gaios.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -26,4 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Paxos liegt etwa 8,5 sm vor der Festlandküste. Die Insel wirkt überwiegend flach, erreicht im Inneren jedoch 230 m; dort nennt die NGA einen auffälligen Funkmast. Die Westküste besitzt steile weiße Kliffs. Gaios liegt an der Ostseite, das Nordkap Lakka trägt ein Feuer. Rund 2,5 sm nordöstlich des Südendes liegt das isolierte Riff Panagia, von flachen Stellen eingefasst; die Quelle nennt eine geringste Tiefe von nur 1 m. Es ist die einzige abgesetzte Gefahr dieser Umgebung.
+Paxos (39°12′N 20°11′E) liegt etwa 8,5 sm vor der Festlandküste von Epirus. Die Insel ist überwiegend flach und steigt nur in der Mitte auf 230 m; dort steht ein auffälliger Funkmast. Die Küsten fallen steil ab, an der Westseite mit hohen weißen Kliffs. Von der Ostseite laufen Unterwasserkabel seewärts; ihre Lage zeigt die Seekarte.
+
+### Riff Panagia
+
+Etwa 2,5 sm nordöstlich der Südspitze liegt das Riff Panagia (Madonna) mit nur 1 m geringster Tiefe, von flachen Stellen eingefasst. Es ist die einzige abgesetzte Gefahr um die Insel; wer zwischen Paxos und dem Festland fährt, hält gut frei.
+
+### Lakka
+
+Kap Lakka ist die Nordspitze von Paxos. Auf einem 10 m hohen Bauwerk steht das Feuer Fl(3)W 24 s, Feuerhöhe 64 m, Tragweite 20 sm (Stand 2025). Dicht nordnordwestlich von Kap Strepounda ist seit 2008 eine Fläche für Wasserflugzeuge eingerichtet; dort ankert man nicht. Hafen, Ankerplatz und Liegeplätze in der Bucht von Lakka sind nicht belegt (Stand 12/2026).
+
+### Gaios
+
+Der Hauptort Gaios liegt an der Ostseite der Insel hinter dem Inselchen Panagia. Die Zufahrt ist befeuert (alle Stand 2025): Panagia Fl.WR 5 s, Feuerhöhe 26 m, Tragweite weiß 10 sm, rot 8 sm; Kap Kiavari Fl.G 3 s, Kap Agios Nikolaos Fl.R 2 s, Kopf des Nordwellenbrechers Fl.G 2 s, Nordeinfahrt am Kai F.G, Nordwestspitze des Inselchens Fl.R 3 s, alle mit 7 bis 11 m Feuerhöhe und 3 sm Tragweite. Tiefen, Liegeplätze und Versorgung im Hafen sind nicht belegt (Stand 12/2026).

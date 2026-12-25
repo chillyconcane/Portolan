@@ -1,14 +1,14 @@
 ---
 id: sec-02-02-strom-und-hafen
 number: '2.2'
-title: Strom und Hafen
-status: revision
+title: Strom und Hafen von Preveza
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 2.2 Strom und Hafen
+# 2.2 Strom und Hafen von Preveza
 
 ## Ziel des Abschnitts
 
@@ -26,4 +26,16 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Der Strom in der Straße von Preveza ist trotz überwiegenden Gezeiteneinflusses unregelmäßig und stark. Auslaufender Strom erreicht zusammen mit Nordwind laut NGA bis 3,5 kn. Er folgt im mittleren Teil der Fahrwasserachse, dreht aber an den beiden Enden mit dem Verlauf der Fahrrinne. Dadurch wechselt die seitliche Stromwirkung während der Passage. Preveza liegt an der Westseite der inneren Bucht; das weiße Fort Aktion steht auf der Ostseite der Fahrrinne. Vor den Handelskais nennt der Quellenstand Wassertiefen von 4 bis 13 m. Im Hafen, rund 0,2 sm vor der Ortsmitte, nennt die NGA einen Ankergrund auf 12 m Schlick. Kabel und Leitungen queren die Straße; in der Nähe der Kabel und Leitungen ist Ankern untersagt.
+### Strom
+
+Der Strom in der Straße von Preveza ist überwiegend Gezeitenstrom, läuft aber unregelmäßig und kräftig. Der auslaufende Strom erreicht bei Nordwind bis 3,5 kn. Im mittleren Teil setzt er längs der Fahrwasserachse, am Westende nach Ost und West, am Ostende nach Nordost und Südwest. Wer mit dem Strom an Backbord einläuft, hat ihn beim Verlassen der Straße an Steuerbord und umgekehrt. Mehr zu Strom und Wasserstand steht in den Reviergrundlagen, Abschnitt 3.5.
+
+### Preveza
+
+Die kleine Stadt Preveza (38°57′N 20°45′E) liegt an der Westseite der Bucht am inneren Ende der Straße. Ein abgewinkelter Wellenbrecher schützt den kleinen Hafen vor der Stadt. Das weiße Fort Aktion steht auffällig an der Ostseite des Fahrwassers, 1,4 sm nordöstlich von Kap Skilla; im Nordteil der Stadt, 1 sm nordnordwestlich davon, fällt das Fort Agios Georgios mit hohen Gebäuden auf.
+
+Die Handelsschifffahrt nutzt vier Piers von 100 bis 250 m Länge mit 4 bis 13 m Wassertiefe, für Schiffe bis 165 m Länge und 8,5 m Tiefgang. Die Westmole zeigt Fl.R 2 s, Feuerhöhe 7 m, Tragweite 3 sm, die Ostmole Fl.G 3 s, Feuerhöhe 6 m, Tragweite 4 sm (Stand 2025). Im Hafen ankert man etwa 0,2 sm vor der Ortsmitte auf 12 m Schlick. Liegeplätze für Yachten, Marina und Versorgung sind nicht belegt (Stand 12/2026).
+
+### Kabel und Leitungen
+
+Mehrere Unterwasserkabel und Rohrleitungen queren die Straße; in ihrer Nähe ist Ankern verboten.
