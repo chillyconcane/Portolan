@@ -8,8 +8,8 @@ project:
   language: de
   translations_planned: []
   description_short: 'Der Saronische Golf: Hydra, Poros, Methana, Epidavros, Ägina, Angistri, Piräus, Kap Sounion, Vouliagmeni, Salamis und Elefsina, mit Feuern, Ankerplätzen, Verkehrsregeln und Sperrgebieten.'
-  description: 'Der Saronische Golf ist das dichteste Fahrtgebiet Griechenlands. Der Band führt von Hydra mit seinem engen Hafen über die Naturhäfen von Poros und die Vulkanhalbinsel Methana nach Ägina und durch die Engen um Moni und Angistri, dann an Piräus, Psittalia und dem Verkehrstrennungsgebiet vorbei an die attische Küste bis Kap Sounion und schließlich um Salamis in den Golf von Elefsina. Feuer, Sperrgebiete und Durchfahrtsregeln tragen ihren Stand.'
-  target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
+  description: 'Der Saronische Golf ist das dichteste Fahrtgebiet Griechenlands. Der Band führt von Hydra mit seinem engen Hafen und der Insel Dokos über die Naturhäfen von Poros, die Vulkanhalbinsel Methana und den Golf von Epidavros nach Ägina und durch die Engen um Moni und Angistri, dann an Piräus, Psittalia und dem Verkehrstrennungsgebiet vorbei an die attische Küste bis Kap Sounion und schließlich um Salamis in den Golf von Elefsina. Feuer, Sperrgebiete und Durchfahrtsregeln sind mit ihrem Stand angegeben.'
+  target_audience: 'Skipper, die einen Törn im Saronischen Golf selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
   current_edition: 0

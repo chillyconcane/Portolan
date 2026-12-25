@@ -64,11 +64,7 @@ Kap Kolias mit kleiner Kapelle liegt 5,2 sm nordwestlich von Kap Kavouri. **Eine
 
 ### Faliro
 
-Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Piräus-Halbinsel. An ihrer Küste und in den Buchten bis Kap Kolias liegen mehrere durch Wellenbrecher geschützte Bootshäfen und Yachtmarinen; ihre Einfahrtsfeuer stehen im folgenden Eintrag.
-
-### Faliro bis Voula – Häfen und Feuer
-
-Am Küstenbogen zwischen Piräus und Kap Kolias liegen mehrere kleine Bootshäfen und Yachtmarinen (Pub. 132, 2026, Abschn. 13.13); die Seehandbücher nennen sie nur zusammen. Die Feuer der Einfahrten führt das Verzeichnis einzeln (Pub. 113, November 2025, Nr. 15536 bis 15586):
+Die große Bucht Faliro (Ormos Falirou) öffnet sich 1 sm östlich der Piräus-Halbinsel. An ihrer Küste und in den Buchten bis Kap Kolias liegen mehrere durch Wellenbrecher geschützte Bootshäfen und Yachtmarinen bis Voula; das Seehandbuch nennt sie nur zusammen (Pub. 132, 2026, Abschn. 13.13). Die Feuer der Einfahrten führt das Verzeichnis einzeln (Pub. 113, November 2025, Nr. 15536 bis 15586):
 
 - Limin Zeas: Südmole Fl(2)R 6 s, 9 m, 7 sm; Nordmole Fl(2)G 6 s, 8 m, 4 sm.
 - Limin Mounikhias (Mikrolimano): Nordmole Fl.G 3 s, 9 m, 6 sm; Südmole Iso.R 2 s, 10 m, 8 sm.
@@ -79,4 +75,4 @@ Am Küstenbogen zwischen Piräus und Kap Kolias liegen mehrere kleine Bootshäfe
 - Olympisches Segelzentrum: Einfahrt Fl.G 4 s, 11 m, 3 sm.
 - Voula: Molenkopf F.R, 8 m, 3 sm.
 
-Liegeplätze, Tiefen und Gebühren der einzelnen Marinen stehen in diesen Quellen nicht; sie sind beim Betreiber zu erfragen.
+Liegeplätze, Tiefen und Gebühren der einzelnen Marinen stehen in diesen Quellen nicht; sie sind beim Betreiber zu erfragen. Einen Yachthafen in der Bucht Vouliagmeni beschreiben die Quellen nicht; er ist nicht belegt (Stand 12/2026).

@@ -38,7 +38,11 @@ Kap Plakakia (37°45,7′N 23°25,1′E), die Nordwestspitze der Insel, zeigt Fl
 
 ### Stadt Ägina
 
-Die Stadt Ägina mit mehreren auffälligen Gebäuden und einer Kathedrale liegt 1,2 sm südsüdöstlich von Kap Plakakia. Der kleine Hafen davor ist durch Wellenbrecher geschützt und hat an den Kais bis 3,7 m; ihn nutzen Yachten, Fischer und örtliche Fähren. Der Hafen hört UKW-Kanal 12 und 19 ab. Ein Revierführer nennt am Nordkai nur 2 bis 2,5 m, am Südkai 5 bis 6 m am Westende und kaum mehr als 1 m am Ostende, dazu eine kleine Marina mit Stegen hinter einem abgesetzten Wellenbrecher (Fremdangabe nach der PredictWind-Marinaliste); das widerspricht den 3,7 m des Seehandbuchs. Heckmooring mit Anker, Abstand zur Kaimauer wegen des Fährschwells; amtliche Liegeplatzangaben nicht belegt (Stand 12/2026). Der Kopf der Nordmole zeigt Fl.W 5 s, 7 m, 7 sm, nahe ihrer Wurzel steht F.R, 7 m, 4 sm, der Kopf der Südostmole zeigt F.G, 7 m, 3 sm (Stand 2025). Vor der Stadt kann man ankern, **muss dabei aber die Seekabel in der Seekarte beachten**. Die Reede ist wetteroffen.
+Die Stadt Ägina mit mehreren auffälligen Gebäuden und einer Kathedrale liegt 1,2 sm südsüdöstlich von Kap Plakakia. Der kleine Hafen davor ist durch Wellenbrecher geschützt und hat an den Kais bis 3,7 m; ihn nutzen Yachten, Fischer und örtliche Fähren. Der Hafen hört UKW-Kanal 12 und 19 ab.
+
+Ein Revierführer nennt am Nordkai nur 2 bis 2,5 m, am Südkai 5 bis 6 m am Westende und kaum mehr als 1 m am Ostende, dazu eine kleine Marina mit Stegen hinter einem abgesetzten Wellenbrecher (Fremdangabe nach der PredictWind-Marinaliste); das widerspricht den 3,7 m des Seehandbuchs. Heckmooring mit Anker, Abstand zur Kaimauer wegen des Fährschwells; amtliche Liegeplatzangaben nicht belegt (Stand 12/2026).
+
+Der Kopf der Nordmole zeigt Fl.W 5 s, 7 m, 7 sm, nahe ihrer Wurzel steht F.R, 7 m, 4 sm, der Kopf der Südostmole zeigt F.G, 7 m, 3 sm (Stand 2025). Vor der Stadt kann man ankern, **muss dabei aber die Seekabel in der Seekarte beachten**. Die Reede ist wetteroffen.
 
 ### Marathonas-Bucht
 
