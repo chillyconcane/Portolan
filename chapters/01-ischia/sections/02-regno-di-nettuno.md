@@ -2,11 +2,11 @@
 id: sec-01-02-regno-di-nettuno
 number: '1.2'
 title: Regno di Nettuno
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Regno di Nettuno
 
@@ -32,12 +32,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Ischia, Procida und Vivara liegen im Meeresschutzgebiet Regno di Nettuno. Es ist in Zonen geteilt, für die jeweils eigene Regeln und Beschränkungen gelten; Auskunft geben die örtlichen Behörden. Die Verwaltung vergibt in einem eigenen Verfahren Anker- und Fischereiberechtigungen. Ob man an einer Stelle ankern darf, hängt deshalb von der Zone und der Fahrzeugkategorie ab, nicht allein vom Grund.
 
-Fahrzeuge über 500 BRZ dürfen sich dem Schutzgebiet nicht auf weniger als 2 sm nähern (Stand 2026). Für Sportboote unter dieser Größe gelten Zonenplan und Reglement des Schutzgebiets.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Fahrzeuge ab 500 BRZ dürfen sich dem Schutzgebiet nicht auf weniger als 2 sm nähern (Stand 2026). Für Sportboote unter dieser Größe gelten Zonenplan und Reglement des Schutzgebiets.
 
 ### Zonen
 
-Zone A, ohne jeden Zugang, umfasst den Küstenstreifen vor der Westseite von Vivara und die Secca della Catena zwischen Ischia und Procida. Die Zonen B n.t. mit den Formiche di Vivara und Punta Sant'Angelo sind Tauchgebiete ohne Zutritt für andere Fahrzeuge. Die Zone B umfasst sechs Streifen um Procida, Vivara und Ischia, darunter die Ostküste von Procida, das Banco d'Ischia und die Secca di Forio. Zone C ist das übrige Schutzgebiet; dort dürfen Yachten unter ökologischen Auflagen einlaufen und festmachen, und zwar nur an dafür bestimmten Stellen. Das Verfahren der Berechtigungen und die Grenzen in Koordinaten hat das Buch nicht ermittelt.
+Zone A, ohne jeden Zugang, umfasst den Küstenstreifen vor der Westseite von Vivara und die Secca della Catena zwischen Ischia und Procida. Die Zonen B n.t. mit den Formiche di Vivara und Punta Sant'Angelo sind Tauchgebiete ohne Zutritt für andere Fahrzeuge. Die Zone B umfasst sechs Streifen um Procida, Vivara und Ischia, darunter die Ostküste von Procida, das Banco d'Ischia und die Secca di Forio. Zone C ist das übrige Schutzgebiet; dort dürfen Yachten unter ökologischen Auflagen einlaufen und festmachen, und zwar nur an dafür bestimmten Stellen. Nach dem Erlass vom 30.7.2009 ist in den Zonen A und B n.t. das Ankern verboten, in der Zone A auch Fahren und Festmachen; in den Zonen B und C wird mit Genehmigung geankert, in der Zone C für Nichtansässige von Juni bis September mit einer Tageshöchstzahl. Bojenfelder läuft man mit höchstens 3 kn senkrecht zur Küste an, in der Zone D gilt höchstens 10 kn (siehe Grundlagenband, Abschnitt 6.2). Antragsverfahren und Zonengrenzen in Koordinaten: nicht belegt (Stand 12/2026).

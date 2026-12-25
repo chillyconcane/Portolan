@@ -2,11 +2,11 @@
 id: sec-06-02-suedkueste-faraglioni-und-marina-piccola
 number: '6.2'
 title: Südküste, Faraglioni und Marina Piccola
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Südküste, Faraglioni und Marina Piccola
 
