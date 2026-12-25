@@ -124,6 +124,11 @@ references:
   author:
   - literal: Boletín Oficial del Estado
   URL: https://www.boe.es/eli/es/l/1992/12/28/38/con
+  gw:
+    kind: norm
+    license: Amtlicher Normtext; Verwendung als bibliografischer Primärbeleg und eigenständige Paraphrase,
+      keine Übernahme redaktioneller Bearbeitungen oder Volltextkopie.
+    attribution: 'Boletín Oficial del Estado – Ley 38/1992, de Impuestos Especiales; https://www.boe.es/eli/es/l/1992/12/28/38/con'
 - id: src-nga-pub140-2025
   type: book
   title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
