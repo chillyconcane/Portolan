@@ -22,6 +22,8 @@ Aliveri-Bucht an der Nordseite des Golfs; Karavos mit kleinem Hafen hinter Welle
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen und Wiederholungstexte (Redaktionsstand, Positionshinweis) aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.9, S. 235. Feuer Pub. 113 (Nov. 2025) Nr. 16288, 16289, 16292. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Karavos und Milaki ergänzt (Yachtangaben nicht belegt, Schiffsgrößen am Zementwerk). Belege: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.9, S. 235; Feuer gegen Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 16288, 16289, 16292 geprüft, unverändert. Der Ort Aliveri bleibt ein Satz; Zusammenlegen mit Karavos ist eine Strukturfrage. Keine Freigabe.
+
 ## Manuskript
 
 ### Bucht von Aliveri
@@ -30,7 +32,7 @@ Die große Bucht von Aliveri (Ormos Aliveriou, 38°23′N 24°02′E) schneidet 
 
 ### Karavos
 
-Das Dorf Karavos steht an der Nordseite des Buchtkopfs; vor ihm liegt ein kleiner Hafen mit Kais, geschützt durch einen Wellenbrecher. Kleine Fahrzeuge bis 4 m Tiefgang können am Hauptkai festmachen. Der Kopf des Wellenbrechers zeigt Fl.R 1,5 s, 7 m, 3 sm (Stand 2025).
+Das Dorf Karavos steht an der Nordseite des Buchtkopfs; vor ihm liegt ein kleiner Hafen mit Kais, geschützt durch einen Wellenbrecher. Kleine Fahrzeuge bis 4 m Tiefgang können am Hauptkai festmachen; Gastliegeplätze und Versorgung für Yachten sind nicht belegt (Stand 12/2026). Der Kopf des Wellenbrechers zeigt Fl.R 1,5 s, 7 m, 3 sm (Stand 2025).
 
 ### Aliveri
 
@@ -38,7 +40,7 @@ Die Stadt Aliveri liegt 1 sm nördlich von Karavos.
 
 ### Milaki
 
-Das Zementwerk Milaki steht in der Südostecke der Bucht. Seine 350 m lange Pier ragt nach Westen hinaus; der Liegeplatz an der Nordseite hat 14,9 bis 18 m, der an der Südseite 13 bis 23 m. Der Pierkopf zeigt 2 F.R senkrecht, 9 m, 5 sm (Stand 2025).
+Das Zementwerk Milaki steht in der Südostecke der Bucht. Seine 350 m lange Pier ragt nach Westen hinaus; der Liegeplatz an der Nordseite hat 14,9 bis 18 m, der an der Südseite 13 bis 23 m. Abgefertigt wurden dort schon Schiffe bis 153.200 tdw und 274 m Länge. Der Pierkopf zeigt 2 F.R senkrecht, 9 m, 5 sm (Stand 2025).
 
 ### Kraftwerk Aliveri
 
