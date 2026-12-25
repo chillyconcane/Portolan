@@ -2,11 +2,11 @@
 id: sec-03-02-kanaele-zur-stadt
 number: '3.2'
 title: Kanäle zur Stadt
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.2 Kanäle zur Stadt
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Ergänzung Liegeplätze 24.12.2026 (#1639, L-04):** Geschwindigkeiten nach La Nuova Venezia, 31.07.2025 (Barcavelox ab 01.08.2025). Venezia Certosa Marina nach veneziacertosamarina.it (Anfahrt, UKW 72) und Giornale della Vela, 12.06.2025 (400 Plätze, 70 m, 7 m Tiefgang; Salone Nautico nennt 8 m). Marina Santelena nach marinasantelena.com (Position) und Salone Nautico Venezia (100 Plätze, 6–60 m, 4–6 m, UKW 77; Yachtdigest abweichend 110 Plätze). Diporto Velico Veneziano nach dvv.it und CruisersWiki. Befund b-002 für 3.2 teilweise belegt. Stufe gering. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Canale delle Navi und Canale Orfano um Bebauung, Fährverkehr, Tiefenvorbehalt und Abzweig ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 19.10, PDF-S. 477–483. Kein Feuer in Pub. 113 (Nov. 2025). Tiefe, Breite und Zugangsregeln für Yachten in keiner Quelle; Hinweis Ocean7 2015 (Vaporetti an der Mündung) nicht übernommen, Lage widerspricht Pub. 131. Beide Stellen knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 Vom Lido führen die Kanäle zur Stadt und weiter durch die Lagune. Für Sportboote gelten in diesen Kanälen eigene Geschwindigkeitsgrenzen: 7 km/h im Canal Grande und im Bacino di San Marco, 11 km/h zwischen Giudecca und Fondamente Nove, 5 km/h in den inneren Kanälen der Stadt (Stand 2025). Die übrigen Regeln für die Lagune stehen in Abschnitt 4.3.
@@ -43,7 +45,7 @@ Der Canale di San Nicolò führt von der Einfahrt nach Südwest bis Sant'Elena, 
 
 ![](bild:img-canal-vitoria-emanuale-aufnahme-aus-der)
 
-Von der Westseite des Canale di San Nicolò führt der Canale delle Navi 1,8 sm nach Nordwest zum Arsenale, einer Marineanlage.
+Von der Westseite des Canale di San Nicolò führt der Canale delle Navi 1,8 sm nach Nordwest zum Arsenale, einer Marineanlage. Seine Westseite ist inzwischen bebaut. Im Hafen und in den Kanälen fahren viele Fähren. Die Tiefen sind stellenweise geringer als in der Seekarte angegeben; aktuelle Werte erfragt man vor der Einfahrt bei der Hafenbehörde.
 
 ### Canale di San Marco und Canale della Giudecca
 
@@ -63,4 +65,4 @@ Die Marina Santelena (45°25,6'N, 12°22,0'E) liegt an der Südseite von Sant'El
 
 ### Canale Orfano
 
-Vom Canale di San Marco führt der Canale Orfano durch ein Netz von Kanälen nach Malamocco.
+Der Canale Orfano zweigt südwestlich von Sant'Elena vom Canale di San Marco ab und führt durch ein Netz kleinerer Kanäle nach Malamocco. Außerhalb der mit Briccole bezeichneten Rinnen ist die Lagune sehr flach (4.3).
