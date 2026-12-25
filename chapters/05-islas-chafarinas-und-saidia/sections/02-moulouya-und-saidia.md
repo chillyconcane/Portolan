@@ -26,11 +26,15 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-006 bleibt offen: Saïdia-Marina und Yachtliegeplätze Ras Kebdana nicht in Pub. 131 (2026); sieben Orte ohne Koordinate, die Quelle gibt nur Entfernungen. Nichts erfunden. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A17.3):** Oued Moulouya ergänzt, eigenständig formuliert. Belege: NGA Pub. 131 (`src-nga-pub131-2025`, Stand 27.08.2026) Abschn. 5.1 (PDF-S. 108: vermessene Strecke Cap des Trois Fourches–Oued Moulouya, sonst praktisch unvermessen; Thunfischnetze bis 7 sm), 5.15 (PDF-S. 115–116: Radarturm, Mündung); Feuer Ras Kebdana Pub. 113 (`src-nga-pub113-2025-11`) Nr. 22721. Ramsar-Gebiet als Hinweis: Ramsar Advisory Mission Nr. 71 (2010), rm.coe.int, nicht seerechtlich. Barre und Tiefen: nach 2 Suchen kein nautischer Beleg. Keine Freigabe.
+
 ## Manuskript
 
 ### Oued Moulouya
 
-4,5 sm ostsüdöstlich von Cap de l’Eau mündet der Oued Moulouya, einer der größten Flüsse Marokkos.
+4,5 sm ostsüdöstlich von Cap de l’Eau mündet der Oued Moulouya, einer der größten Flüsse Marokkos. An der Mündung endet die vermessene Küstenstrecke, die bei Cap des Trois Fourches beginnt; von hier bis zur algerischen Grenze gilt die Küste als praktisch unvermessen, und man nähert sich ihr nur mit besonderer Vorsicht. Das nächste Feuer steht 4,5 sm westnordwestlich am Hafen Ras Kebdana (Abschnitt 5.1); nicht weit von der Mündung steht der auffällige Radarturm rund 6,7 sm südöstlich von Cap de l’Eau. Thunfischnetze können bis 7 sm vor der Küste stehen. Barre, Tiefen und Lage der Mündungsrinne sind nicht belegt (Stand 12/2026).
+
+Hinweis: Die Mündung und die Küste zwischen Saïdia und Cap de l’Eau sind seit 2005 als Feuchtgebiet nach der Ramsar-Konvention ausgewiesen (Nr. 1478, rund 4.500 ha). Regeln für das Befahren oder Ankern ergeben sich daraus nicht; sie sind nicht belegt.
 
 ### Saïdia
 
