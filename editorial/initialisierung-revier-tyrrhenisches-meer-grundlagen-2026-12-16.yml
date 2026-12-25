@@ -16,8 +16,13 @@ befunde:
   befund: Gezeiten- und Stromtafeln des IIM für die Straße von Messina nicht ausgewertet; Kenterzeiten und Stromstärken fehlen
     im Text.
   richtung: Stromtafeln des IIM beschaffen und Kernangaben übernehmen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Stromwechsel etwa alle sechs Stunden, Bezeichnungen Montante und Scendente, Stromstärken bis 5 bis 6 kn nach Seglerquellen (marenauta.com, scirocco.app, oubliettemagazine.com); amtliche Kenterzeiten stehen in IIM I.3133 (Tavole di marea e correnti), diese Tafel wurde nicht eingesehen und nicht übernommen. Nicht ermittelt: Kenterzeiten.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Strom in der Meerenge nach Pub. 131, Mosetti und Seglerberichten mit Quelle beschrieben; für Kenterzeiten
+    verweist das Buch auf IIM I.3133 „Tavole di marea e correnti“, eine Zeittafel enthält es nicht. Verkehrstrennung und Messina
+    Traffic stehen im Text. Vorher: Q7/E12 24.12.2026: Teilweise ergänzt: Stromwechsel etwa alle sechs Stunden, Bezeichnungen
+    Montante und Scendente, Stromstärken bis 5 bis 6 kn nach Seglerquellen (marenauta.com, scirocco.app, oubliettemagazine.com);
+    amtliche Kenterzeiten stehen in IIM I.3133 (Tavole di marea e correnti), diese Tafel wurde nicht eingesehen und nicht
+    übernommen. Nicht ermittelt: Kenterzeiten.'
 - id: b-003
   abschnitt: sec-04-04-seekarten
   art: fakt
@@ -34,8 +39,12 @@ befunde:
   befund: Meteomar auf UKW-Kanal 68 nur aus Sekundärquellen belegt; Sendezeiten der Küstenfunkstellen und Guardia Costiera
     fehlen.
   richtung: Amtliche Angaben im IIM-Funkdienstverzeichnis (Radioservizi, Teil II) prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Meteomar durchgehend auf UKW-Kanal 68 mit Aktualisierung zu 00, 06, 12, 18 UTC und Ankündigung auf Kanal 16 (iz0kba.it, vhfmarino.com, nesw.it, arkanoe.net; amtlicher Sendeplan der Guardia Costiera nicht gefunden). Nicht ermittelt: feste Sendezeiten der einzelnen Küstenfunkstellen.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Meteomar in 4.5 zu einem Absatz zusammengeführt, Herkunft der Angaben (Ausbildungs- und Funkunterlagen)
+    genannt, Sendezeiten im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher:
+    Q7/E12 24.12.2026: Teilweise ergänzt: Meteomar durchgehend auf UKW-Kanal 68 mit Aktualisierung zu 00, 06, 12, 18 UTC und
+    Ankündigung auf Kanal 16 (iz0kba.it, vhfmarino.com, nesw.it, arkanoe.net; amtlicher Sendeplan der Guardia Costiera nicht
+    gefunden). Nicht ermittelt: feste Sendezeiten der einzelnen Küstenfunkstellen.'
 - id: b-005
   abschnitt: sec-04-06-funk
   art: fakt
@@ -59,8 +68,11 @@ befunde:
   befund: Verhältnis von Constituto (Angabe 2024) und ADM-Rundschreiben 11/2026 ungeklärt; besondere Regeln für Yachtcrews
     ohne EU-Pass nicht belegt.
   richtung: Bei ADM bzw. Capitaneria klären.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 5.4 nennt nur noch das Rundschreiben ADM 11/2026 (jüngste Fassung, maßgeblich); keine Sonderregel
+    für Yachtcrews, allgemeine Schengen-Regeln (Q7 b-003). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder
+    Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten
+    und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-008
   abschnitt: sec-05-05-gebuehren-und-steuern
   art: fakt

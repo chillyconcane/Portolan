@@ -2,11 +2,11 @@
 id: sec-04-01-seezeichen
 number: '4.1'
 title: Seezeichen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.1 Seezeichen

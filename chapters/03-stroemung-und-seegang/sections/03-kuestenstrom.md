@@ -2,11 +2,11 @@
 id: sec-03-03-kuestenstrom
 number: '3.3'
 title: Küstenstrom
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.3 Küstenstrom

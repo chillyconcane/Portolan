@@ -2,11 +2,11 @@
 id: sec-06-02-heutige-meeresschutzgebiete
 number: '6.2'
 title: Heutige Meeresschutzgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.2 Heutige Meeresschutzgebiete
@@ -34,7 +34,7 @@ In den staatlichen Meeresschutzgebieten (Aree marine protette) gilt fast überal
 - **Punta Campanella:** In den Zonen A und B ist Ankern verboten; in der Zone B dürfen mit Motor nur Boote bis 10 m fahren und mit Genehmigung an Bojen festmachen. In der Zone C darf von 8 bis 20 Uhr geankert werden, aber nicht näher als 100 m vor Stränden und 50 m vor Steilküsten (DM vom 30.7.2010).
 - **Santa Maria di Castellabate:** Die Zone A reicht von der Punta Tresino bis zum Vallone Maroccia und ist für Yachten gesperrt. In den Zonen B und C darf außerhalb markierter empfindlicher Bereiche geankert werden; in der Zone B gibt es Bojenfelder (DM vom 28.7.2009, Nr. 220).
 - **Costa degli Infreschi e della Masseta:** Geankert wird nur in ausgewiesenen, mit gelben Blinktonnen bezeichneten Bereichen, unter anderem in der Cala Bianca, Cala Fortuna, Cala Moresca und Cala dei Morti. Vom 1. Mai bis 30. September liegen Bojenfelder in der Cala Bianca und der Baia degli Infreschi, angelaufen mit höchstens 3 kn. Eine Boje kostete 2025 für Nichtansässige mit Booten unter 10 m 25 Euro am Tag, im August 70 Euro (Disciplinare 2025).
-- **Capri:** Ein Gesetz von 2026 richtet das Meeresschutzgebiet Isola di Capri ein; das Umweltministerium hat sechs Monate Zeit, es arbeitsfähig zu machen. Regeln für Boote gelten danach noch nicht; die Gemeinden Capri und Anacapri regeln den Zugang zu Grotten und Badebuchten mit eigenen Bojen (LaPresse, 4.8.2026).
+- **Capri:** Ein Gesetz von 2026 richtet das Meeresschutzgebiet Isola di Capri ein; das Umweltministerium hat sechs Monate Zeit, es arbeitsfähig zu machen. Regeln für Boote gelten danach noch nicht, und ob das Ministerium sie inzwischen erlassen hat, ist nicht belegt (Stand 12/2026); die Gemeinden Capri und Anacapri regeln den Zugang zu Grotten und Badebuchten mit eigenen Bojen (LaPresse, 4.8.2026).
 - **Kalabrien:** Eine Übersicht von 2025 nennt in Kalabrien als staatliches Meeresschutzgebiet nur Capo Rizzuto an der ionischen Küste (Mondo Balneare, 9.7.2025).
 
 Die jährlichen Bestimmungen und Bojenfelder ändern sich; vor dem Besuch gelten die aktuellen Bestimmungen der jeweiligen Verwaltung.

@@ -2,11 +2,11 @@
 id: sec-05-05-gebuehren-und-steuern
 number: '5.5'
 title: Gebühren und Steuern
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.5 Gebühren und Steuern
@@ -27,4 +27,4 @@ Ausgewertet sind die im Abschnitt genannten italienischen Behördenquellen, EU-R
 
 ## Manuskript
 
-Die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien (ÖAMTC). Die Liegegebühren in staatlichen Häfen legt die jeweilige Hafenbehörde fest, in Marinas der Betreiber.
+Die italienische Luxussteuer auf Boote betrifft nur Eigner mit Wohnsitz in Italien (ÖAMTC). Die Liegegebühren in staatlichen Häfen legt die jeweilige Hafenbehörde fest, in Marinas der Betreiber. In mehreren Meeresschutzgebieten kosten Anker- und Bojenplätze eigene Gebühren, etwa auf Ventotene und an der Costa degli Infreschi (siehe 6.2). Ob für Sportboote unter ausländischer Flagge weitere staatliche Abgaben anfallen: nicht belegt (Stand 12/2026).

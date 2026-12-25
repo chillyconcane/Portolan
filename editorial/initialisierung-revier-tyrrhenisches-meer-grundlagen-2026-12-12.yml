@@ -6,17 +6,22 @@ befunde:
   schweregrad: mittel
   befund: Wie oft das im Sommer geschieht, war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Eine Häufigkeitsangabe steht nicht im Text; 2.5 nennt nur die Windstatistik Strombolicchio (Lage
+    ergänzt). Entschieden nach E11. Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen
+    keine amtliche Statistik; die Angaben bleiben als Erfahrungswerte formuliert.'
 - id: b-002
   abschnitt: sec-04-05-wetterberichte
   art: fakt
   schweregrad: mittel
-  befund: Feste Sendezeiten der Küstenfunkstellen oder der Guardia Costiera waren
-    ebenfalls nicht zu ermitteln.
+  befund: Feste Sendezeiten der Küstenfunkstellen oder der Guardia Costiera waren ebenfalls nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Meteomar durchgehend auf UKW-Kanal 68 mit Aktualisierung zu 00, 06, 12, 18 UTC und Ankündigung auf Kanal 16 (iz0kba.it, vhfmarino.com, nesw.it, arkanoe.net; amtlicher Sendeplan der Guardia Costiera nicht gefunden). Nicht ermittelt: feste Sendezeiten der einzelnen Küstenfunkstellen.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.5 zusammengeführt; feste Sendezeiten der Küstenfunkstellen und der Guardia Costiera im Text als
+    „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Teilweise ergänzt:
+    Meteomar durchgehend auf UKW-Kanal 68 mit Aktualisierung zu 00, 06, 12, 18 UTC und Ankündigung auf Kanal 16 (iz0kba.it,
+    vhfmarino.com, nesw.it, arkanoe.net; amtlicher Sendeplan der Guardia Costiera nicht gefunden). Nicht ermittelt: feste
+    Sendezeiten der einzelnen Küstenfunkstellen.'
 - id: b-003
   abschnitt: sec-05-04-einreise
   art: fakt
@@ -30,11 +35,12 @@ befunde:
   abschnitt: sec-06-02-heutige-meeresschutzgebiete
   art: fakt
   schweregrad: mittel
-  befund: Ob die Durchführungsbestimmungen inzwischen in Kraft sind, war nicht zu
-    ermitteln.
+  befund: Ob die Durchführungsbestimmungen inzwischen in Kraft sind, war nicht zu ermitteln.
   richtung: Amtliche oder ergänzende Quelle mit Stand prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 6.2 Capri: ob die Durchführungsbestimmungen erlassen sind, im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten
+    Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-005
   abschnitt: sec-06-02-heutige-meeresschutzgebiete
   art: fakt

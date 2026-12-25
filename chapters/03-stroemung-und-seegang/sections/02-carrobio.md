@@ -2,11 +2,11 @@
 id: sec-03-02-carrobio
 number: '3.2'
 title: Carrobio
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.2 Carrobio
@@ -29,7 +29,7 @@ Ausgewertet sind NGA Pub. 131 (2025), die Gezeiten- und Stromangaben der Vorlage
 
 ## Manuskript
 
-Der Carrobio ist ein plötzliches, in Abständen wiederkehrendes Steigen und Fallen des Wasserspiegels. Verzeichnet ist er für die Küste bei Reggio Calabria, wo er gelegentlich auftritt; der Wasserstand steigt und fällt dann um etwa 1 m. Er geht auf Luftdruckschwankungen zurück. Vorzeichen sind Windstille, ein auffallend schwarzblauer Himmel und tiefer Luftdruck. Wie lange ein solches Ereignis dauert, wie oft es vorkommt und ob es auch an anderen Orten der Meerenge auftritt, ist nicht belegt.
+Der Carrobio ist ein plötzliches, in Abständen wiederkehrendes Steigen und Fallen des Wasserspiegels. Verzeichnet ist er für die Küste bei Reggio Calabria, wo er gelegentlich auftritt; der Wasserstand steigt und fällt dann um etwa 1 m. Er geht auf Luftdruckschwankungen zurück. Vorzeichen sind Windstille, ein auffallend schwarzblauer Himmel und tiefer Luftdruck. Wie lange ein solches Ereignis dauert, wie oft es vorkommt und ob es auch an anderen Orten der Meerenge auftritt, ist nicht belegt (Stand 12/2026).
 
 Mit der Gezeit hat das wenig zu tun. Sie bleibt an diesem Küstenabschnitt bei etwa 0,3 m zur Springzeit und erreicht auch mit auflandigem Wind kaum mehr als 0,6 m (siehe 3.1). Ein Meter ohne Vorwarnung durch den Tidenkalender ist dagegen am Kai deutlich zu spüren: Festmacher und Passerelle können unter Spannung geraten. Wer die Anzeichen bemerkt, kontrolliert den Liegeplatz, auch wenn die Tafel für den Tag nichts Besonderes verspricht.
 

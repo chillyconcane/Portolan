@@ -2,11 +2,11 @@
 id: sec-01-03-angaben-im-text
 number: '1.3'
 title: Angaben im Text
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 1.3 Angaben im Text

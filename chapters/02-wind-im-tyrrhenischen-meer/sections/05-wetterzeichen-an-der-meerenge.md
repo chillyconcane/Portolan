@@ -2,11 +2,11 @@
 id: sec-02-05-wetterzeichen-an-der-meerenge
 number: '2.5'
 title: Wetterzeichen an der Meerenge
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.5 Wetterzeichen an der Meerenge
@@ -29,4 +29,4 @@ Ausgewertet sind NGA Pub. 131 (2025), die Windstatistik von Windfinder und die i
 
 In Villa San Giovanni gelten überlieferte Wetterzeichen: Ziehen die Höhen bei Scilla zu, folgt Wind aus SE. Bewölken sich die Berge bei Messina, kommt SW; verschwindet der Ätna in Wolken, kommt NW.
 
-An der Windmessstation bei Strombolicchio kam der Wind von 2015 bis 2026 im Jahresmittel aus West mit 7 kn (Windfinder, abgerufen 3.12.2026). Kräftige Mistrallagen, die zwischen Sardinien und dem Festland nach Süden durchgreifen, bauen an der Nordküste Siziliens und der tyrrhenischen Küste Kalabriens 5 bis 6 m hohe See auf.
+An der Windmessstation bei Strombolicchio, vor Stromboli rund 40 sm nordwestlich der Meerenge, kam der Wind von 2015 bis 2026 im Jahresmittel aus West mit 7 kn (Windfinder, abgerufen 3.12.2026). Kräftige Mistrallagen, die zwischen Sardinien und dem Festland nach Süden durchgreifen, bauen an der Nordküste Siziliens und der tyrrhenischen Küste Kalabriens 5 bis 6 m hohe See auf.
