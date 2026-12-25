@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Sotogrande und die Küste nach Estepona
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Sotogrande und die Küste nach Estepona
 

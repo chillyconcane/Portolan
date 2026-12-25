@@ -2,11 +2,11 @@
 id: sec-05-02-torrox-und-nerja
 number: '5.2'
 title: Torrox und Nerja
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Torrox und Nerja
 

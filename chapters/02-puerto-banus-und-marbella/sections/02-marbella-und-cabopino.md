@@ -2,11 +2,11 @@
 id: sec-02-02-marbella-und-cabopino
 number: '2.2'
 title: Marbella und Cabopino
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Marbella und Cabopino
 
