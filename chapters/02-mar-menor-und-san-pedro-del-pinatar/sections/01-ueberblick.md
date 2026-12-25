@@ -42,8 +42,8 @@ Punta del Estacio, 7 sm nordnordwestlich von Cabo de Palos, ist die niedrige, fe
 
 ### Mar Menor
 
-Der Mar Menor ist eine große Salzwasserlagune hinter der Nehrung La Manga, die von Cabo de Palos nach NNW zieht. In der Lagune liegen mehrere kleine Yachthäfen. Am Ende einer Pier im Süden der Lagune zeigt ein Feuer Fl R 3s, 5 m, 5 sm.
+Der Mar Menor ist eine große Salzwasserlagune hinter der Nehrung La Manga, die von Cabo de Palos nach NNW zieht. In der Lagune liegen mehrere kleine Yachthäfen. Die Zufahrt durch den Kanal bei Puerto Tomás Maestre mit Brücke und Tiefen sowie die Yachthäfen der Lagune im Einzelnen sind nicht belegt (Stand 12/2026). Am Ende einer Pier im Süden der Lagune zeigt ein Feuer Fl R 3s, 5 m, 5 sm.
 
 #### Verwechslungsgefahr
 
-Der Cerro del Cabezo Gordo, 312 m hoch, ist ein einzeln stehender, auffälliger Hügel im Hinterland, etwa 10 sm westnordwestlich von Isla Grosa. Von NE gesehen ähnelt er der Insel; besonders bei diesigem Wetter lässt er sich mit ihr verwechseln. Am Flughafen San Javier am Westufer der Lagune steht ein Flugfeuer (Fl W 6s).
+Der Cerro del Cabezo Gordo, 312 m hoch, ist ein einzeln stehender, auffälliger Hügel im Hinterland, etwa 10 sm westnordwestlich von Isla Grosa. Von NO gesehen ähnelt er der Insel; besonders bei diesigem Wetter lässt er sich mit ihr verwechseln. Am Flughafen San Javier am Westufer der Lagune steht ein Flugfeuer (Fl W 6s).

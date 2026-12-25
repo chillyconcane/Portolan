@@ -28,7 +28,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Bahía de Santa Pola
 
-Die Bucht liegt zwischen Torre de Pinet, 4,5 sm nördlich von Guardamar, und Cabo de Santa Pola 6 sm ostnordöstlich davon. Sie bietet guten Schutz bei Wind aus Richtungen von SW über N bis NE. Die Einfahrt verlangt Sorgfalt; Ortskenntnis wird empfohlen. Tiefen unter 9 m reichen bis 1,2 sm vor die Küste, und in der Bucht liegen mehrere künstliche Fischhabitate.
+Die Bucht liegt zwischen Torre de Pinet, 4,5 sm nördlich von Guardamar, und Cabo de Santa Pola 6 sm ostnordöstlich davon. Sie schützt gut vor Wind aus SW über N bis NO. Die Einfahrt verlangt Sorgfalt; Ortskenntnis wird empfohlen. Tiefen unter 9 m reichen bis 1,2 sm vor die Küste, und in der Bucht liegen mehrere künstliche Fischhabitate.
 
 #### Fondeadero de Tamarit
 
