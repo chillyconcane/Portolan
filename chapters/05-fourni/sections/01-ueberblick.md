@@ -24,6 +24,8 @@ Inselgruppe mit Schutz für kleine Fahrzeuge mit Ortskenntnis; Nordstrom und ver
 
 **Geringe Befunde 23.12.2026:** Nordkap von Fourni: Pub. 113 (Nov. 2025, Nr. 20060) führt das Feuer als „Akra Malaki“ auf 37°39,1′N 26°30,7′E, Pub. 132 (2026, 18.26) als „Akra Alonaki“; beide Namensformen stehen jetzt im Text. Der Befund b-006 (Bericht 15.12.) bleibt offen, weil für Chrysomilia keine Hafendaten vorliegen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Stenon Fournon ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.26; Breite aus den Positionen der Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 20052 und 20060 abgeleitet. Stromstärke und Tiefen nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Fourni-Inseln
@@ -32,7 +34,7 @@ Die Fourni-Inseln (37°35′N 26°30′E) sind eine Gruppe aus Inseln, Inselchen
 
 ### Stenon Fournon
 
-Die Meerenge Stenon Fournon trennt die Gruppe vom Südwestende von Samos; der Strom setzt dort immer nach Norden und erzeugt eine verworrene See.
+Die Meerenge Stenon Fournon trennt die Gruppe vom Südwestende von Samos; der Strom setzt dort immer nach Norden und erzeugt eine verworrene See. Zwischen Kap Alonaki und Kap Agios Dominikos auf Samos ist sie rund 4 sm breit. Wie stark der Strom setzt, ist nicht belegt (Stand 12/2026).
 
 ### Fourni
 

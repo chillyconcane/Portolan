@@ -22,6 +22,8 @@ Einfahrt zwischen Kap Kendron und Kap Kotzikas; Hafen mit 2 bis 8 m an den Kais,
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.3, S. 274 bis 275. Feuer Pub. 113 (Nov. 2025) Nr. 20030, 20031, 20031.5, 20031.6, 20032.1, 20033. UKW-Kanal des Hafens amtlich offen (Befund). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Prasonisi). Belege: Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 20032.1, 20033 geprüft (Position und Bauwerk übernommen); Lage zu Kap Kotzikas aus den Koordinaten abgeleitet. Gefahren am Felsen nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Bucht von Vathy
@@ -46,4 +48,4 @@ Zuständig ist das Hafenamt Samos in Vathy. Samos (Vathy) ist Grenzübergangsste
 
 ### Prasonisi
 
-Der Felsen Prasonisi trägt Fl(2)W 7 s, 16 m, 7 sm (Stand 2025).
+Der Felsen Prasonisi (37°47,8′N 26°57,7′E) liegt rund 1 sm nordöstlich des Feuers von Kap Kotzikas vor der Einfahrt der Bucht von Vathy. Auf einem weißen Gittergerüst mit Galerie trägt er Fl(2)W 7 s, 16 m, 7 sm (Stand 2025).

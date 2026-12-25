@@ -22,6 +22,8 @@ Kerkis 1.434 m mit drei weißen Gipfeln, Karvounis 1.150 m; Kap Agios Dominikos 
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.2 und 19.3, S. 274. Feuer Pub. 113 (Nov. 2025) Nr. 20050, 20051, 20051.1, 20051.2, 20052; Hafenfeuer Nr. 20051.1 und 20051.2 neu im Text, Feuerhöhe nicht lesbar. Stand des Sprenggebiets und Lage der Bucht Limnonaki offen (Befund). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Kap Agios Dominikos ergänzt; Karvounis gegen die Aussagenliste geprüft, knapp, Quellen ausgeschöpft (Peilbarkeit vom Meer nicht belegt). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.2. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 20052 geprüft. Keine Freigabe.
+
 ## Manuskript
 
 ### Kerkis
@@ -34,7 +36,7 @@ In der Inselmitte erhebt sich der auffällige Karvounis, 1.150 m hoch, mit runde
 
 ### Kap Agios Dominikos
 
-Kap Agios Dominikos, ein steiles Kap, bildet die Südwestspitze der Insel und zeigt Fl.W 3,6 s, 16 m, 5 sm (Stand 2025).
+Kap Agios Dominikos (37°41′N 26°35′E), ein steiles, markantes Kap, bildet die Südwestspitze der Insel und trägt auf einem Gittergerüst Fl.W 3,6 s, 16 m, 5 sm (Stand 2025). Südwestlich schließt die Meerenge Stenon Fournon an (Abschnitt 5.1).
 
 ### Bucht von Marathokampos
 
