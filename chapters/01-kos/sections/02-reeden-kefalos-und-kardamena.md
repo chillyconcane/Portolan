@@ -38,13 +38,13 @@ Kap Krikellos (36°40′N 26°58′E) ist die Südspitze von Kos. Auf dem Gipfel
 
 ### Kefalos
 
-Die Bucht Kefalos öffnet sich zwischen Kap Krikellos und Kap Chelona, 8,5 sm NE. An ihrer Südwestseite liegt ein kleiner Hafen hinter einer Mole; das Dorf Kefalos steht 0,8 sm NW davon, dicht südlich des Dorfes eine auffällige Burgruine. Geankert wird auf 40 m etwa 0,5 sm NE des Molenkopfs. Dicht unter Land, 1 sm NE der Mole, liegt ein kleines Felsinselchen. Liegeplätze im Hafen sind hier noch nicht beschrieben.
+Die Bucht Kefalos öffnet sich zwischen Kap Krikellos und Kap Chelona, 8,5 sm NE. An ihrer Südwestseite liegt ein kleiner Hafen hinter einer Mole; das Dorf Kefalos steht 0,8 sm NW davon, dicht südlich des Dorfes eine auffällige Burgruine. Geankert wird auf 40 m etwa 0,5 sm NE des Molenkopfs. Dicht unter Land, 1 sm NE der Mole, liegt ein kleines Felsinselchen. Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
 
 Kefalos (Kamari), Molenkopf Feuer: Fl R 2s, 7 m, 4 sm (Stand 2025).
 
 ### Kardamena
 
-Der Ferienort Kardamena liegt 2,3 sm NE von Kap Chelona und ist von See aus gut zu erkennen. Davor liegt ein kleiner Hafen für Kleinfahrzeuge hinter einem Wellenbrecher; an der Küste in der Nähe stehen mehrere Windmühlen. Liegeplätze und Tiefen im Hafen sind hier noch nicht beschrieben.
+Der Ferienort Kardamena liegt 2,3 sm NE von Kap Chelona und ist von See aus gut zu erkennen. Davor liegt ein kleiner Hafen für Kleinfahrzeuge hinter einem Wellenbrecher; an der Küste in der Nähe stehen mehrere Windmühlen. Liegeplätze und Tiefen im Hafen sind nicht belegt (Stand 12/2026).
 
 ### Kos-Kanal
 

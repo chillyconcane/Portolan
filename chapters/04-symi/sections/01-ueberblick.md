@@ -30,7 +30,7 @@ Symi (36°35′N 27°50′E), 617 m hoch, ist gebirgig und liegt an der Nordseit
 
 ### Hafen Symi
 
-Die große, tiefe Bucht Symi (36°37′N 27°50′E) schneidet in das Nordostende der Insel ein, zwischen der Südostspitze von Nimos und Kap Koutsoumba, 1,2 sm SSE. Die auffällige Stadt Symi steht auf den Hügeln um den Scheitel eines Einschnitts an der Südseite der Bucht. Seine Ufer sind mit Kais ausgebaut, an denen bis 6 m Wasser stehen; nahe der Einfahrt liegt ein Fels mit 4,6 m. Den Einschnitt nutzen Fähren und Kleinfahrzeuge mit Ortskenntnis. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die große, tiefe Bucht Symi (36°37′N 27°50′E) schneidet in das Nordostende der Insel ein, zwischen der Südostspitze von Nimos und Kap Koutsoumba, 1,2 sm SSE. Die auffällige Stadt Symi steht auf den Hügeln um den Scheitel eines Einschnitts an der Südseite der Bucht. Seine Ufer sind mit Kais ausgebaut, an denen bis 6 m Wasser stehen; nahe der Einfahrt liegt ein Fels mit 4,6 m. Den Einschnitt nutzen Fähren und Kleinfahrzeuge mit Ortskenntnis. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Symi, Hafen Feuer: Fl G 3s, 8 m, 3 sm (Stand 2025).
 

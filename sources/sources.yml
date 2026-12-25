@@ -503,3 +503,17 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-kosmarina
+  type: webpage
+  title: Kos Marina
+  author:
+  - literal: Kos Marina
+  URL: https://www.kosmarina.gr/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Betreiberseite; Liegeplätze, Länge, UKW-Kanal, Plätze im Stadthafen.
+  gw:
+    kind: web
