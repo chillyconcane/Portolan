@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Spinalonga
 
-Die große Halbinsel Spinalonga liegt vor der Westseite des Mirabello-Golfs und ist über einen schmalen Isthmus mit drei auffälligen Windmühlen mit dem Festland verbunden. Das Inselchen Spinalonga, 41 m hoch mit einer Festungsruine, liegt 3 sm SW von Kap Agios Ioannis an der Südseite der Einfahrt zur Bucht Spinalonga, dicht vor der Nordspitze der Halbinsel. Große Fahrzeuge können dicht nördlich des Inselchens ankern; wegen des beengten Raums und häufiger heftiger Böen ist dort aber Vorsicht geboten. Ein sicherer Ankerplatz für Fahrzeuge mit weniger als 5 m Tiefgang und Ortskenntnis liegt westlich des Inselchens. Die Bucht Spinalonga zwischen Halbinsel und Festland ist durch eine flache Barre versperrt. Ankerplätze und Liegeplätze im Inneren sind hier noch nicht beschrieben.
+Die große Halbinsel Spinalonga liegt vor der Westseite des Mirabello-Golfs und ist über einen schmalen Isthmus mit drei auffälligen Windmühlen mit dem Festland verbunden. Das Inselchen Spinalonga, 41 m hoch mit einer Festungsruine, liegt 3 sm SW von Kap Agios Ioannis an der Südseite der Einfahrt zur Bucht Spinalonga, dicht vor der Nordspitze der Halbinsel. Große Fahrzeuge können dicht nördlich des Inselchens ankern; wegen des beengten Raums und häufiger heftiger Böen ist dort aber Vorsicht geboten. Ein sicherer Ankerplatz für Fahrzeuge mit weniger als 5 m Tiefgang und Ortskenntnis liegt westlich des Inselchens. Die Bucht Spinalonga zwischen Halbinsel und Festland ist durch eine flache Barre versperrt. Ankerplätze und Liegeplätze im Inneren sind nicht belegt (Stand 12/2026).
 
 ### Poros
 

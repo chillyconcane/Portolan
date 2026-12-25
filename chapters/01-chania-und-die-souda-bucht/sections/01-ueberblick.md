@@ -40,7 +40,7 @@ Kap Maleka Feuer: Fl(2) W 12s, 48 m, 10 sm (Stand 2025).
 
 ### Chania
 
-Der kleine Hafen Chania (35°31′N 24°01′E) liegt am Südostufer der Bucht Chania hinter einem Wellenbrecher. Am Hauptkai stehen 3,7 m; er nimmt kleine Küstenschiffe bis 60 m Länge und 3 m Tiefgang auf. Den Hafen, der über UKW-Kanal 12 erreichbar ist (Stand 2026), nutzen meist Kleinfahrzeuge und Yachten. Etwa 0,7 sm nördlich des Wellenbrechers kann man ungeschützt auf 37 m ankern. Liegeplätze und Gebühren für Yachten sind hier noch nicht beschrieben.
+Der kleine Hafen Chania (35°31′N 24°01′E) liegt am Südostufer der Bucht Chania hinter einem Wellenbrecher. Am Hauptkai stehen 3,7 m; er nimmt kleine Küstenschiffe bis 60 m Länge und 3 m Tiefgang auf. Den Hafen, der über UKW-Kanal 12 erreichbar ist (Stand 2026), nutzen meist Kleinfahrzeuge und Yachten. Etwa 0,7 sm nördlich des Wellenbrechers kann man ungeschützt auf 37 m ankern. Liegeplätze und Gebühren für Yachten sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Die Bucht Chania ist fast ganz dem Nordwind ausgesetzt, der schwere See und schwierige Verhältnisse in ihrem Scheitel bringt. Wer in der Bucht ankert, läuft bei einer Nordsturmwarnung ohne Verzug aus, ebenso wenn während oder kurz nach Schlechtwetter aus SW ein plötzlicher Luftdruckanstieg ein rasches Drehen auf N ankündigt. Westlich der Stadt liegt vor Agioi Apostoloi das Schießgebiet LGD 91 der Marine, etwa zwischen 35°30,6′ und 35°32,9′N sowie 23°58,7′ und 24°00′E; es wird mit vorheriger Warnung aktiviert, die als griechische Navigationswarnung über die Küstenfunkstellen läuft.
 
