@@ -2,11 +2,11 @@
 id: sec-04-02-stroemung-und-geregelter-zugang
 number: '4.2'
 title: Strömung und geregelter Zugang
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Strömung und geregelter Zugang
 

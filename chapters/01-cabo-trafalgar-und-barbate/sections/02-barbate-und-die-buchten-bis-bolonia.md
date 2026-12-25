@@ -2,11 +2,11 @@
 id: sec-01-02-barbate-und-die-buchten-bis-bolonia
 number: '1.2'
 title: Barbate und die Buchten bis Bolonia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Barbate und die Buchten bis Bolonia
 

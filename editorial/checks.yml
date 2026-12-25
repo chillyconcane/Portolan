@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-barbate-und-die-buchten-bis-bolonia
+  - sec-02-01-ueberblick
+  - sec-02-02-paloma-und-valdevaqueros
+  - sec-03-01-ueberblick
+  - sec-03-02-algeciras-und-die-verkehrsflaechen
+  - sec-04-01-ueberblick
+  - sec-04-02-stroemung-und-geregelter-zugang
+  date: '2026-12-25'
+  result: passed
+  time: '14:23'
+  commit: 859110f0faf8ebefb89b04c0d4190e3e33fe4daf
+  digests:
+    sec-01-01-ueberblick: sha256:fc14b535e2d3ab04
+    sec-01-02-barbate-und-die-buchten-bis-bolonia: sha256:a467c8b23e672816
+    sec-02-01-ueberblick: sha256:83d62a9f50bd4081
+    sec-02-02-paloma-und-valdevaqueros: sha256:08841d6829795a7a
+    sec-03-01-ueberblick: sha256:523d655d1503d2a9
+    sec-03-02-algeciras-und-die-verkehrsflaechen: sha256:cde255ce7cb30498
+    sec-04-01-ueberblick: sha256:fe0fad59614c1f14
+    sec-04-02-stroemung-und-geregelter-zugang: sha256:c8f17531d70165c5
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-barbate-und-die-buchten-bis-bolonia
+  - sec-02-01-ueberblick
+  - sec-02-02-paloma-und-valdevaqueros
+  - sec-03-01-ueberblick
+  - sec-03-02-algeciras-und-die-verkehrsflaechen
+  - sec-04-01-ueberblick
+  - sec-04-02-stroemung-und-geregelter-zugang
+  date: '2026-12-25'
+  result: passed
+  time: '14:23'
+  commit: 859110f0faf8ebefb89b04c0d4190e3e33fe4daf
+  digests:
+    sec-01-01-ueberblick: sha256:fc14b535e2d3ab04
+    sec-01-02-barbate-und-die-buchten-bis-bolonia: sha256:a467c8b23e672816
+    sec-02-01-ueberblick: sha256:83d62a9f50bd4081
+    sec-02-02-paloma-und-valdevaqueros: sha256:08841d6829795a7a
+    sec-03-01-ueberblick: sha256:523d655d1503d2a9
+    sec-03-02-algeciras-und-die-verkehrsflaechen: sha256:cde255ce7cb30498
+    sec-04-01-ueberblick: sha256:fe0fad59614c1f14
+    sec-04-02-stroemung-und-geregelter-zugang: sha256:c8f17531d70165c5
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-barbate-und-die-buchten-bis-bolonia
+  - sec-02-01-ueberblick
+  - sec-02-02-paloma-und-valdevaqueros
+  - sec-03-01-ueberblick
+  - sec-03-02-algeciras-und-die-verkehrsflaechen
+  - sec-04-01-ueberblick
+  - sec-04-02-stroemung-und-geregelter-zugang
+  date: '2026-12-25'
+  result: passed
+  time: '14:23'
+  commit: 859110f0faf8ebefb89b04c0d4190e3e33fe4daf
+  digests:
+    sec-01-01-ueberblick: sha256:fc14b535e2d3ab04
+    sec-01-02-barbate-und-die-buchten-bis-bolonia: sha256:a467c8b23e672816
+    sec-02-01-ueberblick: sha256:83d62a9f50bd4081
+    sec-02-02-paloma-und-valdevaqueros: sha256:08841d6829795a7a
+    sec-03-01-ueberblick: sha256:523d655d1503d2a9
+    sec-03-02-algeciras-und-die-verkehrsflaechen: sha256:cde255ce7cb30498
+    sec-04-01-ueberblick: sha256:fe0fad59614c1f14
+    sec-04-02-stroemung-und-geregelter-zugang: sha256:c8f17531d70165c5
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
