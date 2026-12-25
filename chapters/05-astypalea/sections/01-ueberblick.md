@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: 'Astypalea: Skala und Livadi'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Astypalea: Skala und Livadi
 
@@ -40,10 +40,10 @@ Die Stadt Astypalea (36°32′N 26°21′E), die Chora, steht auf einem Vorgebir
 
 ### Skala
 
-Im Scheitel der kleinen Bucht Skala liegt ein kleiner Hafen. Kleine Fahrzeuge mit Ortskenntnis ankern in der Bucht auf 10 m. Der Grund hält gut, der Platz ist aber bei Nord- und Nordwestwind unsicher, weil Fallböen von den umliegenden Hügeln herabkommen. Der Hauptkai ist 100 m lang mit 5 bis 5,9 m Wasser und dient den Fähren. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Im Scheitel der kleinen Bucht Skala liegt ein kleiner Hafen. Kleine Fahrzeuge mit Ortskenntnis ankern in der Bucht auf 10 m. Der Grund hält gut, der Platz ist aber bei Nord- und Nordwestwind unsicher, weil Fallböen von den umliegenden Hügeln herabkommen. Der Hauptkai ist 100 m lang mit 5 bis 5,9 m Wasser und dient den Fähren. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Skala, Nordseite der Einfahrt Feuer: Fl WR 3s, 16 m. Südostkai Feuer: 3 F R (senkrecht), 7 m, 3 sm. Nordwestkai Feuer: 3 F G (senkrecht), 7 m, 3 sm (Stand 2025).
 
 ### Livadi
 
-Die Bucht Livadi öffnet sich südwestlich der Chora an der Südostseite der Insel; die Landzunge mit der Chora trennt sie von Skala. Kleinfahrzeuge mit Ortskenntnis ankern in der Bucht; Tiefen dafür sind amtlich nicht verzeichnet, ein Feuer hat die Bucht nicht. Fahrtensegler berichten, amtlich nicht bestätigt, von gutem Halt auf Sand weit vor dem Strand in der Nordwestecke und von Schutz bei Wind aus Süd bis Ostnordost, auch bei starkem Nordwind und Meltemi. Im Hochsommer grenzen gelbe Tonnen eine Badezone ab.
+Die Bucht Livadi öffnet sich südwestlich der Chora an der Südostseite der Insel; die Landzunge mit der Chora trennt sie von Skala. Kleinfahrzeuge mit Ortskenntnis ankern in der Bucht; Tiefen dafür sind amtlich nicht verzeichnet, ein Feuer hat die Bucht nicht. Fahrtensegler berichten, ohne amtliche Bestätigung, von gutem Halt auf Sand weit vor dem Strand in der Nordwestecke und von Schutz bei Wind aus Süd bis Ostnordost, auch bei starkem Nordwind und Meltemi. Im Hochsommer grenzen gelbe Tonnen eine Badezone ab.

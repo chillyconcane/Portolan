@@ -2,11 +2,11 @@
 id: sec-01-02-aussengefahren-und-quellenfehler
 number: '1.2'
 title: Außengefahren um Patmos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Außengefahren um Patmos
 

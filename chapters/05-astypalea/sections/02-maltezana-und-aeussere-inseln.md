@@ -2,11 +2,11 @@
 id: sec-05-02-maltezana-und-aeussere-inseln
 number: '5.2'
 title: Maltezana und äußere Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Maltezana und äußere Inseln
 
@@ -26,7 +26,7 @@ Maltezana bei jedem Wetter geschützt, drei Zufahrten, die östliche Vrissi-Durc
 
 ### Maltezana
 
-Die Bucht Maltezana (36°34′N 26°23′E) liegt zwischen Kap Diapori und Kap Vrissi, 1 sm E, und gibt bei jedem Wetter guten Schutz. Zahlreiche Inselchen und Felsen quer vor der Einfahrt schützen sie gegen S; drei Zufahrten führen hinein. Die westliche taugt nur für Kleinfahrzeuge mit Ortskenntnis. Die mittlere zwischen den Inselchen Glinonisi und Chondronisi ist nur 200 m breit befahrbar. Die östliche Vrissi-Durchfahrt zwischen Chondronisi und Kap Vrissi ist die sicherste und meistbenutzte. Kleine Fahrzeuge ankern in der Buchtmitte auf 24 m. Im Ort steht eine Pier mit Feuer. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die Bucht Maltezana (36°34′N 26°23′E) liegt zwischen Kap Diapori und Kap Vrissi, 1 sm E, und gibt bei jedem Wetter guten Schutz. Zahlreiche Inselchen und Felsen quer vor der Einfahrt schützen sie gegen S; drei Zufahrten führen hinein. Die westliche taugt nur für Kleinfahrzeuge mit Ortskenntnis. Die mittlere zwischen den Inselchen Glinonisi und Chondronisi ist nur 200 m breit befahrbar. Die östliche Vrissi-Durchfahrt zwischen Chondronisi und Kap Vrissi ist die sicherste und meistbenutzte. Kleine Fahrzeuge ankern in der Buchtmitte auf 24 m. Im Ort steht eine Pier mit Feuer. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Chondronisi, Ostseite Feuer: Fl W 4,5s, 15 m, 4 sm. Maltezana, Pierkopf Feuer: Fl G 2s, 7 m, 4 sm (Stand 2025).
 

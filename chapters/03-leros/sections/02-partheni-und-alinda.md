@@ -2,11 +2,11 @@
 id: sec-03-02-partheni-und-alinda
 number: '3.2'
 title: Partheni und Alinda
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Partheni und Alinda
 
@@ -36,7 +36,7 @@ Tripiti (37°13′N 26°49′E), 24 m hoch, ist das nordöstliche und äußere I
 
 ### Alinda
 
-Die Bucht Alinda (37°10′N 26°51′E) schneidet in die Nordostseite von Leros ein. Sie gibt bei Nordwind guten Schutz, ist aber nach E offen. Der Ort Alinda steht am Westufer, der kleine Hafen Agia Marina liegt am Südufer dicht innerhalb der Einfahrt. Vor dem Hafen wird auf 18 bis 33 m geankert. Quer über der Einfahrt liegt unreiner Grund, in der Bucht mehrere Wracks; Ortskenntnis ist nötig. Liegeplätze im Hafen Agia Marina sind hier noch nicht beschrieben.
+Die Bucht Alinda (37°10′N 26°51′E) schneidet in die Nordostseite von Leros ein. Sie gibt bei Nordwind guten Schutz, ist aber nach E offen. Der Ort Alinda steht am Westufer, der kleine Hafen Agia Marina liegt am Südufer dicht innerhalb der Einfahrt. Vor dem Hafen wird auf 18 bis 33 m geankert. Quer über der Einfahrt liegt unreiner Grund, in der Bucht mehrere Wracks; Ortskenntnis ist nötig. Liegeplätze im Hafen Agia Marina sind nicht belegt (Stand 12/2026).
 
 Alinda Feuer: Fl W 3s, 16 m, 5 sm (Stand 2025).
 

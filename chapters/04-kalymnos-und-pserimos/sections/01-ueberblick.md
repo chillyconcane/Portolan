@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: 'Kalymnos: Haupthafen und Außenbucht'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Kalymnos: Haupthafen und Außenbucht
 
@@ -32,6 +32,6 @@ Kalymnos (37°00′N 27°00′E), eine der größeren Inseln des Dodekanes, lieg
 
 Der kleine Hafen Kalymnos (36°57′N 26°59′E) liegt am Ufer des Scheitels einer Bucht, die in die Südostseite der Insel einschneidet, zwischen Kap Agios Georgios und Kap Chali, 3,5 sm ENE. Eine Mole schützt den Hafen; an den Kais sind 2,5 bis 6,6 m Wasser. Ihn nutzen Fischer, Kleinfahrzeuge, Fähren und Küstenmotorschiffe. Nahe der Molenwurzel steht eine Kirche mit auffälliger Kuppel, dicht SW davon ein auffälliges Kreuz; an der Nordwestseite des Hafens steht ein auffälliger Uhrturm, an der Ostseite mehrere auffällige Tanks. Dicht nördlich liegt der Fischerhafen Vouvali.
 
-Geankert wird auf 11 m etwa 270 m ESE des Molenkopfs; bei starkem Nordwind ist dieser Platz nicht zu empfehlen, weil Fallböen mit großer Heftigkeit von den Hügeln herabkommen. Weiter draußen in der Bucht liegt man auf 22 bis 37 m über Schlick, Sand und Kraut. Vom Ostufer ziehen mehrere Seekabel nach S in die Bucht. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Geankert wird auf 11 m etwa 270 m ESE des Molenkopfs; bei starkem Nordwind ist dieser Platz nicht zu empfehlen, weil Fallböen mit großer Heftigkeit von den Hügeln herabkommen. Weiter draußen in der Bucht liegt man auf 22 bis 37 m über Schlick, Sand und Kraut. Vom Ostufer ziehen mehrere Seekabel nach S in die Bucht. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Kalymnos, Südmolenkopf Feuer: Fl R 3s, 10 m, 6 sm. Vouvali, Nordmolenkopf Feuer: Fl G 3s, 7 m, 6 sm (Stand 2025).
