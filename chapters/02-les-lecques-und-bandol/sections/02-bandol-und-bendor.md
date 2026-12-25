@@ -26,11 +26,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Fakten Q4.2 24.12.2026 (Stufe gering):** Hafen Bandol nach Hafenführer Figaro Nautisme (Météo Consult, Abruf 24.12.2026); Bendor und Kontakte nicht belegt. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A16.3):** Position der Bucht und Verweis auf Baie de Sanary und Minengebiet ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 9.32, PDF-S. 194. Bewusst nicht übernommen: Einfahrt, La Fourmigue, Hafen, Abwasserleitungen, Moorings (stehen schon im Abschnitt), Sanary mit Schutz, Ankerplatz und Minengebiet (stehen in 3.1), Feuer (Nr. 6744, 6752 schon im Text). Keine Freigabe.
+
 ## Manuskript
 
 ### Baie de Bandol
 
-Die Bucht liegt 3 sm südöstlich der Pointe du Deffend zwischen der Île de Bandol und der Pointe de la Cride, 1 sm südsüdöstlich.
+Die Bucht (43°08′N 5°46′E) liegt 3 sm südöstlich der Pointe du Deffend zwischen der Île de Bandol und der Pointe de la Cride, 1 sm südsüdöstlich. Östlich der Pointe de la Cride schließt die Baie de Sanary an; sie und das Minenverbotsgebiet vor der Spitze beschreibt Abschnitt 3.1.
 
 ### Île de Bandol
 
