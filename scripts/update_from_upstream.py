@@ -70,6 +70,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -176,6 +177,39 @@ def find_issue(title):
     return None
 
 
+def clean_error_text(text, lines_max=8, chars_max=1200):
+    """Fehlertext für einen vorbereiteten Issue-Text (#963): lokale Pfade und Commit-Hashes ersetzen, Leerzeilen weg,
+    höchstens ein paar Zeilen. Buchinhalte gehören nicht in eine Meldung ans Hauptrepository."""
+    out = []
+    for line in str(text or '').splitlines():
+        line = re.sub(r'/(?:home|tmp|runner|workspace)/[^\s`"\']*', '<Pfad>', line)
+        line = re.sub(r'\b[0-9a-f]{7,40}\b', '<Commit>', line)
+        line = re.sub(r'\s+', ' ', line).strip()
+        if line:
+            out.append(line)
+        if len(out) >= lines_max:
+            break
+    return '\n'.join(out)[:chars_max]
+
+
+def prepared_issue_link(manifest, error_text):
+    """#963: vorbereiteter Issue-Link ins Hauptrepository statt einer automatischen Meldung. Das Update legt dort nie
+    selbst ein Issue an; der Nutzer prüft Titel und Text und sendet selbst. Inhalt: Programmversion und die bereinigte
+    Meldung, keine Buchinhalte."""
+    repo = str(((manifest or {}).get('upstream') or {}).get('repo') or '').strip()
+    if not repo:
+        return ''
+    version = str((manifest or {}).get('version') or '').strip() or 'unbekannt'
+    title = f'Update-Lauf mit GhostWriter {version} scheitert'
+    body = ('Der Update-Lauf ist mit einem Fehler stehen geblieben. Diese Meldung ist nur vorbereitet, nicht gesendet: '
+            'bitte prüfen, ergänzen und selbst absenden, wenn der Fehler am Programm liegt.\n\n'
+            f'- Programmversion: {version}\n'
+            f'- Meldung:\n\n```\n{clean_error_text(error_text)}\n```\n\n'
+            'Der Text enthält keine Buchinhalte. Schritte zum Nachstellen, Betriebssystem und Browser helfen bei der Bearbeitung.')
+    return f'https://github.com/{repo}/issues/new?' + urllib.parse.urlencode(
+        {'title': title, 'body': body, 'labels': 'fehler:update'})
+
+
 def repair_hints(output):
     """Reparaturweg für abgeschlossene Abschnitte und Teile, deren Text vom Fingerabdruck der Freigabe abweicht (#595, #563).
     `output` ist die Ausgabe von validate_project.py; leer, wenn keine solche Meldung darin steht."""
@@ -248,6 +282,20 @@ def is_own_workflow(path):
     return bool(name) and '/' not in name and fnmatch.fnmatch(name, OWN_WORKFLOW)
 
 
+def upstream_only_paths(manifest):
+    """Workflows, die nur im Hauptrepository laufen (#1380). Eigene Workflows (own-*.yml) bleiben immer außen vor (#825)."""
+    paths = [str(p).strip().rstrip('/') for p in (manifest or {}).get('upstream_only') or []]
+    return [p for p in paths if p and not is_own_workflow(p)]
+
+
+def upstream_only_hint(paths):
+    """Hinweis zu Upstream-Workflows, die noch im Buch liegen: Ohne GHOSTWRITER_UPDATE_TOKEN entfernt das Update sie nicht."""
+    if not paths:
+        return ''
+    return (f'{len(paths)} Upstream-Workflow(s) liegen noch im Buch, Entfernen braucht GHOSTWRITER_UPDATE_TOKEN: '
+            + ', '.join(paths))
+
+
 def generated_entries(manifest):
     """[(Zieldatei, Quelle im Buch)] der Gruppe `generated` im Manifest (#825)."""
     return [(str(e['path']), str(e['source'])) for e in manifest.get('generated') or []
@@ -276,10 +324,12 @@ def build_generated(wt, manifest):
 
 def resolve_paths(wt, up_rev, manifest, can_workflows):
     """Nach dem Merge: Programmdateien vom Hauptrepository, Buchdateien wie im Buch, eigene Workflows (own-*.yml) bleiben,
-    `generated` wird aus eigenen Daten neu gebaut (#825).
+    `generated` wird aus eigenen Daten neu gebaut (#825), Upstream-Workflows werden nie ausgeliefert und vorhandene Kopien
+    entfernt (#1380).
     Gibt (ungelöste Konflikte, ausgelassene Workflow-Dateien) zurück."""
     managed = [p for p in manifest.get('managed') or []]
     book = [p for p in manifest.get('book') or []]
+    upstream_only = upstream_only_paths(manifest)
     if not can_workflows:
         managed = [p for p in managed if not under(WORKFLOWS, [p]) and p.rstrip('/') != WORKFLOWS]
     # Eigene Workflows vor dem Ersetzen des Ordners sichern
@@ -311,19 +361,65 @@ def resolve_paths(wt, up_rev, manifest, can_workflows):
     skipped = []
     if not can_workflows:
         skipped = [f for f in git('diff', '--name-only', 'HEAD', up_rev, '--', WORKFLOWS, cwd=wt).splitlines()
-                   if f and not is_own_workflow(f)]
+                   if f and not is_own_workflow(f) and not under(f, upstream_only)]
         git('rm', '-r', '-q', '--cached', '--ignore-unmatch', '--', WORKFLOWS, cwd=wt)
         shutil.rmtree(Path(wt) / WORKFLOWS, ignore_errors=True)
         if exists('HEAD', WORKFLOWS, wt):
             git('checkout', 'HEAD', '--', WORKFLOWS, cwd=wt)
+    # Upstream-Workflows gehören nicht ins Buch (#1380): nicht ausliefern und vorhandene Kopien entfernen.
+    # Ohne Token bleiben sie stehen (Löschen braucht die Workflow-Berechtigung); der Bericht nennt sie dann.
+    if can_workflows:
+        for p in upstream_only:
+            target = Path(wt) / p
+            git('rm', '-r', '-q', '--cached', '--ignore-unmatch', '--', p, cwd=wt)
+            shutil.rmtree(target, ignore_errors=True) if target.is_dir() else target.unlink(missing_ok=True)
     unresolved = [f for f in git('diff', '--name-only', '--diff-filter=U', cwd=wt).splitlines() if f]
     return unresolved, skipped
 
 
-def run(cmd, wt):
-    r = subprocess.run([sys.executable, *cmd], cwd=wt, text=True, capture_output=True,
-                       env={**os.environ, 'PYTHONDONTWRITEBYTECODE': '1'})   # kein __pycache__ im Buch-Commit
+def run(cmd, wt, branch=None):
+    env = {**os.environ, 'PYTHONDONTWRITEBYTECODE': '1'}   # kein __pycache__ im Buch-Commit
+    if branch:
+        env['GHOSTWRITER_BRANCH'] = branch   # Prüfung im losgelösten Arbeitsbaum (#1256)
+    r = subprocess.run([sys.executable, *cmd], cwd=wt, text=True, capture_output=True, env=env)
     return r.returncode, (r.stdout + r.stderr).strip()
+
+
+def repo_name_warnings(here, base='.'):
+    """Hinweise, wenn assistant.yml, library.json oder origin noch einen anderen Repository-Namen nennen (#1072).
+
+    Erste Stufe: nur melden, nichts umbenennen und nichts auf den Standard-Branch schreiben.
+    """
+    here = (here or '').strip()
+    if not here:
+        return []
+    found, seen = [], set()
+
+    def add(name, text):
+        name = str(name or '').strip()
+        if not name or name.casefold() == here.casefold() or name.casefold() in seen:
+            return
+        seen.add(name.casefold())
+        found.append(f'{text} („{name}“ statt „{here}“). Repository umbenannt? Profil und Skill nachziehen mit '
+                     f'`python scripts/assistant.py . rename-repo {here}`.')
+
+    prof = Path(base, 'assistant.yml')
+    if prof.is_file():
+        try:
+            add((yaml.safe_load(prof.read_text(encoding='utf-8')) or {}).get('repo'), 'assistant.yml nennt einen anderen Namen')
+        except (OSError, yaml.YAMLError):
+            pass
+    lib = Path(base, 'library.json')
+    if lib.is_file():
+        try:
+            add((json.loads(lib.read_text(encoding='utf-8')) or {}).get('repo'), 'library.json wurde für einen anderen Namen erzeugt')
+        except (OSError, ValueError):
+            pass
+    url = git('remote', 'get-url', 'origin', cwd=base, check=False)
+    m = re.search(r'github\.com[:/]([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+?)(?:\.git)?/?$', url)
+    if m:
+        add(m.group(1), 'origin zeigt auf einen anderen Namen')
+    return found
 
 
 def commits(n):
@@ -444,6 +540,9 @@ def update_branch(branch, up_rev, up_label, up_manifest, args, can_workflows, re
     managed = [m.rstrip('/') for m in up_manifest.get('managed') or []]
     if not can_workflows:
         managed = [m for m in managed if m != WORKFLOWS]
+    upstream_only = upstream_only_paths(up_manifest)
+    stale_upstream_only = [p for p in upstream_only if exists(base, p)]   # Kopien im Buch (#1380)
+    hint = '' if can_workflows else upstream_only_hint(stale_upstream_only)
     try:
         generated = expected_start(base, up_rev, branch)
     except RuntimeError as error:
@@ -456,7 +555,10 @@ def update_branch(branch, up_rev, up_label, up_manifest, args, can_workflows, re
         previous = git('ls-tree', '-r', '--name-only', base, '--', 'docs/start').splitlines()
         drift.extend(path for path in previous if path not in generated)
     # #825: eigene Workflows (own-*.yml) sind keine Abweichung; gebaute Dateien nur, wenn sie nicht zur Quelle im Buch passen
-    drift = [f for f in drift if not is_own_workflow(f)]
+    # #1380: Upstream-Workflows zählen nie als Programmabweichung; vorhandene Kopien im Buch dagegen schon, denn das Update entfernt sie
+    drift = [f for f in drift if not is_own_workflow(f) and not under(f, upstream_only)]
+    if can_workflows:
+        drift.extend(p for p in stale_upstream_only if p not in drift)
     for path, source in generated_entries(up_manifest):
         src = show(base, source)
         if src is None:
@@ -471,7 +573,8 @@ def update_branch(branch, up_rev, up_label, up_manifest, args, can_workflows, re
                 'text': f'Stand von main ({own_version}+{git("rev-list", "--count", up_rev + ".." + base)}), '
                         f'wartet auf das nächste Release (jetzt {release["tag"]})'}
     if behind == 0 and not drift:
-        return {**res, 'status': 'current', 'text': f'aktuell, nicht hinter {up_label}'}
+        return {**res, 'status': 'current',
+                'text': f'aktuell, nicht hinter {up_label}' + (f' · ⚠️ {hint}' if hint else '')}
     config = yaml.safe_load(show(base, 'ghostwriter.yml') or '{}') or {}
     if (config.get('updates') or {}).get('auto') is False:
         return {**res, 'status': 'skipped', 'text': f'{commits(behind)} hinter {up_label}; automatische Updates abgeschaltet'}
@@ -479,13 +582,16 @@ def update_branch(branch, up_rev, up_label, up_manifest, args, can_workflows, re
     if own and version_tuple(own.get('version')) > version_tuple(version):
         return {**res, 'status': 'skipped',
                 'text': f'{commits(behind)} hinter {up_label}, aber neuere Programmversion ({own.get("version")} > {version}); kein Zurücksetzen'}
-    workflows_differ = any(not is_own_workflow(f) for f in git('diff', '--name-only', base, up_rev, '--', WORKFLOWS).splitlines() if f)
+    workflows_differ = any(not is_own_workflow(f) and not under(f, upstream_only)
+                           for f in git('diff', '--name-only', base, up_rev, '--', WORKFLOWS).splitlines() if f)
     if not up_manifest and not (related and ahead == 0 and (can_workflows or not workflows_differ)):
         return {**res, 'status': 'skipped',
                 'text': f'{commits(behind)} hinter {up_label}; dort gibt es kein {MANIFEST}, daher nur von Hand zusammenführen'}
 
-    # Ohne eigene Commits: Fast-Forward wie „Sync fork“
+    # Ohne eigene Commits: Fast-Forward wie „Sync fork“. Nicht, solange Upstream-Workflows im Buch liegen (#1380):
+    # dann muss der Update-Commit sie entfernen.
     if (generated is None and related and ahead == 0 and (can_workflows or not workflows_differ)
+            and not (can_workflows and stale_upstream_only)
             and not any(exists(up_rev, p) for p in OWN_ONLY)):
         if args.dry_run:
             return {**res, 'status': 'updated', 'text': f'(Probelauf) Fast-Forward um {commits(behind)} auf {up_label}'}
@@ -515,7 +621,7 @@ def update_branch(branch, up_rev, up_label, up_manifest, args, can_workflows, re
             for cmd in cmds:
                 if not (Path(wt) / cmd[0]).is_file():
                     continue
-                code, out = run(cmd, wt)
+                code, out = run(cmd, wt, branch if cmd[0].endswith('validate_project.py') else None)
                 steps.append(f'$ python {" ".join(cmd)}\n{out}')
                 if cmd[0].endswith('migrate_project.py') and not code:
                     changes = [l[len('migriert: '):] for l in out.splitlines() if l.startswith('migriert: ')]
@@ -573,6 +679,8 @@ def update_branch(branch, up_rev, up_label, up_manifest, args, can_workflows, re
             text += ' · Daten migriert' + (f' auf Datenversion {migration["to"]}' if migration.get('to') is not None else '')
         if skipped:
             text += f' ⚠️ {len(skipped)} Workflow-Datei(en) ausgelassen: Secret GHOSTWRITER_UPDATE_TOKEN fehlt'
+        if hint:
+            text += f' · ⚠️ {hint}'
         return {**res, 'status': 'updated', 'text': text}
     finally:
         subprocess.run(['git', 'worktree', 'remove', '--force', wt], capture_output=True)
@@ -612,7 +720,10 @@ def follow_work_branch(branch, args, can_workflows, find_pr=open_change_package)
     if not pr:
         return {**res, 'status': 'skipped', 'text': f'{commits(behind)} hinter {branch}; kein offener Pull Request, nicht angefasst'}
     label = f'Änderungspaket #{pr}'
-    workflows = [f for f in git('diff', '--name-only', f'{head}...{base}', '--', WORKFLOWS).splitlines() if f]
+    # #1380: Upstream-Workflows werden nie ausgeliefert; ihre Änderungen halten das Änderungspaket nicht auf.
+    upstream_only = upstream_only_paths(yaml.safe_load(show(base, MANIFEST) or '{}') or {})
+    workflows = [f for f in git('diff', '--name-only', f'{head}...{base}', '--', WORKFLOWS).splitlines()
+                 if f and not under(f, upstream_only)]
     if workflows and not can_workflows:
         return {**res, 'status': 'skipped',
                 'text': f'{label}: {commits(behind)} hinter {branch}, aber Workflow-Dateien geändert; ohne '
@@ -661,7 +772,11 @@ def update_plugins(branch, channel, args):
     None, wenn das Buch keine Plugins nutzt; sonst ein Ergebnis wie update_branch (status updated|current|skipped|failed)."""
     base = f'origin/{branch}'
     config = yaml.safe_load(show(base, 'ghostwriter.yml') or '{}') or {}
-    if not (config.get('plugins') or exists(base, PLUGIN_STATE)) or not exists(base, 'scripts/plugin_sync.py'):
+    profile = (yaml.safe_load(show(base, 'assistant.yml') or '{}') or {}) if branch == default_branch() else {}
+    lib_plugins = profile.get('plugins') if isinstance(profile.get('plugins'), dict) else {}
+    lib_enabled = any(isinstance(v, dict) and v.get('enabled') is True for v in lib_plugins.values())
+    library = branch == default_branch() and lib_enabled
+    if not (config.get('plugins') or exists(base, PLUGIN_STATE) or lib_enabled) or not exists(base, 'scripts/plugin_sync.py'):
         return None
     if (config.get('updates') or {}).get('auto') is False:
         return None
@@ -672,6 +787,8 @@ def update_plugins(branch, channel, args):
         version = (yaml.safe_load(show(base, MANIFEST) or '{}') or {}).get('version')
         out_file = Path(wt, '.plugin-sync.json')
         cmd = ['scripts/plugin_sync.py', '.', '--channel', channel, '--json', str(out_file)]
+        if library:
+            cmd.append('--library')
         if version:
             cmd += ['--core-version', str(version)]
         code, out = run(cmd, wt)
@@ -687,7 +804,7 @@ def update_plugins(branch, channel, args):
             return {**res, 'status': 'failed',
                     'text': 'Plugins nicht eingespielt: ' + '; '.join(failures or [out[-500:]])
                             + ('\n' + '\n'.join(notes) if notes else '')}
-        code, check_out = run(['scripts/validate_project.py', '.'], wt) if exists('HEAD', 'scripts/validate_project.py', wt) else (0, '')
+        code, check_out = run(['scripts/validate_project.py', '.'], wt, branch) if exists('HEAD', 'scripts/validate_project.py', wt) else (0, '')
         git('add', '-A', cwd=wt)
         files = [f for f in git('diff', '--cached', '--name-only', 'HEAD', cwd=wt).splitlines() if f]
         if not files:
@@ -873,15 +990,23 @@ def main(argv):
         return 0
 
     head = f'Hauptrepository: `{repo}`'
+    upstream_rev = release['sha'] if release else f'{up_ns}/{ref}'
+    upstream_version = (yaml.safe_load(show(upstream_rev, MANIFEST) or '{}') or {}).get('version') or '?'
+    upstream_short = git('rev-parse', '--short', upstream_rev)
     if release:   # #604: Version, Tag und Link zu den Release-Notizen
-        rel_version = (yaml.safe_load(show(release['sha'], MANIFEST) or '{}') or {}).get('version') or '?'
+        rel_version = upstream_version
         head += (f' · Kanal `{channel}` · Release {rel_version} (Tag `{release["tag"]}`, '
                  f'[Release-Notizen](https://github.com/{repo}/releases/tag/{release["tag"]}))')
     lines = ['## GhostWriter-Update', '', head, '',
+             f'Version (Kurzhash): {upstream_version} (`{upstream_short}`)', '',
              '| Branch | hinter | Ergebnis |', '|---|--:|---|']
+    warnings = repo_name_warnings(here)
+    if warnings:
+        lines += ['', '⚠️ Repository-Name weicht ab:', *[f'- {w}' for w in warnings]]
     icon = {'updated': '✅', 'current': '✔️', 'skipped': '⏭️', 'failed': '❌', 'conflict': '⚠️'}
     results, failed = [], False
     denied = None   # #1023: Text des ersten Zugangsfehlers; danach keine Pushes mehr
+    failure_text = ''   # #963: erste Fehlermeldung für den vorbereiteten Issue-Link
     for branch in branches(manifest, same_repo, ref, args.branch):
         if denied:
             res = {'branch': branch, 'status': 'skipped', 'text': 'übersprungen: Token ohne Schreibrecht (siehe Sammelmeldung)'}
@@ -904,6 +1029,7 @@ def main(argv):
         lines.append(f'| `{branch}` | {res.get("behind", "?")} | {icon[res["status"]]} {res["text"].splitlines()[0]} |')
         if res['status'] == 'failed':
             failed = True
+            failure_text = failure_text or res['text']
             if res['text'].startswith(DENIED_HEAD):
                 denied = res['text']
             elif not args.dry_run:
@@ -925,6 +1051,7 @@ def main(argv):
                 lines.append(f'| `{branch}` (Plugins) | – | {icon[plug["status"]]} {plug["text"].splitlines()[0]} |')
                 if plug['status'] == 'failed':
                     failed = True
+                    failure_text = failure_text or plug['text']
                     if plug['text'].startswith(DENIED_HEAD):
                         denied = plug['text']
                     elif not args.dry_run:
@@ -952,6 +1079,14 @@ def main(argv):
             report_access_failure(denied)
     elif not failed and not args.dry_run and args.branch is None:
         close_access_issue('Der Zugang funktioniert wieder; das Update ist ohne Zugangsfehler durchgelaufen.')
+    if failed and failure_text and not denied and not same_repo:
+        # #963: kein automatisches Issue im Hauptrepository, sondern ein vorbereiteter Link; der Nutzer sendet selbst.
+        link = prepared_issue_link(manifest, failure_text)
+        if link:
+            lines += ['', '**Fehler melden (nur wenn er am Programm liegt):** '
+                          f'[Vorbereitetes Issue im Hauptrepository öffnen]({link}) – Titel und Text sind vorausgefüllt '
+                          '(Programmversion und bereinigte Meldung, keine Buchinhalte); gesendet wird erst durch dich. '
+                          'Im Hauptrepository legt das Update nie selbst ein Issue an (#963).']
     summary(lines)
     if args.status:
         Path(args.status).write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding='utf-8')

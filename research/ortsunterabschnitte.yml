@@ -1,0 +1,132 @@
+datum: '2026-12-15'
+quellcommit: b364b494bb6e5962da346e2be28cbc6e0b15c236
+status: am_manuskript_zugeordnet
+hinweis: 'Begleitzuordnung: natives Ortsmodell unterstützt Abschnitte, keine eigenen Unterabschnitts-IDs. Überschrift und
+  Pfad sind die genaue Fundstelle. Erzeugt mit ortsgliederung.py.'
+zuordnungen:
+- orts_id: pl-arnomuendung
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-marina-di-pisa/sections/01-ueberblick.md
+  ueberschrift: Arnomündung
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-marina-di-pisa
+  abschnitt: sec-01-01-ueberblick
+  pfad: chapters/01-marina-di-pisa/sections/01-ueberblick.md
+  ueberschrift: Marina di Pisa
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-meloria
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-livorno-und-die-secche-della-meloria/sections/01-ueberblick.md
+  ueberschrift: Secche della Meloria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-livorno
+  abschnitt: sec-02-01-ueberblick
+  pfad: chapters/02-livorno-und-die-secche-della-meloria/sections/01-ueberblick.md
+  ueberschrift: Livorno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-reede-livorno
+  abschnitt: sec-02-02-reede-und-verkehrskontrolle
+  pfad: chapters/02-livorno-und-die-secche-della-meloria/sections/02-reede-und-verkehrskontrolle.md
+  ueberschrift: Reede von Livorno
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-calafuria
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-castiglioncello-bis-cecina/sections/01-ueberblick.md
+  ueberschrift: Calafuria
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castiglioncello
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-castiglioncello-bis-cecina/sections/01-ueberblick.md
+  ueberschrift: Castiglioncello
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-rosignano-solvay
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-castiglioncello-bis-cecina/sections/01-ueberblick.md
+  ueberschrift: Rosignano Solvay
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vada
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-castiglioncello-bis-cecina/sections/01-ueberblick.md
+  ueberschrift: Vada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-secche-di-vada
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-castiglioncello-bis-cecina/sections/01-ueberblick.md
+  ueberschrift: Secche di Vada
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cecina
+  abschnitt: sec-03-01-ueberblick
+  pfad: chapters/03-von-castiglioncello-bis-cecina/sections/01-ueberblick.md
+  ueberschrift: Cecina
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-bibbona
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-san-vincenzo-und-baratti/sections/01-ueberblick.md
+  ueberschrift: Bibbona
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-castagneto
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-san-vincenzo-und-baratti/sections/01-ueberblick.md
+  ueberschrift: Castagneto
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-san-vincenzo
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-san-vincenzo-und-baratti/sections/01-ueberblick.md
+  ueberschrift: San Vincenzo
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-punta-del-molino
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-san-vincenzo-und-baratti/sections/01-ueberblick.md
+  ueberschrift: Punta del Molino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-baratti
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-san-vincenzo-und-baratti/sections/01-ueberblick.md
+  ueberschrift: Porto Baratti
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-vorgebirge-von-piombino
+  abschnitt: sec-04-01-ueberblick
+  pfad: chapters/04-san-vincenzo-und-baratti/sections/01-ueberblick.md
+  ueberschrift: Vorgebirge von Piombino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-kanal-von-piombino
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-piombino-und-der-kanal-von-piombino/sections/01-ueberblick.md
+  ueberschrift: Kanal von Piombino
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-palmaiola-insel
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-piombino-und-der-kanal-von-piombino/sections/01-ueberblick.md
+  ueberschrift: Palmaiola
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-cerboli-insel
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-piombino-und-der-kanal-von-piombino/sections/01-ueberblick.md
+  ueberschrift: Cerboli
+  ebene: 3
+  bezug: ausgearbeitet
+- orts_id: pl-piombino
+  abschnitt: sec-05-01-ueberblick
+  pfad: chapters/05-piombino-und-der-kanal-von-piombino/sections/01-ueberblick.md
+  ueberschrift: Piombino
+  ebene: 3
+  bezug: ausgearbeitet

@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Toskanische Küste – Pisa bis Piombino
-  description: 'Der Band folgt der toskanischen Küste von Marina di Pisa und der Arnomündung über Livorno und die Secche della Meloria, Castiglioncello, Vada, Cecina, San Vincenzo und Baratti bis Piombino und zum Kanal nach Elba.'
+  description_short: 'Die toskanische Küste von der Arnomündung über Livorno, Vada und Baratti bis Piombino und zum Kanal nach Elba.'
+  description: 'Der Band beschreibt die toskanische Küste zwischen der Arnomündung und dem Kanal von Piombino. Er führt von Marina di Pisa zu den Secche della Meloria und dem Hafen Livorno mit Reede und Verkehrsregeln, an der Felsküste von Calafuria und Castiglioncello entlang nach Vada mit seinen Untiefen und Cecina, über Bibbona, Castagneto und San Vincenzo nach Baratti und um das Vorgebirge von Piombino in den Kanal nach Elba. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -98,11 +98,11 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Meloria und Livornos Zufahrten
+      title: Secche della Meloria und Livorno
       path: chapters/02-livorno-und-die-secche-della-meloria/sections/01-ueberblick.md
     - id: sec-02-02-reede-und-verkehrskontrolle
       public: false
-      title: Reede und Verkehrskontrolle
+      title: Reede und Verkehrsregeln von Livorno
       path: chapters/02-livorno-und-die-secche-della-meloria/sections/02-reede-und-verkehrskontrolle.md
   - id: ch-03-von-castiglioncello-bis-cecina
     public: true
@@ -135,7 +135,7 @@ structure:
       title: Piombino und der Kanal nach Elba
       path: chapters/05-piombino-und-der-kanal-von-piombino/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens

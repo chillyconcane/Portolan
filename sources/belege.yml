@@ -1,0 +1,84 @@
+belege:
+- id: bel-0001
+  src: src-nga-pub131-2025
+  claim: 'Marina di Pisa und Arnomündung: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.27, S. 229
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0002
+  src: src-nga-pub113-2025-11
+  claim: 'Marina di Pisa und Arnomündung: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7868
+  certainty: confirmed
+  sections:
+  - sec-01-01-ueberblick
+- id: bel-0003
+  src: src-nga-pub131-2025
+  claim: 'Secche della Meloria und Livorno: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.28, S. 229–230; 10.29, S. 230–237
+  certainty: likely
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0004
+  src: src-nga-pub113-2025-11
+  claim: 'Secche della Meloria und Livorno: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7872, 7874, 7876, 7880, 7892, 7896, 7924
+  certainty: confirmed
+  sections:
+  - sec-02-01-ueberblick
+- id: bel-0005
+  src: src-nga-pub131-2025
+  claim: 'Reede und Verkehrsregeln von Livorno: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.29, S. 230–237
+  certainty: likely
+  sections:
+  - sec-02-02-reede-und-verkehrskontrolle
+- id: bel-0006
+  src: src-nga-pub131-2025
+  claim: 'Castiglioncello, Vada und Cecina: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.30, S. 237; 10.31, S. 237
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0007
+  src: src-nga-pub113-2025-11
+  claim: 'Castiglioncello, Vada und Cecina: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 7936, 7940, 8980, 8984, 8984
+  certainty: confirmed
+  sections:
+  - sec-03-01-ueberblick
+- id: bel-0008
+  src: src-nga-pub131-2025
+  claim: 'San Vincenzo und Baratti: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 10.31, S. 237–238; 10.32, S. 238
+  certainty: likely
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0009
+  src: src-nga-pub113-2025-11
+  claim: 'San Vincenzo und Baratti: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8988
+  certainty: confirmed
+  sections:
+  - sec-04-01-ueberblick
+- id: bel-0010
+  src: src-nga-pub131-2025
+  claim: 'Piombino und der Kanal nach Elba: Küstenbeschreibung, Landmarken, Gefahren und Regeln des Abschnitts'
+  locator: Abschn. 13.2, S. 295; 13.3, S. 295–297; 10.40, S. 241
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0011
+  src: src-nga-pub113-2025-11
+  claim: 'Piombino und der Kanal nach Elba: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  locator: Nr. 8992, 8996, 9000, 8996
+  certainty: confirmed
+  sections:
+  - sec-05-01-ueberblick
+- id: bel-0012
+  src: src-adsp-tirreno-programma-2026
+  claim: 'Piombino und der Kanal nach Elba: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  certainty: likely
+  sections:
+  - sec-05-01-ueberblick

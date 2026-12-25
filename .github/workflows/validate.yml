@@ -134,8 +134,9 @@ jobs:
           fi
 
       - name: Branches holen
-        # Serien (#116): Figuren und Bände stehen auf dem Standard-Branch
-        run: git fetch -q --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' || true
+        # Serien (#116): Figuren und Bände stehen auf dem Standard-Branch.
+        # Nur Bäume laden (blobless); die wenigen ghostwriter.yml holt git bei Bedarf (#950).
+        run: git fetch -q --depth=1 --filter=blob:none origin '+refs/heads/*:refs/remotes/origin/*' || git fetch -q --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' || true
 
       - name: Buchprojekte prüfen
         env:
@@ -180,7 +181,7 @@ jobs:
           GHOSTWRITER_DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           [ -f scripts/library.py ] || exit 0
-          git fetch -q --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' || true
+          git fetch -q --depth=1 --filter=blob:none origin '+refs/heads/*:refs/remotes/origin/*' || git fetch -q --depth=1 origin '+refs/heads/*:refs/remotes/origin/*' || true
           python scripts/library.py list
           python scripts/library.py check
 
@@ -193,7 +194,7 @@ jobs:
         run: |
           upstream=$(python -c "import yaml;print((yaml.safe_load(open('ghostwriter-manifest.yml')).get('upstream') or {}).get('repo',''))")
           [ "$upstream" = "$GITHUB_REPOSITORY" ] && [ -f scripts/library.py ] || exit 0
-          git fetch -q --depth=1 --tags origin '+refs/heads/*:refs/remotes/origin/*' || true
+          git fetch -q --depth=1 --tags --filter=blob:none origin '+refs/heads/*:refs/remotes/origin/*' || git fetch -q --depth=1 --tags origin '+refs/heads/*:refs/remotes/origin/*' || true
           python scripts/library.py check-program
 
       - name: Übersichtsdatei prüfen
@@ -210,6 +211,19 @@ jobs:
         if: steps.kind.outputs.program == '1'
         with:
           node-version: '22'
+
+      - name: Browsermessungen (echtes Chromium, #1623)
+        # Die sechs Messdateien prüfen Abstände, Breiten und Kontraste an der gebauten App (#1408, #1493).
+        # Ohne Browser sagen sie nichts aus; GW_TEST_REQUIRE_BROWSER=1 macht daraus einen Fehler statt eines stillen Sprungs.
+        # playwright-core wird ohne eigenes Browser-Paket installiert; gemessen wird mit dem Chrome des Runners.
+        if: steps.kind.outputs.program == '1' && steps.scope.outputs.mode != 'skip'
+        run: |
+          [ -d apps/web/tests ] || exit 0
+          mkdir -p "$RUNNER_TEMP/pw"
+          npm install --prefix "$RUNNER_TEMP/pw" --no-save --no-audit --no-fund playwright-core@1 >/dev/null
+          export GW_TEST_PLAYWRIGHT="$RUNNER_TEMP/pw/node_modules/playwright-core"
+          export GW_TEST_REQUIRE_BROWSER=1
+          python scripts/browser_messen.py
 
       - name: Satzpakete – Cache-Schlüssel
         # PDF-/EPUB-Tests brauchen pandoc, XeLaTeX und poppler-utils (wie proof/edition/omnibus), qpdf für die Vorderseite im PDF (#324);

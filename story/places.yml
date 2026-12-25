@@ -1,0 +1,246 @@
+places:
+- id: pl-marina-di-pisa
+  name: Marina di Pisa
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.6724
+    lon: 10.2728
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-arnomuendung
+  name: Arnomündung
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 43.67667
+    lon: 10.26833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7868, S. 137, PDF-S. -: 43° 40.6'' N, 10° 16.1'' E. Punktzweck: Feuer (Südmole);
+      kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-livorno
+  name: Livorno
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 42.7902
+    lon: 10.3402
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-meloria
+  name: Meloria
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 43.5642
+    lon: 10.3318
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-castiglioncello
+  name: Castiglioncello
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.4054
+    lon: 10.4102
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-cecina
+  name: Cecina
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.3113
+    lon: 10.5173
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-vada
+  name: Vada
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.3509
+    lon: 10.4582
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-san-vincenzo
+  name: San Vincenzo
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 44.2996
+    lon: 8.0706
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-baratti
+  name: Baratti
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 42.9986
+    lon: 10.5167
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-piombino
+  name: Piombino
+  kind: Ort
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.9232
+    lon: 10.5268
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-reede-livorno
+  name: Reede von Livorno
+  kind: Reede
+  sections:
+  - sec-02-02-reede-und-verkehrskontrolle
+- id: pl-calafuria
+  name: Calafuria
+  kind: Küstenabschnitt
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.48333
+    lon: 10.33333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.30, S. 237, PDF-S. 246: 43°29''N., 10°20''E. Punktzweck: Übersichtspunkt (Torre
+      del Boccale); kein Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-rosignano-solvay
+  name: Rosignano Solvay
+  kind: Ort
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.39603
+    lon: 10.43405
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-secche-di-vada
+  name: Secche di Vada
+  kind: Untiefe
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 43.32
+    lon: 10.365
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8980, S. 157, PDF-S. -: 43° 19.2'' N, 10° 21.9'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-bibbona
+  name: Bibbona
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.26978
+    lon: 10.59726
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-castagneto
+  name: Castagneto
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.16074
+    lon: 10.611
+    accuracy: 1000
+    accuracy_unit: m
+    source: text
+    note: 'OpenStreetMap (ODbL), Abruf 23.12.2026, Ortsmitte; nicht gegen Seekarte geprüft'
+- id: pl-punta-del-molino
+  name: Punta del Molino
+  kind: Kap
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.01667
+    lon: 10.51667
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.31, S. 238, PDF-S. 247: 43°01''N., 10°31''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-vorgebirge-von-piombino
+  name: Vorgebirge von Piombino
+  kind: Vorgebirge
+  sections:
+  - sec-04-01-ueberblick
+- id: pl-kanal-von-piombino
+  name: Kanal von Piombino
+  kind: Passage
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.9
+    lon: 10.48333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 13.2, S. 295, PDF-S. 302: 42°54''N., 10°29''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-palmaiola-insel
+  name: Palmaiola
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.865
+    lon: 10.47667
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 8992, S. 157, PDF-S. -: 42° 51.9'' N, 10° 28.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cerboli-insel
+  name: Cerboli
+  kind: Insel
+  sections:
+  - sec-05-01-ueberblick
+  position:
+    lat: 42.86667
+    lon: 10.55
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.40, S. 241, PDF-S. 250: 42°52''N., 10°33''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
