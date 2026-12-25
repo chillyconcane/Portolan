@@ -2,11 +2,11 @@
 id: sec-04-02-cap-canet-und-la-llosa
 number: '4.2'
 title: Cap de Canet und Bajo Punta la Llosa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Cap de Canet und Bajo Punta la Llosa
 

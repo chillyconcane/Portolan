@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Puerto de Sagunto
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Puerto de Sagunto
 
@@ -36,4 +36,4 @@ Das Lotsen ist Pflicht; die Lotsen steigen meist etwa 1 sm südöstlich der Einf
 
 #### Vorsicht
 
-Wind aus N oder E kann in der Einfahrt so starke Dünung aufwerfen, dass Ein- und Auslaufen nicht möglich ist. Um den Hafen liegen Fischzuchten, deren Lage sich zuweilen ändert; die aktuelle Lage steht in den örtlichen Seekarten. Dicht nordöstlich der Plattform des Erzterminals liegt eine Fischzucht, die durch Leuchttonnen bezeichnet ist.
+Wind aus N oder O kann in der Einfahrt so starke Dünung aufwerfen, dass Ein- und Auslaufen nicht möglich ist. Um den Hafen liegen Fischzuchten, deren Lage sich zuweilen ändert; die aktuelle Lage steht in den örtlichen Seekarten. Dicht nordöstlich der Plattform des Erzterminals liegt eine Fischzucht, die durch Leuchttonnen bezeichnet ist.
