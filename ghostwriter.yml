@@ -84,7 +84,7 @@ structure:
     public: true
     title: Portovenere und Palmaria
     path: chapters/01-portovenere-und-palmaria
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: La Spezia und Lerici
     path: chapters/02-la-spezia-und-lerici
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Marina di Carrara
     path: chapters/03-marina-di-carrara
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -118,7 +118,7 @@ structure:
     public: true
     title: Viareggio
     path: chapters/04-viareggio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Viareggio und die Sandküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Viareggio und die Sandküste
 
@@ -34,4 +34,4 @@ Der Badeort liegt am seewärtigen Ende des Canale della Burlamacca. An der Kanal
 
 Innerhalb 1 sm vor der Einfahrt ist Stoppen verboten. Vor dem Hafen liegen mehrere ausgewiesene Reeden mit 150 m Radius auf 10 bis 12 m; die gedruckten Koordinaten widersprechen sich und werden hier nicht wiedergegeben. Etwa 150 m vor dem Ufer, 0,4 sm nordwestlich der Einfahrt, liegt dicht unter der Oberfläche ein gefährliches, mit Zement beladenes Wrack. Zwischen Viareggio und Livorno liegen weitere gefährliche Wracks. Vor den Flussmündungen ändern sich Tiefen und Bänke; man hält mindestens 1 sm Abstand.
 
-Feuer (alle Stand 2025): Viareggio Fl W 5s, Feuerhöhe 30 m, Tragweite 22 sm; neuer Außenwellenbrecher Iso G 3s, Feuerhöhe 9 m, Tragweite 9 sm; Nordmole Iso R 3s, Feuerhöhe 9 m, Tragweite 7 sm.
+Feuer (alle Stand 2025): Viareggio Fl.W 5 s, Feuerhöhe 30 m, Tragweite 24 sm; neuer Außenwellenbrecher Iso.G 3 s, Feuerhöhe 9 m, Tragweite 9 sm; Nordmole Iso.R 3 s, Feuerhöhe 9 m, Tragweite 7 sm.

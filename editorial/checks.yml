@@ -52,3 +52,51 @@ checks:
   report: editorial/lektorat-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-11.md
   notes: 1
   note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
+- id: pr-004
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  digests:
+    sec-01-01-ueberblick: sha256:43bb854118c57ea0
+    sec-02-01-ueberblick: sha256:ee25111bfbb66219
+    sec-03-01-ueberblick: sha256:1e00b3187422702c
+    sec-03-02-ergaenzende-amtliche-einordnung: sha256:4bdd2e155059e747
+    sec-04-01-ueberblick: sha256:349a374038a3761b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  digests:
+    sec-01-01-ueberblick: sha256:43bb854118c57ea0
+    sec-02-01-ueberblick: sha256:ee25111bfbb66219
+    sec-03-01-ueberblick: sha256:1e00b3187422702c
+    sec-03-02-ergaenzende-amtliche-einordnung: sha256:4bdd2e155059e747
+    sec-04-01-ueberblick: sha256:349a374038a3761b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:33'
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  digests:
+    sec-01-01-ueberblick: sha256:43bb854118c57ea0
+    sec-02-01-ueberblick: sha256:ee25111bfbb66219
+    sec-03-01-ueberblick: sha256:1e00b3187422702c
+    sec-03-02-ergaenzende-amtliche-einordnung: sha256:4bdd2e155059e747
+    sec-04-01-ueberblick: sha256:349a374038a3761b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
