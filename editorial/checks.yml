@@ -1,0 +1,96 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-lloret-und-tossa
+  - sec-02-01-ueberblick
+  - sec-02-02-palamos
+  - sec-03-01-ueberblick
+  - sec-03-02-lestartit-und-die-medes
+  - sec-04-01-ueberblick
+  - sec-04-02-roses-hafen-und-reede
+  - sec-05-01-ueberblick
+  - sec-05-02-selva-llanca-colera-und-portbou
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 562836e53fc1ca93fdc1cacd247697c9f590f036
+  digests:
+    sec-01-01-ueberblick: sha256:372dd06512b67630
+    sec-01-02-lloret-und-tossa: sha256:6e9a2523f912f2bc
+    sec-02-01-ueberblick: sha256:0a6bb90b221edb06
+    sec-02-02-palamos: sha256:062c14c0a8b3d266
+    sec-03-01-ueberblick: sha256:8ef786278692389d
+    sec-03-02-lestartit-und-die-medes: sha256:0d1077868a18a5de
+    sec-04-01-ueberblick: sha256:0dd3cbb6c4b95cda
+    sec-04-02-roses-hafen-und-reede: sha256:27a30670280ddb87
+    sec-05-01-ueberblick: sha256:8c9f1970dce958c5
+    sec-05-02-selva-llanca-colera-und-portbou: sha256:a81fa1c753484179
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-lloret-und-tossa
+  - sec-02-01-ueberblick
+  - sec-02-02-palamos
+  - sec-03-01-ueberblick
+  - sec-03-02-lestartit-und-die-medes
+  - sec-04-01-ueberblick
+  - sec-04-02-roses-hafen-und-reede
+  - sec-05-01-ueberblick
+  - sec-05-02-selva-llanca-colera-und-portbou
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 562836e53fc1ca93fdc1cacd247697c9f590f036
+  digests:
+    sec-01-01-ueberblick: sha256:372dd06512b67630
+    sec-01-02-lloret-und-tossa: sha256:6e9a2523f912f2bc
+    sec-02-01-ueberblick: sha256:0a6bb90b221edb06
+    sec-02-02-palamos: sha256:062c14c0a8b3d266
+    sec-03-01-ueberblick: sha256:8ef786278692389d
+    sec-03-02-lestartit-und-die-medes: sha256:0d1077868a18a5de
+    sec-04-01-ueberblick: sha256:0dd3cbb6c4b95cda
+    sec-04-02-roses-hafen-und-reede: sha256:27a30670280ddb87
+    sec-05-01-ueberblick: sha256:8c9f1970dce958c5
+    sec-05-02-selva-llanca-colera-und-portbou: sha256:a81fa1c753484179
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-lloret-und-tossa
+  - sec-02-01-ueberblick
+  - sec-02-02-palamos
+  - sec-03-01-ueberblick
+  - sec-03-02-lestartit-und-die-medes
+  - sec-04-01-ueberblick
+  - sec-04-02-roses-hafen-und-reede
+  - sec-05-01-ueberblick
+  - sec-05-02-selva-llanca-colera-und-portbou
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 562836e53fc1ca93fdc1cacd247697c9f590f036
+  digests:
+    sec-01-01-ueberblick: sha256:372dd06512b67630
+    sec-01-02-lloret-und-tossa: sha256:6e9a2523f912f2bc
+    sec-02-01-ueberblick: sha256:0a6bb90b221edb06
+    sec-02-02-palamos: sha256:062c14c0a8b3d266
+    sec-03-01-ueberblick: sha256:8ef786278692389d
+    sec-03-02-lestartit-und-die-medes: sha256:0d1077868a18a5de
+    sec-04-01-ueberblick: sha256:0dd3cbb6c4b95cda
+    sec-04-02-roses-hafen-und-reede: sha256:27a30670280ddb87
+    sec-05-01-ueberblick: sha256:8c9f1970dce958c5
+    sec-05-02-selva-llanca-colera-und-portbou: sha256:a81fa1c753484179
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

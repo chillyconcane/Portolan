@@ -2,11 +2,11 @@
 id: sec-05-02-selva-llanca-colera-und-portbou
 number: '5.2'
 title: El Port de la Selva, Llançà, Colera und Portbou
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 El Port de la Selva, Llançà, Colera und Portbou
 

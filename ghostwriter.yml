@@ -84,7 +84,7 @@ structure:
     public: true
     title: Blanes und Tossa de Mar
     path: chapters/01-blanes-und-tossa-de-mar
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Sant Feliu de Guíxols und Palamós
     path: chapters/02-sant-feliu-de-guixols-und-palamos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Cap de Begur und L'Estartit
     path: chapters/03-cap-de-begur-und-l-estartit
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Der Golf von Roses
     path: chapters/04-der-golf-von-roses
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Cadaqués, Cap de Creus und Portbou
     path: chapters/05-cadaques-cap-de-creus-und-portbou
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-04-02-roses-hafen-und-reede
 number: '4.2'
 title: 'Roses: Hafen und Reede'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Roses: Hafen und Reede
 

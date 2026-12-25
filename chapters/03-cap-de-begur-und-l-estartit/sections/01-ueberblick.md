@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Les Formigues, Cap de Sant Sebastià und Cap de Begur
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Les Formigues, Cap de Sant Sebastià und Cap de Begur
 

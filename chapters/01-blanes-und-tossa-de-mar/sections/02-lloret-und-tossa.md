@@ -2,11 +2,11 @@
 id: sec-01-02-lloret-und-tossa
 number: '1.2'
 title: Lloret de Mar und Tossa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Lloret de Mar und Tossa
 
