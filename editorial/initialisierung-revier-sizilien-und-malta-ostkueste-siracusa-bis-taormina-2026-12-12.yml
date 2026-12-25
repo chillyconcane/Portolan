@@ -6,5 +6,8 @@ befunde:
   schweregrad: gering
   befund: Fachliche Nachprüfung der Grundlagenangaben steht aus.
   richtung: Grundlagenangaben gegen amtliche Quellen prüfen.
-  frage: 'Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe; die konkreten Prüfpunkte stehen in den übrigen offenen Befunden des Bandes. Als geringer Einzelbefund nicht abschließbar.'
-  status: offen
+  frage: 'Nicht ermittelt (23.12.2026): Sammelbefund ohne benannte Einzelangabe; die konkreten Prüfpunkte stehen in den übrigen
+    offenen Befunden des Bandes. Als geringer Einzelbefund nicht abschließbar.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Beim Lektorat mitgeprüft (E4): alle Feuer (28) gegen Pub. 113 (Nov. 2025) abgeglichen, keine Abweichung;
+    die Einzelpunkte stehen in den übrigen Befunden und sind erledigt. Entschieden nach E4.'

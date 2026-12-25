@@ -28,13 +28,13 @@ Marzamemi als Anschluss an die Südküste; flache, von Untiefen gesäumte Küste
 
 ### Marzamemi
 
-Marzamemi (36°44′N 15°07′E) liegt auf einer kleinen Felsspitze 3 sm südlich der Isola Vendicari; Hafen und Ansteuerung von Süden beschreibt der Band „Südküste Mazara del Vallo bis Capo Passero“. Nach Norden ist die Küste bis 1 sm hinaus von Untiefen gesäumt; einzelne Stellen mit 11 m Wasser liegen etwa 1 sm nordöstlich des Orts. Liegeplätze sind hier noch nicht beschrieben.
+Marzamemi (36°44′N 15°07′E) liegt auf einer kleinen Felsspitze 3 sm südlich der Isola Vendicari; Hafen und Ansteuerung von Süden beschreibt der Band „Südküste Mazara del Vallo bis Capo Passero“. Nach Norden ist die Küste bis 1 sm hinaus von Untiefen gesäumt; einzelne Stellen mit 11 m Wasser liegen etwa 1 sm nordöstlich des Orts. Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Molenkopf Feuer: Fl R 5s, 10 m, 3 sm. Nordwellenbrecher Feuer: Fl G 5s, 8 m, 4 sm (Stand 2025).
 
 ### Vendicari
 
-Torre Vendicari, ein großer dachloser Turm mit Salinen zu beiden Seiten, steht 4,5 sm SSW von Punta Calabernado und ist gut auszumachen; daneben steht eine Fischfabrik mit hohem Schornstein. Die kleine, flache Isola Vendicari liegt 0,6 sm SSE des Turms und hängt über eine schmale Sandzunge mit dem Land zusammen. Zwischen Turm und Insel können kleine Fahrzeuge ankern, aber nur mit Ortskenntnis. Etwa 1 sm ESE der Insel liegen abgesetzte Untiefen mit 11 m Wasser. Die Küste ist Naturschutzgebiet (Oasi faunistica di Vendicari). Nach dem Reglement der Reserve ist der Zugang mit Booten jeder Art entlang der Küste verboten, Motorboote bleiben mindestens 200 m von der Küste entfernt, und im Meer vor der Reserve darf nicht gefischt werden; strengere Vorschriften der Behörden bleiben vorbehalten. Das Seehandbuch nennt den Ankerplatz zwischen Turm und Insel ohne Hinweis darauf; vor dem Ankern bei der Reservatsverwaltung oder der Capitaneria nachfragen. Regeln für den Landgang sind hier noch nicht beschrieben.
+Torre Vendicari, ein großer dachloser Turm mit Salinen zu beiden Seiten, steht 4,5 sm SSW von Punta Calabernado und ist gut auszumachen; daneben steht eine Fischfabrik mit hohem Schornstein. Die kleine, flache Isola Vendicari liegt 0,6 sm SSE des Turms und hängt über eine schmale Sandzunge mit dem Land zusammen. Zwischen Turm und Insel können kleine Fahrzeuge ankern, aber nur mit Ortskenntnis. Etwa 1 sm ESE der Insel liegen abgesetzte Untiefen mit 11 m Wasser. Die Küste ist Naturschutzgebiet (Oasi faunistica di Vendicari). Nach dem Reglement der Reserve ist der Zugang mit Booten jeder Art entlang der Küste verboten, Motorboote bleiben mindestens 200 m von der Küste entfernt, und im Meer vor der Reserve darf nicht gefischt werden; strengere Vorschriften der Behörden bleiben vorbehalten. Das Seehandbuch nennt den Ankerplatz zwischen Turm und Insel ohne Hinweis darauf; vor dem Ankern bei der Reservatsverwaltung oder der Capitaneria nachfragen. Regeln für den Landgang sind nicht belegt (Stand 12/2026).
 
 ### Punta Calabernado
 
