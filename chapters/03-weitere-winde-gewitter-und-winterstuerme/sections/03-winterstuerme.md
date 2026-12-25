@@ -27,6 +27,10 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Initialisierung 16.12.2026:** Quellennennung aus dem Text genommen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A9.3):** Aussagen eigenständig formuliert eingearbeitet (Sturmbahnen und Häufigkeit, Größenordnung der Höchstwerte, Ankerplatz Rhodos, Westküste und Nordküste Kretas). Belege: NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`) S. 439–440, PDF-S. 451–452; NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.9 (Ankerplatz Rhodos), 6.16 (Kreta). Höchstwerte Izmir und Iskenderun liegen außerhalb des Reviers, nur als Größenordnung. Sturmbahnen über der Südägäis und Überwinterungshäfen nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
-Bei Mykonos sind Stürme und schlechtes Wetter im Februar und März häufig. An der Nordküste Kretas liegt der Golf von Chania dem Nordwind fast ganz offen. Wer dort vor Anker liegt, läuft sofort aus, wenn ein Nordsturm angekündigt ist oder wenn nach einer Südwestlage der Luftdruck plötzlich steigt, weil das einen raschen Umsprung auf Nord ankündigt.
+Die Winterstürme des Mittelmeers entstehen meist im Golfe du Lion, im Golf von Genua oder über der Adria und ziehen an der Nordseite des Meeres nach Osten. In der Ägäis weht im Winter etwa ein Zehntel der Zeit Wind von 8 Bft und mehr; nach Süden und Osten wird das seltener. Wie hart es kommen kann, zeigen Messungen an der türkischen Küste: 61 kn in Izmir und 65 kn in Iskenderun, beide im März.
+
+Bei Mykonos sind Stürme und schlechtes Wetter im Februar und März häufig. Der Ankerplatz vor dem Hafen Rhodos hält bei Wind aus Südost, Nordost und Nord nicht. An der Westküste Kretas steht im Winter schwere See; man hält dort Abstand vom Land. An der Nordküste liegen mehrere Reeden mit Schutz vor allen Winden. Manche sind unruhig und das Anlanden kann schwierig sein, das Schiff selbst liegt dort aber praktisch immer sicher. Der Golf von Chania dagegen liegt dem Nordwind fast ganz offen. Wer dort vor Anker liegt, läuft sofort aus, wenn ein Nordsturm angekündigt ist oder wenn nach einer Südwestlage der Luftdruck plötzlich steigt, weil das einen raschen Umsprung auf Nord ankündigt.
