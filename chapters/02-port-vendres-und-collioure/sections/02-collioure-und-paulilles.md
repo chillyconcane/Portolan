@@ -2,11 +2,11 @@
 id: sec-02-02-collioure-und-paulilles
 number: '2.2'
 title: Cap Gros und Collioure
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Cap Gros und Collioure
 

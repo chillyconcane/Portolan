@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: 5b922a8bbf9d62e96284ed97c8095bc94fb53b9f
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: content_sha256=ebda14a6b482dabd626c0223a10b769e139154fc274a39e34534d48278acd73b
+- kind: section
+  id: sec-01-02-banyuls-und-das-meeresschutzgebiet
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: content_sha256=f040646a649e225c6232e11b596b7884de94b61ad8a6f0487c9be52f9270943f
+- kind: chapter
+  id: ch-01-cerbere-und-banyuls-sur-mer
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: content_sha256=a4e98aed2c32dd14d86d96c8dd01f873b6b62484c729ec9d9bba3fc1a8eee472
+- kind: section
+  id: sec-02-02-collioure-und-paulilles
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: content_sha256=94dde079690c55bea1183af2e897b6f4452c2cb68b678439424f63a4bc654fc4
+- kind: chapter
+  id: ch-02-port-vendres-und-collioure
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: content_sha256=63ec7bf81fbd5890139cd7d4be2defa7db79fcbd86c19a9c3598702d88dfdfa6
+- kind: section
+  id: sec-03-02-canet-hindernis-und-wrackflaechen
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: content_sha256=2257bd66b0ef6ce25829eb788fcd69000fa2d4b30c0e77fe2e93d9fdae53c458
+- kind: chapter
+  id: ch-03-argeles-saint-cyprien-und-canet-en-roussillon
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: content_sha256=9a36ad38fbf016dc475bad7ae7b4e1a4d2a8e1766993d5cba26ce0ec189e8946
+- kind: section
+  id: sec-04-02-wetter-und-quellenumfang
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: content_sha256=48b4752eeeacd3dfabf5fca96a770e1576e7fc210e10dcfde7f9bfaa1e71818b
+- kind: chapter
+  id: ch-04-port-barcares-und-port-leucate
+  action: granted
+  at: '2026-12-25T21:30:00+00:00'
+  by: chat
+  commit: c0fee252383ccaada0f04f8a61ad08b18646e62c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

@@ -2,11 +2,11 @@
 id: sec-04-02-wetter-und-quellenumfang
 number: '4.2'
 title: Wind, Nebel und Strom im Roussillon
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Wind, Nebel und Strom im Roussillon
 

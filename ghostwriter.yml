@@ -84,7 +84,7 @@ structure:
     public: true
     title: Cerbère und Banyuls-sur-Mer
     path: chapters/01-cerbere-und-banyuls-sur-mer
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Port-Vendres und Collioure
     path: chapters/02-port-vendres-und-collioure
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Argelès, Saint-Cyprien und Canet-en-Roussillon
     path: chapters/03-argeles-saint-cyprien-und-canet-en-roussillon
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Port-Barcarès und Port Leucate
     path: chapters/04-port-barcares-und-port-leucate
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
