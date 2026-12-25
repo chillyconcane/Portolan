@@ -6,31 +6,45 @@ befunde:
   schweregrad: wesentlich
   befund: Liegeplätze für Yachten in Lipari (Marina Corta, Marina Lunga, Pignataro) und Stand des gemeldeten Yachthafens fehlen.
   richtung: Hafenbehörde Lipari und Marinabetreiber nachschlagen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.1: Yachtliegeplätze Lipari (Marina Lunga, Marina Corta, Pignataro) und gemeldeter Yachthafen
+    im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht
+    ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe
+    gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Aktuelle Warnstufe des Zivilschutzes für Vulcano und Liegeplätze im Porto di Levante und Porto di Ponente fehlen.
   richtung: Dipartimento della Protezione Civile und örtliche Verordnungen nachschlagen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.1: Marina Porto di Levante (Saison, Plätze, UKW 14) und Porto di Ponente nach Hafenführer yachtdigest.com
+    ergänzt; Warnstufe mit Verweis auf den Zivilschutz. Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben
+    (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt
+    ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Liegeplätze für Yachten in Santa Marina Salina, Malfa und Rinella fehlen.
-  richtung: 'Marinaangaben nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
+  richtung: 'Marinaangaben nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht
+    belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen,
+    Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor.
+    Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag
+    nötig.'
   status: entschieden
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Liegeplätze und Bojenfelder vor San Pietro (Panarea) fehlen.
-  richtung: 'Örtliche Verordnung und Betreiber nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
+  richtung: 'Örtliche Verordnung und Betreiber nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe
+    bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen,
+    Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor.
+    Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag
+    nötig.'
   status: entschieden
 - id: b-005
   abschnitt: sec-05-01-ueberblick
@@ -38,21 +52,30 @@ befunde:
   schweregrad: wesentlich
   befund: Aktuelle Alarmstufe und Sperrflächen des Zivilschutzes für Stromboli sowie Anlegemöglichkeiten fehlen.
   richtung: Verordnungen der Capitaneria und des Zivilschutzes für Stromboli einsehen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 5.1: Sperrgebiet mit Verordnung Capitaneria Milazzo Nr. 81/2022 belegt, Alarmstufe mit Verweis
+    auf Zivilschutz und INGV; Anlegestelle Scari (Sturmschaden 01/2026) ergänzt, Liegeplätze als „nicht belegt (Stand 12/2026)“.
+    Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
 - id: b-006
   abschnitt: sec-06-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Ankerbuchten und Liegeplätze auf Filicudi und Alicudi fehlen.
-  richtung: 'Revierquellen nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen, Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor. Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag nötig.'
+  richtung: 'Revierquellen nachschlagen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht
+    belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026) nennt für die genannten Häfen keine Tiefen,
+    Liegeplätze oder Funkkanäle für Sportboote; eine amtliche Hafenquelle (Hafenamt, Betreiber) liegt im Projekt nicht vor.
+    Marina-Portale im Netz sind nicht belastbar und widersprechen sich teils (Beispiel Capri: UKW 71 gegen 12). Eigener Rechercheauftrag
+    nötig.'
   status: entschieden
 - id: b-007
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Acht Positionen genähert (u. a. Canneto, Santa Marina, Rinella, Testa Grossa, Capo Graziano, La Canna).
-  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
+  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung
+    akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft);
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten
+    sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
   status: entschieden

@@ -32,7 +32,7 @@ Feuer an der Nordwestküste: Fl(6) W 15s, 20 m, 11 sm (Stand 2025).
 
 ### Capo Graziano
 
-Capo Graziano, die Südostspitze von Filicudi, ist eine kleine Halbinsel mit einer runden, 174 m hohen Kuppe; von See aus wirkt sie wie ein von der Insel getrennter Fels. Nahe dem Kap liegt eine 50 m lange Betonpier mit 5 m Wasser am Kopf. Ankerplätze für große Fahrzeuge gibt es vor der Insel nicht; Ankerbuchten und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Capo Graziano, die Südostspitze von Filicudi, ist eine kleine Halbinsel mit einer runden, 174 m hohen Kuppe; von See aus wirkt sie wie ein von der Insel getrennter Fels. Nahe dem Kap liegt eine 50 m lange Betonpier mit 5 m Wasser am Kopf. Ankerplätze für große Fahrzeuge gibt es vor der Insel nicht; Ankerbuchten und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 ### La Canna
 

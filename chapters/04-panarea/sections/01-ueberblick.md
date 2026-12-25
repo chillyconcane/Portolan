@@ -32,7 +32,7 @@ Panarea (38°38′N 15°04′E) wird der Länge nach von einem hohen Grat geteil
 
 San Pietro, das Dorf mit zwei Kirchen, liegt dicht westlich von Punta Peppemaria (38°38′N 15°05′E), der Ostspitze der Insel. Vom Kiesstrand nördlich der Spitze springt eine kurze Mole mit 5 m am Kopf nach E vor; sie dient Fischern und Fähren, davor liegt eine Festmachetonne für Tragflügelboote. Ein örtlicher Lotse hilft beim Anlegen.
 
-Größere Fahrzeuge ankern auf 22 bis 24 m Sand etwa 500 m nordöstlich von Punta Peppemaria, kleinere auf 8 bis 9 m nördlich der Spitze etwa 150 m vom Ufer. Ein weiterer Ankerplatz mit gutem Halt auf Sand und Seegras liegt auf 15 bis 26 m etwa 500 m südöstlich der Spitze. 0,5 sm südsüdöstlich liegt die steil aufragende Felsgruppe Le Formiche, fast überspült, 180 m westlich davon eine Untiefe mit 5,9 m; der rote Sektor des Feuers deckt sie. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Größere Fahrzeuge ankern auf 22 bis 24 m Sand etwa 500 m nordöstlich von Punta Peppemaria, kleinere auf 8 bis 9 m nördlich der Spitze etwa 150 m vom Ufer. Ein weiterer Ankerplatz mit gutem Halt auf Sand und Seegras liegt auf 15 bis 26 m etwa 500 m südöstlich der Spitze. 0,5 sm südsüdöstlich liegt die steil aufragende Felsgruppe Le Formiche, fast überspült, 180 m westlich davon eine Untiefe mit 5,9 m; der rote Sektor des Feuers deckt sie. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Punta Peppemaria Feuer: Fl WR 5s, 15 m, 10/8 sm, rot über Le Formiche (Stand 2025).
 
