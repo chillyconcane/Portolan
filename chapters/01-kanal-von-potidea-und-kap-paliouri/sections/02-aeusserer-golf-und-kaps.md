@@ -2,11 +2,11 @@
 id: sec-01-02-aeusserer-golf-und-kaps
 number: '1.2'
 title: Äußerer Golf und Kaps
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Äußerer Golf und Kaps
 

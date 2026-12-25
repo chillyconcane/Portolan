@@ -2,11 +2,11 @@
 id: sec-06-02-stratoni-und-erzverladung
 number: '6.2'
 title: Stratoni und Erzverladung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Stratoni und Erzverladung
 

@@ -89,7 +89,7 @@ structure:
     public: true
     title: Kanal von Potidea und Kap Paliouri
     path: chapters/01-kanal-von-potidea-und-kap-paliouri
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Neos Marmaras und Toroni
     path: chapters/02-neos-marmaras-und-toroni
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Porto Koufo
     path: chapters/03-porto-koufo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -127,7 +127,7 @@ structure:
     public: true
     title: Diaporos und die Ostküste Sithonias
     path: chapters/04-diaporos-und-die-ostkueste-sithonias
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -141,7 +141,7 @@ structure:
     public: true
     title: 'Athos: Dafni und Ammouliani'
     path: chapters/05-athos-dafni-und-ammouliani
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -155,7 +155,7 @@ structure:
     public: true
     title: Ierissos und Stratoni
     path: chapters/06-ierissos-und-stratoni
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false

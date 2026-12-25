@@ -2,11 +2,11 @@
 id: sec-04-02-sykia-und-adolo
 number: '4.2'
 title: Sykia und Adolo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Sykia und Adolo
 
