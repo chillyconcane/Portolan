@@ -2,11 +2,11 @@
 id: sec-03-02-kanaele-zur-stadt
 number: '3.2'
 title: Kanäle zur Stadt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Kanäle zur Stadt
@@ -51,7 +51,7 @@ Von der Westseite des Canale di San Nicolò führt der Canale delle Navi 1,8 sm 
 
 ![](bild:img-piazza-san-marco-aufnahme-aus-der-quelle)
 
-Der Canale di San Marco zweigt am Westende des Canale di San Nicolò südlich von Sant'Elena ab. Er führt an der Südseite der Stadt nach Nordwest und West und trifft bei der Punta della Salute auf den Canale della Giudecca. Bis zur Piazza San Marco am Eingang des Canal Grande ist er mit Kais eingefasst; dicht südöstlich der Piazza liegen zwei Festmachetonnen für große Schiffe.
+Der Canale di San Marco zweigt am Westende des Canale di San Nicolò südlich von Sant'Elena ab. Er führt an der Südseite der Stadt nach Nordwest und West und trifft bei der Punta della Salute auf den Canale della Giudecca. Bis zur Piazza San Marco am Eingang des Canal Grande ist er mit Kais eingefasst; dicht südöstlich der Piazza liegen zwei Festmachertonnen für große Schiffe.
 
 Der Canale della Giudecca führt nach Westen zur Stazione Marittima, dem Handelshafen an der Westseite der Stadt, mit einem Wendebecken von 10,4 m Tiefe. Im Kanalnetz liegen zahlreiche kleine Häfen und Marinas.
 
@@ -65,4 +65,4 @@ Die Marina Santelena (45°25,6'N, 12°22,0'E) liegt an der Südseite von Sant'El
 
 ### Canale Orfano
 
-Der Canale Orfano zweigt südwestlich von Sant'Elena vom Canale di San Marco ab und führt durch ein Netz kleinerer Kanäle nach Malamocco. Außerhalb der mit Briccole bezeichneten Rinnen ist die Lagune sehr flach (4.3).
+Der Canale Orfano zweigt südwestlich von Sant'Elena vom Canale di San Marco ab und führt durch ein Netz kleinerer Kanäle nach Malamocco. Außerhalb der mit Briccole bezeichneten Rinnen ist die Lagune sehr flach (Abschnitt 4.3).

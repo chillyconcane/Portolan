@@ -783,3 +783,38 @@ entries:
   by: chat
   commit: 449ea7bce5e95e0e0fef0ef418e618af86a80459
   note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
+- kind: section
+  id: sec-03-02-kanaele-zur-stadt
+  action: granted
+  at: '2026-12-25T20:27:44+00:00'
+  by: chat
+  commit: fab3e8d6013ffb5b991f3a6c09175378540783a4
+  note: content_sha256=f53676127e0e6bfc7314bcc1b8379ab4db02c139ec2c8ca3334056744089dc2d
+- kind: section
+  id: sec-02-01-porto-di-chioggia
+  action: revoked
+  at: '2026-12-25T20:29:54+00:00'
+  by: chat
+  commit: 500be689a1ddc8780f4796de5aee19a0633b788b
+  note: Kurz geöffnet für Peters Regel vom 25.12.2026 (Gewichtsangaben und BRZ mit „ab“, nie „über“); Inhalt sonst unverändert, im selben Lauf wieder geschlossen.
+- kind: section
+  id: sec-02-01-porto-di-chioggia
+  action: granted
+  at: '2026-12-25T20:29:54+00:00'
+  by: chat
+  commit: 500be689a1ddc8780f4796de5aee19a0633b788b
+  note: content_sha256=555bcdba2112db58793ecfc114216132eae7234f33e09bee9eedfc6c23cd53ab
+- kind: section
+  id: sec-03-01-porto-di-lido
+  action: revoked
+  at: '2026-12-25T20:29:54+00:00'
+  by: chat
+  commit: 500be689a1ddc8780f4796de5aee19a0633b788b
+  note: Kurz geöffnet für Peters Regel vom 25.12.2026 (Gewichtsangaben und BRZ mit „ab“, nie „über“); Inhalt sonst unverändert, im selben Lauf wieder geschlossen.
+- kind: section
+  id: sec-03-01-porto-di-lido
+  action: granted
+  at: '2026-12-25T20:29:54+00:00'
+  by: chat
+  commit: 500be689a1ddc8780f4796de5aee19a0633b788b
+  note: content_sha256=43037c35f1e97329a3cd373ac13cfd691ca48a27d606f9b631d537a221b9facb

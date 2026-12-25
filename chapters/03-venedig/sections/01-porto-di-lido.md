@@ -45,7 +45,7 @@ Der Gezeitenstrom ist wechselhaft und erreicht zeitweise 3 kn. Starker Südost b
 
 #### Regeln und Funk
 
-Es gelten dieselben Einlaufregeln wie für Malamocco (Abschnitt 4.2): Innerhalb von 2 sm vor der Einfahrt weichen alle anderen Fahrzeuge den ein- und auslaufenden Schiffen aus, und im Einfahrtskanal wird nicht überholt. Schiffe nach Venedig laufen meist über den Lido ein, Schiffe nach Porto Marghera über Malamocco. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht. Venice Harbor Control (Rufname „Venice Pilot“) hört UKW-Kanal 12 ab (Stand 2025).
+Es gelten dieselben Einlaufregeln wie für Malamocco (Abschnitt 4.2): Innerhalb von 2 sm vor der Einfahrt weichen alle anderen Fahrzeuge den ein- und auslaufenden Schiffen aus, und im Einfahrtskanal wird nicht überholt. Schiffe nach Venedig laufen meist über den Lido ein, Schiffe nach Porto Marghera über Malamocco. Für Fahrzeuge ab 500 BRZ besteht Lotsenpflicht. Venice Harbor Control (Rufname „Venice Pilot“) hört UKW-Kanal 12 ab (Stand 2025).
 
 #### Gefahren
 
