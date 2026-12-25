@@ -2,11 +2,11 @@
 id: sec-06-03-bisceglie
 number: '6.3'
 title: Bisceglie
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.3 Bisceglie
@@ -29,11 +29,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Hafenform, Lega Navale, Bisceglie Approdi, 530 Plätze, 30 m, 5 m, Grecale und Tramontana, Ausstattung, Hafenamt. Quelle src-aismart-bisceglie, Beleg bel-0059. Offen: eine Betreiberbestätigung der Bisceglie Approdi. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Torre Calderino um fehlendes Feuer und Lage zwischen den Häfen ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 17.15, PDF-S. 451; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) ohne Eintrag für den Turm. Anlegemöglichkeit am Turm nicht belegt. Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Torre Calderino
 
-Torre Calderino (41°14'N, 16°33'E), 2 sm WNW von Molfetta, ist auffällig. 1 sm südwestlich stehen ein markantes Silo und eine Fabrik.
+Torre Calderino (41°14'N, 16°33'E), 2 sm WNW von Molfetta, ist auffällig. 1 sm südwestlich stehen ein markantes Silo und eine Fabrik. Der Turm trägt kein verzeichnetes Feuer und ist nur eine Tagesmarke. Die nächsten Häfen sind Molfetta im Osten und Bisceglie im Nordwesten.
 
 ### Bisceglie
 

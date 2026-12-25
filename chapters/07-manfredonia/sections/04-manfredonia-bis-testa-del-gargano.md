@@ -2,11 +2,11 @@
 id: sec-07-04-manfredonia-bis-testa-del-gargano
 number: '7.4'
 title: Manfredonia bis Testa del Gargano
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 7.4 Manfredonia bis Testa del Gargano
@@ -29,11 +29,13 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Mattinata: Lage, Mole, Uferkaje, Stege, 220 Plätze, 15 m, 5 m, Ausstattung. Quelle src-aismart-mattinata, Beleg bel-0063. Offen: eine Betreiber- oder Behördenbestätigung der Zahlen. Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Punta Grugno um fehlendes Feuer und nächstes Feuer ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 17.21, PDF-S. 454; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 11032. Strom und Ufertiefen in keiner Quelle: knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Punta Grugno
 
-Punta Grugno (41°42'N, 16°04'E), 7,5 sm NE von Manfredonia, fällt steil zum Meer ab.
+Punta Grugno (41°42'N, 16°04'E), 7,5 sm NE von Manfredonia, fällt steil zum Meer ab. Das Kap selbst trägt kein Feuer; das nächste zeigt die Punta Agnuli am Hafen Mattinata, 1 sm NNE (41°42,6'N, 16°04,8'E).
 
 ### Mattinata
 
