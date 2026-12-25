@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.75–13.77, S. 335–338, PDF-S. 342–345; Feuer Pub. 113 (Nov. 2025) Nr. 9705, 9706, 9708. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A8.3):** Aussagen eigenständig formuliert eingearbeitet (Herausgebersprache). Capo Paci: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 13.72, 13.76, 13.78, PDF-S. 351–356. Feuer: für das Kap kein Eintrag in Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`), Scilla Nr. 9708 gegen die Feuerliste geprüft. Aussehen des Kaps und Tiefen vor dem Kap nicht in den Quellen (knapp, Quellen ausgeschöpft). Keine Freigabe.
+
 ## Manuskript
 
 ### Palmi
@@ -46,7 +48,9 @@ Vor Marina Grande di Scilla am Ende der Bucht zwischen Sporn und Capo Paci anker
 
 ### Capo Paci
 
-Capo Paci (38°15' N, 15°42' O), 0,7 sm westsüdwestlich von Scilla, ist die östliche Spitze des Nordeingangs der Straße von Messina.
+Capo Paci (38°15' N, 15°42' O), 0,7 sm westsüdwestlich von Scilla, ist die östliche Spitze des Nordeingangs der Straße von Messina. Ein eigenes Feuer ist für das Kap nicht verzeichnet. Zur Orientierung dienen das Feuer Scilla auf dem Felssporn 0,7 sm ostnordöstlich und der runde, teils verfallene Torre Cavallo rund 1 sm westsüdwestlich (siehe 2.1). Punta Pezzo liegt 3,5 sm westsüdwestlich.
+
+Von Bagnara Calabra bis Capo Paci liegen zahlreiche Felsen innerhalb der 10-m-Linie; wer hier dicht unter Land läuft, hält sich an die Seekarte. Der Golf von Gioia nördlich von Bagnara ist nach W offen. Ab dem Kap steht man im vollen Strom der Meerenge, mit Wirbeln und Fallböen (siehe unten). Den nächsten Ankerplatz bietet die Bucht von Marina Grande di Scilla zwischen Kap und Felssporn.
 
 ### Straße von Messina
 
