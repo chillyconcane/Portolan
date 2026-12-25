@@ -2,11 +2,11 @@
 id: sec-04-02-wetter-und-quellenumfang
 number: '4.2'
 title: Wind, Nebel und Strom im Roussillon
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Wind, Nebel und Strom im Roussillon
 
@@ -46,7 +46,7 @@ Meeresschutzgebiete reichen von der Küste seewärts, im Roussillon vor Banyuls-
 
 #### Wetterberichte (Stand 12/2026)
 
-Das CROSS Méditerranée (La Garde) sendet dreimal täglich die Küstenwetterberichte von Météo-France auf UKW, um 7.30, 13.30 und 19.30 Uhr Ortszeit. Für die Küste von Cerbère bis Port-Camargue sendet der Sender Pic de Néoulos auf Kanal 64, der Sender Agde auf Kanal 79. Bei Wind über Stärke 7 folgt ein Sonderbericht (BMS côte), den das CROSS nach der Ankündigung auf Kanal 16 sofort und danach stündlich ab Minute 03 auf Französisch und Englisch sendet. Für das offene Meer dient NAVTEX auf 518 kHz (international) und 490 kHz (national).
+Das CROSS Méditerranée (La Garde) sendet dreimal täglich die Küstenwetterberichte von Météo-France auf UKW, um 7.30, 13.30 und 19.30 Uhr Ortszeit. Für die Küste von Cerbère bis Port-Camargue sendet der Sender Pic de Néoulos auf Kanal 64, der Sender Agde auf Kanal 79. Bei Wind ab Stärke 7 folgt ein Sonderbericht (BMS côte), den das CROSS nach der Ankündigung auf Kanal 16 sofort und danach stündlich ab Minute 03 auf Französisch und Englisch sendet. Für das offene Meer dient NAVTEX auf 518 kHz (international); der nationale Dienst auf 490 kHz war zeitweise ausgesetzt (Band „Reviergrundlagen“, Abschnitt 4.5).
 
 (Direction interrégionale de la mer Méditerranée, „Diffusion de la météo et des avis urgents aux navigateurs“, Abruf 24.12.2026.)
 
