@@ -1,0 +1,75 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-sikinos-und-zwischeninseln
+  - sec-02-01-ueberblick
+  - sec-02-02-oestliche-buchten
+  - sec-03-01-ueberblick
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+  - sec-04-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  digests:
+    sec-01-01-ueberblick: sha256:01f11b9a541521e4
+    sec-01-02-sikinos-und-zwischeninseln: sha256:9cedf0528808155c
+    sec-02-01-ueberblick: sha256:9972a56d77bec187
+    sec-02-02-oestliche-buchten: sha256:854b2522d9796570
+    sec-03-01-ueberblick: sha256:ab4426439c7a148e
+    sec-03-02-haefen-und-aeussere-ankerstellen: sha256:83e72502c749c92d
+    sec-04-01-ueberblick: sha256:7b1f659f57dad754
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-sikinos-und-zwischeninseln
+  - sec-02-01-ueberblick
+  - sec-02-02-oestliche-buchten
+  - sec-03-01-ueberblick
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+  - sec-04-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  digests:
+    sec-01-01-ueberblick: sha256:01f11b9a541521e4
+    sec-01-02-sikinos-und-zwischeninseln: sha256:9cedf0528808155c
+    sec-02-01-ueberblick: sha256:9972a56d77bec187
+    sec-02-02-oestliche-buchten: sha256:854b2522d9796570
+    sec-03-01-ueberblick: sha256:ab4426439c7a148e
+    sec-03-02-haefen-und-aeussere-ankerstellen: sha256:83e72502c749c92d
+    sec-04-01-ueberblick: sha256:7b1f659f57dad754
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-sikinos-und-zwischeninseln
+  - sec-02-01-ueberblick
+  - sec-02-02-oestliche-buchten
+  - sec-03-01-ueberblick
+  - sec-03-02-haefen-und-aeussere-ankerstellen
+  - sec-04-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  digests:
+    sec-01-01-ueberblick: sha256:01f11b9a541521e4
+    sec-01-02-sikinos-und-zwischeninseln: sha256:9cedf0528808155c
+    sec-02-01-ueberblick: sha256:9972a56d77bec187
+    sec-02-02-oestliche-buchten: sha256:854b2522d9796570
+    sec-03-01-ueberblick: sha256:ab4426439c7a148e
+    sec-03-02-haefen-und-aeussere-ankerstellen: sha256:83e72502c749c92d
+    sec-04-01-ueberblick: sha256:7b1f659f57dad754
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

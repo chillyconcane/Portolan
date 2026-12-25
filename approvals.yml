@@ -48,3 +48,80 @@ entries:
   by: chillyconcane
   commit: c38c62a03605f83966ff37785176fbf238734c2d
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: content_sha256=01f11b9a541521e4f665eeed1a312ff5db652ffdd5fd1fce9e7c2dc295d23a72
+- kind: section
+  id: sec-01-02-sikinos-und-zwischeninseln
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: content_sha256=9cedf0528808155c7ace214dc5b60e2824a60fd477be74dcab1c9d146cf219a6
+- kind: chapter
+  id: ch-01-folegandros-und-sikinos
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: content_sha256=9972a56d77bec187b6ef65dccb95be11216e030a48a652b1bc0b620fca87744e
+- kind: section
+  id: sec-02-02-oestliche-buchten
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: content_sha256=854b2522d97965703665649a6820c6b6fa3c5e2573a25109a29c2185519a26b2
+- kind: chapter
+  id: ch-02-ios
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: content_sha256=ab4426439c7a148ef55b23d92b5cb9ab6b64739e07a25db653953888046dc6a7
+- kind: section
+  id: sec-03-02-haefen-und-aeussere-ankerstellen
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: content_sha256=83e72502c749c92d83b40f68a345a5e8ef06745009ed40d72474d780f09b12bd
+- kind: chapter
+  id: ch-03-santorini
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: content_sha256=7b1f659f57dad75496094ba1feef6095e134cbd17aeb6fb81f478a7cde1e26d4
+- kind: chapter
+  id: ch-04-anafi
+  action: granted
+  at: '2026-12-25T16:58:16+00:00'
+  by: chat
+  commit: 135633f8dabfa4da09b418410a038a8d54744261
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

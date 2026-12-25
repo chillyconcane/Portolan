@@ -89,7 +89,7 @@ structure:
     public: true
     title: Folegandros und Sikinos
     path: chapters/01-folegandros-und-sikinos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Ios
     path: chapters/02-ios
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Santorini
     path: chapters/03-santorini
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Anafi
     path: chapters/04-anafi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
