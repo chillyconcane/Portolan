@@ -27,3 +27,59 @@ entries:
   by: chillyconcane
   commit: 86d832f07b3874d38be1030e284fcab0e1da739b
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:28:25+00:00'
+  by: chat
+  commit: 5358f9080e79d25e0e79b2d1ab43e12f0a15b553
+  note: content_sha256=912a722824449edd11cdcc60f12220e5f24ca8caa02f6323f26c9727b902a195
+- kind: chapter
+  id: ch-01-die-strasse-von-messina
+  action: granted
+  at: '2026-12-25T20:28:25+00:00'
+  by: chat
+  commit: 5358f9080e79d25e0e79b2d1ab43e12f0a15b553
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:28:25+00:00'
+  by: chat
+  commit: 5358f9080e79d25e0e79b2d1ab43e12f0a15b553
+  note: content_sha256=67f631a873b8955218d2136e9818cb005329ac8a54b54fb5574c3b468a713f1a
+- kind: chapter
+  id: ch-02-messina
+  action: granted
+  at: '2026-12-25T20:28:25+00:00'
+  by: chat
+  commit: 5358f9080e79d25e0e79b2d1ab43e12f0a15b553
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:28:25+00:00'
+  by: chat
+  commit: 5358f9080e79d25e0e79b2d1ab43e12f0a15b553
+  note: content_sha256=6dffe14606eacb4aad74e00abc68ab73c5d144f2e3ba5d2fcddee0544bb18be9
+- kind: chapter
+  id: ch-03-milazzo
+  action: granted
+  at: '2026-12-25T20:28:25+00:00'
+  by: chat
+  commit: 5358f9080e79d25e0e79b2d1ab43e12f0a15b553
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:28:25+00:00'
+  by: chat
+  commit: 5358f9080e79d25e0e79b2d1ab43e12f0a15b553
+  note: content_sha256=af048faa65a27ac6339ee00613ecbb833605ebff5fe83661d3ae0318e85df36d
+- kind: chapter
+  id: ch-04-golf-von-patti-und-capo-d-orlando
+  action: granted
+  at: '2026-12-25T20:28:25+00:00'
+  by: chat
+  commit: 5358f9080e79d25e0e79b2d1ab43e12f0a15b553
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
