@@ -2,11 +2,11 @@
 id: sec-03-03-misrata-und-getrennte-quellenstaende
 number: '3.3'
 title: Misrata
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Misrata
 

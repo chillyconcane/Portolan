@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Tripolis und seine äußeren Riffe
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Tripolis und seine äußeren Riffe
 
@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Geringe Befunde 23.12.2026:** b-004 bleibt offen: Pub. 132 (2026) Abschn. 1.2 bis 1.8 nennt für Tripolis keinen Yachtliegeplatz; nichts ergänzt. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zustand von vier Feuern (Nr. 21652, 21664, 21676, 21696) nach Pub. 113 (Nov. 2025) berichtigt. Nachts ist die Ansteuerung von Tripolis damit kaum befeuert. Keine Freigabe.
+
 ## Manuskript
 
 ### Zanzur
@@ -42,7 +44,7 @@ Die Spanische Mole reicht vom Nordteil der Stadt 1 sm nach NO und bildet die Nor
 
 #### Landmarken und Feuer
 
-Das Feuer am Spanischen Fort zeigt Fl(2) W 10s, 60 m, 12 sm (Stand 2025). Auffällig sind ein 30 m hoher Wasserturm 0,3 sm südwestlich des Feuers, das Kastell mit zwei Flaggenmasten 0,5 sm südsüdöstlich, der Glockenturm von Santa Maria degli Angeli 0,4 sm südlich, die Kathedrale mit achteckiger Kuppel 1 sm südöstlich und der viereckige Turm des Hotels Waddan 0,9 sm südöstlich. 1,5 sm ostsüdöstlich des Feuers steht ein Funkfeuer. Der Kopf der Spanischen Mole zeigt Iso G 4s, die Karamanli-Mole Fl(2) R 6s, je 10 m, 4 sm; die Köpfe von Nordost- und Nordwestwellenbrecher L.Fl G 8s und L.Fl R 8s, je 10 m (Stand 2025).
+Das Feuer am Spanischen Fort (Fl(2) W 10s, 60 m, 12 sm) ist nach dem Feuerverzeichnis (Nov. 2025) seit 1988 vorübergehend gelöscht. Auffällig sind ein 30 m hoher Wasserturm 0,3 sm südwestlich des Feuers, das Kastell mit zwei Flaggenmasten 0,5 sm südsüdöstlich, der Glockenturm von Santa Maria degli Angeli 0,4 sm südlich, die Kathedrale mit achteckiger Kuppel 1 sm südöstlich und der viereckige Turm des Hotels Waddan 0,9 sm südöstlich. 1,5 sm ostsüdöstlich des Feuers steht ein Funkfeuer. Der Kopf der Spanischen Mole zeigt Iso G 4s, je 10 m, 4 sm (Stand 2025). Die Feuer der Karamanli-Mole (Fl(2) R 6s, seit 2010) und des Nordostwellenbrechers (L.Fl G 8s, seit 2014) sind vorübergehend gelöscht; der Nordwestwellenbrecher zeigt L.Fl R 8s, 10 m.
 
 #### Riffe
 
@@ -50,4 +52,4 @@ Das Riff Ras Az Zur aus kleinen Inseln und Felsen liegt vor der Nordseite der Sp
 
 #### Zufahrt
 
-Die Zufahrt führt nach S durch das Kaliyusha-Riff und ist mit Leuchttonnen und Baken bezeichnet; Tonne Nr. 1 zeigt Fl G 3s, Nr. 4 Fl(2) R 6s, je 13 m, 10 sm (Stand 2025). Die Richtfeuer der Ansteuerung waren 2018 außer Betrieb.
+Die Zufahrt führt nach S durch das Kaliyusha-Riff und ist mit Leuchttonnen und Baken bezeichnet; Tonne Nr. 4 zeigt Fl(2) R 6s, 13 m, 10 sm (Stand 2025); das Feuer von Nr. 1 (Fl G 3s) ist seit 2012 vorübergehend gelöscht. Die Richtfeuer der Ansteuerung waren 2018 außer Betrieb.

@@ -2,11 +2,11 @@
 id: sec-01-04-laenderhinweis-vom-04-12-2026
 number: '1.4'
 title: Sicherheitslage in Libyen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Sicherheitslage in Libyen
 
@@ -26,11 +26,13 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Ausbau 25.12.2026 (A5.3):** Reisehinweise mit Stand ergänzt und als Hinweis gekennzeichnet. Belege: Auswärtiges Amt, Libyen: Reise- und Sicherheitshinweise (`src-aa-libyen`), Stand 25.12.2026, abgerufen 25.12.2026; FCDO (`src-fcdo-libya-west`), aktualisiert 21.07.2026, „Still current at“ 25.12.2026, abgerufen 25.12.2026; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`, Stand 24.09.2026), Libya, PDF-S. 428 (US-Stufe 4, ausgestellt 31.08.2026; Botschaft). Der FCDO-Hinweis wird laufend erneuert; vor einer Veröffentlichung Stand prüfen. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-003: fehlende Einklarierungsregeln als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Libysche Gewässer
 
-Unruhen und Kämpfe destabilisieren Libyen (Stand 2020). Wer libysche Gewässer befahren oder einen libyschen Hafen anlaufen will, klärt vorher mit den zuständigen Behörden, wer vor Ort zuständig ist, und nimmt Kontakt auf. Die Lage vor Ort verfolgt man laufend. Melde-, Funk- und Flaggenpflichten in libyschen Gewässern beschreibt der Grundlagenband.
+Unruhen und Kämpfe destabilisieren Libyen (Stand 2020). Wer libysche Gewässer befahren oder einen libyschen Hafen anlaufen will, klärt vorher mit den zuständigen Behörden, wer vor Ort zuständig ist, und nimmt Kontakt auf. Die Lage vor Ort verfolgt man laufend. Melde-, Funk- und Flaggenpflichten in libyschen Gewässern beschreibt der Grundlagenband. Amtliche Einreise- und Einklarierungsregeln für Yachten in Libyen sind nicht belegt (Stand 12/2026).
 
 #### Reisehinweise (Hinweis, Stand 25.12.2026)
 

@@ -1,0 +1,102 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-zuwara-und-die-offenen-buchten
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+  - sec-02-01-ueberblick
+  - sec-02-02-wind-refraktion-und-marrobbio
+  - sec-02-03-hafenbecken-reede-und-gefahren
+  - sec-03-01-ueberblick
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+  - sec-03-03-misrata-und-getrennte-quellenstaende
+  - sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
+  date: '2026-12-25'
+  result: passed
+  time: '16:02'
+  commit: 4253bf20709ae591369818c98abdb245f5eddd53
+  digests:
+    sec-01-01-ueberblick: sha256:96339a9b14931392
+    sec-01-02-zuwara-und-die-offenen-buchten: sha256:0dabde5dd48cd386
+    sec-01-03-mellitah-zawiya-und-offshore-anlagen: sha256:ac2bed3e9c521f24
+    sec-01-04-laenderhinweis-vom-04-12-2026: sha256:557f62732bc73adf
+    sec-02-01-ueberblick: sha256:76e04cf3ca29d355
+    sec-02-02-wind-refraktion-und-marrobbio: sha256:4ef3a11764bb0867
+    sec-02-03-hafenbecken-reede-und-gefahren: sha256:a6162945a4cdda7f
+    sec-03-01-ueberblick: sha256:4422920bacd42063
+    sec-03-02-bis-misrata-riffe-und-windstrom: sha256:8b39710567505bc5
+    sec-03-03-misrata-und-getrennte-quellenstaende: sha256:128b0fa4f3755e0b
+    sec-03-04-amtliche-hafeninformation-abruf-04-12-2026: sha256:ce1d2e8eb0f19805
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-zuwara-und-die-offenen-buchten
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+  - sec-02-01-ueberblick
+  - sec-02-02-wind-refraktion-und-marrobbio
+  - sec-02-03-hafenbecken-reede-und-gefahren
+  - sec-03-01-ueberblick
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+  - sec-03-03-misrata-und-getrennte-quellenstaende
+  - sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
+  date: '2026-12-25'
+  result: passed
+  time: '16:02'
+  commit: 4253bf20709ae591369818c98abdb245f5eddd53
+  digests:
+    sec-01-01-ueberblick: sha256:96339a9b14931392
+    sec-01-02-zuwara-und-die-offenen-buchten: sha256:0dabde5dd48cd386
+    sec-01-03-mellitah-zawiya-und-offshore-anlagen: sha256:ac2bed3e9c521f24
+    sec-01-04-laenderhinweis-vom-04-12-2026: sha256:557f62732bc73adf
+    sec-02-01-ueberblick: sha256:76e04cf3ca29d355
+    sec-02-02-wind-refraktion-und-marrobbio: sha256:4ef3a11764bb0867
+    sec-02-03-hafenbecken-reede-und-gefahren: sha256:a6162945a4cdda7f
+    sec-03-01-ueberblick: sha256:4422920bacd42063
+    sec-03-02-bis-misrata-riffe-und-windstrom: sha256:8b39710567505bc5
+    sec-03-03-misrata-und-getrennte-quellenstaende: sha256:128b0fa4f3755e0b
+    sec-03-04-amtliche-hafeninformation-abruf-04-12-2026: sha256:ce1d2e8eb0f19805
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-zuwara-und-die-offenen-buchten
+  - sec-01-03-mellitah-zawiya-und-offshore-anlagen
+  - sec-01-04-laenderhinweis-vom-04-12-2026
+  - sec-02-01-ueberblick
+  - sec-02-02-wind-refraktion-und-marrobbio
+  - sec-02-03-hafenbecken-reede-und-gefahren
+  - sec-03-01-ueberblick
+  - sec-03-02-bis-misrata-riffe-und-windstrom
+  - sec-03-03-misrata-und-getrennte-quellenstaende
+  - sec-03-04-amtliche-hafeninformation-abruf-04-12-2026
+  date: '2026-12-25'
+  result: passed
+  time: '16:02'
+  commit: 4253bf20709ae591369818c98abdb245f5eddd53
+  digests:
+    sec-01-01-ueberblick: sha256:96339a9b14931392
+    sec-01-02-zuwara-und-die-offenen-buchten: sha256:0dabde5dd48cd386
+    sec-01-03-mellitah-zawiya-und-offshore-anlagen: sha256:ac2bed3e9c521f24
+    sec-01-04-laenderhinweis-vom-04-12-2026: sha256:557f62732bc73adf
+    sec-02-01-ueberblick: sha256:76e04cf3ca29d355
+    sec-02-02-wind-refraktion-und-marrobbio: sha256:4ef3a11764bb0867
+    sec-02-03-hafenbecken-reede-und-gefahren: sha256:a6162945a4cdda7f
+    sec-03-01-ueberblick: sha256:4422920bacd42063
+    sec-03-02-bis-misrata-riffe-und-windstrom: sha256:8b39710567505bc5
+    sec-03-03-misrata-und-getrennte-quellenstaende: sha256:128b0fa4f3755e0b
+    sec-03-04-amtliche-hafeninformation-abruf-04-12-2026: sha256:ce1d2e8eb0f19805
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

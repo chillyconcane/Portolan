@@ -2,11 +2,11 @@
 id: sec-02-03-hafenbecken-reede-und-gefahren
 number: '2.3'
 title: Reede, Lotsen und Sperrgebiete von Tripolis
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Reede, Lotsen und Sperrgebiete von Tripolis
 

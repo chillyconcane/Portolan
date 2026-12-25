@@ -84,7 +84,7 @@ structure:
     public: true
     title: Zuwara und Mellitah
     path: chapters/01-zuwara-und-mellitah
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -106,7 +106,7 @@ structure:
     public: true
     title: Tripolis
     path: chapters/02-tripolis
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -124,7 +124,7 @@ structure:
     public: true
     title: Al-Chums und Misrata
     path: chapters/03-al-chums-und-misrata
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
