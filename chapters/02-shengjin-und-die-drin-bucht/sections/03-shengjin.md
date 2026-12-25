@@ -2,11 +2,11 @@
 id: sec-02-03-shengjin
 number: '2.3'
 title: Shëngjin
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.3 Shëngjin
@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachrecherche 08.12.2026:** Hafentarif 2022 der Hafengesellschaft (englische und albanische Fassung) gelesen; Lotsenpflicht nach Anordnung Nr. 82/2024 (b-003, b-005). Revierquellen nach Hinweis von Peter (08.12.2026) im Browser gelesen: DSV-Revierinfo (März 2026), Blauwasser (Oktober 2025), noforeignland (Juni 2026), Seglerbericht Vanabond Tales (2024), Sazan-Verwaltungsplan der Küstenagentur (2015), Euronews, AFP, EuroNatur; als Verzeichnis- oder Berichtsangaben eingearbeitet.
 
+**Ausbau 25.12.2026 (A12.3):** Ort „Ankerplatz“ um Lage und Schutz ergänzt (NGA Pub. 132, 17. Aufl. 2026, `src-nga-pub132-2026`, Abschn. 9.9–9.10, PDF-S. 158). Übrige Aussagen der Liste stehen schon im Abschnitt oder in 2.1; Hafenverbot und Behördenhinweis für den Ankerplatz in keiner Quelle. Abschnitt dafür geöffnet (Abschluss zurückgenommen), nicht wieder geschlossen. Keine Freigabe.
+
 ## Manuskript
 
 ### Ansteuerung und Fahrwasser
@@ -51,4 +53,4 @@ Shëngjin ist Einklarierungshafen (siehe 1.1). Zuständig ist das Hafenkapitanat
 
 ### Ankerplatz
 
-Etwa 1,3 sm SSW von Kep i Shëngjinit ankert man auf 20 bis 22 m, Sand und Schlick.
+Etwa 1,3 sm SSW von Kep i Shëngjinit ankert man auf 20 bis 22 m, Sand und Schlick. Der Platz liegt vor der Hafeneinfahrt im Südostteil der Drin-Bucht und ist wie diese gegen Südwestwind geschützt, nach NW aber offen (siehe 2.1). Auf dem Weg vom Ankerplatz in den Hafen das Wrack 0,8 sm westlich der Einfahrt frei halten.

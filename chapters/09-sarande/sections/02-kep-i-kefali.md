@@ -2,11 +2,11 @@
 id: sec-09-02-kep-i-kefali
 number: '9.2'
 title: Kep i Kefali
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 9.2 Kep i Kefali
@@ -29,6 +29,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Kep i Qefalit (14372) gegen Pub. 113, November 2025.
 
+**Ausbau 25.12.2026 (A12.3):** Strom und Anschluss an Sarandë und die Formalitäten als Verweise ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 8.29, 9.1–9.2, PDF-S. 151, 153–154. Gji i Sarandës, Grenzraum und Wrackschutz stehen in 9.3 und 9.1, Einlaufgenehmigung in 1.1; nicht wiederholt. Tiefenverlauf in der Straße in keiner Quelle: knapp, Quellen ausgeschöpft. Abschnitt dafür geöffnet (Abschluss zurückgenommen), nicht wieder geschlossen. Keine Freigabe.
+
 ## Manuskript
 
-Kep i Kefali (Kepi i Qefalit, 39°55'N, 19°55'E), 4,5 sm NW von Kep i Ferrucit, dem Nordeinfahrtskap des Gji i Sarandës, ist 149 m hoch, steil und mit Buschwerk bewachsen. Auf einem Metallmast zeigt es ein Feuer (39°54,5'N, 19°54,8'E) Fl.W 5 s in 155 m Höhe, 12 sm Tragweite. Es ist zugleich die Nordosteinfahrt der Straße von Korfu und der Beginn der Riviera (siehe 8.1).
+Kep i Kefali (Kepi i Qefalit, 39°55'N, 19°55'E), 4,5 sm NW von Kep i Ferrucit, dem Nordeinfahrtskap des Gji i Sarandës, ist 149 m hoch, steil und mit Buschwerk bewachsen. Auf einem Metallmast zeigt es ein Feuer (39°54,5'N, 19°54,8'E) Fl.W 5 s in 155 m Höhe, 12 sm Tragweite (Stand 2025). Es ist zugleich die Nordosteinfahrt der Straße von Korfu und der Beginn der Riviera (siehe 8.1).
+
+Am Kap tritt der Küstenstrom aus der Straße von Korfu in die Adria; er setzt unregelmäßig nach NW, im Mittel mit etwa 0,5 kn (siehe 8.5). Der nächste Ankergrund liegt hinter Kep i Ferrucit im Gji i Sarandës (siehe 9.3). Wer aus Griechenland kommt, braucht für die albanischen Hoheitsgewässer vorher eine Genehmigung und meldet die Ankunft an (siehe 1.1).

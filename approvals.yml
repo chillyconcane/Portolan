@@ -1693,3 +1693,52 @@ entries:
   by: chat
   commit: ca60016acb1359aacee6d26fd4ee155d82cf2b08
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Lektorat Albanien, editorial/lektorat-albanien-2026-12-24.md): alle Abschnitte des Kapitels bestanden und geschlossen.'
+- kind: section
+  action: revoked
+  id: sec-02-02-kep-i-shengjinit
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 38e7994f9b62b2864f72392f4b613c91c13820be
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-02-03-shengjin
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 38e7994f9b62b2864f72392f4b613c91c13820be
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-03-01-kep-i-rodonit
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 38e7994f9b62b2864f72392f4b613c91c13820be
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-03-02-gji-i-lalzit
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 38e7994f9b62b2864f72392f4b613c91c13820be
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-05-05-kep-i-lagit
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 38e7994f9b62b2864f72392f4b613c91c13820be
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-08-04-rruge-e-bardhe
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 38e7994f9b62b2864f72392f4b613c91c13820be
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-09-02-kep-i-kefali
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: 38e7994f9b62b2864f72392f4b613c91c13820be
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
