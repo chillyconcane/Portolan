@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Isola del Giglio
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Isola del Giglio
 
@@ -34,16 +34,16 @@ Die Insel ist vom Vorgebirge Argentario durch eine 8 sm breite Passage getrennt.
 
 Die Nordwestspitze der Insel trägt das Feuer auf einem auffälligen, 10 m hohen Bauwerk.
 
-Feuer (Stand 2025): Punta del Fenaio Fl(3) W 15s, Feuerhöhe 39 m, Tragweite 16 sm, sichtbar 026°–249°.
+Feuer (Stand 2025): Punta del Fenaio Fl(3)W 15 s, Feuerhöhe 39 m, Tragweite 16 sm, sichtbar 026°–249°.
 
 #### Punta di Capel Rosso
 
 Auf der Südspitze steht das Feuer auf einem auffälligen, 20 m hohen Turm 0,2 sm nördlich der äußersten Spitze.
 
-Feuer (Stand 2025): Punta di Capel Rosso Fl(4) W 30s, Feuerhöhe 90 m, Tragweite 23 sm, sichtbar 232°–134°.
+Feuer (Stand 2025): Punta di Capel Rosso Fl(4)W 30 s, Feuerhöhe 90 m, Tragweite 23 sm, sichtbar 232°–134°.
 
 ### Giglio Marina
 
 Das Dorf liegt an der Ostseite der Insel, 2,6 sm nördlich von Punta di Capel Rosso. Zu erkennen ist es an einer hellen Kirche mit auffälligem Glockenturm und an einem alten Rundturm am Ostende. Vor dem Ort liegt ein kleiner Hafen zwischen zwei Molen. Die Einfahrt ist 50 m breit und nach Norden offen, im Hafen sind 4 m Wassertiefe. Ihn nutzen kleine Fahrzeuge, Fähren und Yachten; er ist über UKW erreichbar. Dicht südlich des Hafens liegen auf 42 m Wassertiefe nicht explodierte Kampfmittel, die für die Schifffahrt gefährlich sind.
 
-Feuer (alle Stand 2025): Ostmole Fl R 3s, Feuerhöhe 9 m, Tragweite 7 sm; Westmole Fl G 3s, Feuerhöhe 9 m, Tragweite 7 sm.
+Feuer (alle Stand 2025): Ostmole Fl.R 3 s, Feuerhöhe 9 m, Tragweite 7 sm; Westmole Fl.G 3 s, Feuerhöhe 9 m, Tragweite 7 sm.

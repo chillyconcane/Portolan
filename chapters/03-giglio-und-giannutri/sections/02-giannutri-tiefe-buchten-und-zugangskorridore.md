@@ -2,11 +2,11 @@
 id: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
 number: '3.2'
 title: Giannutri
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Giannutri
 
@@ -28,9 +28,9 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ### Giannutri
 
-Die Insel liegt 6 sm südsüdwestlich des Vorgebirges Argentario und 9 sm südöstlich von Giglio. Ihre Küste ist felsig und fällt steil ab. Nahe dem Südende erhebt sich die 93 m hohe Punta Mezzogiorno mit einem turmartigen Gebäude. Auf der Insel gibt es außer gesammeltem Regenwasser kein Wasser und nur wenige Bewohner; überall finden sich Ruinen und Marmorreste aus römischer Zeit. Punta del Capel Rosso, die Südspitze, trägt das Feuer auf einem 9 m hohen Turm. Wegen archäologischer Arbeiten unter Wasser ist an den meisten Küstenstrecken die Fahrt näher als 0,1 sm verboten.
+Die Insel liegt 6 sm südsüdwestlich des Vorgebirges Argentario und 9 sm südöstlich von Giglio. Ihre Küste ist felsig und fällt steil ab. Nahe dem Südende erhebt sich die 93 m hohe Punta Mezzogiorno mit einem turmartigen Gebäude. Auf der Insel gibt es außer gesammeltem Regenwasser kein Wasser und nur wenige Bewohner; überall finden sich Ruinen und Marmorreste aus römischer Zeit. Punta del Capel Rosso, die Südspitze, trägt das Feuer auf einem 9 m hohen Turm. Wegen archäologischer Arbeiten unter Wasser ist an den meisten Küstenstrecken die Fahrt näher als 0,1 sm verboten (Pub. 131); wie sich dieses Verbot zur heutigen Zonierung des Parks verhält, ist nicht belegt (Stand 12/2026).
 
-Feuer (Stand 2025): Punta del Capel Rosso Fl W 5s, Feuerhöhe 61 m, Tragweite 13 sm, sichtbar 195°–106°.
+Feuer (Stand 2025): Punta del Capel Rosso Fl.W 5 s, Feuerhöhe 61 m, Tragweite 13 sm, sichtbar 195°–106°.
 
 #### Nationalpark
 
@@ -42,4 +42,4 @@ Punta Secca, die Nordspitze, ist niedrig, flach und aus schwarzem Fels. 0,8 sm s
 
 ### Golfo degli Spalmatoi
 
-Der Golf nimmt den größten Teil der Ostseite ein. Seine Ufer sind kahl, felsig und fallen steil ab. Er schützt sehr gut bei allen Winden außer aus Südost. Die Wassertiefen sind groß, etwa 40 m über felsigem Grund. Im Nordwestwinkel liegt Cala Spalmatoio, eine tiefe, schmale Bucht, in der kleine Fahrzeuge mit Ortskenntnis auf 13 m guten Ankergrund finden. Welche Flächen außerhalb des Zufahrtskorridors in Zone 1 liegen, zeigt die Karte des Parks.
+Der Golf nimmt den größten Teil der Ostseite ein. Seine Ufer sind kahl, felsig und fallen steil ab. Er schützt sehr gut bei allen Winden außer aus Südost. Die Wassertiefen sind groß, etwa 40 m über felsigem Grund. Im Nordwestwinkel liegt Cala Spalmatoio, eine tiefe, schmale Bucht, in der kleine Fahrzeuge mit Ortskenntnis auf 13 m guten Ankergrund finden. Lage der Zufahrtskorridore und welche Flächen außerhalb davon in Zone 1 liegen, zeigt die Karte des Parks.
