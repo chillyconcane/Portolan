@@ -2,11 +2,11 @@
 id: sec-04-02-mostaganem
 number: '4.2'
 title: Mostaganem und Oued Cheliff
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Mostaganem und Oued Cheliff
 
@@ -28,7 +28,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Mostaganem
 
-Mostaganem (Mestghanem) liegt an der Ostseite des Golfs von Arzew, 7 sm südsüdwestlich der Mündung des Oued Cheliff. Der kleine Handels- und Fischereihafen wird von der Jetée du Large geschützt, die vom Nordteil der Stadt 0,7 sm nach Südwesten reicht.
+Mostaganem (Mestghanem) liegt an der Ostseite des Golfs von Arzew, 7 sm südsüdwestlich der Mündung des Oued Cheliff. Der kleine Handels- und Fischereihafen wird von der Jetée du Large geschützt, die vom Nordteil der Stadt 0,7 sm nach Südwesten reicht; an ihrem Kopf steht das Hauptfeuer auf einem 10 m hohen Bauwerk. Pub. 113 führt diesen Wellenbrecher als Nordmole; weitere Feuer stehen am Sporn der Nordmole, am Môle de la Libération und an der Traverse Südwest im Hafen. Kailängen und Tiefen der Becken nennt der vorliegende Auszug aus Pub. 131 nicht; sie sind nicht belegt (Stand 12/2026).
 
 #### Landmarken
 
@@ -36,7 +36,7 @@ Die weißen Häuser der Stadt heben sich gut gegen die grauen Hügel dahinter ab
 
 #### Lotsen
 
-Lotsenpflicht besteht. Die Lotsen sind auf UKW-Kanal 16 erreichbar und kommen etwa 1 sm nordwestlich des Wellenbrecherfeuers von Becken Nr. 2 an Bord. Außer im Notfall wird nachts nicht eingelaufen.
+Lotsenpflicht besteht. Die Lotsen sind auf UKW-Kanal 9 oder 16 erreichbar und kommen etwa 1 sm nordwestlich des Wellenbrecherfeuers an Bord. Die Hafenkontrolle hört ebenfalls Kanal 9 und 16, die Hafenbehörde Kanal 12 und 16 (Pub. 131, Abschn. 6.16). Außer im Notfall wird nachts nicht eingelaufen.
 
 #### Reede
 

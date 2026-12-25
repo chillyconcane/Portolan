@@ -82,3 +82,81 @@ checks:
   report: editorial/lektorat-schlusskorrektur-2026-12-24.md
   note: 'Q5.3, Feuerkennungen #1102'
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-habibas-und-die-inselgefahren
+  - sec-02-01-ueberblick
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-mostaganem
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  digests:
+    sec-01-01-ueberblick: sha256:098670ec8eaa7147
+    sec-01-02-habibas-und-die-inselgefahren: sha256:8042aca0a849a498
+    sec-02-01-ueberblick: sha256:55c4b222076905ea
+    sec-02-02-rachgoun-und-die-westliche-kueste: sha256:f6c677d676c9730b
+    sec-03-01-ueberblick: sha256:00cbce29bcbb0c98
+    sec-03-02-oran-handelsbecken-strom-und-reede: sha256:9c8cd43fb2b80172
+    sec-04-01-ueberblick: sha256:af9c28080fd5e6eb
+    sec-04-02-mostaganem: sha256:5e85d226514ab820
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-habibas-und-die-inselgefahren
+  - sec-02-01-ueberblick
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-mostaganem
+  date: '2026-12-25'
+  result: passed
+  time: '20:40'
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  digests:
+    sec-01-01-ueberblick: sha256:098670ec8eaa7147
+    sec-01-02-habibas-und-die-inselgefahren: sha256:8042aca0a849a498
+    sec-02-01-ueberblick: sha256:55c4b222076905ea
+    sec-02-02-rachgoun-und-die-westliche-kueste: sha256:f6c677d676c9730b
+    sec-03-01-ueberblick: sha256:00cbce29bcbb0c98
+    sec-03-02-oran-handelsbecken-strom-und-reede: sha256:9c8cd43fb2b80172
+    sec-04-01-ueberblick: sha256:af9c28080fd5e6eb
+    sec-04-02-mostaganem: sha256:5e85d226514ab820
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-habibas-und-die-inselgefahren
+  - sec-02-01-ueberblick
+  - sec-02-02-rachgoun-und-die-westliche-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-oran-handelsbecken-strom-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-mostaganem
+  date: '2026-12-25'
+  result: passed
+  time: '20:40'
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  digests:
+    sec-01-01-ueberblick: sha256:098670ec8eaa7147
+    sec-01-02-habibas-und-die-inselgefahren: sha256:8042aca0a849a498
+    sec-02-01-ueberblick: sha256:55c4b222076905ea
+    sec-02-02-rachgoun-und-die-westliche-kueste: sha256:f6c677d676c9730b
+    sec-03-01-ueberblick: sha256:00cbce29bcbb0c98
+    sec-03-02-oran-handelsbecken-strom-und-reede: sha256:9c8cd43fb2b80172
+    sec-04-01-ueberblick: sha256:af9c28080fd5e6eb
+    sec-04-02-mostaganem: sha256:5e85d226514ab820
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

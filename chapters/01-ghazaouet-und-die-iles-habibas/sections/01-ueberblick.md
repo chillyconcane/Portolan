@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Oued Kiss, Kelah und Ghazaouet
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Oued Kiss, Kelah und Ghazaouet
 
@@ -84,4 +84,4 @@ Feuer (alle Stand 2025): Hauptfeuer Fl(3)W 15 s, Feuerhöhe 93 m, Tragweite 23 s
 
 ### Sportboote und Gastliegeplätze im Band
 
-Für Ghazaouet, Beni Saf, Oran, Arzew und Mostaganem sind Gastliegeplätze, Tiefen am Liegeplatz und Versorgung für Sportboote nicht belegt (Stand 12/2026). Das Becken Vieux Port in Oran dient nach Pub. 131 auch Sportbooten; ein Reiseführer (Guide Algérie, nicht amtlich) zählt Oran zu den Yachthäfen des Landes. Gäste melden sich vor dem Einlaufen bei Hafenmeister und Küstenwache an und lassen sich den Liegeplatz zuweisen.
+Für Ghazaouet, Beni Saf, Oran, Arzew und Mostaganem sind Gastliegeplätze, Tiefen am Liegeplatz und Versorgung für Sportboote nicht belegt (Stand 12/2026). Das Becken Vieux Port in Oran dient nach Pub. 131 auch Sportbooten; ein Reiseführer (Guide Algérie, nicht amtlich) zählt Oran zu den Yachthäfen des Landes. Wie sich Gäste vor dem Einlaufen anmelden und wer den Liegeplatz zuweist, ist für diese Häfen nicht belegt (Stand 12/2026); die allgemeinen Angaben zum Einklarieren in Algerien stehen im Grundlagenband (Abschnitt 5.5). Der Hinweis gilt für alle Häfen dieses Bandes und wird in den folgenden Abschnitten nicht wiederholt.

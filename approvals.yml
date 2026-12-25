@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: 153665f8e86fef426fe49b9d33450df5ed772855
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: content_sha256=098670ec8eaa71474c6f0ef9d531e6f19e0576ff6ad83d9dc754ef4ae75999bf
+- kind: section
+  id: sec-01-02-habibas-und-die-inselgefahren
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: content_sha256=8042aca0a849a498921645dccf0e901829d42184faa15d4f2e6ccc4d890649b1
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: content_sha256=55c4b222076905ea35758f97ce772156b867c61467bf74b0dfa8fd5de32e56b4
+- kind: section
+  id: sec-02-02-rachgoun-und-die-westliche-kueste
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: content_sha256=f6c677d676c9730bfb94a2245e542ddb5c84cd0472460c4573fe0d9061fd5ba8
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: content_sha256=00cbce29bcbb0c9829ac26d04b460a6b51e5a2dd7a54c3308ebf70209d6d6550
+- kind: section
+  id: sec-03-02-oran-handelsbecken-strom-und-reede
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: content_sha256=9c8cd43fb2b801726e9b377229e50804f286ee7e826bdb7bbf280548fcaf6d4d
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: content_sha256=af9c28080fd5e6eb9cfca3023ed9c4a751319805b061f7f89adc0fd8fc47038d
+- kind: section
+  id: sec-04-02-mostaganem
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: content_sha256=5e85d226514ab82018789d93884b4e54f304d86e2225bb47fa6e35eb346f169d
+- kind: chapter
+  id: ch-01-ghazaouet-und-die-iles-habibas
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-beni-saf
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-03-oran-und-mers-el-kebir
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-04-arzew-und-mostaganem
+  action: granted
+  at: '2026-12-25T20:39:57+00:00'
+  by: chat
+  commit: f924c2914d464a3dfad2cbce13f2aa5d33db06a4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

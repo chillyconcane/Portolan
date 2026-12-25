@@ -2,11 +2,11 @@
 id: sec-01-02-habibas-und-die-inselgefahren
 number: '1.2'
 title: Habibas, Île Plane und Cap Falcon
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Habibas, Île Plane und Cap Falcon
 
@@ -30,6 +30,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Cap Figalo
 
+Dieser Abschnitt beschreibt die Inselgefahren vor der Küste östlich von Beni Saf bis Cap Falcon, weil sie mit den Îles Habibas zusammengehören. Die Küste zwischen Ghazaouet und Beni Saf folgt in Kapitel 2 (Abschnitt 2.2, dann 2.1), der Golf von Oran in Kapitel 3.
+
 Cap Figalo (Cap Fegalo), 15 sm nordnordöstlich von Cap Oulassa, ist aus allen Richtungen leicht zu erkennen. Es steigt steil zu einem 182 m hohen runden Hügel mit einer markanten Signalstation an. Dicht vor dem Kap liegen mehrere kegelförmige Felsen, 0,3 sm westlich ein kleines Inselchen mit spitzem Gipfel.
 
 Etwa 18 sm nordwestlich des Kaps liegt die L'Alidade Bank mit mindestens 44 m Wassertiefe; auf ihr liegt ein gefährliches Wrack auf 35°44,0'N, 1°30,7'W.
@@ -40,7 +42,7 @@ Die Inselgruppe liegt 9,2 sm nordnordöstlich von Cap Figalo und besteht aus zwe
 
 Im Kanal zwischen der Gruppe und dem Festland ist mindestens 1 sm Abstand zu den Inseln zu halten. Die Ströme um die Inseln sind stark und unregelmäßig.
 
-Feuer (Stand 2025): Îles Habibas Fl.W 5 s, Feuerhöhe 112 m, Tragweite 23 sm, quadratischer Turm auf einem Gebäude. Die Farbe des Turms ist nicht geklärt: Pub. 131 nennt ein braunes, Pub. 113 ein rotes Bauwerk, ein Leuchtturmverzeichnis (nicht amtlich) einen weißen Turm; Belegt ist keine der drei Angaben (Stand 12/2026).
+Feuer (Stand 2025): Îles Habibas Fl.W 5 s, Feuerhöhe 112 m, Tragweite 23 sm, quadratischer Turm auf einem Gebäude. Die Farbe des Turms ist nicht geklärt: Pub. 131 nennt ein braunes, Pub. 113 ein rotes Bauwerk, ein Leuchtturmverzeichnis (nicht amtlich) einen weißen Turm; welche zutrifft, ist nicht belegt (Stand 12/2026).
 
 ### Cap Sigale und Les Moules
 
@@ -54,7 +56,7 @@ Cap Lindles, 5 sm nordöstlich von Cap Sigale, ist von steilen Kliffs gesäumt. 
 
 Vesta Rock liegt etwa 0,6 sm nordnordwestlich der Île Plane mit 3,7 m Wassertiefe und bricht bei mäßiger See nicht. Der Kanal zwischen Île Plane und Cap Lindles ist frei von Gefahren.
 
-Feuer (Stand 2025): Île Plane Fl(2)W 4 s, Feuerhöhe 24 m, Tragweite 9 sm, Einzelgefahrenzeichen (schwarz-rot-schwarz).
+Feuer (Stand 2025): Île Plane Fl(2)W 4 s, Feuerhöhe 24 m, Tragweite 9 sm, Einzelgefahrenzeichen (schwarz-rot-schwarz); nach Pub. 113 zeitweise gelöscht.
 
 ### Baie des Andalouses
 
@@ -65,7 +67,3 @@ Die Bucht öffnet sich zwischen Cap Lindles und Pointe Corales, 6 sm nordöstlic
 Pointe Corales ist das Nordwestende eines 67 m hohen Vorgebirges mit mehreren Felsen über Wasser davor; 2 sm südsüdöstlich liegt ein Flughafen. Cap Falcon bildet das felsige Nordostende desselben Vorgebirges und sieht von weitem wie eine Insel aus. Dicht nordöstlich liegen zwei große Felsen über Wasser, 0,2 sm nördlich ein von Felsen gesäumtes Inselchen.
 
 Feuer (Stand 2025): Cap Falcon Fl(4)W 25 s, Feuerhöhe 104 m, Tragweite 22 sm, weißer achteckiger Turm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

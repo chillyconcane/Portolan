@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Beni Saf und Küste bis Cap Oulassa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Beni Saf und Küste bis Cap Oulassa
 
@@ -27,6 +27,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 ## Manuskript
 
 ### Beni Saf
+
+Die Küste westlich von Beni Saf, von Cap Tarsa bis Rachgoun, beschreibt Abschnitt 2.2; nach Osten schließen die Inselgefahren bis Cap Falcon in Abschnitt 1.2 an.
 
 Beni Saf, 3,5 sm östlich von Cap d'Acra, ist ein künstlicher Hafen, der heute überwiegend der Fischerei dient. Früher wurde hier Eisenerz verschifft. Gezeiten sind nicht spürbar; vor der Einfahrt setzt ein Strom nach Osten.
 
@@ -52,4 +54,4 @@ Feuer (alle Stand 2025): Außenwellenbrecher, Kopf Iso.G 4 s, Feuerhöhe 11 m, T
 
 ### Küste bis Cap Oulassa
 
-Hafa Ta'chlouh, 4 sm nordöstlich von Beni Saf, steigt zum runden, kegelförmigen Gipfel Aouaria (273 m) an. Djebel Sidi Kassem (353 m) und Dar Touila (307 m) stehen 7 und 11 sm nordöstlich von Cap Oulassa und sind von See aus beide gut zu sehen.
+Hafa Ta'chlouh, 4 sm nordöstlich von Beni Saf, steigt zum runden, kegelförmigen Gipfel Aouaria (273 m) an. Djebel Sidi Kassem (353 m) und Dar Touila (307 m) stehen 7 und 11 sm nordöstlich von Cap Oulassa und sind von See aus beide gut zu sehen. Cap Oulassa selbst, von dem aus Pub. 131 diese Entfernungen und die zu Cap Figalo (15 sm, Abschnitt 1.2) misst, beschreibt die Quelle nicht; Lage und Gestalt des Kaps sind nicht belegt (Stand 12/2026).
