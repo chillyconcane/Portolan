@@ -2,11 +2,11 @@
 id: sec-03-03-winterstuerme
 number: '3.3'
 title: Winterstürme
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.3 Winterstürme

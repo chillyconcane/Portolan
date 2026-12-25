@@ -2,11 +2,11 @@
 id: sec-05-02-leuchtfeuer
 number: '5.2'
 title: Leuchtfeuer
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.2 Leuchtfeuer
@@ -17,7 +17,7 @@ Die wichtigsten Landfallfeuer und Hafenfeuer des Reviers mit Kennung und Tragwei
 
 ## Kurzbeschreibung
 
-Tabelle der Landfallfeuer von Kea bis Kap Sideros und der Hafenfeuer von Rhodos, Kos und Heraklion (Stand 2025); bei Nacht mehrere Feuer zur Standortbestimmung.
+Tabelle der Landfallfeuer von Kea bis Kap Sidero und der Hafenfeuer von Rhodos, Kos und Heraklion (Stand 2025); bei Nacht mehrere Feuer zur Standortbestimmung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -37,15 +37,15 @@ Für die Ansteuerung des Reviers sind vor allem diese Feuer wichtig (Stand 2025)
 | Kap Gria, Andros | 37°54′N 24°57′E | Fl W 10s | 86 m | 25 sm |
 | Kap Armenistis, Mykonos | 37°29′N 25°19′E | Fl W 10s | 184 m | 22 sm |
 | Kap Spathi, Serifos | 37°07′N 24°30′E | Fl(3) W 30s | 67 m | 19 sm |
-| Poliegos, bei Milos | 36°46′N 24°39′E | Fl W 5s | 138 m | 19 sm |
+| Polyaigos, bei Milos | 36°46′N 24°39′E | Fl W 5s | 138 m | 19 sm |
 | Folegandros | 36°38′N 24°52′E | Fl(3) W 30s | 70 m | 17 sm |
 | Kap Akrotiri, Santorini | 36°21′N 25°21′E | Fl W 5s | 100 m | 24 sm |
 | Kandelioussa, bei Nisyros | 36°30′N 26°58′E | Fl W 10s | 55 m | 17 sm |
 | Kap Prasonisi, Südspitze Rhodos | 35°53′N 27°45′E | Fl(4) W 30s | 61 m | 17 sm |
 | Plati, bei Kasos | 35°22′N 26°49′E | Fl(2) W 16s | 36 m | 18 sm |
-| Agria Gramvousa, Nordwestkreta | 35°39′N 23°35′E | Fl WR 10s | 108 m | – |
-| Kap Drepano, bei Souda | 35°28′N 24°14′E | Fl(3) W 15s | 56 m | 20 sm |
-| Kap Sideros, Nordostkreta | 35°19′N 26°19′E | Fl W 10s | 45 m | 18 sm |
+| Agria Gramvousa, Nordwestkreta | 35°39′N 23°35′E | Fl WR 10s | 108 m | 17 sm |
+| Kap Drapano, bei Souda | 35°28′N 24°14′E | Fl(3) W 15s | 56 m | 20 sm |
+| Kap Sidero, Nordostkreta | 35°19′N 26°19′E | Fl W 10s | 45 m | 18 sm |
 
 Die drei großen Häfen des Reviers sind so bezeichnet (Stand 2025):
 

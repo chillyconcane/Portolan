@@ -2,11 +2,11 @@
 id: sec-07-01-ueberblick
 number: '7.1'
 title: Überblick
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.1 Überblick
@@ -33,6 +33,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 In der Südägäis liegen Marinestützpunkte, Übungsgebiete und archäologische Stätten dicht an beliebten Ankerplätzen, und die Seegrenze zur Türkei ist nirgends weit. Die meisten Sperrflächen sind in den Seekarten eingetragen und dort genauer abgegrenzt, als ein Text es kann. Maßgeblich sind die aktuelle Seekarte und die Nachrichten für Seefahrer.
 
-Fahrverbote der Marine bestehen in der Bucht von Souda auf Kreta, wo zwischen den Sperrgebieten ein 365 m breiter Fahrweg bleibt und die Durchfahrt nur mit Erlaubnis über das Hafenamt Chania möglich ist, auf Leros vor dem Südufer der Bucht von Lakki und an zwei Küstenstücken der Bucht Partheni, wo 350 m und 100 m Abstand vorgeschrieben sind, und in einem kleinen Gebiet an der Bucht Foinikos auf Syros (7.2). Schieß- und Übungsgebiete werden über die Küstenfunkstellen als Hellenic Navwarnings angekündigt, Übungen außerhalb der festgelegten Gebiete mindestens 48 Stunden vorher. Nördlich von Kreta liegt das Übungsgebiet KRITI für Raketen- und Geschützschießen; wer es durchfährt, hört auf UKW-Kanal 12 und 16 die Sendungen von NAMFI Control mit. Ein Schießgebiet der Luftwaffe östlich von Andros, das bis nordöstlich von Tinos reicht, ist nach Ankündigung täglich von Sonnenaufgang bis Sonnenuntergang aktiv, außer vom 15. Juni bis 15. September.
+Fahrverbote der Marine bestehen in der Bucht von Souda auf Kreta, wo zwischen den Sperrgebieten ein 365 m breiter Fahrweg bleibt und die Durchfahrt nur mit Erlaubnis über das Hafenamt Chania möglich ist, auf Leros vor dem Südufer der Bucht von Lakki und an zwei Küstenstücken der Bucht Partheni, wo 350 m und 100 m Abstand vorgeschrieben sind, und in einem kleinen Gebiet an der Bucht Finikas auf Syros (7.2). Schieß- und Übungsgebiete werden über die Küstenfunkstellen als Hellenic Navwarnings angekündigt, Übungen außerhalb der festgelegten Gebiete mindestens 48 Stunden vorher. Nördlich von Kreta liegt das Übungsgebiet KRITI für Raketen- und Geschützschießen; wer es durchfährt, hört auf UKW-Kanal 12 und 16 die Sendungen von NAMFI Control mit. Ein Schießgebiet der Luftwaffe östlich von Andros, das bis nordöstlich von Tinos reicht, ist nach Ankündigung täglich von Sonnenaufgang bis Sonnenuntergang aktiv, außer vom 15. Juni bis 15. September.
 
 Vor Delos sind Fahrt und Anlanden nahe der Küste beschränkt, historische Wracks sind im Umkreis von 300 m geschützt (7.3). Die Grenzgewässer zur Türkei behandelt 7.4, Kabel und Ankerverbote 7.5, die Meeresschutzgebiete 7.6.

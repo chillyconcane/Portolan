@@ -2,11 +2,11 @@
 id: sec-06-08-gebuehren
 number: '6.8'
 title: Gebühren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.8 Gebühren
@@ -17,7 +17,7 @@ Die Arten örtlicher Gebühren nennen.
 
 ## Kurzbeschreibung
 
-Liegegebühren, Gebühren für Wasser, Strom und Müll; landesweites Tarifschema der Hafenfonds mit Jahressätzen je Meter, Tagessatz, Zuschlägen und Nachlässen; Beispiel Kos; Inselsätze im Einzelnen noch nicht beschrieben.
+Liegegebühren, Gebühren für Wasser, Strom und Müll; landesweites Tarifschema der Hafenfonds mit Jahressätzen je Meter, Tagessatz, Zuschlägen und Nachlässen; Beispiel Kos; Inselsätze im Einzelnen nicht belegt.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -43,4 +43,4 @@ In den Häfen der Hafenfonds folgen die Liegegebühren einem landesweiten Schema
 
 Für einen kürzeren Aufenthalt wird der Jahressatz auf den Tag umgelegt: Satz mal Länge, geteilt durch 365. Ein 10-m-Boot zahlt danach rund 4,11 € am Tag. Wer längsseits liegt, zahlt 25 Prozent mehr. Bei Vorauszahlung gibt es Nachlass, 20 Prozent für einen Monat, 30 Prozent für sechs Monate und 40 Prozent für ein Jahr. Gewerbliche Freizeitboote ab 7 m zahlen 73 € je Meter und Jahr. Für ein stillliegendes Boot werden für bis zu ein Jahr pauschal 280 € fällig, für ein Kleinboot 70 €.
 
-In Kos verlangte das Hafenamt für den Abschluss des Einklarierens 15 € (Stand 2019). Nach Seglerberichten, amtlich nicht bestätigt, berechnet der Hafenfonds Chania Strom mit 0,50 € je kWh und Wasser mit 3,00 € je m³ (Stand 2026). Die Sätze von Rhodos, Kos und Santorini und die Nebenkosten der übrigen Inselhäfen sind hier noch nicht beschrieben.
+In Kos verlangte das Hafenamt für den Abschluss des Einklarierens 15 € (Stand 2019). Nach Seglerberichten, ohne amtliche Bestätigung, berechnet der Hafenfonds Chania Strom mit 0,50 € je kWh und Wasser mit 3,00 € je m³ (Stand 2026). Die Sätze von Rhodos, Kos und Santorini und die Nebenkosten der übrigen Inselhäfen sind nicht belegt (Stand 12/2026).

@@ -2,11 +2,11 @@
 id: sec-05-03-seekarten
 number: '5.3'
 title: Seekarten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.3 Seekarten
@@ -17,7 +17,7 @@ Die amtlichen Seekarten für das Revier nennen.
 
 ## Kurzbeschreibung
 
-Karten des griechischen Hydrographischen Dienstes maßgeblich, auch für Kabel, Sperrflächen und Ankerverbote; Übersegler 41 bis 44, Kykladen 415, 423, 4235, Dodekanes 424, 451, 453; Bezugssystem ED50; neue Ausgaben und private Kartenwerke hier noch nicht beschrieben.
+Karten des griechischen Hydrographischen Dienstes maßgeblich, auch für Kabel, Sperrflächen und Ankerverbote; Übersegler 41 bis 44, Kykladen 415, 423, 4235, Dodekanes 424, 451, 453; Bezugssystem ED50; Online-Katalog Dezember 2026 unter denselben Nummern ohne Ausgabejahre; Hafenpläne; private Kartenpakete wie NV Charts GR2.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

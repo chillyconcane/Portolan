@@ -2,11 +2,11 @@
 id: sec-07-02-militaerische-sperr-und-uebungsgebiete
 number: '7.2'
 title: Militärische Sperr- und Übungsgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.2 Militärische Sperr- und Übungsgebiete
@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-In der Bucht von Souda auf Kreta und ihren Zufahrten liegen mehrere Sperrgebiete, die ohne Erlaubnis der Marine nicht befahren werden dürfen, dazu Anker- und Fischereiverbote vor der Einfahrt. Ein Sperrgebiet liegt bei Kap Drepano, 0,7 sm nördlich davon ein Minenräumgebiet; dicht südlich des Kaps reicht ein Anker- und Fischereiverbot bis 2 sm seewärts. Nördlich, nordöstlich und östlich von Kap Maleka auf der Akrotiri-Halbinsel üben häufig U-Boote in Gebieten, die in der Karte stehen.
+In der Bucht von Souda auf Kreta und ihren Zufahrten liegen mehrere Sperrgebiete, die ohne Erlaubnis der Marine nicht befahren werden dürfen, dazu Anker- und Fischereiverbote vor der Einfahrt. Ein Sperrgebiet liegt bei Kap Drapano, 0,7 sm nördlich davon ein Minenräumgebiet; dicht südlich des Kaps reicht ein Anker- und Fischereiverbot bis 2 sm seewärts. Nördlich, nordöstlich und östlich von Kap Maleka auf der Akrotiri-Halbinsel üben häufig U-Boote in Gebieten, die in der Karte stehen.
 
 Im Umkreis von 3 sm um die Insel Gyaros westlich von Andros ist das Fischen verboten; Gyaros ist inzwischen Meeresschutzgebiet (siehe 7.6). In der Bucht von Lakki auf Leros liegt ein Marinestützpunkt; dem Südufer der Bucht dürfen sich Fahrzeuge ohne Erlaubnis der Marine nicht auf weniger als 200 m nähern. Quer über der Einfahrt ist der Grund wegen alter U-Boot-Netze unrein, und über den Kanal von Leros erstreckt sich wegen Seekabeln ein Ankerverbot.

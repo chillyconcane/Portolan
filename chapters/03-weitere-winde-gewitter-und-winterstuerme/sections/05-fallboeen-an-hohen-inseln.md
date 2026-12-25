@@ -2,11 +2,11 @@
 id: sec-03-05-fallboeen-an-hohen-inseln
 number: '3.5'
 title: Fallböen an hohen Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.5 Fallböen an hohen Inseln

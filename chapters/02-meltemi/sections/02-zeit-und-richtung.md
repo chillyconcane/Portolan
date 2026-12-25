@@ -2,11 +2,11 @@
 id: sec-02-02-zeit-und-richtung
 number: '2.2'
 title: Zeit und Richtung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.2 Zeit und Richtung

@@ -2,11 +2,11 @@
 id: sec-07-03-archaeologische-schutzzone-delos
 number: '7.3'
 title: Archäologische Schutzzone Delos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.3 Archäologische Schutzzone Delos
@@ -31,6 +31,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Vor der Insel Delos sind die Fahrt innerhalb von 0,2 sm vor der Küste und das Anlanden ohne Erlaubnis der örtlichen Behörden verboten. Besucher kommen mit den Ausflugsbooten von Mykonos. Nach der Hafenvorschrift von Mykonos nähern sich Fahrzeuge Delos nicht auf weniger als 500 m und fahren, liegen oder ankern dort nicht; im Hafen von Delos ankern sie nur während der Öffnungszeiten der Ausgrabungsstätte. Der amtliche Wortlaut dieser Vorschrift ist hier noch nicht beschrieben. Die Nachbarinsel Rinia darf nur nach Absprache mit der Antikenbehörde der Kykladen betreten werden.
+Vor der Insel Delos sind die Fahrt innerhalb von 0,2 sm vor der Küste und das Anlanden ohne Erlaubnis der örtlichen Behörden verboten. Besucher kommen mit den Ausflugsbooten von Mykonos. Nach der Hafenvorschrift von Mykonos nähern sich Fahrzeuge Delos nicht auf weniger als 500 m und fahren, liegen oder ankern dort nicht; im Hafen von Delos ankern sie nur während der Öffnungszeiten der Ausgrabungsstätte. Der amtliche Wortlaut dieser Vorschrift ist nicht belegt (Stand 12/2026). Die Nachbarinsel Rinia darf nur nach Absprache mit der Antikenbehörde der Kykladen betreten werden.
 
-Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m vor unbefugten Eingriffen geschützt; Grenzen und Auflagen stehen in der Seekarte. In der Ägäis gibt es außerdem zahlreiche Gebiete mit Tauchverbot. In der Bucht von Souda auf Kreta liegen solche Wracks in Sperrzonen, in denen Ankern, Tauchen und Fischen verboten sind. Gesonderte Schutzzonen vor Santorini, Milos und anderen Inseln sind hier noch nicht beschrieben.
+Historische Wracks in griechischen Gewässern sind im Umkreis von 300 m vor unbefugten Eingriffen geschützt; Grenzen und Auflagen stehen in der Seekarte. In der Ägäis gibt es außerdem zahlreiche Gebiete mit Tauchverbot. In der Bucht von Souda auf Kreta liegen solche Wracks in Sperrzonen, in denen Ankern, Tauchen und Fischen verboten sind. Gesonderte Schutzzonen vor Santorini, Milos und anderen Inseln sind nicht belegt (Stand 12/2026).

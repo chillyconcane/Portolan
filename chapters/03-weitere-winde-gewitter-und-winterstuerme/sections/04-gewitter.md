@@ -2,11 +2,11 @@
 id: sec-03-04-gewitter
 number: '3.4'
 title: Gewitter
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.4 Gewitter
@@ -37,4 +37,4 @@ Der Sommer auf den Kykladen, im Dodekanes und an den Küsten Kretas ist meist so
 
 Die Hauptzeit der Gewitter sind Herbst und Winter. Im Herbst, wenn das Meer noch warm ist, lösen Warmfronten Schauer und Gewitter aus. In der westlichen Ägäis sind Herbstgewitter besonders häufig; Piräus zählt im Oktober im Mittel 4 Gewittertage. In der östlichen Ägäis häufen sich Gewitter dagegen im Winter. Hagel fällt vor allem an Kaltfronten im Winter und Frühjahr. Löst eine Kaltfront einen Scirocco plötzlich ab, stürzt die Temperatur.
 
-Wie viele Gewittertage die einzelnen Inselgruppen und Kreta haben, ist hier noch nicht beschrieben. Die Seewetterberichte (siehe 5.4) enthalten Gewitterwarnungen für die einzelnen Seegebiete.
+Wie viele Gewittertage die einzelnen Inselgruppen und Kreta haben, ist nicht belegt (Stand 12/2026). Die Seewetterberichte (siehe 5.4) enthalten Gewitterwarnungen für die einzelnen Seegebiete.

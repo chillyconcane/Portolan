@@ -2,11 +2,11 @@
 id: sec-04-04-wasserstand
 number: '4.4'
 title: Wasserstand
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.4 Wasserstand
@@ -31,4 +31,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Neben den schwachen Gezeiten (4.1) wirkt auch der Wind auf den Wasserstand. Im Hafen von Rhodos, wo der Springtidenhub nur etwa 0,3 m beträgt, kann Südwind den Pegel leicht anheben und Nordwind ihn senken; um wie viel, ist hier noch nicht beschrieben. Das westliche Becken Mandraki, in dem Yachten und Kleinfahrzeuge liegen, hat 720 m Kai mit 3 bis 6 m Wasser längsseits; im inneren Teil des Außenhafens Akandia neigt der Grund zur Verlandung. In Heraklion haben die inneren Becken für Yachten und Kleinfahrzeuge 2 bis 3,7 m. Bei knapper Wassertiefe an der Pier ist ein Absinken bei Nordwind zu bedenken.
+Neben den schwachen Gezeiten (4.1) wirkt auch der Wind auf den Wasserstand. Im Hafen von Rhodos, wo der Springtidenhub nur etwa 0,3 m beträgt, kann Südwind den Pegel leicht anheben und Nordwind ihn senken; um wie viel, ist nicht belegt (Stand 12/2026). Das westliche Becken Mandraki, in dem Yachten und Kleinfahrzeuge liegen, hat 720 m Kai mit 3 bis 6 m Wasser längsseits; im inneren Teil des Außenhafens Akandia neigt der Grund zur Verlandung. In Heraklion haben die inneren Becken für Yachten und Kleinfahrzeuge 2 bis 3,7 m. Bei knapper Wassertiefe an der Pier ist ein Absinken bei Nordwind zu bedenken.

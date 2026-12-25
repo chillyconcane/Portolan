@@ -2,11 +2,11 @@
 id: sec-06-02-hafenbehoerden
 number: '6.2'
 title: Hafenbehörden
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.2 Hafenbehörden
@@ -35,4 +35,4 @@ Zuständig für Yachten ist die Hafenpolizei (Limenarchio, englisch Port Police 
 
 Seenotfälle koordiniert das Rettungsleitzentrum JRCC Piräus; für die südwestliche Ägäis ist seine Unterstelle in Chania zuständig.
 
-Nach Fahrtenseglerberichten, amtlich nicht bestätigt, muss eine Yacht die Hafenpolizei nur bei der Einreise aus einem Staat außerhalb des Schengen-Raums und zum Abstempeln des Transit Logs aufsuchen.
+Nach Fahrtenseglerberichten, ohne amtliche Bestätigung, muss eine Yacht die Hafenpolizei nur bei der Einreise aus einem Staat außerhalb des Schengen-Raums und zum Abstempeln des Transit Logs aufsuchen.

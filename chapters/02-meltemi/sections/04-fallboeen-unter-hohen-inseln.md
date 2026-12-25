@@ -2,11 +2,11 @@
 id: sec-02-04-fallboeen-unter-hohen-inseln
 number: '2.4'
 title: Fallböen unter hohen Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.4 Fallböen unter hohen Inseln
