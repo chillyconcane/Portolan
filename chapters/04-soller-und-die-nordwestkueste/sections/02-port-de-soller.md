@@ -2,11 +2,11 @@
 id: sec-04-02-port-de-soller
 number: '4.2'
 title: Port de Sóller
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Port de Sóller
 

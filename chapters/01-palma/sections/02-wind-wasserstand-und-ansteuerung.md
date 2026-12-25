@@ -2,11 +2,11 @@
 id: sec-01-02-wind-wasserstand-und-ansteuerung
 number: '1.2'
 title: Wind, Wasserstand und Ansteuerung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Wind, Wasserstand und Ansteuerung
 

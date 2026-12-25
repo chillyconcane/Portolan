@@ -2,11 +2,11 @@
 id: sec-02-02-cala-figuera-toro-und-santa-ponca
 number: '2.2'
 title: Cala Figuera, Toro und Santa Ponça
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Cala Figuera, Toro und Santa Ponça
 
