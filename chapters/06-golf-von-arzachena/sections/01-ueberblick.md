@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Der Golfo di Arzachena öffnet sich zwischen Punta Saline und Capo Tre Monti, 1,8 sm südöstlich. Er schützt gut gegen alle Richtungen außer dem Nordostquadranten. Vom Ufer der Cala Battistone führt eine Unterwasserleitung 0,9 sm nach Nordnordost.
 
-Auf einem 15 m hohen Hügel dicht südwestlich von Punta Arzachena, 1,5 sm südsüdöstlich von Punta Saline, steht ein Obelisk, ein ähnlicher auf dem Monte Corro, 1,3 sm südsüdwestlich der Spitze. Etwa 0,3 sm südlich von Punta Arzachena liegt ein Felsfleck mit Bake. Der niedrige, felsige, tiefgelbe Isolotto Pa liegt 2 sm südsüdöstlich von Punta Saline.
+Auf einem 15 m hohen Hügel dicht südwestlich von Punta Arzachena, 1,5 sm südsüdöstlich von Punta Saline, steht ein Obelisk, ein ähnlicher auf dem Monte Corro, 1,3 sm südsüdwestlich der Spitze. Etwa 0,3 sm südlich von Punta Arzachena liegt ein Felsfleck mit Bake. Der niedrige, felsige, tiefgelbe Isolotto Pa liegt 2 sm südsüdöstlich von Punta Saline. Am Westufer des Golfs liegt der Ort Cannigione mit einem Sportboothafen (OpenStreetMap, um 41°06,5′N 9°26,6′E, Übersichtspunkt), an der Ostseite die Marina di Cala Bitta (um 41°07,6′N 9°28,1′E); Liegeplätze, Tiefen und UKW-Kanal sind nicht belegt (Stand 12/2026).
 
 #### Ankerplätze
 
@@ -42,4 +42,4 @@ Auf dem 64 m hohen Tre Monti, 0,3 sm südlich der Kapspitze, steht eine Bake. Di
 
 ### Liscia di Vacca
 
-Die Bucht liegt 1,5 sm östlich von Capo Tre Monti und öffnet sich südlich des 23 m hohen Isolotto Cappuccini. Geankert wird auf 20 m über Seegras, etwa 0,5 sm südöstlich des Inselgipfels; der Platz ist gegen Nordwest und Nordostschwell offen.
+Die Bucht liegt 1,5 sm östlich von Capo Tre Monti und öffnet sich südlich des 23 m hohen Isolotto Cappuccini; den Ort Liscia di Vacca verzeichnet OpenStreetMap um 41°08,2′N 9°31,0′E (Übersichtspunkt). Westlich davon liegt in einem schmalen Einschnitt der Yachthafen Poltu Quatu (um 41°08,5′N 9°29,6′E). Geankert wird auf 20 m über Seegras, etwa 0,5 sm südöstlich des Inselgipfels; der Platz ist gegen Nordwest und Nordostschwell offen.

@@ -36,7 +36,7 @@ La Colba, eine Bucht an der Südostseite des Kaps, schützt sehr gut gegen Wind 
 
 ### Santa Teresa Gallura
 
-Zwischen Capo Testa und Punta Falcone, 3,5 sm weiter östlich, ist die Küste hoch, felsig und von Klippen und Untiefen gesäumt. Porto Longonsardo, ein schmaler Einschnitt 2,5 sm nordöstlich von Capo Testa, ist der Hafen von Santa Teresa Gallura; der Ort liegt auf der westlichen Einfahrtsspitze. Ein Kai springt von der Westseite vor und hat an seinem Außenende 5 m; ihn nutzen Fischer und Fähren. Eine Richtfeuerlinie führt in den Einschnitt.
+Zwischen Capo Testa und Punta Falcone, 3,5 sm weiter östlich, ist die Küste hoch, felsig und von Klippen und Untiefen gesäumt. Porto Longonsardo, ein schmaler Einschnitt 2,5 sm nordöstlich von Capo Testa, ist der Hafen von Santa Teresa Gallura; der Ort liegt auf der westlichen Einfahrtsspitze. Ein Kai springt von der Westseite vor und hat an seinem Außenende 5 m; ihn nutzen Fischer und Fähren. Eine Richtfeuerlinie führt in den Einschnitt. Für Yachten verzeichnet OpenStreetMap im Einschnitt den Porto turistico (um 41°14,2′N 9°11,7′E, Übersichtspunkt).
 
 #### Feuer
 
@@ -49,7 +49,3 @@ Punta Falcone, die Nordspitze Sardiniens, ist an einem 57 m hohen Hügel dicht l
 #### Cala Marmorata
 
 Die Cala Marmorata südlich der Isola Marmorata schützt gut gegen Südwest-, West- und Nordwestwind; bei Nordwest läuft jedoch zeitweise schwerer Schwell ein. Der felsige Buchtgrund ist nicht anzulaufen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
