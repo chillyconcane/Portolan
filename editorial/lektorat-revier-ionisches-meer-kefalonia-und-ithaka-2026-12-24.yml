@@ -4,47 +4,57 @@ befunde:
   abschnitt: sec-01-02-vathi-und-frikes
   art: aufbau
   schweregrad: gering
-  befund: 'Am Ende von 1.2 stehen die bandweiten Blöcke „Redaktionsstand“ und „Positionsangaben dienen der räumlichen Zuordnung“. Sie gelten für das ganze Buch und stören den Ortsabschnitt.'
-  richtung: 'Bandweite Blöcke ins Grundlagenband verschieben (Muster Marokko/Algerien Band 5, b-111); in 1.2 streichen (Q8.4).'
-  status: offen
+  befund: Am Ende von 1.2 stehen die bandweiten Blöcke „Redaktionsstand“ und „Positionsangaben dienen der räumlichen Zuordnung“. Sie gelten für das ganze Buch und stören den Ortsabschnitt.
+  richtung: Bandweite Blöcke ins Grundlagenband verschieben (Muster Marokko/Algerien Band 5, b-111); in 1.2 streichen (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: bandweite Absätze aus 1.2 entfernt; stehen im Grundlagenband 1.2.'
 - id: b-102
   abschnitt: sec-01-02-vathi-und-frikes
   art: aufbau
   schweregrad: gering
-  befund: 'Der Titel „Vathi und Frikes“ nennt Kioni und den Golf von Afales nicht, die als eigene Orte im Abschnitt stehen.'
-  richtung: 'Titel angleichen, etwa „Vathi, Frikes und Kioni“; ID unverändert lassen (Q8.4).'
-  status: offen
+  befund: Der Titel „Vathi und Frikes“ nennt Kioni und den Golf von Afales nicht, die als eigene Orte im Abschnitt stehen.
+  richtung: Titel angleichen, etwa „Vathi, Frikes und Kioni“; ID unverändert lassen (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel „Vathi, Frikes und Kioni“; Kennung unverändert. Golf von Afales ist Nebenstelle, nicht im Titel.'
 - id: b-103
   abschnitt: sec-03-02-poros-und-die-suedostkueste
   absatz: 1
   art: aufbau
   schweregrad: gering
-  befund: 'Die kleine Bucht dicht südlich von Kap Dikhalia (Ankern im Sommer auf 18 bis 22 m) steht in der Einleitung von 3.2; Kap Dikhalia selbst steht in 3.1. Kap Katelios (in 3.2) und Kap Agios Nikolaos auf Kefalonia (in 4.1) haben keine eigene ###-Überschrift.'
+  befund: 'Die kleine Bucht dicht südlich von Kap Dikhalia (Ankern im Sommer auf 18 bis 22 m) steht in der Einleitung von 3.2; Kap Dikhalia selbst steht in 3.1. Kap Katelios (in 3.2) und Kap Agios Nikolaos
+    auf Kefalonia (in 4.1) haben keine eigene ###-Überschrift.'
   richtung: 'Bucht bei Kap Dikhalia in 3.1 führen; Katelios und Agios Nikolaos mit ### eigenständig setzen, damit das Ortsregister sie findet (Q8.4).'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Bucht bei Kap Dikhalia nach 3.1 verlegt (Verweis in 3.2); Kap Katelios (3.2) und Kap Agios Nikolaos (4.1) mit eigener Überschrift.'
 - id: b-104
   abschnitt: sec-03-02-poros-und-die-suedostkueste
   absatz: 1
   art: fakt
   schweregrad: gering
-  befund: 'Der Text sagt „fällt die Küste bis Poros steil ab“. Pub. 132 (2026), Abschn. 8.5, beschreibt Dikhalia „9,5 sm nordwestlich von Akra Pronos“ und die Küste dazwischen als steil; Akra Pronos steht nicht im Text und ist nicht Poros.'
-  richtung: 'Gegen Seekarte klären, ob Pronos und Poros dasselbe Kap betreffen; Text oder Ortsangabe angleichen (Q8.4).'
-  frage: 'Meint die Quelle mit Akra Pronos den Ort Poros?'
-  status: offen
+  befund: Der Text sagt „fällt die Küste bis Poros steil ab“. Pub. 132 (2026), Abschn. 8.5, beschreibt Dikhalia „9,5 sm nordwestlich von Akra Pronos“ und die Küste dazwischen als steil; Akra Pronos steht
+    nicht im Text und ist nicht Poros.
+  richtung: Gegen Seekarte klären, ob Pronos und Poros dasselbe Kap betreffen; Text oder Ortsangabe angleichen (Q8.4).
+  frage: Meint die Quelle mit Akra Pronos den Ort Poros?
+  status: erledigt
+  quelle: 'A.4 25.12.2026: nach Pub. 132 (2026) 8.5 angeglichen: steile Küste zwischen Kap Dikhalia und Kap Pronos, 9,5 sm südöstlich in der Gegend von Poros.'
 - id: b-105
   abschnitt: sec-04-02-argostoli-innere-bucht-und-hindernisse
   absatz: 1
   art: fakt
   schweregrad: mittel
-  befund: 'Der Text nennt Lotsenpflicht „für ausländische Handelsschiffe“. Pub. 132 (2026), Abschn. 8.3, sagt „für alle ausländischen Fahrzeuge“. Für Yachten ist die Einordnung offen; der Text engt die Quelle ein.'
-  richtung: 'Quelle wörtlich wiedergeben und die Wirkung für Sportboote kennzeichnen („nicht belegt“) oder bei der Hafenbehörde klären (Q8.4).'
-  frage: 'Gilt die Lotsenpflicht in Argostoli auch für ausländische Yachten?'
-  status: offen
+  befund: Der Text nennt Lotsenpflicht „für ausländische Handelsschiffe“. Pub. 132 (2026), Abschn. 8.3, sagt „für alle ausländischen Fahrzeuge“. Für Yachten ist die Einordnung offen; der Text engt die Quelle
+    ein.
+  richtung: Quelle wörtlich wiedergeben und die Wirkung für Sportboote kennzeichnen („nicht belegt“) oder bei der Hafenbehörde klären (Q8.4).
+  frage: Gilt die Lotsenpflicht in Argostoli auch für ausländische Yachten?
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Quelle wörtlich („alle ausländischen Fahrzeuge“), Wirkung für Sportboote nach E11 als nicht belegt gekennzeichnet.'
 - id: b-106
   abschnitt: sec-04-01-ueberblick
   absatz: 3
   art: fakt
   schweregrad: gering
-  befund: 'Der Satz „für Segelyachten zählt die Masthöhe über Wasser“ ist eine Auslegung; Pub. 132 (2026), Abschn. 8.2, sagt nur „Vessels with a height greater than 10m are prohibited“. Gebiet und Wortlaut sind laut Text nicht belegt.'
-  richtung: 'Als Auslegung kennzeichnen oder streichen, solange keine amtliche Bekanntmachung vorliegt (Q8.4).'
-  status: offen
+  befund: Der Satz „für Segelyachten zählt die Masthöhe über Wasser“ ist eine Auslegung; Pub. 132 (2026), Abschn. 8.2, sagt nur „Vessels with a height greater than 10m are prohibited“. Gebiet und Wortlaut
+    sind laut Text nicht belegt.
+  richtung: Als Auslegung kennzeichnen oder streichen, solange keine amtliche Bekanntmachung vorliegt (Q8.4).
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Auslegung zur Masthöhe gestrichen; Geltung für Segelyachten als nicht belegt gekennzeichnet.'

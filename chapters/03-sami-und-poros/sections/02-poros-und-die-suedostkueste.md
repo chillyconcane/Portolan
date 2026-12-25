@@ -2,11 +2,11 @@
 id: sec-03-02-poros-und-die-suedostkueste
 number: '3.2'
 title: Poros und die Südostküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Poros und die Südostküste
 
@@ -28,7 +28,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ## Manuskript
 
-Südöstlich von Kap Dikhalia fällt die Küste bis Poros steil ab. Kap Sikia, 3 sm südöstlich von Dikhalia, ist eine auffällige senkrechte Felswand von 30 bis 40 m Höhe. Dicht südlich von Kap Dikhalia liegt eine kleine Bucht, in der man im Sommer vorübergehend auf 18 bis 22 m ankern kann.
+Zwischen Kap Dikhalia und Kap Pronos, 9,5 sm südöstlich in der Gegend von Poros, ist die Küste steil. Kap Sikia, 3 sm südöstlich von Dikhalia, ist eine auffällige senkrechte Felswand von 30 bis 40 m Höhe. Den Ankerplatz bei Kap Dikhalia beschreibt Abschnitt 3.1.
 
 ### Poros
 
@@ -40,4 +40,8 @@ Die steil abfallende Ostspitze von Kefalonia liegt 3,3 sm nordnordöstlich von K
 
 ### Kap Mounda
 
-Das Südostkap ist ein 30 m hohes Steilufer, das nach Norden in eine niedrige Ebene abfällt. Ein Riff mit 2,4 m geringster Tiefe reicht bis etwa 1,7 sm nach Südosten. Beim Runden des Kaps ist reichlich Abstand zu halten. Kap Katelios, 1,9 sm westnordwestlich, trägt ein Feuer Fl(2)WR 15 s, Feuerhöhe 107 m, Tragweite weiß 11 sm, roter Sektor 262° bis 302° (Stand 2025); westlich davon stehen weiße Kliffs von 61 bis 91 m. Dicht nordöstlich von Kap Katelios führt ein Unterwasserkabel nach Südsüdost; in seiner Nähe ist Ankern verboten.
+Das Südostkap ist ein 30 m hohes Steilufer, das nach Norden in eine niedrige Ebene abfällt. Ein Riff mit 2,4 m geringster Tiefe reicht bis etwa 1,7 sm nach Südosten. Beim Runden des Kaps ist reichlich Abstand zu halten.
+
+### Kap Katelios
+
+Kap Katelios, 1,9 sm westnordwestlich von Kap Mounda, trägt ein Feuer Fl(2)WR 15 s, Feuerhöhe 107 m, Tragweite weiß 11 sm, roter Sektor 262° bis 302° (Stand 2025); westlich davon stehen weiße Kliffs von 61 bis 91 m. Dicht nordöstlich von Kap Katelios führt ein Unterwasserkabel nach Südsüdost; in seiner Nähe ist Ankern verboten.

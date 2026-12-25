@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Ithaka und der Golf von Molos | `revision` |
-| 1.2 | Vathi und Frikes | `revision` |
+| 1.2 | Vathi, Frikes und Kioni | `revision` |
 
 ## Kapitelstatus
 

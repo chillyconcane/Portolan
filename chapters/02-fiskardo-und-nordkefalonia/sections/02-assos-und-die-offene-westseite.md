@@ -2,11 +2,11 @@
 id: sec-02-02-assos-und-die-offene-westseite
 number: '2.2'
 title: Assos und die offene Westseite
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Assos und die offene Westseite
 

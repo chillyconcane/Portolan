@@ -2,11 +2,11 @@
 id: sec-04-03-vardiani-und-suedliche-anfahrt
 number: '4.3'
 title: Vardiani und südliche Anfahrt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.3 Vardiani und südliche Anfahrt
 

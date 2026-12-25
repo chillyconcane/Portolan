@@ -84,7 +84,7 @@ structure:
     public: true
     title: Ithaka
     path: chapters/01-ithaka
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -92,13 +92,13 @@ structure:
       path: chapters/01-ithaka/sections/01-ueberblick.md
     - id: sec-01-02-vathi-und-frikes
       public: false
-      title: Vathi und Frikes
+      title: Vathi, Frikes und Kioni
       path: chapters/01-ithaka/sections/02-vathi-und-frikes.md
   - id: ch-02-fiskardo-und-nordkefalonia
     public: true
     title: Fiskardo und Nordkefalonia
     path: chapters/02-fiskardo-und-nordkefalonia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Sami und Poros
     path: chapters/03-sami-und-poros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Argostoli und Lixouri
     path: chapters/04-argostoli-und-lixouri
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

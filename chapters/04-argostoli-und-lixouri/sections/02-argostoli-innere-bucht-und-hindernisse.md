@@ -2,11 +2,11 @@
 id: sec-04-02-argostoli-innere-bucht-und-hindernisse
 number: '4.2'
 title: Argostoli und die innere Bucht
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Argostoli und die innere Bucht
 
@@ -34,7 +34,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Argostoli
 
-Argostoli, die größte Stadt von Kefalonia, liegt an der Westseite einer geschützten inneren Bucht zwischen einer Halbinsel, die von Kap Lardhigos nach Norden zieht, und dem östlichen Ufer. Vor der Stadt liegt der 210 m lange Handelskai mit 5,5 bis 7 m Wassertiefe; eine Zufahrt mit 6,1 bis 7 m führt dorthin. Für ausländische Handelsschiffe besteht Lotsenpflicht, die Lotsen steigen am Nordende der Bucht zu. Das Hafenamt ist auf UKW-Kanal 12 und unter kefalonia@hcg.gr erreichbar (Pub. 132, Ausgabe 2026). Große Fahrzeuge ankern meist in der Mitte der Bucht auf 18 m weichem Schlick. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
+Argostoli, die größte Stadt von Kefalonia, liegt an der Westseite einer geschützten inneren Bucht zwischen einer Halbinsel, die von Kap Lardhigos nach Norden zieht, und dem östlichen Ufer. Vor der Stadt liegt der 210 m lange Handelskai mit 5,5 bis 7 m Wassertiefe; eine Zufahrt mit 6,1 bis 7 m führt dorthin. Für alle ausländischen Fahrzeuge besteht Lotsenpflicht; ob sie auch für Sportboote gilt, ist nicht belegt (Stand 12/2026). Die Lotsen steigen am Nordende der Bucht zu. Das Hafenamt ist auf UKW-Kanal 12 und unter kefalonia@hcg.gr erreichbar (Stand 2026). Große Fahrzeuge ankern meist in der Mitte der Bucht auf 18 m weichem Schlick. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Gut zu erkennen sind ein Gefängnisbau am Nordende der Stadt, eine Gruppe Windmühlen und eine Friedhofskapelle an der Südostseite der Bucht sowie ein Obelisk mitten auf dem Damm am Südende. Am Ostkopf einer Untiefe steht ein Feuer Fl.G 3 s, Feuerhöhe 4 m, Tragweite 3 sm (Stand 2025).
 
