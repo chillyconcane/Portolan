@@ -26,6 +26,8 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 8.5, S. 134; 8.4, S. 134; Feuer Pub. 113 (Nov. 2025) Nr. 14672. Liegeplätze im Hafen von Fiskardo ohne Beleg; Nachlauf. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A6.3), Ort Kap Dafnoudi:** Lage zur Myrtos-Bucht nach NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`, Stand 29.10.2026) Abschn. 8.4, PDF-S. 140; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) ohne Eintrag für Vliotis/Dafnoudi, nächstes Feuer Nr. 14672 (Akra Fiskardhon). Sonst knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 Kefalonia ist die größte der Ionischen Inseln. Sie ist gebirgig und unregelmäßig geformt; ihr höchster Gipfel, der Ainos, erreicht 1618 m und steht im Süden der Insel.
@@ -36,4 +38,4 @@ Kap Fiskardo an der Nordostseite von Kefalonia, 11,7 sm nordnordwestlich von Kap
 
 ### Kap Dafnoudi
 
-Die Nordspitze der Insel heißt Kap Vliotis oder Dafnoudi. Dicht südlich davon stehen hohe, rötliche Kliffs an der Küste.
+Die Nordspitze der Insel heißt Kap Vliotis oder Dafnoudi und liegt 6 sm nördlich der Myrtos-Bucht. Dicht südlich davon stehen hohe, rötliche Kliffs an der Küste. Ein eigenes Feuer trägt das Kap nicht; nachts gibt das Feuer von Kap Fiskardo die nächste Orientierung. Strom, Tiefen und Ankermöglichkeiten vor dem Kap sind nicht belegt (Stand 12/2026).
