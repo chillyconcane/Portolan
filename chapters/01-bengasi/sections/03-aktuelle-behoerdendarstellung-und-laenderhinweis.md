@@ -24,8 +24,10 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Libysche Hafenbehörde, Our Ports (src-lpma-ports-west), abgerufen 04.12.2026; Reisehinweis FCDO (src-fcdo-libya-west), aktualisiert 21.07.2026, abgerufen 04.12.2026. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-002: Zugang und Einklarierung als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Kyrenaika
 
-Die libysche Hafenbehörde führt Bengasi und Tobruk als aktive Häfen (Abruf 04.12.2026). Eine Zulassung für Yachten folgt daraus nicht. Das britische Außenministerium rät von allen nicht notwendigen Reisen nach Bengasi, Derna und in den abgegrenzten Raum des Jebel Akhdar ab, für die übrigen Gebiete dieses Bandes von jeder Reise (Stand 04.12.2026). Wer hier einen Hafen oder eine Reede anlaufen will, klärt vorher mit den zuständigen Behörden, wer vor Ort zuständig ist, und verfolgt die Lage laufend.
+Die libysche Hafenbehörde führt Bengasi und Tobruk als aktive Häfen (Abruf 04.12.2026). Eine Zulassung für Yachten folgt daraus nicht. Das britische Außenministerium rät von allen nicht notwendigen Reisen nach Bengasi, Derna und in den abgegrenzten Raum des Jebel Akhdar ab, für die übrigen Gebiete dieses Bandes von jeder Reise (Stand 04.12.2026). Wer hier einen Hafen oder eine Reede anlaufen will, klärt vorher mit den zuständigen Behörden, wer vor Ort zuständig ist, und verfolgt die Lage laufend. Zugang und Einklarierung für Yachten in der Kyrenaika sind amtlich nicht belegt (Stand 12/2026).
