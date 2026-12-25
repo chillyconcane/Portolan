@@ -6,8 +6,10 @@ befunde:
   schweregrad: gering
   befund: Yachthäfen in Sant'Antioco und Calasetta ohne Liegeplatz- und Tiefenangaben; Angabe zum Wellenbrecherbau Calasetta
     (2008) nicht übernommen.
-  richtung: 'Hafenangaben Sant''Antioco und Calasetta aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.37) enthält keine Liegeplatz- und Tiefenangaben für die Yachthäfen von Sant''Antioco und Calasetta; eine andere amtliche Quelle liegt nicht vor.'
+  richtung: 'Hafenangaben Sant''Antioco und Calasetta aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026
+    (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.37) enthält keine Liegeplatz- und Tiefenangaben für die Yachthäfen
+    von Sant''Antioco und Calasetta; eine andere amtliche Quelle liegt nicht vor.'
   status: entschieden
 - id: b-002
   abschnitt: sec-03-01-ueberblick
@@ -15,8 +17,11 @@ befunde:
   schweregrad: gering
   befund: Marinas in Carloforte und Gastplätze fehlen; Zuordnung der beiden Richtfeuerlinien zu Nord- und Südkanal nicht aus
     der Quelle belegt.
-  richtung: 'Hafen- und Kanalangaben gegen Seekarte und Hafenhandbuch prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.37 und 12.38) nennt für Carloforte nur Ankerplatz, Wellenbrecher und Kanal; Marinas, Gastplätze und die Zuordnung der Richtfeuerlinien stehen in keiner vorhandenen Quelle, die Seekarte fehlt.'
+  richtung: 'Hafen- und Kanalangaben gegen Seekarte und Hafenhandbuch prüfen. Entschieden 24.12.2026 (Peter, Entscheidung
+    E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, 12.37 und 12.38) nennt für Carloforte nur Ankerplatz, Wellenbrecher
+    und Kanal; Marinas, Gastplätze und die Zuordnung der Richtfeuerlinien stehen in keiner vorhandenen Quelle, die Seekarte
+    fehlt.'
   status: entschieden
 - id: b-003
   abschnitt: sec-01-01-ueberblick
@@ -25,13 +30,19 @@ befunde:
   befund: Übungsgebiet Capo Teulada und Sperrgebiete im Golf von Palmas sowie Ordinanza 25/2020 Sant'Antioco (Geschwindigkeit)
     hier nicht beschrieben.
   richtung: Aktuelle Ordinanze der Capitaneria Sant'Antioco für den Golf einarbeiten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.1 um „Capo Teulada und Vorschriften im Golf“ ergänzt (Ord. 42/2021, 25/2020, Verweis auf Band
+    Golf von Cagliari 3.1); Stand der Sperre Kanal Porto Pino im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters
+    Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem
+    Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist
+    weiter auf Zonenplan und Reglement.'
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: Ankergebiete Portovesme (P1 bis P8) in der Quelle als zerstörte Tabelle; nur zusammengefasst.
   richtung: Tabelle aus aktueller Ausgabe oder Ordinanza übernehmen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.1: Lage und Grenzen der Ankergebiete P1 bis P8 im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet
+    (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht
+    belegt; der Text bleibt unverändert.'
