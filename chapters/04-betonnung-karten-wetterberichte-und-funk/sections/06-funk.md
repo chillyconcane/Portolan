@@ -2,11 +2,11 @@
 id: sec-04-06-funk
 number: '4.6'
 title: Funk
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.6 Funk

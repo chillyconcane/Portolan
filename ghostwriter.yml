@@ -89,7 +89,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -111,7 +111,7 @@ structure:
     public: true
     title: Wind im Tyrrhenischen Meer
     path: chapters/02-wind-im-tyrrhenischen-meer
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -137,7 +137,7 @@ structure:
     public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-gezeiten-und-wasserstand
       public: false
@@ -167,7 +167,7 @@ structure:
     public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-seezeichen
       public: false
@@ -197,7 +197,7 @@ structure:
     public: true
     title: Formalitäten in Italien
     path: chapters/05-formalitaeten-in-italien
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -223,7 +223,7 @@ structure:
     public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-meeresschutzgebiete
       public: false

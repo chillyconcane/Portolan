@@ -2,11 +2,11 @@
 id: sec-03-04-pontinische-inseln
 number: '3.4'
 title: Pontinische Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.4 Pontinische Inseln

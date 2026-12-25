@@ -2,11 +2,11 @@
 id: sec-06-03-sperrgebiete-und-hindernisse
 number: '6.3'
 title: Sperrgebiete und Hindernisse
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.3 Sperrgebiete und Hindernisse

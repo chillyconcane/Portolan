@@ -2,11 +2,11 @@
 id: sec-02-04-kalabrien
 number: '2.4'
 title: Kalabrien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.4 Kalabrien

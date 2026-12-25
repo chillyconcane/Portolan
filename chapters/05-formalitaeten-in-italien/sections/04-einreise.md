@@ -2,11 +2,11 @@
 id: sec-05-04-einreise
 number: '5.4'
 title: Einreise
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.4 Einreise
