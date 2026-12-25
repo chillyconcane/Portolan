@@ -2,11 +2,11 @@
 id: sec-04-04-wetterberichte-und-kuestenfunk
 number: '4.4'
 title: Wetterberichte und Küstenfunk
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.4 Wetterberichte und Küstenfunk
@@ -33,11 +33,11 @@ Für den Navtex-Empfang ist Tarifa der wichtigste Sender. Er deckt nach dem Leit
 
 | Sender | 518 kHz (Englisch) | 490 kHz (Landessprache) | Stand |
 |---|---|---|---|
-| Tarifa (Spanien) | G | T | in Betrieb |
-| Cabo de la Nao (Spanien) | X | M | in Betrieb |
-| Ain Taya bei Algier | B | K | in Betrieb |
+| Tarifa (Spanien) | G | T | in Betrieb (IHO 2024) |
+| Cabo de la Nao (Spanien) | X | M | in Betrieb (IHO 2024) |
+| Ain Taya bei Algier | B | K | in Betrieb (IHO 2024) |
 
-Die Sendezeiten stehen im aktuellen Verzeichnis der Sender. Koordinator des Warnfunkgebiets NAVAREA III ist Spanien; die Warnungen gibt das Instituto Hidrográfico de la Marina in Cádiz heraus.
+Die Sendezeiten stehen in der ITU-Liste der Küstenfunkstellen und Sonderdienste (List IV) und im NAVTEX-Teil des GMDSS-Masterplans der IMO. Koordinator des Warnfunkgebiets NAVAREA III ist Spanien; die Warnungen gibt das Instituto Hidrográfico de la Marina in Cádiz heraus.
 
 Auf UKW senden die spanischen Küstenfunkstellen der Seenotrettung SASEMAR Wetterberichte für die Küstengewässer, angekündigt auf Kanal 16. Sie reichen etwa 35 sm weit; die Küstenvorhersage selbst gilt bis 20 sm vor der spanischen Küste, schließt aber Melilla und Alborán ein (AEMET, ohne Datum):
 
@@ -51,4 +51,4 @@ Algerien betreibt außer dem Navtex-Sender Ain Taya ein Netz von Küstenfunkstel
 
 Der marokkanische Wetterdienst DGM gibt bei schwerem Wetter Vorwarnungen mit den erwarteten Wellenhöhen heraus, auch für die Mittelmeerküste; die Landespresse verbreitet sie. Im Januar 2026 kündigte er etwa 3 bis 4,5 m zwischen Al Hoceïma und Saïdia an (Le Matin, 27.1.2026).
 
-Welche Küstenfunkstellen Marokkos und Algeriens Wetter auf UKW senden und wie der algerische Wetterdienst ONM Seewetter verbreitet, ist nicht ermittelt.
+Der algerische Wetterdienst ONM gibt für die Küste Sonderbulletins mit Windwarnungen heraus; sie gelten für Küstenstationen von Marsa Ben M’hidi im Westen bis El Kala im Osten (Presseberichte zu ONM-Warnungen 2021 und 2025, nicht amtlich). Der marokkanische Dienst DGM veröffentlicht Seewetterberichte, Warnkarten und Warnungen auch für die Mittelmeerküste von Al Hoceïma bis Saïdia und für die Straße von Gibraltar (marocmeteo.ma, Rubrik Marine, Abruf 24.12.2026). Welche Küstenfunkstellen Marokkos und Algeriens Wetter auf UKW senden, ist nicht ermittelt.

@@ -2,11 +2,11 @@
 id: sec-05-02-drei-staaten-auf-einer-kueste
 number: '5.2'
 title: Drei Staaten auf einer Küste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.2 Drei Staaten auf einer Küste
@@ -29,9 +29,9 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Wer an der afrikanischen Küste östlich von Gibraltar segelt, wechselt mehrmals das Hoheitsgebiet. Ceuta und Melilla sind spanische Städte, die Islas Chafarinas, der Peñón de Vélez de la Gomera und der Peñón de Alhucemas gehören ebenfalls zu Spanien; Marokko bestreitet die spanische Hoheit über alle fünf Gebiete (Pub. 140, 18. Aufl. 2025, Stand 24.9.2026). Dazwischen liegt marokkanisches Gebiet, östlich des Oued Kiss beginnt Algerien. Jede Grenze bedeutet Aus- und Einklarieren.
 
-### Abfertigungshäfen
+### Einklarierungshäfen
 
-Eine amtliche Liste der Häfen, in denen Yachten in Marokko oder Algerien einklarieren können, ist nicht ermittelt. Die Tabelle nennt die Häfen, für die eine Abfertigung belegt ist, mit dem Band der Reihe, der den Hafen beschreibt.
+Eine amtliche Liste der Häfen, in denen Yachten in Marokko oder Algerien einklarieren können, ist nicht ermittelt. Die Tabelle nennt die Häfen, für die das Einklarieren belegt ist, mit dem Band der Reihe, der den Hafen beschreibt.
 
 | Land | Hafen | belegte Funktion | Stand der Quelle | Hafenbeschreibung |
 |---|---|---|---|---|
@@ -45,11 +45,11 @@ Eine amtliche Liste der Häfen, in denen Yachten in Marokko oder Algerien einkla
 | Algerien | Oran | Einklarieren | noonsite 2014–2018 | Westalgerien, Kapitel 3 „Oran und Mers el-Kébir“ |
 | Algerien | Annaba | Einklarieren bei Ankunft aus Tunesien | noonsite 2014–2018 | Ostalgerien, Kapitel 5 „Annaba“ |
 
-Ob auch Kabila, M’diq, Nador oder Tanger Med Yachten abfertigen, ist nicht bestätigt. In Algerien klariert man nach den Seglerberichten ohnehin in jedem Hafen ein und aus (Abschnitt 5.5).
+Ob auch Kabila, M’diq, Nador oder Tanger Med Yachten einklarieren, ist nicht bestätigt. In Algerien klariert man nach den Seglerberichten ohnehin in jedem Hafen ein und aus (Abschnitt 5.5).
 
 ### Zwei Fragen je Etappe
 
-Für jede direkte Fahrt von einem Land ins nächste stellen sich zwei Fragen: Muss man vor der Abfahrt in einem Abfertigungshafen ausklarieren? Muss man bei der Ankunft zuerst einen Abfertigungshafen anlaufen? Auch wo kein Abfertigungshafen vorgeschrieben ist, können Formalitäten anfallen.
+Für jede direkte Fahrt von einem Land ins nächste stellen sich zwei Fragen: Muss man vor der Abfahrt in einem Einklarierungshafen ausklarieren? Muss man bei der Ankunft zuerst einen Einklarierungshafen anlaufen? Auch wo kein solcher Hafen vorgeschrieben ist, können Formalitäten anfallen.
 
 | Etappe | Ausklarieren vor der Abfahrt | Einklarieren bei der Ankunft |
 |---|---|---|

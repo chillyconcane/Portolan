@@ -2,11 +2,11 @@
 id: sec-05-06-grenzuebergaenge-auf-see
 number: '5.6'
 title: Grenzübergänge auf See
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.6 Grenzübergänge auf See
