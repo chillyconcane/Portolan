@@ -2,11 +2,11 @@
 id: sec-01-02-tanger-bucht-und-hafen
 number: '1.2'
 title: Bucht von Tanger und Pointe Malabata
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Bucht von Tanger und Pointe Malabata
 
@@ -40,8 +40,4 @@ Etwa 0,5 sm nördlich liegt Almirante Rock mit 6,3 m geringster Tiefe, meist an 
 
 Bei schwerem Ostwind (Levante) ankert man auf 11 bis 15 m über Sand dicht westlich eines kleinen Strands etwa 0,5 sm südsüdwestlich von Pointe Malabata. Der Grund ist stellenweise felsig und vorher zu prüfen.
 
-Feuer (Stand 2025): Pointe Malabata Fl.W 5 s, Feuerhöhe 76 m, Tragweite 22 sm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Feuer (Stand 2025): Pointe Malabata Fl.W 5 s, Feuerhöhe 76 m, Tragweite 22 sm; nach Pub. 113 zeitweise gelöscht (Meldung 2025), Reservefeuer Fl(3)W 16 s mit 5 sm Tragweite.

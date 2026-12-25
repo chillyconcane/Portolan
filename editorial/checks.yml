@@ -93,3 +93,75 @@ checks:
     sec-03-02-hafen-und-reeden: sha256:a78cb3b66849c7cf
   report: editorial/lektorat-revier-marokko-und-algerien-strasse-von-gibraltar-suedseite-2026-12-24.md
   notes: 9
+- id: pr-006
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-tanger-bucht-und-hafen
+  - sec-01-03-stadthafen-und-quellenstand
+  - sec-02-01-ueberblick
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+  - sec-03-01-ueberblick
+  - sec-03-02-hafen-und-reeden
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 965158a138c9199264a4c9df8de079e72e8f071f
+  digests:
+    sec-01-01-ueberblick: sha256:bd9b39d280344215
+    sec-01-02-tanger-bucht-und-hafen: sha256:3e603d2223f95d8f
+    sec-01-03-stadthafen-und-quellenstand: sha256:a4753d0f9e8e063f
+    sec-02-01-ueberblick: sha256:0b4159485fcd5439
+    sec-02-02-tanger-med-und-die-oestlichen-kaps: sha256:e281b92ce89c2349
+    sec-03-01-ueberblick: sha256:be6a0ede6427f8d8
+    sec-03-02-hafen-und-reeden: sha256:5222e08da3fc3333
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-tanger-bucht-und-hafen
+  - sec-01-03-stadthafen-und-quellenstand
+  - sec-02-01-ueberblick
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+  - sec-03-01-ueberblick
+  - sec-03-02-hafen-und-reeden
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 965158a138c9199264a4c9df8de079e72e8f071f
+  digests:
+    sec-01-01-ueberblick: sha256:bd9b39d280344215
+    sec-01-02-tanger-bucht-und-hafen: sha256:3e603d2223f95d8f
+    sec-01-03-stadthafen-und-quellenstand: sha256:a4753d0f9e8e063f
+    sec-02-01-ueberblick: sha256:0b4159485fcd5439
+    sec-02-02-tanger-med-und-die-oestlichen-kaps: sha256:e281b92ce89c2349
+    sec-03-01-ueberblick: sha256:be6a0ede6427f8d8
+    sec-03-02-hafen-und-reeden: sha256:5222e08da3fc3333
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-tanger-bucht-und-hafen
+  - sec-01-03-stadthafen-und-quellenstand
+  - sec-02-01-ueberblick
+  - sec-02-02-tanger-med-und-die-oestlichen-kaps
+  - sec-03-01-ueberblick
+  - sec-03-02-hafen-und-reeden
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 965158a138c9199264a4c9df8de079e72e8f071f
+  digests:
+    sec-01-01-ueberblick: sha256:bd9b39d280344215
+    sec-01-02-tanger-bucht-und-hafen: sha256:3e603d2223f95d8f
+    sec-01-03-stadthafen-und-quellenstand: sha256:a4753d0f9e8e063f
+    sec-02-01-ueberblick: sha256:0b4159485fcd5439
+    sec-02-02-tanger-med-und-die-oestlichen-kaps: sha256:e281b92ce89c2349
+    sec-03-01-ueberblick: sha256:be6a0ede6427f8d8
+    sec-03-02-hafen-und-reeden: sha256:5222e08da3fc3333
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

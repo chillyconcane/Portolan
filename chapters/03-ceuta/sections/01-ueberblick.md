@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Von Jebel Moussa zur Halbinsel Almina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Von Jebel Moussa zur Halbinsel Almina
 
@@ -41,3 +41,5 @@ Die Bahía de Ceuta öffnet sich zwischen Punta Bermeja und Punta de Santa Catal
 ### Halbinsel Almina
 
 Die Península de la Almina an der Ostseite der Bucht besteht aus sieben kleinen Hügeln, die allmählich zum Monte Hacho ansteigen, dem größten und höchsten; auf seinem Gipfel steht ein auffälliges Fort. Punta de Santa Catalina, die Nordspitze, ist niedrig und hat viele hohe Felsen vor sich; der größte, Islote Ileo, trägt die Ruinen eines Forts, zwischen ihm und der Spitze liegen die Reste eines Damms. Etwa 0,5 sm westsüdwestlich der Spitze liegt eine Stelle mit 9,6 m. Bajo Isabel, eine felsige Untiefe mit 3,6 m geringster Tiefe, reicht bis 0,3 sm nördlich von Punta de Santa Catalina; im klaren Wasser ist sie zu sehen, in ihrer Nähe treten starke Stromkabbelungen auf.
+
+Punta Almina, die Ostspitze der Halbinsel, trennt die Bucht von Ceuta im Norden von der Ensenada de Ceuta im Süden. Die Spitze ist niedrig, dahinter steigt das Land steil an. Das Feuer steht auf einem weißen, 16 m hohen Turm mit Gebäude auf dem Cerro de Mosqueros dicht südwestlich der Spitze; seine Kennung steht in Abschnitt 3.2. Dicht nordöstlich liegt die Untiefe Laja de la Sirena mit 4,1 m (Pub. 131, Abschn. 5.3).

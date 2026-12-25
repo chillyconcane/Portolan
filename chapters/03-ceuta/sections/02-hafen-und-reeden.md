@@ -2,11 +2,11 @@
 id: sec-03-02-hafen-und-reeden
 number: '3.2'
 title: Hafen Ceuta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Hafen Ceuta
 
@@ -36,13 +36,17 @@ Ceuta ist spanisches Gebiet an der Südseite des Ostendes der Straße. Die moder
 
 Im Frühjahr weht der Wind vorwiegend aus Nordwest, Südwest und West, im Sommer aus Nordost und Ost, im Herbst aus Nord und Nordost, im Winter aus Nordwest und West.
 
+#### Gezeiten
+
+Der höchste astronomische Wasserstand liegt in Ceuta bei 1,2 m über Kartennull (Pub. 131, Abschn. 1.23); weitere Gezeitenwerte nennt die Quelle nicht.
+
 #### Hafen
 
-Zwei Wellenbrecher umschließen den Hafen: der 1.500 m lange Dique de Poniente reicht vom Ufer der Bucht nach Ost, der 580 m lange Dique de Levante nach West. Die Einfahrt zwischen den Köpfen ist 300 m breit. Am Feuer auf dem Kopf des Dique de Poniente stehen eine Radarbake und AIS. Der Hafen hat Anlagen für Ro-Ro-, Container-, Fähr-, Stückgut-, Fahrgast-, LNG- und Tankschiffe sowie umfangreiche Fischereianlagen; Schiffe bis 220 m Länge und 10,2 m Tiefgang können festmachen.
+Zwei Wellenbrecher umschließen den Hafen: der 1.500 m lange Dique de Poniente reicht vom Ufer der Bucht nach Ost, der 580 m lange Dique de Levante nach West. Die Einfahrt zwischen den Köpfen ist 300 m breit. Am Feuer auf dem Kopf des Dique de Poniente stehen eine Radarbake und AIS. Der Hafen hat Anlagen für Ro-Ro-, Container-, Fähr-, Stückgut-, Fahrgast-, LNG- und Tankschiffe sowie umfangreiche Fischereianlagen; Schiffe bis 220 m Länge und 10,2 m Tiefgang können festmachen. Schnellfähren, Ro-Ro- und Fahrgastschiffe legen am Muelle Cañonero Dato an (Wassertiefe 4 bis 6 m), Kreuzfahrt- und Marineschiffe am Muelle de España (Ostseite 9 m). Die Tankanlagen liegen am Muelle de Poniente und am Muelle de Levante (Pub. 131, Abschn. 1.23). Liegeplätze für Yachten führt die Quelle nicht; Lage, Tiefen und Gastplätze des Sportboothafens sind nicht belegt (Stand 12/2026).
 
 #### Lotsen und Meldungen
 
-Es besteht Lotsenpflicht. Die Lotsen sind über UKW erreichbar und kommen in der Regel 0,5 sm vor der Einfahrt auf 35°54,5' N, 5°18,6' W an Bord. Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden, für Schiffe über 180 m oder 9,1 m Tiefgang und für Schiffe mit gefährlicher Ladung 48 Stunden. Die Hafenbehörde hört UKW-Kanäle 10, 11, 12 und 16.
+Es besteht Lotsenpflicht. Die Lotsen sind über UKW erreichbar und kommen in der Regel 0,5 sm vor der Einfahrt auf 35°54,5' N, 5°18,6' W an Bord; telefonisch unter +34 956 50 83 31. Die Ankunftszeit ist mindestens 24 Stunden vorher zu melden, für Schiffe über 180 m Länge oder 9,1 m Tiefgang und für Schiffe mit gefährlicher Ladung 48 Stunden. Ceuta Port Control hört UKW-Kanäle 10, 11, 12 und 16 und ist unter +34 956 52 70 16 erreichbar; die Hafenbehörde (Autoridad Portuaria) unter +34 956 52 70 00 (Pub. 131, Abschn. 1.23).
 
 #### Ankern
 

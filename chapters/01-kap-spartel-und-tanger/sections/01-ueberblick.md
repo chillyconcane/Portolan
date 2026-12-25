@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Cap Spartel und die südliche Straße
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Cap Spartel und die südliche Straße
 
@@ -32,11 +32,11 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Das Kap (Cap Espartel) ist die Nordwestspitze Afrikas und die südwestliche Grenze der Straße von Gibraltar. Über ihm steht der 326 m hohe Jebel Quebir, Gipfel einer Hügelkette, die von Tanger herüberzieht; auf seinem Gipfel steht ein auffälliger Turm. Seewärts endet das Kap in einem großen schwarzen, höckerförmigen Felsen, der von Nord oder Süd wie ein Inselchen aussieht. Von Nordwest fallen zwei lange, senkrechte Streifen grauen Felsens etwa ein Drittel unterhalb des Gipfels auf. Das Feuer steht auf einem auffälligen gelben, viereckigen Turm von 24 m Höhe. 0,5 sm südlich davon liegt ein gefährliches gestrandetes Wrack.
 
-Eine Landsenke südlich des Kaps kann nachts, wenn das niedrige Land nicht zu sehen ist, mit der Einfahrt in die Straße verwechselt werden. In diesem Bereich ist laufend zu loten, und beim Runden des Kaps ist mindestens 1 sm Abstand zur Küste zu halten.
+Eine Landsenke südlich des Kaps kann nachts, wenn das niedrige Land nicht zu sehen ist, mit der Einfahrt in die Straße verwechselt werden. In diesem Bereich ist laufend zu loten, und beim Runden des Kaps ist mindestens 1 sm Abstand zur Küste zu halten. Vor dem Kap treten starke Stromkabbelungen auf. Gezeitenstrom, Kabbelungen, das Verkehrstrennungsgebiet und die Meldepflicht im VTS der Meerenge beschreibt der Grundlagenband der Reihe (Abschnitte 3.2, 3.3, 4.3 und 6.1).
 
 Die Lajas de Spartel, zwei Felsen 0,5 sm westlich und 0,7 sm westsüdwestlich des Kaps, brechen häufig. 7,5 sm nordnordwestlich liegt die ausgedehnte Bank Banco Majuan mit 50 m geringster Tiefe.
 
-Feuer (Stand 2025): Cap Spartel Fl(4)W 20 s, Feuerhöhe 92 m, Tragweite 30 sm.
+Feuer (Stand 2025): Cap Spartel Fl(4)W 20 s, Feuerhöhe 92 m, Tragweite 30 sm; nach Pub. 113 zeitweise gelöscht (Meldung 2025), Reservefeuer Fl(2)W 12 s mit 10 sm Tragweite.
 
 ### Ras Bousaboun
 

@@ -84,7 +84,7 @@ structure:
     public: true
     title: Kap Spartel und Tanger
     path: chapters/01-kap-spartel-und-tanger
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -102,7 +102,7 @@ structure:
     public: true
     title: Tanger Med und Ksar es-Seghir
     path: chapters/02-tanger-med-und-ksar-es-seghir
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -116,7 +116,7 @@ structure:
     public: true
     title: Ceuta
     path: chapters/03-ceuta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
