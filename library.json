@@ -4715,9 +4715,9 @@
       "work_branch": "ghostwriter/buch/revier-lykien-und-zypern-alanya-bis-iskenderun",
       "author": "Peter Löffler",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 15,
-      "sections_approved": 0,
+      "sections_approved": 15,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4727,12 +4727,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2318,
+        "words": 2542,
         "sections": {
           "total": 15,
           "open": 0,
           "written": 15,
-          "approved": 0
+          "approved": 15
         },
         "history": [
           {
@@ -4767,20 +4767,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2318,
+            "words": 2542,
             "sections": {
               "total": 15,
               "open": 0,
               "written": 15,
-              "approved": 0
+              "approved": 15
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:00:47+01:00",
-      "last_commit": "Merge pull request #3633 from chillyconcane/claude/project-thread-8tb23g",
+      "updated_at": "2026-12-25T16:28:18+01:00",
+      "last_commit": "Merge pull request #3713 from chillyconcane/claude/a4-lykien-alanya",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4797,9 +4797,9 @@
       "work_branch": "ghostwriter/buch/revier-lykien-und-zypern-finike-bis-antalya",
       "author": "Peter Löffler",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4809,12 +4809,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1462,
+        "words": 1584,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -4839,20 +4839,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1462,
+            "words": 1584,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 10
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:50:54+01:00",
-      "last_commit": "Merge pull request #3617 from chillyconcane/claude/project-thread-8tb23g",
+      "updated_at": "2026-12-25T16:21:17+01:00",
+      "last_commit": "Merge pull request #3708 from chillyconcane/claude/a4-lykien-finike",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4869,9 +4869,9 @@
       "work_branch": "ghostwriter/buch/revier-lykien-und-zypern-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 25,
-      "sections_approved": 0,
+      "sections_approved": 23,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4881,12 +4881,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4151,
+        "words": 4369,
         "sections": {
           "total": 25,
           "open": 0,
           "written": 25,
-          "approved": 0
+          "approved": 23
         },
         "history": [
           {
@@ -4941,20 +4941,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 4151,
+            "words": 4369,
             "sections": {
               "total": 25,
               "open": 0,
               "written": 25,
-              "approved": 0
+              "approved": 23
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:48:48+01:00",
-      "last_commit": "Merge pull request #3611 from chillyconcane/claude/project-thread-03vlw8-grundlagen",
+      "updated_at": "2026-12-25T16:33:33+01:00",
+      "last_commit": "Merge pull request #3722 from chillyconcane/claude/a4-lykien-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -4971,9 +4971,9 @@
       "work_branch": "ghostwriter/buch/revier-lykien-und-zypern-marmaris-bis-fethiye",
       "author": "Peter Löffler",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 11,
-      "sections_approved": 0,
+      "sections_approved": 11,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -4983,12 +4983,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1950,
+        "words": 2157,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 0
+          "approved": 11
         },
         "history": [
           {
@@ -5013,20 +5013,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1950,
+            "words": 2157,
             "sections": {
               "total": 11,
               "open": 0,
               "written": 11,
-              "approved": 0
+              "approved": 11
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:53:36+01:00",
-      "last_commit": "Merge pull request #3623 from chillyconcane/claude/project-thread-8tb23g",
+      "updated_at": "2026-12-25T16:26:18+01:00",
+      "last_commit": "Merge pull request #3712 from chillyconcane/claude/a4-lykien-marmaris",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -5043,9 +5043,9 @@
       "work_branch": "ghostwriter/buch/revier-lykien-und-zypern-oeluedeniz-bis-kekova",
       "author": "Peter Löffler",
       "chapters_total": 2,
-      "chapters_approved": 0,
+      "chapters_approved": 2,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5055,12 +5055,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1444,
+        "words": 1545,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 0
+          "approved": 9
         },
         "history": [
           {
@@ -5085,20 +5085,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1444,
+            "words": 1545,
             "sections": {
               "total": 9,
               "open": 0,
               "written": 9,
-              "approved": 0
+              "approved": 9
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:57:59+01:00",
-      "last_commit": "Merge pull request #3632 from chillyconcane/claude/project-thread-8tb23g",
+      "updated_at": "2026-12-25T16:24:05+01:00",
+      "last_commit": "Merge pull request #3710 from chillyconcane/claude/a4-lykien-oeluedeniz",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -5115,9 +5115,9 @@
       "work_branch": "ghostwriter/buch/revier-lykien-und-zypern-zypern",
       "author": "Peter Löffler",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 15,
-      "sections_approved": 0,
+      "sections_approved": 15,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5127,12 +5127,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4139,
+        "words": 4250,
         "sections": {
           "total": 15,
           "open": 0,
           "written": 15,
-          "approved": 0
+          "approved": 15
         },
         "history": [
           {
@@ -5157,20 +5157,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 4139,
+            "words": 4250,
             "sections": {
               "total": 15,
               "open": 0,
               "written": 15,
-              "approved": 0
+              "approved": 15
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:48:46+01:00",
-      "last_commit": "Merge pull request #3610 from chillyconcane/claude/project-thread-03vlw8",
+      "updated_at": "2026-12-25T16:30:22+01:00",
+      "last_commit": "Merge pull request #3721 from chillyconcane/claude/a4-lykien-zypern",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -12046,7 +12046,7 @@
       "chapters_total": 2,
       "chapters_approved": 0,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 2,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12056,12 +12056,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2125,
+        "words": 2154,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 0
+          "approved": 2
         },
         "history": [
           {
@@ -12106,20 +12106,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2125,
+            "words": 2154,
             "sections": {
               "total": 9,
               "open": 0,
               "written": 9,
-              "approved": 0
+              "approved": 2
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:53:01+01:00",
-      "last_commit": "Merge pull request #3625 from chillyconcane/claude/project-thread-7h0h32-bodrum",
+      "updated_at": "2026-12-25T16:29:45+01:00",
+      "last_commit": "Merge pull request #3715 from chillyconcane/claude/a4-tuerk-bodrum-h",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12138,7 +12138,7 @@
       "chapters_total": 3,
       "chapters_approved": 0,
       "sections_total": 14,
-      "sections_approved": 0,
+      "sections_approved": 6,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12148,12 +12148,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1832,
+        "words": 1839,
         "sections": {
           "total": 14,
           "open": 0,
           "written": 14,
-          "approved": 0
+          "approved": 6
         },
         "history": [
           {
@@ -12178,20 +12178,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1832,
+            "words": 1839,
             "sections": {
               "total": 14,
               "open": 0,
               "written": 14,
-              "approved": 0
+              "approved": 6
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:57:58+01:00",
-      "last_commit": "Merge pull request #3626 from chillyconcane/claude/project-thread-7h0h32-bozburun",
+      "updated_at": "2026-12-25T16:29:43+01:00",
+      "last_commit": "Merge pull request #3714 from chillyconcane/claude/a4-tuerk-bozburun",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12210,7 +12210,7 @@
       "chapters_total": 2,
       "chapters_approved": 0,
       "sections_total": 11,
-      "sections_approved": 0,
+      "sections_approved": 2,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12220,12 +12220,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3727,
+        "words": 3766,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 0
+          "approved": 2
         },
         "history": [
           {
@@ -12270,20 +12270,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3727,
+            "words": 3766,
             "sections": {
               "total": 11,
               "open": 0,
               "written": 11,
-              "approved": 0
+              "approved": 2
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:52:36+01:00",
-      "last_commit": "Merge pull request #3619 from chillyconcane/claude/a23-tae-golf-von-edremit-bis-zu-den-dardanellen",
+      "updated_at": "2026-12-25T16:29:55+01:00",
+      "last_commit": "Merge pull request #3719 from chillyconcane/claude/a4-tuerk-edremit",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12302,7 +12302,7 @@
       "chapters_total": 1,
       "chapters_approved": 0,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 1,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12312,12 +12312,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1121,
+        "words": 1142,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 1
         },
         "history": [
           {
@@ -12342,20 +12342,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1121,
+            "words": 1142,
             "sections": {
               "total": 8,
               "open": 0,
               "written": 8,
-              "approved": 0
+              "approved": 1
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:52:40+01:00",
-      "last_commit": "Merge pull request #3627 from chillyconcane/claude/project-thread-7h0h32-goekova",
+      "updated_at": "2026-12-25T16:29:52+01:00",
+      "last_commit": "Merge pull request #3718 from chillyconcane/claude/a4-tuerk-goekova",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12374,7 +12374,7 @@
       "chapters_total": 2,
       "chapters_approved": 0,
       "sections_total": 11,
-      "sections_approved": 0,
+      "sections_approved": 4,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12384,12 +12384,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4352,
+        "words": 4395,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 0
+          "approved": 4
         },
         "history": [
           {
@@ -12434,20 +12434,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 4352,
+            "words": 4395,
             "sections": {
               "total": 11,
               "open": 0,
               "written": 11,
-              "approved": 0
+              "approved": 4
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:52:43+01:00",
-      "last_commit": "Merge pull request #3622 from chillyconcane/claude/a23-tae-golf-von-izmir-bis-ayvalik",
+      "updated_at": "2026-12-25T16:29:50+01:00",
+      "last_commit": "Merge pull request #3717 from chillyconcane/claude/a4-tuerk-golf-von",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12464,9 +12464,9 @@
       "work_branch": "ghostwriter/buch/revier-tuerkische-aegaeis-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 2,
       "sections_total": 27,
-      "sections_approved": 0,
+      "sections_approved": 22,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12476,12 +12476,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3264,
+        "words": 3276,
         "sections": {
           "total": 27,
           "open": 0,
           "written": 27,
-          "approved": 0
+          "approved": 22
         },
         "history": [
           {
@@ -12536,20 +12536,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3264,
+            "words": 3276,
             "sections": {
               "total": 27,
               "open": 0,
               "written": 27,
-              "approved": 0
+              "approved": 22
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:52:41+01:00",
-      "last_commit": "Merge pull request #3621 from chillyconcane/claude/a23-tae-grundlagen",
+      "updated_at": "2026-12-25T16:29:48+01:00",
+      "last_commit": "Merge pull request #3716 from chillyconcane/claude/a4-tuerk-grundlag",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12568,7 +12568,7 @@
       "chapters_total": 2,
       "chapters_approved": 0,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 2,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12578,12 +12578,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2740,
+        "words": 2768,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 2
         },
         "history": [
           {
@@ -12628,20 +12628,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2740,
+            "words": 2768,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 2
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:52:39+01:00",
-      "last_commit": "Merge pull request #3620 from chillyconcane/claude/a23-tae-kusadasi-bis-cesme",
+      "updated_at": "2026-12-25T16:29:57+01:00",
+      "last_commit": "Merge pull request #3720 from chillyconcane/claude/a4-tuerk-kusadasi",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12732,6 +12732,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-25T13:58:36+01:00",
       "last_commit": "Merge pull request #3628 from chillyconcane/claude/project-thread-18cofq-cap-bon-und-golf-von-hammamet",
       "editions": [],
@@ -12750,9 +12757,9 @@
       "work_branch": "ghostwriter/buch/revier-tunesien-und-libyen-golf-von-gabes",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 12,
-      "sections_approved": 0,
+      "sections_approved": 12,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12762,12 +12769,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3180,
+        "words": 3281,
         "sections": {
           "total": 12,
           "open": 0,
           "written": 12,
-          "approved": 0
+          "approved": 12
         },
         "history": [
           {
@@ -12812,20 +12819,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3180,
+            "words": 3281,
             "sections": {
               "total": 12,
               "open": 0,
               "written": 12,
-              "approved": 0
+              "approved": 12
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:58:38+01:00",
-      "last_commit": "Merge pull request #3629 from chillyconcane/claude/project-thread-18cofq-golf-von-gabes",
+      "updated_at": "2026-12-25T16:21:23+01:00",
+      "last_commit": "Merge pull request #3709 from chillyconcane/claude/a4-tunesien-golf-von-gabes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
