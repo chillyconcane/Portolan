@@ -2920,9 +2920,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-lefkas-und-das-binnenmeer",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 11,
-      "sections_approved": 0,
+      "sections_approved": 11,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -2932,12 +2932,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2645,
+        "words": 2577,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 0
+          "approved": 11
         },
         "history": [
           {
@@ -2999,13 +2999,23 @@
               "written": 11,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2577,
+            "sections": {
+              "total": 11,
+              "open": 0,
+              "written": 11,
+              "approved": 11
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:25:08Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T17:16:05+01:00",
+      "last_commit": "Merge pull request #3737 from chillyconcane/claude/project-thread-xqjzt0-lefkas2",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3096,6 +3106,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-25T08:25:16Z",
       "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
       "editions": [],
@@ -3206,9 +3223,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-zakynthos-und-die-westkueste-der-peloponnes",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -3218,12 +3235,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 1497,
+        "words": 1429,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 0
+          "approved": 9
         },
         "history": [
           {
@@ -3288,12 +3305,12 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1497,
+            "words": 1429,
             "sections": {
               "total": 9,
               "open": 0,
               "written": 9,
-              "approved": 0
+              "approved": 9
             }
           }
         ],
@@ -3307,8 +3324,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T14:20:24+01:00",
-      "last_commit": "Merge pull request #3639 from chillyconcane/claude/project-thread-4uyzfh-zak",
+      "updated_at": "2026-12-25T17:16:02+01:00",
+      "last_commit": "Merge pull request #3732 from chillyconcane/claude/project-thread-xqjzt0-zakynthos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -4869,8 +4886,8 @@
       "work_branch": "ghostwriter/buch/revier-lykien-und-zypern-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 4,
-      "sections_total": 25,
+      "chapters_approved": 6,
+      "sections_total": 23,
       "sections_approved": 23,
       "cost": {
         "amount": null,
@@ -4881,71 +4898,71 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4369,
+        "words": 4430,
         "sections": {
-          "total": 25,
+          "total": 23,
           "open": 0,
-          "written": 25,
+          "written": 23,
           "approved": 23
         },
         "history": [
           {
             "date": "2026-12-04",
-            "words": 3504,
+            "words": 3373,
             "sections": {
-              "total": 25,
+              "total": 23,
               "open": 0,
-              "written": 25,
+              "written": 23,
               "approved": 0
             }
           },
           {
             "date": "2026-12-12",
-            "words": 2955,
+            "words": 2846,
             "sections": {
-              "total": 25,
+              "total": 23,
               "open": 0,
-              "written": 25,
+              "written": 23,
               "approved": 0
             }
           },
           {
             "date": "2026-12-15",
-            "words": 3213,
+            "words": 3104,
             "sections": {
-              "total": 25,
+              "total": 23,
               "open": 0,
-              "written": 25,
+              "written": 23,
               "approved": 0
             }
           },
           {
             "date": "2026-12-22",
-            "words": 3753,
+            "words": 3643,
             "sections": {
-              "total": 25,
+              "total": 23,
               "open": 0,
-              "written": 25,
+              "written": 23,
               "approved": 0
             }
           },
           {
             "date": "2026-12-23",
-            "words": 3814,
+            "words": 3704,
             "sections": {
-              "total": 25,
+              "total": 23,
               "open": 0,
-              "written": 25,
+              "written": 23,
               "approved": 0
             }
           },
           {
             "date": "2026-12-25",
-            "words": 4369,
+            "words": 4430,
             "sections": {
-              "total": 25,
+              "total": 23,
               "open": 0,
-              "written": 25,
+              "written": 23,
               "approved": 23
             }
           }
@@ -4953,8 +4970,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T16:33:33+01:00",
-      "last_commit": "Merge pull request #3722 from chillyconcane/claude/a4-lykien-grundlagen",
+      "updated_at": "2026-12-25T17:06:38+01:00",
+      "last_commit": "Merge pull request #3727 from chillyconcane/claude/a4-lykien-grundlagen-15",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -12658,9 +12675,9 @@
       "work_branch": "ghostwriter/buch/revier-tunesien-und-libyen-cap-bon-und-golf-von-hammamet",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12670,12 +12687,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3253,
+        "words": 3491,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -12720,27 +12737,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3253,
+            "words": 3491,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 10
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T13:58:36+01:00",
-      "last_commit": "Merge pull request #3628 from chillyconcane/claude/project-thread-18cofq-cap-bon-und-golf-von-hammamet",
+      "updated_at": "2026-12-25T17:13:18+01:00",
+      "last_commit": "Merge pull request #3735 from chillyconcane/claude/a4-ab-cap-bon-und-golf-von-hammamet",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -12831,8 +12841,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T16:21:23+01:00",
-      "last_commit": "Merge pull request #3709 from chillyconcane/claude/a4-tunesien-golf-von-gabes",
+      "updated_at": "2026-12-25T17:13:15+01:00",
+      "last_commit": "Merge pull request #3733 from chillyconcane/claude/a4-ab-golf-von-gabes",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -12849,9 +12859,9 @@
       "work_branch": "ghostwriter/buch/revier-tunesien-und-libyen-grosse-syrte",
       "author": "",
       "chapters_total": 2,
-      "chapters_approved": 0,
+      "chapters_approved": 2,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12861,12 +12871,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3065,
+        "words": 3097,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 0
+          "approved": 9
         },
         "history": [
           {
@@ -12921,20 +12931,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3065,
+            "words": 3097,
             "sections": {
               "total": 9,
               "open": 0,
               "written": 9,
-              "approved": 0
+              "approved": 9
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:51:31+01:00",
-      "last_commit": "Merge pull request #3612 from chillyconcane/claude/project-thread-vceh5v",
+      "updated_at": "2026-12-25T17:06:47+01:00",
+      "last_commit": "Merge pull request #3726 from chillyconcane/claude/a4-tunesien-grosse-syrte",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -12951,9 +12961,9 @@
       "work_branch": "ghostwriter/buch/revier-tunesien-und-libyen-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 31,
-      "sections_approved": 0,
+      "sections_approved": 30,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12963,12 +12973,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4964,
+        "words": 5071,
         "sections": {
           "total": 31,
           "open": 0,
           "written": 31,
-          "approved": 0
+          "approved": 30
         },
         "history": [
           {
@@ -13033,20 +13043,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 4964,
+            "words": 5071,
             "sections": {
               "total": 31,
               "open": 0,
               "written": 31,
-              "approved": 0
+              "approved": 30
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:03:26+01:00",
-      "last_commit": "Merge pull request #3634 from chillyconcane/claude/libyen-grundlagen-179820355514120",
+      "updated_at": "2026-12-25T17:12:01+01:00",
+      "last_commit": "Merge pull request #3731 from chillyconcane/claude/a4-tunesien-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13063,9 +13073,9 @@
       "work_branch": "ghostwriter/buch/revier-tunesien-und-libyen-kyrenaika",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 11,
-      "sections_approved": 0,
+      "sections_approved": 11,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13075,12 +13085,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3531,
+        "words": 3555,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 0
+          "approved": 11
         },
         "history": [
           {
@@ -13145,20 +13155,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3531,
+            "words": 3555,
             "sections": {
               "total": 11,
               "open": 0,
               "written": 11,
-              "approved": 0
+              "approved": 11
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:51:34+01:00",
-      "last_commit": "Merge pull request #3618 from chillyconcane/claude/libyen-kyrenaika-179820292022931",
+      "updated_at": "2026-12-25T17:11:58+01:00",
+      "last_commit": "Merge pull request #3728 from chillyconcane/claude/a4-tunesien-kyrenaika",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13175,9 +13185,9 @@
       "work_branch": "ghostwriter/buch/revier-tunesien-und-libyen-tripolitanien",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 11,
-      "sections_approved": 0,
+      "sections_approved": 11,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13187,12 +13197,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3589,
+        "words": 3594,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 0
+          "approved": 11
         },
         "history": [
           {
@@ -13247,20 +13257,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3589,
+            "words": 3594,
             "sections": {
               "total": 11,
               "open": 0,
               "written": 11,
-              "approved": 0
+              "approved": 11
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:52:58+01:00",
-      "last_commit": "Merge pull request #3624 from chillyconcane/claude/libyen-tripolitanien-179820298519052",
+      "updated_at": "2026-12-25T17:05:25+01:00",
+      "last_commit": "Merge pull request #3725 from chillyconcane/claude/a4-tunesien-tripolitanien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13277,9 +13287,9 @@
       "work_branch": "ghostwriter/buch/revier-tunesien-und-libyen-tunesische-nordkueste",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 17,
-      "sections_approved": 0,
+      "sections_approved": 17,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13289,12 +13299,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3857,
+        "words": 3950,
         "sections": {
           "total": 17,
           "open": 0,
           "written": 17,
-          "approved": 0
+          "approved": 17
         },
         "history": [
           {
@@ -13339,20 +13349,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 3857,
+            "words": 3950,
             "sections": {
               "total": 17,
               "open": 0,
               "written": 17,
-              "approved": 0
+              "approved": 17
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:58:40+01:00",
-      "last_commit": "Merge pull request #3630 from chillyconcane/claude/project-thread-18cofq-tunesische-nordkueste",
+      "updated_at": "2026-12-25T17:14:20+01:00",
+      "last_commit": "Merge pull request #3736 from chillyconcane/claude/a4-ab-tunesische-nordkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -14197,7 +14207,7 @@
       "chapters_total": 7,
       "chapters_approved": 0,
       "sections_total": 27,
-      "sections_approved": 12,
+      "sections_approved": 17,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -14207,12 +14217,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 8380,
+        "words": 8401,
         "sections": {
           "total": 27,
           "open": 0,
           "written": 27,
-          "approved": 12
+          "approved": 17
         },
         "history": [
           {
@@ -14277,20 +14287,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 8380,
+            "words": 8401,
             "sections": {
               "total": 27,
               "open": 0,
               "written": 27,
-              "approved": 12
+              "approved": 17
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:42:44+01:00",
-      "last_commit": "Merge pull request #3674 from chillyconcane/claude/project-thread-dxyis3-apulien",
+      "updated_at": "2026-12-25T16:13:02Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15352,8 +15362,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:42:41+01:00",
-      "last_commit": "Merge pull request #3671 from chillyconcane/claude/project-thread-dxyis3-sueddalmatien",
+      "updated_at": "2026-12-25T17:09:53+01:00",
+      "last_commit": "Merge pull request #3729 from chillyconcane/claude/project-thread-bwe0oa",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
