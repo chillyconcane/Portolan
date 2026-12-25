@@ -30,4 +30,4 @@ Inselgruppe im inneren Golf mit Feuer auf Orta Ada (Sektoren, Tragweite); Ruinen
 
 Sedir Adası gehört zur Inselgruppe Şehir Adaları im inneren Golf; auf deren mittlerer Insel, Orta Ada, steht ein Feuer auf einem weißen Gittermast. Sein roter Sektor reicht von 024° bis 056°, sonst zeigt es weiß. Auf Sedir Adası liegen die Ruinen des antiken Kedreai mit einem kleinen Theater. Ankerplätze, Anlanden und die Regeln für den Besuch der Insel sind amtlich nicht belegt.
 
-Şehir Adaları, Orta Ada Feuer: Fl WR 10s, 15 m, W 9 sm, R 6 sm (Stand 2025).
+Şehir Adaları, Orta Ada Feuer: Fl.WR 10 s, 15 m, W 9 sm, R 6 sm (Stand 2025).

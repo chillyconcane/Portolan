@@ -30,4 +30,4 @@ Der Golf von Gökova (Kerme Körfezi, 36°55′N 27°45′E) liegt zwischen der 
 
 Im Golf stehen unter anderem Feuer auf Orak Adası im äußeren Golf, auf Ince Burnu an der Nordküste der Datça-Halbinsel, auf Koyun Burnu und auf Kara Ada an der Südseite des inneren Golfs sowie an den Molen der Körem Adaları.
 
-Orak Adası Feuer: Fl W 10s, 17 m, 7 sm. Ince Burnu Feuer: Fl(2) W 5s, 48 m, 10 sm. Koyun Burnu Feuer: Fl(3) W 10s, 13 m, 7 sm. Kara Ada Feuer: Fl W 6s, 31 m, 10 sm. Körem Adaları, Westmolenkopf Feuer: Fl(2) W 8s, 8 m, 5 sm. Ostmolenkopf Feuer: Q W, 5 m, 2 sm (Stand 2025).
+Orak Adası Feuer: Fl.W 10 s, 17 m, 7 sm. Ince Burnu Feuer: Fl(2)W 5 s, 48 m, 10 sm. Koyun Burnu Feuer: Fl(3)W 10 s, 13 m, 7 sm. Kara Ada Feuer: Fl.W 6 s, 31 m, 10 sm. Körem Adaları, Westmolenkopf Feuer: Fl(2)W 8 s, 8 m, 5 sm. Ostmolenkopf Feuer: Q.W, 5 m, 2 sm (Stand 2025).
