@@ -24,11 +24,13 @@ Westküste im Sommer bei Westwind, im Winter bei Nordwest bis Südost unzugängl
 
 **Geringe Befunde 23.12.2026:** Befund b-004 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Langonia: Pub. 132 (2026) nennt eine Mole für Kleinfahrzeuge und Fähren und Ankerplatz für kleine Fahrzeuge mit Ortskenntnis; Fanes: kleiner Hafen zwischen zwei Molen mit Feuern (Pub. 113, Nr. 20398). Liegeplätze nicht belegt. Tholos: In den Rhodos-Einträgen von Pub. 113 (2025) findet sich kein Feuer für einen Wellenbrecher bei Tholos; das Feuer am L-förmigen Wellenbrecher bleibt ungeklärt. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A9.3):** Ort Westküste als Übersicht ergänzt (Ausdehnung, Küstencharakter, Häfen, Zugänglichkeit, Schutz bei Nordwest, Verweise). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 6.2/6.3 (Wetter, Ostküste, Bank), 6.6 (Karavolas bis Monolithos), 6.7 (Alimnia), 6.8 (Kopria bis Milon). Übrige Aussagen der Liste (Prasonisi, China, Katavia, Vigli, Skala Kamiros, Feuer 20388 und 20396) stehen bereits im Kapitel; Chalki gehört in den Band Südlicher Dodekanes. Ankerplätze der Westküste mit Windangaben amtlich nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Westküste
 
-Die Westseite von Rhodos ist im Sommer bei Westwind und im Winter bei Wind zwischen NW und SE unzugänglich.
+Die Westküste von Rhodos reicht von Kap Prasonisi im Süden bis Kap Milon an der Nordspitze. Bis Kap Monolithos ist sie steil und felsig, mit kleinen, von Felsen gesäumten Buchten wie Apolakkia; von Kap Kopria an ist sie Sandstrand. Häfen gibt es nur zwei kleine, Langonia (Skala Kamiros) und Fanes, die übrigen Plätze sind offene Buchten. Die Westseite ist im Sommer bei Westwind und im Winter bei Wind zwischen NW und SE unzugänglich. Wenn um Rhodos im Sommer der stete Nordwest weht, gibt die Ostküste Schutz (Kapitel 2); vor der Südwestspitze steht über der Bank südlich von Kap Prasonisi dann Kreuzsee (3.2). Die nächste Bucht mit Schutz bei allen Winden liegt an der Südwestseite von Alimnia vor Chalki (Band „Südlicher Dodekanes“).
 
 ### Kap Karavolas
 
