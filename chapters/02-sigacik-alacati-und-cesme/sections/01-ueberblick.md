@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: "Überblick: Sığacık Körfezi und Çeşme"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Überblick: Sığacık Körfezi und Çeşme
 
@@ -32,7 +32,7 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Der große Golf von Sığacık (38°07′N 26°45′E) öffnet sich zwischen Doğanbey Burnu und Teke Burnu, 14 sm WNW. Außer nahe dem Ufer und in der Nordostecke ist er recht tief. Das 58 m hohe Inselchen Çifte Kale Adası liegt dicht vor der Küste 1,2 sm NW von Doğanbey Burnu; ein teils überfluteter Damm verbindet es mit dem Land, auf ihm steht eine auffällige Burgruine. Malkaya Burnu, 6 sm nördlich davon, besteht aus auffälligen grünen Kliffs. Das Inselchen Küçük Adalar mit auffälligen weißen Kliffs liegt 0,5 sm südlich der Spitze einer Felszunge 1,4 sm NW von Malkaya Burnu. An der Westseite des Golfs stehen 5 sm NNE von Teke Burnu auffällige weiße Kliffs.
 
-Die Gewässer um Çeşme und Sığacık gehören zum Sektor Çeşme des Verkehrsdienstes İzmir VTS. In türkischen Hoheitsgewässern müssen Fahrzeuge ab 20 m Länge und alle Fahrzeuge mit Gefahrgut teilnehmen; kleinere Fahrzeuge gelten als passive Teilnehmer (Stand 2026). Wer einen Hafen oder Ankerplatz im VTS-Gebiet anläuft, nimmt schon auf dem Weg durch internationale Gewässer teil.
+Die Gewässer um Çeşme und Sığacık gehören zum Sektor Çeşme des Verkehrsdienstes İzmir VTS. In türkischen Hoheitsgewässern müssen Fahrzeuge ab 20 m Länge und alle Fahrzeuge mit Gefahrgut teilnehmen; kleinere Fahrzeuge gelten als passive Teilnehmer (Stand 2026). Wer einen Hafen oder Ankerplatz im VTS-Gebiet anläuft, soll schon auf dem Weg durch internationale Gewässer teilnehmen.
 
 **Vorsicht:** Im Golf von Sığacık, westlich von Çeşme und im weiteren Golf von Kuşadası liegen Schieß- und Übungsgebiete der türkischen Marine. Übungen werden mindestens drei Tage vorher über Navigationswarnungen angekündigt; wer ein angekündigtes Gebiet befährt, haftet selbst für Schäden (Stand 2026). Die Grenzen zeigt die Seekarte, die aktuellen Warnungen kommen über Navtex und Küstenfunk.
 
@@ -40,4 +40,4 @@ Die Gewässer um Çeşme und Sığacık gehören zum Sektor Çeşme des Verkehrs
 
 Teke Burnu (38°06′N 26°36′E), die nordwestliche Einfahrtsspitze des Golfs, ist das Südende eines kühnen, 363 m hohen Vorgebirges, das aus allen Richtungen auffällt; das Feuer steht auf einem Bauwerk. In der Nähe der Spitze stehen häufig wechselnde, umlaufende Winde.
 
-Teke Burnu Feuer: Fl(3) W 15s, 38 m, 8 sm (Stand 2025).
+Teke Burnu Feuer: Fl(3)W 15 s, 38 m, 8 sm (Stand 2025).

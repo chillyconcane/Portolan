@@ -32,6 +32,6 @@ Die Küste zwischen Teke Burnu und Ak Burun, 20 sm NW, ist von zahlreichen Bucht
 
 ### Alaçatı
 
-Die Bucht von Alaçatı (Alaçatı Limanı, 38°14′N 26°23′E) ist ein großer Einschnitt mit hohem Land zu beiden Seiten und einem niedrigen, sumpfigen Scheitel. Ihre östliche Einfahrtsspitze Bozalan Burnu ist 45 m hoch, von einem auffälligen weißen Kliff gesäumt und trägt ein Feuer; 2,5 sm NNE steht ein auffälliger, 216 m hoher Hügel, 1,5 sm WNW ein spitzer Gipfel von 81 m. Die Ufer sind von Flachbänken gesäumt, vor dem Scheitel liegt eine Trockenfläche. Im Einschnitt ankert man auf passender Tiefe über Schlick mit gutem Halt; Ortskenntnis ist ratsam. An klaren, hellen Tagen zeigen sich die Flachbänke deutlich an der Verfärbung des Wassers. Marina und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Die Bucht von Alaçatı (Alaçatı Limanı, 38°14′N 26°23′E) ist ein großer Einschnitt mit hohem Land zu beiden Seiten und einem niedrigen, sumpfigen Scheitel. Ihre östliche Einfahrtsspitze Bozalan Burnu ist 45 m hoch, von einem auffälligen weißen Kliff gesäumt und trägt ein Feuer; 2,5 sm NNE steht ein auffälliger, 216 m hoher Hügel, 1,5 sm WNW ein spitzer Gipfel von 81 m. Die Ufer sind von Flachbänken gesäumt, vor dem Scheitel liegt eine Trockenfläche. Im Einschnitt ankert man auf passender Tiefe über Schlick mit gutem Halt; Ortskenntnis ist ratsam. An klaren, hellen Tagen zeigen sich die Flachbänke deutlich an der Verfärbung des Wassers. Marina und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
-Bozalan Burnu Feuer: Fl(2) W 5s, 33 m, 7 sm. Westlich der Einfahrt Feuer: Fl Y 5s, 8 m, 5 sm (Stand 2025).
+Bozalan Burnu Feuer: Fl(2)W 5 s, 33 m, 7 sm. Westlich der Einfahrt Feuer: Fl.Y 5 s, 8 m, 5 sm (Stand 2025).

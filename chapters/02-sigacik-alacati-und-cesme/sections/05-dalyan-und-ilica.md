@@ -16,7 +16,7 @@ Die Küste nördlich von Çeşme mit Üç Burunlar und Toprak Adası beschreiben
 
 ## Kurzbeschreibung
 
-Üç Burunlar mit Felsen auf einer Bank bis 1,6 sm nördlich; Toprak Adası mit Feuer; Dalyan mit Feuer; Ilıca mit Yachthafenfeuern; Häfen und Liegeplätze noch nicht beschrieben.
+Üç Burunlar mit Felsen auf einer Bank bis 1,6 sm nördlich; Toprak Adası mit Feuer; Dalyan mit Feuer; Ilıca mit Yachthafenfeuern; Häfen und Liegeplätze nicht belegt (Stand 12/2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -34,16 +34,16 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Vorsicht:** Auf einer Flachbank mit mindestens 2,8 m, die bis 1,6 sm nördlich der Spitze reicht, liegen mehrere Felsen. Vor Üç Burunlar liegt ein Marinesperrgebiet (2.6).
 
-Toprak Adası Feuer: Q(9) W 15s, 24 m, 10 sm (Stand 2025).
+Toprak Adası Feuer: Q(9)W 15 s, 24 m, 10 sm (Stand 2025).
 
 ### Dalyan
 
-Der Ort Dalyan liegt an der Küste zwischen Çeşme und Üç Burunlar; dort steht ein Feuer. Hafen und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Dalyan liegt an der Küste zwischen Çeşme und Üç Burunlar; dort steht ein Feuer. Hafen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
-Dalyan Feuer: Fl W 5s, 10 m, 7 sm (Stand 2025).
+Dalyan Feuer: Fl.W 5 s, 10 m, 7 sm (Stand 2025).
 
 ### Ilıca
 
-Der Ort Ilıca liegt östlich von Çeşme an der Südseite des Golfs von Ildır; am Yachthafen Altın Yunus stehen zwei Wellenbrecherfeuer. Hafen und Liegeplätze sind hier noch nicht beschrieben.
+Der Ort Ilıca liegt östlich von Çeşme an der Südseite des Golfs von Ildır; am Yachthafen Altın Yunus stehen zwei Wellenbrecherfeuer. Hafen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
-Altın Yunus, Wellenbrecherköpfe Feuer: Fl R 3s und Fl G 3s, 6 m, 2 sm (Stand 2025).
+Altın Yunus, Wellenbrecherköpfe Feuer: Fl.R 3 s und Fl.G 3 s, 6 m, 2 sm (Stand 2025).
