@@ -28,4 +28,4 @@ Lange, schmale Halbinsel zwischen dem Sombeki-Golf und der Passage nördlich von
 
 Alobi Burnu (Alaburun, 36°33′N 28°01′E), steil und tief abfallend, ist das äußere Ende der Halbinsel, die von Kadırga Burnu nach SW vorspringt. Vor dem Kap liegen Unterwasserfelsen; man hält weiten Abstand. Auf dem Kap steht das Feuer auf einem Gittermast. Die Küste von hier nach NE bildet die Südostseite einer langen, schmalen Halbinsel, die den Sombeki-Golf im N von der Passage nördlich von Rhodos trennt. Sie ist steil und zerrissen, mehrere Inselchen liegen vor, landeinwärts steigt ein hohes Gebirge an. Auf der Halbinsel liegen zahlreiche antike und mittelalterliche Ruinen. Die offene Küste bietet keinen Schutz; Ankerplätze liegen in den Buchten Bozukkale und Serçe Limanı.
 
-Alobi Burnu Feuer: Fl(2) W 10s, 36 m, 10 sm (Stand 2025).
+Alobi Burnu Feuer: Fl(2)W 10 s, 36 m, 10 sm (Stand 2025).

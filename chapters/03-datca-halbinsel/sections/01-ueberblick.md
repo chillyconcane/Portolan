@@ -32,4 +32,4 @@ Die Datça-Halbinsel (Reşadiye Yarımadası) ist groß und rötlich und trägt 
 
 Deveboynu Burnu (36°41′N 27°22′E), die Westspitze der Halbinsel, ist ein kühnes Kap mit steilen Kliffs, das über einen niedrigen, schmalen Isthmus mit dem Festland verbunden ist; aus der Ferne wirkt es wie eine Insel. Das Feuer steht auf einem auffälligen weißen Turm und ist von 315° bis 183° sichtbar. Zwischen dem Kap und Kap Agios Fokas auf Kos, 10,4 sm nördlich, führt die südliche Zufahrt in den Golf von Gökova.
 
-Deveboynu Burnu Feuer: Fl(2) W 10s, 104 m, 12 sm (Stand 2025).
+Deveboynu Burnu Feuer: Fl(2)W 10 s, 104 m, 12 sm (Stand 2025).

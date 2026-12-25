@@ -34,4 +34,4 @@ An der Stelle des früheren Fischereihafens liegt heute die Kairos Marina. Nach 
 
 Bei 36°48,8′N 27°38,5′E steht auf einem zweiten Kap namens Ince Burnu, nicht zu verwechseln mit der Einfahrtsspitze des Golfs von Hisarönü (2.1), ein Feuer auf einem weißen Gittermast.
 
-Ince Burnu (Nordküste) Feuer: Fl(2) W 5s, 48 m, 10 sm (Stand 2025).
+Ince Burnu (Nordküste) Feuer: Fl(2)W 5 s, 48 m, 10 sm (Stand 2025).

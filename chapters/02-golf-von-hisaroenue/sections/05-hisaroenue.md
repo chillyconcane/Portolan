@@ -16,7 +16,7 @@ Den Ort Hisarönü im Scheitel der Bucht beschreiben.
 
 ## Kurzbeschreibung
 
-Dorf 2 sm NNW des Eren Dağı im Norden der Bucht Hisarönü Limanı; Mündung des Ergüz Çayı; Liegeplätze noch nicht beschrieben.
+Dorf 2 sm NNW des Eren Dağı im Norden der Bucht Hisarönü Limanı; Mündung des Ergüz Çayı; Liegeplätze nicht belegt (Stand 12/2026).
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -28,4 +28,4 @@ Dorf 2 sm NNW des Eren Dağı im Norden der Bucht Hisarönü Limanı; Mündung d
 
 ### Hisarönü
 
-Das Dorf Hisarönü liegt 2 sm NNW des Eren Dağı am Nordufer der Bucht Hisarönü Limanı; in den Nordteil der Bucht mündet der Fluss Ergüz Çayı. Ankertiefen gibt es überall in der Bucht. Ein eigenes Feuer ist für den Ort nicht verzeichnet. Liegeplätze und Versorgung am Ort sind hier noch nicht beschrieben.
+Das Dorf Hisarönü liegt 2 sm NNW des Eren Dağı am Nordufer der Bucht Hisarönü Limanı; in den Nordteil der Bucht mündet der Fluss Ergüz Çayı. In der ganzen Bucht gibt es ankerbare Wassertiefen. Ein eigenes Feuer ist für den Ort nicht verzeichnet. Liegeplätze und Versorgung am Ort sind nicht belegt (Stand 12/2026).
