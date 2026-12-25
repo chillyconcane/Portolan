@@ -16,14 +16,20 @@ Demre mit Çayağzı am Ostende des Bandes einordnen.
 
 ## Kurzbeschreibung
 
-Çayağzı an der Flussmündung bei Demre, östlich von Kekova; Fahrrinne, Hafen und Marina noch zu ergänzen.
+Demre mit dem kleinen Fischereihafen Çayağzı am Ostende des Strands beim antiken Andriake; amtlich nicht beschrieben; flaches Wasser vor dem Strand, Schildkrötenstrand und Feuchtgebiet an der Flussmündung.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 **Initialisierung 15.12.2026:** Abschnitt sprachlich gefasst; die ausgewerteten Quellen beschreiben Demre nicht. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A4.3):** Pub. 132, Pub. 140 und Pub. 113 beschreiben Demre und Çayağzı nicht (Indextreffer „Kale“ sind Fehltreffer). Nicht amtliche Hinweise, im Text gekennzeichnet: demre.net, memleketimdijital.com, gocekyachting.com (abgerufen 25.12.2026). Knapp, Quellen ausgeschöpft: Position, Tiefen, Liegeplätze, Betreiber, Behörden und Feuer fehlen. Keine Freigabe.
+
 ## Manuskript
 
 ### Demre
 
-Demre liegt östlich von Kekova in einer Küstenebene; sein Hafen Çayağzı liegt an der Mündung des Flusses, beim antiken Andriake. Fahrrinne, Tiefen, Liegeplätze und Betrieb sind hier noch nicht beschrieben; man prüft sie vor dem Anlaufen nach der aktuellen Seekarte.
+Demre liegt östlich von Kekova in einer Küstenebene. Kein amtliches Seehandbuch und kein Feuerverzeichnis führt den Ort; alles Folgende beruht auf örtlichen Angaben (nicht amtlich).
+
+5 km südlich der Stadt lag an der Mündung des Kokar Çayı, des antiken Andrakos, Andriake, der Hafen des antiken Myra; das alte Becken ist verlandet und zum Moor geworden. Am Ostende des Strands von Çayağzı liegt heute ein kleiner Fischereihafen, von dem die Ausflugsboote nach Kekova ablegen, rund eine Stunde Fahrt bis zur versunkenen Stadt. Vor dem Strand bleibt das Wasser weit hinaus flach.
+
+Westlich des Hafens schließen Flussmündung und Schilfzonen der Feuchtgebiete von Andriake an. Auf dem Strand brüten Meeresschildkröten; im Sommer bleibt er nachts unbeleuchtet. Fahrrinne, Tiefen, Liegeplätze und Betrieb des Hafens prüft man vor dem Anlaufen nach der aktuellen Seekarte.
