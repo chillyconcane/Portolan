@@ -92,3 +92,75 @@ checks:
     sec-05-02-kyparissia-quellenluecke: sha256:cf3f68fb35322ab6
   report: editorial/lektorat-q83-rundumpruefung-2026-12-24.md
   notes: 0
+- id: pr-006
+  kind: structure
+  scope:
+  - sec-05-02-kyparissia-quellenluecke
+  date: '2026-12-25'
+  result: passed
+  time: '16:09'
+  commit: 4f9a17e228519f9321a621e3a91b96613a6fc9e5
+  digests:
+    sec-05-02-kyparissia-quellenluecke: sha256:6e3816e16deecd31
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: language
+  scope:
+  - sec-05-02-kyparissia-quellenluecke
+  date: '2026-12-25'
+  result: passed
+  time: '16:09'
+  commit: 4f9a17e228519f9321a621e3a91b96613a6fc9e5
+  digests:
+    sec-05-02-kyparissia-quellenluecke: sha256:6e3816e16deecd31
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: proofreading
+  scope:
+  - sec-05-02-kyparissia-quellenluecke
+  date: '2026-12-25'
+  result: passed
+  time: '16:09'
+  commit: 4f9a17e228519f9321a621e3a91b96613a6fc9e5
+  digests:
+    sec-05-02-kyparissia-quellenluecke: sha256:6e3816e16deecd31
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-009
+  kind: structure
+  scope:
+  - sec-01-02-aussenreede-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '16:11'
+  commit: 13b04ac8e1e73bc7c9f0297ed252d38161984e53
+  digests:
+    sec-01-02-aussenreede-und-kabel: sha256:acc402dbaa42cf8e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-010
+  kind: language
+  scope:
+  - sec-01-02-aussenreede-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '16:11'
+  commit: 13b04ac8e1e73bc7c9f0297ed252d38161984e53
+  digests:
+    sec-01-02-aussenreede-und-kabel: sha256:acc402dbaa42cf8e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-011
+  kind: proofreading
+  scope:
+  - sec-01-02-aussenreede-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '16:11'
+  commit: 13b04ac8e1e73bc7c9f0297ed252d38161984e53
+  digests:
+    sec-01-02-aussenreede-und-kabel: sha256:acc402dbaa42cf8e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
