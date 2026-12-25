@@ -2,11 +2,11 @@
 id: sec-01-02-aussenreede-und-kabel
 number: '1.2'
 title: Außenreede und Kabel
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Außenreede und Kabel
 
