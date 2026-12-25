@@ -2,11 +2,11 @@
 id: sec-02-02-kabel-kuenstliche-riffe-und-aussenliegen
 number: '2.2'
 title: Kabel, künstliche Riffe und Ankerplätze bei den Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Kabel, künstliche Riffe und Ankerplätze bei den Inseln
 
