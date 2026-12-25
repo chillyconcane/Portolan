@@ -2,11 +2,11 @@
 id: sec-04-02-bucht-von-monastir
 number: '4.2'
 title: Bucht von Monastir
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Bucht von Monastir
 

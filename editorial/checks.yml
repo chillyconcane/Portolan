@@ -1,0 +1,96 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ras-ed-drek-und-kelibia
+  - sec-02-01-ueberblick
+  - sec-02-02-port-yasmine-eigener-betreiberstand
+  - sec-03-01-ueberblick
+  - sec-03-02-sousse-hafen-boeen-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-bucht-von-monastir
+  - sec-05-01-ueberblick
+  - sec-05-02-suedlicher-uebergang-nach-salakta
+  date: '2026-12-25'
+  result: passed
+  time: '15:22'
+  commit: 3a86a1eae34e3a9f16efc2c6b224d153762038ac
+  digests:
+    sec-01-01-ueberblick: sha256:a39a799e12a84188
+    sec-01-02-ras-ed-drek-und-kelibia: sha256:2f1e9e214af58328
+    sec-02-01-ueberblick: sha256:3c98e58a2db81780
+    sec-02-02-port-yasmine-eigener-betreiberstand: sha256:269bc85bb92be534
+    sec-03-01-ueberblick: sha256:d985fa91bd9729d7
+    sec-03-02-sousse-hafen-boeen-und-reede: sha256:eca53af22308a90f
+    sec-04-01-ueberblick: sha256:a55939c4f4d47ba0
+    sec-04-02-bucht-von-monastir: sha256:0ee125433481a0d1
+    sec-05-01-ueberblick: sha256:f98c40284c3c6e9d
+    sec-05-02-suedlicher-uebergang-nach-salakta: sha256:37fb7a4c427e77d6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ras-ed-drek-und-kelibia
+  - sec-02-01-ueberblick
+  - sec-02-02-port-yasmine-eigener-betreiberstand
+  - sec-03-01-ueberblick
+  - sec-03-02-sousse-hafen-boeen-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-bucht-von-monastir
+  - sec-05-01-ueberblick
+  - sec-05-02-suedlicher-uebergang-nach-salakta
+  date: '2026-12-25'
+  result: passed
+  time: '15:22'
+  commit: 3a86a1eae34e3a9f16efc2c6b224d153762038ac
+  digests:
+    sec-01-01-ueberblick: sha256:a39a799e12a84188
+    sec-01-02-ras-ed-drek-und-kelibia: sha256:2f1e9e214af58328
+    sec-02-01-ueberblick: sha256:3c98e58a2db81780
+    sec-02-02-port-yasmine-eigener-betreiberstand: sha256:269bc85bb92be534
+    sec-03-01-ueberblick: sha256:d985fa91bd9729d7
+    sec-03-02-sousse-hafen-boeen-und-reede: sha256:eca53af22308a90f
+    sec-04-01-ueberblick: sha256:a55939c4f4d47ba0
+    sec-04-02-bucht-von-monastir: sha256:0ee125433481a0d1
+    sec-05-01-ueberblick: sha256:f98c40284c3c6e9d
+    sec-05-02-suedlicher-uebergang-nach-salakta: sha256:37fb7a4c427e77d6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-ras-ed-drek-und-kelibia
+  - sec-02-01-ueberblick
+  - sec-02-02-port-yasmine-eigener-betreiberstand
+  - sec-03-01-ueberblick
+  - sec-03-02-sousse-hafen-boeen-und-reede
+  - sec-04-01-ueberblick
+  - sec-04-02-bucht-von-monastir
+  - sec-05-01-ueberblick
+  - sec-05-02-suedlicher-uebergang-nach-salakta
+  date: '2026-12-25'
+  result: passed
+  time: '15:22'
+  commit: 3a86a1eae34e3a9f16efc2c6b224d153762038ac
+  digests:
+    sec-01-01-ueberblick: sha256:a39a799e12a84188
+    sec-01-02-ras-ed-drek-und-kelibia: sha256:2f1e9e214af58328
+    sec-02-01-ueberblick: sha256:3c98e58a2db81780
+    sec-02-02-port-yasmine-eigener-betreiberstand: sha256:269bc85bb92be534
+    sec-03-01-ueberblick: sha256:d985fa91bd9729d7
+    sec-03-02-sousse-hafen-boeen-und-reede: sha256:eca53af22308a90f
+    sec-04-01-ueberblick: sha256:a55939c4f4d47ba0
+    sec-04-02-bucht-von-monastir: sha256:0ee125433481a0d1
+    sec-05-01-ueberblick: sha256:f98c40284c3c6e9d
+    sec-05-02-suedlicher-uebergang-nach-salakta: sha256:37fb7a4c427e77d6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

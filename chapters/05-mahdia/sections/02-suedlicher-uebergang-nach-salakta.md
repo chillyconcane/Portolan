@@ -2,11 +2,11 @@
 id: sec-05-02-suedlicher-uebergang-nach-salakta
 number: '5.2'
 title: Salakta und Ras Kaboudia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Salakta und Ras Kaboudia
 

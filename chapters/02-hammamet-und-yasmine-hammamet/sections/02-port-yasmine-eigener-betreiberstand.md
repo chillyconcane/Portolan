@@ -2,11 +2,11 @@
 id: sec-02-02-port-yasmine-eigener-betreiberstand
 number: '2.2'
 title: Port Yasmine
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Port Yasmine
 
