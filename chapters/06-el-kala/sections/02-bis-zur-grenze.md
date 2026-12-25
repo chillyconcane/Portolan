@@ -26,11 +26,15 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-006: Ras Tabarqah und Jazirat Tabarqah stehen übereinstimmend auch im Band Tunesien, Kapitel 1.1 (Pub. 131, 2026, Abschn. 7.25, S. 141); keine Kürzung ohne redaktionelle Entscheidung, Befund bleibt offen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A17.3):** Monte Rotondo ergänzt, eigenständig formuliert. Belege: NGA Pub. 131 (`src-nga-pub131-2025`, Stand 27.08.2026) Abschn. 7.25 (PDF-S. 150: Position, Höhe); Feuer El Kala Pub. 113 Nr. 22164 steht in 6.1, am Berg kein Eintrag. Nationalpark als Hinweis: UNESCO MAB, unesco.org/en/mab/el-kala; whc.unesco.org Tentativliste 6836. Ankerbucht Pointe Noire gehört zu 6.1, nicht übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Monte Rotondo
 
-Der 178 m hohe Monte Rotondo steht 4 sm östlich von El Kala. An seinem Fuß liegen die Ruinen einer Fabrik mit hohen Schornsteinen.
+Der 178 m hohe Monte Rotondo (36°54'N, 8°32'E) steht 4 sm östlich von El Kala. An seinem Fuß liegen die Ruinen einer Fabrik mit hohen Schornsteinen. Ein eigenes Feuer gibt es hier nicht; das nächste zeigt die Einfahrt von El Kala (Abschnitt 6.1).
+
+Hinweis: Die Küste gehört zum Nationalpark El Kala, der 1983 gegründet wurde und seit 1990 UNESCO-Biosphärenreservat ist. Regeln für das Befahren, Ankern oder Anlanden sind nicht belegt (Stand 12/2026; siehe Grundlagenband, Abschnitt 6.6).
 
 ### Cap Roux
 
