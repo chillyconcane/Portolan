@@ -2,11 +2,11 @@
 id: sec-05-04-makarska-riviera-bis-gradac
 number: '5.4'
 title: Makarska-Riviera bis Gradac
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.4 Makarska-Riviera bis Gradac
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Ergänzung 24.12.2026 (Ausführlichkeit, Befunde L-05/b-008 und S-06, #1632):** Liegemöglichkeiten in Tučepi, Podgora, Igrane und Drvenik sowie Schutz in Baška Voda nach dem älteren Hafenführer croatiacharter.com, „Ports and small yacht harbours“ (Datenstand um 1991/1995, gelesen 24.12.2026); dort ist für Podgora ein Ausbau für 130 Yachten als im Bau genannt. Heutige Platzzahlen in Tučepi und Podgora nicht bestätigt; im Text als ältere Angaben gekennzeichnet. Baška Voda: Hafen und Marina getrennt benannt (S-06), Zahlen aus der Recherche vom 27.11.2026. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Ort Marina Ramova auf Wunsch nur als Hinweis gefasst: Platzzahl nach eNavtika (`src-web-enavtika`, gelesen 25.12.2026), nicht amtlich; Tiefen nicht übernommen (nur amtlich). Abweichende Angaben auf my-sea.com (180 Plätze, behördliche Schließung 2019) widersprechen und sind veraltet möglich; nicht übernommen. Ramova und Krvavica stehen weder in Pub. 132 noch in Pub. 113. Abschnitt dafür geöffnet (Abschluss zurückgenommen), nicht wieder geschlossen. Keine Freigabe.
+
 ## Manuskript
 
 ### Baška Voda
@@ -37,7 +39,7 @@ Der Hafen von Baška Voda liegt hinter einem Wellenbrecher mit rotem Feuer; die 
 
 ### Marina Ramova (Krvavica)
 
-Die Marina Ramova in Krvavica, 2,5 sm von Baška Voda, hat 195 Plätze.
+Die Marina Ramova in Krvavica, 2,5 sm von Baška Voda, hat nach Angaben eines Revierportals rund 195 Liegeplätze im Wasser und 60 an Land. Amtliche Angaben zu Lage, Tiefen, Funk und Versorgung gibt es nicht, andere Portale nennen abweichende Zahlen und einen früheren Betriebsstillstand. Vor dem Anlaufen beim Betreiber nachfragen, ob und wie die Marina Gäste aufnimmt.
 
 ### Tučepi
 
