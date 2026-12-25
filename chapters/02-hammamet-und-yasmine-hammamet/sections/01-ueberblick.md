@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.16, 8.17, S. 145, PDF-S. 154; Feuer Pub. 113 (Nov. 2025) Nr. 21976.5, 21976.6, 21976.7. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Ort Golf von Hammamet um Küstenfolge, Offshore-Anlagen und Fischzucht ergänzt, eigenständig formuliert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.19–8.21, PDF-S. 158–159; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), S. 735, PDF-S. 747; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 21976.5. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras Maamoura
@@ -40,7 +42,11 @@ Einzelne Bänke mit 26 bis 28 m liegen 15 sm ostnordöstlich (Banc de Kourba), 5
 
 ### Golf von Hammamet
 
-Der Golf (Khalij al Hammamat; 36°10' N, 10°40' O) öffnet sich zwischen Ras Maamoura und der Halbinsel Monastir, 41 sm südlich.
+Der Golf (Khalij al Hammamat; 36°10' N, 10°40' O) öffnet sich zwischen Ras Maamoura und der Halbinsel Monastir, 41 sm südlich. Am Westufer folgen auf Hammamet und Port Yasmine die Häfen Hergla, Port El Kantaoui und Sousse (Kapitel 3), im Süden schließt Monastir an (Kapitel 4).
+
+#### Offshore-Anlagen und Fischzucht
+
+Mitten im Golf, um 36°10' N, 10°50' O, stehen Erkundungsbauwerke der Öl- und Gasförderung über und unter Wasser, teils mit Tonnen bezeichnet. Weil sie oft wechseln, sind nicht alle in der Seekarte. Vor Hammamet liegen bezeichnete Fischzuchtanlagen, rund 6,5 sm und 7,8 sm ostnordöstlich sowie 4,7 sm südwestlich des Altstadtfeuers (Stand 2025).
 
 ### Hammamet
 
