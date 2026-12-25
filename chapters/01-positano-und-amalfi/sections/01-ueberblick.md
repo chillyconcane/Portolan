@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Amalfiküste von Punta Campanella bis Maiori
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Amalfiküste von Punta Campanella bis Maiori
 
@@ -50,7 +50,7 @@ Capo Sottile (40°36' N, 14°32' O), 2,5 sm ostsüdöstlich von Positano, ist ho
 
 ### Amalfi
 
-Amalfi (40°38' N, 14°36' O) hat einen kleinen Hafen, den nach SW ein Wellenbrecher und nach O eine Mole schützt; beide haben an der Innenseite Kais. Er nimmt kleine Fahrzeuge bis 150 m Länge und 4 m Tiefgang auf und ist auf UKW-Kanal 14 oder 16 erreichbar. Der Kopf der Westmole zeigt Fl R 5s, Feuerhöhe 13 m, Tragweite 8 sm, die Steinmole an der Nordseite Fl G 5s, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025).
+Amalfi (40°38' N, 14°36' O) hat einen kleinen Hafen, den nach SW ein Wellenbrecher und nach O eine Mole schützt; beide haben an der Innenseite Kais. Er nimmt Fahrzeuge bis 150 m Länge und 4 m Tiefgang auf und ist auf UKW-Kanal 14 oder 16 erreichbar. Der Kopf der Westmole zeigt Fl R 5s, Feuerhöhe 13 m, Tragweite 8 sm, die Steinmole an der Nordseite Fl G 5s, Feuerhöhe 8 m, Tragweite 3 sm (Stand 2025).
 
 Bei starkem Wind aus NO bis SO ist das Einlaufen gefährlich, bei Südost auch das Liegen wegen starken Rückschwalls. Im Herbst und Winter weht es meist heftig aus S und SO, oft mehrere Tage, manchmal mit Drehung auf SW; im Sommer herrschen schwache Land- und Seewinde. Ist Punta Licosa klar zu sehen, ist mit Nordwind zu rechnen; verschwindet Capo d'Orso in Wolken oder Dunst, mit Ostwind.
 

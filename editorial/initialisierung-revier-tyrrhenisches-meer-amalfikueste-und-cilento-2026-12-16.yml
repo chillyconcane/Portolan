@@ -23,8 +23,11 @@ befunde:
   befund: 'Salerno: Sportboothäfen (Masuccio Salernitano, Marina d''Arechi) nur mit Feuern oder gar nicht; Tiefen, Liegeplätze,
     Kanal fehlen.'
   richtung: Marinas Salernos aus aktueller Quelle ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.1: Marina d''Arechi genannt; Tiefen, Liegeplätze und UKW-Kanäle von Masuccio Salernitano und
+    Marina d''Arechi im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12
+    24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden
+    in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -56,5 +59,9 @@ befunde:
   schweregrad: wesentlich
   befund: Zonen und Ankerregeln des Schutzgebiets Infreschi/Masseta nicht im Text; nur Hinweis auf Zonenplan.
   richtung: Zonenplan 2026 auswerten und je Zone kurz darstellen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 5.2 um Ankerbereiche, Bojenfelder und Gebühren nach dem Disciplinare 2025 ergänzt (wie Grundlagenband
+    6.2); Zonengrenzen in Koordinaten im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026).
+    Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext
+    ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan
+    und Reglement.'

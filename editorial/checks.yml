@@ -55,3 +55,69 @@ checks:
   report: editorial/lektorat-tyrrhenisches-meer-amalfikueste-und-cilento-2026-12-11.md
   note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+  date: '2026-12-25'
+  result: passed
+  time: '16:54'
+  commit: 2ca4dfc53740b11f6aa67e854acf498a348241a1
+  digests:
+    sec-01-01-ueberblick: sha256:ea78c57ed7bc4b4d
+    sec-02-01-ueberblick: sha256:72c1ccd6b63c85cf
+    sec-03-01-ueberblick: sha256:140cb3e74930f608
+    sec-04-01-ueberblick: sha256:248fac3e31c8b597
+    sec-05-01-ueberblick: sha256:8c4a97f555068d41
+    sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:e282a35b4d3a45b5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+  date: '2026-12-25'
+  result: passed
+  time: '16:54'
+  commit: 2ca4dfc53740b11f6aa67e854acf498a348241a1
+  digests:
+    sec-01-01-ueberblick: sha256:ea78c57ed7bc4b4d
+    sec-02-01-ueberblick: sha256:72c1ccd6b63c85cf
+    sec-03-01-ueberblick: sha256:140cb3e74930f608
+    sec-04-01-ueberblick: sha256:248fac3e31c8b597
+    sec-05-01-ueberblick: sha256:8c4a97f555068d41
+    sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:e282a35b4d3a45b5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-meeresschutzgebiet-infreschi-und-masseta
+  date: '2026-12-25'
+  result: passed
+  time: '16:54'
+  commit: 2ca4dfc53740b11f6aa67e854acf498a348241a1
+  digests:
+    sec-01-01-ueberblick: sha256:ea78c57ed7bc4b4d
+    sec-02-01-ueberblick: sha256:72c1ccd6b63c85cf
+    sec-03-01-ueberblick: sha256:140cb3e74930f608
+    sec-04-01-ueberblick: sha256:248fac3e31c8b597
+    sec-05-01-ueberblick: sha256:8c4a97f555068d41
+    sec-05-02-meeresschutzgebiet-infreschi-und-masseta: sha256:e282a35b4d3a45b5
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

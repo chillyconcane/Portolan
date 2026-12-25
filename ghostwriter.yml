@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Amalfiküste und Cilento: Kapitel 1 – Positano und Amalfi; Kapitel 2 – Salerno; Kapitel 3 – Agropoli; Kapitel 4 – Acciaroli und Casal Velino; Kapitel 5 – Palinuro und Marina di Camerota. Der Band.'
-  description: 'Amalfiküste und Cilento: Kapitel 1 – Positano und Amalfi; Kapitel 2 – Salerno; Kapitel 3 – Agropoli; Kapitel 4 – Acciaroli und Casal Velino; Kapitel 5 – Palinuro und Marina di Camerota. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description: 'Der Band folgt dem Golf von Salerno von Punta Campanella nach Süden. Er beschreibt die Steilküste mit Li Galli, Positano, Amalfi, Minori und Maiori, den Hafen von Salerno, die flache Küste über Paestum nach Agropoli, den Cilento mit Castellabate, Punta Licosa, Acciaroli und Marina di Casal Velino sowie Capo Palinuro, Marina di Camerota und das Meeresschutzgebiet Costa degli Infreschi e della Masseta. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Positano und Amalfi
     path: chapters/01-positano-und-amalfi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Salerno
     path: chapters/02-salerno
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Agropoli
     path: chapters/03-agropoli
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Acciaroli und Casal Velino
     path: chapters/04-acciaroli-und-casal-velino
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -124,7 +124,7 @@ structure:
     public: true
     title: Palinuro und Marina di Camerota
     path: chapters/05-palinuro-und-marina-di-camerota
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
