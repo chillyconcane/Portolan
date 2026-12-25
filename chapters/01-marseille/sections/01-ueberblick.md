@@ -60,7 +60,7 @@ Die Capitainerie des Vieux-Port liegt am Quai Marcel Pagnol (Tel. +33 4 91 99 75
 
 #### Gefahren
 
-Dicht nordwestlich des Nordendes der Digue du Large liegt ein Hindernis, das durch eine Leuchttonne bezeichnet ist. In der Ansteuerung liegen mehrere Wracks und wegen Seekabeln mehrere Ankerverbotsgebiete; einige kartierte Wracks wurden 2016 als geräumt gemeldet. Die Becken innerhalb der Digue du Large werden möglicherweise nicht mehr gebaggert und können flacher sein als kartiert; wer dort festmachen will, fragt vorher die Hafenbehörde. In der Rade de Marseille können Löschflugzeuge Wasser aufnehmen.
+Dicht nordwestlich des Nordendes der Digue du Large liegt ein Hindernis, das durch eine Leuchttonne bezeichnet ist. In der Ansteuerung liegen mehrere Wracks und wegen Seekabeln mehrere Ankerverbotsgebiete; einige kartierte Wracks wurden 2016 als geräumt gemeldet. Die Becken innerhalb der Digue du Large werden möglicherweise nicht mehr gebaggert und können flacher sein als kartiert; wer dort festmachen will, fragt vorher die Hafenbehörde.
 
 #### Löschflugzeuge
 

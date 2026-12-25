@@ -50,7 +50,7 @@ Die Reede westlich der Mitte der Digue du Large ist zum Ankern nicht zu empfehle
 
 Das Ankergebiet Rade d'Endoume liegt mit Mitte 0,5 sm südlich der Pointe d'Endoume zwischen zwei Ankerverbotsgebieten und bietet bei gutem Wetter einen guten Ankerplatz: für große Fahrzeuge auf 21 bis 26 m, für kleine auf 11 bis 13 m. Der Grund ist meist Sand und Seegras mit einzelnen Felsflecken.
 
-Fahrzeuge ab 24 m Länge dürfen an weiten Teilen der französischen Südküste nur eingeschränkt ankern; Auskunft geben die örtlichen Behörden.
+Fahrzeuge ab 24 m Länge dürfen an weiten Teilen der französischen Südküste nur eingeschränkt ankern; die Regeln im Nationalpark der Calanques stehen in Abschnitt 3.2, die allgemeinen im Band „Reviergrundlagen“, Abschnitt 6.5.
 
 ### Port du Prado
 
