@@ -24,6 +24,8 @@ Koilada hinter der Insel Koiladi, zwei Fahrwasser je 0,2 sm breit, das nordöstl
 
 **Fakten Q6.2 24.12.2026:** Porto Cheli: Revierführer (sailnboat.com) bestätigen Ankertiefen; Liegeplätze und Kaitiefen nicht belegt (Stand 12/2026). Dapia in Abschnitt 4.1 ebenso.
 
+**Ausbau 25.12.2026 (A13.3):** Kap Korakas nach Pub. 113 (Nov. 2025) Nr. 15164 (Position, Bauwerk); Lage zu Ververoudha und Porto Cheli steht schon im Text (Pub. 132, 2026, Abschn. 12.23). Keine Freigabe.
+
 ## Manuskript
 
 ### Koilada
@@ -34,7 +36,7 @@ Vor dem Ort liegt ein Kleinfahrzeughafen; der Pierkopf zeigt 2 F.G übereinander
 
 ### Kap Korakas
 
-Kap Korakas (37°21′N 23°04′E) ist von Felsen gesäumt und zeigt Fl.W 7 s, 12 m, 11 sm (Stand 2025).
+Kap Korakas ist von Felsen gesäumt. Das Feuer auf einer weißen Laterne (37°21,1′N 23°04,0′E) zeigt Fl.W 7 s, 12 m, 11 sm (Stand 2025).
 
 ### Ververoudha
 
