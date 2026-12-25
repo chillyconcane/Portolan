@@ -28,6 +28,16 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.14
 
 **Lektorat A.4 25.12.2026:** Quellennennungen („die NGA“, „die Quelle“) und interne Vermerke aus dem Manuskript genommen, Aussagen unverändert. Keine Freigabe. Die allgemeinen Vermerke („Redaktionsstand“, Positionshinweis) standen ohne Bezug zum Abschnitt und sind entfernt.
 
+**Lektorat A.4 (Ausführlichkeit) 25.12.2026:** Orte als Unterabschnitte, Höhen und Abstände ergänzt; Quellennennungen und interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 4.14, PDF-S. 98–99; Feuer Pub. 113 (Nov. 2025). Keine Freigabe.
+
 ## Manuskript
 
-Südlich von Botafoch liegen die beiden Dado-Inselchen. Vor der Passage zwischen ihnen wird ausdrücklich gewarnt; südlich von Dado Grande liegt ein Wrack. Weiter südwestlich folgen Malví del Nord und Malví del Sud mit kleineren Felsen, westlich von Malví del Sud liegt eine felsige Stelle mit 8 m. La Esponja ist von unreinem Grund und Untiefen umgeben. Diese Gefahren gehören zur Hafenzufahrt und dürfen bei einer großräumig freien Ansteuerung nicht als freies Wasser behandelt werden.
+### Islotes los Dados
+
+Die beiden Dado-Inselchen liegen 0,7 sm südlich von Botafoch. Dado Grande ist 13 m hoch und trägt ein Feuer, das südöstlich dicht benachbarte Dado Pequeño ist 9 m hoch. Vor der Passage zwischen beiden wird ausdrücklich gewarnt; 0,4 sm südlich von Dado Grande liegt ein Wrack.
+
+### Malví und La Esponja
+
+Malví del Nord (12 m) und Malví del Sud (20 m) liegen 1,2 sm und 1,5 sm südsüdwestlich von Botafoch und sind von kleineren Inselchen und einem Fels umgeben. 0,3 sm westlich von Malví del Sud liegt eine felsige Stelle mit 8 m. La Esponja, 10 m hoch, liegt 0,8 sm südsüdwestlich von Malví del Sud und ist von unreinem Grund und Untiefen umgeben.
+
+Diese Gefahren gehören zur Hafenzufahrt und dürfen bei einer großräumig freien Ansteuerung nicht als freies Wasser behandelt werden.
