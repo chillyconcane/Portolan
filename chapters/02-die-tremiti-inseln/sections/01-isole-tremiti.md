@@ -37,11 +37,11 @@ Die Isole Tremiti (42°07'N, 15°30'E) sind eine Gruppe aus vier Inseln: San Dom
 
 ### San Domino
 
-San Domino ist die größte und südlichste Insel, am fruchtbarsten und bebaut, mit felsigen, zerrissenen Küsten und mehreren Grotten. Das Ostende bildet eine kurze gelbliche Halbinsel mit Strand, die Westspitze Punta Secca eine flache, schwärzliche, schmale Halbinsel. Am Südende steht ein 116 m hoher Hügel. Auf der Südwestspitze, Punta del Diavolo, steht ein Feuer auf einem 16 m hohen Turm: Fl.(3)W 10 s, 48 m, 11 sm, sichtbar von 300° bis 175°.
+San Domino ist die größte und südlichste Insel, am fruchtbarsten und bebaut, mit felsigen, zerrissenen Küsten und mehreren Grotten. Das Ostende bildet eine kurze gelbliche Halbinsel mit Strand, die Westspitze Punta Secca eine flache, schwärzliche, schmale Halbinsel. Am Südende steht ein 116 m hoher Hügel. Auf der Südwestspitze, Punta del Diavolo, steht ein Feuer auf einem 16 m hohen Turm: Fl(3)W 10 s, 48 m, 11 sm, sichtbar von 300° bis 175°.
 
 ### San Nicola
 
-San Nicola ist mit dem Ostende von San Domino durch ein Riff unter 5 m verbunden. Am Südwestende liegt das Dorf Tremiti mit Kirche und Signalstation und einem kleinen Bootshafen; am Molenkopf steht ein Feuer Fl.G 3 s, 9 m, 3 sm. Nahe dem Nordende steht das Feuer San Nicola, Fl.(4)W 15 s, 87 m, 12 sm. Etwa 250 m nördlich der Südwestspitze liegt ein gefährliches Unterwasserhindernis, durch eine Tonne bezeichnet.
+San Nicola ist mit dem Ostende von San Domino durch ein Riff unter 5 m verbunden. Am Südwestende liegt das Dorf Tremiti mit Kirche und Signalstation und einem kleinen Bootshafen; am Molenkopf steht ein Feuer Fl.G 3 s, 9 m, 3 sm. Nahe dem Nordende steht das Feuer San Nicola, Fl(4)W 15 s, 87 m, 12 sm. Etwa 250 m nördlich der Südwestspitze liegt ein gefährliches Unterwasserhindernis, durch eine Tonne bezeichnet.
 
 ### Il Cretaccio
 

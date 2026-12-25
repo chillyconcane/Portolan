@@ -2,11 +2,11 @@
 id: sec-04-03-giulianova
 number: '4.3'
 title: Giulianova
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.3 Giulianova

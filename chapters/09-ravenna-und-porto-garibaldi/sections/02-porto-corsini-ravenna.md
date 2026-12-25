@@ -2,11 +2,11 @@
 id: sec-09-02-porto-corsini-ravenna
 number: '9.2'
 title: Porto Corsini und Ravenna
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.2 Porto Corsini und Ravenna
@@ -43,7 +43,7 @@ Es herrschen Winde aus NO bis SO, zeitweise sehr stark. Dichter Nebel tritt vor 
 
 ### Feuer und Landmarken
 
-Kuppeln und Türme der Kirchen sind aus 8 sm zwischen den Bäumen zu sehen. Das Feuer Corsini steht auf einem weißen Turm auf einem dreistöckigen Gebäude, zusammen 33 m, an der Wurzel des südlichen Innenwellenbrechers: Fl.W 5 s, 35 m, 20 sm, mit AIS; daneben eine Signalstation mit Verkehrs- und Stromsignalen. Die Außenwellenbrecher tragen Fl.(2)R 6 s, 10 m, 8 sm (Süd) und Fl.(2)G 6 s, 10 m, 8 sm (Nord), die Innenmolen Fl.R 4 s und Fl.G 4 s, 7 m, 8 sm. Die Ansteuerungsbake (L.Fl.W) wurde 2024 als fehlend gemeldet. Ein Hochhaus 0,3 sm südlich und Kühltürme und Schornsteine eines Kraftwerks 0,8 sm WSW sind auffällig.
+Kuppeln und Türme der Kirchen sind aus 8 sm zwischen den Bäumen zu sehen. Das Feuer Corsini steht auf einem weißen Turm auf einem dreistöckigen Gebäude, zusammen 33 m, an der Wurzel des südlichen Innenwellenbrechers: Fl.W 5 s, 35 m, 20 sm, mit AIS; daneben eine Signalstation mit Verkehrs- und Stromsignalen. Die Außenwellenbrecher tragen Fl(2)R 6 s, 10 m, 8 sm (Süd) und Fl(2)G 6 s, 10 m, 8 sm (Nord), die Innenmolen Fl.R 4 s und Fl.G 4 s, 7 m, 8 sm. Die Ansteuerungsbake (L.Fl.W) wurde 2024 als fehlend gemeldet. Ein Hochhaus 0,3 sm südlich und Kühltürme und Schornsteine eines Kraftwerks 0,8 sm WSW sind auffällig.
 
 ### Offshore
 
@@ -53,7 +53,7 @@ Kuppeln und Türme der Kirchen sind aus 8 sm zwischen den Bäumen zu sehen. Das 
 
 Wer die schwimmende Drehbrücke passieren muss, ruft auf UKW-Kanal 12. Der Verkehrsdienst arbeitet auf UKW-Kanal 9.
 
-Für Porto Corsini nennt die Ausgabe 2025 des Seehandbuchs Lotsenpflicht für Fahrzeuge über 400 BRZ. Nach dem Berichtigungsstand 2026 gilt im Hafen Ravenna die Lotsenpflicht allgemein für Fahrzeuge über 500 BRZ, beim Ein- und Auslaufen ab 1 sm vor den Köpfen der Außenwellenbrecher und bei Bewegungen im Hafen. Als befreit nennt diese Regelung Fahrzeuge unter 500 BRZ mit höchstens 4,25 m Tiefgang. Die Schwellen weichen voneinander ab; vor dem Einlaufen die geltende Regelung beim Hafenamt erfragen. In den Zufahrten nach Ravenna und Porto Corsini liegen außerdem nationale Verkehrstrennungsgebiete (Stand 2026); ihre Lage zeigt die Seekarte.
+Für Porto Corsini nennt die Ausgabe 2025 des Seehandbuchs Lotsenpflicht für Fahrzeuge ab 400 BRZ. Nach dem Berichtigungsstand 2026 gilt im Hafen Ravenna die Lotsenpflicht allgemein für Fahrzeuge ab 500 BRZ, beim Ein- und Auslaufen ab 1 sm vor den Köpfen der Außenwellenbrecher und bei Bewegungen im Hafen. Als befreit nennt diese Regelung Fahrzeuge unter 500 BRZ mit höchstens 4,25 m Tiefgang. Die Schwellen weichen voneinander ab; vor dem Einlaufen die geltende Regelung beim Hafenamt erfragen. In den Zufahrten nach Ravenna und Porto Corsini liegen außerdem nationale Verkehrstrennungsgebiete (Stand 2026); ihre Lage zeigt die Seekarte.
 
 ### Marinara
 

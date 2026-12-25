@@ -2,11 +2,11 @@
 id: sec-05-03-tesino-bis-porto-san-giorgio
 number: '5.3'
 title: Tesino bis Porto San Giorgio
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Tesino bis Porto San Giorgio
@@ -37,8 +37,8 @@ Der Tesino (42°59'N, 13°52'E) mündet 1,5 sm NNW von San Benedetto durch ein b
 
 ### Pedaso
 
-Pedaso liegt 7,2 sm NNW des Tesino am Südufer des Aso, dessen Mündung eine Brücke mit sechs Bögen quert. Das Feuer Pedaso steht auf einem 22 m hohen Turm 0,7 sm südlich am Hang: Fl.(3)W 15 s, 51 m, 16 sm, mit AIS.
+Pedaso liegt 7,2 sm NNW des Tesino am Südufer des Aso, dessen Mündung eine Brücke mit sechs Bögen quert. Das Feuer Pedaso steht auf einem 22 m hohen Turm 0,7 sm südlich am Hang: Fl(3)W 15 s, 51 m, 16 sm, mit AIS.
 
 ### Porto San Giorgio
 
-Porto San Giorgio, 6 sm NNW von Pedaso, ist ein beliebter Badeort mit bunten Villen am Strand, einem Fort, einem viereckigen Turm, Schornsteinen und einem großen blauen Gebäude. Fermo auf einem 319 m hohen Hügel 3,5 sm landeinwärts ragt über die Umgebung. 0,5 sm südlich der Stadt liegt ein Hafen für Yachten und Fischer. Das Feuer am Kopf der Außenmole (Fl.(2)R 6 s) war 2020 vorübergehend außer Betrieb; am anderen Molenkopf steht Fl.(2)G 6 s, 8 m, 5 sm. ADAC Skipper nennt für die Marina di Porto San Giorgio 824 Liegeplätze für Yachten bis 50 m, höchstens 3 m Tiefgang und UKW-Kanal 14 (Verzeichnisangabe, gelesen am 08.12.2026). Man rundet den befeuerten Wellenbrecher; bei starkem auflandigem Wind ist die Einfahrt schwierig. Die Betreiberseite war im Dezember 2026 nicht lesbar.
+Porto San Giorgio, 6 sm NNW von Pedaso, ist ein beliebter Badeort mit bunten Villen am Strand, einem Fort, einem viereckigen Turm, Schornsteinen und einem großen blauen Gebäude. Fermo auf einem 319 m hohen Hügel 3,5 sm landeinwärts ragt über die Umgebung. 0,5 sm südlich der Stadt liegt ein Hafen für Yachten und Fischer. Das Feuer am Kopf der Außenmole (Fl(2)R 6 s) war 2020 vorübergehend außer Betrieb, der heutige Betrieb ist nicht belegt (Stand 12/2026); am anderen Molenkopf steht Fl(2)G 6 s, 8 m, 5 sm. ADAC Skipper nennt für die Marina di Porto San Giorgio 824 Liegeplätze für Yachten bis 50 m, höchstens 3 m Tiefgang und UKW-Kanal 14 (Verzeichnisangabe, gelesen am 08.12.2026). Man rundet den befeuerten Wellenbrecher; bei starkem auflandigem Wind ist die Einfahrt schwierig. Die Betreiberseite war im Dezember 2026 nicht lesbar.

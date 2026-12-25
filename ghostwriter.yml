@@ -77,7 +77,7 @@ structure:
     public: true
     title: Vieste und Peschici
     path: chapters/01-vieste-und-peschici
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Die Tremiti-Inseln
     path: chapters/02-die-tremiti-inseln
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-isole-tremiti
       public: false
@@ -121,7 +121,7 @@ structure:
     public: true
     title: Termoli, Vasto und Ortona
     path: chapters/03-termoli-vasto-und-ortona
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-fortore-bis-termoli
       public: false
@@ -143,7 +143,7 @@ structure:
     public: true
     title: Pescara
     path: chapters/04-pescara
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-pescara
       public: false
@@ -165,7 +165,7 @@ structure:
     public: true
     title: Von San Benedetto bis Civitanova
     path: chapters/05-von-san-benedetto-bis-civitanova
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -191,7 +191,7 @@ structure:
     public: true
     title: Ancona
     path: chapters/06-ancona
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-monte-conero-und-numana
       public: false
@@ -213,7 +213,7 @@ structure:
     public: true
     title: Fano und Pesaro
     path: chapters/07-fano-und-pesaro
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-ueberblick
       public: false
@@ -235,7 +235,7 @@ structure:
     public: true
     title: Rimini und Cervia
     path: chapters/08-rimini-und-cervia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-08-01-ueberblick
       public: false
@@ -265,7 +265,7 @@ structure:
     public: true
     title: Ravenna und Porto Garibaldi
     path: chapters/09-ravenna-und-porto-garibaldi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-09-01-cervia-bis-porto-corsini
       public: false

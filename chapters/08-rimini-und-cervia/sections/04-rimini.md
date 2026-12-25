@@ -2,11 +2,11 @@
 id: sec-08-04-rimini
 number: '8.4'
 title: Rimini
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.4 Rimini
@@ -41,11 +41,11 @@ Der kleine Porto di Rimini (44°04'N, 12°35'E) besteht aus den befestigten Ufer
 
 ### Feuer und Landmarken
 
-Das Feuer Rimini steht auf einem 25 m hohen weißen Turm an der Ostseite: Fl.(3)W 12 s, 27 m, 15 sm, sichtbar von 160° bis 280°. Tagsüber ist der Turm schwer zu erkennen; ein Hochhaus 0,5 sm südlich ist eine gute Landmarke. Am Kopf der Ostmole steht Fl.(2)Y 6 s, 8 m, 3 sm, am Kopf der Westmole Fl.G 3 s, 7 m, 8 sm. Landmarken im Hinterland sind die Monti di Carpegna, 1.415 m, mit flachem Gipfel, 20 sm SW, und San Marino, 741 m, mit drei Türmen, 9 sm SW.
+Das Feuer Rimini steht auf einem 25 m hohen weißen Turm an der Ostseite: Fl(3)W 12 s, 27 m, 15 sm, sichtbar von 160° bis 280°. Tagsüber ist der Turm schwer zu erkennen; ein Hochhaus 0,5 sm südlich ist eine gute Landmarke. Am Kopf der Ostmole steht Fl(2)Y 6 s, 8 m, 3 sm, am Kopf der Westmole Fl.G 3 s, 7 m, 8 sm. Landmarken im Hinterland sind die Monti di Carpegna, 1.415 m, mit flachem Gipfel, 20 sm SW, und San Marino, 741 m, mit drei Türmen, 9 sm SW.
 
 ### Marina di Rimini
 
-Die Marina di Rimini (44°04,64'N, 12°34,40'E) erreicht man durch den alten Kanalhafen. Nach Betreiberangaben hat sie 622 Liegeplätze für Yachten bis 45 m Länge und 9 m Breite und 4 m Wassertiefe bei mittlerem Wasserstand; der mittlere Tidenhub beträgt etwa 63 cm. Tel. +39 0541 29488. Einen UKW-Kanal nennt der Betreiber nicht. ADAC Skipper gibt UKW-Kanal 69, 640 Liegeplätze und höchstens 4,5 m Tiefgang an (Verzeichnisangabe, gelesen am 08.12.2026); bei Abweichungen gilt die Betreiberangabe. Man läuft von N in die Mündung des Marecchia ein, passiert die Fähranleger und findet die Marina an Steuerbord. Die Zufahrt kann versanden; nördlich des Hafens liegt eine Untiefe.
+Die Marina di Rimini (44°04,64'N, 12°34,40'E) erreicht man durch den alten Kanalhafen. Nach Betreiberangaben hat sie 622 Liegeplätze für Yachten bis 45 m Länge und 9 m Breite und 4 m Wassertiefe bei mittlerem Wasserstand; der mittlere Tidenhub beträgt etwa 63 cm. Tel. +39 0541 29488. Ein UKW-Kanal ist vom Betreiber nicht belegt (Stand 12/2026). ADAC Skipper gibt UKW-Kanal 69, 640 Liegeplätze und höchstens 4,5 m Tiefgang an (Verzeichnisangabe, gelesen am 08.12.2026); bei Abweichungen gilt die Betreiberangabe. Man läuft von N in die Mündung des Marecchia ein, passiert die Fähranleger und findet die Marina an Steuerbord. Die Zufahrt kann versanden; nördlich des Hafens liegt eine Untiefe.
 
 ### Ankern
 

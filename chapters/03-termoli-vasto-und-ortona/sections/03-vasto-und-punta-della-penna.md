@@ -2,11 +2,11 @@
 id: sec-03-03-vasto-und-punta-della-penna
 number: '3.3'
 title: Vasto und Punta della Penna
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.3 Vasto und Punta della Penna
@@ -51,7 +51,7 @@ Punta della Penna (42°10'N, 14°43'E) ist 23 m hoch, dunkel, flach und felsig. 
 
 Der kleine Porto di Vasto (Porto di Punta Penna) dicht westlich der Spitze ist von zwei Molen umschlossen, mit 720 m Kai bis 7 m Tiefe; er dient vor allem Fracht und Fischerei. An den Molenköpfen stehen Feuer Fl.R 3 s, 10 m, 4 sm (Levante) und Fl.G 3 s, 10 m, 7 sm (Ponente). Vor dem Einlaufen meldet man sich über UKW-Kanal 16 beim Hafenamt. Ankern im Radius von 0,5 sm um 42°10,5'N, 14°45,5'E, frei vom Wrack 2,3 sm OSO von Punta Penna; bei Ostwind nicht zu empfehlen.
 
-Im Hafen unterhält der Circolo Nautico Vasto eine Basis mit Schwimmstegen (42°10'12"N, 14°42'54"E), an der nach eigener Angabe auch Yachten auf der Durchreise festmachen (Betreiberseite, undatiert, gelesen am 24.12.2026). Platzzahl und Tiefen an den Stegen sind nicht belegt.
+Im Hafen unterhält der Circolo Nautico Vasto eine Basis mit Schwimmstegen (42°10'12"N, 14°42'54"E), an der nach eigener Angabe auch Yachten auf der Durchreise festmachen (Betreiberseite, undatiert, gelesen am 24.12.2026). Platzzahl und Tiefen an den Stegen sind nicht belegt (Stand 12/2026).
 
 ### Plattformen bis Punta di Cavalluccio
 

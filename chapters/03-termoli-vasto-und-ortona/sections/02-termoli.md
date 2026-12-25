@@ -2,11 +2,11 @@
 id: sec-03-02-termoli
 number: '3.2'
 title: Termoli
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Termoli
@@ -37,15 +37,15 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Halbinsel und Feuer
 
-Termoli (42°00'N, 15°00'E) liegt auf einer flachen, felsigen, 21 m hohen Halbinsel. Die Altstadt auf der Spitze ist von einer auffälligen Mauer umgeben, die Neustadt liegt südlich auf einem flachen Hügel. Auf der Festung am Nordende steht das Feuer Termoli auf einem weißen Gitterturm von 19 m: Fl.(2)W 10 s, 41 m, 15 sm.
+Termoli (42°00'N, 15°00'E) liegt auf einer flachen, felsigen, 21 m hohen Halbinsel. Die Altstadt auf der Spitze ist von einer auffälligen Mauer umgeben, die Neustadt liegt südlich auf einem flachen Hügel. Auf der Festung am Nordende steht das Feuer Termoli auf einem weißen Gitterturm von 19 m: Fl(2)W 10 s, 41 m, 15 sm.
 
 ### Hafen
 
-Der kleine Hafen östlich der Halbinsel wird von zwei Molen gebildet, in der Einfahrt 4 bis 4,3 m, in der Mitte 3 bis 3,3 m tief. Er nimmt Fahrzeuge bis 80 m Länge und 3 m Tiefgang auf; von hier fährt die Fähre zu den Tremiti. Am Kopf der Nordmole steht ein Feuer Fl.G 3 s, 9 m, 8 sm, am Kopf der Südmole Fl.(2)Y 6 s, 9 m, 8 sm. Ein- und Auslaufen ist nur bei Tag erlaubt; mindestens 1 sm vor der Einfahrt holt man über UKW-Kanal 16 die Erlaubnis der Guardia Costiera Termoli ein. Für Fahrzeuge ab 500 BRZ ist ein Lotse Pflicht.
+Der kleine Hafen östlich der Halbinsel wird von zwei Molen gebildet, in der Einfahrt 4 bis 4,3 m, in der Mitte 3 bis 3,3 m tief. Er nimmt Fahrzeuge bis 80 m Länge und 3 m Tiefgang auf; von hier fährt die Fähre zu den Tremiti. Am Kopf der Nordmole steht ein Feuer Fl.G 3 s, 9 m, 8 sm, am Kopf der Südmole Fl(2)Y 6 s, 9 m, 8 sm. Ein- und Auslaufen ist nur bei Tag erlaubt; mindestens 1 sm vor der Einfahrt holt man über UKW-Kanal 16 die Erlaubnis der Guardia Costiera Termoli ein. Für Fahrzeuge ab 500 BRZ ist ein Lotse Pflicht.
 
 ### Liegeplätze für Yachten
 
-Im Hafen liegt die Marina di San Pietro, im Becken südwestlich von Fähr- und Industriehafen; man läuft von SE ein. ADAC Skipper nennt 388 Liegeplätze für Yachten bis 30 m, höchstens 3,5 m Tiefgang, UKW-Kanal 16 und einen Wasserstandswechsel bis 1 m (Verzeichnisangabe, gelesen am 08.12.2026). Andere Hafenverzeichnisse geben weniger Plätze und Kanal 13 an; eine Betreiberseite mit aktuellen Daten war im Dezember 2026 nicht belegt. Platz und Kanal vor dem Anlaufen bestätigen lassen.
+Im Hafen liegt die Marina di San Pietro, im Becken südwestlich von Fähr- und Industriehafen; man läuft von SE ein. ADAC Skipper nennt 388 Liegeplätze für Yachten bis 30 m, höchstens 3,5 m Tiefgang, UKW-Kanal 16 und einen Wasserstandswechsel bis 1 m (Verzeichnisangabe, gelesen am 08.12.2026). Andere Hafenverzeichnisse geben weniger Plätze und Kanal 13 an; Betreiberangaben sind nicht belegt (Stand 12/2026). Platz und Kanal vor dem Anlaufen bestätigen lassen.
 
 ### Gefahren
 

@@ -2,11 +2,11 @@
 id: sec-07-01-ueberblick
 number: '7.1'
 title: Plattformen zwischen Ancona und Pesaro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.1 Plattformen zwischen Ancona und Pesaro

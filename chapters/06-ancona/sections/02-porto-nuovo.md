@@ -2,11 +2,11 @@
 id: sec-06-02-porto-nuovo
 number: '6.2'
 title: Porto Nuovo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Porto Nuovo
@@ -41,4 +41,4 @@ Das Felsband Scogliera I Travi bildet das Nordwesteinfahrtskap und reicht etwa 0
 
 ### Ankern
 
-Im Südostteil der Bucht ankert man gut, geschützt gegen Südwind; Ortskenntnis ist ratsam. Dabei hält man sich von den befeuerten Tonnen frei, die bis 0,5 sm NO des Turms am Südosteinfahrtskap eine Fischzucht mit Hindernissen bezeichnen. Wegen Erdrutschgefahr kann an dieser Küste ein Sperrstreifen bis 100 m vor dem Ufer eingerichtet werden (6.1).
+Im Südostteil der Bucht ankert man gut, geschützt gegen Südwind; Ortskenntnis ist ratsam. Dabei hält man sich von den befeuerten Tonnen der Fischzucht frei; dort liegen Hindernisse. Wegen Erdrutschgefahr kann an dieser Küste ein Sperrstreifen bis 100 m vor dem Ufer eingerichtet werden (6.1).

@@ -2,11 +2,11 @@
 id: sec-07-03-fano
 number: '7.3'
 title: Fano
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.3 Fano
@@ -43,7 +43,7 @@ Vor der Stadt liegt ein kleiner Hafen zwischen Molen an der Kanalmündung, 3 m t
 
 ### Marina dei Cesari
 
-Die Marina dei Cesari ist durch eine Außenschüttung und die Lage ihrer Einfahrt geschützt. Der Betreiber nennt Festmachhilfe an Land und mit Schlauchboot an der Einfahrt sowie eine Tankstelle an der Pier; Tel. +39 0721 800279. Liegeplatzzahl, Tiefen und UKW-Kanal stehen nicht auf der Betreiberseite. ADAC Skipper nennt 440 Liegeplätze, höchstens 3,5 m Tiefgang und UKW-Kanal 8 (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft durch den befeuerten Kanal ein und hält dann nach Backbord in das nördliche der beiden Becken.
+Die Marina dei Cesari ist durch eine Außenschüttung und die Lage ihrer Einfahrt geschützt. Der Betreiber nennt Festmachhilfe an Land und mit Schlauchboot an der Einfahrt sowie eine Tankstelle an der Pier; Tel. +39 0721 800279. Liegeplatzzahl, Tiefen und UKW-Kanal sind vom Betreiber nicht belegt (Stand 12/2026). ADAC Skipper nennt 440 Liegeplätze, höchstens 3,5 m Tiefgang und UKW-Kanal 8 (Verzeichnisangabe, gelesen am 08.12.2026). Man läuft durch den befeuerten Kanal ein und hält dann nach Backbord in das nördliche der beiden Becken.
 
 ### Wrack
 

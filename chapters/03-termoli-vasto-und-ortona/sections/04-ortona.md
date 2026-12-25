@@ -2,11 +2,11 @@
 id: sec-03-04-ortona
 number: '3.4'
 title: Ortona
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.4 Ortona
@@ -41,17 +41,17 @@ Punta di Acquabella (Punta del Moro, 42°20'N, 14°26'E), 1,5 sm OSO von Ortona,
 
 ### Hafen Ortona
 
-Der kleine Hafen Ortona (42°21'N, 14°25'E) wird von zwei Molen gebildet. Den Nordwestteil erreicht man durch ein betonntes Fahrwasser für höchstens 6,8 m Tiefgang, das ständig versandet. Landmarken sind eine Bogenstützmauer im Süden der Stadt, die Kathedrale mit Kuppel im Norden, eine Kirche mit Glockenturm 0,5 sm südlich davon und eine rötliche Brücke mit fünf Bögen über die Mündung des Arielli 3 sm NW. Das Feuer Ortona steht auf einem 24 m hohen Turm an der Wurzel der Nordmole: Fl.(2)W 6 s, 23 m, 15 sm, mit AIS; am Kopf der Südmole Fl.R 3 s, 9 m, 5 sm. Port Control hört UKW-Kanal 12 und 16.
+Der kleine Hafen Ortona (42°21'N, 14°25'E) wird von zwei Molen gebildet. Den Nordwestteil erreicht man durch ein betonntes Fahrwasser für höchstens 6,8 m Tiefgang, das ständig versandet. Landmarken sind eine Bogenstützmauer im Süden der Stadt, die Kathedrale mit Kuppel im Norden, eine Kirche mit Glockenturm 0,5 sm südlich davon und eine rötliche Brücke mit fünf Bögen über die Mündung des Arielli 3 sm NW. Das Feuer Ortona steht auf einem 24 m hohen Turm an der Wurzel der Nordmole: Fl(2)W 6 s, 23 m, 15 sm, mit AIS; am Kopf der Südmole Fl.R 3 s, 9 m, 5 sm. Port Control hört UKW-Kanal 12 und 16.
 
 **Sportboote halten 0,3 sm Abstand von Schiffen, die manövrieren oder vor Anker liegen.** Im Ankergebiet sind Fischen und andere Tätigkeiten verboten.
 
 ### Liegeplätze für Yachten
 
-Im Hafen gibt es Liegeplätze für Yachten und Fischer. Man läuft von E zwischen den befeuerten Molenköpfen in den Handelshafen ein und hält dann nach SW zum Porto Turistico; die gebaggerte Fahrrinne ist betonnt. ADAC Skipper nennt 150 Liegeplätze für Yachten bis 20 m, höchstens 2,2 m Tiefgang und UKW-Kanal 9 (Verzeichnisangabe, gelesen am 08.12.2026). Eine Betreiberangabe war im Dezember 2026 nicht belegt.
+Im Hafen gibt es Liegeplätze für Yachten und Fischer. Man läuft von E zwischen den befeuerten Molenköpfen in den Handelshafen ein und hält dann nach SW zum Porto Turistico; die gebaggerte Fahrrinne ist betonnt. ADAC Skipper nennt 150 Liegeplätze für Yachten bis 20 m, höchstens 2,2 m Tiefgang und UKW-Kanal 9 (Verzeichnisangabe, gelesen am 08.12.2026). Betreiberangaben sind nicht belegt (Stand 12/2026).
 
 ### Gefahren
 
-Die Molenköpfe weiträumig umfahren, dort ist es flacher. Einfahrt und Zufahrt versanden wegen einer Sandbarre. Um 42°19,3'N, 14°32,1'E steht ein Bohrkopf mit 1 sm Sperrkreis. Östlich des Hafens liegt ein Übungsgebiet für Löschflugzeuge; von Flugzeugen beim Wasserschöpfen 1 sm Abstand halten. Wegen Erdrutschen an der Steilküste kann die Capitaneria di porto Ortona Küstenabschnitte sperren (Ord. 62/2024); die geltende Fassung beim Hafenamt erfragen.
+Die Molenköpfe weiträumig umfahren, dort ist es flacher. Einfahrt und Zufahrt versanden wegen einer Sandbarre. Um 42°19,3'N, 14°32,1'E steht ein Bohrkopf mit 1 sm Sperrkreis. Östlich des Hafens liegt ein Übungsgebiet für Löschflugzeuge; von Flugzeugen beim Wasserschöpfen 1 sm Abstand halten. Wegen Erdrutschen an der Steilküste kann die Capitaneria di porto Ortona Küstenabschnitte sperren (Ord. 62/2024); der Inhalt der Verordnung ist nicht belegt (Stand 12/2026), die geltende Fassung beim Hafenamt erfragen.
 
 ### Ankern
 
