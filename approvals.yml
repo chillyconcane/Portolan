@@ -296,3 +296,59 @@ entries:
   by: chillyconcane
   commit: 24370a9f457277c81a59fc939079ea3a438e3f88
   note: content_sha256=473491697a5e3be9cea6bf110662968ecdc443fd45ae3fc5b2a3ca7ff954ce55
+- kind: section
+  id: sec-02-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:40:00+00:00'
+  by: chat
+  commit: b4829b5472c1a85cad9807e64afd5f81723724c2
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:40:00+00:00'
+  by: chat
+  commit: b4829b5472c1a85cad9807e64afd5f81723724c2
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T13:40:00+00:00'
+  by: chat
+  commit: b4829b5472c1a85cad9807e64afd5f81723724c2
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:40:00+00:00'
+  by: chat
+  commit: b4829b5472c1a85cad9807e64afd5f81723724c2
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: revoked
+  at: '2026-12-25T13:40:00+00:00'
+  by: chat
+  commit: b4829b5472c1a85cad9807e64afd5f81723724c2
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T13:40:00+00:00'
+  by: chat
+  commit: b4829b5472c1a85cad9807e64afd5f81723724c2
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+- kind: chapter
+  id: ch-03-stroemung-gezeiten-und-seegang
+  action: revoked
+  at: '2026-12-25T13:40:00+00:00'
+  by: chat
+  commit: b4829b5472c1a85cad9807e64afd5f81723724c2
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+- kind: writing
+  id: sec-06-03-wasserflugzeuge
+  action: granted
+  at: '2026-12-25T13:40:00+00:00'
+  by: chat
+  commit: b4829b5472c1a85cad9807e64afd5f81723724c2
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026).'
