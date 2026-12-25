@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Von Cap Matifou bis Dellys
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Von Cap Matifou bis Dellys
 
@@ -32,7 +32,15 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ### Gesperrte Küstenzone
 
-Algerien hat 1996 die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste zwischen 3°15'E und 4°10'E vorübergehend ausgesetzt; die Aussetzung war im Dezember 2019 noch in Kraft, ein Ende ist nicht bekannt (Stand 2026). Eine aktuelle NAVAREA-III-Warnung oder algerische Bekanntmachung dazu fand die Suche am 24.12.2026 nicht; Geltung für Yachten und die Längengrenze des Korridors nach Zemmouri (in der Quelle nur 3°33,5'E) sind nicht belegt (Stand 12/2026). Schiffe, die die Häfen in diesem Abschnitt anlaufen oder verlassen, halten sich an festgelegte Nord-Süd-Korridore: nach Zemmouri ab 3°33,5'E, nach Dellys zwischen 3°54,8'E und 3°55,8'E, auf das grüne Hafenfeuer ausgerichtet, und nach Pointe Tigzirt zwischen 4°07,8'E und 4°08,6'E.
+Algerien hat 1996 die Durchfahrt durch seine Hoheitsgewässer bis 10 sm vor der Küste zwischen 3°15'E und 4°10'E vorübergehend ausgesetzt.
+
+Schiffe, die die Häfen in diesem Abschnitt anlaufen oder verlassen, halten sich an festgelegte Nord-Süd-Korridore:
+
+- nach Zemmouri ab 3°33,5'E,
+- nach Dellys zwischen 3°54,8'E und 3°55,8'E, auf das grüne Hafenfeuer ausgerichtet,
+- nach Pointe Tigzirt zwischen 4°07,8'E und 4°08,6'E.
+
+Die Aussetzung war im Dezember 2019 noch in Kraft, ein Ende ist nicht bekannt. Eine aktuelle NAVAREA-III-Warnung oder algerische Bekanntmachung dazu ist nicht bekannt; ob die Sperre heute noch und auch für Yachten gilt und wo der Korridor nach Zemmouri im Osten endet (die Quelle nennt nur 3°33,5'E), ist nicht belegt (Stand 12/2026).
 
 #### Fischerei und Fischfarmen
 

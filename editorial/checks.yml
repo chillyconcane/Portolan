@@ -113,3 +113,105 @@ checks:
     sec-06-02-bis-zur-grenze: sha256:bca9225eca511d4f
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 4
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  - sec-02-01-ueberblick
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+  - sec-03-01-ueberblick
+  - sec-03-02-djen-djen
+  - sec-04-01-ueberblick
+  - sec-04-02-skikda-und-port-methanier
+  - sec-05-01-ueberblick
+  - sec-05-02-hafen-und-datierte-tiefen
+  - sec-06-01-ueberblick
+  - sec-06-02-bis-zur-grenze
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 878a21ccf6fc003a711e816938807ec0d215205e
+  digests:
+    sec-01-01-ueberblick: sha256:03ab9dbb39eb1906
+    sec-01-02-azeffoun-und-die-felsige-kueste: sha256:b10c887ea412a7eb
+    sec-02-01-ueberblick: sha256:fc79f751b0b61060
+    sec-02-02-bejaia-reede-hafen-und-schwell: sha256:7867e87113e3e9b0
+    sec-03-01-ueberblick: sha256:5179b4d9faa320fa
+    sec-03-02-djen-djen: sha256:5f75b87a4d796828
+    sec-04-01-ueberblick: sha256:5a9b917600b5cd26
+    sec-04-02-skikda-und-port-methanier: sha256:fff00e4fbb6bf751
+    sec-05-01-ueberblick: sha256:de9ea8b95a950029
+    sec-05-02-hafen-und-datierte-tiefen: sha256:a7808c64990483dc
+    sec-06-01-ueberblick: sha256:8aa0bd97197d67b6
+    sec-06-02-bis-zur-grenze: sha256:8ef3edce58168dfa
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  - sec-02-01-ueberblick
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+  - sec-03-01-ueberblick
+  - sec-03-02-djen-djen
+  - sec-04-01-ueberblick
+  - sec-04-02-skikda-und-port-methanier
+  - sec-05-01-ueberblick
+  - sec-05-02-hafen-und-datierte-tiefen
+  - sec-06-01-ueberblick
+  - sec-06-02-bis-zur-grenze
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 878a21ccf6fc003a711e816938807ec0d215205e
+  digests:
+    sec-01-01-ueberblick: sha256:03ab9dbb39eb1906
+    sec-01-02-azeffoun-und-die-felsige-kueste: sha256:b10c887ea412a7eb
+    sec-02-01-ueberblick: sha256:fc79f751b0b61060
+    sec-02-02-bejaia-reede-hafen-und-schwell: sha256:7867e87113e3e9b0
+    sec-03-01-ueberblick: sha256:5179b4d9faa320fa
+    sec-03-02-djen-djen: sha256:5f75b87a4d796828
+    sec-04-01-ueberblick: sha256:5a9b917600b5cd26
+    sec-04-02-skikda-und-port-methanier: sha256:fff00e4fbb6bf751
+    sec-05-01-ueberblick: sha256:de9ea8b95a950029
+    sec-05-02-hafen-und-datierte-tiefen: sha256:a7808c64990483dc
+    sec-06-01-ueberblick: sha256:8aa0bd97197d67b6
+    sec-06-02-bis-zur-grenze: sha256:8ef3edce58168dfa
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-azeffoun-und-die-felsige-kueste
+  - sec-02-01-ueberblick
+  - sec-02-02-bejaia-reede-hafen-und-schwell
+  - sec-03-01-ueberblick
+  - sec-03-02-djen-djen
+  - sec-04-01-ueberblick
+  - sec-04-02-skikda-und-port-methanier
+  - sec-05-01-ueberblick
+  - sec-05-02-hafen-und-datierte-tiefen
+  - sec-06-01-ueberblick
+  - sec-06-02-bis-zur-grenze
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 878a21ccf6fc003a711e816938807ec0d215205e
+  digests:
+    sec-01-01-ueberblick: sha256:03ab9dbb39eb1906
+    sec-01-02-azeffoun-und-die-felsige-kueste: sha256:b10c887ea412a7eb
+    sec-02-01-ueberblick: sha256:fc79f751b0b61060
+    sec-02-02-bejaia-reede-hafen-und-schwell: sha256:7867e87113e3e9b0
+    sec-03-01-ueberblick: sha256:5179b4d9faa320fa
+    sec-03-02-djen-djen: sha256:5f75b87a4d796828
+    sec-04-01-ueberblick: sha256:5a9b917600b5cd26
+    sec-04-02-skikda-und-port-methanier: sha256:fff00e4fbb6bf751
+    sec-05-01-ueberblick: sha256:de9ea8b95a950029
+    sec-05-02-hafen-und-datierte-tiefen: sha256:a7808c64990483dc
+    sec-06-01-ueberblick: sha256:8aa0bd97197d67b6
+    sec-06-02-bis-zur-grenze: sha256:8ef3edce58168dfa
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

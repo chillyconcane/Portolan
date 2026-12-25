@@ -2,11 +2,11 @@
 id: sec-04-02-skikda-und-port-methanier
 number: '4.2'
 title: Golfe de Stora, Skikda und Port Méthanier
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Golfe de Stora, Skikda und Port Méthanier
 
@@ -36,7 +36,7 @@ Pointe Esrah (Pointe Asra), 4,5 sm östlich von Ras Bibi, ist von Inselchen ges�
 
 Die 48 m hohe Île Sridgina (Île Srijina), 0,3 sm nordöstlich von Cap d'Akmès, ist von Felsen und Untiefen umgeben und trägt nahe ihrer Mitte ein Feuer. Cap Est liegt 0,9 sm südsüdöstlich von Cap d'Akmès; dicht nordöstlich davon liegt die 31 m hohe Île du Lion mit einem kleinen Inselchen daneben, ebenfalls befeuert. Der weniger als 1 m hohe Rocher du Lazaret liegt etwa 0,1 sm vor der Küste, 0,5 sm südlich von Cap Est.
 
-Feuer (alle Stand 2025): Île Sridgina Fl.R 5 s, Feuerhöhe 54 m, Tragweite 8 sm, weißer quadratischer Turm mit roter Spitze und weißem Wohnhaus, Notfeuer; Île du Lion Fl.G 5 s, Feuerhöhe 24 m, Tragweite 10 sm, weißer quadratischer Turm.
+Feuer (alle Stand 2025): Île Sridgina Fl.R 5 s, Feuerhöhe 54 m, Tragweite 8 sm, weißer quadratischer Turm mit roter Spitze und weißem Wohnhaus, Notfeuer, nach Pub. 113 zeitweise gelöscht (Meldung 2025); Île du Lion Fl.G 5 s, Feuerhöhe 24 m, Tragweite 10 sm, weißer quadratischer Turm.
 
 ### Stora
 

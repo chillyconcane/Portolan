@@ -4,27 +4,39 @@ befunde:
   abschnitt: sec-01-02-azeffoun-und-die-felsige-kueste
   art: aufbau
   schweregrad: gering
-  befund: Die Absätze „Redaktionsstand“ und „Positionsangaben“ gelten für den ganzen Band, stehen aber nur am Ende von Abschnitt 1.2.
+  befund: Die Absätze „Redaktionsstand“ und „Positionsangaben“ gelten für den ganzen Band, stehen aber nur am Ende von Abschnitt
+    1.2.
   richtung: Im Bandvorspann bündeln und aus 1.2 entfernen (Q5.4).
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Bandweite Absätze aus 1.2 entfernt; sie stehen im Grundlagenband 1.2.'
 - id: b-002
   abschnitt: sec-06-02-bis-zur-grenze
   art: aufbau
   schweregrad: mittel
-  befund: 'Ausführlichkeit 6.2: strecken (klein). Jazirat Tabarqah ist nur mit Höhe, Burgruine, Damm und Feuer beschrieben; Pub. 131 (7.25) nennt zusätzlich die Steilküste im Norden, das flache Südende mit Ruinen, das Feuerbauwerk (8 m) auf der Burgruine und den versandeten kleinen Hafen an der Südwestseite. Die Hafenfeuer Tabarka 22152 (Fl.G 4 s) und 22156 (Fl.R 5 s) stehen im Band Tunesien.'
+  befund: 'Ausführlichkeit 6.2: strecken (klein). Jazirat Tabarqah ist nur mit Höhe, Burgruine, Damm und Feuer beschrieben;
+    Pub. 131 (7.25) nennt zusätzlich die Steilküste im Norden, das flache Südende mit Ruinen, das Feuerbauwerk (8 m) auf der
+    Burgruine und den versandeten kleinen Hafen an der Südwestseite. Die Hafenfeuer Tabarka 22152 (Fl.G 4 s) und 22156 (Fl.R
+    5 s) stehen im Band Tunesien.'
   richtung: Belegbare Inselangaben ergänzen, nie Fülltext; Hafenfeuer mit dem Band Tunesien abstimmen (Q5.4).
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Jazirat Tabarqah nach Pub. 131 Abschn. 7.25 ergänzt; Hafen Tabarka mit Verweis auf den Band Tunesien
+    und Libyen.'
 - id: b-003
   abschnitt: sec-05-02-hafen-und-datierte-tiefen
   art: aufbau
   schweregrad: gering
-  befund: Die Abschnitts-ID verspricht „datierte Tiefen“; im Text tragen nur die Feuer „Stand 2025“, die Tiefen und Kailängen des Hafens (4 bis 13 m, rund 4000 m Kai) sind nicht datiert.
+  befund: Die Abschnitts-ID verspricht „datierte Tiefen“; im Text tragen nur die Feuer „Stand 2025“, die Tiefen und Kailängen
+    des Hafens (4 bis 13 m, rund 4000 m Kai) sind nicht datiert.
   richtung: Stand der Seehandbuchangaben (Pub. 131, Ausgabe 2025) im Absatz „Hafen“ nennen (Q5.4).
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Stand der Hafenangaben (Pub. 131, 19. Aufl. 2025) im Absatz Hafen genannt.'
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: aufbau
   schweregrad: gering
-  befund: Der erste Absatz „Gesperrte Küstenzone“ verbindet Regel, Geltungsstand und drei Korridorangaben in einem langen Absatz.
+  befund: Der erste Absatz „Gesperrte Küstenzone“ verbindet Regel, Geltungsstand und drei Korridorangaben in einem langen
+    Absatz.
   richtung: In Regel, Korridore und Hinweis zum Stand gliedern; Inhalt unverändert (Q5.4).
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Absatz in Regel, Korridore (Liste) und Stand gegliedert, Inhalt unverändert; Rechercheweg-Formulierung
+    entfernt.'

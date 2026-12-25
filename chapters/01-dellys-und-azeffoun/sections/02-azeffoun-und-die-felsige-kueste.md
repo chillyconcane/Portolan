@@ -2,11 +2,11 @@
 id: sec-01-02-azeffoun-und-die-felsige-kueste
 number: '1.2'
 title: Tigzirt, Azeffoun und Cap Corbelin
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Tigzirt, Azeffoun und Cap Corbelin
 
@@ -54,8 +54,4 @@ Feuer (Stand 2025): Azeffoun, Molenkopf Fl.R 2 s, Feuerhöhe 6 m; ein weiteres F
 
 Das rötlich-gelbe, markante Cap Corbelin ist das Nordwestende eines bergigen Vorsprungs. Weil das Land östlich davon sehr niedrig ist, scheint von See dort eine tiefe Bucht zu liegen. Der 1278 m hohe Tamgout, 5,5 sm südlich des Kaps, ist von See sehr auffällig.
 
-Feuer (Stand 2025): Cap Corbelin Fl(2+1)WR 15 s, Feuerhöhe 42 m, Tragweite weiß 17 sm, rot 14 sm, runder Turm, rot 001,5°–104,5°, unter 266° verdeckt, zeitweise gelöscht.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Feuer (Stand 2025): Cap Corbelin Fl(2+1)WR 15 s, Feuerhöhe 42 m, Tragweite weiß 17 sm, rot 14 sm, runder Turm, rot 001,5°–104,5°, unter 266° verdeckt, nach Pub. 113 zeitweise gelöscht (Meldung 2022).

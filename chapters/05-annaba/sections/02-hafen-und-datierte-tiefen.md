@@ -2,11 +2,11 @@
 id: sec-05-02-hafen-und-datierte-tiefen
 number: '5.2'
 title: Golfe d'Annaba und Hafen Annaba
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Golfe d'Annaba und Hafen Annaba
 
@@ -16,7 +16,7 @@ Der Abschnitt beschreibt Ras el Hamra, den Golf von Annaba mit Flussmündungen u
 
 ## Kurzbeschreibung
 
-Ras el Hamra mit Feuer und Signalstation, Golf zwischen Ras el Hamra und Cap Rosa, Oued Seybouse mit wechselnden Tiefen, Oued Mafragh, Felsen 20 m, Kliffküste bis Cap Rosa, Annaba mit drei Becken, Kais 4 bis 13 m, Fort Génois, Basilika Saint-Augustin, Lotsenpflicht über 100 BRZ, Verkehrstrennung, Reede 20 bis 45 m, Felsen 13 und 8 m, Wrack, Kabelreste, Feuer.
+Ras el Hamra mit Feuer und Signalstation, Golf zwischen Ras el Hamra und Cap Rosa, Oued Seybouse mit wechselnden Tiefen, Oued Mafragh, Felsen 20 m, Kliffküste bis Cap Rosa, Annaba mit drei Becken, Kais 4 bis 13 m, Fort Génois, Basilika Saint-Augustin, Lotsenpflicht ab 100 BRZ, Verkehrstrennung, Reede 20 bis 45 m, Felsen 13 und 8 m, Wrack, Kabelreste, Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -50,7 +50,7 @@ Der Hafen Annaba liegt an der Westseite des Golfs, 4 sm südlich von Ras el Hamr
 
 #### Hafen
 
-Zwei Wellenbrecher, die Jetée du Lion und die Jetée Sud (Quai Sud), schützen den Hafen mit seinen drei Becken. An insgesamt rund 4000 m Handelskai sind 4 bis 13 m Wassertiefe, dazu kommen drei Tankerliegeplätze mit 7 bis 13 m. Schiffe bis 250 m Länge und 11,5 m Tiefgang, Tanker bis 11,9 m können einlaufen.
+Zwei Wellenbrecher, die Jetée du Lion und die Jetée Sud (Quai Sud), schützen den Hafen mit seinen drei Becken. Nach Pub. 131 (19. Auflage 2025) sind an insgesamt rund 4000 m Handelskai 4 bis 13 m Wassertiefe, dazu kommen drei Tankerliegeplätze mit 7 bis 13 m. Schiffe bis 250 m Länge und 11,5 m Tiefgang, Tanker bis 11,9 m können einlaufen. Neuere Tiefenangaben sind nicht belegt; die aktuellen Tiefen sind vor dem Einlaufen bei der Hafenbehörde zu erfragen.
 
 #### Landmarken
 
@@ -58,7 +58,7 @@ Fort Génois steht auf einer runden Spitze 1 sm südsüdwestlich des Feuers von 
 
 #### Lotsen und Verkehr
 
-Für Schiffe über 100 BRZ besteht Lotsenpflicht. Die Lotsen sind auf UKW-Kanal 14 erreichbar und kommen meist etwa 0,5 sm östlich der Einfahrt auf 36°54,3'N, 7°48,0'E an Bord; bei starkem Ostwind ist das Übersteigen schwierig. Die Ankunftszeit geht über Annaba (7TB). Für Annaba und seine Ansteuerung gelten besondere Vorschriften, die bei Ankunft erhältlich sind. In der Ansteuerung ist ein nicht von der IMO angenommenes Verkehrstrennungsgebiet eingerichtet, für das die Grundsätze von Regel 10 der Kollisionsverhütungsregeln gelten.
+Für Schiffe ab 100 BRZ besteht Lotsenpflicht. Die Lotsen sind auf UKW-Kanal 14 erreichbar und kommen meist etwa 0,5 sm östlich der Einfahrt auf 36°54,3'N, 7°48,0'E an Bord; bei starkem Ostwind ist das Übersteigen schwierig. Die Ankunftszeit geht über Annaba (7TB). Für Annaba und seine Ansteuerung gelten besondere Vorschriften, die bei Ankunft erhältlich sind. In der Ansteuerung ist ein nicht von der IMO angenommenes Verkehrstrennungsgebiet eingerichtet, für das die Grundsätze von Regel 10 der Kollisionsverhütungsregeln gelten.
 
 #### Reede
 

@@ -2,11 +2,11 @@
 id: sec-02-02-bejaia-reede-hafen-und-schwell
 number: '2.2'
 title: 'Béjaïa: Hafen, Reede und Schwell'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Béjaïa: Hafen, Reede und Schwell
 
@@ -44,7 +44,7 @@ Der Marabout von Sidi Yahia, ein auffälliges Gebäude mit einem Schornstein am 
 
 #### Lotsen und Anmeldung
 
-Lotsenpflicht besteht. Tanker melden ihre Ankunftszeit mindestens 48 und 24 Stunden vorher über Alger (7TA) an Sonatrach Béjaïa und berichtigen sie, wenn sie um mehr als eine Stunde abweicht. Andere Schiffe melden sich 6 Stunden vorher, bei Ankunft in der Nacht 12 Stunden. Die Lotsen kommen meist etwa 1 sm nordöstlich des Ostwellenbrechers auf 36°46'25"N, 5°07'47"E an Bord; sie stehen auch für Jijel zur Verfügung. Tanker mit Flüssiggas oder Raffinerieprodukten bewegen sich nachts nicht, Tanker über 80 000 tdw legen nachts nicht an; nächtliches Auslaufen ist erlaubt.
+Lotsenpflicht besteht. Tanker melden ihre Ankunftszeit mindestens 48 und 24 Stunden vorher über Alger (7TA) an Sonatrach Béjaïa und berichtigen sie, wenn sie um mehr als eine Stunde abweicht. Andere Schiffe melden sich 6 Stunden vorher, bei Ankunft in der Nacht 12 Stunden. Die Lotsen kommen meist etwa 1 sm nordöstlich des Ostwellenbrechers auf 36°46'25"N, 5°07'47"E an Bord; sie stehen auch für Jijel zur Verfügung. Tanker mit Flüssiggas oder Raffinerieprodukten bewegen sich nachts nicht, Tanker ab 80 000 tdw legen nachts nicht an; nächtliches Auslaufen ist erlaubt.
 
 #### Reede
 
