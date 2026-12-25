@@ -2,11 +2,11 @@
 id: sec-03-02-haefen-und-aeussere-ankerstellen
 number: '3.2'
 title: Häfen und äußere Ankerstellen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Häfen und äußere Ankerstellen
 
