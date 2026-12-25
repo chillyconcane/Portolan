@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 5 des Quellbands buch/italiens-ostkueste.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: "Revierband der Serie Adria: Golf von Venedig."
+  description: "Die Küste am Golf von Venedig vom Po-Delta bis Lignano: Porto di Volano, die Sacca di Goro und die Mündungsarme des Po bis zur Brenta, Chioggia mit den Zufahrten zur Lagune, Venedig über die Einfahrt von Lido und die Kanäle zur Stadt, die Lagune mit Porto di Malamocco und ihren Fahrregeln, dazu Caorle, Falconera, Baseleghe und Lignano. Mit Ansteuerung, Liegeplätzen, Geschwindigkeitsgrenzen, Wasserständen und Sperrgebieten; veränderliche Angaben tragen ihren Stand."
   target_audience: 'Skipper, die einen Törn an der italienischen Adriaküste und im Golf von Tarent selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
