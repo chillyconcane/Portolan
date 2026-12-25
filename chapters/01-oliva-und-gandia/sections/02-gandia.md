@@ -2,11 +2,11 @@
 id: sec-01-02-gandia
 number: '1.2'
 title: Gandia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Gandia
 

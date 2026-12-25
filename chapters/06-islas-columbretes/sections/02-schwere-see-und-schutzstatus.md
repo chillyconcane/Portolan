@@ -2,11 +2,11 @@
 id: sec-06-02-schwere-see-und-schutzstatus
 number: '6.2'
 title: Placer de la Barra Alta, Seegang und Schutzgebiet
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Placer de la Barra Alta, Seegang und Schutzgebiet
 

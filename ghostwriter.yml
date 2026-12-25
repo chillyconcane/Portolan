@@ -84,7 +84,7 @@ structure:
     public: true
     title: Oliva und Gandia
     path: chapters/01-oliva-und-gandia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Cullera
     path: chapters/02-cullera
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Valencia
     path: chapters/03-valencia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Sagunto
     path: chapters/04-sagunto
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Burriana und Castellón
     path: chapters/05-burriana-und-castellon
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -154,7 +154,7 @@ structure:
     public: true
     title: Islas Columbretes
     path: chapters/06-islas-columbretes
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false

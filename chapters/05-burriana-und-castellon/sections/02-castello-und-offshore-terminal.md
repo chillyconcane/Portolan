@@ -2,11 +2,11 @@
 id: sec-05-02-castello-und-offshore-terminal
 number: '5.2'
 title: Ölterminal und El Grau de Castelló
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Ölterminal und El Grau de Castelló
 

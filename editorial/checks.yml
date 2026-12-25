@@ -1,0 +1,108 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gandia
+  - sec-02-01-ueberblick
+  - sec-02-02-bis-zur-albufera
+  - sec-03-01-ueberblick
+  - sec-03-02-niedrige-kueste-und-stromversatz
+  - sec-04-01-ueberblick
+  - sec-04-02-cap-canet-und-la-llosa
+  - sec-05-01-ueberblick
+  - sec-05-02-castello-und-offshore-terminal
+  - sec-06-01-ueberblick
+  - sec-06-02-schwere-see-und-schutzstatus
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 4c479a9e3ad219414864e09368b66c442dc773d1
+  digests:
+    sec-01-01-ueberblick: sha256:f8e72d8d09f9f071
+    sec-01-02-gandia: sha256:d0c0a485a34b44a2
+    sec-02-01-ueberblick: sha256:c2c9ea4ba5cf128a
+    sec-02-02-bis-zur-albufera: sha256:186a605d8791dade
+    sec-03-01-ueberblick: sha256:a6943dbb29a295a6
+    sec-03-02-niedrige-kueste-und-stromversatz: sha256:2423e408d028745f
+    sec-04-01-ueberblick: sha256:38aecc9e1568618b
+    sec-04-02-cap-canet-und-la-llosa: sha256:5abc2ce56f390397
+    sec-05-01-ueberblick: sha256:ed476d919f440477
+    sec-05-02-castello-und-offshore-terminal: sha256:ec480433238bf365
+    sec-06-01-ueberblick: sha256:405567d7344a9bf1
+    sec-06-02-schwere-see-und-schutzstatus: sha256:b7ace748275d8452
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gandia
+  - sec-02-01-ueberblick
+  - sec-02-02-bis-zur-albufera
+  - sec-03-01-ueberblick
+  - sec-03-02-niedrige-kueste-und-stromversatz
+  - sec-04-01-ueberblick
+  - sec-04-02-cap-canet-und-la-llosa
+  - sec-05-01-ueberblick
+  - sec-05-02-castello-und-offshore-terminal
+  - sec-06-01-ueberblick
+  - sec-06-02-schwere-see-und-schutzstatus
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 4c479a9e3ad219414864e09368b66c442dc773d1
+  digests:
+    sec-01-01-ueberblick: sha256:f8e72d8d09f9f071
+    sec-01-02-gandia: sha256:d0c0a485a34b44a2
+    sec-02-01-ueberblick: sha256:c2c9ea4ba5cf128a
+    sec-02-02-bis-zur-albufera: sha256:186a605d8791dade
+    sec-03-01-ueberblick: sha256:a6943dbb29a295a6
+    sec-03-02-niedrige-kueste-und-stromversatz: sha256:2423e408d028745f
+    sec-04-01-ueberblick: sha256:38aecc9e1568618b
+    sec-04-02-cap-canet-und-la-llosa: sha256:5abc2ce56f390397
+    sec-05-01-ueberblick: sha256:ed476d919f440477
+    sec-05-02-castello-und-offshore-terminal: sha256:ec480433238bf365
+    sec-06-01-ueberblick: sha256:405567d7344a9bf1
+    sec-06-02-schwere-see-und-schutzstatus: sha256:b7ace748275d8452
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gandia
+  - sec-02-01-ueberblick
+  - sec-02-02-bis-zur-albufera
+  - sec-03-01-ueberblick
+  - sec-03-02-niedrige-kueste-und-stromversatz
+  - sec-04-01-ueberblick
+  - sec-04-02-cap-canet-und-la-llosa
+  - sec-05-01-ueberblick
+  - sec-05-02-castello-und-offshore-terminal
+  - sec-06-01-ueberblick
+  - sec-06-02-schwere-see-und-schutzstatus
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 4c479a9e3ad219414864e09368b66c442dc773d1
+  digests:
+    sec-01-01-ueberblick: sha256:f8e72d8d09f9f071
+    sec-01-02-gandia: sha256:d0c0a485a34b44a2
+    sec-02-01-ueberblick: sha256:c2c9ea4ba5cf128a
+    sec-02-02-bis-zur-albufera: sha256:186a605d8791dade
+    sec-03-01-ueberblick: sha256:a6943dbb29a295a6
+    sec-03-02-niedrige-kueste-und-stromversatz: sha256:2423e408d028745f
+    sec-04-01-ueberblick: sha256:38aecc9e1568618b
+    sec-04-02-cap-canet-und-la-llosa: sha256:5abc2ce56f390397
+    sec-05-01-ueberblick: sha256:ed476d919f440477
+    sec-05-02-castello-und-offshore-terminal: sha256:ec480433238bf365
+    sec-06-01-ueberblick: sha256:405567d7344a9bf1
+    sec-06-02-schwere-see-und-schutzstatus: sha256:b7ace748275d8452
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
