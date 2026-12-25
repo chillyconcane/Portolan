@@ -6,7 +6,7 @@
 |---|---|---|
 | 5.1 | Peristera und die südlichen Gefahren | `revision` |
 | 5.2 | Kyra Panagia, Gioura und Psathoura | `revision` |
-| 5.3 | Schutzgebiet und damaliges Meidegebiet | `revision` |
+| 5.3 | Schutzgebiet und Meidegebiet | `revision` |
 
 ## Kapitelstatus
 

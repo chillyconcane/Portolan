@@ -8,7 +8,8 @@ befunde:
     Formalitäten; nur Pub. 132/List of Lights verarbeitet, Betreiber- und Hafenangaben in Q7.2 nicht gefunden.'
   richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie
     Fülltext; danach erneut Strukturlektorat.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“. Pub. 132 (2026) und Pub. 113 (2025) ausgewertet; Betreiber- und Hafenamtsangaben fanden Q7.2 (24.12.2026) und eine Nachsuche am 25.12.2026 nicht, nur widersprüchliche Revierportale (Liegeplatzzahl, UKW-Kanal) ohne Datum, nicht übernommen. Liegeplätze im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: aufbau
@@ -17,7 +18,8 @@ befunde:
     Formalitäten; nur Pub. 132/List of Lights verarbeitet, Betreiber- und Hafenangaben in Q7.2 nicht gefunden.'
   richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie
     Fülltext; danach erneut Strukturlektorat.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“. Pub. 132 (2026) und Pub. 113 (2025) ausgewertet; Betreiber- und Hafenamtsangaben fanden Q7.2 (24.12.2026) und eine Nachsuche am 25.12.2026 nicht, nur widersprüchliche Revierportale (Liegeplatzzahl, UKW-Kanal) ohne Datum, nicht übernommen. Liegeplätze im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: aufbau
@@ -26,7 +28,8 @@ befunde:
     Versorgung und Formalitäten; nur Pub. 132/List of Lights verarbeitet, Betreiber- und Hafenangaben in Q7.2 nicht gefunden.'
   richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie
     Fülltext; danach erneut Strukturlektorat.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“. Pub. 132 (2026) und Pub. 113 (2025) ausgewertet; Betreiber- und Hafenamtsangaben fanden Q7.2 (24.12.2026) und eine Nachsuche am 25.12.2026 nicht, nur widersprüchliche Revierportale (Liegeplatzzahl, UKW-Kanal) ohne Datum, nicht übernommen. Liegeplätze im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-004
   abschnitt: sec-04-02-patitiri-und-nationalpark
   art: aufbau
@@ -35,7 +38,8 @@ befunde:
     Formalitäten; nur Pub. 132/List of Lights verarbeitet, Betreiber- und Hafenangaben in Q7.2 nicht gefunden.'
   richtung: 'Für Q7.4 (Opus): belegbare Angaben aus Betreiber-, Hafenbehörden- und Marinaverzeichnisquellen ergänzen, nie
     Fülltext; danach erneut Strukturlektorat.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Ausführlichkeit „knapp, Quellen ausgeschöpft“. Pub. 132 (2026) und Pub. 113 (2025) ausgewertet; Betreiber- und Hafenamtsangaben fanden Q7.2 (24.12.2026) und eine Nachsuche am 25.12.2026 nicht, nur widersprüchliche Revierportale (Liegeplatzzahl, UKW-Kanal) ohne Datum, nicht übernommen. Liegeplätze im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 entschieden.'
 - id: b-005
   abschnitt: sec-01-02-skiathos-strasse-und-lefteris
   art: aufbau
@@ -84,7 +88,8 @@ befunde:
     geltend (Stand 2026), das Wort „damaliges“ legt Abgelaufenes nahe.'
   richtung: Titel angleichen oder im Text klarstellen, was „damals“ meint; die Abschnitts-ID enthält den Titel und bliebe
     gleich.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel auf „Schutzgebiet und Meidegebiet“ geändert; Abschnitts-ID bleibt.'
   frage: Soll der Titel „Schutzgebiet und Meidegebiet“ lauten?
   varianten:
   - Titel „Schutzgebiet und Meidegebiet“ (ID unverändert)

@@ -153,7 +153,7 @@ structure:
       path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura/sections/02-kyra-panagia-gioura-und-psathoura.md
     - id: sec-05-03-schutzgebiet-und-damaliges-meidegebiet
       public: false
-      title: Schutzgebiet und damaliges Meidegebiet
+      title: Schutzgebiet und Meidegebiet
       path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura/sections/03-schutzgebiet-und-damaliges-meidegebiet.md
   - id: ch-06-skantzoura
     public: true
