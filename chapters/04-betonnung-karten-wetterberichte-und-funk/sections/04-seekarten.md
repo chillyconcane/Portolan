@@ -2,11 +2,11 @@
 id: sec-04-04-seekarten
 number: '4.4'
 title: Seekarten
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.4 Seekarten
@@ -38,6 +38,6 @@ Amtliche Seekarten gibt das Istituto Idrografico della Marina (IIM) in Genua her
 | 324 | Archipel von La Maddalena, Ostblatt | 1:25 000 |
 | 325 | Archipel von La Maddalena, Westblatt | 1:25 000 |
 
-Dazu kommen Hafenpläne, etwa für La Maddalena und Cagliari. Die Nummern stammen aus einer automatischen Auswertung des Katalogs und sind vor dem Kauf im Katalog selbst zu prüfen. Für die Ostküste zwischen Olbia und Capo Carbonara und den Südwesten zwischen Capo Spartivento und Capo San Marco fehlen in der Liste die Blätter; sie sind im Katalog nachzuschlagen. Papierkarten verkauft das IIM in Genua und über seinen Internetladen; elektronische Seekarten (ENC) gibt es über zugelassene Händler, amtlicher Vertrieb ist IC-ENC (IIM, Catalogo generale). Berichtigt werden die Karten über die Nachrichten für Seefahrer des IIM (Avvisi ai naviganti). Eine Sportbootserie des IIM und ein eigenes Kartenangebot des Nationalparks La Maddalena waren nicht zu finden.
+Dazu kommen Hafenpläne, etwa für La Maddalena und Cagliari. Die Nummern vor dem Kauf im aktuellen Katalog prüfen. Die Blätter für die Ostküste zwischen Olbia und Capo Carbonara und für den Südwesten zwischen Capo Spartivento und Capo San Marco sind hier nicht belegt (Stand 12/2026); sie stehen im Katalog. Papierkarten verkauft das IIM in Genua und über seinen Internetladen; elektronische Seekarten (ENC) gibt es über zugelassene Händler, amtlicher Vertrieb ist IC-ENC (IIM, Catalogo generale). Berichtigt werden die Karten über die Nachrichten für Seefahrer des IIM (Avvisi ai naviganti). Eine Sportbootserie des IIM und ein eigenes Kartenangebot des Nationalparks La Maddalena sind nicht bekannt.
 
 Manches, was für Yachten wichtig ist, steht nur in der Seekarte und nicht im Text der Seehandbücher: die Grenzen der Sperr- und Schutzgebiete, die Trassen der Seekabel etwa im Golfo Spurlatta und vor Cagliari und die Großbojen vor Capo di San Marco. Für diese Stellen braucht man das Blatt im größten Maßstab. Zwischen Golfo Aranci und Arbatax sind örtliche magnetische Anomalien gemeldet worden; auf diesem Stück die Kompasskurse mit GPS oder Peilungen gegenprüfen.

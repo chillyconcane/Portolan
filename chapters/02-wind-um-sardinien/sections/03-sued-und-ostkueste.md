@@ -2,11 +2,11 @@
 id: sec-02-03-sued-und-ostkueste
 number: '2.3'
 title: Süd- und Ostküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Süd- und Ostküste
@@ -31,7 +31,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Im Golfo di Cagliari wehen vor allem West und Ostnordost. Beide können plötzlich zu einem heftigen Sturm auffrischen, der bis zu drei Tage anhält; der West nimmt bei fallendem, der Ostnordost bei steigendem Barometer zu. In Cagliari selbst sind Winde aus SE selten; ablandige Winde kommen häufiger und heftiger. Südost wirft auf der Reede Seegang auf, der als Dünung in Teile des Hafens läuft. Eine Wolkenbank über den Bergen deutet auf Wind aus dem Südostquadranten, verstreute Haufenwolken deuten auf Nordwest. In Sant'Antioco wechseln außerhalb des Winters die Richtungen; Scirocco aus SE bringt dort zuweilen Dunst. Vor Portovesme wehen vor allem NW, SSE und SSW.
 
-**Ostküste.** An der Küste der Ogliastra zwischen Capo di Monte Santu und Arbatax setzen Winde aus NW und NE plötzlich ein und wehen sehr heftig, oft vier bis fünf Tage lang. Vorher legen sich weißliche Wolken auf den Gipfel des Monte Santo. Auch Südwest erreicht dort große Stärke; er kündigt sich durch tiefe Wolken an den Berghängen der Ogliastra an. Bei diesen Winden wird die See rasch grob, und auch in den Häfen liegen Schiffe dann gefährdet. Im Sommer herrschen schwache Winde aus SE, denen dichter Dunst über dem ganzen Südostquadranten vorausgeht. Weiter nördlich kommen bei starkem Nordwest heftige Fallböen vom Capo Figari in den Golfo degli Aranci herab.
+**Ostküste.** An der Küste der Ogliastra zwischen Capo di Monte Santu und Arbatax setzen Winde aus NW und NE plötzlich ein und wehen sehr heftig, oft vier bis fünf Tage lang. Vorher legen sich weißliche Wolken auf den Gipfel des Monte Santo. Auch Südwest erreicht dort große Stärke; er kündigt sich durch tiefe Wolken an den Berghängen der Ogliastra an. Bei diesen Winden wird die See rasch grob, und auch in den Häfen liegen Schiffe dann gefährdet. Im Sommer herrschen schwache Winde aus SE, denen dichter Dunst über dem ganzen Südostquadranten vorausgeht. Weiter nördlich kommen bei starkem Nordwest heftige Fallböen vom Capo Figari in den Golfo degli Aranci herab. Ob im Golf von Orosei eigene Fallwinde auftreten, ist nicht belegt (Stand 12/2026).
 
 **Scirocco.** Der Scirocco ist ein warmer Wind aus S bis SE, der einem Tief vorausgeht, das über das südliche Mittelmeer oder Nordafrika nach E zieht. Über dem Meer nimmt er viel Feuchtigkeit auf und bringt weiter nördlich Dunst, Nebel und Regen. Am häufigsten und stärksten weht er im späten Frühjahr und im Herbst, im Sommer selten.
 
