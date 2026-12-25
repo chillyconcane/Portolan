@@ -20,13 +20,15 @@ Tiefer Golf zwischen Stiliaria und Kap Elefthera; Kap Elefthera 182 m mit Inselc
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Ausbau 25.12.2026 (A14.3):** Golf von Ierissos um Ankermöglichkeiten und Verweise auf die Stiliaria-Inseln (5.2) und Stratoni (6.2) ergänzt; Nea Rodha um Position, Feuerbauwerk und Lage zu Ierissos (Entfernung aus amtlichen Positionen gerechnet). Feuerprüfung: Westmolenfeuer Ierissos laut Feuerliste zeitweise gelöscht (Meldung 2023), im Text vermerkt. Zufahrt, Tiefen und Liegeplätze von Nea Rodha nennt keine amtliche Quelle. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) 17.10, PDF-S. 267; Feuer List of Lights Pub. 113, Ausgabe Nov. 2025 (`src-nga-pub113-2025`) Nr. 16700, 16704, 16706, 16707, 16707.5. Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.10, S. 267. Feuer Pub. 113 (Nov. 2025) Nr. 16700, 16706, 16707, 16707.5. Keine Freigabe.
 
 ## Manuskript
 
 ### Golf von Ierissos
 
-Der tiefe Golf von Ierissos (40°28′N 23°56′E) öffnet sich zwischen den Stiliaria-Inseln und Kap Elefthera, 6 sm nordwestlich.
+Der tiefe Golf von Ierissos (40°28′N 23°56′E) öffnet sich zwischen den Stiliaria-Inseln und Kap Elefthera, 6 sm nordwestlich. Das befeuerte nördliche Stiliaria-Inselchen markiert die Südostseite des Eingangs (siehe 5.2). Geankert wird vor Ierissos und in der Bucht Plati; im Nordwestteil liegt der Erzhafen Stratoni (siehe 6.2).
 
 ### Elefthera
 
@@ -38,8 +40,8 @@ Die kleine Bucht Plati öffnet sich dicht innerhalb des südöstlichen Golfeinga
 
 ### Nea Rodha
 
-Nea Rodha im Südteil des Golfs hat einen Bootshafen; sein Feuer zeigt Fl.R 2 s, 9 m, 3 sm (Stand 2025).
+Nea Rodha im Südteil des Golfs, rund 2 sm ostsüdöstlich von Ierissos, hat einen Bootshafen. Sein Feuer steht auf einem Gittermast mit Galerie (40°23′N 23°56′E) und zeigt Fl.R 2 s, 9 m, 3 sm (Stand 2025).
 
 ### Ierissos
 
-Der Ferienort Ierissos im Südwestteil des Golfs hat einen kleinen Hafen; die Molenköpfe zeigen Fl.R 3 s im Osten und Fl.G 3 s im Westen, je 7 m und 3 sm (Stand 2025). Rund 0,4 sm vor dem Ort ankert man auf 27 m Sand mit gutem Halt. Zuständig ist das Hafenamt der Küstenwache in Ierissos. Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
+Der Ferienort Ierissos im Südwestteil des Golfs hat einen kleinen Hafen; die Molenköpfe zeigen Fl.R 3 s im Osten und Fl.G 3 s im Westen, je 7 m und 3 sm; das Feuer der Westmole war 2023 zeitweise gelöscht gemeldet (Stand 2025). Rund 0,4 sm vor dem Ort ankert man auf 27 m Sand mit gutem Halt. Zuständig ist das Hafenamt der Küstenwache in Ierissos. Tiefen und Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).

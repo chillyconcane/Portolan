@@ -20,13 +20,15 @@ Befeuertes Inselchen vor Kap Papadia; Toroni als kleiner Einschnitt für ortskun
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Ausbau 25.12.2026 (A14.3):** Kap Papadia um Position und Sektoren ergänzt (gegen die Feuerliste gelesen: weiß 269°–138°, rot bis 168°); Spalathronisia ohne eigenes Feuer. Toroni unverändert: Golftiefe und Stromangabe stehen schon in 1.2, Grund, Schutz und Versorgung nennt keine amtliche Quelle. Namensfalle: Pub. 113 Nr. 15300 „Spalathronisi“ liegt im Saronischen Golf und ist ein anderer Ort. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) 17.8, PDF-S. 266; Feuer List of Lights Pub. 113, Ausgabe Nov. 2025 (`src-nga-pub113-2025`) Nr. 16660. Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.8, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16656, 16660. Keine Freigabe.
 
 ## Manuskript
 
 ### Kap Papadia
 
-Kap Papadia, 6,7 sm nordwestlich von Kap Ambelos, ist die Südspitze einer kleinen Halbinsel. Dicht vor dem Kap liegt ein Inselchen mit einem Sektorenfeuer, Fl.WR 3 s, 7 m, 5/3 sm (Stand 2025).
+Kap Papadia, 6,7 sm nordwestlich von Kap Ambelos, ist die Südspitze einer kleinen Halbinsel. Dicht vor dem Kap liegt ein Inselchen mit einem Sektorenfeuer auf einem Gittermast (40°00′N 23°49′E), Fl.WR 3 s, 7 m, 5/3 sm; weiß von 269° über Nord bis 138°, rot von 138° bis 168° (Stand 2025).
 
 ### Toroni
 
@@ -34,7 +36,7 @@ Die kleine Bucht von Toroni öffnet sich dicht östlich von Kap Papadia und gibt
 
 ### Spalathronisia
 
-Die drei Inselchen der Spalathronisia liegen 1 sm nordwestlich des Feuers von Kap Papadia, bis 0,5 sm vor der Küste.
+Die drei Inselchen der Spalathronisia liegen 1 sm nordwestlich des Feuers von Kap Papadia, bis 0,5 sm vor der Küste. Eigene Feuer sind für die Inselchen nicht verzeichnet.
 
 ### Kap Kastro
 
