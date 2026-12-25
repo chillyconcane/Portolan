@@ -1,0 +1,51 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 2fc908305c736c617643ebfc853cdce9f1f8e6e6
+  digests:
+    sec-01-01-ueberblick: sha256:a28e95c2dda5306a
+    sec-02-01-ueberblick: sha256:fd658ff3fd169253
+    sec-03-01-ueberblick: sha256:94600234c5f9ca31
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 2fc908305c736c617643ebfc853cdce9f1f8e6e6
+  digests:
+    sec-01-01-ueberblick: sha256:a28e95c2dda5306a
+    sec-02-01-ueberblick: sha256:fd658ff3fd169253
+    sec-03-01-ueberblick: sha256:94600234c5f9ca31
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 2fc908305c736c617643ebfc853cdce9f1f8e6e6
+  digests:
+    sec-01-01-ueberblick: sha256:a28e95c2dda5306a
+    sec-02-01-ueberblick: sha256:fd658ff3fd169253
+    sec-03-01-ueberblick: sha256:94600234c5f9ca31
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
