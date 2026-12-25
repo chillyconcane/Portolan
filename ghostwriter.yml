@@ -84,7 +84,7 @@ structure:
     public: true
     title: Portoferraio
     path: chapters/01-portoferraio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: 'Ostküste: Cavo und Rio Marina'
     path: chapters/02-ostkueste-cavo-und-rio-marina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Porto Azzurro
     path: chapters/03-porto-azzurro
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Südküste und Marina di Campo
     path: chapters/04-suedkueste-und-marina-di-campo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -124,7 +124,7 @@ structure:
     public: true
     title: Westküste und Marciana Marina
     path: chapters/05-westkueste-und-marciana-marina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

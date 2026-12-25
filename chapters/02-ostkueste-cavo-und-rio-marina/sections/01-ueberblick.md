@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Cavo und Rio Marina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Cavo und Rio Marina
 
@@ -38,7 +38,7 @@ Das Kap bildet die Nordostspitze Elbas. 0,8 sm nördlich liegt eine abgesetzte S
 
 Der Ort liegt in einer kleinen Bucht südöstlich von Capo Castello. Am Pier für Fähren und kleine Fahrzeuge beträgt die Wassertiefe 2 bis 7 m.
 
-Feuer (alle Stand 2025): Nordmole Fl G 4s, Feuerhöhe 6 m, Tragweite 4 sm; Ostmole, Kopf der Pierverlängerung 2 F R vert., Feuerhöhe 11 m, Tragweite 3 sm.
+Feuer (alle Stand 2025): Nordmole Fl.G 4 s, Feuerhöhe 6 m, Tragweite 4 sm; Ostmole, Kopf der Pierverlängerung 2 F.R übereinander, Feuerhöhe 11 m, Tragweite 3 sm.
 
 ### Capo Pero und Vigneria
 
@@ -48,12 +48,8 @@ Capo Pero liegt 1,2 sm südöstlich von Cavo, ist steil und felsig und trägt ei
 
 Der kleine Hafen liegt am Fuß rötlicher Berge. Von ihm wird Eisenerz aus der Umgebung verschifft, außerdem legen örtliche Fähren an. 1 sm westlich liegt am Hang Rio nell'Elba; ein großes dreistöckiges Gebäude im Nordteil des Orts ist von See aus gut zu sehen. Eine Mole schützt den Hafen; er hat allgemein 6 m Wassertiefe und neigt zur Versandung. Vor dem Hafen ankert man auf 30 m über gut haltendem Schlamm.
 
-Feuer (alle Stand 2025): Wellenbrecherkopf Fl R 3s, Feuerhöhe 9 m, Tragweite 4 sm; Innenmole Fl G 3s, Feuerhöhe 8 m, Tragweite 4 sm.
+Feuer (alle Stand 2025): Wellenbrecherkopf Fl.R 3 s, Feuerhöhe 9 m, Tragweite 4 sm; Innenmole Fl.G 3 s, Feuerhöhe 8 m, Tragweite 4 sm.
 
 ### Ortano und Punta delle Canelle
 
 Capo Ortano, 1 sm südlich von Rio Marina, ist steil und felsig; 0,2 sm westsüdwestlich steht auf einer Hügelkuppe ein auffälliger Funkmast. Das 24 m hohe Isolotto d'Ortano liegt 1,5 sm südlich von Rio Marina, hat kahle Felsflanken und einen runden, grünen Gipfel und ist über einen Felsrücken mit der Küste verbunden. Punta delle Canelle (Capo d'Arco), 2,5 sm südlich von Rio Marina, ist steil und felsig, ihr ist eine flache Untiefe vorgelagert. 1 sm westsüdwestlich liegt ein zweites Capo Bianco, kenntlich an weißlichen Flecken an seinem Fuß; 0,3 sm nordnordöstlich davon reicht ein Erzpier von einer kleinen Spitze aus.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

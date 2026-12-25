@@ -48,3 +48,73 @@ entries:
   by: chillyconcane
   commit: bfdb6b1a713013a273a2f1fc126450e442b29fa4
   note: Bildfreigabe auf ausdrückliche Anweisung im Chat (11.12.2026) für die Fassung; png_sha256=79255866ed2394bb577f49020ce57c21e3c035f12d8523e88cb365fd6592df8e
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: content_sha256=04cbf4dcfdb2b9f638c5320d1495b7605902b289a2225f8621044fcd0d0f57b2
+- kind: chapter
+  id: ch-01-portoferraio
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: content_sha256=088ec3df5966d4ea4cb78c7cd991bc17677eabe9600a13c4284cd4e8f7755a11
+- kind: chapter
+  id: ch-02-ostkueste-cavo-und-rio-marina
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: content_sha256=54ba6f6b6fdf06cf968dc9214fa20b165a981baf776fc8c345562ae00a6f4366
+- kind: chapter
+  id: ch-03-porto-azzurro
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: content_sha256=657f1e0466ee3a3418d903a39fa3e6220d1a4fe43231b2d40727243e858d553d
+- kind: chapter
+  id: ch-04-suedkueste-und-marina-di-campo
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: content_sha256=6c4723732778d2339a3c5e7bbf3ca7ae9d64517298b817682f77dc9d319b877d
+- kind: chapter
+  id: ch-05-westkueste-und-marciana-marina
+  action: granted
+  at: '2026-12-25T20:32:51+00:00'
+  by: chat
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Südküste mit Lacona und Marina di Campo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Südküste mit Lacona und Marina di Campo
 
@@ -56,7 +56,7 @@ Der Golf öffnet sich zwischen Capo della Stella und Capo di Fonza, 1,5 sm westl
 
 Der Golfo di Campo öffnet sich zwischen Punta di Mele, 0,7 sm westlich von Capo di Fonza, und Punta di Campo, 1,5 sm westsüdwestlich; dicht westlich von Punta di Campo steht der 157 m hohe Monte Poro. Der kleine Hafen liegt an der Nordseite eines Felsvorsprungs an der Westseite des Golfs, hinter einem Wellenbrecher, und hat 4 m Wassertiefe. Der Golf schützt gut vor allen Winden außer Südost. 0,2 sm nordöstlich des Hafens ankert man auf 12 m mit gutem Halt.
 
-Feuer (alle Stand 2025): Monte Poro Fl W 5s, Feuerhöhe 160 m, Tragweite 16 sm; Pierwurzel Fl W 3s, Feuerhöhe 34 m, Tragweite 10 sm; Außenmole Fl R 5s, Feuerhöhe 8 m, Tragweite 3 sm; Pierkopf F R, Feuerhöhe 7 m, Tragweite 3 sm, sichtbar 180°–293°.
+Feuer (alle Stand 2025): Monte Poro Fl.W 5 s, Feuerhöhe 160 m, Tragweite 16 sm; Pierwurzel Fl.W 3 s, Feuerhöhe 34 m, Tragweite 10 sm; Außenmole Fl.R 5 s, Feuerhöhe 8 m, Tragweite 3 sm; Pierkopf F.R, Feuerhöhe 7 m, Tragweite 3 sm, sichtbar 180°–293°.
 
 ### Punta di Fetovaia
 

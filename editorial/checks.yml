@@ -52,3 +52,51 @@ checks:
   report: editorial/lektorat-ligurien-und-toskana-elba-2026-12-11.md
   notes: 1
   note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
+- id: pr-004
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:32'
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  digests:
+    sec-01-01-ueberblick: sha256:04cbf4dcfdb2b9f6
+    sec-02-01-ueberblick: sha256:088ec3df5966d4ea
+    sec-03-01-ueberblick: sha256:54ba6f6b6fdf06cf
+    sec-04-01-ueberblick: sha256:657f1e0466ee3a34
+    sec-05-01-ueberblick: sha256:6c4723732778d233
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:32'
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  digests:
+    sec-01-01-ueberblick: sha256:04cbf4dcfdb2b9f6
+    sec-02-01-ueberblick: sha256:088ec3df5966d4ea
+    sec-03-01-ueberblick: sha256:54ba6f6b6fdf06cf
+    sec-04-01-ueberblick: sha256:657f1e0466ee3a34
+    sec-05-01-ueberblick: sha256:6c4723732778d233
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:32'
+  commit: 067c42233d518e99f273d46e306c52f902fcd5da
+  digests:
+    sec-01-01-ueberblick: sha256:04cbf4dcfdb2b9f6
+    sec-02-01-ueberblick: sha256:088ec3df5966d4ea
+    sec-03-01-ueberblick: sha256:54ba6f6b6fdf06cf
+    sec-04-01-ueberblick: sha256:657f1e0466ee3a34
+    sec-05-01-ueberblick: sha256:6c4723732778d233
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

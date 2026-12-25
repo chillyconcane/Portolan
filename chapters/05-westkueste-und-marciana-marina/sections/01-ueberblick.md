@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: West- und Nordküste mit Marciana Marina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 West- und Nordküste mit Marciana Marina
 
@@ -36,15 +36,15 @@ Jenseits von Punta di Fetovaia sind West- und Nordwestküste hoch und felsig, oh
 
 ### Punta Polveraia
 
-Die Spitze (Punta Forana) ist ein senkrecht abfallendes Vorgebirge mit einem Leuchtturm. Innerhalb von 5 sm um ein Wrack auf etwa 42°45,1' N, 10°02,2' E sind Ankern und Fischen verboten.
+Die Spitze (Punta Forana) ist ein senkrecht abfallendes Vorgebirge mit einem Leuchtturm. Innerhalb von 5 sm um ein Wrack auf etwa 42°45,1' N, 10°02,2' E sind Ankern und Fischen verboten; der ungewöhnlich große Radius folgt Pub. 131, die Grenze zeigt die Seekarte.
 
-Feuer (Stand 2025): Punta Polveraia LFl(3) W 15s, Feuerhöhe 52 m, Tragweite 16 sm, verdeckt südlich 036°.
+Feuer (Stand 2025): Punta Polveraia LFl(3)W 15 s, Feuerhöhe 52 m, Tragweite 16 sm, verdeckt südlich 036°.
 
 ### Marciana Marina
 
 Der kleine Hafen liegt 4 sm ostnordöstlich von Punta Polveraia hinter einem Wellenbrecher, hat 3 bis 6 m Wassertiefe und wird von Fischern und Yachten genutzt. Den Ort kennzeichnen der auffällige Torre Medicea am Westende und ein 118 m hoher Hügel am Ostende.
 
-Feuer (Stand 2025): Molenkopf Fl G 4s, Feuerhöhe 11 m, Tragweite 7 sm.
+Feuer (Stand 2025): Molenkopf Fl.G 4 s, Feuerhöhe 11 m, Tragweite 7 sm.
 
 ### Golfo di Procchio
 

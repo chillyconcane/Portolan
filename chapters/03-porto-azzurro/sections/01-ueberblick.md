@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Porto Azzurro und sein Golf
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Porto Azzurro und sein Golf
 
@@ -38,10 +38,10 @@ Der Golf öffnet sich zwischen Punta dello Stendardo, 0,5 sm westsüdwestlich de
 
 Am Capo Focardo steht das Feuer auf einem 6 m hohen Turm auf der Mauer eines Forts. 0,7 sm südöstlich davon liegt dicht unter Land das Isolotto dei Liscoli, oben mit Buschwerk bewachsen, unten kahl mit auffälligen weißen Schichten.
 
-Feuer (Stand 2025): Capo Focardo Fl(3) W 15s, Feuerhöhe 32 m, Tragweite 16 sm.
+Feuer (Stand 2025): Capo Focardo Fl(3)W 15 s, Feuerhöhe 32 m, Tragweite 16 sm.
 
 ### Porto Azzurro
 
-Der kleine Hafen liegt in einer Bucht, die sich dicht westlich des Zitadellenvorsprungs öffnet, und wird von einer Mole geschützt. Mit Ortskenntnis können kleine Fahrzeuge bis 80 m Länge und 5 m Tiefgang einlaufen.
+Der kleine Hafen liegt in einer Bucht, die sich dicht westlich des Zitadellenvorsprungs öffnet, und wird von einer Mole geschützt. Mit Ortskenntnis können Fahrzeuge bis 80 m Länge und 5 m Tiefgang einlaufen.
 
-Feuer (Stand 2025): Punta San Giovanni Fl R 5s, Feuerhöhe 15 m, Tragweite 6 sm, sichtbar 230°–010°.
+Feuer (Stand 2025): Punta San Giovanni Fl.R 5 s, Feuerhöhe 15 m, Tragweite 6 sm, sichtbar 230°–010°.

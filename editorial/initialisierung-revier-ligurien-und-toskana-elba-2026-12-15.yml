@@ -8,16 +8,22 @@ befunde:
     zur Ostküste (Capo Bianco bei Porto Azzurro); die Koordinate liegt am Capo Bianco westlich von Portoferraio. Im Text dem
     westlichen Kap zugeordnet.
   richtung: Lage und Geltung des Sperrkreises in amtlicher Karte bzw. Ordinanza der Capitaneria Portoferraio prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.1 ordnet den Sperrkreis nach seiner Position dem Capo Bianco westlich von Portoferraio zu und
+    nennt die Abweichung zu Pub. 131; Bestätigung durch eine Verordnung s „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters
+    Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt;
+    der Text bleibt unverändert.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Gasthäfen und Marinas der Rada di Portoferraio (u. a. Anlage westlich der Darsena mit Privatfeuern Pub. 113 Nr.
     8920, 8924) in Pub. 131 nicht beschrieben.
-  richtung: 'Nachlauf: Liegeplätze, Tiefen und Funk der Yachthäfen aus Hafen- oder Marinaseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.38) beschreibt die Gasthäfen der Rada di Portoferraio nicht; Pub. 113 führt nur die Privatfeuer Nr. 8920 und 8924. Liegeplätze, Tiefen und Funk der Marinas nicht ermittelt (Hafenseiten nicht ausgewertet).'
+  richtung: 'Nachlauf: Liegeplätze, Tiefen und Funk der Yachthäfen aus Hafen- oder Marinaseiten ergänzen. Entschieden 24.12.2026
+    (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.38) beschreibt die Gasthäfen der Rada di Portoferraio nicht;
+    Pub. 113 führt nur die Privatfeuer Nr. 8920 und 8924. Liegeplätze, Tiefen und Funk der Marinas nicht ermittelt (Hafenseiten
+    nicht ausgewertet).'
   status: entschieden
 - id: b-003
   abschnitt: sec-02-01-ueberblick
@@ -33,8 +39,13 @@ befunde:
   schweregrad: gering
   befund: Pub. 113 Nr. 8960 und 8964 stehen unter Porto Azzurro, liegen nach Position aber in Marina di Campo; im Text Marina
     di Campo zugeordnet. Nr. 8956 (Pierwurzel) mit Feuerhöhe 34 m auffällig.
-  richtung: 'Zuordnung und Kennungen in amtlicher Feuerliste prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Zuordnung bestätigt: Pub. 113 Nr. 8960 (42°44,5′ N 10°14,4′ E) und Nr. 8964 (42°44,6′ N 10°14,3′ E) liegen bei Marina di Campo, Nr. 8956 heißt dort selbst „Marina di Campo, pier, root“. Feuerhöhe Nr. 8956 gedruckt mit 112 ft (34 m), weißer Pfosten auf gelbem Gebäude; eine Gegenprobe in der italienischen Feuerliste (Elenco Fari) liegt nicht vor.'
+  richtung: 'Zuordnung und Kennungen in amtlicher Feuerliste prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte
+    als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte
+    geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Zuordnung bestätigt: Pub. 113 Nr. 8960 (42°44,5′ N 10°14,4′ E) und Nr. 8964 (42°44,6′
+    N 10°14,3′ E) liegen bei Marina di Campo, Nr. 8956 heißt dort selbst „Marina di Campo, pier, root“. Feuerhöhe Nr. 8956
+    gedruckt mit 112 ft (34 m), weißer Pfosten auf gelbem Gebäude; eine Gegenprobe in der italienischen Feuerliste (Elenco
+    Fari) liegt nicht vor.'
   status: entschieden
 - id: b-005
   abschnitt: sec-05-01-ueberblick
@@ -43,14 +54,20 @@ befunde:
   befund: 'Wrack-Sperrgebiet westlich Elba: Pub. 131 (2025) Abschn. 10.37 nennt Ankern und Fischen verboten innerhalb 5 sm
     um 42°45,1'' N, 10°02,2'' E; Radius ungewöhnlich groß.'
   richtung: Radius und Geltung in amtlicher Karte oder Ordinanza prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: 5.1 und Grundlagenband 6.4: Radius nach Pub. 131 (2025) Abschn. 10.37 übernommen und als ungewöhnlich
+    groß benannt; Grenze nach der Seekarte. Entschieden nach E11. Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext
+    oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten
+    und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-006
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: Liegeplätze für Yachten in Porto Azzurro, Marina di Campo, Marciana Marina, Rio Marina und Cavo nur mit Pub.-131-Grundangaben;
     4 Orte ohne Position (Isolotti Gemini, Ortano/Canelle, Punta Nera, Punta Acquaviva).
-  richtung: 'Nachlauf: Hafenseiten der Häfen lesen, Positionen aus Pub. 113 oder Karte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.35) beschreibt Isolotti Gemini (1 sm NW von Capo della Calamita) und Capo Ortano (1 sm S von Rio Marina) nur relativ, ohne Koordinate; Punta Nera, Punta Acquaviva und Punta delle Canelle sind in OSM nicht auffindbar. Liegeplätze der Häfen: Hafenseiten nicht ausgewertet.'
+  richtung: 'Nachlauf: Hafenseiten der Häfen lesen, Positionen aus Pub. 113 oder Karte ergänzen. Entschieden 24.12.2026 (Peter,
+    Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.35) beschreibt Isolotti Gemini (1 sm NW von Capo della
+    Calamita) und Capo Ortano (1 sm S von Rio Marina) nur relativ, ohne Koordinate; Punta Nera, Punta Acquaviva und Punta
+    delle Canelle sind in OSM nicht auffindbar. Liegeplätze der Häfen: Hafenseiten nicht ausgewertet.'
   status: entschieden
