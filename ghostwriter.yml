@@ -84,7 +84,7 @@ structure:
     public: true
     title: Der Lefkas-Kanal und Lefkas-Stadt
     path: chapters/01-der-lefkas-kanal-und-lefkas-stadt
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -102,7 +102,7 @@ structure:
     public: true
     title: Nidri, Vlycho und Syvota
     path: chapters/02-nidri-vlycho-und-syvota
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -116,7 +116,7 @@ structure:
     public: true
     title: Meganisi
     path: chapters/03-meganisi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -130,7 +130,7 @@ structure:
     public: true
     title: Kalamos und Kastos
     path: chapters/04-kalamos-und-kastos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -144,7 +144,7 @@ structure:
     public: true
     title: Festlandküste und Echinaden
     path: chapters/05-festlandkueste-und-echinaden
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
