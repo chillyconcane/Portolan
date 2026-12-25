@@ -425,3 +425,27 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub140-2025
+  type: book
+  title: Sailing Directions (Planning Guide) North Atlantic Ocean and Adjacent Seas,
+    Pub. 140
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications
+  note: '18. Auflage 2025, berichtigt bis 24. September 2026 (Register nga-pub-140-2025).
+    Für Abschnitt 6.3 am 25.12.2026 genutzt: Greece, Navy-kontrollierte Gebiete für
+    U-Boot-Waffenschießübungen (gedruckte S. 318). Planungsleitfaden für die Berufsschifffahrt.'
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt

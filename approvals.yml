@@ -342,3 +342,10 @@ entries:
   by: claude
   commit: dfae0eb7843d6036b7dca3a463fa0dcc8b1b9aec
   note: 'Q6.2 Rund um Athen: Text ergänzt (Vermerk nicht belegt), Abschnittsfreigabe zurückgenommen'
+- kind: section
+  id: sec-06-03-u-boot-uebungsgebiete
+  action: revoked
+  at: '2026-12-25T14:20:00+00:00'
+  by: chat
+  commit: 134a4bc5665d5d881deb048ec46fdce11d778cb0
+  note: 'Ausbau A13.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
