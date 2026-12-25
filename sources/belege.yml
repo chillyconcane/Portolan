@@ -190,3 +190,30 @@ belege:
   certainty: likely
   sections:
   - sec-03-06-morphou-bucht
+- id: bel-0031
+  src: src-nga-pub113-2025-11
+  claim: 'Zygi: Kennung, Feuerhöhe und Tragweite des Feuers der Nordmole (Stand 2025)'
+  locator: Nr. 20902
+  certainty: confirmed
+  sections:
+  - sec-02-02-zygi
+- id: bel-0032
+  src: src-nga-pub132-2026
+  claim: 'Zygi: Lage von Vasilikos, Schießgebiet und Seekabel'
+  locator: Abschn. 4.7, PDF-S. 86–87
+  certainty: likely
+  sections:
+  - sec-02-02-zygi
+- id: bel-0033
+  src: src-nga-pub140-2025
+  claim: 'Zygi: Einklarierung nur in Limassol, Larnaca und Paphos'
+  locator: Cyprus, Regulations, PDF-S. 206
+  certainty: likely
+  sections:
+  - sec-02-02-zygi
+- id: bel-0034
+  src: src-web-dfmr-fishing-shelters
+  claim: 'Zygi: Fischereischutzhafen in Zuständigkeit des Fischereiamts'
+  certainty: likely
+  sections:
+  - sec-02-02-zygi

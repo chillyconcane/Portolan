@@ -78,3 +78,17 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-dfmr-fishing-shelters
+  type: webpage
+  title: Fishing shelters of Cyprus
+  author:
+  - literal: Department of Fisheries and Marine Research, Zypern
+  URL: https://publications.gov.cy/assets/user/publications/2017/2017_135/GEORG_ALIEIAS_Ta%20alieutika%20katafygia%20tis%20Kiprou_GR_EN.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Verzeichnis der Fischereischutzhäfen, Zuständigkeit des Fischereiamts. Keine nautischen Angaben.
+  gw:
+    kind: web
