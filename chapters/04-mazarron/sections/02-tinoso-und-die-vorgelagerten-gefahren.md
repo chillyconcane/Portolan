@@ -2,11 +2,11 @@
 id: sec-04-02-tinoso-und-die-vorgelagerten-gefahren
 number: '4.2'
 title: Tiñoso und die vorgelagerten Gefahren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Tiñoso und die vorgelagerten Gefahren
 

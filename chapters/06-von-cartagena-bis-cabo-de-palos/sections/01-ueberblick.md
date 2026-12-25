@@ -2,11 +2,11 @@
 id: sec-06-01-ueberblick
 number: '6.1'
 title: Escombreras bis Portmán
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.1 Escombreras bis Portmán
 

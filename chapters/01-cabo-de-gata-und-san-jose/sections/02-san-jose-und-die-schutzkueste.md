@@ -2,11 +2,11 @@
 id: sec-01-02-san-jose-und-die-schutzkueste
 number: '1.2'
 title: San José und die Schutzküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 San José und die Schutzküste
 

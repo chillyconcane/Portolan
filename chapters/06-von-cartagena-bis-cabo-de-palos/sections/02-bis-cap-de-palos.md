@@ -2,11 +2,11 @@
 id: sec-06-02-bis-cap-de-palos
 number: '6.2'
 title: Bis Cap de Palos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Bis Cap de Palos
 

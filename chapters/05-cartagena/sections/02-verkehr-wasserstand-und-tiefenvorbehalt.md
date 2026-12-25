@@ -2,11 +2,11 @@
 id: sec-05-02-verkehr-wasserstand-und-tiefenvorbehalt
 number: '5.2'
 title: Verkehr, Wasserstand und Tiefenvorbehalt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Verkehr, Wasserstand und Tiefenvorbehalt
 
