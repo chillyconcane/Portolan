@@ -25,7 +25,7 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 ## Manuskript
 
-Planungsstand dieses Bands ist der 7. Dezember 2026. Die nautischen Küstenangaben sind mit dem Berichtigungsstand vom 5. Juli 2025 abgeglichen; die ausgewählten Leuchtfeuer haben den Informationsstand vom 15. November 2025. Ältere örtliche Beobachtungen bleiben Erfahrungswerte und sind keine Vorhersagen für den Reisetag.
+Planungsstand dieses Bands ist der 7. Dezember 2026. Die nautischen Küstenangaben beruhen auf NGA Pub. 131 in der bis 27. August 2026 berichtigten Fassung; wo ein Abschnitt „Stand Juli 2025“ nennt, gilt der Ausgangsstand der Ausgabe vom 5. Juli 2025. Ergänzend dient Pub. 140 mit Berichtigungen bis 24. September 2026. Die ausgewählten Leuchtfeuer haben den Informationsstand vom 15. November 2025. Ältere örtliche Beobachtungen bleiben Erfahrungswerte und sind keine Vorhersagen für den Reisetag.
 
 Die rechtlichen Angaben und Diensteangebote gelten jeweils im ausgewiesenen Umfang. Für Gibraltar ist die Fassung der Port Rules vom 6. August 2026 berücksichtigt. Die Orca-Empfehlungen sind auf den amtlichen Informationsstand vom 1. April 2026 abgeglichen. Die verwendeten Recherchequellen stehen in einem einzigen Verzeichnis am Buchende.
 
