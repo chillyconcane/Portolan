@@ -33,4 +33,4 @@ Dicht nördlich der Lagune liegt das Gasterminal Bastia-Sud: Bojenliegeplätze a
 
 ### Lucciana
 
-2 sm südlich der Pointe d'Arco liegt das Ölterminal Lucciana, vier Muringbojen in 9,9 m Tiefe, das ein Kraftwerk 4 sm südsüdwestlich versorgt. Eine Leuchttonne 0,3 sm östlich bezeichnet die Zufahrt. Ein Pflichtfahrwasser für Tanker über 1600 BRZ beginnt 6 sm östlich; seine Grenzen zeigt die Seekarte. Yachten kreuzen diese Zufahrten zügig und halten Abstand von den Liegeplätzen.
+2 sm südlich der Pointe d'Arco liegt das Ölterminal Lucciana, vier Muringbojen in 9,9 m Tiefe, das ein Kraftwerk 4 sm südsüdwestlich versorgt. Eine Leuchttonne 0,3 sm östlich bezeichnet die Zufahrt. Ein Pflichtfahrwasser für Tanker ab 1600 BRZ beginnt 6 sm östlich; seine Grenzen zeigt die Seekarte. Yachten kreuzen diese Zufahrten zügig und halten Abstand von den Liegeplätzen.
