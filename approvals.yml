@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: 5b3f051f5df9013804464859f056e2e306e543de
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: content_sha256=a3dd2bf2022b1cf8ef205b81231fff5cd7346cabd7a236c02751e270aac86572
+- kind: section
+  id: sec-01-02-windstrom-und-verkehrsfuehrung
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: content_sha256=f0a35b78d66d932e9544f1175cc41971ccbb4226b07d6a92b2b2ce4d96eb86d9
+- kind: chapter
+  id: ch-01-die-strasse-von-bonifacio
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: content_sha256=ef4547fcccdeaecc5b1dfd8f37da47c4802c665ffb85883ec47340bf654e713a
+- kind: section
+  id: sec-02-02-hafenraeume-und-ankerflaechen
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: content_sha256=34dd6e6ef0e124dd9a4015290b4648dbcb61f9105b303b67b40dafa52f1ac1e7
+- kind: chapter
+  id: ch-02-bonifacio
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: content_sha256=c4baa14a3bc3d617a2f1d3ff76a18aeac85fffb21f1fef3a191f77371140fb18
+- kind: section
+  id: sec-03-02-reservat-und-ruhebereiche
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: content_sha256=9aedfccc423d72fd40366ab8f9fff567cd342b7907de1a79e6485a4f6e9205ac
+- kind: chapter
+  id: ch-03-die-lavezzi-inseln-und-cavallo
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: content_sha256=287d63270cdd70cb61485036919ab5952ac2e9727450b43d5a44c8f816673405
+- kind: section
+  id: sec-04-02-les-moines-und-die-kueste-nach-nordwesten
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: content_sha256=76b218d0b69cedf61b9814661bb62dbc1c9dde92ee6cb2ccf682148d2f3f637b
+- kind: chapter
+  id: ch-04-von-bonifacio-bis-roccapina
+  action: granted
+  at: '2026-12-25T20:29:26+00:00'
+  by: chat
+  commit: ffaa1e01ae531bb09c2b79a1ba77523ed7867896
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

@@ -89,7 +89,7 @@ structure:
     public: true
     title: Die Straße von Bonifacio
     path: chapters/01-die-strasse-von-bonifacio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Bonifacio
     path: chapters/02-bonifacio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Die Lavezzi-Inseln und Cavallo
     path: chapters/03-die-lavezzi-inseln-und-cavallo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Von Bonifacio bis Senetosa
     path: chapters/04-von-bonifacio-bis-roccapina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

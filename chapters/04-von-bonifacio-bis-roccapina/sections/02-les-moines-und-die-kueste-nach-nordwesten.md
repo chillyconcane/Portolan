@@ -2,11 +2,11 @@
 id: sec-04-02-les-moines-und-die-kueste-nach-nordwesten
 number: '4.2'
 title: Les Moines und die Küste nach Nordwesten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Les Moines und die Küste nach Nordwesten
 
