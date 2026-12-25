@@ -24,6 +24,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.5, S. 141, 142. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Hafenkontakt berichtigt: die bisher genannte Nummer ist laut Kontakttabelle die Faxnummer; Telefonnummer ergänzt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.5. Keine Freigabe.
+
 ## Manuskript
 
 ### Reede von Bizerte
@@ -32,7 +34,7 @@ Große Fahrzeuge ankern auf 30 m rund 1 sm östlich des Südostendes des Außenw
 
 #### Hafenbetrieb
 
-Für Fahrzeuge über 300 BRZ ist ein Lotse vorgeschrieben; er ist auf UKW-Kanal 14 oder 16 erreichbar. Die Ankunft ist 72, 48 und 24 Stunden vorher zu melden. Große Fahrzeuge laufen durch die Südeinfahrt ein und aus. Bis zur Baie de Sebra fährt man nicht schneller, als zum sicheren Steuern nötig ist, im Goulet du Lac höchstens 8 kn. Südlich des Südostkopfs des Außenwellenbrechers, zwischen seinem Meridian und 9°58,5' O, dürfen U-Boote nicht tauchen. Die Hafenverwaltung (OMMP) erreicht man unter +216 72 433 686 (Stand 2025).
+Für Fahrzeuge über 300 BRZ ist ein Lotse vorgeschrieben; er ist auf UKW-Kanal 14 oder 16 erreichbar. Die Ankunft ist 72, 48 und 24 Stunden vorher zu melden. Große Fahrzeuge laufen durch die Südeinfahrt ein und aus. Bis zur Baie de Sebra fährt man nicht schneller, als zum sicheren Steuern nötig ist, im Goulet du Lac höchstens 8 kn. Südlich des Südostkopfs des Außenwellenbrechers, zwischen seinem Meridian und 9°58,5' O, dürfen U-Boote nicht tauchen. Die Hafenverwaltung (OMMP) erreicht man unter +216 72 433 748 oder +216 72 436 355, per Fax unter +216 72 433 686 (Stand 2025).
 
 #### Gefahren
 
