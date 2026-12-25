@@ -82,6 +82,19 @@ numbers, variants, references, headings, paragraph/scene markers and remnants
 left by revisions. Follow the project's language variety, including German,
 Austrian and Swiss conventions where relevant; do not impose English rules.
 
+**Light characteristics (#1102):** Write the characteristic, colour and rhythm
+in one form across the book: a dot after the characteristic group, a space
+before the unit, and no spaces inside groups or mixed colours. The target form
+is `Fl.W 4 s`; likewise `Fl.R 3 s`, `Fl(2)R 10 s`, `Fl.WRG 5 s`, `F.R`,
+`Q(9) 15 s`, `Oc.WRG 12 s`. Height and range stay as before:
+`Fl.W 4 s, 9 m, 5 sm`. If the source leaves out the colour, keep it open and
+report it as a note; never guess. Report deviations such as `Fl R 3s` or
+`Fl(2)R 10s` as a note rather than blocking them; the checklist is in
+[`templates/qa/feuerkennungen.yml`](../templates/qa/feuerkennungen.yml).
+Do not silently align approved sections: bundle the alignment with the next
+editorial pass or a separate step with explicit approval and re-approve the
+affected sections together.
+
 Locate individual errors. Group recurring errors and identify their scope.
 Report larger structural or voice problems separately without silently rewriting
 them. They can still prevent a positive overall result. Without a rendered
@@ -133,10 +146,12 @@ log is the number of findings with `status: offen`.
 
 On request (“review notes”, “notes review”),
 `python3 scripts/hinweise.py collect <book> [--chapter <chapter-id> …]` gathers
-all open findings in `editorial/durchsicht-<date>.yml`. If the review for that day
-already exists, it stops instead of overwriting it (#438): `--merge` appends new
-findings and leaves existing entries and their decisions unchanged, `--new` creates
-`durchsicht-<date>-2.yml` (schema
+all open findings in one review. If an open review already exists, `collect`
+continues the newest one (#1608): the same findings appear once, decided entries
+keep their decision, and the file name stays. `--neu` starts a new file instead,
+`editorial/durchsicht-<date>.yml` or `durchsicht-<date>-2.yml` (next free number);
+`--merge` appends to the review of the same day and leaves existing entries
+unchanged (#438). A locked review is not continued. Structure (schema
 `schemas/notes-review.schema.json`), split into **without the author** (`ohne_autor`)
 and **author decision** (`autorenentscheidung`):
 

@@ -13,7 +13,7 @@ Das Kapitel beschreibt Marina di Carrara so, dass der Skipper die Bedingungen im
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Marina di Carrara | `revision` |
-| 3.2 | Ergänzende amtliche Einordnung | `revision` |
+| 3.2 | Marina di Massa und Forte dei Marmi | `revision` |
 
 ## Kapitelstatus
 

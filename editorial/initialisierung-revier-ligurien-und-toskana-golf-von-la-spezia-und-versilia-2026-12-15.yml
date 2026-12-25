@@ -1,0 +1,37 @@
+bericht: editorial/initialisierung-revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia-2026-12-15.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-ueberblick
+  art: fakt
+  schweregrad: mittel
+  befund: Yachthäfen La Spezia (Porto Lotti, Porto Mirabello u. a.) und Lerici in Pub. 131 nicht beschrieben; Pflichtrouten
+    und Schießgebiete für Sportboote nur nach Pub. 131.
+  richtung: 'Nachlauf: Capitaneria La Spezia (Ordinanze), Marinas.'
+  status: offen
+  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Porto Mirabello 407 Liegeplätze bis 135 m, UKW 73; Porto Lotti 500 Liegeplätze, UKW 9 (d-marin.com, dailynautica.com, alliedyachting.com: Tiefen 8 bis 10 m). Nicht ermittelt: Lerici, Pflichtrouten und Schießgebiete für Sportboote.'
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Meeresschutzgebiet Portovenere (Tino, Palmaria): Zonen und Regeln nicht ausgewertet; Meldepflicht bei der Signalstation
+    Palmaria ohne Kanalangabe.'
+  richtung: 'Nachlauf: Parco Naturale Regionale di Porto Venere, Capitaneria. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.22) verlangt Meldung per UKW bei der Signalstation auf Palmaria, nennt aber keinen Kanal; Zonen und Regeln des Parks Porto Venere stehen in den vorhandenen Quellen nicht.'
+  status: entschieden
+- id: b-003
+  abschnitt: sec-04-01-ueberblick
+  art: fakt
+  schweregrad: gering
+  befund: 'Viareggio: Reedekoordinaten in Pub. 131 widersprüchlich; Marina-Liegeplätze und Einfahrtstiefe (Versandung) ohne
+    Beleg.'
+  richtung: 'Nachlauf: Capitaneria Viareggio, Marina. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025, Abschn. 10.27) nennt Viareggio bei 43°52′ N 10°15′ E mit kleinem Hafen und Marina hinter Molen; Reedekoordinate, Marina-Liegeplätze und Einfahrtstiefe sind nicht belegt (Capitaneria, Marina nicht ausgewertet).'
+  status: entschieden
+- id: b-004
+  abschnitt: book
+  art: fakt
+  schweregrad: gering
+  befund: Amtliche Zweitquelle je Abschnitt fehlt; 2 Orte ohne Position (Golf von La Spezia, Magra-Mündung).
+  richtung: 'Nachlauf: amtliche Zweitquellen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Golf von La Spezia mit der Position der Rada di La Spezia (Pub. 131, 2025, Abschn. 10.23) im Ortsregister ergänzt. Magra-Mündung: Pub. 131 (Abschn. 10.25) nennt sie nur relativ (1 sm NE von Capo Corvo), in OSM kein Punkt auffindbar. Amtliche Zweitquelle je Abschnitt nicht ermittelt.'
+  status: entschieden

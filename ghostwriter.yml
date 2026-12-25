@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Golf von La Spezia und Versilia
-  description: 'Der Band behandelt den Golf von La Spezia mit Portovenere, Palmaria, La Spezia und Lerici, dazu Marina di Carrara und Viareggio an der Versilia. Im Mittelpunkt stehen die geschützte Reede, die Pflichtwege im Golf und die offenen Hafeneinfahrten der Sandküste.'
+  description_short: 'Der Golf von La Spezia mit Portovenere, Palmaria und Lerici und die Versilia-Küste über Marina di Carrara bis Viareggio.'
+  description: 'Der Band beschreibt die Küste von Capo di Monte Negro bis Viareggio. Er führt über Portovenere und die Inseln Palmaria und Tino mit ihren Durchfahrten in den Golf von La Spezia mit Pflichtrouten, Reede, Hafen, Lerici und Capo Corvo, dann an der Magra-Mündung vorbei nach Marina di Carrara und an der Sandküste der Versilia über Marina di Massa und Forte dei Marmi nach Viareggio. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -112,7 +112,7 @@ structure:
       path: chapters/03-marina-di-carrara/sections/01-ueberblick.md
     - id: sec-03-02-ergaenzende-amtliche-einordnung
       public: false
-      title: Ergänzende amtliche Einordnung
+      title: Marina di Massa und Forte dei Marmi
       path: chapters/03-marina-di-carrara/sections/02-ergaenzende-amtliche-einordnung.md
   - id: ch-04-viareggio
     public: true
@@ -125,7 +125,7 @@ structure:
       title: Viareggio und die Sandküste
       path: chapters/04-viareggio/sections/01-ueberblick.md
 public:
-  show: true
+  show: false
 style:
   perspective: keine Ich-Perspektive; sachliche Beschreibung des Reviers
   tense: Präsens

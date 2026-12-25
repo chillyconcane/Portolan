@@ -1,0 +1,181 @@
+places:
+- id: pl-portovenere
+  name: Portovenere
+  kind: Hafen
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.0507
+    lon: 9.8345
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-palmaria
+  name: Palmaria
+  kind: Ort
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.0424
+    lon: 9.8447
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-la-spezia
+  name: La Spezia
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.2384
+    lon: 9.6912
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-lerici
+  name: Lerici
+  kind: Ort
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.0736
+    lon: 9.9099
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-marina-di-carrara
+  name: Marina di Carrara
+  kind: Hafen
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 44.0377
+    lon: 10.0455
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-viareggio
+  name: Viareggio
+  kind: Ort
+  sections:
+  - sec-04-01-ueberblick
+  position:
+    lat: 43.8672
+    lon: 10.2506
+    accuracy: 500
+    accuracy_unit: m
+    source: text
+    note: OpenStreetMap (ODbL), Abruf 12.12.2026, Ortsmitte; nicht gegen Seekarte geprüft
+- id: pl-scoglio-ferale
+  name: Scoglio Ferale
+  kind: Gefahr
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.06667
+    lon: 9.78333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.22, S. 222, PDF-S. 231: 44°04''N., 9°47''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-isola-del-tino
+  name: Isola del Tino
+  kind: Insel
+  sections:
+  - sec-01-01-ueberblick
+  position:
+    lat: 44.02667
+    lon: 9.85
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7696, S. 135, PDF-S. -: 44° 01.6'' N, 9° 51.0'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-golf-von-la-spezia
+  name: Golf von La Spezia
+  kind: Golf
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.1
+    lon: 9.83333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.23, S. 232: Rada di La Spezia 44°06''N., 9°50''E. Punktzweck: Übersichtspunkt (Golf von La Spezia); kein Einfahrts-/Ankerwegpunkt.'
+- id: pl-capo-corvo
+  name: Capo Corvo
+  kind: Kap
+  sections:
+  - sec-02-01-ueberblick
+  position:
+    lat: 44.035
+    lon: 9.94333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7828, S. 137, PDF-S. -: 44° 02.1'' N, 9° 56.6'' E. Punktzweck: Feuer; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-punta-bianca
+  name: Punta Bianca
+  kind: Kap
+  sections:
+  - sec-03-01-ueberblick
+  position:
+    lat: 44.03333
+    lon: 9.98333
+    accuracy: 1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub131-2025 Abschn. 10.25, S. 228, PDF-S. 237: 44°02''N., 9°59''E. Punktzweck: Übersichtspunkt; kein Einfahrts-/Ankerwegpunkt.
+      Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-magra-muendung
+  name: Magra-Mündung
+  kind: Flussmündung
+  sections:
+  - sec-03-01-ueberblick
+- id: pl-marina-di-massa
+  name: Marina di Massa
+  kind: Ort
+  sections:
+  - sec-03-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 44.00167
+    lon: 10.10833
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7844, S. 137, PDF-S. -: 44° 00.1'' N, 10° 06.5'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-cinquale-muendung
+  name: Cinquale-Mündung
+  kind: Flussmündung
+  sections:
+  - sec-03-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 43.97833
+    lon: 10.14333
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7848, S. 137, PDF-S. -: 43° 58.7'' N, 10° 08.6'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'
+- id: pl-forte-dei-marmi
+  name: Forte dei Marmi
+  kind: Ort
+  sections:
+  - sec-03-02-ergaenzende-amtliche-einordnung
+  position:
+    lat: 43.955
+    lon: 10.165
+    accuracy: 0.1
+    accuracy_unit: sm
+    source: text
+    note: 'src-nga-pub113-2025-11 Abschn. Nr. 7852, S. 137, PDF-S. -: 43° 57.3'' N, 10° 09.9'' E. Punktzweck: Feuer; kein
+      Einfahrts-/Ankerwegpunkt. Übernommen mit ortsgliederung.py am 2026-12-15.'

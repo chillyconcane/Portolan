@@ -33,7 +33,8 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from render_view import (character_file, character_usage, combine, cost_entries, load,  # noqa: E402
-                         MARKERS, marker_counts, matter_items, money, section_costs, chapter_costs, section_file, total)
+                         MARKERS, marker_counts, matter_items, money, section_costs, chapter_costs, section_file, total,
+                         is_plugin_part)
 
 INDEX_NAME = 'ghostwriter-index.json'
 FORMAT = 1
@@ -77,6 +78,8 @@ def build(base, config):
     wf = config.get('workflow') or {}
     matter = []
     for area, item in matter_items(config):
+        if is_plugin_part(item):   # Plugin-Teil hat keine Datei (#1860)
+            continue
         head, _, _, ms = section_file(base, item)
         matter.append({'id': item['id'], 'kind': item['kind'], 'area': area, 'title': item['title'], 'path': item['path'],
                        'status': head['status'],
@@ -84,6 +87,12 @@ def build(base, config):
                                      'section': bool(head['approvals']['section'])},
                        'markers': marker_counts(ms)})
     extra = {'matter': matter} if matter else {}
+    if config.get('writing_goals'):   # #656: Verlauf für die Projektübersicht, auch im Einzelbuch ohne library.json
+        try:
+            import schreibziele
+            extra['progress'] = schreibziele.progress(base, config, cwd=base)
+        except Exception:   # noqa: BLE001 – Fortschritt ist eine Anzeige, keine Pflicht
+            pass
     if config.get('characters'):   # Figuren (#53): nur wenn vorhanden, damit bestehende Dateien gleich bleiben
         used = character_usage(base, config)
         extra['characters'] = [{'id': c['id'], 'name': c['name'], 'role': character_file(base, c)[0].get('role', ''),
