@@ -26,11 +26,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Umsetzung Q4.4 24.12.2026 (Stufe gering):** Bojenfeld, Ankerregeln und Hafenangaben Collioure ergänzt (Gemeinde Collioure, Office de Tourisme, Figaro Nautisme, Abruf 24.12.2026; nicht amtlich). Presqu'île Saint-Vincent nach Pub. 131 (2025) Abschn. 9.6, S. 156 als Felseiland mit Wellenbrecher zum Ufer benannt, gleichlautend in 3.1. Cap Gros: Pub. 131 gibt nur Lage und Gestalt; knapp, Quellen ausgeschöpft. Befunde b-004, b-005. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A16.3):** Position Cap Gros und Bezug zum nächsten Feuer ergänzt; knapp, Quellen ausgeschöpft. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 9.6, PDF-S. 169; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 6024 (kein Eintrag für das Kap). Gleichnamige Kaps an anderen Küsten in Grundlagen 1.4 erwähnt. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Gros
 
-Cap Gros, 0,5 sm westnordwestlich der Hafeneinfahrt von Port-Vendres, ist hoch und zerklüftet.
+Cap Gros (42°32′N 3°06′E), 0,5 sm westnordwestlich der Hafeneinfahrt von Port-Vendres, ist hoch und zerklüftet. Ein eigenes Feuer trägt es nicht; nachts gibt das Feuer Fort Fanal an der Westseite der Einfahrt die Richtung (Abschnitt 2.1).
 
 ### Collioure
 

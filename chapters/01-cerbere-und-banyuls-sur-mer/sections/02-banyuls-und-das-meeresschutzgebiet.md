@@ -32,11 +32,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Umsetzung Q4.4 24.12.2026 (Stufe gering):** Hafenangaben der Marina ergänzt (Gemeinde Banyuls-sur-Mer, maplaceauport.com, boatmap.app, Abruf 24.12.2026; nicht amtlich), Seegras-Hinweis in den Absatz „Ankern“ gezogen, die beiden bandweiten Absätze (Redaktionsstand, Positionsangaben) nach 4.2 verlegt. Cap Dosne: Pub. 131 gibt nur die Lage und das gelbe Gebäude; knapp, Quellen ausgeschöpft. Befunde b-001 bis b-003. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A16.3):** Position Cap Dosne, fehlendes Feuer und Anschluss nach Norden ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 9.3, PDF-S. 168; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 6012 (kein Eintrag für das Kap). Bewusst nicht übernommen: Cap Castell, Cap Oullestrell und Ankerverbot (stehen in 2.1), Ankerplatz auf 12 m (steht unter Banyuls). Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Dosne
 
-Cap Dosne liegt 1 sm westnordwestlich von Cap l'Abeille und trägt ein auffälliges gelbes Gebäude.
+Cap Dosne (42°29′N 3°08′E) liegt 1 sm westnordwestlich von Cap l'Abeille und trägt ein auffälliges gelbes Gebäude. Ein eigenes Feuer hat das Kap nicht; das nächste steht auf der Île Petite in der Bucht von Banyuls. Nach Norden folgen Cap Castell und Cap Oullestrell, die Abschnitt 2.1 beschreibt.
 
 ### Banyuls-sur-Mer
 
