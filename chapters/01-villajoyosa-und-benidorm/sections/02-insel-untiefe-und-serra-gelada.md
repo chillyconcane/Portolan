@@ -2,11 +2,11 @@
 id: sec-01-02-insel-untiefe-und-serra-gelada
 number: '1.2'
 title: Islote de Benidorm, Serra Gelada und Punta de l’Albir
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Islote de Benidorm, Serra Gelada und Punta de l’Albir
 

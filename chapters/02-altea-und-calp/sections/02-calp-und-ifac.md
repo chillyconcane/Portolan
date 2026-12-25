@@ -2,11 +2,11 @@
 id: sec-02-02-calp-und-ifac
 number: '2.2'
 title: Ensenada de Calp und Penyal d’Ifac
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Ensenada de Calp und Penyal d’Ifac
 

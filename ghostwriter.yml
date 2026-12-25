@@ -84,7 +84,7 @@ structure:
     public: true
     title: Villajoyosa und Benidorm
     path: chapters/01-villajoyosa-und-benidorm
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Altea und Calp
     path: chapters/02-altea-und-calp
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Cabo de la Nao und Jávea
     path: chapters/03-cabo-de-la-nao-und-javea
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Dénia
     path: chapters/04-denia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

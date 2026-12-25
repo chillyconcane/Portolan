@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: b725977d03efb88208d9f43a5c4bb2c4380515a8
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: content_sha256=9bf6eec4fe4dab05b24b008e1d82bec7a5cfdd838b9c69c587ef184bfd163b9b
+- kind: section
+  id: sec-01-02-insel-untiefe-und-serra-gelada
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: content_sha256=1d758d37bbff98cb3a5060e27d6fb56beb1db05fe04096412be1f11f0344f0dc
+- kind: chapter
+  id: ch-01-villajoyosa-und-benidorm
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: content_sha256=0288c1c4bb48a174e5df407675450dac52e40691a0b23f84056653522c6b9d2d
+- kind: section
+  id: sec-02-02-calp-und-ifac
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: content_sha256=e16069865cd5ec3f6c5ae7c437075e4533a4336e4cc1555be679602d11962fd5
+- kind: chapter
+  id: ch-02-altea-und-calp
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: content_sha256=2b7098e43df1170ff05ae95d805544e61c60a8def8ee8c072381dd56c96281bd
+- kind: section
+  id: sec-03-02-xabia-und-sant-antoni
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: content_sha256=18f97fa1e633ccfa0a35719c061e31de3bc9fdec9f7e2487a5f8b900522228dc
+- kind: chapter
+  id: ch-03-cabo-de-la-nao-und-javea
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: content_sha256=3d587db3ed18bb080c40f7d2b9fd9b3fa1cdb372d9dd11aa499008b58c8bb9ee
+- kind: section
+  id: sec-04-02-aeussere-reede-und-algar-de-lalmadrava
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: content_sha256=b93585d69c1c53d333c0f2abaf028a9a6cf0c99f9a2f1c1119b3d53749730a14
+- kind: chapter
+  id: ch-04-denia
+  action: granted
+  at: '2026-12-25T16:53:29+00:00'
+  by: chat
+  commit: 2fed2e4c365f23ceca3e9e95f51445e460ab1f63
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

@@ -2,11 +2,11 @@
 id: sec-03-02-xabia-und-sant-antoni
 number: '3.2'
 title: Xàbia und Cap de Sant Antoni
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Xàbia und Cap de Sant Antoni
 

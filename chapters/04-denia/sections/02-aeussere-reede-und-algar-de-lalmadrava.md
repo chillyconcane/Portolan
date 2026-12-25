@@ -2,11 +2,11 @@
 id: sec-04-02-aeussere-reede-und-algar-de-lalmadrava
 number: '4.2'
 title: Reede von Dénia und Algar de l’Almadrava
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Reede von Dénia und Algar de l’Almadrava
 
