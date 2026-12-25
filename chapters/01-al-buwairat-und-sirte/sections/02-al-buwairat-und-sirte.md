@@ -24,7 +24,7 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.16, S. 11, PDF-S. 22; Feuer Pub. 113 (Nov. 2025) Nr. 21624. Keine Freigabe.
 
-**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Grundlagenangaben (Befund b-001) gegen Pub. 131 geprüft. Keine Freigabe.
+**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Befund b-001: Wind, Strom und Bu'ayrat al Hasun gegen Pub. 132 Abschn. 1.14 und 1.16 geprüft, stimmen überein; die Hafenmaße von Sirte sind nicht einzeln abgeglichen (nicht belegt, Stand 12/2026). Keine Freigabe.
 
 ## Manuskript
 
