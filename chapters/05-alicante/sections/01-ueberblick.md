@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Marina Alicante: nach der Betreiberseite (Abruf 23.12.2026) 290 m Einfahrtsbreite und 13 m Tiefe (B.M.V.E.), keine Liegeplätze und kein Funkkanal; Ortspositionen brauchen Seekarte oder OSM. Befund b-005 bleibt offen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A7.3):** Albufereta um das Ansteuerungsfeuer ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 3.7, PDF-S. 62; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 4704. Liegeplätze und Tiefe nur aus einem Verzeichnis von 2012, nicht übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Bahía de Alicante
@@ -34,7 +36,7 @@ Die Bucht liegt zwischen Cabo de Santa Pola und Cabo de las Huertas 10 sm nordö
 
 ### Albufereta
 
-Im Nordostteil der Bucht, 2 sm westlich von Cabo de las Huertas, liegt bei Albufereta ein Yachthafen hinter Wellenbrechern.
+Im Nordostteil der Bucht, 2 sm westlich von Cabo de las Huertas, liegt bei Albufereta ein Yachthafen hinter Wellenbrechern. Zur Ansteuerung dient das Feuer auf dem Kap, Fl(5) W 19s, Feuerhöhe 38 m, Tragweite 14 sm (Stand 2025). Amtliche Angaben zu Tiefen und Liegeplätzen fehlen.
 
 ### Alicante
 
