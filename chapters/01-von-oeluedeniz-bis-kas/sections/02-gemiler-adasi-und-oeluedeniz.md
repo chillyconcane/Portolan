@@ -2,11 +2,11 @@
 id: sec-01-02-gemiler-adasi-und-oeluedeniz
 number: '1.2'
 title: "Gemiler Adası und Ölüdeniz"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Gemiler Adası und Ölüdeniz
 

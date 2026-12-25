@@ -2,11 +2,11 @@
 id: sec-02-03-goekkaya-limani
 number: '2.3'
 title: "Gökkaya Limanı"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Gökkaya Limanı
 

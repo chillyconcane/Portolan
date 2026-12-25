@@ -6,34 +6,38 @@ befunde:
   schweregrad: wesentlich
   befund: 'Kaş: Stadthafen und Kaş Marina ohne Liegeplätze, Tiefen, Funk; Liman Ağzı ohne Ankergrund.'
   richtung: Betreiberseiten und Revierquellen auswerten, mit Stand ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Kaş Stadthafen und Marina sowie Liman Ağzı nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-002
   abschnitt: sec-01-03-kalkan
   art: fakt
   schweregrad: wesentlich
   befund: 'Kalkan: Hafen ohne Liegeplätze und Tiefen; Ölüdeniz (1.2) ohne Ankerregeln und Tiefen.'
   richtung: Revierquellen auswerten.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Kalkan Hafen und Ölüdeniz nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-003
   abschnitt: sec-02-02-uecagiz-und-kalekoey
   art: fakt
   schweregrad: wesentlich
   befund: 'Üçağız und Kaleköy: Stege, Tiefen, Ankerplätze und die Regeln des Schutzgebiets Kaş-Kekova vor Ort fehlen.'
   richtung: Schutzgebietsverwaltung und Revierquellen auswerten.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Üçağız und Kaleköy: Stege, Tiefen, Schutzgebietsregeln nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-004
   abschnitt: sec-02-04-demre
   art: fakt
   schweregrad: wesentlich
   befund: 'Demre/Çayağzı: Fahrrinne, Hafen und Marina nicht beschrieben (40 Wörter); Lage bei Andriake aus allgemeiner Kenntnis.'
   richtung: Hafen- und Marinaquellen auswerten, Lage belegen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Demre/Çayağzı nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-005
   abschnitt: sec-02-05-uebergang-kastellorizo
   art: buchweit
   schweregrad: gering
-  befund: Kastellorizo ist griechisch und steht auch im Band Südägäis; Inhalte abgleichen, Klarierungsregeln (Grundlagen 5.3)
-    nicht doppeln.
+  befund: Kastellorizo ist griechisch und steht auch im Band Südägäis; Inhalte abgleichen, Klarierungsregeln (Grundlagen 5.3) nicht doppeln.
   richtung: Mit dem Band Südägäis abstimmen.
   frage: 'Nicht ermittelt (23.12.2026): Der Abgleich mit dem Band Südägäis erfordert das Lesen und Lektorieren beider Bände und ist keine Quellenfrage; Klarierungsregeln stehen in Grundlagen 5.3.'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Kastellorizo: Abschnitt 2.5 bleibt Übergang, Klarierung verweist auf die Grundlagen; Abgleich mit Südägäis als Empfehlung im Bericht.'

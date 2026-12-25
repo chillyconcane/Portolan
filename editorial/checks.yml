@@ -1,0 +1,90 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gemiler-adasi-und-oeluedeniz
+  - sec-01-03-kalkan
+  - sec-01-04-kas-und-liman-agzi
+  - sec-02-01-ueberblick
+  - sec-02-02-uecagiz-und-kalekoey
+  - sec-02-03-goekkaya-limani
+  - sec-02-04-demre
+  - sec-02-05-uebergang-kastellorizo
+  date: '2026-12-25'
+  result: passed
+  time: '15:21'
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  digests:
+    sec-01-01-ueberblick: sha256:50b6efb5de3c80b1
+    sec-01-02-gemiler-adasi-und-oeluedeniz: sha256:aa95fd6562451d9a
+    sec-01-03-kalkan: sha256:b7fbea899bfc38d7
+    sec-01-04-kas-und-liman-agzi: sha256:ffc844582d366d2d
+    sec-02-01-ueberblick: sha256:9f1e46fd4a28ef4b
+    sec-02-02-uecagiz-und-kalekoey: sha256:ed95f1e1c3f6b1c5
+    sec-02-03-goekkaya-limani: sha256:7e45aa7b24fec053
+    sec-02-04-demre: sha256:bd51d7fae485d823
+    sec-02-05-uebergang-kastellorizo: sha256:d81c50ff2c34fee7
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gemiler-adasi-und-oeluedeniz
+  - sec-01-03-kalkan
+  - sec-01-04-kas-und-liman-agzi
+  - sec-02-01-ueberblick
+  - sec-02-02-uecagiz-und-kalekoey
+  - sec-02-03-goekkaya-limani
+  - sec-02-04-demre
+  - sec-02-05-uebergang-kastellorizo
+  date: '2026-12-25'
+  result: passed
+  time: '15:21'
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  digests:
+    sec-01-01-ueberblick: sha256:50b6efb5de3c80b1
+    sec-01-02-gemiler-adasi-und-oeluedeniz: sha256:aa95fd6562451d9a
+    sec-01-03-kalkan: sha256:b7fbea899bfc38d7
+    sec-01-04-kas-und-liman-agzi: sha256:ffc844582d366d2d
+    sec-02-01-ueberblick: sha256:9f1e46fd4a28ef4b
+    sec-02-02-uecagiz-und-kalekoey: sha256:ed95f1e1c3f6b1c5
+    sec-02-03-goekkaya-limani: sha256:7e45aa7b24fec053
+    sec-02-04-demre: sha256:bd51d7fae485d823
+    sec-02-05-uebergang-kastellorizo: sha256:d81c50ff2c34fee7
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-gemiler-adasi-und-oeluedeniz
+  - sec-01-03-kalkan
+  - sec-01-04-kas-und-liman-agzi
+  - sec-02-01-ueberblick
+  - sec-02-02-uecagiz-und-kalekoey
+  - sec-02-03-goekkaya-limani
+  - sec-02-04-demre
+  - sec-02-05-uebergang-kastellorizo
+  date: '2026-12-25'
+  result: passed
+  time: '15:21'
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  digests:
+    sec-01-01-ueberblick: sha256:50b6efb5de3c80b1
+    sec-01-02-gemiler-adasi-und-oeluedeniz: sha256:aa95fd6562451d9a
+    sec-01-03-kalkan: sha256:b7fbea899bfc38d7
+    sec-01-04-kas-und-liman-agzi: sha256:ffc844582d366d2d
+    sec-02-01-ueberblick: sha256:9f1e46fd4a28ef4b
+    sec-02-02-uecagiz-und-kalekoey: sha256:ed95f1e1c3f6b1c5
+    sec-02-03-goekkaya-limani: sha256:7e45aa7b24fec053
+    sec-02-04-demre: sha256:bd51d7fae485d823
+    sec-02-05-uebergang-kastellorizo: sha256:d81c50ff2c34fee7
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

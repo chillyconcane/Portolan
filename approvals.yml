@@ -2,4 +2,81 @@
 # Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
 #   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
 #   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
-entries: []
+entries:
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=50b6efb5de3c80b1e1ca5cbfdcb30fa9ade1ed55b0bc4b7a4bb29e8de122a0f8
+- kind: section
+  id: sec-01-02-gemiler-adasi-und-oeluedeniz
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=aa95fd6562451d9ad646110285a8febf6322cf126ac0dfcf950d81f4a7b38cb9
+- kind: section
+  id: sec-01-03-kalkan
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=b7fbea899bfc38d7093687259f65b997471a0cd69652d5a33fbed73f88a0396c
+- kind: section
+  id: sec-01-04-kas-und-liman-agzi
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=ffc844582d366d2ddab73af719d9edfe0c61c8fa23bf744bc3974b70234058be
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=9f1e46fd4a28ef4b0f99bb6a97eacb50b9f2844bd676dd4b5b19839f11fbd1ce
+- kind: section
+  id: sec-02-02-uecagiz-und-kalekoey
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=ed95f1e1c3f6b1c57b8f96a8f4fd8b1123a607bece6b406e412956c10fbb0f2a
+- kind: section
+  id: sec-02-03-goekkaya-limani
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=7e45aa7b24fec053b942c43d56a79efe74aeeab24f07a731ffe87b3cae715c20
+- kind: section
+  id: sec-02-04-demre
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=bd51d7fae485d823dc78db7c2a720f5e5fc860b193f00f827bc1d599eccb45bf
+- kind: section
+  id: sec-02-05-uebergang-kastellorizo
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: content_sha256=d81c50ff2c34fee7b3c34d79b387b258685255721c66399ab2d8d63f6722564e
+- kind: chapter
+  id: ch-01-von-oeluedeniz-bis-kas
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-kekova-demre-und-kastellorizo
+  action: granted
+  at: '2026-12-25T15:21:41+00:00'
+  by: chat
+  commit: 5ab7e69cbaa2f9e21ac62068b60e82afe718fd19
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
