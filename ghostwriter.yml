@@ -297,4 +297,5 @@ cover:
 
 # Plugins: aus den genutzten Funktionen des Buchs eingeschaltet (python scripts/plugins.py enable-used)
 plugins:
+  guide: {}
   erinnerung: {}
