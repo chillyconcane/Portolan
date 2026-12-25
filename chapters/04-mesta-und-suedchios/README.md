@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Mesta und die südliche Inselküste | `revision` |
+| 4.1 | Kap Mesta und Ormos Mesta | `revision` |
 | 4.2 | Südküste, Masticho und Kalamoti | `revision` |
 
 ## Kapitelstatus

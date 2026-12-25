@@ -1,14 +1,14 @@
 ---
 id: sec-04-01-ueberblick
 number: '4.1'
-title: Mesta und die südliche Inselküste
+title: Kap Mesta und Ormos Mesta
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 4.1 Mesta und die südliche Inselküste
+# 4.1 Kap Mesta und Ormos Mesta
 
 ## Ziel des Abschnitts
 
