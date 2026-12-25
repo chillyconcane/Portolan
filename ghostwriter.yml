@@ -89,7 +89,7 @@ structure:
     public: true
     title: Golf von Castellammare und San Vito lo Capo
     path: chapters/01-golf-von-castellammare-und-san-vito-lo-capo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -99,7 +99,7 @@ structure:
     public: true
     title: Trapani
     path: chapters/02-trapani
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -109,7 +109,7 @@ structure:
     public: true
     title: Favignana und Levanzo
     path: chapters/03-favignana-und-levanzo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -119,7 +119,7 @@ structure:
     public: true
     title: Marettimo
     path: chapters/04-marettimo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -129,7 +129,7 @@ structure:
     public: true
     title: Marsala
     path: chapters/05-marsala
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
