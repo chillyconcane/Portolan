@@ -202,3 +202,10 @@ entries:
   by: chat
   commit: 7886bec9b6e5ab3c564cb4ac8c566de7a12ee36d
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-01-02-reede-wracks-und-kabel
+  action: granted
+  at: '2026-12-25T16:10:07+00:00'
+  by: chat
+  commit: 384c00e32c6ef744c050dacaa43ba9dbc9e12860
+  note: content_sha256=6e66041c73a693486f11373e43c1ac24b33b19ac727d2e0b82b62c104aeea3a1
