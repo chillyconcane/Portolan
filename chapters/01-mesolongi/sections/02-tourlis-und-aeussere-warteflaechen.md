@@ -2,11 +2,11 @@
 id: sec-01-02-tourlis-und-aeussere-warteflaechen
 number: '1.2'
 title: Tourlis, Evinos und Krioneri
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Tourlis, Evinos und Krioneri
 
@@ -44,10 +44,6 @@ Kap Evinos ist eine niedrige Kiesspitze 18 sm östlich von Kap Oxia. Südlich da
 
 ### Krioneri
 
-Das kleine Städtchen liegt 6 sm nordöstlich von Kap Evinos am Ende einer Bucht, am Fuß des 914 m hohen Varasova. Vor dem Ort liegt ein kleiner Pier mit 3,7 m Wassertiefe. Man erreicht ihn über eine betonnte Rinne mit 4 m Baggertiefe; für die Einfahrt ist Ortskenntnis nötig. Die Quelle nennt keine Jahresangabe zu Pier und Rinne; ein aktueller Stand ist nicht belegt (Stand 12/2026).
+Das kleine Städtchen liegt 6 sm nordöstlich von Kap Evinos am Ende einer Bucht, am Fuß des 914 m hohen Varasova. Vor dem Ort liegt ein kleiner Pier mit 3,7 m Wassertiefe. Man erreicht ihn über eine betonnte Rinne mit 4 m Baggertiefe; für die Einfahrt ist Ortskenntnis nötig. Pier und Rinne sind ohne Jahresangabe beschrieben; ein aktueller Stand ist nicht belegt (Stand 12/2026).
 
-Etwa 3,5 sm westlich von Kap Antirrio liegt ein in der Seekarte eingetragenes Ankergebiet.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Außerhalb der Bucht von Krioneri, etwa 3,5 sm westlich von Kap Antirrio, liegt ein in der Seekarte eingetragenes Ankergebiet für die Schifffahrt vor der Meerenge.

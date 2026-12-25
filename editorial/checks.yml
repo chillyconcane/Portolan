@@ -87,3 +87,57 @@ checks:
     sec-03-02-verkehrsregelung-und-faehren: sha256:7bd2d721034b57d0
   report: editorial/lektorat-revier-ionisches-meer-golf-von-patras-2026-12-24.md
   notes: 5
+- id: pr-006
+  kind: structure
+  scope:
+  - sec-01-02-tourlis-und-aeussere-warteflaechen
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-strom-und-reede
+  - sec-03-02-verkehrsregelung-und-faehren
+  date: '2026-12-25'
+  result: passed
+  time: '16:16'
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  digests:
+    sec-01-02-tourlis-und-aeussere-warteflaechen: sha256:4bfffa842a981d40
+    sec-02-01-ueberblick: sha256:2fe270171b6905c9
+    sec-02-02-wetter-strom-und-reede: sha256:1fd56d9aecece27a
+    sec-03-02-verkehrsregelung-und-faehren: sha256:83ac753fa23f5054
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: language
+  scope:
+  - sec-01-02-tourlis-und-aeussere-warteflaechen
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-strom-und-reede
+  - sec-03-02-verkehrsregelung-und-faehren
+  date: '2026-12-25'
+  result: passed
+  time: '16:17'
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  digests:
+    sec-01-02-tourlis-und-aeussere-warteflaechen: sha256:4bfffa842a981d40
+    sec-02-01-ueberblick: sha256:2fe270171b6905c9
+    sec-02-02-wetter-strom-und-reede: sha256:1fd56d9aecece27a
+    sec-03-02-verkehrsregelung-und-faehren: sha256:83ac753fa23f5054
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: proofreading
+  scope:
+  - sec-01-02-tourlis-und-aeussere-warteflaechen
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-strom-und-reede
+  - sec-03-02-verkehrsregelung-und-faehren
+  date: '2026-12-25'
+  result: passed
+  time: '16:17'
+  commit: a84f0d399f62726051a44eff5e6d802be9cc918f
+  digests:
+    sec-01-02-tourlis-und-aeussere-warteflaechen: sha256:4bfffa842a981d40
+    sec-02-01-ueberblick: sha256:2fe270171b6905c9
+    sec-02-02-wetter-strom-und-reede: sha256:1fd56d9aecece27a
+    sec-03-02-verkehrsregelung-und-faehren: sha256:83ac753fa23f5054
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

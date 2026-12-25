@@ -2,11 +2,11 @@
 id: sec-03-02-verkehrsregelung-und-faehren
 number: '3.2'
 title: Verkehrsregelung und Fähren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Verkehrsregelung und Fähren
 
@@ -34,7 +34,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 An der Brücke regelt eine Verkehrszentrale den Schiffsverkehr. Sie ist Sektor 2 der Verkehrszentrale Patras, Rufname Rio Traffic, UKW-Kanal 13 und 14. Sektor 1 deckt den Golf von Patras und seine Zufahrten ab, Rufname Patrai Traffic, ebenfalls UKW-Kanal 13 und 14.
 
-Wer sich der Brücke nähert, meldet sich in 12, 5 und 2 sm Abstand und holt die Erlaubnis zur Durchfahrt ein: von Osten bei Rio Traffic, von Westen bei Patrai Traffic. Die Küstenwache führt die Verkehrszentrale Antirrio mit UKW-Kanal 14 und 13 (Stand Dezember 2026). Welche Brückenöffnung man nimmt, weist die Verkehrszentrale zu.
+Wer sich der Brücke nähert, meldet sich in 12, 5 und 2 sm Abstand und holt die Erlaubnis zur Durchfahrt ein: von Osten bei Rio Traffic, von Westen bei Patrai Traffic. Die Küstenwache führt dieselbe Stelle als Verkehrszentrale Antirrio, ebenfalls auf UKW-Kanal 14 und 13 (Stand Dezember 2026). Welche Brückenöffnung man nimmt, weist die Verkehrszentrale zu.
 
 #### Fähren und Sperrgebiet
 
