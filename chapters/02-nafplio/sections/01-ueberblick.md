@@ -22,6 +22,8 @@ Hafen an der Nordseite der Akronafplia-Halbinsel, Mole und 0,5 sm langer Wellenb
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Kontaktdaten und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.20, S. 199 bis 200. Feuer Pub. 113 (Nov. 2025) Nr. 15136, 15140. Lotsenkanal weder in Pub. 132 noch bei der Küstenwache genannt (Befund). Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Palamidi nach Pub. 132 (2026) Abschn. 12.20, S. 199–200; eine Sichtweite nennt die Quelle nicht. Keine Freigabe.
+
 ## Manuskript
 
 ### Nafplio
@@ -40,4 +42,4 @@ Die 20 m hohe Felsinsel Bourtzi mit ihrer Festung liegt an der Westseite des Haf
 
 ### Palamidi
 
-Der 223 m hohe, steile Rücken Palamidi mit seiner Festung erhebt sich 0,5 sm östlich von Kap Panagitsa.
+Der 223 m hohe, steile Rücken Palamidi erhebt sich 0,5 sm östlich von Kap Panagitsa am Westende einer Kette kahler Hügel. Die Festung auf seinem Kamm ist weithin auffällig.
