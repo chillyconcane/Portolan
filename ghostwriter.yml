@@ -89,7 +89,7 @@ structure:
     public: true
     title: Gythio und der Lakonische Golf
     path: chapters/01-gythio-und-der-lakonische-golf
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Elafonisos und Kap Maleas
     path: chapters/02-elafonisos-und-kap-maleas
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Kythira und Antikythira
     path: chapters/03-kythira-und-antikythira
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -135,7 +135,7 @@ structure:
     public: true
     title: Monemvasia
     path: chapters/04-monemvasia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

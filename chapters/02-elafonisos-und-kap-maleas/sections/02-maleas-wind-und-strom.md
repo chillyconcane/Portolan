@@ -2,11 +2,11 @@
 id: sec-02-02-maleas-wind-und-strom
 number: '2.2'
 title: Elafonisos-Straße und Kap Maleas
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Elafonisos-Straße und Kap Maleas
 

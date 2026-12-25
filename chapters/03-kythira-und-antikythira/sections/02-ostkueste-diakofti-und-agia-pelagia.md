@@ -2,11 +2,11 @@
 id: sec-03-02-ostkueste-diakofti-und-agia-pelagia
 number: '3.2'
 title: Ostküste, Diakofti und Agia Pelagia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Ostküste, Diakofti und Agia Pelagia
 

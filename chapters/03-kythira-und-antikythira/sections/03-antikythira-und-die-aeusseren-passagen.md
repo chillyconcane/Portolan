@@ -2,11 +2,11 @@
 id: sec-03-03-antikythira-und-die-aeusseren-passagen
 number: '3.3'
 title: Antikythira und die äußeren Passagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Antikythira und die äußeren Passagen
 

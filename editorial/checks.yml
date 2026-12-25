@@ -81,3 +81,87 @@ checks:
     mat-vorwort: sha256:db49cffaaf24e95c
   report: editorial/lektorat-revier-rund-um-athen-lakonien-kythira-und-monemvasia-2026-12-24.md
   notes: 6
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  - sec-02-01-ueberblick
+  - sec-02-02-maleas-wind-und-strom
+  - sec-03-01-ueberblick
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  - sec-04-01-ueberblick
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 57dc0a54b6096cd824375b101bdcbf15ae8ecb4d
+  digests:
+    sec-01-01-ueberblick: sha256:5d862b5abe25234d
+    sec-01-02-reede-fallboeen-und-schwemmland: sha256:8fc9d018526ee2bd
+    sec-02-01-ueberblick: sha256:75fa66f4aee4bc8a
+    sec-02-02-maleas-wind-und-strom: sha256:3f4d643dfd138f00
+    sec-03-01-ueberblick: sha256:d96ca866e8fc6de6
+    sec-03-02-ostkueste-diakofti-und-agia-pelagia: sha256:819eb4e4ecfb5186
+    sec-03-03-antikythira-und-die-aeusseren-passagen: sha256:5111b6344bc3b722
+    sec-04-01-ueberblick: sha256:0dbbf07097964a5f
+    sec-04-02-noerdliche-reeden-und-versunkene-sperre: sha256:666ac688fd814a02
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  - sec-02-01-ueberblick
+  - sec-02-02-maleas-wind-und-strom
+  - sec-03-01-ueberblick
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  - sec-04-01-ueberblick
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 57dc0a54b6096cd824375b101bdcbf15ae8ecb4d
+  digests:
+    sec-01-01-ueberblick: sha256:5d862b5abe25234d
+    sec-01-02-reede-fallboeen-und-schwemmland: sha256:8fc9d018526ee2bd
+    sec-02-01-ueberblick: sha256:75fa66f4aee4bc8a
+    sec-02-02-maleas-wind-und-strom: sha256:3f4d643dfd138f00
+    sec-03-01-ueberblick: sha256:d96ca866e8fc6de6
+    sec-03-02-ostkueste-diakofti-und-agia-pelagia: sha256:819eb4e4ecfb5186
+    sec-03-03-antikythira-und-die-aeusseren-passagen: sha256:5111b6344bc3b722
+    sec-04-01-ueberblick: sha256:0dbbf07097964a5f
+    sec-04-02-noerdliche-reeden-und-versunkene-sperre: sha256:666ac688fd814a02
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-reede-fallboeen-und-schwemmland
+  - sec-02-01-ueberblick
+  - sec-02-02-maleas-wind-und-strom
+  - sec-03-01-ueberblick
+  - sec-03-02-ostkueste-diakofti-und-agia-pelagia
+  - sec-03-03-antikythira-und-die-aeusseren-passagen
+  - sec-04-01-ueberblick
+  - sec-04-02-noerdliche-reeden-und-versunkene-sperre
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 57dc0a54b6096cd824375b101bdcbf15ae8ecb4d
+  digests:
+    sec-01-01-ueberblick: sha256:5d862b5abe25234d
+    sec-01-02-reede-fallboeen-und-schwemmland: sha256:8fc9d018526ee2bd
+    sec-02-01-ueberblick: sha256:75fa66f4aee4bc8a
+    sec-02-02-maleas-wind-und-strom: sha256:3f4d643dfd138f00
+    sec-03-01-ueberblick: sha256:d96ca866e8fc6de6
+    sec-03-02-ostkueste-diakofti-und-agia-pelagia: sha256:819eb4e4ecfb5186
+    sec-03-03-antikythira-und-die-aeusseren-passagen: sha256:5111b6344bc3b722
+    sec-04-01-ueberblick: sha256:0dbbf07097964a5f
+    sec-04-02-noerdliche-reeden-und-versunkene-sperre: sha256:666ac688fd814a02
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

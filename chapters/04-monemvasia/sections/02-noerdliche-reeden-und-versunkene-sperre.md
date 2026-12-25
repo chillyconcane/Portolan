@@ -2,11 +2,11 @@
 id: sec-04-02-noerdliche-reeden-und-versunkene-sperre
 number: '4.2'
 title: Nördliche Reeden und versunkene Sperre
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Nördliche Reeden und versunkene Sperre
 
