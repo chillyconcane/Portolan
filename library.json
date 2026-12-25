@@ -2686,9 +2686,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-kefalonia-und-ithaka",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -2698,12 +2698,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2103,
+        "words": 2072,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 0
+          "approved": 9
         },
         "history": [
           {
@@ -2788,27 +2788,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2103,
+            "words": 2072,
             "sections": {
               "total": 9,
               "open": 0,
               "written": 9,
-              "approved": 0
+              "approved": 9
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T14:20:28+01:00",
-      "last_commit": "Merge pull request #3640 from chillyconcane/claude/project-thread-4uyzfh-kef",
+      "updated_at": "2026-12-25T17:25:47+01:00",
+      "last_commit": "Merge pull request #3740 from chillyconcane/claude/project-thread-xqjzt0-kefalonia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2919,6 +2912,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-25T14:20:21+01:00",
       "last_commit": "Merge pull request #3638 from chillyconcane/claude/project-thread-4uyzfh-korfu",
       "editions": [],
