@@ -1,0 +1,93 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+  - sec-02-01-ueberblick
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+  - sec-03-01-ueberblick
+  - sec-03-02-dia-und-die-westlichen-anlagen
+  - sec-04-01-ueberblick
+  - sec-04-02-spinalonga-und-die-inneren-buchten
+  - sec-05-01-ueberblick
+  - sec-05-02-dionysaden-und-kap-sidero
+  date: '2026-12-25'
+  result: passed
+  time: '16:59'
+  commit: 672816f45a171801af475f04cff7c7aba1263a82
+  digests:
+    sec-01-01-ueberblick: sha256:80cfcfca0126803c
+    sec-01-02-souda-tiefer-naturhafen-und-marinegebiet: sha256:d31d8a1c71e48e22
+    sec-02-01-ueberblick: sha256:82e1d1cf3953f9c0
+    sec-02-02-panormo-und-die-kuestenfortsetzung: sha256:bd0366c3c83a4350
+    sec-03-01-ueberblick: sha256:7a5fc63b8b69c7af
+    sec-03-02-dia-und-die-westlichen-anlagen: sha256:3add575c53d9eda7
+    sec-04-01-ueberblick: sha256:721c6d32b3ac877d
+    sec-04-02-spinalonga-und-die-inneren-buchten: sha256:04762d798e563bb5
+    sec-05-01-ueberblick: sha256:10717b0f9d492f2b
+    sec-05-02-dionysaden-und-kap-sidero: sha256:e5afa38ba96309c1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+  - sec-02-01-ueberblick
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+  - sec-03-01-ueberblick
+  - sec-03-02-dia-und-die-westlichen-anlagen
+  - sec-04-01-ueberblick
+  - sec-04-02-spinalonga-und-die-inneren-buchten
+  - sec-05-01-ueberblick
+  - sec-05-02-dionysaden-und-kap-sidero
+  date: '2026-12-25'
+  result: passed
+  time: '16:59'
+  commit: 672816f45a171801af475f04cff7c7aba1263a82
+  digests:
+    sec-01-01-ueberblick: sha256:80cfcfca0126803c
+    sec-01-02-souda-tiefer-naturhafen-und-marinegebiet: sha256:d31d8a1c71e48e22
+    sec-02-01-ueberblick: sha256:82e1d1cf3953f9c0
+    sec-02-02-panormo-und-die-kuestenfortsetzung: sha256:bd0366c3c83a4350
+    sec-03-01-ueberblick: sha256:7a5fc63b8b69c7af
+    sec-03-02-dia-und-die-westlichen-anlagen: sha256:3add575c53d9eda7
+    sec-04-01-ueberblick: sha256:721c6d32b3ac877d
+    sec-04-02-spinalonga-und-die-inneren-buchten: sha256:04762d798e563bb5
+    sec-05-01-ueberblick: sha256:10717b0f9d492f2b
+    sec-05-02-dionysaden-und-kap-sidero: sha256:e5afa38ba96309c1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-souda-tiefer-naturhafen-und-marinegebiet
+  - sec-02-01-ueberblick
+  - sec-02-02-panormo-und-die-kuestenfortsetzung
+  - sec-03-01-ueberblick
+  - sec-03-02-dia-und-die-westlichen-anlagen
+  - sec-04-01-ueberblick
+  - sec-04-02-spinalonga-und-die-inneren-buchten
+  - sec-05-01-ueberblick
+  - sec-05-02-dionysaden-und-kap-sidero
+  date: '2026-12-25'
+  result: passed
+  time: '16:59'
+  commit: 672816f45a171801af475f04cff7c7aba1263a82
+  digests:
+    sec-01-01-ueberblick: sha256:80cfcfca0126803c
+    sec-01-02-souda-tiefer-naturhafen-und-marinegebiet: sha256:d31d8a1c71e48e22
+    sec-02-01-ueberblick: sha256:82e1d1cf3953f9c0
+    sec-02-02-panormo-und-die-kuestenfortsetzung: sha256:bd0366c3c83a4350
+    sec-03-01-ueberblick: sha256:7a5fc63b8b69c7af
+    sec-03-02-dia-und-die-westlichen-anlagen: sha256:3add575c53d9eda7
+    sec-04-01-ueberblick: sha256:721c6d32b3ac877d
+    sec-04-02-spinalonga-und-die-inneren-buchten: sha256:04762d798e563bb5
+    sec-05-01-ueberblick: sha256:10717b0f9d492f2b
+    sec-05-02-dionysaden-und-kap-sidero: sha256:e5afa38ba96309c1
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

@@ -2,11 +2,11 @@
 id: sec-02-02-panormo-und-die-kuestenfortsetzung
 number: '2.2'
 title: Panormo und die Küstenfortsetzung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Panormo und die Küstenfortsetzung
 

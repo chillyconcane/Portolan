@@ -2,11 +2,11 @@
 id: sec-04-02-spinalonga-und-die-inneren-buchten
 number: '4.2'
 title: Spinalonga und die inneren Buchten
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Spinalonga und die inneren Buchten
 
