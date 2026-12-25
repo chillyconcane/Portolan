@@ -1,0 +1,81 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-naoussa-und-despotiko
+  - sec-02-01-ueberblick
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+  - sec-03-01-ueberblick
+  - sec-03-02-schinoussa-iraklia-und-donoussa
+  - sec-04-01-ueberblick
+  - sec-04-02-nikouria-und-aigiali
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  digests:
+    sec-01-01-ueberblick: sha256:2d328b3b4a16a02e
+    sec-01-02-naoussa-und-despotiko: sha256:b0be12db60cb6b0b
+    sec-02-01-ueberblick: sha256:93044df605d5372f
+    sec-02-02-suedliche-buchten-und-chapman-rock: sha256:93f458cd18f5e126
+    sec-03-01-ueberblick: sha256:50ab95a7c2e730ed
+    sec-03-02-schinoussa-iraklia-und-donoussa: sha256:b616f242acd3181c
+    sec-04-01-ueberblick: sha256:b8c99b3adbe7b77b
+    sec-04-02-nikouria-und-aigiali: sha256:a93c8bc37bff5560
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-naoussa-und-despotiko
+  - sec-02-01-ueberblick
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+  - sec-03-01-ueberblick
+  - sec-03-02-schinoussa-iraklia-und-donoussa
+  - sec-04-01-ueberblick
+  - sec-04-02-nikouria-und-aigiali
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  digests:
+    sec-01-01-ueberblick: sha256:2d328b3b4a16a02e
+    sec-01-02-naoussa-und-despotiko: sha256:b0be12db60cb6b0b
+    sec-02-01-ueberblick: sha256:93044df605d5372f
+    sec-02-02-suedliche-buchten-und-chapman-rock: sha256:93f458cd18f5e126
+    sec-03-01-ueberblick: sha256:50ab95a7c2e730ed
+    sec-03-02-schinoussa-iraklia-und-donoussa: sha256:b616f242acd3181c
+    sec-04-01-ueberblick: sha256:b8c99b3adbe7b77b
+    sec-04-02-nikouria-und-aigiali: sha256:a93c8bc37bff5560
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-naoussa-und-despotiko
+  - sec-02-01-ueberblick
+  - sec-02-02-suedliche-buchten-und-chapman-rock
+  - sec-03-01-ueberblick
+  - sec-03-02-schinoussa-iraklia-und-donoussa
+  - sec-04-01-ueberblick
+  - sec-04-02-nikouria-und-aigiali
+  date: '2026-12-25'
+  result: passed
+  time: '16:57'
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  digests:
+    sec-01-01-ueberblick: sha256:2d328b3b4a16a02e
+    sec-01-02-naoussa-und-despotiko: sha256:b0be12db60cb6b0b
+    sec-02-01-ueberblick: sha256:93044df605d5372f
+    sec-02-02-suedliche-buchten-und-chapman-rock: sha256:93f458cd18f5e126
+    sec-03-01-ueberblick: sha256:50ab95a7c2e730ed
+    sec-03-02-schinoussa-iraklia-und-donoussa: sha256:b616f242acd3181c
+    sec-04-01-ueberblick: sha256:b8c99b3adbe7b77b
+    sec-04-02-nikouria-und-aigiali: sha256:a93c8bc37bff5560
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

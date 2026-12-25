@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Koufonisia und Keros
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Koufonisia und Keros
 
@@ -32,7 +32,7 @@ Südöstlich von Naxos liegen die Kleinen Kykladen, ein Feld aus kleinen Inseln,
 
 ### Koufonisia
 
-Koufonisia (36°56′N 25°36′E), 2 sm NW von Keros, sind zwei kleine Inseln: Ano Koufonisi im NE mit Feuer an der Westseite und Kato Koufonisi im SW, 0,7 sm SE von dessen Ostende ein Inselchen. Zwischen beiden führt ein schmaler Kanal mit 5 bis 7 m. Bei günstigen Bedingungen wird in der Südostzufahrt des Kanals auf 11 bis 15 m über festem Sand geankert; Ortskenntnis wird empfohlen. Auf Ano Koufonisi liegt bei Pargianos ein kleiner Hafen zwischen zwei Molen. Liegeplätze und Tiefen dort sind hier noch nicht beschrieben.
+Koufonisia (36°56′N 25°36′E), 2 sm NW von Keros, sind zwei kleine Inseln: Ano Koufonisi im NE mit Feuer an der Westseite und Kato Koufonisi im SW, 0,7 sm SE von dessen Ostende ein Inselchen. Zwischen beiden führt ein schmaler Kanal mit 5 bis 7 m. Bei günstigen Bedingungen wird in der Südostzufahrt des Kanals auf 11 bis 15 m über festem Sand geankert; Ortskenntnis wird empfohlen. Auf Ano Koufonisi liegt bei Pargianos ein kleiner Hafen zwischen zwei Molen. Liegeplätze und Tiefen dort sind nicht belegt (Stand 12/2026).
 
 Koufonisia Feuer: Fl R 3s, 9 m, 3 sm. Pargianos, Westmole Feuer: Fl R 3s, 8 m, 3 sm. Ostmole Feuer: Fl G 3s, 7 m, 3 sm (Stand 2025).
 

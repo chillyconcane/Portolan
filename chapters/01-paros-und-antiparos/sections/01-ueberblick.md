@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Paros und Antiparos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Paros und Antiparos
 
@@ -32,13 +32,13 @@ Paros (37°03′N 25°11′E) sieht aus wie ein runder Berg mit zwei Gipfeln, de
 
 ### Parikia
 
-Die Bucht Parikia (37°05′N 25°08′E) schneidet 6 sm SW von Kap Korakas in die Nordwestküste ein und wird südlich des niedrigen Kaps Agios Fokas mit Feuer angelaufen. Von W kommend passiert man nördlich der Portes, dem nördlichen Ende der Inselkette vor Antiparos. Das Inselchen Kaki Skala liegt in der Südzufahrt 1,4 sm SW von Kap Agios Fokas; um diese Inselkette liegen zahlreiche Felsriffe mit mindestens 6,6 m, hier ist äußerste Vorsicht geboten. Die Stadt Paros (Parikia) steht an der Südostseite der Bucht mit einer auffälligen Kirche und Windmühlen, davor ein kleiner Hafen. In der Buchtmitte wird über Sand und Schlick geankert. Liegeplätze für Yachten im Hafen sind hier noch nicht beschrieben.
+Die Bucht Parikia (37°05′N 25°08′E) schneidet 6 sm SW von Kap Korakas in die Nordwestküste ein und wird südlich des niedrigen Kaps Agios Fokas mit Feuer angelaufen. Von W kommend passiert man nördlich der Portes, dem nördlichen Ende der Inselkette vor Antiparos. Das Inselchen Kaki Skala liegt in der Südzufahrt 1,4 sm SW von Kap Agios Fokas; um diese Inselkette liegen zahlreiche Felsriffe mit mindestens 6,6 m, hier ist äußerste Vorsicht geboten. Die Stadt Paros (Parikia) steht an der Südostseite der Bucht mit einer auffälligen Kirche und Windmühlen, davor ein kleiner Hafen. In der Buchtmitte wird über Sand und Schlick geankert. Liegeplätze für Yachten im Hafen sind nicht belegt (Stand 12/2026).
 
 Kap Agios Fokas Feuer: Fl W 4s, 11 m, 6 sm (Stand 2025).
 
 ### Antiparos
 
-Antiparos (37°00′N 25°03′E), 300 m hoch, ist eine verhältnismäßig flache Insel; am Osthang des Gipfels liegt der Eingang einer berühmten großen Grotte. Eine Kette aus Inselchen, Felsen und Untiefen reicht bis 3,2 sm NNE der Nordspitze; an ihrem äußeren Ende liegen die zwei Felsen der Portes, das Feuer steht am nordöstlichen. Die Antiparos-Straße zwischen Antiparos und Paros ist an der engsten Stelle durch Felsen und Untiefen versperrt; das Inselchen Pantieronisi, 3 sm NE der Südspitze von Antiparos, ist das äußere einer Kette, die von SE in die Straße reicht. Nur zwei flache Kanäle für ortskundige kleine Boote führen hindurch. Liegeplätze im Hafen von Antiparos sind hier noch nicht beschrieben.
+Antiparos (37°00′N 25°03′E), 300 m hoch, ist eine verhältnismäßig flache Insel; am Osthang des Gipfels liegt der Eingang einer berühmten großen Grotte. Eine Kette aus Inselchen, Felsen und Untiefen reicht bis 3,2 sm NNE der Nordspitze; an ihrem äußeren Ende liegen die zwei Felsen der Portes, das Feuer steht am nordöstlichen. Die Antiparos-Straße zwischen Antiparos und Paros ist an der engsten Stelle durch Felsen und Untiefen versperrt; das Inselchen Pantieronisi, 3 sm NE der Südspitze von Antiparos, ist das äußere einer Kette, die von SE in die Straße reicht. Nur zwei flache Kanäle für ortskundige kleine Boote führen hindurch. Liegeplätze im Hafen von Antiparos sind nicht belegt (Stand 12/2026).
 
 Portes Feuer: Fl(2) W 10s, 22 m, 7 sm. Salange-Inselchen Feuer: Fl WR 4s, 11 m. Antiparos, Pierkopf Feuer: Fl R 2s, 7 m, 3 sm (Stand 2025).
 

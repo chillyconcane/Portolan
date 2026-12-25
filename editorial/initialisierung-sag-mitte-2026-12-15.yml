@@ -6,7 +6,8 @@ befunde:
   schweregrad: wesentlich
   befund: 'Parikia und Antiparos: Liegeplätze für Yachten nicht belegt.'
   richtung: Yachtplätze und Tiefen in Parikia und Antiparos mit Datum ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-002
   abschnitt: sec-01-02-naoussa-und-despotiko
   art: fakt
@@ -21,7 +22,8 @@ befunde:
   schweregrad: wesentlich
   befund: 'Naxos-Stadt: Yachthafen und Liegeplätze nicht belegt.'
   richtung: Yachthafen Naxos (Plätze, Tiefen, Betreiber) mit Datum ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -50,8 +52,7 @@ befunde:
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: Mehrere Positionen genähert (Parikia, Marmara, Paros-Naxos-Straße, Naxos-Stadt, Buchten im Süden von Naxos, Kleine
-    Kykladen, Antikeri, Gramvousa, Kalotiri, Liadi).
+  befund: Mehrere Positionen genähert (Parikia, Marmara, Paros-Naxos-Straße, Naxos-Stadt, Buchten im Süden von Naxos, Kleine Kykladen, Antikeri, Gramvousa, Kalotiri, Liadi).
   richtung: 'Positionen im Nachlauf an der Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
   status: entschieden
