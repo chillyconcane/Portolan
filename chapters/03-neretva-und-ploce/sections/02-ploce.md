@@ -42,7 +42,7 @@ Das flache, sumpfige Delta ist beidseits von steil ansteigendem Land begrenzt; d
 - Die Zufahrt zur Uvala Vela Posta hat in der Mitte eine Mindesttiefe von 13 m im äußeren und 10,5 m im inneren Teil bei 600 m Breite. Das Fahrwasser versandet. Für 2017 sind Bauarbeiten an der Einfahrt und nördlich davon verzeichnet; den aktuellen Stand zeigt die Seekarte.
 - Wer von N oder NW kommt, hält mindestens 1 sm Abstand von Rt Višnjica, bis er in der Achse des Zufahrtsfahrwassers liegt. Auslaufende runden das Kap in 0,5 sm Abstand und haben Vorrang vor Einlaufenden.
 - In der Bucht gilt eine Höchstgeschwindigkeit von 6 kn.
-- Der Verkehrsdienst ist für die Berufsschifffahrt verbindlich: VTS Ploče auf UKW-Kanal 14 im Routing-Sektor, Ploče Traffic auf Kanal 9 im Manövriersektor, zu dem der Ankerplatz, das Fahrwasser und die Neretva bis zur Brücke in Metković gehören. Die Hafenbehörde hört UKW-Kanal 10 und 16, die Hafenaufsicht 9, 16 und 70. Für Schiffe über 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht (Seehandbuch, Berichtigungsstand 2024). Welche Meldungen für Sportboote gelten, ist hier nicht belegt.
+- Der Verkehrsdienst ist für die Berufsschifffahrt verbindlich: VTS Ploče auf UKW-Kanal 14 im Routing-Sektor, Ploče Traffic auf Kanal 9 im Manövriersektor, zu dem der Ankerplatz, das Fahrwasser und die Neretva bis zur Brücke in Metković gehören. Die Hafenbehörde hört UKW-Kanal 10 und 16, die Hafenaufsicht 9, 16 und 70. Für Schiffe ab 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht (Seehandbuch, Berichtigungsstand 2024). Welche Meldungen für Sportboote gelten, ist hier nicht belegt.
 
 #### Wind und Strom
 
