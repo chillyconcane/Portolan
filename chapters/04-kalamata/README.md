@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 4.1 | Kalamata: Hafen und Vorfeld | `revision` |
-| 4.2 | Ankern und Versandung | `revision` |
+| 4.2 | Reede, Versandung und Winde im Golf | `revision` |
 
 ## Kapitelstatus
 

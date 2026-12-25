@@ -2,11 +2,11 @@
 id: sec-05-02-suedliche-mani-bis-tenaro
 number: '5.2'
 title: Südliche Mani bis Tenaro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Südliche Mani bis Tenaro
 
@@ -42,6 +42,6 @@ Das 310 m hohe Kap, 4,2 sm südlich von Kap Tigani, ist die Südwestspitze eines
 
 Die Felsgruppe Karavi liegt 4 sm westnordwestlich von Kap Tenaro, der Südspitze der Peloponnes. Das Feuer auf Kap Tenaro zeigt Fl(2)W 20 s, Feuerhöhe 41 m, Tragweite 22 sm (Stand 2025).
 
-### Wind und Strom am Golfausgang
+### Strom am Golfausgang
 
-Der Strom läuft entlang der Küste allgemein nach Nordwest und erreicht vor Kap Tenaro bis 1 kn, in den Durchfahrten zwischen Inseln mehr. Im Winter fällt der Nordost böig von den Bergen; am Ausgang des Messenischen Golfs springt er plötzlich zwischen Nordost und Südost.
+Der Strom läuft entlang der Küste allgemein nach Nordwest und erreicht vor Kap Tenaro bis 1 kn, in den Durchfahrten zwischen Inseln mehr. Die Winde des Golfs, auch der böige Nordost im Winter, stehen in Abschnitt 4.2.

@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Methoni und der Inselkanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Methoni und der Inselkanal
 
@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 ### Methoni
 
-Kap Sakouli, 10 sm nordwestlich von Kap Akritas, ist die Südspitze eines Inselchens, das über einen Damm mit einem niedrigen Vorsprung des Festlands verbunden ist. Auf dem Inselchen steht ein auffälliger Turm, auf dem Vorsprung eine auffällige Festung. An der Ostseite des Vorsprungs liegt hinter einer Mole ein kleiner Hafen; der Ort Methoni liegt 0,7 sm nördlich davon. Der Pierkopf zeigt Fl.R 3 s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). Kleine Fahrzeuge ankern etwa 0,3 sm ostsüdöstlich von Kap Sakouli auf 9 m.
+Kap Sakouli, 10 sm nordwestlich von Kap Akritas, ist die Südspitze eines Inselchens, das über einen Damm mit einem niedrigen Vorsprung des Festlands verbunden ist. Auf dem Inselchen steht ein auffälliger Turm, auf dem Vorsprung eine auffällige Festung. An der Ostseite des Vorsprungs liegt hinter einer Mole ein kleiner Hafen; der Ort Methoni liegt 0,7 sm nördlich davon. Der Pierkopf zeigt Fl.R 3 s, Feuerhöhe 6 m, Tragweite 3 sm (Stand 2025). Kleine Fahrzeuge ankern etwa 0,3 sm ostsüdöstlich von Kap Sakouli auf 9 m. Liegeplätze, Versorgung und Hafenamt sind nicht belegt (Stand 12/2026).
 
 ### Meerenge von Methoni
 

@@ -2,11 +2,11 @@
 id: sec-01-02-hafen-und-ankerraum
 number: '1.2'
 title: Hafen und Ankerraum
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Hafen und Ankerraum
 
@@ -39,7 +39,3 @@ Etwa 0,5 sm nordnordwestlich der Hafeneinfahrt liegt eine Betriebsfläche für W
 #### Ankerplätze in der Bucht
 
 Man kann in der Bucht nach Tiefgang ankern, außer im unreinen Nordteil. Im Sommer liegen große Schiffe meist etwa 0,3 sm nördlich von Pylos auf 18 m. Im Winter weicht man der schweren Dünung aus und ankert östlich von Chelonisi auf 18 bis 24 m.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

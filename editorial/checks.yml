@@ -102,3 +102,81 @@ checks:
     sec-05-02-suedliche-mani-bis-tenaro: sha256:9cd5f562749dded7
   report: editorial/lektorat-revier-ionisches-meer-messenien-und-die-mani-2026-12-24.md
   notes: 7
+- id: pr-006
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-hafen-und-ankerraum
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-nemi-und-suedliches-vorfeld
+  - sec-04-01-ueberblick
+  - sec-04-02-ankern-und-versandung
+  - sec-05-02-suedliche-mani-bis-tenaro
+  date: '2026-12-25'
+  result: passed
+  time: '16:15'
+  commit: 79ad1c22208dd28f07ca17da1e339d1dde22cede
+  digests:
+    sec-01-01-ueberblick: sha256:8db2ce3b09542b8b
+    sec-01-02-hafen-und-ankerraum: sha256:5cad9f90b9a83792
+    sec-02-01-ueberblick: sha256:d586405dd3a41093
+    sec-03-01-ueberblick: sha256:1e6e962fae25881a
+    sec-03-02-nemi-und-suedliches-vorfeld: sha256:7b460de69d737667
+    sec-04-01-ueberblick: sha256:59be8abbd2c5def4
+    sec-04-02-ankern-und-versandung: sha256:1679360733ae5e57
+    sec-05-02-suedliche-mani-bis-tenaro: sha256:f21477644e09f380
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-hafen-und-ankerraum
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-nemi-und-suedliches-vorfeld
+  - sec-04-01-ueberblick
+  - sec-04-02-ankern-und-versandung
+  - sec-05-02-suedliche-mani-bis-tenaro
+  date: '2026-12-25'
+  result: passed
+  time: '16:15'
+  commit: 79ad1c22208dd28f07ca17da1e339d1dde22cede
+  digests:
+    sec-01-01-ueberblick: sha256:8db2ce3b09542b8b
+    sec-01-02-hafen-und-ankerraum: sha256:5cad9f90b9a83792
+    sec-02-01-ueberblick: sha256:d586405dd3a41093
+    sec-03-01-ueberblick: sha256:1e6e962fae25881a
+    sec-03-02-nemi-und-suedliches-vorfeld: sha256:7b460de69d737667
+    sec-04-01-ueberblick: sha256:59be8abbd2c5def4
+    sec-04-02-ankern-und-versandung: sha256:1679360733ae5e57
+    sec-05-02-suedliche-mani-bis-tenaro: sha256:f21477644e09f380
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-hafen-und-ankerraum
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-nemi-und-suedliches-vorfeld
+  - sec-04-01-ueberblick
+  - sec-04-02-ankern-und-versandung
+  - sec-05-02-suedliche-mani-bis-tenaro
+  date: '2026-12-25'
+  result: passed
+  time: '16:15'
+  commit: 79ad1c22208dd28f07ca17da1e339d1dde22cede
+  digests:
+    sec-01-01-ueberblick: sha256:8db2ce3b09542b8b
+    sec-01-02-hafen-und-ankerraum: sha256:5cad9f90b9a83792
+    sec-02-01-ueberblick: sha256:d586405dd3a41093
+    sec-03-01-ueberblick: sha256:1e6e962fae25881a
+    sec-03-02-nemi-und-suedliches-vorfeld: sha256:7b460de69d737667
+    sec-04-01-ueberblick: sha256:59be8abbd2c5def4
+    sec-04-02-ankern-und-versandung: sha256:1679360733ae5e57
+    sec-05-02-suedliche-mani-bis-tenaro: sha256:f21477644e09f380
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

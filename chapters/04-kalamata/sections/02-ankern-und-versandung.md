@@ -1,14 +1,14 @@
 ---
 id: sec-04-02-ankern-und-versandung
 number: '4.2'
-title: Ankern und Versandung
-status: revision
+title: Reede, Versandung und Winde im Golf
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 4.2 Ankern und Versandung
+# 4.2 Reede, Versandung und Winde im Golf
 
 ## Ziel des Abschnitts
 

@@ -1,14 +1,14 @@
 ---
 id: sec-03-02-nemi-und-suedliches-vorfeld
 number: '3.2'
-title: Westküste des Golfs von Akritas bis Pamisos
-status: revision
+title: Westküste des Messenischen Golfs bis zum Pamisos
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 3.2 Westküste des Golfs von Akritas bis Pamisos
+# 3.2 Westküste des Messenischen Golfs bis zum Pamisos
 
 ## Ziel des Abschnitts
 
