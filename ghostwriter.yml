@@ -9,7 +9,7 @@ project:
   translations_planned: []
   description_short: 'Lakonien, Kythira und Monemvasia: Gythio, die Mani-Buchten, Elafonisos, Neapoli, Kap Maleas, Kythira, Antikythira und Monemvasia, mit Feuern, Ankerplätzen und Passagen.'
   description: 'Am Südende der Peloponnes treffen die Wege von Westen in die Ägäis zusammen. Der Band beschreibt den Lakonischen Golf mit Gythio und den Buchten der Mani, die befahrene Elafonisos-Straße und das böige Kap Maleas, Kythira mit seinen wenigen geschützten Plätzen, die Inselchen der Kythira-Passage und das steile Antikythira sowie die Felsinsel Monemvasia mit ihrer Bucht. Feuer sind mit ihrem Stand angegeben.'
-  target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
+  target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, in Lakonien, rund um Kythira und Monemvasia oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
   current_edition: 0
@@ -89,7 +89,7 @@ structure:
     public: true
     title: Gythio und der Lakonische Golf
     path: chapters/01-gythio-und-der-lakonische-golf
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Elafonisos und Kap Maleas
     path: chapters/02-elafonisos-und-kap-maleas
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -111,13 +111,13 @@ structure:
       path: chapters/02-elafonisos-und-kap-maleas/sections/01-ueberblick.md
     - id: sec-02-02-maleas-wind-und-strom
       public: false
-      title: 'Maleas: Wind und Strom'
+      title: Elafonisos-Straße und Kap Maleas
       path: chapters/02-elafonisos-und-kap-maleas/sections/02-maleas-wind-und-strom.md
   - id: ch-03-kythira-und-antikythira
     public: true
     title: Kythira und Antikythira
     path: chapters/03-kythira-und-antikythira
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -135,7 +135,7 @@ structure:
     public: true
     title: Monemvasia
     path: chapters/04-monemvasia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

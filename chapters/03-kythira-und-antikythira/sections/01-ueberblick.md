@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: 'Kythira: westliche und südliche Buchten'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Kythira: westliche und südliche Buchten
 
@@ -50,7 +50,7 @@ Die Lindo-Inseln (36°12′N 22°54′E), zwei von Felsen gesäumte Inselchen, l
 
 Kap Trachilos (36°08′N 23°00′E), die Südspitze von Kythira, ist das Ende einer schmalen Landzunge. Dicht östlich davon öffnet sich die kleine, nach Süden offene Bucht von Kapsali, ein natürlicher Hafen. Bei starkem Wind zwischen Südost und Südwest ist sie unsicher.
 
-Der flache Gipfel des Kapsali, 477 m hoch, steht 1,7 sm nordwestlich der Bucht; an seiner Nordwestschulter liegt ein auffälliges Kloster. Dicht nördlich der Bucht trägt ein 322 m hoher Hügel ein weißes Haus. Auf Kap Grosso, der östlichen Einfahrtsspitze, steht eine auffällige weiße Mühle. Die Stadt Kythira mit ihrer großen Festung steht an der Nordwestseite der Bucht und fällt weithin auf; davor liegt ein Kleinfahrzeughafen, der nach Angaben der Tourismusseite der Insel bis zu 30 Fahrzeuge aufnimmt (`src-web-visitkythera-travel`); Yachten liegen mit dem Heck am Kai, Wasser und Strom gibt es (Revierführer, `src-web-barbaros-kythira`). Tiefen am Kai und die Plätze in Diakofti und Agia Pelagia sind nicht belegt (Stand 12/2026); vor dem Anlaufen fragt man bei der Hafenbehörde Kythira an.
+Der flache Gipfel des Kapsali, 477 m hoch, steht 1,7 sm nordwestlich der Bucht; an seiner Nordwestschulter liegt ein auffälliges Kloster. Dicht nördlich der Bucht trägt ein 322 m hoher Hügel ein weißes Haus. Auf Kap Grosso, der östlichen Einfahrtsspitze, steht eine auffällige weiße Mühle. Die Stadt Kythira mit ihrer großen Festung steht an der Nordwestseite der Bucht und fällt weithin auf; davor liegt ein Kleinfahrzeughafen, der nach Angaben der Tourismusseite der Insel bis zu 30 Fahrzeuge aufnimmt (`src-web-visitkythera-travel`); Yachten liegen mit dem Heck am Kai, Wasser und Strom gibt es (Revierführer, `src-web-barbaros-kythira`). Tiefen am Kai sind nicht belegt (Stand 12/2026); vor dem Anlaufen fragt man bei der Hafenbehörde Kythira an.
 
 An der Ostseite der Bucht steht ein Turm mit Wohnhaus und Fl.W 3 s, 24 m, 10 sm, am Kopf des Piers ein Feuer F.G, 10 m, 3 sm (Stand 2025). Der beste Ankerplatz liegt auf 29 m, Schlick und Sand, etwa 0,3 sm südsüdwestlich des Hafens.
 

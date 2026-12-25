@@ -2,11 +2,11 @@
 id: sec-03-02-ostkueste-diakofti-und-agia-pelagia
 number: '3.2'
 title: Ostküste, Diakofti und Agia Pelagia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Ostküste, Diakofti und Agia Pelagia
 
@@ -30,7 +30,7 @@ Die Bucht Ormos Agiou Nikolaou öffnet sich 5,5 sm nördlich von Kap Kapello; be
 
 ### Dragonera-Inseln
 
-Die beiden Dragonera-Inseln (36°13′N 23°06′E) liegen dicht vor der Ostspitze von Kythira. Dragonera, die südliche und größere, ist 39 m hoch; Antidragonera, die nördliche, 20 m hoch, zeigt Fl(3)W 15 s, 14 m, 7 sm (Stand 2025). Beide tragen spärliches Gras und niedriges Gestrüpp und sehen mit einer Senke zwischen zwei Kuppen fast gleich aus. Bei Nordostwind bricht die See schwer über die Felsen vor der Ostseite von Dragonera. Kleine Fahrzeuge finden zwischen der Insel und den beiden Inselchen einen vorübergehenden Ankerplatz auf 20 bis 37 m; in der Zufahrt liegen Stellen mit unreinem Grund, daher nur mit Ortskenntnis.
+Die beiden Dragonera-Inseln (36°13′N 23°06′E) liegen dicht vor der Ostspitze von Kythira. Dragonera, die südliche und größere, ist 39 m hoch; Antidragonera, die nördliche, 20 m hoch, zeigt Fl(3)W 15 s, 14 m, 7 sm (Stand 2025). Beide tragen spärliches Gras und niedriges Gestrüpp und sehen mit einer Senke zwischen zwei Kuppen fast gleich aus. Bei Nordostwind bricht die See schwer über die Felsen vor der Ostseite von Dragonera. Kleine Fahrzeuge finden zwischen Kythira und den beiden Inselchen einen vorübergehenden Ankerplatz auf 20 bis 37 m; in der Zufahrt liegen Stellen mit unreinem Grund, daher nur mit Ortskenntnis.
 
 ### Makronisi
 
@@ -38,8 +38,8 @@ Makronisi (36°16′N 23°05′E) liegt dicht vor der Küste, 2,5 sm nordwestlic
 
 ### Diakofti
 
-Zwischen Makronisi und der Küste liegt der kleine Naturhafen Diakofti. Im Südwestteil steht das Dorf vor einem Steinpier, an dem Küstenschiffe festmachen; der Molenkopf zeigt Fl.R 3 s, 9 m, 3 sm (Stand 2025). Mit Ortskenntnis ankert man gut auf 22 m nahe der Hafenmitte.
+Zwischen Makronisi und der Küste liegt der kleine Naturhafen Diakofti. Im Südwestteil steht das Dorf vor einem Steinpier, an dem Küstenschiffe festmachen; der Molenkopf zeigt Fl.R 3 s, 9 m, 3 sm (Stand 2025). Nach der Tourismusseite der Insel ist Diakofti der Fährhafen der Ostseite (`src-web-visitkythera-travel`). Mit Ortskenntnis ankert man gut auf 22 m nahe der Hafenmitte. Tiefen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 ### Agia Pelagia
 
-Das Dorf Agia Pelagia (36°19′N 22°59′E) liegt 6 sm nordwestlich von Makronisi an der Küste; dicht südlich davon steht ein Turm, an dem man es erkennt. Vor dem Dorf liegt eine 220 m lange Mole mit 1,5 bis 4 m; ihr Feuer zeigt Fl.R 1,5 s, 7 m, 3 sm (Stand 2025). Kleine Fahrzeuge ankern vor dem Dorf auf 22 m.
+Das Dorf Agia Pelagia (36°19′N 22°59′E) liegt 6 sm nordwestlich von Makronisi an der Küste; dicht südlich davon steht ein Turm, an dem man es erkennt. Vor dem Dorf liegt eine 220 m lange Mole mit 1,5 bis 4 m; ihr Feuer zeigt Fl.R 1,5 s, 7 m, 3 sm (Stand 2025). Kleine Fahrzeuge ankern vor dem Dorf auf 22 m; Liegeplätze für Yachten an der Mole sind nicht belegt (Stand 12/2026).

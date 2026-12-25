@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 2.1 | Elafonisos und Neapoli | `revision` |
-| 2.2 | Maleas: Wind und Strom | `revision` |
+| 2.2 | Elafonisos-Straße und Kap Maleas | `revision` |
 
 ## Kapitelstatus
 

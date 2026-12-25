@@ -2,11 +2,11 @@
 id: sec-03-03-antikythira-und-die-aeusseren-passagen
 number: '3.3'
 title: Antikythira und die äußeren Passagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Antikythira und die äußeren Passagen
 
@@ -36,7 +36,7 @@ Avgo (36°06′N 23°00′E) liegt 3,1 sm südwestlich von Kap Kapello. Das 194 
 
 ### Kofinidia
 
-Die Kofinidia (36°06′N 23°09′E), 5 sm ostnordöstlich von Avgo, sind zwei kleine felsige Inselchen, 0,6 sm auseinander. Im Notfall kann man zwischen ihnen hindurch, aber mit Vorsicht: Der Strom ist hier stark und unregelmäßig. Das nördliche und größere ist 10 m hoch und flach; dicht vor seiner Südseite liegt ein Felsen mit 2,7 m. 1,7 sm südöstlich und 1,2 sm südlich des südlichen Inselchens liegen Felsstellen mit etwa 25 m.
+Die Kofinidia (36°06′N 23°09′E) östlich von Avgo sind zwei kleine felsige Inselchen, 0,6 sm auseinander. Das Seehandbuch nennt 5 sm ostnordöstlich von Avgo; nach den Koordinaten beider Inseln sind es rund 7 sm fast genau östlich, maßgeblich ist die Seekarte. Im Notfall kann man zwischen ihnen hindurch, aber mit Vorsicht: Der Strom ist hier stark und unregelmäßig. Das nördliche und größere ist 10 m hoch und flach; dicht vor seiner Südseite liegt ein Felsen mit 2,7 m. 1,7 sm südöstlich und 1,2 sm südlich des südlichen Inselchens liegen Felsstellen mit etwa 25 m.
 
 ### Pori
 

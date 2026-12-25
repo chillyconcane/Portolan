@@ -2,11 +2,11 @@
 id: sec-01-02-reede-fallboeen-und-schwemmland
 number: '1.2'
 title: Mani-Buchten und Ostseite des Golfs
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Mani-Buchten und Ostseite des Golfs
 

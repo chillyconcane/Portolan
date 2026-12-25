@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Gythio und der Lakonische Golf
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Gythio und der Lakonische Golf
 
@@ -30,7 +30,7 @@ Der Lakonische Golf öffnet sich zwischen Kap Tenaro und Elafonisos nach Süden.
 
 ### Gythio
 
-Gythio (36°45′N 22°34′E) ist ein kleiner Hafen vor einer offenen Reede, die nach Süden die Insel Kranai schützt; ein Damm verbindet die Insel an ihrem Westende mit dem Festland. Große Schiffe laden auf der Reede mit Leichtern. Der Hafen liegt vor dem nördlichen Teil der Stadt und ist nach Osten durch eine Mole mit Kai geschützt, die nach Norden und dann nach Nordosten verläuft. An den Kais stehen 2 bis 8 m; sie nutzen Fischer, Küstenschiffe, kleine Fahrzeuge und Yachten. Schiffe bis 130 m Länge und 7 m Tiefgang haben hier schon festgemacht. Der Kopf des Anlegers zeigt Fl.R 3 s, 7 m, 3 sm (Stand 2025).
+Gythio (36°45′N 22°34′E) ist ein kleiner Hafen vor einer offenen Reede, die nach Süden die Insel Kranai schützt; ein Damm verbindet die Insel an ihrem Westende mit dem Festland. Große Schiffe laden auf der Reede mit Leichtern. Der Hafen liegt vor dem nördlichen Teil der Stadt und ist nach Osten durch eine Mole mit Kai geschützt, die nach Norden und dann nach Nordosten verläuft. An den Kais stehen 2 bis 8 m; sie nutzen Fischer, Küstenschiffe, kleine Fahrzeuge und Yachten. Schiffe bis 130 m Länge und 7 m Tiefgang haben hier schon festgemacht. Der Kopf des Anlegers zeigt Fl.R 3 s, 7 m, 3 sm (Stand 2025). Gastliegeplätze, Versorgung und Formalitäten für Yachten sind nicht belegt (Stand 12/2026).
 
 Eine auffällige Kirche krönt den Hügel dicht hinter der Stadt. 1,2 sm südlich von Kranai liegt Kap Mounda mit vorgelagerten Felsen; das Dorf Mavrovouni steht 0,5 sm nordwestlich davon auf ansteigendem Gelände und ist von allen Seiten gut zu sehen.
 
