@@ -6,37 +6,51 @@ befunde:
   schweregrad: wesentlich
   befund: Liegeplätze für Yachten in Messina (Marinas, Tiefen, Kanäle) fehlen.
   richtung: Hafenbehörde und Marinabetreiber nachschlagen und Liegeplätze ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.1: Yachtliegeplätze Messina (Marinas, Tiefen, UKW-Kanal) im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben
+    (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt
+    ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Yachtliegeplätze in Milazzo und Regeln des Schutzgebiets Capo Milazzo für Yachten fehlen.
   richtung: Verordnung des Schutzgebiets und Marinas in Milazzo nachschlagen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 3.1: Yachtliegeplätze Milazzo und Regeln des Schutzgebiets Capo Milazzo im Text als „nicht belegt
+    (Stand 12/2026)“ gekennzeichnet, Verweis auf Zonenplan, Reglement und Band „Reviergrundlagen“ (Peters Regel vom 25.12.2026).
+    Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses
+    Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Portorosa, Patti und Capo d'Orlando ohne Liegeplätze, Tiefen und Kanäle.
   richtung: Marinaangaben nachschlagen und je Ort ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.1: Liegeplätze Portorosa, Patti und Capo d’Orlando im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben
+    (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt
+    ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Kenterzeiten der Straße von Messina fehlen (siehe Grundlagenband, Befund dort).
-  richtung: 'Mit dem Grundlagenband abgleichen, sobald die Stromtafeln eingesehen sind. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Das Grundlagenband beschreibt die Kenterung (rund 50 min später je Tag) nach Treccani und nennt die IIM-Tafeln I.I. 3133; die Tafeln selbst sind nicht eingesehen, konkrete Kenterzeiten fehlen weiter.'
+  richtung: 'Mit dem Grundlagenband abgleichen, sobald die Stromtafeln eingesehen sind. Entschieden 24.12.2026 (Peter, Entscheidung
+    E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Das Grundlagenband beschreibt die Kenterung (rund 50 min später je Tag) nach Treccani
+    und nennt die IIM-Tafeln I.I. 3133; die Tafeln selbst sind nicht eingesehen, konkrete Kenterzeiten fehlen weiter.'
   status: entschieden
 - id: b-005
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Position Portorosa genähert, Ganzirri und Pace als Ankerplatz vor Ganzirri gesetzt.
-  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
+  richtung: 'Positionen an der Seekarte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung
+    akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft);
+    Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten
+    sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
   status: entschieden
