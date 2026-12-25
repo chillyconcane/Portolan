@@ -22,6 +22,8 @@ Knimis-Straße als Hauptweg in den Malischen Golf; Lichaden niedrig mit Strongyl
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.20 und 15.21, S. 239. Feuer Pub. 113 (Nov. 2025) Nr. 16375–16388. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Research Rock, Kap Drepano und Bucht Achinos ergänzt; Kap Lithada blieb unverändert, weil alle belegten Aussagen dazu schon unter Lichaden, Strongyli und Knimis-Straße stehen. Belege: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.20, 15.21 und 15.23, S. 239; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 16380, 16384. Markierung von Research Rock und Tiefen der Bucht Achinos nicht in den Quellen; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Knimis-Straße
@@ -42,7 +44,7 @@ Strongyli (Nisis Strongili), das südliche Inselchen der Lichaden, ist niedrig u
 
 ### Research Rock
 
-**Research Rock mit 8 m geringster Tiefe liegt rund 0,7 sm ostsüdöstlich des Feuers auf Strongyli.**
+**Research Rock mit 8 m geringster Tiefe liegt rund 0,7 sm ostsüdöstlich des Feuers auf Strongyli (38°48,5′N 22°49,3′E) und ist die einzige Gefahr in der Hauptdurchfahrt zwischen Kap Knimis und Strongyli.** Eine Tonne oder Bake ist für die Untiefe nicht belegt (Stand 12/2026); man richtet sich nach der Seekarte und dem Feuer von Strongyli.
 
 ### Kap Knimis
 
@@ -58,7 +60,7 @@ Der Malische Golf (Maliakos Kolpos, 38°52′N 22°38′E) schneidet in das grie
 
 ### Kap Drepano
 
-Kap Drepano, eine niedrige, sandige Spitze 5,5 sm nordnordwestlich von Kap Knimis, zeigt Fl.W 6 s, 7 m, 5 sm (Stand 2025).
+Kap Drepano, eine niedrige, sandige Spitze 5,5 sm nordnordwestlich von Kap Knimis, begrenzt den Malischen Golf im weitesten Sinn nach Nordost. Zwischen dem Kap und dem Westende von Euböa beginnt der Oreoi-Kanal (Kapitel 5). Das Feuer auf einem rund 5 m hohen Gittermast zeigt Fl.W 6 s, 7 m, 5 sm (38°52,1′N 22°45,5′E, Stand 2025). Abstände zum flachen Ufer sind nicht belegt (Stand 12/2026).
 
 ### Kap Chiliomili
 
@@ -66,4 +68,4 @@ Kap Chiliomili, eine niedrige Spitze 7 sm nordwestlich von Kap Knimis, ist von e
 
 ### Bucht Achinos
 
-Die Bucht Achinos (Ormos Akhinou) dicht östlich von Kap Karavofanaro bietet Fahrzeugen mit Ortskenntnis guten Ankergrund.
+Die Bucht Achinos (Ormos Akhinou) dicht östlich von Kap Karavofanaro, der nördlichen Einfahrtsspitze des eigentlichen Golfs, bietet Fahrzeugen mit Ortskenntnis guten Ankergrund. Tiefe und Grund der Bucht sind nicht belegt (Stand 12/2026); wer ohne Ortskenntnis kommt, ankert besser im Westteil des Golfs auf 18 bis 27 m.

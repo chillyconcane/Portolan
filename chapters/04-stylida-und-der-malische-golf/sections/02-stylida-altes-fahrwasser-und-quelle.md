@@ -22,6 +22,8 @@ Stylida am Kopf einer flachen Bucht, Hafen für Lamia; gebaggerte Zufahrt 45 m b
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.22, S. 239. Feuer Pub. 113 (Nov. 2025) Nr. 16392–16404. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Rohrleitung um den Landpunkt ergänzt. Belege: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.21 und 15.22, S. 239; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 16388. Turmhöhe Kap Chiliomili: Pub. 132 8 m, Pub. 113 28 ft (8,5 m); im Text 8 m belassen. Keine Freigabe.
+
 ## Manuskript
 
 ### Stylida
@@ -34,4 +36,4 @@ Ein Erzterminal mit T-förmiger Pier, Dalben und Festmachertonnen liegt an der W
 
 ### Rohrleitung von Kap Chiliomili
 
-**Eine Rohrleitung führt von Kap Chiliomili nach Nordost quer über den Golf; in ihrer Nähe ist Ankern verboten. Ihre Lage steht in der Seekarte.**
+**Eine Rohrleitung führt von Kap Chiliomili nach Nordost quer über den Golf; in ihrer Nähe ist Ankern verboten. Ihre Lage steht in der Seekarte.** An Land beginnt sie an der niedrigen, von einer Untiefe gesäumten Spitze, deren Feuer auf 38°51,1′N 22°41,8′E steht (Abschnitt 4.1). Koordinaten des Verlaufs nennen die amtlichen Unterlagen nicht.

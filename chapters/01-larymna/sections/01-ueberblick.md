@@ -22,6 +22,8 @@ Nördlicher Euböischer Golf 42 sm lang, Ufer meist steil und frei; heftige Böe
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.17 und 15.18, S. 238. Feuer Pub. 113 (Nov. 2025) Nr. 16328–16344. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Nea Artaki und Kap Stalamata um Lage, Bauwerk und Position ergänzt. Belege: Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 16328, 16332, 16340, 16344; Abstände aus den Feuerpositionen errechnet. Zu Nea Artaki und Kap Stalamata enthält Pub. 132 (2026) keine Beschreibung; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Nördlicher Euböischer Golf
@@ -34,7 +36,7 @@ Kap Kakokefali (38°29′N 23°36′E), ein auffälliges, felsiges Vorgebirge, l
 
 ### Nea Artaki
 
-Nördlich von Kap Kakokefali zeigt Nea Artaki an der Küste von Euböa Fl.W 1,5 s, 8 m, 5 sm (Stand 2025).
+Das Feuer von Nea Artaki steht an der Küste von Euböa rund 2,5 sm nordnordöstlich von Kap Kakokefali (38°30,8′N 23°37,7′E). Es zeigt von einem weißen, sechseckigen Gebäude mit Säule, rund 7 m hoch, Fl.W 1,5 s, 8 m, 5 sm (Stand 2025). Einen Hafen oder Ankerplatz beim Ort beschreiben die amtlichen Unterlagen nicht.
 
 ### Kap Mnima
 
@@ -54,4 +56,4 @@ Die Bucht Larmes (Ormos Larmes, 38°34′N 23°17′E) öffnet sich 4,6 sm nordw
 
 ### Kap Stalamata
 
-Weiter nördlich an der Festlandküste zeigt Kap Stalamata Fl(2)W 8 s, 15 m, 7 sm (Stand 2025).
+Kap Stalamata liegt an der Festlandküste rund 4,6 sm nordnordöstlich des Feuers von Larymna (38°38,5′N 23°18,6′E). Auf einem rund 5 m hohen Metallgerüst zeigt es Fl(2)W 8 s, 15 m, 7 sm (Stand 2025).
