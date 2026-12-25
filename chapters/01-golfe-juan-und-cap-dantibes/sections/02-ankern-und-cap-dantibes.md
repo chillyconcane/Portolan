@@ -2,11 +2,11 @@
 id: sec-01-02-ankern-und-cap-dantibes
 number: '1.2'
 title: Ankern und Cap d’Antibes
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Ankern und Cap d’Antibes
 
@@ -32,10 +32,6 @@ Die Reede im Golf ist gegen Nordwest geschützt. Südsüdost baut erhebliche See
 
 **Ankerverbote:** Vom Ufer 0,7 sm nordnordöstlich des Cap de la Croisette laufen mehrere Seekabel seewärts. 1,5 sm nordöstlich des Kaps liegt ein betonntes Naturschutzgebiet mit Anker- und Fischereiverbot. Von der Einfahrt von Port de Golfe-Juan führt eine Abwasserleitung 1 sm nach Südsüdost, an ihrem Ende eine Tonne; in ihrer Nähe ist Ankern verboten. Die Grenzen zeigt die Seekarte.
 
-Die Halbinsel des Cap d’Antibes beherrscht die Ostseite des Golfs. Ihr höchster Punkt, La Garoupe, trägt einen 24 m hohen weißen, quadratischen Feuerturm mit roter Laterne; dicht nordöstlich steht eine Signalstation, dicht südwestlich eine auffällige Kapelle. Die Pointe de l’Ilette trägt einen 13 m hohen weißen Turm mit schwarzer Spitze, 0,3 sm nördlich steht die 20 m hohe Tour Graillon. **Innerhalb von 300 m vor der Küste gilt für alle Fahrzeuge 5 kn;** rund um das Cap d’Antibes ist zusätzlich eine Zone mit 10 kn ausgewiesen, deren Grenzen die Seekarte zeigt.
+Die Halbinsel des Cap d’Antibes beherrscht die Ostseite des Golfs. Ihr höchster Punkt, La Garoupe, trägt einen 24 m hohen weißen, quadratischen Feuerturm mit roter Laterne; dicht nordöstlich steht eine Signalstation, dicht südwestlich eine auffällige Kapelle. Die Pointe de l’Ilette trägt einen 13 m hohen weißen Turm mit schwarzer Spitze, 0,3 sm nördlich steht die 20 m hohe Tour Graillon. Das Feuer La Garoupe zeigt Fl(2)W 10 s, 104 m, 31 sm (43°33,9' N 7°08,0' E), das Feuer der Pointe de l’Ilette Oc(3)WRG 12 s, 18 m, W 13 sm, R 9 sm, G 9 sm mit mehreren Sektoren, die die Seekarte zeigt (Pub. 113, Ausgabe November 2025). **Innerhalb von 300 m vor der Küste gilt für alle Fahrzeuge 5 kn;** rund um das Cap d’Antibes ist zusätzlich eine Zone mit 10 kn ausgewiesen, deren Grenzen die Seekarte zeigt.
 
 An der Ostseite der Halbinsel, 1,2 sm nordöstlich der Pointe de l’Ilette, liegt das Cap Gros. **Dicht östlich davon liegt eine Untiefe mit 4,6 m.** Die Anse de la Garoupe zwischen Cap Gros und der Pointe Bacon, 1 sm nördlich, bietet 18 bis 20 m über Sand und Seegras mit gutem Halt.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

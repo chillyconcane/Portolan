@@ -2,11 +2,11 @@
 id: sec-02-02-baie-des-anges-und-var-muendung
 number: '2.2'
 title: Baie des Anges und Var-Mündung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Baie des Anges und Var-Mündung
 
@@ -34,4 +34,4 @@ Der Var mündet 0,7 sm östlich von Saint-Laurent-du-Var in den Nordostteil der 
 
 Der Flughafen Nice-Côte d’Azur liegt dicht östlich der Mündung, sein Südteil auf aufgeschüttetem Land. Nachts fällt er durch seine vielen Lichter auf, tags sind Kontrollturm und Häuser hinter den Pisten von See zu sehen. **Sperrgebiet:** Ein Sperrgebiet umschließt die Seeseiten des Flughafens. An seiner Nordost- und Südwestseite liegen Flächen, in denen Fahrzeuge mit Aufbauten von 4 m und mehr über dem Wasser nicht fahren dürfen; das betrifft Segelyachten mit stehendem Mast. Die Grenzen zeigt die Seekarte. Nordöstlich des Flughafens folgt Strand mit Häusern; 2,3 sm nordöstlich der Var-Mündung steht in Ufernähe ein auffälliger Glockenturm.
 
-Liegeplätze und Funkkanäle von Marina Baie des Anges und Saint-Laurent-du-Var: nicht belegt (Stand 12/2026).
+Feuer nach Pub. 113 (Ausgabe November 2025): Marina Baie des Anges, Südwellenbrecher Fl(2)R 6 s, 6 m, 7 sm, Ostwellenbrecher Fl(2)G 6 s, 13 m, 9 sm; Saint-Laurent-du-Var Fl(3)G 12 s, 10 m, 8 sm. Liegeplätze und Funkkanäle beider Häfen: nicht belegt (Stand 12/2026).

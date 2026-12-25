@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Port Vauban
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Port Vauban
 
@@ -30,7 +30,7 @@ Zwischen dem Cap d’Antibes und dem Cap Ferrat, 11 sm nordöstlich, treten die 
 
 **Achtung:** 0,6 sm nordöstlich der Pointe Bacon liegt ein Versenkungsgebiet für Munition. Von der Pointe Bacon führt eine Abwasserleitung bis 0,5 sm nach Ost, dicht nordwestlich von Port de la Salis laufen Seekabel ab. Um 43°33,0' N, 7°09,2' E liegt ein Landebereich für Wasserflugzeuge.
 
-Antibes (43°35' N, 7°08' E) steht als befestigte Altstadt auf dem Vorsprung zwischen dem Hafen und der kleinen Bucht im Süden, flankiert von zwei großen quadratischen Türmen. Fort Carré auf der Spitze an der Nordseite des Hafens ist weithin sichtbar. Port Vauban liegt hinter einem Außenwellenbrecher, der vom Nordostende der Stadt nach Nordost und Nord verläuft; auf seinem Kopf steht ein 10 m hoher Feuerträger. Im Westen liegt das innere Yachtbecken, im Süden das Fischereibecken, in der Mitte das Becken für Klein- und Sportfahrzeuge. Innen am Außenende des Wellenbrechers liegt ein 40 m langer Tankerliegeplatz mit 8 m Wassertiefe für kleine Schiffe bis 3 000 t. Die Becken nehmen Yachten bis 50 m Länge und 3,5 m Tiefgang auf. Gezeiten spielen keine Rolle, der Wind kann den Wasserstand im Hafen aber etwas verändern.
+Antibes (43°35' N, 7°08' E) steht als befestigte Altstadt auf dem Vorsprung zwischen dem Hafen und der kleinen Bucht im Süden, flankiert von zwei großen quadratischen Türmen. Fort Carré auf der Spitze an der Nordseite des Hafens ist weithin sichtbar. Port Vauban liegt hinter einem Außenwellenbrecher, der vom Nordostende der Stadt nach Nordost und Nord verläuft; auf seinem Kopf steht ein 10 m hoher Feuerträger (Fl.R 4 s, 23 m, 11 sm; Westseite der Einfahrt am Fort Carré Fl.G 4 s; Pub. 113, Ausgabe November 2025). Im Westen liegt das innere Yachtbecken, im Süden das Fischereibecken, in der Mitte das Becken für Klein- und Sportfahrzeuge. Innen am Außenende des Wellenbrechers liegt ein 40 m langer Tankerliegeplatz mit 8 m Wassertiefe für kleine Schiffe bis 3 000 t. Die Becken nehmen Yachten bis 50 m Länge und 3,5 m Tiefgang auf. Gezeiten spielen keine Rolle, der Wind kann den Wasserstand im Hafen aber etwas verändern.
 
 Der Hafen ist auf UKW-Kanal 12 oder 16 erreichbar. Ab 50 m Länge besteht Lotsenpflicht; die Lotsen der Station Nice-Cannes-Villefranche steigen auf 43°34,0' N, 7°11,5' E über. Funkkanal der Capitainerie für Sportboote, Gästeplätze und Anmeldung: nicht belegt (Stand 12/2026).
 

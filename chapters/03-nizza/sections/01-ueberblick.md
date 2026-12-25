@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: 'Nizza: Hafen und Witterung'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Nizza: Hafen und Witterung
 
@@ -26,7 +26,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Nizza (43°42' N, 7°17' E) liegt 4 sm nordöstlich der Var-Mündung. Die Hafeneinfahrt öffnet sich zwischen dem Cap de Nice, der Südwestspitze des Mont-Boron-Vorsprungs, und Le Château, dem bewaldeten Schlosshügel am Südostende der Stadt, 0,7 sm nordwestlich. Ein Wellenbrecher verläuft von Le Château nach Südost; auf seinem Kopf steht ein auffälliger, 20 m hoher Feuerträger. Hochhäuser am Nordostufer des Hafens sind von See sehr auffällig.
+Nizza (43°42' N, 7°17' E) liegt 4 sm nordöstlich der Var-Mündung. Die Hafeneinfahrt öffnet sich zwischen dem Cap de Nice, der Südwestspitze des Mont-Boron-Vorsprungs, und Le Château, dem bewaldeten Schlosshügel am Südostende der Stadt, 0,7 sm nordwestlich. Ein Wellenbrecher verläuft von Le Château nach Südost; auf seinem Kopf steht ein auffälliger, 20 m hoher Feuerträger (Fl.R 4 s, 21 m, 8 sm; Pub. 113, Ausgabe November 2025). Gegenüber zeigt der Kopf der Ostmole Fl.G 4 s, 5 m, 3 sm. Hochhäuser am Nordostufer des Hafens sind von See sehr auffällig.
 
 Der Mont Boron steigt dicht östlich der Stadt zu einem 220 m hohen Gipfel an, 1 sm nördlich seines seeseitigen Endes; das Fort du Mont Alban darauf ist sehr auffällig. 1,5 sm nördlich davon steht auf dem 375 m hohen Mont Gros ein Observatorium mit Kuppel. Vom Mont Boron an säumen hohe Berge die Küste nach Osten bis zur italienischen Grenze. **Die Hafeneinfahrt ist von See schwer auszumachen. Auf das Observatorium des Mont Gros zuhalten, bis die Einfahrt sicher erkannt ist.**
 

@@ -2,11 +2,11 @@
 id: sec-06-01-ueberblick
 number: '6.1'
 title: Cap Martin und Menton
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.1 Cap Martin und Menton
 

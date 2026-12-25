@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Revierführer für die Küste der Alpes-Maritimes vom Golfe-Juan über Antibes, Nizza, Villefranche-sur-Mer und Monaco bis Menton an der italienischen Grenze.'
-  description: 'Der Band beschreibt die Küste der Alpes-Maritimes vom Golfe-Juan bis zur italienischen Grenze bei Menton. Er führt durch die Zufahrten zwischen den Îles de Lérins und dem Cap d’Antibes, nach Port Vauban und in die Baie des Anges mit der Var-Mündung und den Sperrgebieten vor dem Flughafen, in den Hafen von Nizza mit seinen Einfahrtsregeln, in die Rade de Villefranche und an Cap Ferrat, Beaulieu-sur-Mer und Èze vorbei nach Monaco und Menton. Zu jedem Ort gehören Landmarken, Wassertiefen und Grenzmaße der Häfen, Ankerplätze mit ihren Grenzen, Sperr- und Schutzgebiete, Funk und Lotsenpflicht. Grundlage sind das amerikanische Seehandbuch Pub. 131 (Stand Juli 2025) und die Hafenseiten von Nizza; nicht bestätigte Betreiberangaben sind gekennzeichnet. Seekarten und aktuelle Bekanntmachungen bleiben maßgeblich.'
+  description: 'Der Band beschreibt die Küste der Alpes-Maritimes vom Golfe-Juan bis zur italienischen Grenze bei Menton. Er führt durch die Zufahrten zwischen den Îles de Lérins und dem Cap d’Antibes, nach Port Vauban und in die Baie des Anges mit der Var-Mündung und den Sperrgebieten vor dem Flughafen, in den Hafen von Nizza mit seinen Einfahrtsregeln, in die Rade de Villefranche und an Cap Ferrat, Beaulieu-sur-Mer und Èze vorbei nach Monaco und Menton. Zu jedem Ort gehören Landmarken, Wassertiefen und Grenzmaße der Häfen, Ankerplätze mit ihren Grenzen, Sperr- und Schutzgebiete, Feuer, Funk und Lotsenpflicht. Nicht belegte Angaben sind gekennzeichnet. Seekarten und aktuelle Bekanntmachungen bleiben maßgeblich.'
   target_audience: 'Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Golfe-Juan und Cap d’Antibes
     path: chapters/01-golfe-juan-und-cap-dantibes
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Antibes und die Baie des Anges
     path: chapters/02-antibes-und-die-baie-des-anges
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Nizza
     path: chapters/03-nizza
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Villefranche und Saint-Jean-Cap-Ferrat
     path: chapters/04-villefranche-und-saint-jean-cap-ferrat
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Monaco
     path: chapters/05-monaco
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -154,7 +154,7 @@ structure:
     public: true
     title: Menton
     path: chapters/06-menton
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false

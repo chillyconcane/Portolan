@@ -2,11 +2,11 @@
 id: sec-06-02-haefen-und-wetterabhaengige-reede
 number: '6.2'
 title: Häfen und wetterabhängige Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Häfen und wetterabhängige Reede
 
@@ -26,7 +26,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Der alte Hafen von Menton liegt hinter zwei Molen und dient Fischerbooten und Yachten. Von der Wurzel der Südmole führt eine Abwasserleitung 0,5 sm nach Südsüdost. Port de Menton-Garavan, 0,5 sm nordöstlich, ist ein Sportboothafen hinter einem Außenwellenbrecher mit umfangreichen Einrichtungen für Yachten. Gästeplätze, Funkkanal und Anmeldung beider Häfen: nicht belegt (Stand 12/2026).
+Der alte Hafen von Menton liegt hinter zwei Molen und dient Fischerbooten und Yachten. Von der Wurzel der Südmole führt eine Abwasserleitung 0,5 sm nach Südsüdost. Port de Menton-Garavan, 0,5 sm nordöstlich, ist ein Sportboothafen hinter einem Außenwellenbrecher mit umfangreichen Einrichtungen für Yachten. Feuer nach Pub. 113 (Ausgabe November 2025): alter Hafen, Molenkopf VQ(4)R 3 s, 17 m, 10 sm, hinter Cap Martin verdeckt; Menton-Garavan, Kopf des Außenwellenbrechers Fl.R 4 s, 11 m, 10 sm, Kopf der Nordmole Fl.G 4 s, 3 m, 2 sm. Gästeplätze, Funkkanal und Anmeldung beider Häfen: nicht belegt (Stand 12/2026).
 
 Bei gutem Wetter kann etwa 0,2 sm östlich bis südöstlich der Einfahrt des alten Hafens auf 10 bis 15 m über feinem Sand und Seegras geankert werden, weiter außen auf 20 bis 25 m. **Große Fahrzeuge müssen die offene Reede verlassen, wenn der Wind auf Ost oder Süd dreht.** Ein ausgewiesener kreisförmiger Ankerplatz liegt auf 43°46,42' N, 7°31,39' E, zugleich in einem Landebereich für Wasserflugzeuge; er ist deshalb kein beliebig nutzbarer Dauerliegeplatz.
 
