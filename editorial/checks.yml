@@ -1,0 +1,72 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-bozukkale
+  - sec-02-01-ueberblick
+  - sec-02-05-hisaroenue
+  - sec-03-01-ueberblick
+  - sec-03-04-palamutbuekue
+  date: '2026-12-25'
+  result: passed
+  time: '15:22'
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  digests:
+    sec-01-01-ueberblick: sha256:ea12019d61854fb9
+    sec-01-02-bozukkale: sha256:7a0af5c4099e428f
+    sec-02-01-ueberblick: sha256:ff8d7b180044acc6
+    sec-02-05-hisaroenue: sha256:c49cbd60a29cb5fc
+    sec-03-01-ueberblick: sha256:76e699183b4c571c
+    sec-03-04-palamutbuekue: sha256:9fe2bcf1d3e408a4
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-bozukkale
+  - sec-02-01-ueberblick
+  - sec-02-05-hisaroenue
+  - sec-03-01-ueberblick
+  - sec-03-04-palamutbuekue
+  date: '2026-12-25'
+  result: passed
+  time: '15:22'
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  digests:
+    sec-01-01-ueberblick: sha256:ea12019d61854fb9
+    sec-01-02-bozukkale: sha256:7a0af5c4099e428f
+    sec-02-01-ueberblick: sha256:ff8d7b180044acc6
+    sec-02-05-hisaroenue: sha256:c49cbd60a29cb5fc
+    sec-03-01-ueberblick: sha256:76e699183b4c571c
+    sec-03-04-palamutbuekue: sha256:9fe2bcf1d3e408a4
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-bozukkale
+  - sec-02-01-ueberblick
+  - sec-02-05-hisaroenue
+  - sec-03-01-ueberblick
+  - sec-03-04-palamutbuekue
+  date: '2026-12-25'
+  result: passed
+  time: '15:22'
+  commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
+  digests:
+    sec-01-01-ueberblick: sha256:ea12019d61854fb9
+    sec-01-02-bozukkale: sha256:7a0af5c4099e428f
+    sec-02-01-ueberblick: sha256:ff8d7b180044acc6
+    sec-02-05-hisaroenue: sha256:c49cbd60a29cb5fc
+    sec-03-01-ueberblick: sha256:76e699183b4c571c
+    sec-03-04-palamutbuekue: sha256:9fe2bcf1d3e408a4
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
+  notes: 0

@@ -2,11 +2,11 @@
 id: sec-03-04-palamutbuekue
 number: '3.4'
 title: "Palamutbükü"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.4 Palamutbükü
 
