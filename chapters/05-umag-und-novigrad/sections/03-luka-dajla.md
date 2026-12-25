@@ -2,11 +2,11 @@
 id: sec-05-03-luka-dajla
 number: '5.3'
 title: Luka Dajla
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Luka Dajla
@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Von Umag läuft die Küste rund 5 sm nach SSO bis Rt Dajla (45°21'N, 13°32'E), 2 sm NNW von Novigrad; von dort bis Novigrad ist sie flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Kleine Fahrzeuge ankern mit Ortskenntnis dicht nördlich des Klosters auf 6 bis 8 m. Nach Hafenführern ist die Ankerlage gegen Bora und Scirocco geschützt, aber nach West bis Nordwest offen, wobei Schwell möglich ist; bei Nord- oder Nordwestwind bietet Novigrad die bessere Zuflucht. Diese Angabe stammt aus Hafenführern teils älteren Stands und ist nicht amtlich bestätigt.
+Von Umag läuft die Küste rund 5 sm nach SSO bis Rt Dajla (45°21'N, 13°32'E), 2 sm NNW von Novigrad; Gefahren auf diesem Stück sind nicht belegt (Stand 12/2026), die Seekarte ist maßgeblich. Von Rt Dajla bis Novigrad ist sie flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Kleine Fahrzeuge ankern mit Ortskenntnis dicht nördlich des Klosters auf 6 bis 8 m. Nach Hafenführern ist die Ankerlage gegen Bora und Scirocco geschützt, aber nach West bis Nordwest offen, und es kann Schwell stehen; bei Nord- oder Nordwestwind bietet Novigrad die bessere Zuflucht. Die Angabe stammt aus Hafenführern teils älteren Stands und ist amtlich nicht belegt (Stand 12/2026).
 
 ### Luka Dajla – Feuer
 

@@ -2,11 +2,11 @@
 id: sec-02-02-porto-di-trieste
 number: '2.2'
 title: Porto di Trieste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Porto di Trieste
@@ -65,13 +65,13 @@ Aus Richtung Duino führt eine Wasserleitung am Grund nach Triest (siehe 2.1 und
 
 ### Marina San Giusto
 
-- Marina San Giusto zwischen den alten Molen im Stadtzentrum: rund 226 Plätze bis 24 m, dazu ein Bereich für große Yachten, 5 bis 17 m, UKW 77, Tel. +39 040 303036. Im Sommer auf die Fähren am nahen Molo Bersaglieri achten.
+Die Marina San Giusto liegt zwischen den alten Molen im Stadtzentrum und hat rund 226 Plätze bis 24 m, dazu ein Bereich für große Yachten, 5 bis 17 m, UKW 77, Tel. +39 040 303036. Im Sommer auf die Fähren am nahen Molo Bersaglieri achten.
 
 ### Bacino Sacchetta
 
-- Bacino Sacchetta direkt westlich davon: Stege der Società Triestina della Vela und der Assonautica, 2 bis 14 m, nur nach vorheriger Anfrage.
+Direkt westlich davon liegen im Bacino Sacchetta die Stege der Società Triestina della Vela und der Assonautica, 2 bis 14 m tief; Plätze nur nach vorheriger Anfrage.
 
-Platzzahlen, größte Längen, Tiefen und Funkkanäle von Marina San Giusto und Bacino Sacchetta sind nicht beim Betreiber bestätigt. Vor einer Ankunft sind Eignung des Liegeplatzes und geltende Verkehrsanweisungen zu klären.
+Platzzahlen, größte Längen, Tiefen und Funkkanäle von Marina San Giusto und Bacino Sacchetta sind beim Betreiber nicht belegt (Stand 12/2026). Vor einer Ankunft sind Eignung des Liegeplatzes und geltende Verkehrsanweisungen zu klären.
 
 ### Triest – Hafenbehörde
 

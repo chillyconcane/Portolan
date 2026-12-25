@@ -2,11 +2,11 @@
 id: sec-05-05-luka-mirna
 number: '5.5'
 title: Luka Mirna
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Luka Mirna
@@ -41,4 +41,4 @@ Die Bucht hat guten Ankergrund und ist bei allen Winden außer aus W und SW gesc
 
 Große Schiffe ankern am besten auf 16 bis 18 m etwa 0,5 sm vor dem Ufer; dafür braucht man Ortskenntnis. In der Bucht laden Frachter bis 7.000 tdw und 7,9 m Tiefgang Bauxit von Leichtern, mit Umschlagverkehr ist also zu rechnen. Nördlich der Einfahrt verengen Untiefen die Bucht von Novigrad; deren Hafenfeuer stehen in 5.4.
 
-Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben vor Ort erfragen, bevor der Anker fällt; guter Haltegrund allein ist keine Ankererlaubnis.
+Örtliche Ankerverbote, Konzessionsflächen, Leitungen und Abstandsvorgaben vor dem Ankern vor Ort erfragen.

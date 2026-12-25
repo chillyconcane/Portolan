@@ -2,11 +2,11 @@
 id: sec-06-02-luka-porec
 number: '6.2'
 title: Luka Poreč
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Luka Poreč
@@ -48,7 +48,7 @@ Größere Schiffe ankern bei Bedarf WNW von Hrid Barbaran (Feuer auf 45°13,8'N,
 
 ### Marina Poreč
 
-Die Marina Poreč liegt wenige Gehminuten von der Altstadt und hat rund 130 Plätze; in der Saison ist sie oft voll. Bei starkem Nordwind steht Schwell im Hafen. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
+Die Marina Poreč liegt wenige Gehminuten von der Altstadt und hat rund 130 Plätze (vom Betreiber nicht belegt, Stand 12/2026); in der Saison ist sie oft voll. Bei starkem Nordwind steht Schwell im Hafen. Platz, Tiefe und Arbeitskanal vor Ankunft bei der Marina erfragen.
 
 ### Poreč – Hafenbehörde
 
@@ -59,6 +59,6 @@ Die Hafenbehörde Poreč ist für die Häfen Poreč, Vrsar, Funtana und Červar-
 - Hrid Barbaran, nördlich der Einfahrt: Fl.WR 5 s, 9 m, W 8 sm, R 5 sm, roter Eisenturm mit Säule und Galerie; rot 011° bis 062°, weiß 062° bis 153°, rot 153° bis 308°, weiß 308° bis 011°.
 - Molenkopf an der Nordspitze von Sveti Nikola: Fl.G 5 s, 7 m, 5 sm, weißer runder Betonturm mit grüner Kuppel; sichtbar 074° bis 023°.
 - Sportplatz, Südwestkopf: Fl(2)R 5 s, 6 m, 4 sm, roter Turm; sichtbar 314° bis 130°.
-- Molenkopf: Fl.W 2 s, 6 m, 4 sm, weißer Turm mit Säule und Galerie.
+- Molenkopf (45°13,6'N, 13°35,5'E): Fl.W 2 s, 6 m, 4 sm, weißer Turm mit Säule und Galerie.
 
 Kennungen nach Stand November 2025.

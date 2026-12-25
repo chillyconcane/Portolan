@@ -2316,3 +2316,103 @@ checks:
     sec-06-03-kueste-von-porec-bis-zum-limski-kanal: sha256:b9dfe70152f1d48f
   report: editorial/lektorat-adria-band-2-abschnitte-2026-12-24.md
   notes: 0
+- id: pr-204
+  kind: structure
+  scope:
+  - sec-01-06-monfalcone
+  - sec-02-02-porto-di-trieste
+  - sec-05-03-luka-dajla
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
+  - sec-06-02-luka-porec
+  - sec-08-02-fazanski-kanal
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  - sec-10-03-medulinski-zaljev
+  date: '2026-12-25'
+  result: passed
+  time: '20:45'
+  commit: cd56469e277d7461f24c36765ced8fdd107fc997
+  digests:
+    sec-01-06-monfalcone: sha256:8c16489538b98eb2
+    sec-02-02-porto-di-trieste: sha256:ed2483a149327330
+    sec-05-03-luka-dajla: sha256:18c70ff7547a9651
+    sec-05-04-novigrad: sha256:3ec24447902aff09
+    sec-05-05-luka-mirna: sha256:cd60d0fe6cc7485d
+    sec-06-02-luka-porec: sha256:825e5a5414f5d0a3
+    sec-08-02-fazanski-kanal: sha256:ed3c3b13e48e6702
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:cedc3feae3044503
+    sec-10-03-medulinski-zaljev: sha256:ed14a6acc54a9549
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-205
+  kind: language
+  scope:
+  - sec-01-06-monfalcone
+  - sec-02-02-porto-di-trieste
+  - sec-05-03-luka-dajla
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
+  - sec-06-02-luka-porec
+  - sec-08-02-fazanski-kanal
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  - sec-10-03-medulinski-zaljev
+  date: '2026-12-25'
+  result: passed
+  time: '20:45'
+  commit: cd56469e277d7461f24c36765ced8fdd107fc997
+  digests:
+    sec-01-06-monfalcone: sha256:8c16489538b98eb2
+    sec-02-02-porto-di-trieste: sha256:ed2483a149327330
+    sec-05-03-luka-dajla: sha256:18c70ff7547a9651
+    sec-05-04-novigrad: sha256:3ec24447902aff09
+    sec-05-05-luka-mirna: sha256:cd60d0fe6cc7485d
+    sec-06-02-luka-porec: sha256:825e5a5414f5d0a3
+    sec-08-02-fazanski-kanal: sha256:ed3c3b13e48e6702
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:cedc3feae3044503
+    sec-10-03-medulinski-zaljev: sha256:ed14a6acc54a9549
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-206
+  kind: proofreading
+  scope:
+  - sec-01-06-monfalcone
+  - sec-02-02-porto-di-trieste
+  - sec-05-03-luka-dajla
+  - sec-05-04-novigrad
+  - sec-05-05-luka-mirna
+  - sec-06-02-luka-porec
+  - sec-08-02-fazanski-kanal
+  - sec-08-03-fazana-und-kueste-bis-rt-barbariga
+  - sec-10-03-medulinski-zaljev
+  date: '2026-12-25'
+  result: passed
+  time: '20:45'
+  commit: cd56469e277d7461f24c36765ced8fdd107fc997
+  digests:
+    sec-01-06-monfalcone: sha256:8c16489538b98eb2
+    sec-02-02-porto-di-trieste: sha256:ed2483a149327330
+    sec-05-03-luka-dajla: sha256:18c70ff7547a9651
+    sec-05-04-novigrad: sha256:3ec24447902aff09
+    sec-05-05-luka-mirna: sha256:cd60d0fe6cc7485d
+    sec-06-02-luka-porec: sha256:825e5a5414f5d0a3
+    sec-08-02-fazanski-kanal: sha256:ed3c3b13e48e6702
+    sec-08-03-fazana-und-kueste-bis-rt-barbariga: sha256:cedc3feae3044503
+    sec-10-03-medulinski-zaljev: sha256:ed14a6acc54a9549
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-207
+  kind: proofreading
+  scope:
+  - sec-02-01-sistiana-bis-barcola
+  - sec-07-02-luka-rovinj
+  - sec-09-03-hafen
+  date: '2026-12-25'
+  result: passed
+  time: '20:45'
+  commit: cd56469e277d7461f24c36765ced8fdd107fc997
+  digests:
+    sec-02-01-sistiana-bis-barcola: sha256:f9fa98014ef00291
+    sec-07-02-luka-rovinj: sha256:b35d82f43fd9a63b
+    sec-09-03-hafen: sha256:d58c56ac17df1f0b
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

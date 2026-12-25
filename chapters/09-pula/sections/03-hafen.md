@@ -62,7 +62,7 @@ Kennungen nach Stand November 2025.
 
 Die Hafenbehörde Pula hört UKW-Kanal 9 ab, die Lotsenstation Kanal 8 (Stand 2025). Pula ist seit 2023 ständiger Seegrenzübergang, aber nur für Personen; die Hafenbehörde ist dort nicht ständig besetzt. Yachten, die von außerhalb des Schengen-Raums kommen, klären vor dem Anlaufen mit der Hafenbehörde, ob und wo in Pula die Grenzabfertigung möglich ist.
 
-Nach der Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand März 2018) meldet sich, wer in den Hafen einläuft, 15 Minuten vor der Ankunft bei „Pula Traffic“ auf UKW 9 (Art. 16, 17). Hafenlotsen sind für Schiffe über 500 BRZ und für Yachten über 1000 BRZ Pflicht (Pub. 131, 2025; Seelotsungsverordnung NN 52/2025); die Lotsen steigen bei 44°52,3'N, 13°46,9'E über (Hafenordnung, Art. 21). Im Hafengebiet sind Schlepper und Schlepperassistenz nicht gesichert (Art. 22). Bis zur Insel Sveti Andrija gilt höchstens 8 kn, im inneren Hafen höchstens 5 kn (Art. 23).
+Nach der Hafenordnung der Hafenverwaltung Pula (Pravilnik o redu u luci Pula, Stand März 2018) meldet sich, wer in den Hafen einläuft, 15 Minuten vor der Ankunft bei „Pula Traffic“ auf UKW 9 (Art. 16, 17). Hafenlotsen sind für Schiffe ab 500 BRZ und für Yachten ab 1000 BRZ Pflicht (Pub. 131, 2025; Seelotsungsverordnung NN 52/2025); die Lotsen steigen bei 44°52,3'N, 13°46,9'E über (Hafenordnung, Art. 21). Im Hafengebiet sind Schlepper und Schlepperassistenz nicht gesichert (Art. 22). Bis zur Insel Sveti Andrija gilt höchstens 8 kn, im inneren Hafen höchstens 5 kn (Art. 23).
 
 ### ACI Marina Pula
 
