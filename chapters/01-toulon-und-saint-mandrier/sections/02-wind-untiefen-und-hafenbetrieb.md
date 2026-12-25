@@ -2,11 +2,11 @@
 id: sec-01-02-wind-untiefen-und-hafenbetrieb
 number: '1.2'
 title: Wind, Untiefen und Hafenbetrieb
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Wind, Untiefen und Hafenbetrieb
 
@@ -36,7 +36,7 @@ Banc de l’Âne liegt mit weniger als 11 m vor dem südlichen Teil der Ostseite
 
 **Hafen.** Toulon ist der größte französische Kriegshafen am Mittelmeer. Marinebasis und Handelshafen nehmen das ganze Nordufer der Petite Rade ein. Im Südteil liegt eine 520 m lange Ölpier, die vor allem die Marine nutzt. Ein Yachthafen liegt an der Westseite der Petite Rade, ein Fischereibecken im Nordosten. Liegeplätze und Gästeplätze des Yachthafens: nicht belegt (Stand 12/2026).
 
-**Zugang, Meldungen und Funk.** Der in der Karte eingetragene Zugangskanal beginnt 13 sm südsüdöstlich von Cap Cépet, führt nach Nordnordwest bis östlich von Saint-Mandrier und dann nach Westnordwest zur Hafeneinfahrt. Einlaufende halten sich an seiner Steuerbordseite und passieren nördlich der Leuchttonne 1,1 sm nordnordöstlich von Cap Cépet. Fahrzeuge über 25 m rufen vor dem Einlaufen in die Grande Rade die Signalstation Cap Cépet über UKW (Rufname „Cepet“, Kanal 16) und halten Hörwache. Nach Pub. 131 melden Fahrzeuge ihre ETA 24 Stunden vorher, Gefahrguttransporte über 1.600 BRZ 48 Stunden; ob das auch für Sportboote gilt, die nur den Yachthafen anlaufen, ist nicht belegt (Stand 12/2026). Lotsenpflicht besteht ab 45 m Länge. In der Petite Rade gelten höchstens 12 kn. Die Bojen in den Hafenarmen sind für die Marine bestimmt und dürfen nur mit Erlaubnis der Hafenbehörde belegt werden. Ankern ist innerhalb von 250 m um jede Festmacheboje und innerhalb von 50 m um militärische Anlagen, Piers, Kais und Anleger verboten. Die Capitainerie hört UKW-Kanal 12.
+**Zugang, Meldungen und Funk.** Der in der Karte eingetragene Zugangskanal beginnt 13 sm südsüdöstlich von Cap Cépet, führt nach Nordnordwest bis östlich von Saint-Mandrier und dann nach Westnordwest zur Hafeneinfahrt. Einlaufende halten sich an seiner Steuerbordseite und passieren nördlich der Leuchttonne 1,1 sm nordnordöstlich von Cap Cépet. Fahrzeuge über 25 m rufen vor dem Einlaufen in die Grande Rade die Signalstation Cap Cépet über UKW (Rufname „Cepet“, Kanal 16) und halten Hörwache. Nach Pub. 131 melden Fahrzeuge ihre ETA 24 Stunden vorher, Gefahrguttransporte ab 1.600 BRZ 48 Stunden; ob das auch für Sportboote gilt, die nur den Yachthafen anlaufen, ist nicht belegt (Stand 12/2026). Lotsenpflicht besteht ab 45 m Länge. In der Petite Rade gelten höchstens 12 kn. Die Bojen in den Hafenarmen sind für die Marine bestimmt und dürfen nur mit Erlaubnis der Hafenbehörde belegt werden. Ankern ist innerhalb von 250 m um jede Festmacheboje und innerhalb von 50 m um militärische Anlagen, Piers, Kais und Anleger verboten. Die Capitainerie hört UKW-Kanal 12.
 
 Für die Zufahrt und die Ankerflächen von Toulon gelten nach dem amerikanischen Planungshandbuch Pub. 140 (Stand 2026) die besonderen Regeln der Préfecture maritime für Segler und kleine Fahrzeuge: Segelfahrzeuge halten sich aus dem Kurs von Kriegsschiffen und Maschinenfahrzeugen ab 50 m Länge, Motorboote unter 20 m behindern sie nicht, und Sportboote fahren dort nur zum Ein- und Auslaufen oder zum Ankerplatz. Schwimmen, Tauchen und Windsurfen sind in diesen Flächen verboten; die Grenzen zeigt die Seekarte. Fahrzeuge, die für Ankern und Stoppen eine Erlaubnis brauchen (Yachten ab 80 m, andere Fahrzeuge ab 45 m), beantragen sie für die Grande Rade de Toulon nicht beim CROSS MED, sondern beim Marinekommandanten.
 

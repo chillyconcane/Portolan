@@ -2,11 +2,11 @@
 id: sec-05-02-le-lavandou
 number: '5.2'
 title: Le Lavandou
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Le Lavandou
 
@@ -30,4 +30,4 @@ Der Hafen von Le Lavandou ist durch eine Mole und einen Wellenbrecher geschützt
 
 **Cap Nègre bis Cap de Cavalaire.** Cap Nègre liegt 4,2 sm nordöstlich von Cap Bénat. Dort endet die dunkle Küste in steilen Kliffs; ein Haus mit zwei Türmen hebt sich ab und sieht von Osten wie eine Signalstation aus. Nahe der Kapspitze und 0,8 sm nordnordwestlich stehen die Baken der Messstrecke. In einer kleinen Bucht 1 sm westlich des Kaps kann man auf 11 m ankern. Die Pointe du Dattier 3 sm ostnordöstlich von Cap Nègre erkennt man an einem weißen Haus 0,2 sm nordnordwestlich; dicht nördlich und 1 sm nordnordwestlich der Spitze stehen Baken. Cap de Cavalaire, 4,2 sm ostnordöstlich von Cap Nègre, ist das Südende eines 70 m hohen Vorgebirges mit einem Fernsehmast; 0,5 sm nordöstlich trägt die 30 m hohe Pointe de Cavalaire eine 3 m hohe weiße Mauer. Die Küste von dort bis zum Golf von Saint-Tropez behandelt der folgende Band.
 
-Die heutige Zonierung über Seegraswiesen bleibt beim Außenliegen zusätzlich zu beachten; die Regeln dazu stehen im Band Reviergrundlagen.
+Wer vor der Küste ankert, beachtet zusätzlich die Regeln für das Ankern über Seegraswiesen im Band Reviergrundlagen.
