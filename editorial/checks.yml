@@ -55,3 +55,54 @@ checks:
   report: editorial/lektorat-ligurien-und-toskana-maremma-und-monte-argentario-2026-12-11.md
   notes: 1
   note: Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).
+- id: pr-004
+  kind: structure
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:34'
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  digests:
+    sec-01-01-ueberblick: sha256:30216e66cb8b5794
+    sec-02-01-ueberblick: sha256:3596940adec0d1d6
+    sec-02-02-ergaenzende-amtliche-einordnung: sha256:8df307dbeec2343c
+    sec-03-01-ueberblick: sha256:dd6157e01229cd39
+    sec-04-01-ueberblick: sha256:6cef69ad6923c3e4
+    sec-05-01-ueberblick: sha256:2c3ac8ee6972f11c
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:34'
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  digests:
+    sec-01-01-ueberblick: sha256:30216e66cb8b5794
+    sec-02-01-ueberblick: sha256:3596940adec0d1d6
+    sec-02-02-ergaenzende-amtliche-einordnung: sha256:8df307dbeec2343c
+    sec-03-01-ueberblick: sha256:dd6157e01229cd39
+    sec-04-01-ueberblick: sha256:6cef69ad6923c3e4
+    sec-05-01-ueberblick: sha256:2c3ac8ee6972f11c
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - book
+  date: '2026-12-25'
+  result: passed
+  time: '20:34'
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  digests:
+    sec-01-01-ueberblick: sha256:30216e66cb8b5794
+    sec-02-01-ueberblick: sha256:3596940adec0d1d6
+    sec-02-02-ergaenzende-amtliche-einordnung: sha256:8df307dbeec2343c
+    sec-03-01-ueberblick: sha256:dd6157e01229cd39
+    sec-04-01-ueberblick: sha256:6cef69ad6923c3e4
+    sec-05-01-ueberblick: sha256:2c3ac8ee6972f11c
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

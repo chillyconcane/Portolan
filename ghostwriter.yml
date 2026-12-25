@@ -84,7 +84,7 @@ structure:
     public: true
     title: Follonica und Punta Ala
     path: chapters/01-follonica-und-punta-ala
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Castiglione della Pescaia
     path: chapters/02-castiglione-della-pescaia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Talamone
     path: chapters/03-talamone
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -118,7 +118,7 @@ structure:
     public: true
     title: Porto Santo Stefano
     path: chapters/04-porto-santo-stefano
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -128,7 +128,7 @@ structure:
     public: true
     title: Porto Ercole und Ansedonia
     path: chapters/05-porto-ercole-und-ansedonia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Golf von Follonica und Punta Ala
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Golf von Follonica und Punta Ala
 
@@ -34,7 +34,7 @@ Der Golf liegt zwischen dem Vorgebirge von Piombino und Punta Ala, 11 sm südös
 
 Am Ufer stehen mehrere große Gebäude, ein Schornstein und Silos. Davor liegt ein kleiner privater Ölhafen zwischen Molen mit 4,5 m Wassertiefe am Liegeplatz, für Schiffe bis 2.000 tdw und 4,3 m Tiefgang. Vor der Hafeneinfahrt liegt eine Abwasserleitung.
 
-Feuer (Stand 2025): Schwimmpier, Wurzel Oc W 3s, Feuerhöhe 9 m, Tragweite 5 sm.
+Feuer (Stand 2025): Schwimmpier, Wurzel Oc.W 3 s, Feuerhöhe 9 m, Tragweite 5 sm.
 
 #### Reeden und Sperrgebiete
 
@@ -46,13 +46,13 @@ Im Golf sind Reeden festgelegt, ihre Grenzen zeigt die Karte. Reede A, zentriert
 
 Die Kleinstadt liegt am Nordostufer des Golfs, 2,5 sm ostsüdöstlich von Torre Mozza, in der Küstenebene zwischen vielen Pinien. Zu erkennen sind die Kirche mit schlankem Glockenturm, ein auffälliges hohes Gebäude 0,2 sm südsüdwestlich davon und ein großes gelbes Gebäude mit rotem Dach 0,4 sm südöstlich des Orts. Ein Pier, über den vor allem Meerwasser für Kühlanlagen entnommen wird, reicht bis 1,5 sm südöstlich von Follonica hinaus. An seinem Kopf sind auf der Nordseite 7 bis 8 m, auf der Südseite 5 bis 6 m Wassertiefe.
 
-Feuer (Stand 2025): Pierkopf, Nordecke F RG vert., Feuerhöhe 15 m, Tragweite 3 sm.
+Feuer (Stand 2025): Pierkopf, Nordecke F.RG übereinander, Feuerhöhe 15 m, Tragweite 3 sm.
 
 ### Punta Portiglione
 
 Die verhältnismäßig hohe, steile Spitze an der Ostseite des Golfs trägt auf ihrer flachen Kuppe ein auffälliges zweistöckiges Gebäude. Hier endet der niedrige Strand, und die steile Felsküste beginnt. 90 m südwestlich steht eine Betonplattform mit Pfeiler, Endpunkt einer Erzseilbahn; die Anlage ist seit 1987 als außer Betrieb gemeldet.
 
-Feuer (Stand 2025): Portiglione Fl G 3s, Feuerhöhe 6 m, Tragweite 5 sm.
+Feuer (Stand 2025): Portiglione Fl.G 3 s, Feuerhöhe 6 m, Tragweite 5 sm.
 
 ### Punta Ala
 
@@ -60,4 +60,4 @@ Die Spitze bildet die südöstliche Einfahrtsspitze des Golfs. Gut zu erkennen i
 
 Vor Punta Ala reichen die Scogli Porchetti, ein Rücken aus Felsen über und unter Wasser, 0,4 sm nach West. Besonders im Sommer bei Nordwest setzt ein kräftiger Strom auf diese Felsen. 0,5 sm westsüdwestlich des äußersten Felsens liegt das Inselchen Scoglio dello Sparviero mit einem alten Turm. Die Passage zwischen Sparviero und dem Felsrücken ist nicht zu befahren.
 
-Feuer (alle Stand 2025): Außenmole, Knick Fl W 2s, Feuerhöhe 12 m, Tragweite 7 sm, im Hafen verdeckt; Innenmole Fl R 2s, Feuerhöhe 12 m, Tragweite 5 sm; Molenkopf Fl G 2s, Feuerhöhe 12 m, Tragweite 5 sm.
+Feuer (alle Stand 2025): Außenmole, Knick Fl.W 2 s, Feuerhöhe 12 m, Tragweite 7 sm, im Hafen verdeckt; Innenmole Fl.R 2 s, Feuerhöhe 12 m, Tragweite 5 sm; Molenkopf Fl.G 2 s, Feuerhöhe 12 m, Tragweite 5 sm.

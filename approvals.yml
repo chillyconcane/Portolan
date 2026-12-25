@@ -41,3 +41,80 @@ entries:
   by: chillyconcane
   commit: 2f660bbb567d27ad79a7df5b6a9a325789b2b9a2
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: content_sha256=30216e66cb8b5794961e5febb28daff3cc13676f06db0262d1796c2920b52aeb
+- kind: chapter
+  id: ch-01-follonica-und-punta-ala
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: content_sha256=3596940adec0d1d67722b38ea822d8a0c88d8c62e676cdc4719ffed653644079
+- kind: section
+  id: sec-02-02-ergaenzende-amtliche-einordnung
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: content_sha256=8df307dbeec2343c2596b842db2d9d64f3fba94bbf3dfd80a408238eac0ca835
+- kind: chapter
+  id: ch-02-castiglione-della-pescaia
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: content_sha256=dd6157e01229cd391ea23c9fc25a33a6e2b77af5391185a317ba79e91831996f
+- kind: chapter
+  id: ch-03-talamone
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: content_sha256=6cef69ad6923c3e4e50dda0b80759a1136caa7ece826c9dc6c011b8a87e3e090
+- kind: chapter
+  id: ch-04-porto-santo-stefano
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: content_sha256=2c3ac8ee6972f11c7c7a9be48f32ed6344aa93810f2db95ace2d6fd88c89cd5d
+- kind: chapter
+  id: ch-05-porto-ercole-und-ansedonia
+  action: granted
+  at: '2026-12-25T20:34:45+00:00'
+  by: chat
+  commit: 0a3e62f7af5dbe87d1041fcf08c7b24cb3657c87
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

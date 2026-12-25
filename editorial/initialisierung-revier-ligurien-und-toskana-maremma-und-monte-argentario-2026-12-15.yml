@@ -7,16 +7,23 @@ befunde:
   befund: Pub. 113 (Nov. 2025) führt Nr. 9028, 9036, 9040, 9048, 9068 und 9080 unter Portovecchio di Piombino; nach Position
     gehören sie zu Portiglione, Punta Ala, Castiglione della Pescaia, Talamone und Porto Santo Stefano. Im Text nach Position
     zugeordnet.
-  richtung: 'Zuordnung in amtlicher Feuerliste (Elenco Fari) prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Nach Position bestätigt (Pub. 113): Nr. 9036 und 9040 bei Punta Ala (42°48,5′ N 10°44,2′ E), Nr. 9048 bei Castiglione della Pescaia (42°45,6′ N 10°52,2′ E), Nr. 9068 bei Talamone (42°33,2′ N 11°08,2′ E), Nr. 9080 bei Porto Santo Stefano (42°26,5′ N 11°07,0′ E). Nr. 9028 steht im vorhandenen Auszug der Pub. 113 nicht; Elenco Fari nicht herangezogen.'
+  richtung: 'Zuordnung in amtlicher Feuerliste (Elenco Fari) prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte
+    als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte
+    geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Nach Position bestätigt (Pub. 113): Nr. 9036 und 9040 bei Punta Ala (42°48,5′ N 10°44,2′
+    E), Nr. 9048 bei Castiglione della Pescaia (42°45,6′ N 10°52,2′ E), Nr. 9068 bei Talamone (42°33,2′ N 11°08,2′ E), Nr.
+    9080 bei Porto Santo Stefano (42°26,5′ N 11°07,0′ E). Nr. 9028 steht im vorhandenen Auszug der Pub. 113 nicht; Elenco
+    Fari nicht herangezogen.'
   status: entschieden
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Yachthafen Punta Ala in Pub. 131 nur erwähnt; Tiefen, Liegeplätze, Funk fehlen.
-  richtung: 'Nachlauf: Hafenseite lesen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Tiefen, Liegeplätze und Funk des Yachthafens Punta Ala sind in den vorhandenen Quellen nicht belegt; Hafenseite nicht ausgewertet.'
+  richtung: 'Nachlauf: Hafenseite lesen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt
+    im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Tiefen, Liegeplätze und Funk des Yachthafens Punta Ala sind in den vorhandenen Quellen
+    nicht belegt; Hafenseite nicht ausgewertet.'
   status: entschieden
 - id: b-003
   abschnitt: sec-02-01-ueberblick
@@ -24,8 +31,10 @@ befunde:
   schweregrad: gering
   befund: Häfen Castiglione della Pescaia und Marina di Grosseto für Yachten in Pub. 131 nicht beschrieben (nur Feuer in Pub.
     113).
-  richtung: 'Nachlauf: Hafen- oder Marinaseiten lesen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Castiglione della Pescaia und Marina di Grosseto: in den vorhandenen Quellen nur Feuer (Pub. 113), keine Yachtangaben; Hafen- und Marinaseiten nicht ausgewertet.'
+  richtung: 'Nachlauf: Hafen- oder Marinaseiten lesen und ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die
+    Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Castiglione della Pescaia und Marina di Grosseto: in den vorhandenen Quellen nur Feuer
+    (Pub. 113), keine Yachtangaben; Hafen- und Marinaseiten nicht ausgewertet.'
   status: entschieden
 - id: b-004
   abschnitt: sec-02-02-ergaenzende-amtliche-einordnung
@@ -34,22 +43,34 @@ befunde:
   befund: Regeln des Parco della Maremma für Befahren und Ankern vor der Parkküste nicht ermittelt; die Parkseite beschreibt
     nur den Landzugang.
   richtung: 'Nachlauf: Parkregeln oder Ordinanza der Capitaneria zu Befahren, Ankern und Anlanden prüfen.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.2: Regeln des Parks auf See s „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom
+    25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht
+    im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter
+    auf Zonenplan und Reglement.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Position der Reede B in Pub. 131 abgeschnitten; Yachtliegeplätze Porto Santo Stefano nicht beschrieben; Stand der
     Bauarbeiten am Molo Garibaldi offen.
-  richtung: 'Nachlauf: Hafenbehörde und Marinaseiten prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Die abgeschnittene Position der Reede B in Pub. 131, die Yachtliegeplätze Porto Santo Stefano und der Stand der Bauarbeiten am Molo Garibaldi sind in den vorhandenen Quellen nicht zu klären; Hafenbehörde und Marinaseiten nicht ausgewertet.'
+  richtung: 'Nachlauf: Hafenbehörde und Marinaseiten prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte
+    als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte
+    geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Die abgeschnittene Position der Reede B in Pub. 131, die Yachtliegeplätze Porto Santo
+    Stefano und der Stand der Bauarbeiten am Molo Garibaldi sind in den vorhandenen Quellen nicht zu klären; Hafenbehörde
+    und Marinaseiten nicht ausgewertet.'
   status: entschieden
 - id: b-006
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Cala Galera nur aus Pub. 113 belegt; Liegeplätze Porto Ercole und Cala Galera nicht beschrieben; 7 Orte ohne Position.
-  richtung: 'Nachlauf: Marinaseiten lesen, Positionen aus Karte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Torre Collelungo und Capo d''Uomo mit OSM-Position im Ortsregister ergänzt. Golf von Follonica, Ombrone-Mündung, Cala di Forno, Westküste Argentarios sowie Punta di Torre Ciana und Punta Avoltore (zwei Punkte) sind in OSM nicht als ein Punkt auffindbar; Pub. 131 (Abschn. 13.4, 13.6) gibt keine Koordinaten. Liegeplätze Porto Ercole und Cala Galera: Marinaseiten nicht ausgewertet.'
+  richtung: 'Nachlauf: Marinaseiten lesen, Positionen aus Karte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7):
+    OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht
+    gegen Seekarte geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Torre Collelungo und Capo d''Uomo mit OSM-Position im Ortsregister ergänzt. Golf von
+    Follonica, Ombrone-Mündung, Cala di Forno, Westküste Argentarios sowie Punta di Torre Ciana und Punta Avoltore (zwei Punkte)
+    sind in OSM nicht als ein Punkt auffindbar; Pub. 131 (Abschn. 13.4, 13.6) gibt keine Koordinaten. Liegeplätze Porto Ercole
+    und Cala Galera: Marinaseiten nicht ausgewertet.'
   status: entschieden
