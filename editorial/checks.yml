@@ -1,0 +1,96 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-finike
+  - sec-01-03-kumluca-und-karaoez
+  - sec-01-04-adrasan
+  - sec-02-01-ueberblick
+  - sec-02-02-olympos-und-cirali
+  - sec-02-03-phaselis
+  - sec-02-04-kemer
+  - sec-03-01-ueberblick
+  - sec-03-02-antalya
+  date: '2026-12-25'
+  result: passed
+  time: '15:17'
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  digests:
+    sec-01-01-ueberblick: sha256:6af36c929b6bc0f5
+    sec-01-02-finike: sha256:16495ae56b61a515
+    sec-01-03-kumluca-und-karaoez: sha256:14f8891de581d961
+    sec-01-04-adrasan: sha256:d3f5fb36e5e5e0cc
+    sec-02-01-ueberblick: sha256:2732fe2437013f26
+    sec-02-02-olympos-und-cirali: sha256:d0a4089799db3500
+    sec-02-03-phaselis: sha256:7e77a13dadb75685
+    sec-02-04-kemer: sha256:81ae6e80dd8ad366
+    sec-03-01-ueberblick: sha256:e2f624d09f21bad2
+    sec-03-02-antalya: sha256:56f9f00f03ff2125
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-finike
+  - sec-01-03-kumluca-und-karaoez
+  - sec-01-04-adrasan
+  - sec-02-01-ueberblick
+  - sec-02-02-olympos-und-cirali
+  - sec-02-03-phaselis
+  - sec-02-04-kemer
+  - sec-03-01-ueberblick
+  - sec-03-02-antalya
+  date: '2026-12-25'
+  result: passed
+  time: '15:17'
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  digests:
+    sec-01-01-ueberblick: sha256:6af36c929b6bc0f5
+    sec-01-02-finike: sha256:16495ae56b61a515
+    sec-01-03-kumluca-und-karaoez: sha256:14f8891de581d961
+    sec-01-04-adrasan: sha256:d3f5fb36e5e5e0cc
+    sec-02-01-ueberblick: sha256:2732fe2437013f26
+    sec-02-02-olympos-und-cirali: sha256:d0a4089799db3500
+    sec-02-03-phaselis: sha256:7e77a13dadb75685
+    sec-02-04-kemer: sha256:81ae6e80dd8ad366
+    sec-03-01-ueberblick: sha256:e2f624d09f21bad2
+    sec-03-02-antalya: sha256:56f9f00f03ff2125
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-finike
+  - sec-01-03-kumluca-und-karaoez
+  - sec-01-04-adrasan
+  - sec-02-01-ueberblick
+  - sec-02-02-olympos-und-cirali
+  - sec-02-03-phaselis
+  - sec-02-04-kemer
+  - sec-03-01-ueberblick
+  - sec-03-02-antalya
+  date: '2026-12-25'
+  result: passed
+  time: '15:18'
+  commit: e9616d937a77a031f03b988b1f30739055a240da
+  digests:
+    sec-01-01-ueberblick: sha256:6af36c929b6bc0f5
+    sec-01-02-finike: sha256:16495ae56b61a515
+    sec-01-03-kumluca-und-karaoez: sha256:14f8891de581d961
+    sec-01-04-adrasan: sha256:d3f5fb36e5e5e0cc
+    sec-02-01-ueberblick: sha256:2732fe2437013f26
+    sec-02-02-olympos-und-cirali: sha256:d0a4089799db3500
+    sec-02-03-phaselis: sha256:7e77a13dadb75685
+    sec-02-04-kemer: sha256:81ae6e80dd8ad366
+    sec-03-01-ueberblick: sha256:e2f624d09f21bad2
+    sec-03-02-antalya: sha256:56f9f00f03ff2125
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

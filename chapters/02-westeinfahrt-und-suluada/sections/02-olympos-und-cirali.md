@@ -2,11 +2,11 @@
 id: sec-02-02-olympos-und-cirali
 number: '2.2'
 title: "Olympos und Çıralı"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Olympos und Çıralı
 

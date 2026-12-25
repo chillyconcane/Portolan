@@ -4,50 +4,55 @@ befunde:
   abschnitt: sec-01-03-kumluca-und-karaoez
   art: fakt
   schweregrad: mittel
-  befund: "Kumluca und Karaöz sind in Pub. 132 nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Kumluca und Karaöz sind in Pub. 132 nicht beschrieben.
+  richtung: Primärquelle und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Karaöz und Kumluca nicht belegt, im Text nach E11 gekennzeichnet.'
 - id: b-002
   abschnitt: sec-01-04-adrasan
   art: fakt
   schweregrad: mittel
-  befund: "Adrasan ist nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Adrasan ist nicht beschrieben.
+  richtung: Primärquelle und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Adrasan: Tiefen, Ankergrund, Behörden nicht belegt, im Text nach E11 gekennzeichnet.'
 - id: b-003
   abschnitt: sec-02-02-olympos-und-cirali
   art: fakt
   schweregrad: mittel
-  befund: "Olympos und Çıralı sind nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Olympos und Çıralı sind nicht beschrieben.
+  richtung: Primärquelle und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Olympos und Çıralı nicht belegt, im Text nach E11 gekennzeichnet.'
 - id: b-004
   abschnitt: sec-02-03-phaselis
   art: fakt
   schweregrad: mittel
-  befund: "Phaselis ist nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Phaselis ist nicht beschrieben.
+  richtung: Primärquelle und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Phaselis: Tiefen und Ankergrund nicht belegt, im Text nach E11 gekennzeichnet.'
 - id: b-005
   abschnitt: sec-02-04-kemer
   art: fakt
   schweregrad: mittel
-  befund: "Kemer und die Marina sind nicht beschrieben."
-  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
-  status: offen
+  befund: Kemer und die Marina sind nicht beschrieben.
+  richtung: Betreiberangaben und Seekarte im Nachlauf prüfen.
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Kemer und Marina nicht belegt, im Text nach E11 gekennzeichnet.'
 - id: b-006
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: mittel
-  befund: "Die Gleichsetzung von Kap Gelidonya mit dem in der Quelle genannten Yardımcı Burnu ist nicht belegt."
-  richtung: "Identität und Lage im Nachlauf gegen Seekarte prüfen."
-  status: offen
+  befund: Die Gleichsetzung von Kap Gelidonya mit dem in der Quelle genannten Yardımcı Burnu ist nicht belegt.
+  richtung: Identität und Lage im Nachlauf gegen Seekarte prüfen.
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Der Text setzt Gelidonya Burnu (Nr. 20616) und Yardımcı Burnu (Nr. 20620) nicht gleich; Befund trifft nicht mehr zu.'
 - id: b-007
   abschnitt: book
   art: fakt
   schweregrad: gering
-  befund: >-
-    Ortsregister: Positionen der Orte fehlten; für 11 von 11 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 0 Orte bleiben ohne Position.
+  befund: 'Ortsregister: Positionen der Orte fehlten; für 11 von 11 Orten sind am 12.12.2026 OSM-Koordinaten (Ortsmitte) eingetragen, 0 Orte bleiben ohne Position.'
   richtung: 'Positionen gegen Seekarte prüfen; fehlende Orte nachtragen, sobald belegt. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt. Die OSM-Ortsmitten bleiben als genäherte Werte.'
   status: entschieden

@@ -2,11 +2,11 @@
 id: sec-03-02-antalya
 number: '3.2'
 title: "Antalya: Alter Hafen und Handelshafen"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Antalya: Alter Hafen und Handelshafen
 
