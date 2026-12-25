@@ -7,11 +7,8 @@ project:
   author: Peter Löffler
   language: de
   translations_planned: []
-  description_short: 'Revierband der Serie Adria: Mitteldalmatien.'
-  description: Küste und Inseln von Rt Ploča über Trogir, Split, Šolta, Brač, die Makarska-Riviera,
-    Hvar und Vis bis zu den Außeninseln Biševo, Sveti Andrija, Brusnik und Jabuka. Eigenständige
-    Revierbeschreibung mit Ortsgliederung, Skizzen und interner Belegführung; aktuelle örtliche
-    Verfahren und variable Angaben mit ausgewiesenen Prüfgrenzen.
+  description_short: "Revierband der Serie Adria: Mitteldalmatien."
+  description: "Küste und Inseln Mitteldalmatiens vom Rt Ploča über Trogir und Čiovo, Kaštela und Split bis zur Makarska-Riviera und nach Gradac, dazu Šolta, Brač, Hvar mit den Pakleni otoci, Stari Grad und Jelsa, Vis und Komiža sowie die Außeninseln Biševo, Sveti Andrija, Brusnik und Jabuka. Mit Ansteuerung, Häfen, Marinas, Ankerbuchten, Bora und Scirocco in den Kanälen, Strömung und Feuern; veränderliche Angaben tragen ihren Stand."
   target_audience: 'Skipper, die einen Törn an der Ostküste der Adria selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: draft
