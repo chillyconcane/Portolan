@@ -2,11 +2,11 @@
 id: sec-05-02-moulouya-und-saidia
 number: '5.2'
 title: Moulouya und Saïdia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Moulouya und Saïdia
 
@@ -38,4 +38,10 @@ Hinweis: Die Mündung und die Küste zwischen Saïdia und Cap de l’Eau sind se
 
 ### Saïdia
 
-Der Ort liegt 10,5 sm ostsüdöstlich von Cap de l’Eau und ist an zwei auffälligen Türmen zu erkennen; einer davon steht in einem Badeort knapp 1 sm westlich der Mündung des Oued Kiss auf 35°05' N, 2°12' W. Der Fluss bildet die Grenze zwischen Marokko und Algerien.
+Der Ort liegt 10,5 sm ostsüdöstlich von Cap de l’Eau und ist an zwei auffälligen Türmen zu erkennen; einer davon steht in einem Badeort knapp 1 sm westlich der Mündung des Oued Kiss auf 35°05' N, 2°12' W. Der Fluss bildet die Grenze zwischen Marokko und Algerien. Die Landgrenze ist geschlossen. Ob eine Yacht von Saïdia direkt nach Algerien fahren darf, ist nicht ermittelt; ohne Visum und Genehmigung bleibt man außerhalb der 12-Seemeilen-Zone (Grundlagenband, Abschnitte 5.5 und 5.6).
+
+#### Marina Saïdia
+
+Die Marina des Ferienorts Mediterrania Saïdia liegt an der Küste vor dem Ort; Pub. 131 beschreibt sie nicht. Nach Hafenverzeichnissen und Presseberichten (Noonsite, Navily, Météo Consult; nicht amtlich, teils von 2009 bis 2018) hat sie rund 800 Liegeplätze, im Endausbau sind 1.350 geplant. Die Hafenmeisterei hört UKW-Kanal 9; Ankommende melden sich über Funk oder Telefon und bekommen den Liegeplatz zugewiesen. Zoll und Grenzpolizei sollen rund um die Uhr vor Ort sein. Die Tiefenangaben gehen auseinander (1,5 m bis 3,5 m), die Einfahrt neigt zur Versandung. Aktuelle Tiefen, Gastplätze, Preise und der Ablauf der Einklarierung sind nicht belegt (Stand 12/2026); vor dem Anlaufen die Marina anfunken.
+
+Gegen Nordost- und Ostwind bietet die flache Küste zwischen Cap de l’Eau und Saïdia keinen Schutz; der nächste geschützte Ankerplatz liegt bei den Islas Chafarinas (Abschnitt 5.1).

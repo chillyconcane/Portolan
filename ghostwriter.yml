@@ -84,7 +84,7 @@ structure:
     public: true
     title: Marina Smir, Kabila und M’diq
     path: chapters/01-marina-smir-kabila-und-mdiq
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Von Cap Mazari bis Al Hoceïma
     path: chapters/02-von-cap-mazari-bis-al-hoceima
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Al Hoceïma
     path: chapters/03-al-hoceima
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Melilla und Nador
     path: chapters/04-melilla-und-nador
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Islas Chafarinas und Saïdia
     path: chapters/05-islas-chafarinas-und-saidia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-03-02-reeden-und-sportbootbereich
 number: '3.2'
 title: Ankerplätze, Sportbootzone und Küste bis Punta Negri
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Ankerplätze, Sportbootzone und Küste bis Punta Negri
 
@@ -37,7 +37,7 @@ Die Bucht ist nach Nord offen, bietet Fahrzeugen mit Ortskenntnis aber Ankerplä
 
 #### Sportbootzone
 
-Die Agence Nationale des Ports hat im Hafen von Al Hoceïma eine Sportbootzone in Betrieb genommen. Sie hat Platz für durchschnittlich 180 Boote von 6 bis 35 m Länge und 13 Wassermotorräder.
+Die Agence Nationale des Ports hat im Hafen von Al Hoceïma eine Sportbootzone in Betrieb genommen. Sie hat Platz für durchschnittlich 180 Boote von 6 bis 35 m Länge und 13 Wassermotorräder. Die Zone liegt innerhalb des Hafens, dessen Becken meist weniger als 6 m Wassertiefe hat und zur Versandung neigt (Abschnitt 3.1). Tiefen an den Stegen, Zahl der Gastplätze, UKW-Kanal, Gebühren und Versorgung sind nicht belegt (Stand 12/2026). Yachten melden sich vor dem Einlaufen über die Hafenkontrolle oder die Lotsen auf UKW-Kanal 14 oder 16 an.
 
 ### Cabo Quilates
 
@@ -47,7 +47,7 @@ Feuer (Stand 2025): Cabo Quilates Fl(3)W 12 s, Feuerhöhe 82 m, Tragweite 23 sm.
 
 ### Pointe Afraou
 
-Die mäßig hohe Spitze (Punta Afrau), 12,3 sm ostsüdöstlich von Cabo Quilates, ist von einer Bank gesäumt und endet als Kliff eines Bergsporns. An ihrer Westseite liegt ein Erzliegeplatz mit mehreren Festmachebojen und mit gemeldeten 7 m Wassertiefe; Schiffe über 107 m Länge und 6,4 m Tiefgang sollen dort nicht laden. 2 sm westlich steht das einzige große Haus der Gegend; wird ein Schiff erwartet, zeigt es bis 22 Uhr ein Licht. Etwa 1,8 sm nordöstlich des Hauses ankert man auf 16 m über Sand und Kies. Der 924 m hohe Monte Barcaiztegui, 3,7 sm südsüdöstlich, ist der auffälligste Berg dieses Küstenabschnitts.
+Die mäßig hohe Spitze (Punta Afrau), 12,3 sm ostsüdöstlich von Cabo Quilates, ist von einer Bank gesäumt und endet als Kliff eines Bergsporns. An ihrer Westseite liegt ein Erzliegeplatz mit mehreren Festmachebojen und mit einer gemeldeten Wassertiefe von 7 m; Schiffe über 107 m Länge und 6,4 m Tiefgang sollen dort nicht laden. 2 sm westlich steht das einzige große Haus der Gegend; wird ein Schiff erwartet, zeigt es bis 22 Uhr ein Licht. Etwa 1,8 sm nordöstlich des Hauses ankert man auf 16 m über Sand und Kies. Der 924 m hohe Monte Barcaiztegui, 3,7 sm südsüdöstlich, ist der auffälligste Berg dieses Küstenabschnitts.
 
 ### Punta Betoya und Punta Negri
 

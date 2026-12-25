@@ -2,11 +2,11 @@
 id: sec-01-02-mdiq-und-cabo-negro
 number: '1.2'
 title: M’diq und Cabo Negro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 M’diq und Cabo Negro
 
@@ -44,10 +44,6 @@ Feuer (Stand 2025): Cabo Negro Fl(2+1)W 12 s, Feuerhöhe 135 m, Tragweite 20 sm.
 
 Die Bucht (Ensenada de Tetuán) liegt zwischen Ras el Aswad und Cabo Timurusga, 9,5 sm südsüdöstlich. Sie schützt bei Wind von Südost bis Nordwest; der Grund ist stellenweise felsig, deshalb eine Sandstelle wählen.
 
-4 sm südlich von Ras el Aswad mündet der Oued Martin, dicht nördlich liegt der kleine Ort Martil mit einem Feuer auf einem 16 m hohen Turm. Etwa 1 sm östlich des Feuers ankert man auf 14 bis 18 m über Sand; in der Nähe liegen Seekabel. Puerto Al Martil (Puerto de Río Martín) auf 35°37,0' N, 5°16,5' W liegt dicht innerhalb der Flussmündung vor dem Ort. Der Fluss ist für Fahrzeuge mit geringem Tiefgang bis 2,5 sm landeinwärts befahrbar; vor dem Hafen ankert man auf 15 bis 20 m über Sand. Etwa 5 sm südöstlich des Hafens ist ein Gebiet für Wasserflugzeuge eingerichtet.
+4 sm südlich von Ras el Aswad mündet der Oued Martin, dicht nördlich liegt der kleine Ort Martil mit einem Feuer auf einem 16 m hohen Turm; seine Kennung ist nicht belegt (Stand 12/2026), Pub. 113 führt es nicht. Etwa 1 sm östlich des Feuers ankert man auf 14 bis 18 m über Sand; in der Nähe liegen Seekabel. Puerto Al Martil (Puerto de Río Martín) auf 35°37,0' N, 5°16,5' W liegt dicht innerhalb der Flussmündung vor dem Ort. Der Fluss ist für Fahrzeuge mit geringem Tiefgang bis 2,5 sm landeinwärts befahrbar; vor dem Hafen ankert man auf 15 bis 20 m über Sand. Etwa 5 sm südöstlich des Hafens ist ein Gebiet für Wasserflugzeuge eingerichtet.
 
 Tetouan liegt 6 sm westsüdwestlich der Mündung des Oued Martin auf 61 m Höhe; Gebäude und hohe Minarette sind von See aus zu sehen. Dicht ostnordöstlich der Stadt wird zuweilen ein Flugplatzfeuer gezeigt.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
