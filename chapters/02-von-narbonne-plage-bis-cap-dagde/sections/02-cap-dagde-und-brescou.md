@@ -2,11 +2,11 @@
 id: sec-02-02-cap-dagde-und-brescou
 number: '2.2'
 title: Cap d'Agde und Brescou
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Cap d'Agde und Brescou
 

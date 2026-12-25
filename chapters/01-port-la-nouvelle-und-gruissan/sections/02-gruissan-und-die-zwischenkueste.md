@@ -2,11 +2,11 @@
 id: sec-01-02-gruissan-und-die-zwischenkueste
 number: '1.2'
 title: Grau de la Vieille Nouvelle und Gruissan
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Grau de la Vieille Nouvelle und Gruissan
 

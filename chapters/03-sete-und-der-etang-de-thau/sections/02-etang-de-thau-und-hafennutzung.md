@@ -2,11 +2,11 @@
 id: sec-03-02-etang-de-thau-und-hafennutzung
 number: '3.2'
 title: Marseillan-Plage, Quilles und der Étang de Thau
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Marseillan-Plage, Quilles und der Étang de Thau
 

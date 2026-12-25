@@ -84,7 +84,7 @@ structure:
     public: true
     title: Port-la-Nouvelle und Gruissan
     path: chapters/01-port-la-nouvelle-und-gruissan
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Von Narbonne-Plage bis Cap d’Agde
     path: chapters/02-von-narbonne-plage-bis-cap-dagde
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Sète und der Étang de Thau
     path: chapters/03-sete-und-der-etang-de-thau
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Von Frontignan bis La Grande-Motte
     path: chapters/04-von-frontignan-bis-la-grande-motte
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Port-Camargue und Le Grau-du-Roi
     path: chapters/05-port-camargue-und-le-grau-du-roi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-05-02-espiguette-und-die-wandernde-flachkueste
 number: '5.2'
 title: Pointe de l'Espiguette und die Flachküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Pointe de l'Espiguette und die Flachküste
 
