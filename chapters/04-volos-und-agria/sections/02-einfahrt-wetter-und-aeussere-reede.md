@@ -40,4 +40,4 @@ Zwei Landeflächen für Wasserflugzeuge sind in der Seekarte eingetragen: die ei
 
 ### Lotsen und Hafenamt
 
-Ein Lotse ist für griechische Schiffe über 1.000 und ausländische über 500 BRZ (Bruttoraumzahl) vorgeschrieben (Stand 2026); er wird auf UKW 6 gerufen und kommt rund 1 sm südöstlich der Einfahrt an Bord. Das Hafenamt hört UKW 12.
+Ein Lotse ist für griechische Schiffe ab 1.000 und ausländische ab 500 BRZ (Bruttoraumzahl) vorgeschrieben (Stand 2026); er wird auf UKW 6 gerufen und kommt rund 1 sm südöstlich der Einfahrt an Bord. Das Hafenamt hört UKW 12.
