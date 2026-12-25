@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: Versuchsband aus Kapitel 2 des Quellbands buch/italiens-ostkueste.
-  description: 'Strukturversuch: Quellkapitel wird Band, Quellabschnitte werden Kapitel, Unterüberschriften werden Abschnitte. Inhalte unverändert übernommen; Querverweise und redaktionelle Übergänge noch prüfen.'
+  description_short: "Revierband der Serie Adria: Golf von Tarent."
+  description: "Der Golf von Tarent zwischen Capo Colonne in Kalabrien und Capo Santa Maria di Leuca: die Westküste mit Punta Alice, Sibari und Trebisacce, die Flussmündungen der Basilikata, Tarent mit Mar Grande und Mar Piccolo, dazu Porto Cesareo mit seinem Meeresschutzgebiet, Gallipoli und die Küste über Ugento bis Leuca. Mit Ansteuerung, Ankerflächen, Liegeplätzen, Wetter, Verkehr und Sperrgebieten; veränderliche Angaben tragen ihren Stand."
   target_audience: 'Skipper, die einen Törn an der italienischen Adriaküste und im Golf von Tarent selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -78,7 +78,7 @@ structure:
     public: true
     title: Der Golf von Tarent im Überblick
     path: chapters/01-der-golf-von-tarent-im-ueberblick
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false

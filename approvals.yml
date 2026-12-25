@@ -174,3 +174,45 @@ entries:
   by: chillyconcane
   commit: 0912afc3c8a1633cd6859034538a8209402321cf
   note: content_sha256=252745b2e6d5a9de05e830a67b8bfdc81703b206bb9498fae8ffb43f34d61199
+- kind: section
+  id: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  action: revoked
+  at: '2026-12-25T20:30:56+00:00'
+  by: chat
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  note: Kurz geöffnet für Peters Regel vom 25.12.2026 (Gewichtsangaben und BRZ mit „ab“, nie „über“); Inhalt sonst unverändert, im selben Lauf wieder geschlossen.
+- kind: section
+  id: sec-01-02-punta-alice-und-die-westliche-golfkueste
+  action: granted
+  at: '2026-12-25T20:30:56+00:00'
+  by: chat
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  note: content_sha256=35de46486f5e964a881999e50ca366efe4764220dd2b58069b7d9a70424c8943
+- kind: section
+  id: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  action: revoked
+  at: '2026-12-25T20:30:56+00:00'
+  by: chat
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  note: Kurz geöffnet für Peters Regel vom 25.12.2026 (Gewichtsangaben und BRZ mit „ab“, nie „über“); Inhalt sonst unverändert, im selben Lauf wieder geschlossen.
+- kind: section
+  id: sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent
+  action: granted
+  at: '2026-12-25T20:30:56+00:00'
+  by: chat
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  note: content_sha256=78abdb5f3dc432c9088aefc98c90fc806084570052a7efcb775abd30e7207ba3
+- kind: section
+  id: sec-01-07-porto-cesareo-und-gallipoli
+  action: granted
+  at: '2026-12-25T20:30:56+00:00'
+  by: chat
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  note: content_sha256=4428ee357f935e3d1902b6bf0ad6db7463b579ff2d4fa2e66c1b5d683587f830
+- kind: chapter
+  id: ch-01-der-golf-von-tarent-im-ueberblick
+  action: granted
+  at: '2026-12-25T20:30:56+00:00'
+  by: chat
+  commit: db7e65d39abd8d3845a4f31805025e2d4e91fc64
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage. Lektorat A.4 (editorial/lektorat-a4-2026-12-25.md).'

@@ -2,11 +2,11 @@
 id: sec-01-07-porto-cesareo-und-gallipoli
 number: '1.7'
 title: Porto Cesareo und Gallipoli
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.7 Porto Cesareo und Gallipoli
@@ -49,9 +49,9 @@ Der Consiglio di Stato hat die Ausführungsordnung von 2009 im Mai 2017 endgült
 
 Wassermotorräder, Wasserski und ähnliche Geräte sind im ganzen Schutzgebiet verboten. In Zone A ist jede Fahrt untersagt. In den Zonen B und C sind Segeln und Rudern erlaubt; Motorfahrt nur in Verdrängerfahrt, bis 300 m vor der Küste mit höchstens 5 kn und zwischen 300 m und 1 sm mit höchstens 10 kn. Das Boot muss eine der Umweltauflagen erfüllen: einen Motor nach Anhang II des Codice della nautica oder eine Sammlung für Bilgen- und Abwasser.
 
-Festmachen ist in den Zonen A und B verboten, in Zone C an vorhandenen Molen, Kais und Stegen mit Erlaubnis der Schutzgebietsverwaltung erlaubt. Geankert wird in den Zonen A und B nicht. In Zone C ist Ankern nur auf sandigen Gründen erlaubt, die die Verwaltung dafür bezeichnet hat, also zwischen der 10-m-Linie und der Badegrenze 200 m vor Stränden und flacher Küste. An einzelnen Stellen mit schutzwürdigen Lebensräumen oder archäologischen Funden ist das Ankern ganz untersagt. Die Schutzmaßnahmen des Vogelschutzgebiets (ZPS IT9150042) verbieten Ankern und Festmachen ganzjährig innerhalb von 200 m um die Inseln; ausgenommen ist ein umrandeter Teil der Isola dei Conigli. In den Ankerflächen wird nicht getaucht, der Motor bleibt bei der Ruhe aus, und angelaufen werden sie mit höchstens 3 kn quer zur Küste.
+Festmachen ist in den Zonen A und B verboten, in Zone C an vorhandenen Molen, Kais und Stegen mit Erlaubnis der Schutzgebietsverwaltung erlaubt. Geankert wird in den Zonen A und B nicht. In Zone C ist Ankern nur auf sandigen Gründen erlaubt, die die Verwaltung dafür bezeichnet hat, also zwischen der 10-m-Linie und der Badegrenze 200 m vor Stränden und flacher Küste. An einzelnen Stellen mit schutzwürdigen Lebensräumen oder archäologischen Funden ist das Ankern ganz untersagt. Die Schutzmaßnahmen des Vogelschutzgebiets (ZPS IT9150042) verbieten Ankern und Festmachen ganzjährig innerhalb von 200 m um die Inseln; ausgenommen ist ein umrandeter Teil der Isola dei Conigli. In den Ankerflächen wird nicht getaucht, vor Anker bleibt der Motor aus, und angelaufen werden sie mit höchstens 3 kn quer zur Küste.
 
-Für Schiffe über 500 BRZ verbietet die Verordnung des Hafenamts Gallipoli Nr. 13/2013 Fahrt, Ankern, Aufstoppen und jede andere Tätigkeit in einem rund 2 sm breiten Streifen vor der Grenze des Schutzgebiets; in Notlagen ist die Durchfahrt über UKW mit dem Hafenamt zu klären. Kleinere Sportboote betrifft das nicht.
+Für Schiffe ab 500 BRZ verbietet die Verordnung des Hafenamts Gallipoli Nr. 13/2013 Fahrt, Ankern, Aufstoppen und jede andere Tätigkeit in einem rund 2 sm breiten Streifen vor der Grenze des Schutzgebiets; in Notlagen ist die Durchfahrt über UKW mit dem Hafenamt zu klären. Kleinere Sportboote betrifft das nicht.
 
 Den Naturhafen selbst ordnet seit Juni 2020 ein Hafenreglement des Hafenamts Gallipoli, das mit Gemeinde, Schutzgebietsverwaltung, Fischern und Wassersportvereinen abgestimmt wurde. Es teilt den Hafen in die Rada di Ponente und die Rada di Levante, legt Wasserflächen fest, auf denen bis auf Weiteres geankert werden darf, und schreibt drei Fahrkorridore vor, in denen Boote in die Reeden ein- und auslaufen. Die Plätze an den Kaimauern sind nach Fahrzeugart vergeben. Zuständig vor Ort ist das Ufficio locale marittimo Torre Cesarea. Gastliegeplätze, Betreiber und Versorgung für Yachten beschreiben die gelesenen Quellen nicht; man fragt vorher beim Hafenamt Gallipoli nach.
 
