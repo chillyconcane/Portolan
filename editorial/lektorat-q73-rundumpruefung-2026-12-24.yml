@@ -7,7 +7,8 @@ befunde:
   befund: Titel „Zourafa und Entfernungstäuschung“ verspricht die Warnung zur Entfernungsschätzung, die nach 1.1 (Kap Akrotiri) gewandert ist.
   richtung: Titel auf „Zourafa“ kürzen oder die Warnung mit Verweis in 1.2 aufgreifen.
   frage: Titel kürzen oder Warnung in 1.2 wiederholen?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel auf „Zourafa“ gekürzt; die Warnung zur Entfernungsschätzung steht in 1.1.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: aufbau
@@ -15,11 +16,13 @@ befunde:
   befund: Titel „Myrina und die Westküste“ deckt Sideritis und die Bucht Pournia (Nordküste) nicht ab.
   richtung: Titel erweitern oder Pournia in ein Nordküsten-Kapitel verschieben.
   frage: Titel erweitern oder Pournia verschieben?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel auf „Myrina, die Westküste und Pournia“ erweitert (Sideritis liegt an der Nordwestküste vor Kap Mourtzeflos).'
 - id: b-003
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Pub. 113 nennt die Sektoren von Agioi Apostoli (W 039°–294°, R bis 312°) und den Sichtbereich des F.R von Kap Plaka (301°–346° über Keros); beides fehlt im Text (Plaka, Abschnitt 3.2).
   richtung: Belegbare Angaben aus Pub. 113 ergänzen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Sektoren Agioi Apostoli (Pub. 113 Nr. 16924) und Sichtbereich F.R Kap Plaka (Nr. 16920.1) ergänzt.'

@@ -97,7 +97,7 @@ structure:
       path: chapters/01-samothraki/sections/01-ueberblick.md
     - id: sec-01-02-zourafa-und-entfernungstaeuschung
       public: false
-      title: Zourafa und Entfernungstäuschung
+      title: Zourafa
       path: chapters/01-samothraki/sections/02-zourafa-und-entfernungstaeuschung.md
   - id: ch-02-limnos-myrina
     public: true
@@ -107,7 +107,7 @@ structure:
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Myrina und die Westküste
+      title: Myrina, die Westküste und Pournia
       path: chapters/02-limnos-myrina/sections/01-ueberblick.md
   - id: ch-03-limnos-moudros
     public: true

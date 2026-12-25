@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Myrina und die Westküste | `revision` |
+| 2.1 | Myrina, die Westküste und Pournia | `revision` |
 
 ## Kapitelstatus
 

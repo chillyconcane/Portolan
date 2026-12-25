@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Samothraki und Kamariotissa | `revision` |
-| 1.2 | Zourafa und Entfernungstäuschung | `revision` |
+| 1.2 | Zourafa | `revision` |
 
 ## Kapitelstatus
 
