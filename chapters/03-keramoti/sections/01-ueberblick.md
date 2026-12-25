@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Keramoti und Thasos-Straße
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Keramoti und Thasos-Straße
 
@@ -38,4 +38,4 @@ Die Bucht von Keramoti öffnet sich zwischen Kap Ammodis und Kap Keramoti, 2,7 s
 
 Keramoti liegt an der Ostseite des Buchtkopfs. Der kleine Hafen hat bis 7 m Wasser und dient Küstenmotorschiffen, Fähren und kleinen Fahrzeugen; der Pierkopf zeigt Q.RG, 7 m, 2 sm (Stand 2025). Kleine Fahrzeuge ankern auf 10 m rund 300 m westlich des Hafens, größere im äußeren Buchtraum auf 13 bis 15 m mit gutem Halt. Flache Stellen nahe dem Zufahrtsweg verlangen Ortskenntnis.
 
-Keramoti ist einer der vier Häfen der Hafengesellschaft Kavala. Von hier laufen täglich die Fähren nach Thasos; außerdem dient der Hafen dem Güterverkehr zur Insel und als Schutzhafen für Fischer, mit bis 7,5 m Wassertiefe. Die Hafengesellschaft will Keramoti nach und nach zum reinen Fährhafen machen und den Güterumschlag nach Nea Karvali verlegen. Am Kai stehen Säulen für Strom und Wasser, die Slipanlage für Sportboote bei der Kirche Agios Nikolaos ist erneuert (Stand 2026). Zuständig ist die Hafenstation Keramoti der Küstenwache.
+Keramoti ist einer der vier Häfen der Hafengesellschaft Kavala. Von hier laufen täglich die Fähren nach Thasos; außerdem dient der Hafen dem Güterverkehr zur Insel und als Schutzhafen für Fischer; die Hafengesellschaft gibt bis 7,5 m Wassertiefe an. Sie will Keramoti nach und nach zum reinen Fährhafen machen und den Güterumschlag nach Nea Karvali verlegen. Am Kai stehen Säulen für Strom und Wasser, die Slipanlage für Sportboote bei der Kirche Agios Nikolaos ist erneuert (Stand 2026). Zuständig ist die Hafenstation Keramoti der Küstenwache.

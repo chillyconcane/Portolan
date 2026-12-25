@@ -2,11 +2,11 @@
 id: sec-06-02-reede-und-unsichere-wetterlagen
 number: '6.2'
 title: Reede und unsichere Wetterlagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Reede und unsichere Wetterlagen
 
@@ -29,5 +29,3 @@ Bester Ankerplatz auf 8 m Schlick 0,5 bis 1 sm vor der Küste, kein Schutz gegen
 Der beste Ankerplatz vor Alexandroupolis liegt auf 8 m Schlick zwischen 0,5 und 1 sm vor der Küste. Der Grund hält gut, gegen Südwest aber bietet die Reede keinen Schutz, und starker Südwestwind baut schwere See auf. Der Strom setzt meist längs der Küste; Fahrzeuge schwojen dadurch quer zur See und rollen stark. Bei auflandigem Sturm zwischen Südost und Westsüdwest ist die Reede unsicher.
 
 Ein gefährliches Wrack liegt ungefähr 2,6 sm südlich des Wellenbrecherkopfs. Starker oder anhaltender Nordwind senkt den Wasserstand im Hafen. An der Mündung des Baches Maistros und östlich davon waren umfangreiche Bauarbeiten gemeldet (Stand 2000).
-
-Vor der Reede werden seit Juli 2026 neue Leuchttonnen ausgelegt, unter anderem bei 40°46,43′N 25°50,07′E und 40°47,40′N 25°55,43′E; eine weitere gelbe Bake ist bei 40°48,22′N 25°57,72′E gestört gemeldet (Stand 05.12.2026).

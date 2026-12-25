@@ -1,14 +1,14 @@
 ---
 id: sec-05-01-ueberblick
 number: '5.1'
-title: Porto Lagos und Fanari
-status: revision
+title: Porto Lagos, Fanari und die Küste bis Makri
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 5.1 Porto Lagos und Fanari
+# 5.1 Porto Lagos, Fanari und die Küste bis Makri
 
 ## Ziel des Abschnitts
 
@@ -16,11 +16,11 @@ Die Bucht Vistonia mit Kap Baloustra, Kap Fanari, Porto Lagos und die Küste wei
 
 ## Kurzbeschreibung
 
-Bucht zwischen Kap Baloustra und Kap Fanari; Fischerhafen bei Baloustra; Fanari mit Hotel, Feuer und Bootshafen; Porto Lagos mit Richtfeuern, Kanal mindestens 4,3 m, Versandung, UKW 12 oder 19, Lotsenpflicht über 1.000 BRZ; Kap Kourousmilou mit Felsen, Maronia, Makri; Lagunen als Natura-2000-Gebiet.
+Bucht zwischen Kap Baloustra und Kap Fanari; Fischerhafen bei Baloustra; Fanari mit Hotel, Feuer und Bootshafen; Porto Lagos mit Richtfeuern, Kanal mindestens 4,3 m, Versandung, UKW 12 oder 19, Lotsenpflicht ab 1.000 BRZ; Kap Kourousmilou mit Felsen, Maronia, Makri; Lagunen als Natura-2000-Gebiet.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
-**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.17, S. 270. Neu aus der Ausgabe 2026: Lotsenpflicht über 1.000 BRZ und ETA 48 und 24 Stunden vorher für Lagos; Küste Kourousmilou bis Makri. Feuer Pub. 113 (Nov. 2025) Nr. 16793, 16794, 16796, 16800, 16808, 16812, 16824, 16830, 16830.1, 16832, 16834, 16835. Keine Freigabe.
+**Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.17, S. 270. Neu aus der Ausgabe 2026: Lotsenpflicht ab 1.000 BRZ und ETA 48 und 24 Stunden vorher für Lagos; Küste Kourousmilou bis Makri. Feuer Pub. 113 (Nov. 2025) Nr. 16793, 16794, 16796, 16800, 16808, 16812, 16824, 16830, 16830.1, 16832, 16834, 16835. Keine Freigabe.
 
 ## Manuskript
 
@@ -38,7 +38,7 @@ Kap Fanari (40°57′N 25°08′E), der östliche Eingangspunkt der Bucht, träg
 
 ### Porto Lagos
 
-Porto Lagos (41°00′N 25°07′E) ist ein Hafenbecken an der Nordostseite der Bucht, dicht südlich der großen Lagune Vistonida. Es ist in einen östlichen, militärischen und einen westlichen Handelsteil geteilt. Ein Dorf steht an der Nordwestseite; Nord- und Westseite haben Kais mit bis 5 m Wasser. Ein ausgebaggerter, mit Tonnen und Baken bezeichneter Kanal führt nach Nordnordost zur Einfahrt; zwei orangefarbene Festfeuer in 023,5° zeigen die Richtlinie, 5 und 7 m hoch, 3 sm, und die Ostseite der inneren Einfahrt trägt Fl.G 1,5 s, 4 m, 3 sm (Stand 2025). Die äußere Leuchttonne liegt rund 1,3 sm westnordwestlich von Kap Fanari. Im schmalen Fahrwasser stehen mindestens 4,3 m, Kanal und Becken versanden aber; die aktuellen Tiefen erfährt man vom Hafen auf UKW-Kanal 12 oder 19. Für Schiffe über 1.000 BRZ (Bruttoraumzahl) besteht Lotsenpflicht; sie melden ihre Ankunft 48 und 24 Stunden vorher (Stand 2026).
+Porto Lagos (41°00′N 25°07′E) ist ein Hafenbecken an der Nordostseite der Bucht, dicht südlich der großen Lagune Vistonida. Es ist in einen östlichen, militärischen und einen westlichen Handelsteil geteilt. Ein Dorf steht an der Nordwestseite; Nord- und Westseite haben Kais mit bis 5 m Wasser. Ein ausgebaggerter, mit Tonnen und Baken bezeichneter Kanal führt nach Nordnordost zur Einfahrt; zwei orangefarbene Festfeuer in 023,5° zeigen die Richtlinie, 5 und 7 m hoch, 3 sm, und die Ostseite der inneren Einfahrt trägt Fl.G 1,5 s, 4 m, 3 sm (Stand 2025). Die äußere Leuchttonne liegt rund 1,3 sm westnordwestlich von Kap Fanari. Im schmalen Fahrwasser stehen mindestens 4,3 m, Kanal und Becken versanden aber; die aktuellen Tiefen erfährt man vom Hafen auf UKW-Kanal 12 oder 19. Für Schiffe ab 1.000 BRZ (Bruttoraumzahl) besteht Lotsenpflicht; sie melden ihre Ankunft 48 und 24 Stunden vorher (Stand 2026).
 
 ### Kap Kourousmilou
 

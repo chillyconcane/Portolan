@@ -2,11 +2,11 @@
 id: sec-02-02-wetter-und-vorgelagerte-anlagen
 number: '2.2'
 title: Wetter und vorgelagerte Anlagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Wetter und vorgelagerte Anlagen
 

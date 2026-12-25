@@ -6,7 +6,8 @@ befunde:
   schweregrad: gering
   befund: 'Inselname uneinheitlich: Titel „Kavanas“ (Pub. 132), Text „Kavkanas“ (Feuerliste).'
   richtung: Eine Form wählen, die andere einmal als Nebenform nennen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel auf „Kavkanas, Stavros und Strymon“ geändert; „Kavanas“ bleibt im Text als Nebenform.'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -14,18 +15,21 @@ befunde:
   befund: 'Keramoti: Hafen „bis 7 m“ (Pub. 132) und weiter unten „bis 7,5 m Wassertiefe“ (Hafengesellschaft).'
   richtung: Quelle je Zahl kenntlich machen oder vereinheitlichen.
   frage: Welche Tiefe soll gelten?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Zweite Tiefe ausdrücklich der Hafengesellschaft zugeordnet („die Hafengesellschaft gibt bis 7,5 m Wassertiefe an“).'
 - id: b-003
   abschnitt: sec-05-01-ueberblick
   art: aufbau
   schweregrad: gering
   befund: Titel „Porto Lagos und Fanari“ nennt nur die Bucht Vistonia; der Abschnitt reicht bis Kap Makri.
   richtung: Titel um „und Küste bis Makri“ erweitern.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel auf „Porto Lagos, Fanari und die Küste bis Makri“ geändert.'
 - id: b-004
   abschnitt: sec-06-02-reede-und-unsichere-wetterlagen
   art: aufbau
   schweregrad: gering
   befund: Letzter Absatz (neue Leuchttonnen und Bake, Juli 2026) betrifft die Ansteuerung, nicht die Reede.
   richtung: Nach 6.1 verlegen oder den Titel anpassen.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Absatz zu den neuen Leuchttonnen (Juli 2026) von 6.2 nach 6.1 zur Ansteuerung verlegt.'

@@ -253,3 +253,99 @@ checks:
     sec-06-02-reede-und-unsichere-wetterlagen: sha256:0151c5e4058ea9f5
   report: editorial/lektorat-q73-rundumpruefung-2026-12-24.md
   notes: 1
+- id: pr-019
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kavanas-stavros-und-strymon
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  - sec-03-01-ueberblick
+  - sec-03-02-nestos-und-kuestenbaenke
+  - sec-04-01-ueberblick
+  - sec-04-02-limenaria-und-prinos
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  - sec-06-02-reede-und-unsichere-wetterlagen
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 578818a1616bee9c85ba804de8a378b5ec6b4b5a
+  digests:
+    sec-01-01-ueberblick: sha256:75fd8c25cb3c601e
+    sec-01-02-kavanas-stavros-und-strymon: sha256:9e15f7a4b5df9a29
+    sec-02-01-ueberblick: sha256:763439a346bb7ff8
+    sec-02-02-wetter-und-vorgelagerte-anlagen: sha256:6b59bd99dbf0fc62
+    sec-03-01-ueberblick: sha256:4689c43343297b09
+    sec-03-02-nestos-und-kuestenbaenke: sha256:74030df8517b3994
+    sec-04-01-ueberblick: sha256:1ab8b686ed6a5ff6
+    sec-04-02-limenaria-und-prinos: sha256:636f8fc0eee003a9
+    sec-05-01-ueberblick: sha256:ea8abb73ffeb8107
+    sec-06-01-ueberblick: sha256:4e4b59cfb9876a60
+    sec-06-02-reede-und-unsichere-wetterlagen: sha256:a6c6f32f68d0fba6
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-020
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kavanas-stavros-und-strymon
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  - sec-03-01-ueberblick
+  - sec-03-02-nestos-und-kuestenbaenke
+  - sec-04-01-ueberblick
+  - sec-04-02-limenaria-und-prinos
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  - sec-06-02-reede-und-unsichere-wetterlagen
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 578818a1616bee9c85ba804de8a378b5ec6b4b5a
+  digests:
+    sec-01-01-ueberblick: sha256:75fd8c25cb3c601e
+    sec-01-02-kavanas-stavros-und-strymon: sha256:9e15f7a4b5df9a29
+    sec-02-01-ueberblick: sha256:763439a346bb7ff8
+    sec-02-02-wetter-und-vorgelagerte-anlagen: sha256:6b59bd99dbf0fc62
+    sec-03-01-ueberblick: sha256:4689c43343297b09
+    sec-03-02-nestos-und-kuestenbaenke: sha256:74030df8517b3994
+    sec-04-01-ueberblick: sha256:1ab8b686ed6a5ff6
+    sec-04-02-limenaria-und-prinos: sha256:636f8fc0eee003a9
+    sec-05-01-ueberblick: sha256:ea8abb73ffeb8107
+    sec-06-01-ueberblick: sha256:4e4b59cfb9876a60
+    sec-06-02-reede-und-unsichere-wetterlagen: sha256:a6c6f32f68d0fba6
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-021
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kavanas-stavros-und-strymon
+  - sec-02-01-ueberblick
+  - sec-02-02-wetter-und-vorgelagerte-anlagen
+  - sec-03-01-ueberblick
+  - sec-03-02-nestos-und-kuestenbaenke
+  - sec-04-01-ueberblick
+  - sec-04-02-limenaria-und-prinos
+  - sec-05-01-ueberblick
+  - sec-06-01-ueberblick
+  - sec-06-02-reede-und-unsichere-wetterlagen
+  date: '2026-12-25'
+  result: passed
+  time: '22:00'
+  commit: 578818a1616bee9c85ba804de8a378b5ec6b4b5a
+  digests:
+    sec-01-01-ueberblick: sha256:75fd8c25cb3c601e
+    sec-01-02-kavanas-stavros-und-strymon: sha256:9e15f7a4b5df9a29
+    sec-02-01-ueberblick: sha256:763439a346bb7ff8
+    sec-02-02-wetter-und-vorgelagerte-anlagen: sha256:6b59bd99dbf0fc62
+    sec-03-01-ueberblick: sha256:4689c43343297b09
+    sec-03-02-nestos-und-kuestenbaenke: sha256:74030df8517b3994
+    sec-04-01-ueberblick: sha256:1ab8b686ed6a5ff6
+    sec-04-02-limenaria-und-prinos: sha256:636f8fc0eee003a9
+    sec-05-01-ueberblick: sha256:ea8abb73ffeb8107
+    sec-06-01-ueberblick: sha256:4e4b59cfb9876a60
+    sec-06-02-reede-und-unsichere-wetterlagen: sha256:a6c6f32f68d0fba6
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
