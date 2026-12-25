@@ -646,9 +646,9 @@
       "work_branch": "ghostwriter/buch/revier-balearen-formentera",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 11,
-      "sections_approved": 0,
+      "sections_approved": 11,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -658,12 +658,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3271,
+        "words": 3082,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 0
+          "approved": 11
         },
         "history": [
           {
@@ -705,13 +705,23 @@
               "written": 11,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3082,
+            "sections": {
+              "total": 11,
+              "open": 0,
+              "written": 11,
+              "approved": 11
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:22:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T15:48:03+01:00",
+      "last_commit": "Merge pull request #3705 from chillyconcane/claude/a4-formentera",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -830,9 +840,9 @@
       "work_branch": "ghostwriter/buch/revier-balearen-ibiza",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 12,
-      "sections_approved": 0,
+      "sections_approved": 12,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -842,12 +852,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1757,
+        "words": 2650,
         "sections": {
           "total": 12,
           "open": 0,
           "written": 12,
-          "approved": 0
+          "approved": 12
         },
         "history": [
           {
@@ -902,27 +912,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1757,
+            "words": 2650,
             "sections": {
               "total": 12,
               "open": 0,
               "written": 12,
-              "approved": 0
+              "approved": 12
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T13:51:06+01:00",
-      "last_commit": "Merge pull request #3613 from chillyconcane/claude/project-thread-bjjmt3-ibiza",
+      "updated_at": "2026-12-25T15:38:25+01:00",
+      "last_commit": "Merge pull request #3700 from chillyconcane/claude/a4-ibiza",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -939,9 +942,9 @@
       "work_branch": "ghostwriter/buch/revier-balearen-mallorca-bucht-von-palma-und-westkueste",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -951,12 +954,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 879,
+        "words": 1443,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -1001,20 +1004,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 879,
+            "words": 1443,
             "sections": {
               "total": 8,
               "open": 0,
               "written": 8,
-              "approved": 0
+              "approved": 8
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:51:08+01:00",
-      "last_commit": "Merge pull request #3614 from chillyconcane/claude/project-thread-bjjmt3-palma-west",
+      "updated_at": "2026-12-25T15:42:06+01:00",
+      "last_commit": "Merge pull request #3701 from chillyconcane/claude/a4-palma",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1031,9 +1034,9 @@
       "work_branch": "ghostwriter/buch/revier-balearen-mallorca-nordkueste",
       "author": "",
       "chapters_total": 2,
-      "chapters_approved": 0,
+      "chapters_approved": 2,
       "sections_total": 4,
-      "sections_approved": 0,
+      "sections_approved": 4,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -1043,12 +1046,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 474,
+        "words": 859,
         "sections": {
           "total": 4,
           "open": 0,
           "written": 4,
-          "approved": 0
+          "approved": 4
         },
         "history": [
           {
@@ -1093,20 +1096,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 474,
+            "words": 859,
             "sections": {
               "total": 4,
               "open": 0,
               "written": 4,
-              "approved": 0
+              "approved": 4
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:51:11+01:00",
-      "last_commit": "Merge pull request #3615 from chillyconcane/claude/project-thread-bjjmt3-mallorca-nord",
+      "updated_at": "2026-12-25T15:42:09+01:00",
+      "last_commit": "Merge pull request #3702 from chillyconcane/claude/a4-nord",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1123,9 +1126,9 @@
       "work_branch": "ghostwriter/buch/revier-balearen-mallorca-ost-und-suedkueste-und-cabrera",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -1135,12 +1138,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 809,
+        "words": 1474,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -1192,13 +1195,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1474,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 8
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:22:59Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T15:43:54+01:00",
+      "last_commit": "Merge pull request #3703 from chillyconcane/claude/a4-ost",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1215,9 +1228,9 @@
       "work_branch": "ghostwriter/buch/revier-balearen-menorca",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -1227,12 +1240,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1400,
+        "words": 1760,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -1277,20 +1290,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1400,
+            "words": 1760,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 10
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:51:13+01:00",
-      "last_commit": "Merge pull request #3616 from chillyconcane/claude/project-thread-bjjmt3-menorca",
+      "updated_at": "2026-12-25T15:46:37+01:00",
+      "last_commit": "Merge pull request #3704 from chillyconcane/claude/a4-menorca",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1399,9 +1412,9 @@
       "work_branch": "ghostwriter/buch/revier-costa-del-sol-costa-del-sol",
       "author": "",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 10,
-      "sections_approved": 0,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -1411,12 +1424,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2095,
+        "words": 2591,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 0
+          "approved": 10
         },
         "history": [
           {
@@ -1461,27 +1474,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2095,
+            "words": 2591,
             "sections": {
               "total": 10,
               "open": 0,
               "written": 10,
-              "approved": 0
+              "approved": 10
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T13:27:26+01:00",
-      "last_commit": "Merge pull request #3607 from chillyconcane/claude/project-thread-q7y3dt-sol",
+      "updated_at": "2026-12-25T15:38:23+01:00",
+      "last_commit": "Merge pull request #3698 from chillyconcane/claude/a4-sol",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
