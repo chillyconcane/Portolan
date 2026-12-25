@@ -145,3 +145,42 @@ checks:
   report: editorial/lektorat-nachpruefung-q2-4-2026-12-24.md
   note: Q2.4 Vollbehandlung 24.12.2026, Nachprüfung nach Umsetzung
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  date: '2026-12-25'
+  result: passed
+  time: '20:29'
+  commit: 3a60565d4b9c820efc3e7ab2b5d120ceb8b87a11
+  digests:
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:65d7d436061938c0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: 3a60565d4b9c820efc3e7ab2b5d120ceb8b87a11
+  digests:
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:65d7d436061938c0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: 3a60565d4b9c820efc3e7ab2b5d120ceb8b87a11
+  digests:
+    sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen: sha256:65d7d436061938c0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
