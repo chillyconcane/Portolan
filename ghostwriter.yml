@@ -86,7 +86,7 @@ structure:
     public: true
     title: Dubrovnik und Gruž
     path: chapters/01-dubrovnik-und-gruz
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ansteuerung-von-dubrovnik
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Cavtat und Župski zaliv
     path: chapters/02-cavtat-und-zupski-zaliv
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-molunat
       public: false
@@ -130,7 +130,7 @@ structure:
     public: true
     title: Herceg Novi
     path: chapters/03-herceg-novi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-boka-kotorska
       public: false
@@ -148,7 +148,7 @@ structure:
     public: true
     title: Tivat
     path: chapters/04-tivat
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-kumborski-tjesnac
       public: false
@@ -170,7 +170,7 @@ structure:
     public: true
     title: Kotor und Risan
     path: chapters/05-kotor-und-risan
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-sveti-ore-und-gospa-od-skrpjela
       public: false
@@ -192,7 +192,7 @@ structure:
     public: true
     title: Budva
     path: chapters/06-budva
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-zaliv-traste
       public: false
@@ -222,7 +222,7 @@ structure:
     public: true
     title: Bar und Ulcinj
     path: chapters/07-bar-und-ulcinj
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-kueste-noerdlich-von-bar
       public: false

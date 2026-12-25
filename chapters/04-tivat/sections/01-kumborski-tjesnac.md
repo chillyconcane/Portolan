@@ -2,11 +2,11 @@
 id: sec-04-01-kumborski-tjesnac
 number: '4.1'
 title: Kumborski tjesnac
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.1 Kumborski tjesnac
@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Der Kumborski tjesnac ist eine tiefe Enge zwischen dem Topaljski zaliv im Westen und dem Tivatski zaliv im Osten. Der Strom setzt hier meist sehr stark nach Westen, also der Fahrt nach Tivat entgegen. Zeiten und Stärke nennen die Unterlagen nicht.
+Der Kumborski tjesnac ist eine tiefe Enge zwischen dem Topaljski zaliv im Westen und dem Tivatski zaliv im Osten. Der Strom setzt hier meist sehr stark nach Westen, also der Fahrt nach Tivat entgegen. Zeiten und Stärke sind nicht belegt (Stand 12/2026).
 
 Im Winter sind Bora und Scirocco in der Boka häufiger und fallen oft plötzlich und sehr heftig durch die Schluchten der umgebenden Berge.
 

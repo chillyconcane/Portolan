@@ -2,11 +2,11 @@
 id: sec-03-01-boka-kotorska
 number: '3.1'
 title: Boka Kotorska und Einreise nach Montenegro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.1 Boka Kotorska und Einreise nach Montenegro
@@ -39,11 +39,11 @@ Die Seegrenze zwischen Kroatien und Montenegro verläuft im Bereich der Einfahrt
 
 #### Schießgebiete vor der Küste
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt in der offenen See zwei militärische Schießgebiete: P-9 südlich und südwestlich der Einfahrt in die Boka Kotorska und P-10 südlich von Budva. Beide stehen im Handbuch in einer Liste kroatischer Gebiete, liegen aber vor der montenegrinischen Küste; die Liste stammt zum Teil aus der Zeit vor der Trennung der beiden Staaten. Ob die Gebiete heute genutzt werden, ist hier nicht belegt. Vor der Fahrt die nautischen Warnnachrichten abhören und bei VTS Montenegro oder der Hafenbehörde nachfragen.
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt in der offenen See zwei militärische Schießgebiete: P-9 südlich und südwestlich der Einfahrt in die Boka Kotorska und P-10 südlich von Budva. Beide stehen im Handbuch in einer Liste kroatischer Gebiete, liegen aber vor der montenegrinischen Küste; die Liste stammt zum Teil aus der Zeit vor der Trennung der beiden Staaten. Ob die Gebiete heute genutzt werden, ist nicht belegt (Stand 12/2026). Vor der Fahrt die nautischen Warnnachrichten abhören und bei VTS Montenegro oder der Hafenbehörde nachfragen.
 
 #### VTS Montenegro
 
-In den montenegrinischen Hoheitsgewässern arbeitet die Verkehrsleitung VTS Montenegro auf UKW 11 und 87. Sie gibt Auskunft über Verkehr, Wetter, Liegeplätze, Lotsen und Gefahren. Nach dem Seehandbuch müssen unter anderem Fahrzeuge ab 300 BRZ (Bruttoraumzahl), ab 50 m Länge und Fahrzeuge in internationaler Fahrt teilnehmen und sich spätestens beim Einlaufen in das Gebiet melden. Ob das für Sportboote bei der Einreise gilt, ist hier nicht belegt; die Hafenbehörde gibt Auskunft.
+In den montenegrinischen Hoheitsgewässern arbeitet die Verkehrsleitung VTS Montenegro auf UKW 11 und 87. Sie gibt Auskunft über Verkehr, Wetter, Liegeplätze, Lotsen und Gefahren. Nach dem Seehandbuch müssen unter anderem Fahrzeuge ab 300 BRZ (Bruttoraumzahl), ab 50 m Länge und Fahrzeuge in internationaler Fahrt teilnehmen und sich spätestens beim Einlaufen in das Gebiet melden. Ob das für Sportboote bei der Einreise gilt, ist nicht belegt (Stand 12/2026); die Hafenbehörde gibt Auskunft.
 
 ### Einreise nach Montenegro
 
@@ -60,11 +60,11 @@ Das Gesetz über Yachten (Zakon o jahtama, Fassung von 2016) verlangt für die E
 
 Kopien können vorab elektronisch oder über einen Bevollmächtigten eingereicht werden. Fehlt ein Nachweis, bleibt die Yacht im Einreisehafen. Die Vignette gilt höchstens ein Jahr ab Ausstellung und ist sichtbar anzubringen. Vor dem Auslaufen ins Ausland sind Vignette und Crewliste wieder vorzulegen.
 
-Seit März 2025 wird die Vignette über das Portal der Hafenbehörden (is.luckekapetanije.me) beantragt und bezahlt. Abgeholt wird sie persönlich bei der Hafenbehörde (Lučka kapetanija) in Bar oder Kotor beziehungsweise ihren Außenstellen. Die Beträge für 2026 sind hier nicht belegt.
+Seit März 2025 wird die Vignette über das Portal der Hafenbehörden (is.luckekapetanije.me) beantragt und bezahlt. Abgeholt wird sie persönlich bei der Hafenbehörde (Lučka kapetanija) in Bar oder Kotor beziehungsweise ihren Außenstellen. Die Beträge für 2026 sind nicht belegt (Stand 12/2026).
 
 #### Einreisehäfen
 
-Als Einreisehäfen für Yachten sind Bar, Zelenika, Tivat mit Porto Montenegro und Kotor belegt (Stand März 2025). Porto Montenegro und die Marina Portonovi geben an, Grenzübergang mit Zoll und Grenzpolizei vor Ort zu sein (Stand Dezember 2026). Budva wird in Revierportalen als Einreisehafen von Mai bis Oktober genannt. Eine amtliche Gesamtliste liegt hier nicht vor; vor der Ankunft die Hafenbehörde fragen.
+Als Einreisehäfen für Yachten sind Bar, Zelenika, Tivat mit Porto Montenegro und Kotor belegt (Stand März 2025). Porto Montenegro und die Marina Portonovi geben an, Grenzübergang mit Zoll und Grenzpolizei vor Ort zu sein (Stand Dezember 2026). Budva wird in Revierportalen als Einreisehafen von Mai bis Oktober genannt. Eine amtliche Gesamtliste ist nicht belegt (Stand 12/2026); vor der Ankunft die Hafenbehörde fragen.
 
 Steuerfreien Diesel bieten nach Betreiberangabe Porto Montenegro und Portonovi an (Stand Dezember 2026), nach Revierportalen auch die Marina Bar.
 

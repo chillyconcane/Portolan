@@ -43,7 +43,7 @@ Die Halbinsel von Rt Oštro ist Prevlaka und gehört zu Kroatien. Entlang ihres 
 
 Rt Mirište, das Ostkap, liegt 1,5 sm östlich von Rt Oštro und trägt den Turm eines alten Forts. Das kleine Inselchen Mamula (42°23,8'N, 18°33,5'E) liegt in der Einfahrt. Es trägt eine Festung und auf einem weißen Rundturm ein weißes Feuer.
 
-Für Schiffe über 500 BRZ besteht Lotsenpflicht. Die Lotsen sind auf UKW 16 erreichbar und kommen etwa 1 sm SE von Rt Oštro an Bord.
+Für Schiffe ab 500 BRZ besteht Lotsenpflicht. Die Lotsen sind auf UKW 16 erreichbar und kommen etwa 1 sm SE von Rt Oštro an Bord.
 
 ### Strom
 

@@ -2,11 +2,11 @@
 id: sec-01-04-stara-luka
 number: '1.4'
 title: Stara luka und Altstadt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.4 Stara luka und Altstadt

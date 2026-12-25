@@ -2,11 +2,11 @@
 id: sec-03-03-topaljski-zaliv
 number: '3.3'
 title: Topaljski zaliv
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.3 Topaljski zaliv
@@ -45,7 +45,7 @@ Meljine (42°27'N, 18°34'E) ist ein kleiner Hafen am Ende einer Bucht. Er beste
 
 Zelenika (42°27'N, 18°35'E) liegt am Ostufer der Uvala Meljine, 1,5 sm östlich von Herceg Novi. Hier sitzt die Lotsenstation der Boka Kotorska. Die NW-Ecke des Kais trägt ein rotes Feuer. Nach dem Seehandbuch ist der Hafen durch ein Erdbeben beschädigt, für die Handelsschifffahrt geschlossen und im Wiederaufbau (Berichtigungsstand 2024).
 
-Zelenika ist der erste Einreisehafen von Norden. Der Hafen bietet wenig Schutz; nach dem Einklarieren fährt man weiter.
+Für Yachten ist Zelenika der erste Einreisehafen von Norden; die Schließung betrifft nach dem Seehandbuch die Handelsschifffahrt. Ob die Abfertigung derzeit besetzt ist, ist nicht belegt (Stand 12/2026); Portonovi hat einen eigenen Grenzübergang. Der Hafen bietet wenig Schutz; nach dem Einklarieren fährt man weiter.
 
 ### Portonovi
 

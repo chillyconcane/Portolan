@@ -2,11 +2,11 @@
 id: sec-04-02-tivatski-zaliv
 number: '4.2'
 title: Tivatski zaliv
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Tivatski zaliv
@@ -49,4 +49,4 @@ In der Uvala Kukuljina ankert man etwa 1 sm östlich von Plićina Ježičac auf 
 
 ### Sperrgebiete
 
-Das Seehandbuch verzeichnet einen Marinestützpunkt am Ostufer mit Ankerverbotsgebieten. Im Südteil der Bucht nennt es eine 3,2 sm lange Torpedoschießbahn mit Zieltonnen, bei Denovići ein Baugebiet (Stand 2015). Ob Sperrgebiete und Schießbahn heute noch bestehen, ist hier nicht belegt; maßgeblich ist die aktuelle Seekarte.
+Das Seehandbuch verzeichnet einen Marinestützpunkt am Ostufer mit Ankerverbotsgebieten. Im Südteil der Bucht nennt es eine 3,2 sm lange Torpedoschießbahn mit Zieltonnen, bei Denovići ein Baugebiet (Stand 2015). Ob Sperrgebiete und Schießbahn heute noch bestehen, ist nicht belegt (Stand 12/2026); maßgeblich ist die aktuelle Seekarte.
