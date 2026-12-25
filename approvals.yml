@@ -776,3 +776,10 @@ entries:
   by: chillyconcane
   commit: ddad17ee04f6f3eefcba93619d98bd4d8e603fe3
   note: 'Geschlossen auf Peters Auftrag im Thread (24.12.2026, „auch die kapitel abschlussfertig machen“, Projektregel automatisches Schließen): alle Abschnitte abgeschlossen (#3468), Lektorat editorial/lektorat-golf-von-venedig-2026-12-24.md und Nachtrag, Befunde in INITIAL #1315 erledigt oder entschieden.'
+- kind: section
+  action: revoked
+  id: sec-03-02-kanaele-zur-stadt
+  at: '2026-12-25T14:45:00+00:00'
+  by: chat
+  commit: 449ea7bce5e95e0e0fef0ef418e618af86a80459
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
