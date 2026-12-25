@@ -2,11 +2,11 @@
 id: sec-03-02-favaritx-und-die-ostkueste
 number: '3.2'
 title: Favàritx und die Ostküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Favàritx und die Ostküste
 

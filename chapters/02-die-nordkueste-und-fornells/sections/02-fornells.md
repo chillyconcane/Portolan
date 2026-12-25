@@ -2,11 +2,11 @@
 id: sec-02-02-fornells
 number: '2.2'
 title: Fornells
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Fornells
 
@@ -24,8 +24,14 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Amtlicher Nachlauf am 13.12.2026: Bojenfeld und Schutzregel für Fornells abgeglichen. Belege @src-portsib-campos-boyas, @src-caib-fornells-zonificacion.
 
+**Lektorat A.4 (Ausführlichkeit) 25.12.2026:** Quellennennung („Die NGA beschreibt“) entfernt; Orte gegliedert; Einfahrt (Leitfeuer Nr. 5228, 5232) ergänzt. Die Ankerbeschreibung für Fornells ist im Originaltext Absatz 4.33; die Abgrenzung zur Bojenfeldregelung bleibt erhalten. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 4.33, PDF-S. 104; Feuer Pub. 113 (Nov. 2025). Keine Freigabe.
+
 ## Manuskript
 
-Fornells ist ein schmaler, nahezu landumschlossener Naturhafen. Ein auffälliger Turm steht an der westlichen Eingangshalbinsel, ein Inselchen unmittelbar davor. Das Fischerdorf liegt im Nordwesten, eine Marina im Südwesten. Sargantana mit einer Kastellruine liegt weiter innen. Die NGA beschreibt guten Halt auf Schlamm und Seegras, betont jedoch den begrenzten Schwojraum: Für ein Schiff über 100 m Länge reicht der Raum in Wassertiefen über 8 m nicht aus. Diese Begrenzung ist keine Aussage über freie Yachtankerflächen im heutigen Hafen.
+### Der Naturhafen
 
-Ports IB führt für die Bucht von Fornells ein bewirtschaftetes Bojenfeld mit Online-Reservierung. Ankern auf Seegraswiesen ist im Meeresschutzgebiet untersagt. Für die Platzwahl gelten der amtliche Zonenplan und die örtlichen Nutzungsbedingungen.
+Fornells (40°04′N 4°08′E) ist ein schmaler, nahezu landumschlossener Naturhafen. Man läuft zwischen dem Nordende einer Halbinsel im Westen und dem Nordende eines steilen Vorgebirges im Osten ein. Auf der Halbinselspitze steht ein auffälliger Turm, ein Inselchen liegt unmittelbar nördlich davor. Das Fischerdorf liegt im Nordwesten, eine Marina im Südwesten. Das Einfahrtsfeuer von Fornells (Leitfeuer vorn Q.R 1 s, 17 m, 3 sm; hinten Iso.R 4 s, 23 m, 3 sm, Stand 2025) führt in 178,5° in die Einfahrt.
+
+### Ankern und Bojenfeld
+
+Der Grund aus Schlamm und Seegras hält gut, der Schwojraum ist jedoch begrenzt: Für ein Schiff über 100 m Länge reicht er in Wassertiefen über 8 m nicht aus. Das ist eine Aussage über große Schiffe und keine über freie Yachtankerflächen im heutigen Hafen. Ports IB führt für die Bucht von Fornells ein bewirtschaftetes Bojenfeld mit Online-Reservierung. Ankern auf Seegraswiesen ist im Meeresschutzgebiet untersagt. Für die Platzwahl gelten der amtliche Zonenplan und die örtlichen Nutzungsbedingungen.
