@@ -197,5 +197,12 @@ befunde:
   befund: 1.1 übernimmt die Regel für das Meeresschutzgebiet Gargano (über 500 BRZ innerhalb 2 sm verboten) nur aus Pub. 131
     (2025), 18.1; die zugrunde liegende Verordnung ist nicht gelesen.
   richtung: Rechtsgrundlage (Decreto, Ordinanza) suchen.
-  status: offen
-  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Rechtsgrundlage der 2-sm-Regel für Schiffe über 500 BRZ im Meeresschutzgebiet Gargano (Pub. 131, 18.1): Decreto/Ordinanza nicht gefunden."
+  status: erledigt
+  frage: "Geklärt 25.12.2026: Rechtsgrundlage ist das D.M. 2 marzo 2012 des Infrastrukturministeriums im Einvernehmen mit dem
+    Umweltministerium (Gazzetta Ufficiale, Serie generale Nr. 56 vom 07.03.2012, S. 39–41, Akt 12A02657), Art. 1 Abs. 1.
+    Danach sind Fahrt, Ankern und Halten in der 2-sm-Zone vor den Außengrenzen der Nationalparks und der nationalen Meeres-
+    und Küstenschutzgebiete und in deren Innerem für Handelsschiffe verboten, die Güter oder Fahrgäste befördern und über
+    500 tsl messen; die Hafenbehörde kann für die äußere Zone abweichende Abstände festlegen. 1.1 berichtigt (frühere Fassung
+    nannte alle Fahrzeuge über 500 BRZ und 2 sm vor der Küste). Belege research/belege-gargano-abstand-2026-12-25.yml, Bericht
+    editorial/rechtsgrundlage-gargano-abstand-2026-12-25.md."
+  quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Rechtsgrundlage der 2-sm-Regel für Schiffe über 500 BRZ im Meeresschutzgebiet Gargano (Pub. 131, 18.1): Decreto/Ordinanza nicht gefunden. Adria-Queue 25.12.2026: im amtlichen PDF der GU Nr. 56/2012 gefunden und im Wortlaut gelesen; Pub. 131 am 25.12.2026 nicht abrufbar (NGA 503), erneuter Originalabgleich bleibt im Browser-Nachlauf offen."

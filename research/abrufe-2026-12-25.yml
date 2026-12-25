@@ -1,0 +1,40 @@
+datum: '2026-12-25'
+weg: Abruf aus der Cloud-Umgebung per HTTP (curl); PDF mit pypdf als Textebene gelesen, Seite am extrahierten Text geprüft.
+hinweis: Erreichbarkeit und Abruf belegen keinen fachlichen Gültigkeitsstand. Ein nicht erreichbarer Host ist kein negatives
+  Suchergebnis.
+abrufe:
+- url: https://www.gazzettaufficiale.it/eli/gu/2012/03/07/56/sg/pdf
+  quelle: src-dm-2012-03-02-aree-sensibili
+  ergebnis: gelesen
+  inhalt: Amtliches PDF der Gazzetta Ufficiale, Serie generale Nr. 56 vom 07.03.2012, 88 Seiten, SHA-256
+    6567ed9578b86d61503df990f944608e8fc671ef6d58098f96845609a2beb0e8. S. 39–41 (PDF-S. 45–47) Dekret des Infrastrukturministeriums
+    vom 2. März 2012, Akt 12A02657, unterzeichnet von Passera und Clini. Art. 1 Abs. 1: In der 2-sm-Zone vor den Außengrenzen
+    der Nationalparks und der nationalen Meeres- und Küstenschutzgebiete nach den Gesetzen 979/1982 und 394/1991 und in deren
+    Innerem sind Fahrt, Ankern und Halten für Handelsschiffe verboten, die Güter oder Fahrgäste befördern und über 500 tsl messen;
+    die zuständige Hafenbehörde kann für die äußere Zone abweichende Abstände festlegen (Sicherheit, Hafenzufahrt).
+  abschnitte: '1.1'
+- url: https://www.gazzettaufficiale.it/eli/id/2012/03/07/12A02657/sg
+  quelle: src-dm-2012-03-02-aree-sensibili
+  ergebnis: gelesen
+  inhalt: Amtliche Aktseite; bestätigt Titel, Ministerium, Aktnummer 12A02657 und die Ausgabe (GU Serie Generale n. 56 del
+    07-03-2012). Der Volltext wird auf der Seite erst im Viewer geladen, gelesen wurde das Ausgaben-PDF.
+  abschnitte: '1.1'
+- url: https://www.parcogargano.it/ente/
+  quelle: src-web-parcogargano-ente
+  ergebnis: gelesen
+  inhalt: Amtliche Seite des Ente Parco Nazionale del Gargano, undatiert. Gründungsdekret D.P.R. 5. Juni 1995, Fläche 121.118
+    ha, 18 Gemeinden. Unterseite /identikit/ nennt die Gemeinden einschließlich Isole Tremiti.
+  abschnitte: '1.1'
+- url: https://www.mase.gov.it/pagina/area-marina-protetta-isole-tremiti
+  quelle: src-web-parcogargano-tremiti-2026
+  ergebnis: gelesen
+  inhalt: Seite des Umweltministeriums, undatiert. Meeresschutzgebiet Isole Tremiti mit Decreto 14 luglio 1989 (GU n. 295
+    del 19-12-1989) errichtet, 1.466 ha, Betreiber Ente Parco Nazionale del Gargano; kein Bezug auf eine 2-sm-Regel oder 500
+    tsl.
+  abschnitte: '1.1'
+- url: https://msi.nga.mil/api/publications/download?type=view&key=16646/SFH00000/Pub131.pdf
+  quelle: src-nga-pub131-2025
+  ergebnis: nicht erreichbar (HTTP 503, auch für die Portalseiten)
+  inhalt: Pub. 131 am 25.12.2026 nicht abrufbar; kein erneuter Abgleich der Textebene. Die Angabe in 1.1 stammt aus dem Abgleich
+    vom 08.12.2026 (Abschn. 18.1, S. 436).
+  abschnitte: '1.1'

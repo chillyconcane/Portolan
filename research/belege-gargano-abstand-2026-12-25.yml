@@ -1,0 +1,33 @@
+datum: '2026-12-25'
+ausgangscommit: 89f87cc
+abschnitt: sec-01-01-ueberblick
+zweck: Belege je Aussage für den am 25.12.2026 berichtigten Absatz zum Nationalpark Gargano und zur 2-sm-Abstandsregel
+  (Befund b-020). Interner Nachweis; im Lesetext stehen keine Quellenmarker.
+belege:
+- aussage: Das Promontorio del Gargano ist Nationalpark; Gründungsdekret D.P.R. 5. Juni 1995.
+  quelle: src-web-parcogargano-ente
+  fundstelle: https://www.parcogargano.it/ente/ („Decreto istitutivo: D.P.R. 5 giugno 1995“), gelesen 25.12.2026.
+- aussage: Vor den Isole Tremiti liegt das Meeresschutzgebiet Isole Tremiti.
+  quelle: src-web-parcogargano-tremiti-2026
+  fundstelle: MASE-Seite „Area marina protetta Isole Tremiti“, errichtet mit Decreto 14 luglio 1989; Zonen und Regeln im
+    Disciplinare 2026 (Art. 11–13), gelesen 08.12.2026 und 25.12.2026.
+- aussage: Für Nationalparks und die nationalen Meeres- und Küstenschutzgebiete nach den Gesetzen 979/1982 und 394/1991
+    verbietet ein Dekret des Infrastrukturministeriums vom 2. März 2012 Fahrt, Ankern und Halten innerhalb von 2 sm vor den
+    Außengrenzen und im Inneren.
+  quelle: src-dm-2012-03-02-aree-sensibili
+  fundstelle: D.M. 2 marzo 2012, Art. 1 Abs. 1, GU Serie generale Nr. 56 vom 07.03.2012, S. 39–40 (PDF-S. 45–46).
+- aussage: Das Verbot gilt Handelsschiffen, die Güter oder Fahrgäste befördern und über 500 tsl messen.
+  quelle: src-dm-2012-03-02-aree-sensibili
+  fundstelle: D.M. 2 marzo 2012, Art. 1 Abs. 1 („navi mercantili adibite al trasporto di merci e passeggeri superiori alle
+    500 tonnellate di stazza lorda“), GU Nr. 56/2012, S. 40.
+- aussage: Die zuständige Hafenbehörde kann für die äußere Zone andere Abstände festlegen, auch für die Hafenzufahrt.
+  quelle: src-dm-2012-03-02-aree-sensibili
+  fundstelle: D.M. 2 marzo 2012, Art. 1 Abs. 1 zweiter Satz („limiti di distanza differenti … per l’accesso e l’uscita dai
+    porti“), GU Nr. 56/2012, S. 40.
+- aussage: Sportboote trifft dieses Verbot nicht; im Schutzgebiet gelten die Zonenregeln des Disciplinare, sonst erteilen
+    die Hafenämter Auskunft.
+  quelle: src-dm-2012-03-02-aree-sensibili
+  fundstelle: D.M. 2 marzo 2012, Art. 1 Abs. 1 nennt nur Handelsschiffe; Zonenregeln der Tremiti im Disciplinare 2026, Art.
+    11–13 (Abschnitt 2.1). Keine eigene Abstandsregel für Sportboote im Dekret.
+offen: Pub. 131 (Abschn. 18.1) am 25.12.2026 nicht abrufbar (NGA 503); die dortige Fassung „über 500 BRZ innerhalb 2 sm“
+  ist damit nicht erneut am Original geprüft. Ein Abgleich bleibt für den Browser-Nachlauf offen.
