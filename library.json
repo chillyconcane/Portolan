@@ -2422,9 +2422,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 1,
+      "chapters_approved": 6,
       "sections_total": 33,
-      "sections_approved": 16,
+      "sections_approved": 33,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -2434,12 +2434,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 6580,
+        "words": 6679,
         "sections": {
           "total": 33,
           "open": 0,
           "written": 33,
-          "approved": 16
+          "approved": 33
         },
         "history": [
           {
@@ -2534,27 +2534,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 6580,
+            "words": 6679,
             "sections": {
               "total": 33,
               "open": 0,
               "written": 33,
-              "approved": 16
+              "approved": 33
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T14:17:14+01:00",
-      "last_commit": "Merge pull request #3637 from chillyconcane/claude/ionisch-grundlagen-a63",
+      "updated_at": "2026-12-25T17:32:55+01:00",
+      "last_commit": "Merge pull request #3742 from chillyconcane/claude/project-thread-xqjzt0-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2571,9 +2564,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-kanal-von-korinth-und-golf-von-korinth",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 4,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -2583,12 +2576,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2143,
+        "words": 2413,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -2663,20 +2656,20 @@
           },
           {
             "date": "2026-12-25",
-            "words": 2143,
+            "words": 2413,
             "sections": {
               "total": 8,
               "open": 0,
               "written": 8,
-              "approved": 0
+              "approved": 8
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T14:20:31+01:00",
-      "last_commit": "Merge pull request #3641 from chillyconcane/claude/project-thread-4uyzfh-kor",
+      "updated_at": "2026-12-25T17:40:04+01:00",
+      "last_commit": "Merge pull request #3744 from chillyconcane/claude/project-thread-xqjzt0-kanal",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3151,9 +3144,9 @@
       "work_branch": "ghostwriter/buch/revier-ionisches-meer-paxos-preveza-und-der-amvrakische-golf",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -3163,12 +3156,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 790,
+        "words": 1749,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 8
         },
         "history": [
           {
@@ -3220,13 +3213,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1749,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 8
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:25:24Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T17:38:26+01:00",
+      "last_commit": "Merge pull request #3743 from chillyconcane/claude/project-thread-xqjzt0-paxos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
