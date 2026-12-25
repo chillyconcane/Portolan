@@ -49,4 +49,4 @@ An der Côte Bleue westlich von Marseille und bei der Île de Riou liegen Schutz
 
 #### An der ganzen Küste
 
-Es gelten die Ankerverbote über Seegraswiesen (6.5); dazu kommen künstliche Riffe (6.6), die Übungsgebiete der Marine (6.7), Verbotszonen über Kabeln und Wracks (6.8) und die Wasseraufnahme durch Löschflugzeuge (6.9). Arrêtés ändern sich; die aktuelle Fassung steht auf der Seite der Préfecture maritime de la Méditerranée. Koordinaten einzelner Zonen sind in diesem Buch nicht ausgewertet (nicht belegt, Stand 12/2026).
+Es gelten die Ankerverbote über Seegraswiesen (6.5); dazu kommen künstliche Riffe (6.6), die Übungsgebiete der Marine (6.7), Verbotszonen über Kabeln und Wracks (6.8) und die Wasseraufnahme durch Löschflugzeuge (6.9). Arrêtés ändern sich; die aktuelle Fassung steht auf der Seite der Préfecture maritime de la Méditerranée. Koordinaten einzelner Zonen wertet dieses Buch nicht aus; sie sind nicht belegt (Stand 12/2026).
