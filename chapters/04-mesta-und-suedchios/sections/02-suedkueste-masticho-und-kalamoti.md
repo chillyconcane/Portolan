@@ -2,11 +2,11 @@
 id: sec-04-02-suedkueste-masticho-und-kalamoti
 number: '4.2'
 title: Südküste, Masticho und Kalamoti
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Südküste, Masticho und Kalamoti
 

@@ -2,11 +2,11 @@
 id: sec-05-02-antipsara-lageangabe-der-quelle
 number: '5.2'
 title: Antipsara und Schutzgebiet
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Antipsara und Schutzgebiet
 
