@@ -2,11 +2,11 @@
 id: sec-02-01-sistiana-bis-barcola
 number: '2.1'
 title: Sistiana bis Barcola
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Sistiana bis Barcola
@@ -31,7 +31,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-An der Nordostküste des Golfs zwischen Sistiana und Barcola liegen nur kleine Häfen, vor allem für Sportboote.
+An der Nordostküste des Golfs zwischen Sistiana und Barcola liegen nur kleine Häfen, vor allem für Sportboote; Gastliegeplätze sind dort nicht belegt (Stand 12/2026).
 
 ![](bild:img-02-02-triest-lageplan)
 
@@ -57,4 +57,4 @@ Vor dieser Küste verläuft zwischen Duino und Triest eine Wasserleitung am Grun
 
 Bei 45°44,8'N, 13°37,6'E und 45°42,5'N, 13°40,9'E liegen Wasserungsgebiete für Löschflugzeuge (Stand 2025).
 
-Zwischen Sistiana und Barcola bestehen Meeresschutzgebiete. Ihre Grenzen und die örtlichen Regeln für Einfahren und Ankern sind vor der Fahrt gesondert zu prüfen; Küstenbeschreibung und Lageplan ersetzen das nicht. Fahren, Ankern und Halten sind in den Meeresschutzgebieten vor Triest für Schiffe über 500 BRZ verboten (Pub. 131, 2025); für Yachten nennt die Quelle keine Regel.
+Zwischen Sistiana und Barcola bestehen Meeresschutzgebiete. Ihre Grenzen und die örtlichen Regeln für Einfahren und Ankern sind vor der Fahrt gesondert zu prüfen; Küstenbeschreibung und Lageplan ersetzen das nicht. Fahren, Ankern und Halten sind in den Meeresschutzgebieten vor Triest für Schiffe ab 500 BRZ verboten (Pub. 131, 2025); für Yachten nennt die Quelle keine Regel.

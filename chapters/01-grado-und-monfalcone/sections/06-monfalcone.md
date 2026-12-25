@@ -2,11 +2,11 @@
 id: sec-01-06-monfalcone
 number: '1.6'
 title: Monfalcone und Duino
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.6 Monfalcone und Duino
@@ -37,7 +37,7 @@ Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golf
 
 ### Monfalcone – Hafenbehörde
 
-Zuständig ist die Capitaneria di porto Monfalcone, UKW-Kanäle 11 und 16, Tel. +39 0481 496611 (Stand 2025). Die Lotsen („Piloti Monfalcone“) arbeiten auf Kanal 14. Lotsenpflicht besteht für Schiffe über 500 BRZ, gelotst wird nur bei Tageslicht. Wer einen Liegeplatz im Handelshafen anläuft, meldet sich mindestens 72 Stunden vor der Ankunft bei der Hafenbehörde, Fahrzeuge mit gefährlicher oder umweltschädlicher Ladung 24 Stunden vorher. Diese Fristen sind für die Berufsschifffahrt geschrieben; ob sie für eine Yacht gelten, die eine der Marinas ansteuert, beantwortet die Hafenbehörde.
+Zuständig ist die Capitaneria di porto Monfalcone, UKW-Kanäle 11 und 16, Tel. +39 0481 496611 (Stand 2025). Die Lotsen („Piloti Monfalcone“) arbeiten auf Kanal 14. Lotsenpflicht besteht für Schiffe ab 500 BRZ, gelotst wird nur bei Tageslicht. Wer einen Liegeplatz im Handelshafen anläuft, meldet sich mindestens 72 Stunden vor der Ankunft bei der Hafenbehörde, Fahrzeuge mit gefährlicher oder umweltschädlicher Ladung 24 Stunden vorher. Diese Fristen sind für die Berufsschifffahrt geschrieben; ob sie für eine Yacht gelten, die eine der Marinas ansteuert, beantwortet die Hafenbehörde.
 
 ### Marina Hannibal (Marina Monfalcone)
 
@@ -47,11 +47,11 @@ Die Marina liegt in der Südwestecke des Bacino di Panzano, so nennen die Hafenf
 
 Beide liegen am Kanal des Timavo am Südostrand der Stadt; Marina Lepanto hat rund 250 Plätze, Darsena Nautec rund 200 Plätze und UKW 08. Die Zufahrt führt über die Timavo-Mündung vor Duino (45°46,4'N, 13°35,6'E); die Wassertiefe im Kanal beträgt etwa 3 m, bei Niedrigwasser weniger. Westlich der Einfahrt liegen Untiefen.
 
-Kapazitäten, Funkkanäle, Zufahrtskurse und Kanaltiefen von Marina Hannibal, Marina Lepanto und Darsena Nautec sind nicht aktuell beim Betreiber bestätigt; die Zufahrtspositionen sind keine Wegpunkte. Liegeplatz und Abfertigung vor der Ankunft gesondert klären.
+Kapazitäten, Funkkanäle, Zufahrtskurse und Kanaltiefen von Marina Hannibal, Marina Lepanto und Darsena Nautec sind beim Betreiber nicht belegt (Stand 12/2026); die Zufahrtspositionen sind keine Wegpunkte. Liegeplatz und Abfertigung vor der Ankunft gesondert klären.
 
 ### Duino
 
-Duino ist an seinen gelblichen Häusern und der auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote. Belegte Angaben zu Tiefen und Gastliegeplätzen fehlen.
+Duino ist an seinen gelblichen Häusern und der auffälligen Burg zu erkennen. Vor dem Ort liegt ein kleiner, von zwei Molen geschützter Hafen für Fischer und Sportboote. Tiefen und Gastliegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Duino – Leitung nach Triest
 

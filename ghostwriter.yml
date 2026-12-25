@@ -91,7 +91,7 @@ structure:
     public: true
     title: Grado und Monfalcone
     path: chapters/01-grado-und-monfalcone
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -223,7 +223,7 @@ structure:
     public: true
     title: Rovinj
     path: chapters/07-rovinj
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-limski-kanal
       public: false
@@ -259,7 +259,7 @@ structure:
     public: true
     title: Pula
     path: chapters/09-pula
-    status: in_progress
+    status: approved
     sections:
     - id: sec-09-01-ueberblick
       public: false
