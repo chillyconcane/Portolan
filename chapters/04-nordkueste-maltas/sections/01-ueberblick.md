@@ -34,7 +34,7 @@ Fähranleger Feuer: Fl G 2s, 10 m, 2 sm. Südostpier Feuer: Fl RG 5s, 6 m, 2 sm 
 
 Etwa 2 sm östlich von Ponta tal-Aħrax liegt die Balls Bank (Sikka il-Bajda) mit 10,4 bis 20 m; sie wird gemieden. Zwischen Ponta tal-Aħrax und Dahlet ix-Xilep, einer hohen Steilküste mit auffälliger Kirche und Statue, 0,7 sm SE, fallen zerklüftete Kliffs mit Felsen davor ab. Die Kliffs sind Brutgebiet für Seevögel; eine Schutzzone reicht etwa 1,1 sm seewärts, und vom 1. Februar bis 30. Juli gelten dort von zwei Stunden vor Sonnenuntergang bis zwei Stunden nach Sonnenaufgang Regeln für Licht und Lärm (Stand 2025).
 
-Mellieħa Bay öffnet sich zwischen Dahlet ix-Xilep und Ras il-Griebeg, 1 sm SSE. In der Bucht liegen Unterwasserfelsen und Untiefen; bei ablandigem Wind bietet sie mit Ortskenntnis guten Ankergrund. Ankerverbote, Badezonen und Liegeplätze in der Bucht sind hier noch nicht beschrieben.
+Mellieħa Bay öffnet sich zwischen Dahlet ix-Xilep und Ras il-Griebeg, 1 sm SSE. In der Bucht liegen Unterwasserfelsen und Untiefen; bei ablandigem Wind bietet sie mit Ortskenntnis guten Ankergrund. Ankerverbote, Badezonen und Liegeplätze in der Bucht sind nicht belegt (Stand 12/2026).
 
 Mellieha-Fels Feuer: Fl(2) W 5s, 3 m, 2 sm (Stand 2025).
 
