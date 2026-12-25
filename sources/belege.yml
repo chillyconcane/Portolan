@@ -186,3 +186,17 @@ belege:
   certainty: likely
   sections:
   - sec-06-03-schutzgebiete
+- id: bel-0030
+  src: src-nga-pub140-2025
+  claim: 'Britische Hoheitsgebiete: Hoheit, Küstenmeer und Fischereizone 3 sm, Zielscheibe Episkopi, Seenotrettung JOC Akrotiri und JRCC Larnaca'
+  locator: Cyprus, PDF-S. 203–206
+  certainty: likely
+  sections:
+  - sec-05-05-britische-hoheitsgebiete
+- id: bel-0031
+  src: src-nga-pub113-2025-11
+  claim: 'Britische Hoheitsgebiete: Kennung, Feuerhöhe und Tragweite Kap Gata (Stand 2025)'
+  locator: Nr. 20856
+  certainty: confirmed
+  sections:
+  - sec-05-05-britische-hoheitsgebiete
