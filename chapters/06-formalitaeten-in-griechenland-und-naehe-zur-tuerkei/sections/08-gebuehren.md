@@ -2,11 +2,11 @@
 id: sec-06-08-gebuehren
 number: '6.8'
 title: Gebühren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.8 Gebühren

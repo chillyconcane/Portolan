@@ -2,11 +2,11 @@
 id: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
 number: '7.2'
 title: Meeresnationalpark Alonissos und Nördliche Sporaden
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.2 Meeresnationalpark Alonissos und Nördliche Sporaden

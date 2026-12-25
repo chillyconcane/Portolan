@@ -111,7 +111,7 @@ structure:
     public: true
     title: Meltemi
     path: chapters/02-meltemi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: true
@@ -133,7 +133,7 @@ structure:
     public: true
     title: Weitere Winde, Gewitter und Winterstürme
     path: chapters/03-weitere-winde-gewitter-und-winterstuerme
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: true
@@ -193,7 +193,7 @@ structure:
     public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/05-betonnung-karten-wetterberichte-und-funk
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-betonnung
       public: true
@@ -219,7 +219,7 @@ structure:
     public: true
     title: Formalitäten in Griechenland und Nähe zur Türkei
     path: chapters/06-formalitaeten-in-griechenland-und-naehe-zur-tuerkei
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: true
@@ -257,7 +257,7 @@ structure:
     public: true
     title: Sperr- und Schutzgebiete
     path: chapters/07-sperr-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-ueberblick
       public: true

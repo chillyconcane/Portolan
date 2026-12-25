@@ -2,11 +2,11 @@
 id: sec-03-06-saison
 number: '3.6'
 title: Saison
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.6 Saison

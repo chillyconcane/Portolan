@@ -2,11 +2,11 @@
 id: sec-07-04-militaerische-sperrgebiete
 number: '7.4'
 title: Sperrgebiete und Anlagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.4 Sperrgebiete und Anlagen

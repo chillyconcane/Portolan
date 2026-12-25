@@ -2,11 +2,11 @@
 id: sec-07-07-weitere-schutzgebiete
 number: '7.7'
 title: Weitere Schutzgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 7.7 Weitere Schutzgebiete
