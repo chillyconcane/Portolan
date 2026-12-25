@@ -128,3 +128,39 @@ checks:
     sec-05-02-kyparissia-quellenluecke: sha256:6e3816e16deecd31
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-009
+  kind: structure
+  scope:
+  - sec-01-02-aussenreede-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '16:11'
+  commit: 13b04ac8e1e73bc7c9f0297ed252d38161984e53
+  digests:
+    sec-01-02-aussenreede-und-kabel: sha256:acc402dbaa42cf8e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-010
+  kind: language
+  scope:
+  - sec-01-02-aussenreede-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '16:11'
+  commit: 13b04ac8e1e73bc7c9f0297ed252d38161984e53
+  digests:
+    sec-01-02-aussenreede-und-kabel: sha256:acc402dbaa42cf8e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-011
+  kind: proofreading
+  scope:
+  - sec-01-02-aussenreede-und-kabel
+  date: '2026-12-25'
+  result: passed
+  time: '16:11'
+  commit: 13b04ac8e1e73bc7c9f0297ed252d38161984e53
+  digests:
+    sec-01-02-aussenreede-und-kabel: sha256:acc402dbaa42cf8e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

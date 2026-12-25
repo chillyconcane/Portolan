@@ -33,7 +33,3 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 Etwa 0,5 sm nordöstlich des Nordwellenbrecherkopfs liegt eine Reede auf 18 bis 22 m, auf der Frachtschiffe über Leichter laden. Westlich dieser Stelle liegen Unterwasserkabel; dort ankert man nicht.
 
 In der Hafenanfahrt liegen zwei Betriebsflächen für Wasserflugzeuge, eine nach Nordnordwest ausgerichtet 0,6 sm vor der Einfahrt, die andere nach Ostnordost 0,5 sm davor. Wer hier ankert oder kreuzt, achtet auf Flugbetrieb.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
