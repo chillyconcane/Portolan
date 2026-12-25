@@ -4,10 +4,10 @@ befunde:
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: wesentlich
-  befund: 'Rhodos: Liegeplätze, Vergabe und Gebühren für Yachten in Mandraki nicht belegt; ob die Lotsenpflicht für ausländische
-    Schiffe Yachten einschließt, ist offen.'
+  befund: 'Rhodos: Liegeplätze, Vergabe und Gebühren für Yachten in Mandraki nicht belegt; ob die Lotsenpflicht für ausländische Schiffe Yachten einschließt, ist offen.'
   richtung: Yachtplätze Mandraki mit Datum ergänzen, Lotsenpflicht für Yachten klären.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -28,8 +28,7 @@ befunde:
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: 'Westküste: Liegeplätze Langonia und Fanes nicht belegt; Feuer am Wellenbrecher Tholos im Verzeichnis 2025 nicht
-    gefunden.'
+  befund: 'Westküste: Liegeplätze Langonia und Fanes nicht belegt; Feuer am Wellenbrecher Tholos im Verzeichnis 2025 nicht gefunden.'
   richtung: 'Liegeplätze ergänzen, Feuer Tholos prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Langonia: Pub. 132 (2026) nennt eine Mole für Kleinfahrzeuge und Fähren und Ankerplatz für kleine Fahrzeuge mit Ortskenntnis; Fanes: kleiner Hafen zwischen zwei Molen mit Feuern (Pub. 113, Nr. 20398). Liegeplätze nicht belegt. Tholos: In den Rhodos-Einträgen von Pub. 113 (2025) findet sich kein Feuer für einen Wellenbrecher bei Tholos; das Feuer am L-förmigen Wellenbrecher bleibt ungeklärt.'
   status: entschieden
@@ -37,8 +36,7 @@ befunde:
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: Mehrere Positionen genähert (Mandraki, Emborikos, Pendanisos, Viglika, Ktenies, Langonia, Trianda, China-Inselchen,
-    Reede, Lardos, Afandou, Kalithea, Kap Agios Minas, Kap Katavia).
+  befund: Mehrere Positionen genähert (Mandraki, Emborikos, Pendanisos, Viglika, Ktenies, Langonia, Trianda, China-Inselchen, Reede, Lardos, Afandou, Kalithea, Kap Agios Minas, Kap Katavia).
   richtung: 'Positionen im Nachlauf an der Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
   status: entschieden

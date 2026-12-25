@@ -2,11 +2,11 @@
 id: sec-03-02-prasonisi-und-die-suedliche-bank
 number: '3.2'
 title: Prasonisi und die südliche Bank
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Prasonisi und die südliche Bank
 

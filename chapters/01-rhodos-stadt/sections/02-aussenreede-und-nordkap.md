@@ -2,11 +2,11 @@
 id: sec-01-02-aussenreede-und-nordkap
 number: '1.2'
 title: Außenreede und Nordkap
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Außenreede und Nordkap
 
@@ -38,4 +38,4 @@ Kap Milon Feuer: Fl WR 4s, 10 m (Stand 2025).
 
 ### Reede von Rhodos
 
-Geankert wird auf der Reede vor dem Hafen südlich des Ankerverbotsgebiets. Der Grund ist überwiegend Sand mit kleinen Flecken besser haltenden Grundes. Bei gutem Wetter kann man vor der inneren Mole ankern und mit dem Heck an der Mole festmachen; bei Südost-, Nordost- und Nordwind soll dieser Platz unhaltbar sein. Starker Südwind kann die Hafeneinfahrt gefährlich machen. Der Tidenhub ist mit 0,3 m bei Springzeit gering; Südwind hebt den Wasserstand etwas, Nordwind senkt ihn.
+Geankert wird auf der Reede vor dem Hafen südlich des Ankerverbotsgebiets. Der Grund ist überwiegend Sand mit kleinen Flecken besser haltenden Grundes. Bei gutem Wetter kann man vor der inneren Mole ankern und mit dem Heck an der Mole festmachen; bei Südost-, Nordost- und Nordwind gilt dieser Platz als unhaltbar. Starker Südwind kann die Hafeneinfahrt gefährlich machen. Der Tidenhub ist mit 0,3 m bei Springzeit gering; Südwind hebt den Wasserstand etwas, Nordwind senkt ihn.

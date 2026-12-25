@@ -1,0 +1,69 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussenreede-und-nordkap
+  - sec-02-01-ueberblick
+  - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  - sec-03-01-ueberblick
+  - sec-03-02-prasonisi-und-die-suedliche-bank
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  digests:
+    sec-01-01-ueberblick: sha256:d80e4b426c145363
+    sec-01-02-aussenreede-und-nordkap: sha256:55cf27b1ee28fbf7
+    sec-02-01-ueberblick: sha256:3d507bda03f5ba59
+    sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee: sha256:7df5b7725c789f37
+    sec-03-01-ueberblick: sha256:44d3ab0417c4dbcd
+    sec-03-02-prasonisi-und-die-suedliche-bank: sha256:c7cc792155eec006
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussenreede-und-nordkap
+  - sec-02-01-ueberblick
+  - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  - sec-03-01-ueberblick
+  - sec-03-02-prasonisi-und-die-suedliche-bank
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  digests:
+    sec-01-01-ueberblick: sha256:d80e4b426c145363
+    sec-01-02-aussenreede-und-nordkap: sha256:55cf27b1ee28fbf7
+    sec-02-01-ueberblick: sha256:3d507bda03f5ba59
+    sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee: sha256:7df5b7725c789f37
+    sec-03-01-ueberblick: sha256:44d3ab0417c4dbcd
+    sec-03-02-prasonisi-und-die-suedliche-bank: sha256:c7cc792155eec006
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussenreede-und-nordkap
+  - sec-02-01-ueberblick
+  - sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee
+  - sec-03-01-ueberblick
+  - sec-03-02-prasonisi-und-die-suedliche-bank
+  date: '2026-12-25'
+  result: passed
+  time: '16:55'
+  commit: 3976d752d50f685c96508a2415a0b340bbad177c
+  digests:
+    sec-01-01-ueberblick: sha256:d80e4b426c145363
+    sec-01-02-aussenreede-und-nordkap: sha256:55cf27b1ee28fbf7
+    sec-02-01-ueberblick: sha256:3d507bda03f5ba59
+    sec-02-02-ostkueste-zwischen-sommerlee-und-wintersee: sha256:7df5b7725c789f37
+    sec-03-01-ueberblick: sha256:44d3ab0417c4dbcd
+    sec-03-02-prasonisi-und-die-suedliche-bank: sha256:c7cc792155eec006
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

@@ -89,7 +89,7 @@ structure:
     public: true
     title: Rhodos-Stadt
     path: chapters/01-rhodos-stadt
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Ostküste und Lindos
     path: chapters/02-ostkueste-und-lindos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Westküste und Südkap
     path: chapters/03-westkueste-und-suedkap
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

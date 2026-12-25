@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Westküste und Langonia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Westküste und Langonia
 
@@ -30,7 +30,7 @@ Westküste im Sommer bei Westwind, im Winter bei Nordwest bis Südost unzugängl
 
 ### Westküste
 
-Die Westküste von Rhodos reicht von Kap Prasonisi im Süden bis Kap Milon an der Nordspitze. Bis Kap Monolithos ist sie steil und felsig, mit kleinen, von Felsen gesäumten Buchten wie Apolakkia; von Kap Kopria an ist sie Sandstrand. Häfen gibt es nur zwei kleine, Langonia (Skala Kamiros) und Fanes, die übrigen Plätze sind offene Buchten. Die Westseite ist im Sommer bei Westwind und im Winter bei Wind zwischen NW und SE unzugänglich. Wenn um Rhodos im Sommer der stete Nordwest weht, gibt die Ostküste Schutz (Kapitel 2); vor der Südwestspitze steht über der Bank südlich von Kap Prasonisi dann Kreuzsee (3.2). Die nächste Bucht mit Schutz bei allen Winden liegt an der Südwestseite von Alimnia vor Chalki (Band „Südlicher Dodekanes“).
+Die Westküste von Rhodos reicht von Kap Prasonisi im Süden bis Kap Milon an der Nordspitze. Bis Kap Monolithos ist sie steil und felsig, mit kleinen, von Felsen gesäumten Buchten wie Apolakkia; von Kap Kopria an ist sie Sandstrand. Häfen gibt es nur zwei kleine, Langonia (Skala Kamiros) und Fanes, die übrigen Plätze sind offene Buchten. Die Westseite ist im Sommer bei Westwind und im Winter bei Wind zwischen NW und SE unzugänglich. Wenn um Rhodos im Sommer der stete Nordwest weht, gibt die Ostküste Schutz (Kapitel 2); vor der Südwestspitze steht über der Bank südlich von Kap Prasonisi dann Kreuzsee (3.2). Die nächste Bucht mit Schutz bei allen Winden liegt an der Südwestseite von Alimia vor Chalki (Band „Südlicher Dodekanes“).
 
 ### Kap Karavolas
 
@@ -50,7 +50,7 @@ Kap Kopria (36°16′N 27°48′E) liegt 9 sm NE von Kap Armenistis; die Küste 
 
 ### Langonia
 
-Die kleine Bucht Langonia, 1 sm NE von Kap Kopria, ist gegen W geschützt. An der westlichen Einfahrtsspitze steht ein Feuer, von der Westseite der Bucht ragt eine Mole, die Kleinfahrzeuge und Fähren nutzen. Kleine Fahrzeuge mit Ortskenntnis ankern in der Bucht. Liegeplätze an der Mole sind hier noch nicht beschrieben.
+Die kleine Bucht Langonia, 1 sm NE von Kap Kopria, ist gegen W geschützt. An der westlichen Einfahrtsspitze steht ein Feuer, von der Westseite der Bucht ragt eine Mole, die Kleinfahrzeuge und Fähren nutzen. Kleine Fahrzeuge mit Ortskenntnis ankern in der Bucht. Liegeplätze an der Mole sind nicht belegt (Stand 12/2026).
 
 Langonia (Skala Kamiros) Feuer: Fl W 3s, 20 m, 8 sm (Stand 2025).
 
