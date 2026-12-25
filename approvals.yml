@@ -1119,3 +1119,24 @@ entries:
   by: chillyconcane
   commit: 547e89f4ddd24ffa0cddc9830d8202f8366bc8b1
   note: 'content_sha256=852a28aa9ab51f5472c1b0330325b692685f4a73fbb5865c271201d7c8600944'
+- kind: section
+  action: revoked
+  id: sec-06-03-bisceglie
+  at: '2026-12-25T14:35:00+00:00'
+  by: chat
+  commit: 076d8b298a85dc2df295ddfe791d9750a4c9a411
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
+- kind: section
+  action: revoked
+  id: sec-06-04-trani
+  at: '2026-12-25T14:35:00+00:00'
+  by: chat
+  commit: 076d8b298a85dc2df295ddfe791d9750a4c9a411
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
+- kind: section
+  action: revoked
+  id: sec-07-04-manfredonia-bis-testa-del-gargano
+  at: '2026-12-25T14:35:00+00:00'
+  by: chat
+  commit: 076d8b298a85dc2df295ddfe791d9750a4c9a411
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'

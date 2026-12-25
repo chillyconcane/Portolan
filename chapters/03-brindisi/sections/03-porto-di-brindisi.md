@@ -31,6 +31,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Hafenangaben 24.12.2026 (b-001, zweiter Lauf):** Liegeplätze und Versorgung ergänzt aus der Hafendatenbank AI Smart der Region Apulien (Datensätze ohne Datum, abgerufen 24.12.2026) beziehungsweise der Betreiberseite: Porto Interno (638 Plätze, 40 m, 8 m), Marina di Brindisi (UKW 8, Werft, Tankstelle), Lega Navale, Versorgung und Capitaneria (UKW 16, Lotsen UKW 12). Quelle src-aismart-brindisi, Beleg bel-0051. Offen: Einklarieren und eine Betreiberbestätigung der Marina di Brindisi (Betreiberseite aus der Cloud nicht erreichbar). Bericht `editorial/haefen-b-001-teil-2-2026-12-24.md`. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Capo Gallo um Küste nördlich, Landmarken im Hinterland und fehlendes Feuer ergänzt; Grund, Dunst, Diga di Punta Riso, Munitionsgebiet und Hafenregeln standen schon im Abschnitt. Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 17.8, PDF-S. 440–445; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) ohne Feuer für Capo Gallo/Torre Penna (Nr. 9936 „Capo Gallo“ ist Sizilien). Keine Freigabe.
+
 ## Manuskript
 
 ### Porto di Brindisi
@@ -77,4 +79,4 @@ Zuständig ist die Capitaneria di Porto di Brindisi, über UKW-Kanal 16 zu errei
 
 ### Capo Gallo
 
-Capo Gallo, 2 sm NW der Punta Riso, ist eine niedrige Landzunge mit dem großen, auffälligen Turm Torre Penna an der Spitze.
+Capo Gallo, 2 sm NW der Punta Riso, ist eine niedrige Landzunge mit dem großen, auffälligen Turm Torre Penna an der Spitze. Ein Feuer ist für das Kap nicht verzeichnet; bei Nacht orientiert man sich am Feuer der Diga di Punta Riso. Nördlich davon bleibt die Küste niedrig und flach, mit mehreren Türmen und Dörfern. Gut 4 sm landeinwärts liegen Carovigno, 13 sm WNW, und Ostuni, 16 sm WNW des Kaps.
