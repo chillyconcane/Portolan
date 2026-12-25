@@ -7,7 +7,7 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Ostküste – Golf von Orosei bis Capo Carbonara: Kapitel 1 – Golf von Orosei; Kapitel 2 – Arbatax; Kapitel 3 – Von Capo Bellavista bis Capo Ferrato; Kapitel 4 – Villasimius und Capo Carbonara. Der Band.'
+  description_short: 'Ostküste Sardiniens von Capo Comino bis Capo Carbonara: Golf von Orosei mit Cala Gonone, Arbatax, Capo San Lorenzo, Capo Ferrato und Villasimius mit dem Meeresschutzgebiet.'
   description: 'Der Band folgt der Ostküste Sardiniens von Capo Comino nach Süden bis Capo Carbonara. Er beschreibt den Golf von Orosei mit Cala Gonone, die Steilküste am Capo di Monte Santu und ihre plötzlichen Starkwinde, die Isola dell''Ogliastra, den Hafen Arbatax als Schutzhafen der Ostküste, die Küste über Capo Bellavista, Capo San Lorenzo mit Kampfmittelgebieten und Capo Ferrato sowie Villasimius mit Serpentara, Porto Giunco und dem Meeresschutzgebiet Capo Carbonara. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Golf von Orosei
     path: chapters/01-golf-von-orosei
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Arbatax
     path: chapters/02-arbatax
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Von Capo Bellavista bis Capo Ferrato
     path: chapters/03-von-capo-bellavista-bis-capo-ferrato
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Villasimius und Capo Carbonara
     path: chapters/04-villasimius-und-capo-carbonara
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

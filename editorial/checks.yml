@@ -1,0 +1,54 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:44'
+  commit: fa6e2184886d5c05d573c2ed21970c229272a3aa
+  digests:
+    sec-01-01-ueberblick: sha256:0c4b174a39da42c7
+    sec-02-01-ueberblick: sha256:39ab8c3fa5bfdb90
+    sec-03-01-ueberblick: sha256:0c248546bc66c469
+    sec-04-01-ueberblick: sha256:5e9ac80f5fa99c67
+  report: editorial/lektorat-a4-2026-12-25.md
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:44'
+  commit: fa6e2184886d5c05d573c2ed21970c229272a3aa
+  digests:
+    sec-01-01-ueberblick: sha256:0c4b174a39da42c7
+    sec-02-01-ueberblick: sha256:39ab8c3fa5bfdb90
+    sec-03-01-ueberblick: sha256:0c248546bc66c469
+    sec-04-01-ueberblick: sha256:5e9ac80f5fa99c67
+  report: editorial/lektorat-a4-2026-12-25.md
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:44'
+  commit: fa6e2184886d5c05d573c2ed21970c229272a3aa
+  digests:
+    sec-01-01-ueberblick: sha256:0c4b174a39da42c7
+    sec-02-01-ueberblick: sha256:39ab8c3fa5bfdb90
+    sec-03-01-ueberblick: sha256:0c248546bc66c469
+    sec-04-01-ueberblick: sha256:5e9ac80f5fa99c67
+  report: editorial/lektorat-a4-2026-12-25.md
