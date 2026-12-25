@@ -106,3 +106,42 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:32'
+  commit: 152115d1976f07516de66f4e8fb9975bd5611457
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:d5a14710082b0adf
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:32'
+  commit: 152115d1976f07516de66f4e8fb9975bd5611457
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:d5a14710082b0adf
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  date: '2026-12-25'
+  result: passed
+  time: '14:32'
+  commit: 152115d1976f07516de66f4e8fb9975bd5611457
+  digests:
+    sec-05-02-santa-eularia-und-der-weg-nach-eivissa: sha256:d5a14710082b0adf
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Nachprüfung nach Textkorrektur
+  notes: 0

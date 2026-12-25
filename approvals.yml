@@ -237,3 +237,10 @@ entries:
   by: chat
   commit: b655ad67febd32db84078a7aa3743172063cfb01
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-02-santa-eularia-und-der-weg-nach-eivissa
+  action: granted
+  at: '2026-12-25T14:32:30+00:00'
+  by: chat
+  commit: 152115d1976f07516de66f4e8fb9975bd5611457
+  note: content_sha256=d5a14710082b0adf5024b09ba5b0201c9507892655d8da118725424016130df6
