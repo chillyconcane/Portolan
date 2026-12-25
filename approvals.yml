@@ -188,3 +188,10 @@ entries:
   by: chat
   commit: cda47a1efc7f2a3f96fbaa17bfb2aa047b6c6a71
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-01-02-wind-strom-und-bruecke
+  action: granted
+  at: '2026-12-25T16:12:44+00:00'
+  by: chat
+  commit: fc015a321169d16403dfe0c9148b006c6809501f
+  note: content_sha256=b8be799d0729d60e873ce8e616c2c845ea2d765bed5abed8c9713ec71e3194a2

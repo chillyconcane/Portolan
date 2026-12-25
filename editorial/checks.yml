@@ -397,3 +397,39 @@ checks:
     sec-05-02-astakos-mytikas-und-palairos: sha256:3aa83ea9b14de02f
   report: editorial/lektorat-rundum-2026-12-24.md
   notes: 0
+- id: pr-034
+  kind: structure
+  scope:
+  - sec-01-02-wind-strom-und-bruecke
+  date: '2026-12-25'
+  result: passed
+  time: '16:12'
+  commit: fc015a321169d16403dfe0c9148b006c6809501f
+  digests:
+    sec-01-02-wind-strom-und-bruecke: sha256:b8be799d0729d60e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-035
+  kind: language
+  scope:
+  - sec-01-02-wind-strom-und-bruecke
+  date: '2026-12-25'
+  result: passed
+  time: '16:12'
+  commit: fc015a321169d16403dfe0c9148b006c6809501f
+  digests:
+    sec-01-02-wind-strom-und-bruecke: sha256:b8be799d0729d60e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-036
+  kind: proofreading
+  scope:
+  - sec-01-02-wind-strom-und-bruecke
+  date: '2026-12-25'
+  result: passed
+  time: '16:12'
+  commit: fc015a321169d16403dfe0c9148b006c6809501f
+  digests:
+    sec-01-02-wind-strom-und-bruecke: sha256:b8be799d0729d60e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

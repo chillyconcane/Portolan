@@ -37,7 +37,3 @@ Der Wasserstand im Kanal hängt am Wind. Nordwind senkt ihn um etwa 0,3 m, Südw
 Die schwimmende Drehbrücke an der Nordeinfahrt öffnet auf Anforderung; die Durchfahrt ist 30 m breit. Der Öffnungsplan wechselt nach Mitteilungen des Hafenamts Lefkada mehrfach im Jahr; ein gültiger Plan und der UKW-Kanal sind amtlich nicht belegt (Stand 12/2026). Den gültigen Öffnungsplan erfragt man vor der Ankunft beim Hafenamt Lefkada. Wer erst vor der geschlossenen Brücke nachfragt, wartet auf der Reede, die nach Nord und Nordwest offen liegt (Abschnitt 1.3).
 
 Über dem Kanal hängen Freileitungen mit 40 m lichter Höhe. Lefkas-Stadt mit ihrem Hafen liegt westlich des Kanals, unmittelbar südlich der Brücke.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
