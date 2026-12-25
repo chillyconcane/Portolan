@@ -174,3 +174,10 @@ entries:
   by: chat
   commit: 3a86a1eae34e3a9f16efc2c6b224d153762038ac
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-02-sousse-hafen-boeen-und-reede
+  action: granted
+  at: '2026-12-25T16:10:47+00:00'
+  by: chat
+  commit: e41e9a3016d6a500f385e1c80b4f830217240de8
+  note: content_sha256=c57cb2906b8894616b431950eef3df04aa40f1ea4e671763760f1b30a3b8b968
