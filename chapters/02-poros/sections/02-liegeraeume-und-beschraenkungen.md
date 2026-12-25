@@ -22,6 +22,8 @@ Pogonos Ankergrund auf 15 bis 28 m; Ormos Porou auf 27 bis 34 m Sand mit Kloster
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.3 und 13.4, S. 204–205. Hafenmeister Poros (Westkai, UKW 09) nur aus Revierportalen, nicht amtlich bestätigt, nicht aufgenommen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Galatas nach Pub. 132 (2026) Abschn. 13.4; Fährverbindung nur Fremdangabe. Kaiplatz, Tiefen und Flachwasser vor dem Ort aus Revierportalen (noonsite, cruiserswiki, undatiert) nicht aufgenommen, weil Tiefen nur amtlich übernommen werden. Ormos Porou: Quellen ausgeschöpft, unverändert. Keine Freigabe.
+
 ## Manuskript
 
 ### Pogonos
@@ -40,4 +42,4 @@ Die Stadt Poros (37°30′N 23°27′E) zieht sich an der Westseite der Halbinse
 
 ### Galatas
 
-Galatas liegt der Stadt Poros gegenüber auf dem Festland.
+Die kleine Stadt Galatas liegt der Stadt Poros gegenüber auf dem Festland, am Südufer des Kanals. Zwischen beiden Orten pendeln laufend kleine Fähren (Fremdangabe nach greekpassengerships.com, Stand 2021). Liegeplätze, Tiefen, Versorgung und Hafenamt sind für Galatas amtlich nicht belegt (Stand 12/2026).

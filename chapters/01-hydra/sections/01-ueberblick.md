@@ -22,6 +22,8 @@ Hydra mit 60 m breiter Einfahrt, 8 m im Zugang, an den Kais bis 4,5 m und Ankern
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.28, 12.30 und 12.31, S. 201–202. Feuer Pub. 113 (Nov. 2025) Nr. 15200–15208, 15216, 15220. Hafenamt Hydra: Kontakt und UKW nicht amtlich bestätigt, nicht aufgenommen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Kap Zourvas mit Position und Bauwerk nach Pub. 113 (Nov. 2025) Nr. 15216, Lage zur Straße nach Pub. 132 (2026) Abschn. 12.27 und 12.31, S. 201–202. Kamini und Vliko: Quellen ausgeschöpft (keine Tiefen, kein Feuer), unverändert; der Fischerhafen Kamini an der Küste ist nur aus Revierportalen bekannt und nicht aufgenommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Hydra
@@ -48,4 +50,4 @@ Von Osten führt die Straße von Hydra (Stenon Idhras) zwischen Kap Zourvas, der
 
 ### Kap Zourvas
 
-Kap Zourvas trägt ein Leuchtfeuer auf einem markanten Bauwerk: Fl(3)W 20 s, 36 m, 17 sm (Stand 2025).
+Kap Zourvas (37°21,9′N 23°34,8′E) bildet die Südseite der Straße von Hydra. Das Feuer steht auf einem markanten viereckigen Turm mit Wohnhaus und zeigt Fl(3)W 20 s, 36 m, 17 sm (Stand 2025).

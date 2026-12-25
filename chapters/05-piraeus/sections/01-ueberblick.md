@@ -22,6 +22,8 @@ Piräus mit Außen-, Zentral- und Alon-Hafen, Einfahrt mit 26 m zwischen zwei be
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen und Ausgabenvermerke aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 13.15 und 13.16, S. 208–212; Hafenamt UKW 19 neu nach der Kontakttabelle. Feuer Pub. 113 (Nov. 2025) Nr. 15524, 15528. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Kap Themistokleous, Limin Foron und Provlis Socony nach Pub. 132 (2026) Abschn. 13.16, S. 212. Keine Freigabe.
+
 ## Manuskript
 
 ### Piräus
@@ -38,4 +40,4 @@ Im Hafen gelten 5 kn. Von der Signalstation auf dem Silo werden Verkehrssignale 
 
 ### Kap Themistokleous
 
-Bei Kap Themistokleous, 0,5 sm nordwestlich des Kopfs des Nordwellenbrechers, steht ein Zementwerk mit hohen Schornsteinen.
+Bei Kap Themistokleous (37°57′N 23°37′E), 0,5 sm nordwestlich des Kopfs des Nordwellenbrechers, steht ein Zementwerk mit hohen Schornsteinen. Dicht nördlich des Kaps öffnet sich Limin Foron, ein Nebenhafen von Piräus; an seinem Ufer stehen eine Düngerfabrik und eine Glashütte vor einem 200 m langen Kai mit 7 m. Vom Westende der Landzunge an der Nordseite dieses Beckens ragt die T-förmige Pier Provlis Socony 115 m nach Westen; ihr Kopf ist 64 m lang und hat 9 m.

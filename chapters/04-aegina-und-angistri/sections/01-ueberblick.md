@@ -24,6 +24,8 @@ approvals:
 
 **Geringe Befunde 23.12.2026:** Ortsregister: Kap Krasopilia und Akra Tourlos waren in einem Eintrag zusammengelegt; getrennt. Nach Pub. 132 (2026), Abschn. 13.7 liegt Akra Tourlos (Feuer, Pub. 113 Nr. 15268) 0,5 sm südlich von Akra Krasopilia; die Position von Kap Krasopilia ist daraus abgeleitet und nicht gegen die Seekarte geprüft. Befund b-007 (Bericht 15.12.) erledigt. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Kap Plakakia nach Pub. 113 (Nov. 2025) Nr. 15252 und Pub. 132 (2026) Abschn. 13.6, 13.7 und 13.15; Leonti nach Pub. 113 Nr. 15270, in Pub. 132 nicht genannt, Lage an der Nordküste aus der Position. Leonti nur einmal eingepflegt (Teil 1 und 2 der Aussagenliste). Keine Freigabe.
+
 ## Manuskript
 
 ### Ägina
@@ -32,7 +34,7 @@ approvals:
 
 ### Kap Plakakia
 
-Kap Plakakia, die Nordwestspitze der Insel, zeigt Fl(2)W 15 s, 11 m, 7 sm (Stand 2025).
+Kap Plakakia (37°45,7′N 23°25,1′E), die Nordwestspitze der Insel, zeigt Fl(2)W 15 s, 11 m, 7 sm von einem Rundturm mit Wohnhaus (Stand 2025). Zwischen den Untiefen vor der Nordwestseite Äginas und der Bank von Metopi führt die Passage Stenon Metopis (Abschnitt 4.2). Am Kap endet im Westen das Meldegebiet von Piraievs Traffic (Abschnitt 5.2).
 
 ### Stadt Ägina
 
@@ -48,7 +50,7 @@ Die kleine Bucht Agia Marina an der Ostseite, 2 sm südwestlich von Kap Krasopil
 
 ### Leonti
 
-An der Nordküste zeigt der Molenkopf von Leonti Fl.G 3 s, 7 m, 3 sm (Stand 2025).
+Leonti liegt an der Nordküste zwischen Kap Plakakia und Kap Krasopilia. Der Kopf seiner Mole (37°46,4′N 23°28,1′E) zeigt Fl.G 3 s, 7 m, 3 sm von einem Gittermast mit Galerie (Stand 2025). Hafenangaben für Leonti sind nicht belegt (Stand 12/2026); die Küste ist hier stellenweise von Felsen gesäumt.
 
 ### Kap Krasopilia
 

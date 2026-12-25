@@ -24,6 +24,8 @@ Golf von Epidavros mit schweren Fallböen; Palaia Epidavros mit Kleinfahrzeughaf
 
 **Fakten Q6.2 24.12.2026:** Nea Epidavros: dem Band zugeordnet (Gliederungsentscheidung: Lage im Golf von Epidavros); Kanalzugang Abschn. 13.10 liegt im Band 9 der Serie Ionisches Meer.
 
+**Ausbau 25.12.2026 (A13.3):** Kap Spiri, Evraios und Platia nach Pub. 132 (2026) Abschn. 13.9, S. 206; Feuer Evraios Pub. 113 (Nov. 2025) Nr. 15308, für Kap Spiri kein Eintrag. Ein Fahrwasser zwischen Kap und Inselkette beschreibt Pub. 132 nicht. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf von Epidavros
@@ -52,7 +54,9 @@ Petronisi (54 m) liegt 1 sm östlich von Kap Trelli, an ihrer Ostseite eine Bank
 
 ### Kap Spiri
 
-Von Kap Spiri (37°48′N 23°10′E), 2,6 sm nördlich von Petronisi, reicht eine Inselkette 14 sm nach Osten.
+Von Kap Spiri (37°48′N 23°10′E), 2,6 sm nördlich von Petronisi, reicht eine Inselkette 14 sm nach Osten. Das Kap ist zugleich die Südseite der Einfahrt in den Golf von Kenchreai (Kolpos Kenkhreon), die sich bis Kap Agioi Theodoroi 7,5 sm nordnordwestlich öffnet. Ein eigenes Feuer trägt Kap Spiri nicht.
+
+In der südlichen Zufahrt zu diesem Golf liegt 3,5 sm nordnordwestlich von Kap Spiri die steile, 83 m hohe Insel Evraios. Vor ihrer Westspitze liegen einige Felsen; an der Nordostseite (37°51,6′N 23°08,6′E) zeigt sie Fl.W 10 s, 48 m, 7 sm (Stand 2025). Das von einer Bank gesäumte Inselchen Platia (25 m) liegt 2,5 sm westlich von Evraios und ist nicht mit dem gleichnamigen Inselchen der Kette weiter östlich zu verwechseln.
 
 ### Diaporia-Inseln
 
