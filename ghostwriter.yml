@@ -89,7 +89,7 @@ structure:
     public: true
     title: Samothraki
     path: chapters/01-samothraki
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -97,23 +97,23 @@ structure:
       path: chapters/01-samothraki/sections/01-ueberblick.md
     - id: sec-01-02-zourafa-und-entfernungstaeuschung
       public: false
-      title: Zourafa und Entfernungstäuschung
+      title: Zourafa
       path: chapters/01-samothraki/sections/02-zourafa-und-entfernungstaeuschung.md
   - id: ch-02-limnos-myrina
     public: true
     title: 'Limnos: Myrina'
     path: chapters/02-limnos-myrina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: Myrina und die Westküste
+      title: Myrina, die Westküste und Pournia
       path: chapters/02-limnos-myrina/sections/01-ueberblick.md
   - id: ch-03-limnos-moudros
     public: true
     title: 'Limnos: Moudros'
     path: chapters/03-limnos-moudros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -127,7 +127,7 @@ structure:
     public: true
     title: Agios Efstratios
     path: chapters/04-agios-efstratios
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

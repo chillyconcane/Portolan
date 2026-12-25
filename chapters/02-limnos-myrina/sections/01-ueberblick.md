@@ -1,14 +1,14 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: Myrina und die Westküste
-status: revision
+title: Myrina, die Westküste und Pournia
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 2.1 Myrina und die Westküste
+# 2.1 Myrina, die Westküste und Pournia
 
 ## Ziel des Abschnitts
 

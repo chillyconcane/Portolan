@@ -2,11 +2,11 @@
 id: sec-03-02-ankergrund-sperrraum-und-ostgefahren
 number: '3.2'
 title: Ankergrund, Sperrraum und Ostgefahren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Ankergrund, Sperrraum und Ostgefahren
 
@@ -34,7 +34,7 @@ Vor der Südküste von Limnos weht der Wind den größten Teil des Jahres aus Os
 
 ### Kap Plaka
 
-Kap Plaka (40°02′N 25°27′E), ein steiles Kap mit flachem Gipfel, bildet das Nordostende der Insel; davor liegt ein Riff. Das Feuer steht auf einem auffälligen, 21 m hohen Bauwerk und zeigt Fl(3)W 30 s, 55 m, 22 sm; am Sockel zeigt ein festes rotes Feuer F.R, 36 m, 13 sm (Stand 2025). Rund 2,5 sm nördlich liegt eine einzelne Untiefe mit 12,8 m. Dicht südwestlich des Kaps liegt ein kleiner Hafen; die Molenköpfe zeigen Fl.G 3 s im Süden und Fl.R 3 s im Norden, je 8 m und 3 sm (Stand 2025).
+Kap Plaka (40°02′N 25°27′E), ein steiles Kap mit flachem Gipfel, bildet das Nordostende der Insel; davor liegt ein Riff. Das Feuer steht auf einem auffälligen, 21 m hohen Bauwerk und zeigt Fl(3)W 30 s, 55 m, 22 sm; am Sockel zeigt ein festes rotes Feuer F.R, 36 m, 13 sm, sichtbar von 301° bis 346° über den Untiefen Ifaloi Keros (Stand 2025). Rund 2,5 sm nördlich liegt eine einzelne Untiefe mit 12,8 m. Dicht südwestlich des Kaps liegt ein kleiner Hafen; die Molenköpfe zeigen Fl.G 3 s im Süden und Fl.R 3 s im Norden, je 8 m und 3 sm (Stand 2025).
 
 ### Ifaloi Keros
 

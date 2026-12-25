@@ -1,14 +1,14 @@
 ---
 id: sec-01-02-zourafa-und-entfernungstaeuschung
 number: '1.2'
-title: Zourafa und Entfernungstäuschung
-status: revision
+title: Zourafa
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 1.2 Zourafa und Entfernungstäuschung
+# 1.2 Zourafa
 
 ## Ziel des Abschnitts
 

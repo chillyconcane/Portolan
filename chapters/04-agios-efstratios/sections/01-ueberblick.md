@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Agios Efstratios und sein Vorfeld
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Agios Efstratios und sein Vorfeld
 
@@ -40,7 +40,7 @@ Der gleichnamige Ort liegt am Kopf einer kleinen Bucht an der Nordwestküste, 4,
 
 ### Agioi Apostoli
 
-Das Inselchen Agioi Apostoli (39°34′N 25°01′E) liegt dicht vor Kap Kalamaki, dem Nordende der Insel, und ist durch ein Riff mit ihm verbunden. Auf seinem Südostende steht ein Sektorenfeuer mit Fl.WR 5 s, 34 m, 10/7 sm (Stand 2025).
+Das Inselchen Agioi Apostoli (39°34′N 25°01′E) liegt dicht vor Kap Kalamaki, dem Nordende der Insel, und ist durch ein Riff mit ihm verbunden. Auf seinem Südostende steht ein Sektorenfeuer mit Fl.WR 5 s, 34 m, 10/7 sm, weiß von 039° bis 294°, rot von 294° bis 312° (Stand 2025).
 
 ### Kap Thaskoloi
 
