@@ -24,6 +24,8 @@ Kap Velani niedrig, Kokkinonisia auf flacher Bank mit Kirche und Feuer; Agios Io
 
 **Fakten Q6.2 24.12.2026:** Rafina: Hafenaufbau nach Organismos Limenos Rafinas (elime.gr); Yachtliegeplätze und Porto Rafti nicht belegt (Stand 12/2026).
 
+**Ausbau 25.12.2026 (A13.3):** Agios Andreas um Lage, Bauwerk und Position ergänzt. Beleg: Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 16265, 16266; Abstand aus den Feuerpositionen errechnet. Agios Ioannis unverändert: Pub. 132 gibt nur die Landmarke her. Websuche zu Agios Andreas ohne Hafenangaben; beide knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Velani
@@ -44,4 +46,4 @@ Um Rafina arbeitet der Verkehrsdienst Rafina Traffic auf UKW-Kanal 11, Ausweichk
 
 ### Agios Andreas
 
-Nördlich von Rafina zeigt Agios Andreas Fl.W 3 s, 6 m, 3 sm (Stand 2025).
+Das Feuer Agios Andreas steht rund 2,9 sm nördlich der Molenköpfe von Rafina (38°04,3′N 24°00,1′E) auf einem weißen, runden Gebäude und zeigt Fl.W 3 s, 6 m, 3 sm (Stand 2025). Hafen oder Anlegestelle sind dort nicht belegt (Stand 12/2026).

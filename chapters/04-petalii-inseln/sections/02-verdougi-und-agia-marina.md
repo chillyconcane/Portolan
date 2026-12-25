@@ -22,6 +22,8 @@ Nordteil zwischen Kap Marathonas und Kap Strongilo durch Inselchen und Felsen ei
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.8, S. 234–235. Feuer Pub. 113 (Nov. 2025) Nr. 16272, 16276, 16280, 16284, 16285; Kouneli nach Position den Stouronisia zugeordnet. Nea Stira und Rozani (Nr. 16269, 16270) stehen in Abschnitt 3.2. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Trokhalos um den Hinweis auf fehlende Hafenangaben ergänzt. Beleg: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.8, S. 234. Ob Trokhalos mit Nea Stira oder Rozani übereinstimmt, ist nicht belegt; nicht gleichgesetzt. Websuche ohne Treffer. Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Marathonas
@@ -34,7 +36,7 @@ Kap Strongilo, 5,7 sm östlich von Kap Marathonas, ist die südöstliche Einfahr
 
 ### Trokhalos
 
-Trokhalos, ein Kleinfahrzeughafen hinter zwei Wellenbrechern, liegt 3,2 sm nordöstlich von Kap Strongilo.
+Trokhalos, ein Kleinfahrzeughafen hinter zwei Wellenbrechern, liegt 3,2 sm nordöstlich von Kap Strongilo und unterhalb des Oros Pirgadhi. Tiefen, Liegeplätze und ein Feuer sind für den Hafen nicht belegt (Stand 12/2026).
 
 ### Kap Agia Marina
 

@@ -22,6 +22,8 @@ Kap Mandili als südöstliche Einfahrtsspitze, Insel Mandili mit hohem Feuer, Pa
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.7, S. 234. Die bisher hier geführte Reede auf 18 bis 30 m gehört zu Rafina und steht jetzt dort. Feuer Pub. 113 (Nov. 2025) Nr. 16228, 16236, 16240; Inner pier Nr. 16236 nach Position Karystos zugeordnet. Bauarbeiten am Westwellenbrecher mit Stand 2007 übernommen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Paximadhi um Lage in der Bucht, Bauwerk, Position und Bezugsentfernungen ergänzt. Belege: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.6 und 15.7, S. 234; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 16240. Passage zwischen Inselchen und Kap nicht in den Quellen. Keine Freigabe.
+
 ## Manuskript
 
 ### Kap Mandili
@@ -34,7 +36,7 @@ Die große Bucht von Karystos (Ormos Karistou, 37°59′N 24°26′E) liegt an d
 
 ### Paximadhi
 
-Das kleine, 13 m hohe Inselchen Paximadhi liegt dicht südlich von Kap Paximadhi und zeigt Fl.W 5 s, 27 m, 4 sm (Stand 2025).
+Das kleine, 13 m hohe Inselchen Paximadhi liegt dicht südlich von Kap Paximadhi und begrenzt die Bucht von Karystos im Westen. Ein Gittermast mit weißer Hütte zeigt Fl.W 5 s, 27 m, 4 sm (37°57,4′N 24°23,2′E, Stand 2025). Von Paximadhi aus sind die Lagen im Petalischen Golf bemessen: Das Südostende von Megalo Petali liegt 5,2 sm westnordwestlich, Kap Vigla 10,7 sm nordwestlich (Abschnitt 4.1). Tiefen zwischen Inselchen und Kap sind nicht belegt (Stand 12/2026).
 
 ### Karystos
 
