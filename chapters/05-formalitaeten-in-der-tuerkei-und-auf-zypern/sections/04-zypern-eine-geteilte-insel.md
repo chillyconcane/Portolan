@@ -2,11 +2,11 @@
 id: sec-05-04-zypern-eine-geteilte-insel
 number: '5.4'
 title: 'Zypern: eine geteilte Insel'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.4 Zypern: eine geteilte Insel
