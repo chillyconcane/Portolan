@@ -2,11 +2,11 @@
 id: sec-04-02-wind-strom-und-tiefenmeldungen
 number: '4.2'
 title: Wind, Strom und Tiefenmeldungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Wind, Strom und Tiefenmeldungen
 

@@ -2,11 +2,11 @@
 id: sec-05-02-freu-de-menorca
 number: '5.2'
 title: Freu de Menorca
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Freu de Menorca
 

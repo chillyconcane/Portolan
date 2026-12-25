@@ -1,0 +1,96 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-westseite-und-cap-dartrutx
+  - sec-02-01-ueberblick
+  - sec-02-02-fornells
+  - sec-03-01-ueberblick
+  - sec-03-02-favaritx-und-die-ostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-wind-strom-und-tiefenmeldungen
+  - sec-05-01-ueberblick
+  - sec-05-02-freu-de-menorca
+  date: '2026-12-25'
+  result: passed
+  time: '14:43'
+  commit: f775d0fff5de278ccee26bab30484a507a1fb0f7
+  digests:
+    sec-01-01-ueberblick: sha256:f87ce29fcf1b8cc1
+    sec-01-02-westseite-und-cap-dartrutx: sha256:83ff89fa82cb96ec
+    sec-02-01-ueberblick: sha256:8aea29c8c8d88452
+    sec-02-02-fornells: sha256:1b106604776d459a
+    sec-03-01-ueberblick: sha256:46554a50695632b2
+    sec-03-02-favaritx-und-die-ostkueste: sha256:9e2b43b2cfb58a77
+    sec-04-01-ueberblick: sha256:6344856a2f9048e7
+    sec-04-02-wind-strom-und-tiefenmeldungen: sha256:bd86eb815235dcaa
+    sec-05-01-ueberblick: sha256:768113be70a4ae0f
+    sec-05-02-freu-de-menorca: sha256:d89696d7197031f1
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-westseite-und-cap-dartrutx
+  - sec-02-01-ueberblick
+  - sec-02-02-fornells
+  - sec-03-01-ueberblick
+  - sec-03-02-favaritx-und-die-ostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-wind-strom-und-tiefenmeldungen
+  - sec-05-01-ueberblick
+  - sec-05-02-freu-de-menorca
+  date: '2026-12-25'
+  result: passed
+  time: '14:43'
+  commit: f775d0fff5de278ccee26bab30484a507a1fb0f7
+  digests:
+    sec-01-01-ueberblick: sha256:f87ce29fcf1b8cc1
+    sec-01-02-westseite-und-cap-dartrutx: sha256:83ff89fa82cb96ec
+    sec-02-01-ueberblick: sha256:8aea29c8c8d88452
+    sec-02-02-fornells: sha256:1b106604776d459a
+    sec-03-01-ueberblick: sha256:46554a50695632b2
+    sec-03-02-favaritx-und-die-ostkueste: sha256:9e2b43b2cfb58a77
+    sec-04-01-ueberblick: sha256:6344856a2f9048e7
+    sec-04-02-wind-strom-und-tiefenmeldungen: sha256:bd86eb815235dcaa
+    sec-05-01-ueberblick: sha256:768113be70a4ae0f
+    sec-05-02-freu-de-menorca: sha256:d89696d7197031f1
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-westseite-und-cap-dartrutx
+  - sec-02-01-ueberblick
+  - sec-02-02-fornells
+  - sec-03-01-ueberblick
+  - sec-03-02-favaritx-und-die-ostkueste
+  - sec-04-01-ueberblick
+  - sec-04-02-wind-strom-und-tiefenmeldungen
+  - sec-05-01-ueberblick
+  - sec-05-02-freu-de-menorca
+  date: '2026-12-25'
+  result: passed
+  time: '14:43'
+  commit: f775d0fff5de278ccee26bab30484a507a1fb0f7
+  digests:
+    sec-01-01-ueberblick: sha256:f87ce29fcf1b8cc1
+    sec-01-02-westseite-und-cap-dartrutx: sha256:83ff89fa82cb96ec
+    sec-02-01-ueberblick: sha256:8aea29c8c8d88452
+    sec-02-02-fornells: sha256:1b106604776d459a
+    sec-03-01-ueberblick: sha256:46554a50695632b2
+    sec-03-02-favaritx-und-die-ostkueste: sha256:9e2b43b2cfb58a77
+    sec-04-01-ueberblick: sha256:6344856a2f9048e7
+    sec-04-02-wind-strom-und-tiefenmeldungen: sha256:bd86eb815235dcaa
+    sec-05-01-ueberblick: sha256:768113be70a4ae0f
+    sec-05-02-freu-de-menorca: sha256:d89696d7197031f1
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
