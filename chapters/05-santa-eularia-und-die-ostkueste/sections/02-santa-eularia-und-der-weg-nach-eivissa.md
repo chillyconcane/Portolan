@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.10, S. 84: 2 von 2 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011).
 
+**Lektorat A.4 25.12.2026:** Quellennennungen („die NGA“, „die Quelle“) und interne Vermerke aus dem Manuskript genommen, Aussagen unverändert. Keine Freigabe.
+
 ## Manuskript
 
-Vor Punta Arabí liegen vier kleine Inseln. Rund 1 sm südöstlich nennt die NGA eine felsige Stelle mit 1,6 m und ein beleuchtetes Seezeichen; dessen aktueller Betrieb ist mit der amtlichen Feuerliste abzugleichen. Die Ensenada de Santa Eulalia reicht bis zur Flussmündung; die NGA-Unterlagen beschreibt sie bei ablandigem Wind als geschützt und nennt den nördlichen, küstennahen Bereich für ortskundige Fahrzeuge. Nordöstlich des Ortes liegt der Yachthafen. Weiter südwestlich folgen die weißlichen Kliffs des Cap Escolo Llibrell und Cap Martinet mit zwei vorgelagerten, steil abfallenden Inselchen.
+Vor Punta Arabí liegen vier kleine Inseln. Rund 1 sm südöstlich liegen eine felsige Stelle mit 1,6 m und ein beleuchtetes Seezeichen; sein heutiger Betrieb ist nicht belegt (Stand 12/2026). Die Ensenada de Santa Eulalia reicht bis zur Flussmündung; sie ist bei ablandigem Wind geschützt; der nördliche, küstennahe Bereich eignet sich für ortskundige Fahrzeuge. Nordöstlich des Ortes liegt der Yachthafen. Weiter südwestlich folgen die weißlichen Kliffs des Cap Escolo Llibrell und Cap Martinet mit zwei vorgelagerten, steil abfallenden Inselchen.

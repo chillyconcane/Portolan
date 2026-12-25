@@ -24,8 +24,10 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.14, S. 86: 1 von 1 Zahlen-, Wind-, Kanal- und Datumsangaben mit Ort und Seite bestätigt. Feuer, Gebühren, Regeln und Kontakte gegen aktuelle amtliche Quellen prüfen (Feuerliste nur Ausgabe 2011). Quellgrafik „Islets off the SW extremity of Ibiza from S“ (PDF-S. 95, gedr. S. 86) jetzt als unverändertes Originalbildobjekt abgelegt (SHA-256 aba6c011…); die bisherige Datei war inhaltsgleich, aber neu kodiert. Offen: Zuordnung der Skizze zu diesem Abschnitt bestätigen (das Skript schätzt über die Seite 1.2).
 
+**Lektorat A.4 25.12.2026:** Quellennennungen („die NGA“, „die Quelle“) und interne Vermerke aus dem Manuskript genommen, Aussagen unverändert. Keine Freigabe.
+
 ## Manuskript
 
 
 ![](bild:img-es-vedra-und-es-vedranell-von-see-blick)
-Es Vedrà liegt westlich Cap Jueus, rötlich, steil und nahezu unzugänglich. Ein Fels nördlich bis nordwestlich seines Westendes bricht nach der NGA bereits bei geringer See stark. Weiter nördlich liegen s’Espartar, die Bledes, es Bosc und sa Conillera. Die Passage zwischen es Bosc und Eivissa ist unrein; die NGA bezeichnet sie als ungeeignet. Zwischen es Bosc und sa Conillera nennt sie 3 bis 4 m und beschränkt ihre Empfehlung auf ortskundige Fahrzeuge. Die Inselabstände allein erlauben keine Aussage über sichere Durchfahrten.
+Es Vedrà liegt westlich Cap Jueus, rötlich, steil und nahezu unzugänglich. Ein Fels nördlich bis nordwestlich seines Westendes bricht bereits bei geringer See stark. Weiter nördlich liegen s’Espartar, die Bledes, es Bosc und sa Conillera. Die Passage zwischen es Bosc und Eivissa ist unrein; sie gilt als ungeeignet. Zwischen es Bosc und sa Conillera liegen 3 bis 4 m; die Durchfahrt ist nur ortskundigen Fahrzeugen zu empfehlen. Die Inselabstände allein erlauben keine Aussage über sichere Durchfahrten.

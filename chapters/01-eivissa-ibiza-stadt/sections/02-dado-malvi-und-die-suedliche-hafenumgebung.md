@@ -26,10 +26,8 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.14
 
 **Geringe Befunde 23.12.2026:** Grundlagenangaben gegen NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026), Abschn. 4.14, S. 89–90 geprüft: Die Dados liegen 0,7 sm südlich von Botafoch, die Durchfahrt zwischen den Inseln soll nicht versucht werden, ein Wrack liegt 0,4 sm südlich von Dado Grande, Malví del Norte und del Sud liegen 1,2 und 1,5 sm SSW von Botafoch, ein Fels mit 8 m 0,3 sm westlich von Malví del Sud, La Esponja ist von unreinem Grund umgeben; alle Angaben des Abschnitts stimmen überein. Hafenbetrieb, Gebühren und Kontakte sind damit nicht neu bestätigt. Befund b-001 erledigt. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Quellennennungen („die NGA“, „die Quelle“) und interne Vermerke aus dem Manuskript genommen, Aussagen unverändert. Keine Freigabe. Die allgemeinen Vermerke („Redaktionsstand“, Positionshinweis) standen ohne Bezug zum Abschnitt und sind entfernt.
+
 ## Manuskript
 
-Südlich Botafochs liegen die beiden Dado-Inselchen. Die NGA warnt ausdrücklich vor der Passage zwischen ihnen und verzeichnet ein Wrack südlich Dado Grande. Weiter südwestlich liegen Malví del Nord und Malví del Sud mit kleineren Felsen; westlich Malví del Sud nennt die NGA-Unterlagen eine felsige Stelle mit 8 m. La Esponja ist von unreinem Grund und Untiefen umgeben. Diese Gefahren gehören zur Hafenzufahrt und dürfen bei einer großräumig freien Ansteuerung nicht als freies Wasser behandelt werden.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Südlich von Botafoch liegen die beiden Dado-Inselchen. Vor der Passage zwischen ihnen wird ausdrücklich gewarnt; südlich von Dado Grande liegt ein Wrack. Weiter südwestlich folgen Malví del Nord und Malví del Sud mit kleineren Felsen, westlich von Malví del Sud liegt eine felsige Stelle mit 8 m. La Esponja ist von unreinem Grund und Untiefen umgeben. Diese Gefahren gehören zur Hafenzufahrt und dürfen bei einer großräumig freien Ansteuerung nicht als freies Wasser behandelt werden.

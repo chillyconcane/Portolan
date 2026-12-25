@@ -26,8 +26,10 @@ Quellenabgleich 05.12.2026 (Skript, nicht-optisch) an NGA Pub. 131, Abschn. 4.8�
 
 Amtlicher Nachlauf am 13.12.2026: Ankergrund und Posidonia in Sant Antoni abgeglichen. Belege @src-caib-posidonia-karte.
 
+**Lektorat A.4 25.12.2026:** Quellennennungen („die NGA“, „die Quelle“) und interne Vermerke aus dem Manuskript genommen, Aussagen unverändert. Keine Freigabe. Doppelungen zur Seegras-Aussage zusammengeführt.
+
 ## Manuskript
 
-Für den Sommer nennt die NGA vor dem Hafen Ankern nach Tiefgang. Östlich des Wellenbrechers beschreibt sie einen Platz mit 9 bis 10 m über Seegras; unter 5 m überwiegt nach ihrer Beschreibung Sand. Die Tiefenangaben sind der Quellenstand Juli 2025. Die NGA bezeichnet den Grund dort als Seegras; ob es sich um Posidonia oceanica handelt, bleibt offen. Die balearische Verwaltung weist auf das grundsätzliche Ankerverbot auf Posidonia hin. Die NGA-Angabe ist keine Freigabe dieses Ankerplatzes. Nördlich prägt Cap Nonó mit bewaldeter Rundkuppe und Kliff die Küste; Punta Galera ragt als weißlicher Vorsprung aus dem Klifffuß hervor.
+Im Sommer ankert man vor dem Hafen nach Tiefgang. Östlich des Wellenbrechers liegt ein Platz mit 9 bis 10 m über Seegras; unter 5 m überwiegt Sand (Stand Juli 2025). Ob es sich bei dem Seegras um Posidonia oceanica handelt, bleibt offen. Die balearische Verwaltung weist auf das grundsätzliche Ankerverbot auf Posidonia hin; die ältere Tiefenangabe beschreibt den Grund, belegt aber keinen heute zulässigen Ankerplatz. Nördlich prägt Cap Nonó mit bewaldeter Rundkuppe und Kliff die Küste; Punta Galera ragt als weißlicher Vorsprung aus dem Klifffuß hervor.
 
-Die amtliche Posidonia-Karte des Govern Balear zeigt die kartierten Seegraswiesen in der Bucht. Für die Platzwahl muss neben dem Anker auch die schwojende Kette auf freiem Grund bleiben. Die ältere Tiefenangabe der NGA östlich des Wellenbrechers beschreibt den Grund, belegt aber keinen heute zulässigen Ankerplatz.
+Die amtliche Posidonia-Karte des Govern Balear zeigt die kartierten Seegraswiesen in der Bucht. Für die Platzwahl muss neben dem Anker auch die schwojende Kette auf freiem Grund bleiben.
