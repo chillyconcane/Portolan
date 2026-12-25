@@ -22,6 +22,8 @@ Die Alonnisos-Straße mit ihren Fahrwassern und Strömen sowie die Westküste vo
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.9, S. 254. Feuer Pub. 113 (Nov. 2025) Nr. 16472, 16476. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A14.3):** Aussagen eigenständig formuliert eingearbeitet (Akra Kokkinokastro). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 16.1, 16.9, 16.11. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 16470, 16471, 16472 geprüft; für das Kap kein Eintrag (geprüft). Ankermöglichkeit am Kap nicht belegt. Keine Freigabe.
+
 ## Manuskript
 
 ### Alonnisos-Straße
@@ -36,4 +38,4 @@ Alonnisos ist überwiegend kahl und hügelig und an mehreren Stellen von kleinen
 
 ### Akra Kokkinokastro
 
-Akra Kokkinokastro, 3,2 sm nordöstlich von Akra Notos, ist das auffällige Ende eines tiefroten Vorgebirges.
+Akra Kokkinokastro, 3,2 sm nordöstlich von Akra Notos, ist das auffällige Ende eines tiefroten Vorgebirges an der Südostküste. Das Kap ist nicht befeuert; die nächsten Feuer stehen an der Hafenbucht von Patitiri (Abschnitt 4.2). Das Vorgebirge liegt im Meeresnationalpark der Nördlichen Sporaden, dessen Grenzen und Auflagen die Seekarte zeigt.
