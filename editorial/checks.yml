@@ -1,0 +1,39 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-03-02-kanaele-zur-stadt
+  date: '2026-12-25'
+  result: passed
+  time: '20:27'
+  commit: fab3e8d6013ffb5b991f3a6c09175378540783a4
+  digests:
+    sec-03-02-kanaele-zur-stadt: sha256:f53676127e0e6bfc
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-03-02-kanaele-zur-stadt
+  date: '2026-12-25'
+  result: passed
+  time: '20:27'
+  commit: fab3e8d6013ffb5b991f3a6c09175378540783a4
+  digests:
+    sec-03-02-kanaele-zur-stadt: sha256:f53676127e0e6bfc
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-03-02-kanaele-zur-stadt
+  date: '2026-12-25'
+  result: passed
+  time: '20:27'
+  commit: fab3e8d6013ffb5b991f3a6c09175378540783a4
+  digests:
+    sec-03-02-kanaele-zur-stadt: sha256:f53676127e0e6bfc
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
