@@ -1,0 +1,87 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-offene-westkueste
+  - sec-02-01-ueberblick
+  - sec-02-02-loutro-und-sfakia
+  - sec-03-01-ueberblick
+  - sec-03-02-kaloi-limenes-und-die-bunkerstation
+  - sec-04-01-ueberblick
+  - sec-04-02-chrissi-und-koufonisi
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 605bc20215eae8fa3cc244de5b836c8b664c44d0
+  digests:
+    sec-01-01-ueberblick: sha256:1b1e3d17d5dcd18c
+    sec-01-02-offene-westkueste: sha256:0afab1ca96d56b03
+    sec-02-01-ueberblick: sha256:026d81df8ed2d45b
+    sec-02-02-loutro-und-sfakia: sha256:751d5320b32faf3b
+    sec-03-01-ueberblick: sha256:63ca15fc4a447661
+    sec-03-02-kaloi-limenes-und-die-bunkerstation: sha256:a0b6eab948bff2a0
+    sec-04-01-ueberblick: sha256:0877c2f992623e17
+    sec-04-02-chrissi-und-koufonisi: sha256:a90f0aa2fd297e13
+    sec-05-01-ueberblick: sha256:8307f428859d6c67
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-offene-westkueste
+  - sec-02-01-ueberblick
+  - sec-02-02-loutro-und-sfakia
+  - sec-03-01-ueberblick
+  - sec-03-02-kaloi-limenes-und-die-bunkerstation
+  - sec-04-01-ueberblick
+  - sec-04-02-chrissi-und-koufonisi
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 605bc20215eae8fa3cc244de5b836c8b664c44d0
+  digests:
+    sec-01-01-ueberblick: sha256:1b1e3d17d5dcd18c
+    sec-01-02-offene-westkueste: sha256:0afab1ca96d56b03
+    sec-02-01-ueberblick: sha256:026d81df8ed2d45b
+    sec-02-02-loutro-und-sfakia: sha256:751d5320b32faf3b
+    sec-03-01-ueberblick: sha256:63ca15fc4a447661
+    sec-03-02-kaloi-limenes-und-die-bunkerstation: sha256:a0b6eab948bff2a0
+    sec-04-01-ueberblick: sha256:0877c2f992623e17
+    sec-04-02-chrissi-und-koufonisi: sha256:a90f0aa2fd297e13
+    sec-05-01-ueberblick: sha256:8307f428859d6c67
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-offene-westkueste
+  - sec-02-01-ueberblick
+  - sec-02-02-loutro-und-sfakia
+  - sec-03-01-ueberblick
+  - sec-03-02-kaloi-limenes-und-die-bunkerstation
+  - sec-04-01-ueberblick
+  - sec-04-02-chrissi-und-koufonisi
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '16:56'
+  commit: 605bc20215eae8fa3cc244de5b836c8b664c44d0
+  digests:
+    sec-01-01-ueberblick: sha256:1b1e3d17d5dcd18c
+    sec-01-02-offene-westkueste: sha256:0afab1ca96d56b03
+    sec-02-01-ueberblick: sha256:026d81df8ed2d45b
+    sec-02-02-loutro-und-sfakia: sha256:751d5320b32faf3b
+    sec-03-01-ueberblick: sha256:63ca15fc4a447661
+    sec-03-02-kaloi-limenes-und-die-bunkerstation: sha256:a0b6eab948bff2a0
+    sec-04-01-ueberblick: sha256:0877c2f992623e17
+    sec-04-02-chrissi-und-koufonisi: sha256:a90f0aa2fd297e13
+    sec-05-01-ueberblick: sha256:8307f428859d6c67
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

@@ -2,11 +2,11 @@
 id: sec-04-02-chrissi-und-koufonisi
 number: '4.2'
 title: Chrissi und Koufonisi
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Chrissi und Koufonisi
 

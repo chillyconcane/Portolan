@@ -2,11 +2,11 @@
 id: sec-02-02-loutro-und-sfakia
 number: '2.2'
 title: Loutro und Sfakia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Loutro und Sfakia
 
