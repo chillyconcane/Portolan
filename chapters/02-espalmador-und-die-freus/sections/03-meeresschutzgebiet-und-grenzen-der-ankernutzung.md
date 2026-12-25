@@ -2,11 +2,11 @@
 id: sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
 number: '2.3'
 title: Meeresschutzgebiet und Grenzen der Ankernutzung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Meeresschutzgebiet und Grenzen der Ankernutzung
 

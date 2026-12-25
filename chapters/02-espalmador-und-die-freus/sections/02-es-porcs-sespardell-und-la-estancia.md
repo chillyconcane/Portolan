@@ -2,11 +2,11 @@
 id: sec-02-02-es-porcs-sespardell-und-la-estancia
 number: '2.2'
 title: Es Porcs, s’Espardell und La Estancia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Es Porcs, s’Espardell und La Estancia
 

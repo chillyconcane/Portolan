@@ -2,11 +2,11 @@
 id: sec-03-03-la-mola-und-die-ostspitze
 number: '3.3'
 title: La Mola und die Ostspitze
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 La Mola und die Ostspitze
 

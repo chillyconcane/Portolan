@@ -2,11 +2,11 @@
 id: sec-01-03-cala-sabina-und-ensenada-del-cabrito
 number: '1.3'
 title: Cala Sabina und Ensenada del Cabrito
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Cala Sabina und Ensenada del Cabrito
 

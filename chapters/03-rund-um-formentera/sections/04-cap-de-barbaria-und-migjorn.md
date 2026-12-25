@@ -2,11 +2,11 @@
 id: sec-03-04-cap-de-barbaria-und-migjorn
 number: '3.4'
 title: Cap de Barbaria und Migjorn
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.4 Cap de Barbaria und Migjorn
 

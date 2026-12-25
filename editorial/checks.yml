@@ -1,0 +1,102 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-getrennte-ein-und-ausfahrtsbereiche
+  - sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  - sec-02-01-ueberblick
+  - sec-02-02-es-porcs-sespardell-und-la-estancia
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  - sec-03-01-ueberblick
+  - sec-03-02-punta-prima-es-pujols-und-tramuntana
+  - sec-03-03-la-mola-und-die-ostspitze
+  - sec-03-04-cap-de-barbaria-und-migjorn
+  - sec-03-05-vorgelagerte-baenke
+  date: '2026-12-25'
+  result: passed
+  time: '14:44'
+  commit: 40156459477ea48cc7256c1081a0dcb976daa656
+  digests:
+    sec-01-01-ueberblick: sha256:a6872cf4a29c4652
+    sec-01-02-getrennte-ein-und-ausfahrtsbereiche: sha256:d0f31111343c7f76
+    sec-01-03-cala-sabina-und-ensenada-del-cabrito: sha256:c843c321edf26e37
+    sec-02-01-ueberblick: sha256:e1e06c34cb8748f3
+    sec-02-02-es-porcs-sespardell-und-la-estancia: sha256:5e0f6e7f0a53cb92
+    sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung: sha256:7d780530a1156b1a
+    sec-03-01-ueberblick: sha256:8a83918ffd385903
+    sec-03-02-punta-prima-es-pujols-und-tramuntana: sha256:abc26461030879d5
+    sec-03-03-la-mola-und-die-ostspitze: sha256:10a596117284a061
+    sec-03-04-cap-de-barbaria-und-migjorn: sha256:4fdf76e75f7bb302
+    sec-03-05-vorgelagerte-baenke: sha256:c55f13b5cdd4ebe5
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-getrennte-ein-und-ausfahrtsbereiche
+  - sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  - sec-02-01-ueberblick
+  - sec-02-02-es-porcs-sespardell-und-la-estancia
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  - sec-03-01-ueberblick
+  - sec-03-02-punta-prima-es-pujols-und-tramuntana
+  - sec-03-03-la-mola-und-die-ostspitze
+  - sec-03-04-cap-de-barbaria-und-migjorn
+  - sec-03-05-vorgelagerte-baenke
+  date: '2026-12-25'
+  result: passed
+  time: '14:44'
+  commit: 40156459477ea48cc7256c1081a0dcb976daa656
+  digests:
+    sec-01-01-ueberblick: sha256:a6872cf4a29c4652
+    sec-01-02-getrennte-ein-und-ausfahrtsbereiche: sha256:d0f31111343c7f76
+    sec-01-03-cala-sabina-und-ensenada-del-cabrito: sha256:c843c321edf26e37
+    sec-02-01-ueberblick: sha256:e1e06c34cb8748f3
+    sec-02-02-es-porcs-sespardell-und-la-estancia: sha256:5e0f6e7f0a53cb92
+    sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung: sha256:7d780530a1156b1a
+    sec-03-01-ueberblick: sha256:8a83918ffd385903
+    sec-03-02-punta-prima-es-pujols-und-tramuntana: sha256:abc26461030879d5
+    sec-03-03-la-mola-und-die-ostspitze: sha256:10a596117284a061
+    sec-03-04-cap-de-barbaria-und-migjorn: sha256:4fdf76e75f7bb302
+    sec-03-05-vorgelagerte-baenke: sha256:c55f13b5cdd4ebe5
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-getrennte-ein-und-ausfahrtsbereiche
+  - sec-01-03-cala-sabina-und-ensenada-del-cabrito
+  - sec-02-01-ueberblick
+  - sec-02-02-es-porcs-sespardell-und-la-estancia
+  - sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung
+  - sec-03-01-ueberblick
+  - sec-03-02-punta-prima-es-pujols-und-tramuntana
+  - sec-03-03-la-mola-und-die-ostspitze
+  - sec-03-04-cap-de-barbaria-und-migjorn
+  - sec-03-05-vorgelagerte-baenke
+  date: '2026-12-25'
+  result: passed
+  time: '14:44'
+  commit: 40156459477ea48cc7256c1081a0dcb976daa656
+  digests:
+    sec-01-01-ueberblick: sha256:a6872cf4a29c4652
+    sec-01-02-getrennte-ein-und-ausfahrtsbereiche: sha256:d0f31111343c7f76
+    sec-01-03-cala-sabina-und-ensenada-del-cabrito: sha256:c843c321edf26e37
+    sec-02-01-ueberblick: sha256:e1e06c34cb8748f3
+    sec-02-02-es-porcs-sespardell-und-la-estancia: sha256:5e0f6e7f0a53cb92
+    sec-02-03-meeresschutzgebiet-und-grenzen-der-ankernutzung: sha256:7d780530a1156b1a
+    sec-03-01-ueberblick: sha256:8a83918ffd385903
+    sec-03-02-punta-prima-es-pujols-und-tramuntana: sha256:abc26461030879d5
+    sec-03-03-la-mola-und-die-ostspitze: sha256:10a596117284a061
+    sec-03-04-cap-de-barbaria-und-migjorn: sha256:4fdf76e75f7bb302
+    sec-03-05-vorgelagerte-baenke: sha256:c55f13b5cdd4ebe5
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

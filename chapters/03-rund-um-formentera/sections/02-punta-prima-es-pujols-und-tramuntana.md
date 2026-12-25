@@ -2,11 +2,11 @@
 id: sec-03-02-punta-prima-es-pujols-und-tramuntana
 number: '3.2'
 title: Punta Prima, es Pujols und Tramuntana
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Punta Prima, es Pujols und Tramuntana
 

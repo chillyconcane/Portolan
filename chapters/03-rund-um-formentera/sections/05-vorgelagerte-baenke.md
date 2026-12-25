@@ -2,11 +2,11 @@
 id: sec-03-05-vorgelagerte-baenke
 number: '3.5'
 title: Vorgelagerte Bänke
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.5 Vorgelagerte Bänke
 

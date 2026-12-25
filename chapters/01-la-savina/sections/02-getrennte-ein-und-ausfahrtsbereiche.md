@@ -2,11 +2,11 @@
 id: sec-01-02-getrennte-ein-und-ausfahrtsbereiche
 number: '1.2'
 title: Getrennte Ein- und Ausfahrtsbereiche
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Getrennte Ein- und Ausfahrtsbereiche
 
