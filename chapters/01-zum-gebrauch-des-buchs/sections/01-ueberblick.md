@@ -17,7 +17,7 @@ Umfang und Reihenfolge der Serie Türkische Ägäis erklären und die Grenzen zu
 
 ## Kurzbeschreibung
 
-Türkische Ägäisküste von Bozburun bis zum Golf von Saros in sechs Revierbänden von Süden nach Norden; griechische Inseln in Südägäis und Nordägäis, Lykien und Zypern in eigener Serie; Dardanellen und Marmarameer nicht beschrieben.
+Türkische Ägäisküste von Bozburun bis zum Golf von Saros in sechs Revierbänden von Süden nach Norden; griechische Inseln in Südägäis und Nordägäis, Lykien und Zypern in eigener Serie; Dardanellen und Marmarameer nicht Gegenstand des Bandes.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

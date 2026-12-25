@@ -27,4 +27,4 @@ Tidenhub gering und für Yachten kaum von Belang; Wind wirkt stärker auf den Wa
 
 ## Manuskript
 
-Der Tidenhub ist in diesem Revier gering und für die Navigation von Yachten kaum von Belang. Wind wirkt stärker auf den Wasserstand als die Gezeit. Für İzmir nennt die NGA einen Tidenhub von etwa 0,8 m bei Springzeit und 0,1 m bei Nippzeit; Südwind kann den Wasserstand dort um bis zu 1,1 m anheben, Nordwind ihn um denselben Betrag senken. Für die übrigen Golfe sind keine Zahlen belegt.
+Der Tidenhub ist in diesem Revier gering und für die Navigation von Yachten kaum von Belang. Wind wirkt stärker auf den Wasserstand als die Gezeit. Für İzmir beträgt der Tidenhub etwa 0,8 m bei Springzeit und 0,1 m bei Nippzeit; Südwind kann den Wasserstand dort um bis zu 1,1 m anheben, Nordwind ihn um denselben Betrag senken. Für die übrigen Golfe sind keine Zahlen belegt.

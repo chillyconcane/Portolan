@@ -33,9 +33,9 @@ Einige markante Landfallfeuer (Stand 2025):
 
 | Feuer | Lage | Kennung | Höhe | Tragweite |
 |---|---|---|---|---|
-| Mehmetçik Burnu | Nordseite Einfahrt Dardanellen | Fl WR 5s | 50 m | W 19 sm, R 12 sm |
-| Kumkale Burnu | Südseite Einfahrt Dardanellen | Fl(2) W 10s | 16 m | 18 sm |
-| Baba Burnu | Westspitze Anatoliens | Fl(4) W 20s | 32 m | 18 sm |
-| Teke Burnu | Westeinfahrt Golf von Sığacık | Fl(3) W 15s | 38 m | 8 sm |
+| Mehmetçik Burnu | Nordseite Einfahrt Dardanellen | Fl.WR 5 s | 50 m | W 19 sm, R 12 sm |
+| Kumkale Burnu | Südseite Einfahrt Dardanellen | Fl(2)W 10 s | 16 m | 18 sm |
+| Baba Burnu | Westspitze Anatoliens | Fl(4)W 20 s | 32 m | 18 sm |
+| Teke Burnu | Westeinfahrt Golf von Sığacık | Fl(3)W 15 s | 38 m | 8 sm |
 
 Die Feuer der Häfen und Kaps stehen in den Revierbänden.
