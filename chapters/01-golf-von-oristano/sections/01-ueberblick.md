@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Oristano und der Handelshafen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Oristano und der Handelshafen
 
@@ -46,7 +46,7 @@ Landmarken in der Ansteuerung sind der 795 m hohe, zweigipflige Monte Sa Trebina
 
 ### Torre Grande
 
-Die Torre Grande (Gran Torre), 4,7 sm nordöstlich von Capo San Marco, ist ein großer, 15 m hoher Turm zwischen Häusern und trägt ein Feuer. Kleine Fahrzeuge ankern etwa 0,6 sm vor der Küste südsüdwestlich des Turms auf 6 m.
+Die Torre Grande (Gran Torre), 4,7 sm nordöstlich von Capo San Marco, ist ein großer, 15 m hoher Turm zwischen Häusern und trägt ein Feuer. Kleine Fahrzeuge ankern etwa 0,6 sm vor der Küste südsüdwestlich des Turms auf 6 m. Den Sportboothafen Porto Turistico Torre Grande verzeichnet OpenStreetMap um 39°54,3′N 8°29,5′E (Übersichtspunkt).
 
 Drei Piers liegen südöstlich davon. Der Pontile Merci, 0,9 sm südöstlich des Turms, reicht 180 m nach Südwest; sein rechteckiger Kopf hat 6,9 m. Der Pontile Perlite dicht südöstlich reicht 135 m nach Westsüdwest und hat einen 37 m langen T-Kopf mit 6,7 m. Der Pontile SIPSA dicht südöstlich davon reicht 180 m nach Westsüdwest; sein Kopf mit Rohöl-Leitungen hat 7 bis 8 m.
 
@@ -54,7 +54,7 @@ Drei Piers liegen südöstlich davon. Der Pontile Merci, 0,9 sm südöstlich des
 
 Der Hafen Oristano liegt 3 sm südöstlich der Torre Grande. Eine Mole schützt die Einfahrt; ein 200 m breites, 1982 auf 13 m gebaggertes Fahrwasser führt von einer tiefen Fläche im Golf nach Südost hinein. Eine Leuchttonne etwa 1,2 sm südsüdwestlich der Torre Grande bezeichnet die Ansteuerung, eine Richtfeuerlinie das Fahrwasser. Außen- und Innenbecken haben 12 m. Die Banchina Sottoflutto bietet 308 m mit 11 m, der Molo Sottoflutto 120 m mit 9,5 m, die Banchine Riva Est und Riva Nord je 520 m und die Banchina Martini 360 m, alle mit 11 m. Der Hafen nimmt Fahrzeuge bis 60.000 tdw, 300 m Länge und 11,7 m Tiefgang auf. Die Tiefen ändern sich; aktuelle Werte erfragt man bei der Hafenbehörde.
 
-Die Lagune von San Giusti ist über einen Kanal mit dem Hafen verbunden: Bei hohem Wasserstand läuft der Strom zum Hafen, bei niedrigem vom Hafen weg.
+Die Lagune von Santa Giusta ist über einen Kanal mit dem Hafen verbunden: Bei hohem Wasserstand läuft der Strom zum Hafen, bei niedrigem vom Hafen weg.
 
 #### Lotsen und Ankern
 

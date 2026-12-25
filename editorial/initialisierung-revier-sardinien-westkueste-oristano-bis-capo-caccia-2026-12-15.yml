@@ -6,16 +6,21 @@ befunde:
   schweregrad: gering
   befund: Marina Oristano (Torre Grande) und Yachtliegeplätze nicht beschrieben; Feuer der Torre Grande ohne eindeutige Zuordnung
     in Pub. 113; Ankertabelle Oristano in der Quelle zerstört.
-  richtung: 'Hafen- und Feuerangaben mit italienischer Feuerliste und Hafenhandbuch ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt für Oristano nur Nr. 8344 (Fl R 5s, 39°51,9′N 8°32,6′E); ob dies das Feuer der Torre Grande ist, geht aus der Quelle nicht hervor. Marina und Ankertabelle liegen in keiner vorhandenen Quelle vor.'
+  richtung: 'Hafen- und Feuerangaben mit italienischer Feuerliste und Hafenhandbuch ergänzen. Entschieden 24.12.2026 (Peter,
+    Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt für Oristano nur Nr. 8344 (Fl R 5s, 39°51,9′N 8°32,6′E);
+    ob dies das Feuer der Torre Grande ist, geht aus der Quelle nicht hervor. Marina und Ankertabelle liegen in keiner vorhandenen
+    Quelle vor.'
   status: entschieden
 - id: b-002
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Yachthäfen Alghero und Fertilia ohne Liegeplatz-, Tiefen- und Funkangaben.
-  richtung: 'Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025) enthält keine Liegeplatz-, Tiefen- und Funkangaben für die Yachthäfen Alghero und Fertilia; eine andere amtliche Quelle liegt nicht vor.'
+  richtung: 'Hafenangaben aus Hafenhandbuch oder Betreiberseiten ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11):
+    Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (2025) enthält keine Liegeplatz-, Tiefen- und Funkangaben für die Yachthäfen
+    Alghero und Fertilia; eine andere amtliche Quelle liegt nicht vor.'
   status: entschieden
 - id: b-003
   abschnitt: sec-05-01-ueberblick
@@ -23,13 +28,19 @@ befunde:
   schweregrad: wesentlich
   befund: Zonen und Regeln des Meeresschutzgebiets Capo Caccia – Isola Piana für Sportboote nicht beschrieben.
   richtung: Zonenkarte und Reglement des AMP einarbeiten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Zonen nach idese.cultura.gov.it (Zone A Punta Sant''Antonio–Cala Porto Agre und Westteil der Isola Piana, B Punta delle Gessiere–Cala del Bollo und Punta del Cerchio–Capo Galera, C Bucht von Porto Conte) und Betreiberseiten (Geschwindigkeiten, Ankern auf Sand oder, wo im Disciplinare angegeben, auf Fels, nicht auf Posidonia). Nicht ermittelt: Disciplinare der Verwaltung im Wortlaut.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 5.1: Zonen, Geschwindigkeiten, Genehmigungspflicht für Ankern und Bojen und 3-kn-Regel an den Steilwänden
+    nach Disciplinare 2026 (Grundlagenband 6.1) in einer Darstellung. Vorher: Q7/E12 24.12.2026: Zonen nach idese.cultura.gov.it
+    (Zone A Punta Sant''Antonio–Cala Porto Agre und Westteil der Isola Piana, B Punta delle Gessiere–Cala del Bollo und Punta
+    del Cerchio–Capo Galera, C Bucht von Porto Conte) und Betreiberseiten (Geschwindigkeiten, Ankern auf Sand oder, wo im
+    Disciplinare angegeben, auf Fels, nicht auf Posidonia). Nicht ermittelt: Disciplinare der Verwaltung im Wortlaut.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: Zuordnung der Molenfeuer Nr. 8308/8309 zu Bosa nach Position (in Pub. 113 unter Porto Alghero geführt); Marina Bosa
     ohne Daten.
-  richtung: 'Feuer und Marina Bosa gegen Seekarte und Hafenhandbuch prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  richtung: 'Feuer und Marina Bosa gegen Seekarte und Hafenhandbuch prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7):
+    OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht
+    gegen Seekarte geprüft); Befund geschlossen.'
   status: entschieden

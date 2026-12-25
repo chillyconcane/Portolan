@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Alghero und seine westoffene Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Alghero und seine westoffene Reede
 
@@ -44,7 +44,7 @@ Etwa 0,7 sm westlich des Isolotto della Maddalena ankert man auf 20 m über Sand
 
 ### Alghero
 
-Die Stadt steht auf einem kleinen, felsigen Vorsprung innerhalb mittelalterlicher Mauern. Zwei Wellenbrecher schützen den kleinen Hafen; er ist Fahrzeugen bis 70 m Länge und 4 m Tiefgang zugänglich. Lotsen sind nicht Pflicht, aber verfügbar; Ortslotsen erreicht man über UKW-Kanal 16 oder per E-Mail, die Hafenbehörde über UKW-Kanal 11 und 16. Drei Ankergebiete sind ausgewiesen: A auf 40°34,0′N 8°17,5′E, B auf 40°33,7′N 8°17,7′E und C auf 40°34,3′N 8°16,7′E.
+Die Stadt steht auf einem kleinen, felsigen Vorsprung innerhalb mittelalterlicher Mauern. Zwei Wellenbrecher schützen den kleinen Hafen; er ist Fahrzeugen bis 70 m Länge und 4 m Tiefgang zugänglich. Lotsen sind nicht Pflicht, aber verfügbar; Ortslotsen erreicht man über UKW-Kanal 16 oder per E-Mail, die Hafenbehörde über UKW-Kanal 11 und 16. Für Yachten verzeichnet OpenStreetMap im Hafen mehrere Anlagen, darunter die Marina di Sant'Elmo, Acquatica, Mar de Plata und die Stege von Yacht Club und Club Nautico Alghero (um 40°33,7′N 8°18,7′E, Übersichtspunkt); Gastplätze, Tiefen und UKW-Kanäle sind nicht belegt (Stand 12/2026). Drei Ankergebiete sind ausgewiesen: A auf 40°34,0′N 8°17,5′E, B auf 40°33,7′N 8°17,7′E und C auf 40°34,3′N 8°16,7′E.
 
 #### Feuer
 
@@ -52,4 +52,4 @@ Feuer (alle Stand 2025): Isolotto della Maddalena Fl R 5s, Feuerhöhe 10 m, Trag
 
 ### Fertilia
 
-Die kleine Stadt Fertilia, 2,5 sm nordöstlich von Capo Galera, hat einen auffälligen Kirchturm; vor ihr liegt ein kleiner, flacher Hafen. Ein eigenes Feuer ist für ihn nicht verzeichnet, belastbare Tiefenangaben fehlen; wer einläuft, tut es langsam und mit dem Lot.
+Die kleine Stadt Fertilia, 2,5 sm nordöstlich von Capo Galera, hat einen auffälligen Kirchturm; vor ihr liegt ein kleiner, flacher Hafen. Ein eigenes Feuer ist für ihn nicht verzeichnet, Tiefen sind nicht belegt (Stand 12/2026); wer einläuft, tut es langsam und mit dem Lot. OpenStreetMap verzeichnet ihn als Marina di Fertilia (um 40°35,5′N 8°17,2′E, Übersichtspunkt).

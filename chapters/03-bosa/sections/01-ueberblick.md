@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Bosa und die Temo-Mündung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Bosa und die Temo-Mündung
 
@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Die 15 m hohe Isola Rossa liegt dicht vor der südlichen Mündungsspitze des Fiume Temo und ist durch einen Damm mit ihr verbunden; auf ihrem Gipfel steht ein großer, auffälliger Turm. Von der Südspitze der Insel reicht ein kleiner Wellenbrecher nach Südsüdost, von ihrer Ostseite ein Pier mit 4 m am Kopf. Etwa 0,2 sm nordwestlich der Insel ankert man auf 16 m; der Platz ist offen.
 
-Bosa Marina liegt dicht nordöstlich der Isola Rossa am Südufer des Temo. Etwa 1 sm südlich des Ortes stehen mehrere auffällige Hotelbauten. Vor dem Ort liegt ein 115 m langer Kai mit 3 m; in der Nähe gibt es eine große Marina und einen Hafen für kleine Fahrzeuge.
+Bosa Marina liegt dicht nordöstlich der Isola Rossa am Südufer des Temo. Etwa 1 sm südlich des Ortes stehen mehrere auffällige Hotelbauten. Vor dem Ort liegt ein 115 m langer Kai mit 3 m. Für Sportboote verzeichnet OpenStreetMap den Porto di Bosa in der Temo-Mündung (um 40°17,7′N 8°28,8′E) und den Porticciolo di Bosa Marina (Übersichtspunkte); Liegeplätze und Tiefen sind nicht belegt (Stand 12/2026).
 
 #### Feuer
 
