@@ -338,3 +338,4 @@ cover:
   image_mode: finished
 plugins:
   erinnerung: {}
+  guide: {}
