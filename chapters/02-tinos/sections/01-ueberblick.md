@@ -32,7 +32,7 @@ Kap Livada Feuer: Fl W 15s, 41 m, 7 sm (Stand 2025).
 
 ### Tinos-Stadt
 
-Tinos-Stadt (37°32′N 25°10′E) liegt an der Südwestseite der Insel; dicht nördlich steht eine auffällige Kirche. Den kleinen Hafen schützen zwei Wellenbrecher. Er hat viele Plätze für kleine Fahrzeuge und Yachten, der 180 m lange Hauptkai mit 5 bis 10 m dient Küstenschiffen. Vor dem Hafen wird nicht geankert; im Notfall macht man auf 30 bis 35 m über Sand etwa 300 m SSW des Kopfs des Südwellenbrechers fest. Südwestlich des Hafens liegt ein Betriebsgebiet für Wasserflugzeuge, das in der Karte steht. Gastplätze und Betreiber im Hafen sind hier noch nicht beschrieben.
+Tinos-Stadt (37°32′N 25°10′E) liegt an der Südwestseite der Insel; dicht nördlich steht eine auffällige Kirche. Den kleinen Hafen schützen zwei Wellenbrecher. Er hat viele Plätze für kleine Fahrzeuge und Yachten, der 180 m lange Hauptkai mit 5 bis 10 m dient Küstenschiffen. Vor dem Hafen wird nicht geankert; im Notfall ankert man auf 30 bis 35 m über Sand etwa 300 m SSW des Kopfs des Südwellenbrechers. Südwestlich des Hafens liegt ein Betriebsgebiet für Wasserflugzeuge, das in der Karte steht. Gastplätze und Betreiber im Hafen sind nicht belegt (Stand 12/2026).
 
 Nordmole, Kopf Feuer: Fl R 3s, 10 m, 7 sm. Nordsteg, Kopf Feuer: Fl R 2s, 9 m, 3 sm (Stand 2025).
 

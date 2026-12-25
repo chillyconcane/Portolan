@@ -26,7 +26,7 @@ Ornos mit Ankerplatz 6 bis 12 m und Nordwind über die Landenge; Agia Anna mit 1
 
 ### Ornos
 
-Die Bucht Ornos schneidet in den Westteil der Südküste von Mykonos ein; ihr Scheitel ist vom Scheitel der Bucht Korfos nur durch eine niedrige Sandlandenge getrennt, über die der Nordwind kräftig weht. Kleine Fahrzeuge ankern nahe dem Scheitel auf 6 bis 12 m mit gutem Halt; Ortskenntnis wird empfohlen. Liegeplätze an Land sind hier noch nicht beschrieben.
+Die Bucht Ornos schneidet in den Westteil der Südküste von Mykonos ein; ihr Scheitel ist vom Scheitel der Bucht Korfos nur durch eine niedrige Sandlandenge getrennt, über die der Nordwind kräftig weht. Kleine Fahrzeuge ankern nahe dem Scheitel auf 6 bis 12 m mit gutem Halt; Ortskenntnis wird empfohlen. Liegeplätze an Land sind nicht belegt (Stand 12/2026).
 
 ### Agia Anna
 

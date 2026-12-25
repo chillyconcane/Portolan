@@ -42,6 +42,6 @@ Kap Agios Kosmas Feuer: Fl W 3s, 68 m, 7 sm. Agia Ekaterini Feuer: Fl W 2s, 14 m
 
 ### Andros-Stadt
 
-Die Bucht Kastro liegt 5 sm NW von Kap Agios Kosmas und wird von einer schmalen Landzunge, die 0,3 sm vom Scheitel nach NE vorspringt, in zwei Teile geteilt. Auf dieser Landzunge steht Andros-Stadt (Chora). Dicht NE ihres Endes liegt das Inselchen Tourlitis mit Feuer auf einer Felsbank. Im Nordwestteil, dem Hafen Kastro, läuft eine 230 m lange Mole vom Nordufer nach SE; an ihr liegen kleine Fahrzeuge. Etwa 250 m südlich des Molenkopfs wird auf 10 bis 20 m geankert. Paraporti, der Südostteil der Bucht, wird selten genutzt. Liegeplätze für Yachten an der Mole sind hier noch nicht beschrieben.
+Die Bucht Kastro liegt 5 sm NW von Kap Agios Kosmas und wird von einer schmalen Landzunge, die 0,3 sm vom Scheitel nach NE vorspringt, in zwei Teile geteilt. Auf dieser Landzunge steht Andros-Stadt (Chora). Dicht NE ihres Endes liegt das Inselchen Tourlitis mit Feuer auf einer Felsbank. Im Nordwestteil, dem Hafen Kastro, läuft eine 230 m lange Mole vom Nordufer nach SE; an ihr liegen kleine Fahrzeuge. Etwa 250 m südlich des Molenkopfs wird auf 10 bis 20 m geankert. Paraporti, der Südostteil der Bucht, wird selten genutzt. Liegeplätze für Yachten an der Mole sind nicht belegt (Stand 12/2026).
 
 Tourlitis Feuer: Fl(2) W 15s, 19 m, 6 sm. Molenkopf Feuer: Fl G 2s, 8 m, 3 sm (Stand 2025).
