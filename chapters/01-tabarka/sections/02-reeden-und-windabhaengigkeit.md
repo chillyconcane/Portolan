@@ -24,6 +24,8 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 7.26, S. 137. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Grundlagenangaben gegen Pub. 131 Abschn. 7.26 geprüft (Befund b-001 aus dem 12.12.). Keine Freigabe.
+
 ## Manuskript
 
 ### Reeden von Tabarka
@@ -45,7 +47,3 @@ Der felsige Hügel steht 3 sm östlich von Tabarka. An seinem Nordosthang stehen
 #### Berge im Hinterland
 
 Djebel Adissa (889 m) und Djebel Bir (1.019 m) stehen 13 sm südlich und 11,5 sm südsüdöstlich von Cap Roux. Beide sind auffällig.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

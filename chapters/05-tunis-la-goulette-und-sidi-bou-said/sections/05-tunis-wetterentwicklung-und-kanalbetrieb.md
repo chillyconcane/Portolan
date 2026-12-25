@@ -26,9 +26,11 @@ NGA Pub. 131, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschnitte 7.25–7.2
 
 **Ausbau 25.12.2026 (A5.3):** Abschnitt um Gewitter, Hitze und Lotsenfunk ergänzt, eigenständig formuliert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.10, 8.11; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), S. 442–443, PDF-S. 454–455. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Struktur: Überschrift „Lac de Tunis“ passte nicht zum Inhalt (Wetter und Lotsen) und wurde in „Wetter bei Tunis“ geändert, „Lotsen“ als eigener Unterabschnitt. Keine Freigabe.
+
 ## Manuskript
 
-### Lac de Tunis
+### Wetter bei Tunis
 
 #### Wetterumschlag
 
@@ -36,6 +38,6 @@ Bildet sich in den Bergen südlich von Tunis ein Tief, wird es auf der Reede mei
 
 Gewitter bringt vor allem der Herbst; im Oktober zählt Tunis im Mittel vier Gewittertage. Im Sommer kann der Wüstenwind große Hitze an die Küste tragen: In Tunis wurden im Juli, in Bizerte im August je 47,8 °C gemessen, der höchste bekannte Wert im Mittelmeerraum.
 
-#### Lotsen
+### Lotsen
 
 Für den Canal de Tunis und den Hafen Tunis ist ein Lotse vorgeschrieben. Lotsenübernahme und Meldung laufen wie in La Goulette. Während der Kanalfahrt hält man Hörwache auf UKW-Kanal 10. Die Lotsen sind auf UKW-Kanal 9, 10 und 16 sowie auf 2182 kHz erreichbar, die Schlepper auf UKW-Kanal 9 (Stand 2025). Kanalmaße und Becken beschreibt Abschnitt 5.4, die Hafenkontakte Abschnitt 5.3.
