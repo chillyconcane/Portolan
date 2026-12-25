@@ -131,3 +131,42 @@ checks:
     sec-01-02-scandola-und-die-reservatsgrenzen: sha256:35e649d546a05874
   report: editorial/lektorat-korsika-nordwest-2026-12-24.md
   note: Q2.4 Nachlektorat nach b-001/b-002
+- id: pr-008
+  kind: structure
+  scope:
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: 5f52739124f17cf53e0cf3b7c162e0331119e6be
+  digests:
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:1145b0535bfd60b6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-009
+  kind: language
+  scope:
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: 5f52739124f17cf53e0cf3b7c162e0331119e6be
+  digests:
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:1145b0535bfd60b6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-010
+  kind: proofreading
+  scope:
+  - sec-01-02-scandola-und-die-reservatsgrenzen
+  date: '2026-12-25'
+  result: passed
+  time: '20:30'
+  commit: 5f52739124f17cf53e0cf3b7c162e0331119e6be
+  digests:
+    sec-01-02-scandola-und-die-reservatsgrenzen: sha256:1145b0535bfd60b6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
