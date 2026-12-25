@@ -443,3 +443,52 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-nga-pub140-2025
+  type: book
+  title: 'Sailing Directions (Planning Guide), Pub. 140: North Atlantic Ocean and Adjacent Seas'
+  author:
+  - literal: National Geospatial-Intelligence Agency
+  edition: '18'
+  issued:
+    date-parts:
+    - - 2025
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  publisher: National Geospatial-Intelligence Agency
+  publisher-place: Springfield, Virginia
+  URL: https://msi.nga.mil/Publications/SDPlanning
+  note: 18. Auflage 2025, Abgleichsfassung Stand 24.09.2026. Ausgewertet Landeskapitel Griechenland (S. 318–327) und Klimatologie Mittelmeer (S. 439–445) im Ausbau 25.12.2026 (A9.3).
+  gw:
+    kind: book
+    license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-web-hafenfonds-syros-tarife
+  type: webpage
+  title: Κανονισμοί – Τιμολόγια (Tarife des Hafenfonds Syros)
+  author:
+  - literal: Δημοτικό Λιμενικό Ταμείο Σύρου
+  URL: https://www.portofsyros.gr/about/prices/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Liegegebühren nach gemeinsamer Ministerialentscheidung 8122.1/29/2014 (ΦΕΚ 2032/Β/25.07.2014), geändert durch 3113.11/48682/21 (ΦΕΚ 3013/Β/08.07.2021); gleiches Schema bei den Hafenfonds Chios, Nafplio und Malevizi.
+  gw:
+    kind: web
+- id: src-web-toernfinder-chania-2026
+  type: webpage
+  title: 'Chania Harbour: Travel, Berths & Destinations'
+  author:
+  - literal: Törnfinder
+  URL: https://www.toernfinder.de/en/sailing-magazine/harbour-chania-crete
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Nicht amtlich; Strom- und Wasserpreise Hafenfonds Chania, Stand November 2026, nur als Hinweis.
+  gw:
+    kind: web
