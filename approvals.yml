@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: 57cacc556bf33cdb6bec7427747fc7381c7c4ba5
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: content_sha256=2d328b3b4a16a02e7ff483d66dfa5cb227ab373a19a87ed9ea433fee76249a9f
+- kind: section
+  id: sec-01-02-naoussa-und-despotiko
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: content_sha256=b0be12db60cb6b0b2c466dce09935b788547a3386ff76f443c2bfbaebdf2a027
+- kind: chapter
+  id: ch-01-paros-und-antiparos
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: content_sha256=93044df605d5372f2ac8960d1073bee23f6f439c0de1c74287e15c6210f88e65
+- kind: section
+  id: sec-02-02-suedliche-buchten-und-chapman-rock
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: content_sha256=93f458cd18f5e12669db64ef97ce3613ed56ca98ee0e43261266ee2ac6d32ef1
+- kind: chapter
+  id: ch-02-naxos
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: content_sha256=50ab95a7c2e730edb5481fd51a3168c42ad4e953cb6a6176990c5fe3b389bf1e
+- kind: section
+  id: sec-03-02-schinoussa-iraklia-und-donoussa
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: content_sha256=b616f242acd3181cbfeb86597e2e368f7796bc23f6ae4de08ca1dbea30dc1c41
+- kind: chapter
+  id: ch-03-die-kleinen-kykladen
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: content_sha256=b8c99b3adbe7b77b8befba00772964cb4866954258c09194b0a98055c8c42ea2
+- kind: section
+  id: sec-04-02-nikouria-und-aigiali
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: content_sha256=a93c8bc37bff556071808d12e1b64d2e7fa1eb739d0f477872bdf1cbc99aeec6
+- kind: chapter
+  id: ch-04-amorgos
+  action: granted
+  at: '2026-12-25T16:57:54+00:00'
+  by: chat
+  commit: 99e81d74253f76060d91f4d964fa78e8939e6f76
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

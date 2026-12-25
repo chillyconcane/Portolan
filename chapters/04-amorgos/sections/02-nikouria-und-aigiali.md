@@ -2,11 +2,11 @@
 id: sec-04-02-nikouria-und-aigiali
 number: '4.2'
 title: Nikouria und Aigiali
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Nikouria und Aigiali
 

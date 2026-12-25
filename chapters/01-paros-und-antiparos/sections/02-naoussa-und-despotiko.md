@@ -2,11 +2,11 @@
 id: sec-01-02-naoussa-und-despotiko
 number: '1.2'
 title: Naoussa und Despotiko
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Naoussa und Despotiko
 

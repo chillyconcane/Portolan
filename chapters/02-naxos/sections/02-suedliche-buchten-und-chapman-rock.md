@@ -2,11 +2,11 @@
 id: sec-02-02-suedliche-buchten-und-chapman-rock
 number: '2.2'
 title: Südliche Buchten und Chapman Rock
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Südliche Buchten und Chapman Rock
 

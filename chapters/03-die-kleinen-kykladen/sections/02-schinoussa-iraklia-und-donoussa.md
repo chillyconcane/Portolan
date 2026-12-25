@@ -2,11 +2,11 @@
 id: sec-03-02-schinoussa-iraklia-und-donoussa
 number: '3.2'
 title: Schinoussa, Iraklia und Donoussa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Schinoussa, Iraklia und Donoussa
 
