@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Lampedusa, Linosa und Lampione
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Lampedusa, Linosa und Lampione
 
@@ -26,9 +26,11 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Nachlauf 09.12.2026 (Browser):** Disciplinare 2026 der Verwaltung gelesen (`src-decree-amp-pelagie-disciplinare`), Art. 2, 8, 9, 15, 17, 18: Abstand 100 m statt 10 m (Berichtigung), Ankerflächen mit Eckpunkten, Gebühren 2026, Schildkrötenschutz. Im Disciplinare stimmen die Eckpunkte von Cala Pulcino mit denen von Tabaccara überein, vermutlich ein Kopierfehler der Vorlage; deshalb keine Koordinaten im Text. Verordnungen des Hafenamts Lampedusa über das Verordnungsportal: 35/2024 (`src-decree-ucm-lampedusa-ord-35-202`) und 16/2026 (`src-decree-ucm-lampedusa-ord-16-202`) gelesen, 73/2026 nur nach Titel; 15/2009 und 19/2014 sind Bildscans. Zonenkarte nur als Bild, Bildschirmfoto im Browser nicht möglich.
 
+**A.4 25.12.2026:** Feuer gegen Pub. 113 (Nov. 2025) abgeglichen: Punta Favaloro Feuerhöhe 4 m statt 7 m berichtigt (Nr. 10456), sonst keine Abweichung; „über 500 BRZ“ zu „ab 500 BRZ“.
+
 ## Manuskript
 
-Die Pelagischen Inseln (Isole Pelagie) sind drei italienische Inseln vulkanischen Ursprungs südsüdöstlich von Pantelleria: Linosa, Lampione und Lampedusa. Sie liegen bereits auf dem afrikanischen Festlandsockel. Für Handelsschiffe über 500 BRZ (Bruttoraumzahl) ist die Durchfahrt durch die Schutzgebiete der Inseln verboten.
+Die Pelagischen Inseln (Isole Pelagie) sind drei italienische Inseln vulkanischen Ursprungs südsüdöstlich von Pantelleria: Linosa, Lampione und Lampedusa. Sie liegen bereits auf dem afrikanischen Festlandsockel. Für Handelsschiffe ab 500 BRZ (Bruttoraumzahl) ist die Durchfahrt durch die Schutzgebiete der Inseln verboten.
 
 Die Gewässer um alle drei Inseln bilden das Meeresschutzgebiet (Area marina protetta) Isole Pelagie, eingerichtet 2002 und gegliedert in die Zonen A, B und C. Die Verwaltung liegt bei der Gemeinde Lampedusa e Linosa. Was ein Sportboot darf, regelt das Regolamento von 2008. In Zone A ist jedes Befahren verboten, unter Segeln und mit Rudern ebenso wie unter Motor, und damit auch Ankern und Festmachen. In den Zonen B und C sind Segeln, Rudern und Fahren mit Elektroantrieb frei. Unter Motor brauchen Nichtansässige eine Genehmigung der Verwaltung und fahren in Zone B höchstens 5 kn, in Zone C höchstens 10 kn und nur in Verdrängerfahrt. Yachten über 24 m Rumpflänge (navi da diporto) dürfen das Schutzgebiet nicht befahren, Wassermotorräder und Wasserski sind verboten. Vom 1. Juni bis 30. Oktober gilt ein Abstand von mindestens 100 m zur Steilküste und 200 m zu flacher Küste und Badestränden; das Regolamento nannte 10 m, die Verwaltung hat das im Disciplinare 2026 als Druckfehler berichtigt. Die Website der Verwaltung nennt für Zone B 10 kn, das Regolamento 5 kn; maßgeblich ist der Verordnungstext.
 
@@ -46,7 +48,7 @@ Linosa (35°52′N 12°52′E), die nordöstliche Insel der Gruppe, liegt 66 sm 
 
 Auf Punta Beppe Tuccio, der Nordostspitze, steht ein auffälliger weißer Rundturm mit Wohnhaus, 17 m hoch; das Feuer zeigt Fl(4) W 20s, Feuerhöhe 32 m, Tragweite 16 sm. Dicht nordöstlich von Punta Arena Bianca, der Südwestspitze, steht ein zweites Feuer: Fl W 5s, Feuerhöhe 9 m, Tragweite 9 sm (beide Stand 2025).
 
-Bei schlechtem Wetter dürfen Sportboote nach dem Regolamento des Schutzgebiets und nach entsprechender Bekanntgabe des Hafenamts die Anlegestellen Pozzolana und Mannarazza anlaufen. Lage, Tiefen und Liegemöglichkeiten dieser Anlegestellen und des Hafens von Linosa sind für diesen Stand nicht belegt.
+Bei schlechtem Wetter dürfen Sportboote nach dem Regolamento des Schutzgebiets und nach entsprechender Bekanntgabe des Hafenamts die Anlegestellen Pozzolana und Mannarazza anlaufen. Lage, Tiefen und Liegemöglichkeiten dieser Anlegestellen und des Hafens von Linosa sind nicht belegt (Stand 12/2026).
 
 ### Isolotto Lampione
 
@@ -64,12 +66,12 @@ Um die Isola dei Conigli an der Südküste darf in Zone B vom 1. Juni bis 30. Ok
 
 #### Hafen von Lampedusa
 
-Der Ort Lampedusa, Hauptort der Insel, liegt an ihrer Südostseite. Sein Hafen besteht aus drei Buchten, ist nach Süden offen und wird zwischen Punta Guitgia und der 0,2 sm östlich gelegenen Punta Maccaferri angelaufen. Feuer: Punta Guitgia Fl R 3s, Feuerhöhe 14 m, Tragweite 8 sm; Punta Maccaferri Fl G 3s, Feuerhöhe 17 m, Tragweite 8 sm; Kopf des Wellenbrechers an Punta Favaloro Fl R 5s, Feuerhöhe 7 m, Tragweite 7 sm; Molenkopf am Gesundheitsamt F R, Feuerhöhe 7 m, Tragweite 3 sm. Nahe der Einfahrt liegt ein gefährliches Wrack.
+Der Ort Lampedusa, Hauptort der Insel, liegt an ihrer Südostseite. Sein Hafen besteht aus drei Buchten, ist nach Süden offen und wird zwischen Punta Guitgia und der 0,2 sm östlich gelegenen Punta Maccaferri angelaufen. Feuer: Punta Guitgia Fl R 3s, Feuerhöhe 14 m, Tragweite 8 sm; Punta Maccaferri Fl G 3s, Feuerhöhe 17 m, Tragweite 8 sm; Kopf des Wellenbrechers an Punta Favaloro Fl R 5s, Feuerhöhe 4 m, Tragweite 7 sm; Molenkopf am Gesundheitsamt F R, Feuerhöhe 7 m, Tragweite 3 sm. Nahe der Einfahrt liegt ein gefährliches Wrack.
 
-Eine Mole schützt den Innenhafen. Er eignet sich nur für Fahrzeuge unter 30 m Länge und bis 3 m Tiefgang. Kleine Küstenmotorschiffe und Fischereifahrzeuge bis 80 m ankern vor Punta Maccaferri und liegen mit dem Heck zum Land. Vor der Hafeneinfahrt findet sich Ankergrund auf 14 m über Sand und Seegras; ob diese Fläche im Schutzgebiet liegt, ist für diesen Stand nicht geprüft. Der Hafen ist auf UKW-Kanal 14 oder 16 erreichbar.
+Eine Mole schützt den Innenhafen. Er eignet sich nur für Fahrzeuge unter 30 m Länge und bis 3 m Tiefgang. Kleine Küstenmotorschiffe und Fischereifahrzeuge bis 80 m ankern vor Punta Maccaferri und liegen mit dem Heck zum Land. Vor der Hafeneinfahrt findet sich Ankergrund auf 14 m über Sand und Seegras; ob diese Fläche im Schutzgebiet liegt, ist nicht belegt (Stand 12/2026). Der Hafen ist auf UKW-Kanal 14 oder 16 erreichbar.
 
-Fahrzeuge unter fremder Flagge melden sich beim Einlaufen in den Bezirk des Hafenamts Lampedusa (Ufficio Circondariale Marittimo) auf UKW-Kanal 16 mit Registriernummer und Heimathafen, letztem und nächstem Hafen, Art und Menge der Ladung, Name des Schiffsführers und Zahl der Besatzung; beim Verlassen des Bezirks melden sie sich wieder ab. Ob diese Meldepflicht auch für ausländische Sportboote gilt, ist für diesen Stand nicht amtlich bestätigt; im Zweifel melden. Das Hafenamt ist außerdem unter Tel. +39 0922 970141 und uclampedusa@mit.gov.it erreichbar.
+Fahrzeuge unter fremder Flagge melden sich beim Einlaufen in den Bezirk des Hafenamts Lampedusa (Ufficio Circondariale Marittimo) auf UKW-Kanal 16 mit Registriernummer und Heimathafen, letztem und nächstem Hafen, Art und Menge der Ladung, Name des Schiffsführers und Zahl der Besatzung; beim Verlassen des Bezirks melden sie sich wieder ab. Ob diese Meldepflicht auch für ausländische Sportboote gilt, ist nicht belegt (Stand 12/2026); im Zweifel melden. Das Hafenamt ist außerdem unter Tel. +39 0922 970141 und uclampedusa@mit.gov.it erreichbar.
 
-Liegeplätze für Yachten, Betreiber, Tiefen an den Stegen und Versorgung im Hafen sind für diesen Stand nicht aus Behörden- oder Betreiberquellen belegt.
+Liegeplätze für Yachten, Betreiber, Tiefen an den Stegen und Versorgung im Hafen sind nicht belegt (Stand 12/2026).
 
-Das Hafenamt sperrt einzelne Küstenstücke mit Verordnung: dauerhaft rund 100 m vor der Küste bei Contrada Albero Sole (Verordnung 35/2024) und rund 40 m vor Cala Croce (Verordnung 16/2026), beide wegen Gefahr für Fahrzeuge und Badende, für Fahren, Ankern und Liegen. Ende November 2026 hat es nach einem Munitionsfund die Cala Guitgia gesperrt. Die Verordnungen zu Sperrflächen (15/2009) und zu den Fahrgrenzen für Sportboote (19/2014) liegen nur als Bildscan vor und waren für diesen Stand nicht zu lesen; vor dem Einlaufen die aktuellen Verordnungen des Hafenamts ansehen.
+Das Hafenamt sperrt einzelne Küstenstücke mit Verordnung: dauerhaft rund 100 m vor der Küste bei Contrada Albero Sole (Verordnung 35/2024) und rund 40 m vor Cala Croce (Verordnung 16/2026), beide wegen Gefahr für Fahrzeuge und Badende, für Fahren, Ankern und Liegen. Ende November 2026 hat es nach einem Munitionsfund die Cala Guitgia gesperrt. Die Verordnungen zu Sperrflächen (15/2009) und zu den Fahrgrenzen für Sportboote (19/2014) liegen nur als Bildscan vor; vor dem Einlaufen die aktuellen Verordnungen des Hafenamts ansehen.

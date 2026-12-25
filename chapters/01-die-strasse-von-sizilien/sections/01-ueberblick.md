@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Bänke in der Straße von Sizilien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Bänke in der Straße von Sizilien
 
@@ -34,7 +34,7 @@ Die Skerki Bank (Mitte etwa 37°50′N 10°55′E) liegt rund 35 sm nordnordwest
 
 Flachste Stelle der Bank ist Keith Reef, knapp 2 sm südsüdöstlich von Biddlecombe Reef. In seiner Mitte liegt ein bewachsener Kalksteinfels mit nur 0,3 m Wassertiefe. In der Nähe sollen Reste eines gestrandeten Wracks liegen, am Nordostende des Felsens zwei gefährliche Wracks. 5 sm westlich von Keith Reef liegt Locust Patch mit 12 m, etwa 2 sm südlich davon Hecate Patch mit 7 m.
 
-Der Strom über der Bank wechselt Richtung und Stärke unregelmäßig. Über Keith Reef steht meist Brandung, über den übrigen flachen Stellen nicht immer; wer sich darauf verlässt, verlässt sich auf das Wetter. Die Bank wird weiträumig umfahren.
+Der Strom über der Bank wechselt Richtung und Stärke unregelmäßig. Über Keith Reef steht meist Brandung, über den übrigen flachen Stellen nicht immer; bei ruhiger See fehlt dieses Zeichen. Die Bank wird weiträumig umfahren.
 
 ### Adventure Bank
 

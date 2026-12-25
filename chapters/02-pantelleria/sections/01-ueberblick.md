@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Pantelleria
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Pantelleria
 
@@ -28,19 +28,21 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Geringe Befunde 23.12.2026:** Lagertanker Tazerka: NGA Pub. 131, 19. Aufl. 2025, Stand 27.8.2026, Abschn. 14.3 führt ihn unverändert bei 36°36′N 11°41′E; ob er noch liegt, ist nicht geprüft (Avvisi ai Naviganti, NAVAREA III nicht ausgewertet). Keine Freigabe.
 
+**A.4 25.12.2026:** Feuer gegen Pub. 113 (Nov. 2025) abgeglichen, keine Abweichung; Redaktionsstand und Positionsangaben aus dem Abschnitt gestrichen (stehen im Vorwort); Tazerka: kein Hinweis auf Abbau gefunden, Verbleib als „nicht belegt“ gekennzeichnet.
+
 ## Manuskript
 
-Pantelleria (Isola di Pantelleria, Mitte etwa 36°48′N 12°00′E) liegt 46 sm ostsüdöstlich von Kap Bon und damit näher an Tunesien als an Sizilien. Die gebirgige Vulkaninsel wird von der 834 m hohen Montagna Grande beherrscht; ihre Küste ist überwiegend hoch und felsig. Der Küstenstrom ändert Richtung und Stärke mit dem Wind. Die Ankerplätze, die das Seehandbuch nennt, liegen auf 16 bis 29 m Wassertiefe und setzen fast alle Ortskenntnis voraus; welcher davon passt, entscheidet der Wind des Tages.
+Pantelleria (Isola di Pantelleria, Mitte etwa 36°48′N 12°00′E) liegt 46 sm ostsüdöstlich von Kap Bon und damit näher an Tunesien als an Sizilien. Die gebirgige Vulkaninsel wird von der 834 m hohen Montagna Grande beherrscht; ihre Küste ist überwiegend hoch und felsig. Der Küstenstrom ändert Richtung und Stärke mit dem Wind. Die Ankerplätze, die das Seehandbuch nennt, liegen auf 16 bis 29 m Wassertiefe und setzen fast alle Ortskenntnis voraus; welcher davon passt, hängt vom Wind ab.
 
 Die Insel gehört seit 2016 zum Nationalpark Isola di Pantelleria; zuständige Behörde auf See ist das Ufficio Circondariale Marittimo Pantelleria (Tel. +39 0923 911027). Seine Verordnung 26/2017 verlangt von Fahrzeugen unter fremder Flagge ohne AIS, ausdrücklich auch von Sportbooten, sich vor der Einfahrt in die italienischen Hoheitsgewässer (12 sm) auf UKW-Kanal 16 zu melden: Name, Registriernummer und Heimathafen, Kurs und Fahrt, letzter und nächster Hafen, Ladung, Name des Schiffsführers und Zahl der Besatzung. Beim Verlassen der Gewässer wird abgemeldet, und wer in einem Hafen oder an einer Anlegestelle der Insel festmachen will, kündigt das vorher auf demselben Weg an. Ankern über die bloße Durchfahrt hinaus, auch bei Schaden oder schlechtem Wetter, braucht nach dieser Verordnung eine Erlaubnis.
 
-Rund 17 sm südwestlich von Punta Tre Pietre, bei etwa 36°36′N 11°41′E, liegt nach dem Seehandbuch der Lagertanker Tazerka fest vertäut.
+Rund 17 sm südwestlich von Punta Tre Pietre, bei etwa 36°36′N 11°41′E, liegt nach dem Seehandbuch (Stand 08/2026) der Lagertanker Tazerka fest vertäut; ob er dort noch liegt, ist nicht belegt (Stand 12/2026).
 
 ### Porto di Pantelleria
 
 Der Hafen liegt am Nordwestende der Insel (36°50′N 11°56′E) und wird von Wellenbrechern geschützt; das Seehandbuch führt ihn als Hafen für kleine Fahrzeuge. Dicht östlich liegt die niedrige Punta San Leonardo mit einem Feuer auf einem gelben zweistöckigen Wohnhaus: Fl W 3s, Feuerhöhe 21 m, Tragweite 15 sm. Etwa 0,5 sm südöstlich davon ist ein Friedhof gut auszumachen.
 
-Lotsen stehen zur Verfügung, für das Einlaufen wird Ortskenntnis empfohlen. Nach dem Seehandbuch darf vor der Insel nur in einem von sechs ausgewiesenen Ankergebieten und erst nach Erlaubnis des Hafenamts Trapani geankert werden. Wo diese Gebiete liegen und ob die Regel auch für Sportboote gilt, ist für diesen Stand nicht amtlich geprüft. Hafen- und Reedeordnung (Verordnung 06/2021) und die Regeln für Sportboote (Verordnung 08/2021) liegen nur als Bildscan vor und waren für diesen Stand nicht zu lesen. Liegeplätze, Tiefen und Versorgung für Yachten im Hafen sind ebenfalls nicht aus Behörden- oder Betreiberquellen belegt.
+Lotsen stehen zur Verfügung, für das Einlaufen wird Ortskenntnis empfohlen. Nach dem Seehandbuch darf vor der Insel nur in einem von sechs ausgewiesenen Ankergebieten und erst nach Erlaubnis des Hafenamts Trapani geankert werden. Wo diese Gebiete liegen und ob die Regel auch für Sportboote gilt, ist nicht belegt (Stand 12/2026). Hafen- und Reedeordnung (Verordnung 06/2021) und die Regeln für Sportboote (Verordnung 08/2021) liegen nur als Bildscan vor. Liegeplätze, Tiefen und Versorgung für Yachten im Hafen sind ebenfalls nicht belegt (Stand 12/2026).
 
 Die kleinen Anlegestellen Gadir, Cala Tramontana, Cala Levante und Martingana regelt die Verordnung 16/2023. Dort wird in Bojenfeldern der jeweiligen Betreiber oder an den ausgewiesenen Kaistücken festgemacht; in Gadir etwa ist der Kai vom 16. September bis 30. Juni Booten bis 5,50 m vorbehalten. Für Yachten sind diese Anlegestellen nicht gedacht. In Notlagen, etwa wenn schlechtes Wetter keinen sicheren Hafen mehr erreichen lässt, dürfen alle Fahrzeuge jede Bucht anlaufen und dort ankern; das Hafenamt ist dann sofort zu verständigen.
 
@@ -76,8 +78,4 @@ Westlich bis Punta Polacca, 2,3 sm entfernt, bleibt die Küste hoch und felsig.
 
 Punta Tre Pietre, 2,5 sm nordwestlich von Punta Polacca, ist das Südwestende eines Vorgebirges, vor dem drei kleine Felsen über Wasser liegen. Porto di Scauri liegt 0,3 sm östlich davon. Ein Feuer auf einem weißen Gittermast bezeichnet die westliche Einfahrtsspitze: Fl W 5s, Feuerhöhe 18 m, Tragweite 10 sm; die Köpfe der Westmole und der Ostmole zeigen Fl R 3s und Fl G 3s.
 
-Etwa 200 m südlich des Einfahrtsfeuers findet sich Ankergrund auf 16 m über grobem Sand und Fels. Liegeplätze und Einrichtungen des Hafens sind für diesen Stand nicht belegt.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Etwa 200 m südlich des Einfahrtsfeuers findet sich Ankergrund auf 16 m über grobem Sand und Fels. Liegeplätze und Einrichtungen des Hafens sind nicht belegt (Stand 12/2026).

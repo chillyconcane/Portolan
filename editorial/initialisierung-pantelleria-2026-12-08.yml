@@ -9,8 +9,12 @@ befunde:
     Cala Pulcino im Disciplinare offenbar fehlerhaft.'
   richtung: 'Nachlauf mit sichtbarem Browserfenster: Zonenkarte ansehen, Zonen in 3.1 beschreiben; Cala Pulcino bei der Verwaltung
     klären.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: 3.1: Regeln aus Regolamento 2008 und Disciplinare 2026 stehen im Text; die Zonengrenzen verweisen
+    auf das Gründungsdekret vom 21.10.2002 (Koordinaten) und die eigene Karte; Cala Pulcino bewusst ohne Koordinaten. Entschieden
+    nach E11. Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht
+    im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter
+    auf Zonenplan und Reglement.'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: fakt
@@ -20,8 +24,12 @@ befunde:
     10/2007 (zip) nicht gelesen.'
   richtung: 'Nachlauf: Hafenordnung des Ufficio Circondariale Marittimo Lampedusa (guardiacostiera.gov.it) und Betreiberangaben;
     in 3.1 einarbeiten.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 3.1: Yachtliegeplätze Lampedusa und Linosa, Meldepflicht für ausländische Sportboote und Lage der
+    Ankerfläche vor dem Hafen im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet; Bildscan-Verordnungen mit Hinweis
+    auf die aktuellen Verordnungen des Hafenamts (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt:
+    Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering)
+    nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -38,15 +46,20 @@ befunde:
     Hafenordnung (Verordnung 06/2021) sowie Regeln für Sportboote (08/2021), beide Bildscans; Liegeplätze und Versorgung Porto
     di Pantelleria und Scauri.'
   richtung: Nachlauf mit sichtbarem Browserfenster (Bildscans lesen) und Betreiberangaben.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.1: Lage der sechs Ankergebiete, Geltung für Sportboote und Liegeplätze Porto di Pantelleria und
+    Scauri im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026:
+    Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf
+    (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Lagertanker Tazerka bei 36°36'N 11°41'E nur nach Pub. 131 (Stand 2025); ob er noch liegt, nicht geprüft.
-  richtung: 'Nachlauf: Avvisi ai naviganti bzw. NAVAREA III. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026), Abschn. 14.3, führt den Lagertanker unverändert bei 36°36′N 11°41′E; ob er heute dort liegt, belegen nur Avvisi ai Naviganti oder NAVAREA III, die nicht ausgewertet sind.'
+  richtung: 'Nachlauf: Avvisi ai naviganti bzw. NAVAREA III. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe
+    bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (19. Aufl. 2025, Stand 27.8.2026), Abschn. 14.3, führt den Lagertanker unverändert
+    bei 36°36′N 11°41′E; ob er heute dort liegt, belegen nur Avvisi ai Naviganti oder NAVAREA III, die nicht ausgewertet sind.'
   status: entschieden
 - id: b-006
   abschnitt: book
@@ -62,6 +75,8 @@ befunde:
   schweregrad: gering
   befund: 'Zweitquellen je Abschnitt (amtlich, ergänzend) nur für 3.1 (Regolamento); 1.1 ohne amtliche Zweitquelle; Forenbereiche
     nicht in #1083 vorgemerkt; EU-Grundlagen np-20261207-eu-grundlagen nicht abgeglichen.'
-  richtung: 'Nachlauf und Queue #1083. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Amtliche Zweitquellen für 1.1 und die EU-Grundlagen (np-20261207-eu-grundlagen) sind nicht ausgewertet; das ist ein Auftrag für die Queue, kein geringer Einzelbefund.'
+  richtung: 'Nachlauf und Queue #1083. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht
+    belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Amtliche Zweitquellen für 1.1 und die EU-Grundlagen (np-20261207-eu-grundlagen) sind
+    nicht ausgewertet; das ist ein Auftrag für die Queue, kein geringer Einzelbefund.'
   status: entschieden
