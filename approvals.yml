@@ -55,3 +55,94 @@ entries:
   by: chillyconcane
   commit: 6d6b4a08ccf17f9e9920e0c8fd3bd06d02f99672
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: content_sha256=9a0ccbfdec30d6645ab65f86b4aa9c4061cf04e5f206352dd6cc8bf5dbc3d382
+- kind: section
+  id: sec-01-02-suedlich-bis-porto-cristo
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: content_sha256=732b47a8b009aa0e6a69392896bfb574bd4d0d9c3b23a4a01aed85e3ff7882fc
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: content_sha256=6cb6e4d3ce62615a0bc2505d65ea1b5ce9d473c5922519430f1d03aaa1f6d7be
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: content_sha256=38ce0abb22b8c6a395303473583c536f51c28497b3c89253b414c2f4024c0abf
+- kind: section
+  id: sec-03-02-portopetro
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: content_sha256=af455151955f6ed93619a885780d16862415a5e2378a216bb6bb5577467397e3
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: content_sha256=2d6c48f2db5ca0f1e9f6e16f0ccd54d53ae8e99ecead2e4a91d0cc2848018594
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: content_sha256=1b530d2a24faae0fecad623e06a8e20e705c2c5218f081d61d180445be2d4fe7
+- kind: section
+  id: sec-05-02-es-port-und-genehmigungen
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: content_sha256=150f039bba86e0fe6dc63f6fb5b504b3cf1b73b09e214b7fe86bf4f8380d5491
+- kind: chapter
+  id: ch-01-cala-rajada-und-cap-de-capdepera
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-portocolom
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-03-portopetro-und-cala-d-or
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-04-die-suedkueste-bis-cap-de-ses-salines
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-05-cabrera
+  action: granted
+  at: '2026-12-25T14:40:32+00:00'
+  by: chat
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

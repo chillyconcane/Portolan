@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-suedlich-bis-porto-cristo
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-portopetro
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-es-port-und-genehmigungen
+  date: '2026-12-25'
+  result: passed
+  time: '14:40'
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  digests:
+    sec-01-01-ueberblick: sha256:9a0ccbfdec30d664
+    sec-01-02-suedlich-bis-porto-cristo: sha256:732b47a8b009aa0e
+    sec-02-01-ueberblick: sha256:6cb6e4d3ce62615a
+    sec-03-01-ueberblick: sha256:38ce0abb22b8c6a3
+    sec-03-02-portopetro: sha256:af455151955f6ed9
+    sec-04-01-ueberblick: sha256:2d6c48f2db5ca0f1
+    sec-05-01-ueberblick: sha256:1b530d2a24faae0f
+    sec-05-02-es-port-und-genehmigungen: sha256:150f039bba86e0fe
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-suedlich-bis-porto-cristo
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-portopetro
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-es-port-und-genehmigungen
+  date: '2026-12-25'
+  result: passed
+  time: '14:40'
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  digests:
+    sec-01-01-ueberblick: sha256:9a0ccbfdec30d664
+    sec-01-02-suedlich-bis-porto-cristo: sha256:732b47a8b009aa0e
+    sec-02-01-ueberblick: sha256:6cb6e4d3ce62615a
+    sec-03-01-ueberblick: sha256:38ce0abb22b8c6a3
+    sec-03-02-portopetro: sha256:af455151955f6ed9
+    sec-04-01-ueberblick: sha256:2d6c48f2db5ca0f1
+    sec-05-01-ueberblick: sha256:1b530d2a24faae0f
+    sec-05-02-es-port-und-genehmigungen: sha256:150f039bba86e0fe
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-suedlich-bis-porto-cristo
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-portopetro
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  - sec-05-02-es-port-und-genehmigungen
+  date: '2026-12-25'
+  result: passed
+  time: '14:40'
+  commit: 163b35c59ced6d01e59e4cb3395690241a1edf2b
+  digests:
+    sec-01-01-ueberblick: sha256:9a0ccbfdec30d664
+    sec-01-02-suedlich-bis-porto-cristo: sha256:732b47a8b009aa0e
+    sec-02-01-ueberblick: sha256:6cb6e4d3ce62615a
+    sec-03-01-ueberblick: sha256:38ce0abb22b8c6a3
+    sec-03-02-portopetro: sha256:af455151955f6ed9
+    sec-04-01-ueberblick: sha256:2d6c48f2db5ca0f1
+    sec-05-01-ueberblick: sha256:1b530d2a24faae0f
+    sec-05-02-es-port-und-genehmigungen: sha256:150f039bba86e0fe
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

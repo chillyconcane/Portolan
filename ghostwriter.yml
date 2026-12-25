@@ -84,7 +84,7 @@ structure:
     public: true
     title: Cala Rajada und Cap de Capdepera
     path: chapters/01-cala-rajada-und-cap-de-capdepera
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Portocolom
     path: chapters/02-portocolom
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Portopetro und Cala d'Or
     path: chapters/03-portopetro-und-cala-d-or
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: Die Südküste bis Cap de ses Salines
     path: chapters/04-die-suedkueste-bis-cap-de-ses-salines
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -132,7 +132,7 @@ structure:
     public: true
     title: Cabrera
     path: chapters/05-cabrera
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
