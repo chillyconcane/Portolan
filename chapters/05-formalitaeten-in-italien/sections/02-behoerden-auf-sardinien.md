@@ -2,11 +2,11 @@
 id: sec-05-02-behoerden-auf-sardinien
 number: '5.2'
 title: Behörden auf Sardinien
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.2 Behörden auf Sardinien

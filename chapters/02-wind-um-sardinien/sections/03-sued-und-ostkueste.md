@@ -2,11 +2,11 @@
 id: sec-02-03-sued-und-ostkueste
 number: '2.3'
 title: Süd- und Ostküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 2.3 Süd- und Ostküste

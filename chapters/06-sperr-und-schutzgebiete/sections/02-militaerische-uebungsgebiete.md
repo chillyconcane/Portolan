@@ -2,11 +2,11 @@
 id: sec-06-02-militaerische-uebungsgebiete
 number: '6.2'
 title: Militärische Übungsgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 6.2 Militärische Übungsgebiete

@@ -2,11 +2,11 @@
 id: sec-01-04-wofuer-das-buch-nicht-reicht
 number: '1.4'
 title: Wofür das Buch nicht reicht
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.4 Wofür das Buch nicht reicht

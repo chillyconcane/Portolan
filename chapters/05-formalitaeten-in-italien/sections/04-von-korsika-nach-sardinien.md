@@ -2,11 +2,11 @@
 id: sec-05-04-von-korsika-nach-sardinien
 number: '5.4'
 title: Einreise und Zoll
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.4 Einreise und Zoll

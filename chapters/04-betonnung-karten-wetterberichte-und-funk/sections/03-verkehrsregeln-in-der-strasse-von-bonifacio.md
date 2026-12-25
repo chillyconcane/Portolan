@@ -2,11 +2,11 @@
 id: sec-04-03-verkehrsregeln-in-der-strasse-von-bonifacio
 number: '4.3'
 title: Verkehrsregeln in der Straße von Bonifacio
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 4.3 Verkehrsregeln in der Straße von Bonifacio

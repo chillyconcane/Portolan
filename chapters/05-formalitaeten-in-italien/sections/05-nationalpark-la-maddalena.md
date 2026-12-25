@@ -2,11 +2,11 @@
 id: sec-05-05-nationalpark-la-maddalena
 number: '5.5'
 title: Nationalpark La Maddalena
-status: revision
+status: approved
 fact_check: requested
 approvals:
-  writing: false
-  section: false
+  writing: true
+  section: true
 ---
 
 # 5.5 Nationalpark La Maddalena
