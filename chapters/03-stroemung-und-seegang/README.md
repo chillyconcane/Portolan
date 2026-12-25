@@ -12,7 +12,7 @@ Gezeiten, Strom und Seegang so beschreiben, dass der Skipper Versatz und schwere
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Gezeiten | `approved` |
+| 3.1 | Gezeiten | `revision` |
 | 3.2 | Strömung in der Straße von Bonifacio | `approved` |
 | 3.3 | Strom an den übrigen Küsten | `revision` |
 | 3.4 | Seegang | `revision` |

@@ -15,12 +15,12 @@ Aufbau, Grundlagen, Schreibweisen und Grenzen des Buchs so erklären, dass der S
 | 1.1 | Überblick | `approved` |
 | 1.2 | Woher die Angaben stammen | `approved` |
 | 1.3 | Maße und Namen | `approved` |
-| 1.4 | Wofür das Buch nicht reicht | `approved` |
+| 1.4 | Wofür das Buch nicht reicht | `revision` |
 
 ## Kapitelstatus
 
-`approved`
+`in_progress`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden. Alle Abschnitte und das Kapitel sind seit dem 23. Dezember 2026 abgeschlossen.
+Redaktionell bereinigt; Struktur-, Sprachlektorat und Schlusskorrektur vom 23. Dezember 2026 bestanden. Abschnitt 1.4 wurde am 25. Dezember 2026 für den Ausbau (A18.3) wieder geöffnet; Kapitel offen.
