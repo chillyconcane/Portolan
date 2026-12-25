@@ -2,11 +2,11 @@
 id: sec-05-05-kep-i-lagit
 number: '5.5'
 title: Kep i Lagit
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 5.5 Kep i Lagit
@@ -29,6 +29,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Feuerabgleich 08.12.2026:** Feuer Kep i Lagit (14320) gegen Pub. 113, November 2025.
 
+**Ausbau 25.12.2026 (A12.3):** Turm, Feuerposition und Folgen für die Ansteuerung ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 9.6–9.7, PDF-S. 155; Feuer Pub. 113 (Nov. 2025) Nr. 14320 (Bauwerk: weißer Kunststoffturm, 13 m; Pub. 132 nennt einen auffälligen Turm von 8 m, beide Angaben belassen, Zuordnung offen). Bucht und Bänke stehen in 4.1, Durrës-Bank und Ankerplatz in 4.2; nicht wiederholt. Seegang in keiner Quelle. Abschnitt dafür geöffnet (Abschluss zurückgenommen), nicht wieder geschlossen. Keine Freigabe.
+
 ## Manuskript
 
-Kep i Lagit (Kep i Turres, 41°09'N, 19°26'E), das Südeinfahrtskap des Gji i Durrësit, ist das Nordwestende einer bewaldeten Hügelkette, die 8 sm nach SO zieht. Das Feuer auf einem weißen Turm zeigt L.Fl.W 6 s in 71 m Höhe, 11 sm Tragweite. Die Selada-Bänke reichen bis 4 sm nördlich des Kaps (siehe 4.1).
+Kep i Lagit (Kep i Turres, 41°09'N, 19°26'E), das Südeinfahrtskap des Gji i Durrësit, ist das Nordwestende einer bewaldeten Hügelkette, die 8 sm nach SO zieht. Auf dem Kap steht ein auffälliger, 8 m hoher Turm. Das Feuer (41°08,8'N, 19°26,3'E) auf einem weißen Turm zeigt L.Fl.W 6 s in 71 m Höhe, 11 sm Tragweite (Stand 2025).
+
+Die Selada-Bänke reichen bis 4 sm nördlich des Kaps und werden bei unsichtigem Wetter gefährlich (siehe 4.1). Wer von Süden nach Durrës will, hält sich deshalb westlich der Bänke und nicht dicht unter dem Kap. Südlich schließt die flache Küste bis zum Gjiri i Vlorës an, deren Tiefen auf alten Vermessungen beruhen; auch dort gut Abstand halten (siehe 5.1).
