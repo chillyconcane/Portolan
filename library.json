@@ -5497,9 +5497,9 @@
       "work_branch": "ghostwriter/buch/revier-marokko-und-algerien-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 2,
+      "chapters_approved": 0,
       "sections_total": 33,
-      "sections_approved": 17,
+      "sections_approved": 13,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5509,12 +5509,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6387,
+        "words": 7090,
         "sections": {
           "total": 33,
           "open": 0,
           "written": 33,
-          "approved": 17
+          "approved": 13
         },
         "history": [
           {
@@ -5566,13 +5566,23 @@
               "written": 33,
               "approved": 17
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 7090,
+            "sections": {
+              "total": 33,
+              "open": 0,
+              "written": 33,
+              "approved": 13
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:29:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:53:46+01:00",
+      "last_commit": "Merge pull request #3692 from chillyconcane/claude/a17-3-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5601,7 +5611,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4565,
+        "words": 4695,
         "sections": {
           "total": 10,
           "open": 0,
@@ -5658,13 +5668,23 @@
               "written": 10,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 4695,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:29:08Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:53:49+01:00",
+      "last_commit": "Merge pull request #3693 from chillyconcane/claude/a17-3-marokko",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5693,7 +5713,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6504,
+        "words": 6561,
         "sections": {
           "total": 12,
           "open": 0,
@@ -5750,13 +5770,23 @@
               "written": 12,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 6561,
+            "sections": {
+              "total": 12,
+              "open": 0,
+              "written": 12,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:29:15Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:55:15+01:00",
+      "last_commit": "Merge pull request #3695 from chillyconcane/claude/a17-3-ostalgerien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5877,7 +5907,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3556,
+        "words": 3612,
         "sections": {
           "total": 8,
           "open": 0,
@@ -5934,13 +5964,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3612,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:29:29Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:53:51+01:00",
+      "last_commit": "Merge pull request #3694 from chillyconcane/claude/a17-3-tenes-algier",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -7303,7 +7343,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4290,
+        "words": 4333,
         "sections": {
           "total": 8,
           "open": 0,
@@ -7360,13 +7400,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 4333,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:31:14Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:51:06+01:00",
+      "last_commit": "Merge pull request #3687 from chillyconcane/claude/a16-3-camargue-golfe-de-fos-und-cote-bleue",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7395,7 +7445,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3737,
+        "words": 3803,
         "sections": {
           "total": 8,
           "open": 0,
@@ -7452,13 +7502,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3803,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:31:22Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:52:42+01:00",
+      "last_commit": "Merge pull request #3686 from chillyconcane/claude/a16-3-cote-vermeille-und-roussillon",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7569,7 +7629,7 @@
       "chapters_total": 6,
       "chapters_approved": 0,
       "sections_total": 31,
-      "sections_approved": 11,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -7579,12 +7639,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6407,
+        "words": 6735,
         "sections": {
           "total": 31,
           "open": 0,
           "written": 31,
-          "approved": 11
+          "approved": 8
         },
         "history": [
           {
@@ -7636,13 +7696,23 @@
               "written": 31,
               "approved": 11
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 6735,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 8
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:31:38Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:52:45+01:00",
+      "last_commit": "Merge pull request #3688 from chillyconcane/claude/a16-3-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7763,7 +7833,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2948,
+        "words": 2977,
         "sections": {
           "total": 6,
           "open": 0,
@@ -7820,13 +7890,23 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2977,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:31:54Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:51:08+01:00",
+      "last_commit": "Merge pull request #3689 from chillyconcane/claude/a16-3-von-la-ciotat-bis-cap-sicie",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -8883,9 +8963,9 @@
       "work_branch": "ghostwriter/buch/revier-sardinien-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 1,
+      "chapters_approved": 0,
       "sections_total": 25,
-      "sections_approved": 9,
+      "sections_approved": 7,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -8895,12 +8975,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6074,
+        "words": 6371,
         "sections": {
           "total": 25,
           "open": 0,
           "written": 25,
-          "approved": 9
+          "approved": 7
         },
         "history": [
           {
@@ -8972,13 +9052,23 @@
               "written": 25,
               "approved": 9
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 6371,
+            "sections": {
+              "total": 25,
+              "open": 0,
+              "written": 25,
+              "approved": 7
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:33:18Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:50:53+01:00",
+      "last_commit": "Merge pull request #3683 from chillyconcane/claude/a18-3-sardinien-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9171,7 +9261,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3622,
+        "words": 3647,
         "sections": {
           "total": 6,
           "open": 0,
@@ -9238,13 +9328,23 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 3647,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:33:40Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:50:56+01:00",
+      "last_commit": "Merge pull request #3684 from chillyconcane/claude/a18-3-sardinien-strasse-von-bonifacio-und-la-maddalena",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9273,7 +9373,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2243,
+        "words": 2270,
         "sections": {
           "total": 5,
           "open": 0,
@@ -9330,13 +9430,23 @@
               "written": 5,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2270,
+            "sections": {
+              "total": 5,
+              "open": 0,
+              "written": 5,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:33:48Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:50:58+01:00",
+      "last_commit": "Merge pull request #3685 from chillyconcane/claude/a18-3-sardinien-westkueste-oristano-bis-capo-caccia",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9353,9 +9463,9 @@
       "work_branch": "ghostwriter/buch/revier-sizilien-und-malta-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 1,
+      "chapters_approved": 0,
       "sections_total": 32,
-      "sections_approved": 16,
+      "sections_approved": 14,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -9365,12 +9475,12 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 7783,
+        "words": 8315,
         "sections": {
           "total": 32,
           "open": 0,
           "written": 32,
-          "approved": 16
+          "approved": 14
         },
         "history": [
           {
@@ -9452,13 +9562,23 @@
               "written": 32,
               "approved": 16
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 8315,
+            "sections": {
+              "total": 32,
+              "open": 0,
+              "written": 32,
+              "approved": 14
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:33:57Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:51:56+01:00",
+      "last_commit": "Merge pull request #3690 from chillyconcane/claude/a19-3-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -9999,7 +10119,7 @@
       "migration_pending": false,
       "auto_merge": true,
       "progress": {
-        "words": 2203,
+        "words": 2311,
         "sections": {
           "total": 7,
           "open": 0,
@@ -10036,13 +10156,23 @@
               "written": 7,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2311,
+            "sections": {
+              "total": 7,
+              "open": 0,
+              "written": 7,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:34:51Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T14:51:59+01:00",
+      "last_commit": "Merge pull request #3691 from chillyconcane/claude/a19-3-suedkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
