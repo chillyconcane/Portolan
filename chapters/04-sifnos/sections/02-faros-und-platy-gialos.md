@@ -2,11 +2,11 @@
 id: sec-04-02-faros-und-platy-gialos
 number: '4.2'
 title: Faros und Platy Gialos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Faros und Platy Gialos
 

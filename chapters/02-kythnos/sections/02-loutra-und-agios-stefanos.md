@@ -2,11 +2,11 @@
 id: sec-02-02-loutra-und-agios-stefanos
 number: '2.2'
 title: Loutra und Agios Stefanos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Loutra und Agios Stefanos
 

@@ -2,11 +2,11 @@
 id: sec-05-02-suedkueste-kimolos-und-polyaigos
 number: '5.2'
 title: Südküste, Kimolos und Polyaigos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Südküste, Kimolos und Polyaigos
 
