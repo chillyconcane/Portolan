@@ -2,11 +2,11 @@
 id: sec-01-05-ciovo
 number: '1.5'
 title: Čiovo
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 1.5 Čiovo
@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Ergänzung 24.12.2026 (Ausführlichkeit, Befund L-01, #1632):** Yachtorte der Insel ergänzt. Okrug Gornji: Hafen Toče 2 m, von Einheimischen belegt (euro-agent.com, gelesen 24.12.2026); Bojen vor dem Strand und Liegemöglichkeit in Slatine (splendid.hr, gelesen 24.12.2026; dort steht Saldun irrtümlich an der Südküste, nicht übernommen). Ankerplätze im Zaliv Saldun, Uvala Racetinovac, 800 m S von Rt Čubrijan auf 28 m, Windlage nach älterem Hafenführer (croatiacharter.com, „Ports and small yacht harbours“, Datenstand um 1991/1995, gelesen 24.12.2026). Insel und Südküste nach NGA Pub. 132, 17. Aufl. 2026, Abschn. 10.22, PDF-S. 179. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Ort Slatine um das Hafenfeuer ergänzt (Pub. 113, Nov. 2025, `src-nga-pub113-2025-11`, Nr. 13400). Gastplätze, Tiefen und Behörde in keiner amtlichen Quelle; Revierportale nicht ausgewertet. Lotsenpflicht und Ankern im Kaštelanski zaljev gehören zu 2.3, Trogirski kanal zu 1.4; nicht übernommen. Abschnitt dafür geöffnet (Abschluss zurückgenommen), nicht wieder geschlossen. Keine Freigabe.
+
 ## Manuskript
 
 Čiovo (43°30'N, 16°18'E), 218 m hoch, bildet die Südwestseite der Einfahrt und des inneren Kaštelanski zaljev. Von weitem wirkt die Insel wie ein gleichmäßig ansteigender Hügel mit flachem Ostende. Die Südküste ist steil, nur vor dem Westende liegen Inselchen und Riffe. In der Mitte der Nordseite verbindet die alte Brücke Čiovo mit der Altstadt von Trogir, seit 2018 eine zweite Brücke weiter östlich direkt mit dem Festland (siehe 1.4). Auf Rt Čiovo, der Ostspitze, steht ein Leuchtfeuer.
@@ -39,7 +41,7 @@ Okrug Gornji zieht sich an der Westseite von Čiovo über dem östlichen Arm des
 
 ### Slatine
 
-Slatine liegt an der Ostspitze der Insel gegenüber Split. Der kleine Hafen dient der Schiffsverbindung nach Split; Gäste finden nur wenige Plätze längsseits.
+Slatine liegt an der Ostspitze der Insel gegenüber Split. Der kleine Hafen dient der Schiffsverbindung nach Split; Gäste finden nur wenige Plätze längsseits. Am Molenkopf steht ein rotes Feuer (43°30,0'N, 16°20,4'E) Fl.R 3 s, 6 m, 3 sm (Stand 2025). Wassertiefen an der Mole und die zuständige Stelle für Liegeplätze sind amtlich nicht verzeichnet; vor dem Anlaufen am Ort erfragen.
 
 ### Südküste
 

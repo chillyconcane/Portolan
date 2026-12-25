@@ -2029,3 +2029,45 @@ entries:
   by: chillyconcane
   commit: 9c9f2c96f2a3ac1ac2348571b52d83e02ffb3873
   note: 'Geschlossen auf Peters Entscheidung im Thread (24.12.2026, Karte „Alle 36 Abschnitte und 9 Kapitel von Mitteldalmatien jetzt schließen?“): Lektorat editorial/lektorat-mitteldalmatien-2026-12-24.md und Nachtrag, Faktenpunkte INITIAL #1308 erledigt oder nach E7/E11 entschieden.'
+- kind: section
+  action: revoked
+  id: sec-01-05-ciovo
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: ea942a0be4a72cf26252ed1bcb0e837d91acfcca
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-03-02-splitska-vrata
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: ea942a0be4a72cf26252ed1bcb0e837d91acfcca
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-04-06-bracki-kanal
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: ea942a0be4a72cf26252ed1bcb0e837d91acfcca
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-05-02-uvala-vrulja
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: ea942a0be4a72cf26252ed1bcb0e837d91acfcca
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-05-04-makarska-riviera-bis-gradac
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: ea942a0be4a72cf26252ed1bcb0e837d91acfcca
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+- kind: section
+  action: revoked
+  id: sec-07-02-hvarski-kanal
+  at: '2026-12-25T14:00:00+00:00'
+  by: chat
+  commit: ea942a0be4a72cf26252ed1bcb0e837d91acfcca
+  note: 'Für den Ausbau aus Quellenaussagen (A12.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'

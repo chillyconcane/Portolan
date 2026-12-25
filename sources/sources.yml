@@ -56,7 +56,7 @@ references:
   publisher: National Geospatial-Intelligence Agency
   publisher-place: Springfield, Virginia
   URL: https://msi.nga.mil/Publications/SDEnroute
-  note: '17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026). Am 15.12.2026 genutzt für Abschnitt 6.3: Fahrverbot Pakleni kanal (Abschn. 10.15, PDF-S. 176). Außerdem für 6.4: Luka Hvar, Hauptkai und Lotsen (Abschn. 10.16, PDF-S. 177).'
+  note: '17. Auflage 2026, berichtigt bis 29. Oktober 2026 (Register nga-pub-132-2026). Am 15.12.2026 genutzt für Abschnitt 6.3: Fahrverbot Pakleni kanal (Abschn. 10.15, PDF-S. 176). Außerdem für 6.4: Luka Hvar, Hauptkai und Lotsen (Abschn. 10.16, PDF-S. 177). Am 25.12.2026 für den Ausbau A12.3 (3.2, 4.6, 5.2, 7.2): Abschn. 10.1, 10.16–10.20, PDF-S. 169, 177–179.'
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
@@ -219,7 +219,7 @@ references:
     - - 2026
       - 11
       - 27
-  note: Nautikportal; Vis. Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
+  note: Nautikportal; Vis; Marina Ramova (Platzzahl, gelesen 25.12.2026, A12.3). Ergänzende, nicht amtliche Quelle; nicht zur Navigation.
   gw:
     kind: web
 - id: src-web-croatia-yachting-charter-trogir
