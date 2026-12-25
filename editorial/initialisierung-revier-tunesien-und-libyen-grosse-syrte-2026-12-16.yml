@@ -14,23 +14,23 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Zugang, Einklarierung und Sicherheitslage für Yachten an der Syrte sind offen; der FCDO-Hinweis stammt vom 04.12.2026.
-  richtung: Vor Veröffentlichung Reisehinweis neu abrufen und eine Quelle zum Yachtzugang libyscher Häfen suchen.
-  status: offen
+  richtung: 'Vor Veröffentlichung Reisehinweis neu abrufen und eine Quelle zum Yachtzugang libyscher Häfen suchen. Entschieden 25.12.2026 (A.4, Regel E11): Zugang und Einklarierung nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: 'Es Sider: Betriebsstand der Liegeplätze offen (Tabelle nennt zwei Plätze ''Closed (2019)''); Zuordnung der Feuer
     Pub. 113 Nr. 21621/21621.5 (Gruppenkennung irreführend) zum Bootshafen unsicher.'
-  richtung: Liegeplatzstand beim Betreiber (Waha Oil) prüfen; Feuer gegen Seekarte zuordnen.
-  status: offen
+  richtung: 'Liegeplatzstand beim Betreiber (Waha Oil) prüfen; Feuer gegen Seekarte zuordnen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-03-betreiberbeschreibung-ras-lanuf
   art: fakt
   schweregrad: mittel
   befund: 'Ras Lanuf: Pub. 132 nennt vier Tankerbojen, der Betreiber zwei herkömmliche Liegeplätze und zwei Tankerbojen.'
-  richtung: Aktuellen Ausbau des Offshore-Terminals klären und 2.2 und 2.3 angleichen.
-  status: offen
+  richtung: 'Aktuellen Ausbau des Offshore-Terminals klären und 2.2 und 2.3 angleichen. Entschieden 25.12.2026 (A.4, Regel E11): Widerspruch im Text benannt, nicht belegt.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-02-04-brega-und-die-flache-innere-golfkueste
   art: fakt
@@ -45,5 +45,5 @@ befunde:
   schweregrad: mittel
   befund: 'Zueitina: Pub. 132 setzt den befeuerten Funkturm 4,2 sm südlich von Scoglio Sud, Pub. 113 Nr. 21534 (Q R, 137 m)
     liegt dagegen bei 30°53,8'' N, 20°03,9'' O nahe Tre Scogli; für das Feuer auf Scoglio Sud fehlt eine Kennung.'
-  richtung: Lage von Funkturm und Feuer gegen Seekarte klären; Kennung Scoglio Sud nachtragen.
-  status: offen
+  richtung: 'Lage von Funkturm und Feuer gegen Seekarte klären; Kennung Scoglio Sud nachtragen. Entschieden 25.12.2026 (A.4, Regel E11): Widerspruch im Text benannt, Kennung nicht belegt.'
+  status: entschieden

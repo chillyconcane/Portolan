@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.16, S. 11, PDF-S. 22; Feuer Pub. 113 (Nov. 2025) Nr. 21624. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt; Grundlagenangaben (Befund b-001) gegen Pub. 131 geprüft. Keine Freigabe.
+
 ## Manuskript
 
 ### Bu'ayrat al Hasun
@@ -49,7 +51,3 @@ Ein Minarett, eine Burgruine, mehrere Funkmasten und ein Fort sind bis 10 sm see
 #### Reede
 
 Das ausgewiesene Ankergebiet liegt im Umkreis von 1 sm um 31°15,8' N, 16°40,9' O.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

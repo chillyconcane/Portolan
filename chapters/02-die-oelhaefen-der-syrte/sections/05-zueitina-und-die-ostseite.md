@@ -24,6 +24,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.21, 1.22, S. 16, 17, PDF-S. 27, 28; Feuer Pub. 113 (Nov. 2025) Nr. 21534, 21540, 21544, 21546. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Befund b-006: Widerspruch der Lage im Text benannt, fehlende Kennung als nicht belegt gekennzeichnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Jabal Lamaresc
@@ -44,7 +46,7 @@ Das Terminal Az Zuwaytinah (Ez Zueitina) liegt dicht südlich von Tre Scogli. F�
 
 #### Landmarken und Feuer
 
-4,2 sm südlich von Scoglio Sud steht am Terminal ein befeuerter Funkturm mit Öltanks dicht südlich. Ein Funkmast am Terminal zeigt Q R, Feuerhöhe 137 m, Tragweite 15 sm (Stand 2025). 0,7 sm nordöstlich davon steht das Grabmal Sidi Alib, gut zu sehen. Die Richtfeuerlinie zum Terminal zeigt vorn Fl Y 1,5s und hinten Oc Y 10s, beide 10 sm; sie führt in 135° (Stand 2025). Am Pierkopf des Bootshafens brennt Fl(2) W 13s, Feuerhöhe 31 m, Tragweite 16 sm (Stand 2025).
+4,2 sm südlich von Scoglio Sud steht am Terminal ein befeuerter Funkturm mit Öltanks dicht südlich. Ein Funkmast am Terminal zeigt Q R, Feuerhöhe 137 m, Tragweite 15 sm (Stand 2025). Seine Lage ist nicht eindeutig: Das Seehandbuch setzt den befeuerten Funkturm 4,2 sm südlich von Scoglio Sud, das Feuerverzeichnis (Nr. 21534) führt ihn bei 30°53,8' N, 20°03,9' O nahe Tre Scogli. Eine Kennung für das Feuer auf Scoglio Sud ist nicht belegt (Stand 12/2026). 0,7 sm nordöstlich davon steht das Grabmal Sidi Alib, gut zu sehen. Die Richtfeuerlinie zum Terminal zeigt vorn Fl Y 1,5s und hinten Oc Y 10s, beide 10 sm; sie führt in 135° (Stand 2025). Am Pierkopf des Bootshafens brennt Fl(2) W 13s, Feuerhöhe 31 m, Tragweite 16 sm (Stand 2025).
 
 #### Lotsen, Reede und Gefahren
 
