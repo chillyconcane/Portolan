@@ -89,7 +89,7 @@ structure:
     public: true
     title: Trikeri-Kanal und Trikeri-Halbinsel
     path: chapters/01-trikeri-kanal-und-trikeri-halbinsel
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Amaliapoli und die Westseite
     path: chapters/02-amaliapoli-und-die-westseite
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Milina und die Ostseite
     path: chapters/03-milina-und-die-ostseite
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -127,7 +127,7 @@ structure:
     public: true
     title: Volos und Agria
     path: chapters/04-volos-und-agria
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

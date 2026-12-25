@@ -2,11 +2,11 @@
 id: sec-04-02-einfahrt-wetter-und-aeussere-reede
 number: '4.2'
 title: Einfahrt, Wetter und äußere Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Einfahrt, Wetter und äußere Reede
 

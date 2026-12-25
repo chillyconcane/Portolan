@@ -2,11 +2,11 @@
 id: sec-04-03-veraenderte-tiefen-nach-den-unwettern
 number: '4.3'
 title: Veränderte Tiefen nach den Unwettern
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.3 Veränderte Tiefen nach den Unwettern
 
