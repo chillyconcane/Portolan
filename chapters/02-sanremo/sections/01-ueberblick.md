@@ -24,11 +24,13 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel nach den beschriebenen Orten. Belege: Pub. 131 (2025) Abschn. 10.2, S. 202; 10.3, S. 202; 10.4, S. 202; 10.5, S. 202–203; Feuer Pub. 113 (Nov. 2025) Nr. 7292, 7296, 7304, 7308, 7316. Kontakt Küstenwache Sanremo und Meldepflicht amtlich prüfen; Wellenbrecher-Bauarbeiten (Stand 1996) und Marina Arma di Taggia ohne aktuellen Beleg; Nachlauf. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A11.3):** Ospedaletti ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 10.2, PDF-S. 218; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) ohne Eintrag für Ospedaletti, nächstes Feuer Nr. 7292/7296 Sanremo. Baugeschichte des Hafens nach Il Fatto Quotidiano, 14.03.2023 (`src-ifq-ospedaletti-2023`), als nicht amtlich gekennzeichnet. Tiefe 3,5 m und UKW 16/25 stehen in Pub. 131 beim Hafen Bordighera und wurden Ospedaletti nicht zugeordnet. Keine Freigabe.
+
 ## Manuskript
 
 ### Ospedaletti
 
-Das kleine Dorf liegt 2,5 sm nordöstlich von Capo Sant’Ampelio. Man erkennt es am Kasino, einem auffälligen gelben Gebäude mit drei Kuppeln.
+Das kleine Dorf liegt 2,5 sm nordöstlich von Capo Sant’Ampelio. Man erkennt es am Kasino, einem auffälligen gelben Gebäude mit drei Kuppeln. Ein eigenes Feuer hat der Ort nicht; die nächsten stehen auf den Molenköpfen von Sanremo. Der Bau eines Hafens begann 2007, blieb aber nach dem Konkurs der Baufirma unfertig liegen; 2023 wurde ein neues Projekt vorgelegt (Pressebericht, nicht amtlich). Tiefen und Liegeplätze sind nicht belegt. Die oft genannten 3,5 m und die UKW-Kanäle 16 und 25 gehören zum Kleinhafen von Bordighera (Kapitel 1).
 
 ### Capo Nero
 

@@ -24,17 +24,19 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel nach den beschriebenen Orten. Belege: Pub. 131 (2025) Abschn. 10.7, S. 204–205; 10.8, S. 205; 10.9, S. 205; 10.10, S. 205; Feuer Pub. 113 (Nov. 2025) Nr. 7356, 7360, 7364, 7380, 7388, 7392. Hafenfeuer Alassio, Loano und Finale in Pub. 113 teils unter „Imperia“ gruppiert, nur eindeutige Einträge übernommen; Nachlauf. Liegeplätze der Marinas ohne Beleg. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A11.3):** Marina di Andora und Capo Mele um Position und Feuersektor ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 10.7, PDF-S. 220; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 7356, für Marina di Andora kein Eintrag. Hafenangaben der Marina di Andora (Betreiberseite) nicht amtlich und nicht aufgenommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Capo Mele
 
-Das hohe, abgerundete Kap liegt 2,7 sm nordöstlich von Capo Cervo; auf dem Gipfel steht eine Signalstation. Vor dem Kap setzt der Strom kräftig, meist nach Südwest, am stärksten 1 bis 2 sm vor der Küste. Etwa 350 m vor dem Ufer kann zeitweise ein Gegenstrom laufen. Der Strom ist meist nicht gefährlich und setzt von der Küste weg. Etwa 4 sm ostnordöstlich des Kaps liegt ein Baggergutgebiet mit 0,5 sm Radius, in dem Ankern, Fischen, Tauchen und Schleppen verboten sind.
+Das hohe, abgerundete Kap (43°57′N 8°10′E) liegt 2,7 sm nordöstlich von Capo Cervo; auf dem Gipfel steht eine Signalstation. Vor dem Kap setzt der Strom kräftig, meist nach Südwest, am stärksten 1 bis 2 sm vor der Küste. Etwa 350 m vor dem Ufer kann zeitweise ein Gegenstrom laufen. Der Strom ist meist nicht gefährlich und setzt von der Küste weg. Etwa 4 sm ostnordöstlich des Kaps liegt ein Baggergutgebiet mit 0,5 sm Radius, in dem Ankern, Fischen, Tauchen und Schleppen verboten sind.
 
-Feuer Capo Mele: Fl(3) W 15s, Feuerhöhe 94 m, Tragweite 24 sm, Turm mit Wohnhaus (Stand 2025).
+Feuer Capo Mele: Fl(3) W 15s, Feuerhöhe 94 m, Tragweite 24 sm, sichtbar von 196° bis 056°, auf 43°57,3′N 8°10,3′E, Turm mit Wohnhaus (Stand 2025).
 
 ### Marina di Andora
 
-Das Dorf mit einigen roten Gebäuden liegt dicht westlich des Kaps. Etwa 0,4 sm südöstlich ankert man auf 13 m über Sand.
+Das Dorf mit einigen roten Gebäuden liegt dicht westlich des Kaps. Etwa 0,4 sm südöstlich ankert man auf 13 m über Sand. Ein eigenes Feuer hat der Ort nicht; nachts gibt das Feuer auf Capo Mele die Orientierung.
 
 ### Laigueglia
 
