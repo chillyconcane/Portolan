@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die Sporthäfen gehören teils den Regionen (Generalitat de Catalunya, Generalitat Valenciana, Región de Murcia), teils den staatlichen Hafenbehörden, teils privaten Betreibern. Im Sommer sind Gastliegeplätze an der Costa Brava und um Barcelona knapp und teuer; eine Reservierung ist ratsam. Die Hafenkapitel nennen die Kontakte der einzelnen Häfen.
+Die Sporthäfen gehören teils den Regionen (Generalitat de Catalunya, Generalitat Valenciana, Región de Murcia), teils den staatlichen Hafenbehörden, teils privaten Betreibern. Im Sommer sind Gastliegeplätze an der Costa Brava und um Barcelona knapp und teuer; eine Reservierung ist ratsam. Die Bände 2 bis 7 nennen, soweit bekannt, Liegeplätze und UKW-Kanäle der einzelnen Häfen; die Buchungswege der regionalen Hafenbetreiber sind nicht belegt (Stand 12/2026).
 
 Vor den großen Handelshäfen wie Valencia, Castellón, Tarragona und Barcelona sind Gebiete ausgewiesen, in denen Ankern und Fischen verboten ist; ihre Grenzen stehen in der Seekarte. Mehrere Häfen und Zufahrten verschlicken, unter anderen Valencia. Wer einen kleineren Hafen anläuft, fragt die aktuelle Tiefe vorher beim Hafen nach, statt sich auf die Karte zu verlassen.
 

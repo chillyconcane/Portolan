@@ -10,8 +10,9 @@ befunde:
     und Änderungsbedarf sind noch nicht am Buchtext festgestellt.'
   richtung: Zentralen Auftrag np-20261207-eu-grundlagen laden; Ergebnis je Band mit geprüftem Commit,
     Datum und Belegen fortschreiben. Keine automatische Textänderung oder Übernahme.
-  status: erledigt
+  status: entschieden
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-eu-grundlagen; Ergebnis E1 24.12.2026 siehe editorial/banduebergreifende-nachpruefungen.md#e1--eu-zoll--und-schengen-grundlagen-ergebnis-24122026
+  frage: 'A.4 25.12.2026: Geprüft: 5.1 nennt die Schengen- und EU-Regeln (keine Ein- und Ausklarierung für EU-Yachten aus Schengen-Staaten, Einklarierung für Nicht-EU-Yachten und aus Gibraltar); kein Widerspruch.'
 - id: b-002
   abschnitt: book
   art: fakt
@@ -21,8 +22,9 @@ befunde:
     sind; nur die für das Revier zuständigen Stationen übernehmen. Prüfkandidat; Betroffenheit und Änderungsbedarf
     sind noch nicht am Buchtext festgestellt.'
   richtung: 'Zentrale Prüfung 24.12.2026 (Q2). Kennungen, Frequenzen und Terminzuordnung (Cabo la Nao X 518 kHz, M 490 kHz) stimmen mit dem Plan von Salvamento Marítimo überein. Offen: Angabe „Reichweite etwa 400 sm“ ist amtlich nicht bestätigt (Verzeichnisse nennen kleinere Reichweiten); Angabe belegen oder streichen.'
-  status: offen
+  status: entschieden
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-spanien-wetterfunk
+  frage: 'A.4 25.12.2026: Angabe „Reichweite etwa 400 sm“ in 4.4 gestrichen; übrige Angaben bestätigt.'
 - id: b-003
   abschnitt: book
   art: fakt
@@ -32,5 +34,6 @@ befunde:
     betroffen schließen; sonst Phasen und Yachtanwendung amtlich abgleichen. Prüfkandidat; Betroffenheit
     und Änderungsbedarf sind noch nicht am Buchtext festgestellt.'
   richtung: 'Zentrale Prüfung 24.12.2026 (Q2). Der Band enthält nur eine beiläufige Gibraltar-Aussage ohne Aussage zu Abkommens- oder Zollphase; kein Widerspruch zum zentralen Stand. Verweis: Band Costa del Sol, Grundlagen, Abschnitt 5.5 Gibraltar. Offene Phasenfrage dort geführt.'
-  status: erledigt
+  status: entschieden
   quelle: editorial/banduebergreifende-nachpruefungen.md; zentrale Kennung np-20261207-gibraltar-phasen
+  frage: 'A.4 25.12.2026: Zentrale Prüfung bestätigt, nicht betroffen.'

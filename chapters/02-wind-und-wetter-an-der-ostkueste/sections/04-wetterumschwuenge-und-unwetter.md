@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Im Winter dreht der Wind vor Barcelona oft sehr plötzlich. Die Kreuzsee, die dabei entsteht, ist für kleine Fahrzeuge gefährlich. Wind zwischen NO und SO bringt im Winter Regen und bei Stärke schwere See; Südsturm ist selten, richtet in Hafen und Reede aber Schaden an.
 
-Im Herbst können Kaltlufttropfen in der Höhe (DANA, Gota fría) über der warmen See Gewitter mit sehr starkem Regen auslösen, besonders zwischen Valencia und Alicante. Solche Lagen kündigen die Warnungen der AEMET an.
+Im Herbst können Kaltlufttropfen in der Höhe (DANA, Gota fría) über der warmen See Gewitter mit sehr starkem Regen auslösen, besonders zwischen Valencia und Alicante. Solche Lagen kündigen die Warnungen der AEMET an. Wie oft sie auftreten und welche Warnstufen der AEMET für die See gelten, ist nicht belegt (Stand 12/2026).
 
 Bei Wind aus O oder NO hüllt sich der Montgó bei Dénia (752 m) meist in Wolken.

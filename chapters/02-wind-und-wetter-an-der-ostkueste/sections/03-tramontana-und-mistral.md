@@ -27,4 +27,4 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Im Norden der Costa Brava weht die Tramontana aus N bis NW von den Pyrenäen herunter. Am Cap de Creus und im Golf von Roses ist sie am stärksten, oft bei wolkenlosem Himmel und unvermittelt. Weiter südlich kommt der Mistral aus dem Golfe du Lion als Nordwind an; vor dem Ebrodelta und den Columbretes kann er Sturmstärke erreichen. Vor Tarragona weht im Winter häufig starker Wind aus W und besonders aus NW.
+Im Norden der Costa Brava weht die Tramontana aus N bis NW von den Pyrenäen herunter. Am Cap de Creus und im Golf von Roses ist sie am stärksten, oft bei wolkenlosem Himmel und unvermittelt. Weiter südlich kommt der Mistral aus dem Golfe du Lion als Nordwind an; vor dem Ebrodelta und den Columbretes kann er Sturmstärke erreichen. Vor Tarragona weht im Winter häufig starker Wind aus W und besonders aus NW. Häufigkeit und Stärke von Tramontana und Mistral sind in Zahlen amtlich nicht belegt (Stand 12/2026).

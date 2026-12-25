@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Für Notfälle auf See ist Salvamento Marítimo zuständig. Die AEMET nennt an dieser Küste Leitstellen in Cartagena, Valencia, Tarragona und Barcelona. Die Leitstellen hören auf UKW-Kanal 16 und DSC-Kanal 70. Als Notrufnummer von Salvamento Marítimo gilt 900 202 202 (so auch die balearische Hafenbehörde, Stand 2022), außerdem die europäische Notrufnummer 112.
+Für Notfälle auf See ist Salvamento Marítimo zuständig. Die AEMET nennt an dieser Küste Leitstellen in Cartagena, Valencia, Tarragona und Barcelona. Ob auch in Castellón eine Leitstelle besteht, ist nicht belegt (Stand 12/2026). Die Leitstellen hören auf UKW-Kanal 16 und DSC-Kanal 70. Als Notrufnummer von Salvamento Marítimo gilt 900 202 202 (so auch die balearische Hafenbehörde, Stand 2022), außerdem die europäische Notrufnummer 112.
 
 Häfen und Marinas rufen auf UKW Kanal 9 oder auf einem eigenen Kanal; die Angaben stehen in den Hafenkapiteln.
 
