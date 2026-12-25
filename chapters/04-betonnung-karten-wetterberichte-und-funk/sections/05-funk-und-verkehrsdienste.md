@@ -2,11 +2,11 @@
 id: sec-04-05-funk-und-verkehrsdienste
 number: '4.5'
 title: Funk und Verkehrsdienste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.5 Funk und Verkehrsdienste
@@ -29,13 +29,19 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Im Revier arbeiten mehrere Verkehrsdienste (VTS). Teilnahmepflichtig sind jeweils Berufsfahrzeuge über 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Gefahrgutschiffe und Schiffe mit mehr als 50 Fahrgästen. Eine Yacht unter 40 m fällt nicht darunter, hört aber sinnvollerweise mit:
+Im Revier arbeiten mehrere Verkehrsdienste (VTS). Teilnahmepflichtig sind jeweils Berufsfahrzeuge ab 300 BRZ, Fahrzeuge über 40 m Länge, manövrierbehinderte Fahrzeuge, Gefahrgutschiffe und Schiffe mit mehr als 50 Fahrgästen. Eine Yacht unter 40 m fällt nicht darunter, hört aber sinnvollerweise mit:
 
 - **Korfu:** Kerkira Traffic auf UKW-Kanal 13 für die Straße von Korfu zwischen der Nordspitze der Insel, der albanischen Grenze und dem Südosten Korfus; Igoumenitsa Traffic auf Kanal 13 oder 14 regelt den Einbahnverkehr in der Zufahrtsrinne nach Igoumenitsa. Der Fährverkehr im Hafen von Korfu ist dicht.
 - **Golf von Patras:** Patrai Traffic auf UKW-Kanal 13 und 14.
-- **Brücke Rio-Antirrio:** Rio Traffic auf UKW-Kanal 13 und 14 koordiniert den Verkehr unter der Brücke. Teilnahmepflichtige Fahrzeuge melden sich 12, 5 und 2 sm vor der Brücke: von Osten kommend bei Rio Traffic, von Westen kommend bei Patrai Traffic. Für Yachten beschreibt ein Revierführer von 2026 folgendes Verfahren: Sportboote bis 20 m melden sich etwa 5 sm vor der Brücke auf Kanal 14 bei Rio Traffic mit Name, Bootstyp, Fahrtrichtung und Masthöhe und noch einmal 1 sm vor der Brücke. Die Verkehrszentrale weist das Brückenfeld zu. Die Segel sind zu bergen, die Durchfahrt erfolgt unter Motor mit höchstens 6 kn, Anhalten ist verboten. Nach Pub. 132 (2026) hat die Brücke in der Mitte 45 m lichte Höhe; eine technische Beschreibung nennt 52 m. Für die Planung gilt der niedrigere Wert; die für Yachten freigegebene Öffnung ist bei Rio Traffic zu erfragen. Nach einer Revierbeschreibung nutzen kleine Fahrzeuge in der Regel die Steuerbordseite des Fahrwassers, große Schiffe das mittlere Feld. Eine amtliche Fassung dieser Regeln für Yachten wurde nicht ermittelt.
+- **Brücke Rio-Antirrio:** Rio Traffic auf UKW-Kanal 13 und 14 koordiniert den Verkehr unter der Brücke. Das Verfahren steht im Absatz „Brücke Rio-Antirrio“ unten.
 - **Kanal von Korinth:** Die Kanalverwaltung hört UKW-Kanal 11. Einzelheiten im Band „Kanal von Korinth und Golf von Korinth“.
 - **Hafenbehörden:** Die Hafenpolizei (Limenarchio) ist in den größeren Häfen über UKW erreichbar. Pub. 132 (2026) nennt für die Hafenämter von Preveza, Mesolongi, Argostoli, Zakynthos, Patras und Pylos Kanal 12, teils zusätzlich Kanal 18; Pylos hört außerdem 16 und 68. Einzelne Marinas arbeiten auf eigenen Kanälen. Die Hafenämter mit Telefon und E-Mail stehen in 5.3.
+
+### Brücke Rio-Antirrio
+
+Teilnahmepflichtige Fahrzeuge melden sich 12, 5 und 2 sm vor der Brücke: von Osten kommend bei Rio Traffic, von Westen kommend bei Patrai Traffic. Für Yachten beschreibt ein Revierführer von 2026 folgendes Verfahren: Sportboote bis 20 m melden sich etwa 5 sm vor der Brücke auf Kanal 14 bei Rio Traffic mit Name, Bootstyp, Fahrtrichtung und Masthöhe und noch einmal 1 sm vor der Brücke. Die Verkehrszentrale weist das Brückenfeld zu. Die Segel sind zu bergen, die Durchfahrt erfolgt unter Motor mit höchstens 6 kn, Anhalten ist verboten. Nach Pub. 132 (2026) hat die Brücke in der Mitte 45 m lichte Höhe; eine technische Beschreibung nennt 52 m. Für die Planung gilt der niedrigere Wert; die für Yachten freigegebene Öffnung ist bei Rio Traffic zu erfragen. Nach einer Revierbeschreibung nutzen kleine Fahrzeuge in der Regel die Steuerbordseite des Fahrwassers, große Schiffe das mittlere Feld. Eine amtliche Fassung dieser Regeln für Yachten ist nicht belegt (Stand 12/2026).
+
+### Seenotrettung
 
 Für die Seenotrettung in griechischen Gewässern ist das gemeinsame Rettungsleitzentrum der Küstenwache in Piräus (JRCC Piräus) zuständig. Das Seenotrettungsgebiet ist in fünf Teilgebiete geteilt; das Ionische Meer gehört zum Teilgebiet der Rettungsunterzentrale Patras (RSC Patra). Küstenfunkstellen hören ständig auf den internationalen Notfrequenzen. Kontakte nach Pub. 140 (2025):
 
