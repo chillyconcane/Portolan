@@ -2,18 +2,18 @@
 id: sec-02-03-golf-von-la-spezia-und-versilia
 number: '2.3'
 title: Golf von La Spezia und Versilia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Golf von La Spezia und Versilia
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt die Windverhältnisse bei Golf von La Spezia und Versilia und ihre Wirkung auf Ansteuerung und Liegeplatz.
+Der Abschnitt beschreibt die Windverhältnisse im Golf von La Spezia und an der Versilia und ihre Wirkung auf Ansteuerung und Liegeplatz.
 
 ## Kurzbeschreibung
 

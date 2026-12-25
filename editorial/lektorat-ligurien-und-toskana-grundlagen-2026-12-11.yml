@@ -25,11 +25,14 @@ befunde:
   abschnitt: book
   art: aufbau
   schweregrad: gering
-  befund: 'Ausführlichkeit: 8 Hinweise der Vorprüfung. Die Abschnitte sind nutzbar, einzelne Orts- und Sachdarstellungen
-    können mit weiteren belegbaren Angaben gestreckt werden.'
+  befund: 'Ausführlichkeit: 8 Hinweise der Vorprüfung. Die Abschnitte sind nutzbar, einzelne Orts- und Sachdarstellungen können
+    mit weiteren belegbaren Angaben gestreckt werden.'
   richtung: Belegbare Angaben ergänzen, keinen Fülltext.
-  frage: 'Nicht ermittelt (23.12.2026): Ergänzung belegbarer Angaben ist gezielte Quellenarbeit je Abschnitt; in dieser Umsetzung kein zusätzlicher Beleg gefunden.'
-  quelle: 'Q8a 24.12.2026: Kurze Abschnitte (z. B. 2.6 Nebel, 4.1 Seezeichen, 5.5 Nationalpark) nach Quellenlage geprüft; Pub. 131 und Pub. 113 geben dazu nichts Weiteres her, Fülltext wird nicht ergänzt. Erneute Prüfung beim Abschnittslektorat, wenn neue Quellen vorliegen.'
+  frage: 'Nicht ermittelt (23.12.2026): Ergänzung belegbarer Angaben ist gezielte Quellenarbeit je Abschnitt; in dieser Umsetzung
+    kein zusätzlicher Beleg gefunden.'
+  quelle: 'Q8a 24.12.2026: Kurze Abschnitte (z. B. 2.6 Nebel, 4.1 Seezeichen, 5.5 Nationalpark) nach Quellenlage geprüft;
+    Pub. 131 und Pub. 113 geben dazu nichts Weiteres her, Fülltext wird nicht ergänzt. Erneute Prüfung beim Abschnittslektorat,
+    wenn neue Quellen vorliegen.'
   status: entschieden
 - id: b-005
   abschnitt: book
@@ -37,14 +40,17 @@ befunde:
   schweregrad: gering
   befund: OSM-Korrekturlauf, Bildrechte und Bildqueue, Forenprüfung und PDF-Probedruck stehen aus.
   richtung: Technische und visuelle Ausgabe vorbereiten; keine Freigabe behaupten.
-  frage: 'Nicht ermittelt (23.12.2026): OSM-Korrekturlauf, Bildrechte, Forenprüfung und PDF-Probedruck sind technische und visuelle Schritte, keine Quellenfrage; unverändert offen.'
+  frage: 'Nicht ermittelt (23.12.2026): OSM-Korrekturlauf, Bildrechte, Forenprüfung und PDF-Probedruck sind technische und
+    visuelle Schritte, keine Quellenfrage; unverändert offen.'
   status: offen
 - id: b-006
   abschnitt: book
   art: fakt
   schweregrad: wesentlich
-  befund: Der Grundlagenband ist noch nicht in jedem Abschnitt einzeln gegen die 2025er-Ausgabe nachgezogen; die
-    Regionalbände zitieren sie bereits.
+  befund: Der Grundlagenband ist noch nicht in jedem Abschnitt einzeln gegen die 2025er-Ausgabe nachgezogen; die Regionalbände
+    zitieren sie bereits.
   richtung: Quellenstand je Abschnitt gegen NGA Pub. 131 (2025) prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Alle Abschnitte wurden in der Initialisierung vom 15.12.2026 und im Ausbau A11.3 gegen Pub. 131
+    (2025) neu gefasst und belegt; A.4 hat sie vollständig gelesen. Entschieden nach E11. Vorher: Q7/E12 24.12.2026: Nicht
+    ermittelt: In den in diesem Lauf gesichteten Quellen nicht belegt; der Text bleibt unverändert.'

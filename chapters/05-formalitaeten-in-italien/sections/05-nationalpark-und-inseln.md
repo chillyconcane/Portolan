@@ -2,11 +2,11 @@
 id: sec-05-05-nationalpark-und-inseln
 number: '5.5'
 title: Nationalpark und Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Nationalpark und Inseln
@@ -17,7 +17,7 @@ Der Abschnitt erklärt die Zugangsregeln für Nationalpark und Inseln und die da
 
 ## Kurzbeschreibung
 
-Mehrere Inseln des Toskanischen Archipels dürfen nur mit Genehmigung oder gar nicht angelaufen werden; dazu Abschnitt 6.1. Der Abschnitt nennt die Inseln des Parks, die Sperrgebiete für große Schiffe und die Verbote an Pianosa, Giannutri, Gorgona und Giglio.
+Inseln des Nationalparks, Sperrgebiete für große Schiffe und die Verbote an Pianosa, Giannutri, Gorgona und Giglio; Zonen und Zugangsregeln in Abschnitt 6.1.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -33,7 +33,7 @@ Mehrere Inseln des Toskanischen Archipels dürfen nur mit Genehmigung oder gar n
 
 Zum Parco Nazionale dell’Arcipelago Toscano gehören Gorgona, Capraia, Elba, Pianosa, Montecristo, Giglio, Giannutri, Palmaiola und Cerboli sowie die Felsgruppen Formiche di Grosseto und Formiche di Montecristo. Im ganzen Park ist verboten, was die Tierwelt stört. Gefischt werden darf nur mit besonderer Erlaubnis, und an Brutplätze von Seevögeln darf man weder nahe heranfahren noch dort landen.
 
-Um die einzelnen Inseln liegen Sperrgebiete von bis zu 6 sm Breite, die in der Seekarte eingetragen sind. Sie gelten für Fracht- und Fahrgastschiffe über 500 BRZ, die dort weder fahren noch ankern dürfen, sofern sie nicht einen Hafen anlaufen. Yachten unter dieser Größe betrifft das Verbot nicht, wohl aber die Zone 1 des Parks.
+Um die einzelnen Inseln liegen Sperrgebiete von bis zu 6 sm Breite, die in der Seekarte eingetragen sind. Sie gelten für Fracht- und Fahrgastschiffe ab 500 BRZ, die dort weder fahren noch ankern dürfen, sofern sie nicht einen Hafen anlaufen. Yachten unter dieser Größe betrifft das Verbot nicht, wohl aber die Zone 1 des Parks.
 
 Einzelne Inseln haben eigene Verbote. An der Küste von Pianosa sind Landen und Anhalten verboten. Giannutri darf man wegen archäologischer Arbeiten an den meisten Küstenabschnitten nicht näher als 0,1 sm passieren. Gorgona ist Strafkolonie; einen sicheren Ankerplatz gibt es dort wegen des felsigen Grundes und der großen Tiefen dicht unter Land fast nirgends. Rund 4 sm westlich von Giglio liegt ein Sperrgebiet, über das man sich vor dem Einlaufen bei den Behörden erkundigt.
 

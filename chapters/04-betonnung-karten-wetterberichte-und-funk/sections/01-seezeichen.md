@@ -2,11 +2,11 @@
 id: sec-04-01-seezeichen
 number: '4.1'
 title: Seezeichen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.1 Seezeichen
@@ -17,7 +17,7 @@ Der Abschnitt erklärt Seezeichen und die daraus folgenden Regeln für die Navig
 
 ## Kurzbeschreibung
 
-An der ligurischen und toskanischen Küste gilt das System der IALA-Region A: Steuerbordseite grün, Backbordseite rot, gerechnet in Richtung des Einlaufens.
+An der ligurischen und toskanischen Küste gilt das System der IALA-Region A: Steuerbordseite grün, Backbordseite rot, bezogen auf die Betonnungsrichtung der Seekarte.
 
 ## Recherche- und Brainstorming-Ergebnisse
 

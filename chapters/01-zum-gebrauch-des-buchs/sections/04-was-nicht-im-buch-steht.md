@@ -2,11 +2,11 @@
 id: sec-01-04-was-nicht-im-buch-steht
 number: '1.4'
 title: Was nicht im Buch steht
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.4 Was nicht im Buch steht
