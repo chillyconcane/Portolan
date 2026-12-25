@@ -20,6 +20,8 @@ Eingang zwischen Kap Paliouri und Kap Ambelos, meist zu tief zum Ankern; Novembe
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Ausbau 25.12.2026 (A14.3):** Kap Pirgos knapp, Quellen ausgeschöpft: nur ergänzt, dass die Feuerliste kein Feuer verzeichnet; Ankerplätze vor Kap Kassandra standen schon im Text. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) 17.3, PDF-S. 261; Feuer List of Lights Pub. 113, Ausgabe Nov. 2025 (`src-nga-pub113-2025`) Nr. 16640 (Kassandra), kein Eintrag für Pirgos. Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen, Wiederholungstexte entfernt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.3, S. 261, und Abschn. 17.8, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16640, 16644. Bauwerkshöhe Kap Kassandra: Pub. 132 nennt 14 m, Pub. 113 (Nov. 2025) 18,3 m (Befund). Keine Freigabe.
 
 ## Manuskript
@@ -46,4 +48,4 @@ Kap Kassandra (39°57′N 23°21′E), die Südwestspitze der Halbinsel, ist ein
 
 ### Kap Pirgos
 
-Kap Pirgos, 9 sm nordnordwestlich von Kap Kassandra, trägt einen Turm und hat unreinen Grund vor sich.
+Kap Pirgos, 9 sm nordnordwestlich von Kap Kassandra, trägt einen Turm und hat unreinen Grund vor sich. Ein Feuer ist für das Kap nicht verzeichnet.

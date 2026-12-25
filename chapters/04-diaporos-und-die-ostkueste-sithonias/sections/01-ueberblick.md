@@ -20,6 +20,8 @@ Bewaldete Insel Diaporos mit Inselchen und Felsen; Mesopanagia mit 7 bis 16 m f�
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Ausbau 25.12.2026 (A14.3):** Pyrgadikia um Lage, Position und Bauwerk des Feuers ergänzt, Arkouda um fehlendes Feuer und Lage zu Pyrgadikia und Ammouliani (Entfernungen aus amtlichen Positionen gerechnet, rund 3 bzw. 5 sm). Mesopanagia unverändert (knapp: Grund, Schutz und Versorgung nennt keine amtliche Quelle); das Molenfeuer Panagia (Nr. 16677) gehört zum Festlandhafen, nicht zu Mesopanagia. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) 17.9, PDF-S. 267; Feuer List of Lights Pub. 113, Ausgabe Nov. 2025 (`src-nga-pub113-2025`) Nr. 16680; kein Eintrag für Arkouda und Mesopanagia. Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.9, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16676, 16677, 16680. Keine Freigabe.
 
 ## Manuskript
@@ -42,8 +44,8 @@ Der kleine Hafen von Panagia an der Festlandküste gegenüber Diaporos hat ein M
 
 ### Pyrgadikia
 
-In der Bucht von Pyrgadikia weiter nördlich steht ein Feuer mit Q.R, 6 m, 3 sm (Stand 2025).
+Die Bucht von Pyrgadikia liegt am Nordende des Golfs, rund 3 sm westlich von Kap Arkouda. Ihr Feuer steht auf einem Gittermast (40°20′N 23°43′E) und zeigt Q.R, 6 m, 3 sm (Stand 2025).
 
 ### Arkouda
 
-Kap Arkouda (40°20′N 23°47′E) am Kopf des Golfs ist auffällig und steigt steil auf 180 m an.
+Kap Arkouda (40°20′N 23°47′E) am Kopf des Golfs ist auffällig und steigt steil auf 180 m an. Ein eigenes Feuer hat das Kap nicht; das nächste zeigt die Bucht von Pyrgadikia. Rund 5 sm östlich liegt die kahle, 100 m hohe Insel Ammouliani (siehe 5.2).

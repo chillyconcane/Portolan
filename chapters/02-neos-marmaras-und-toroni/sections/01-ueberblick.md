@@ -20,6 +20,8 @@ Neos Marmaras mit kleinem Pier, Schulgebäude, Molenfeuer und Ankerreede; Porto 
 
 ## Recherche- und Brainstorming-Ergebnisse
 
+**Ausbau 25.12.2026 (A14.3):** Kelifos knapp, Quellen ausgeschöpft: nur ergänzt, dass die Feuerliste kein Feuer verzeichnet. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) 17.8, PDF-S. 266; Feuer List of Lights Pub. 113, Ausgabe Nov. 2025 (`src-nga-pub113-2025`) kein Eintrag für Kelifos. Keine Freigabe.
+
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 17.8, S. 266. Feuer Pub. 113 (Nov. 2025) Nr. 16664, 16666, 16667. Marinaangaben nach Betreiber wie im Quellenabgleich vom 05.12.2026. Keine Freigabe.
 
 ## Manuskript
@@ -38,4 +40,4 @@ An der Westseite Sithonias liegt Nikiti mit einem kleinen Hafen; der Kopf der Au
 
 ### Kelifos
 
-Die unbewohnte Insel Kelifos, 110 m hoch und von Untiefen gesäumt, liegt 6,5 sm nordwestlich von Kap Papadia.
+Die unbewohnte Insel Kelifos, 110 m hoch und von Untiefen gesäumt, liegt 6,5 sm nordwestlich von Kap Papadia. Ein Feuer ist für die Insel nicht verzeichnet.
