@@ -48,3 +48,73 @@ entries:
   by: chillyconcane
   commit: 6ad8a420ec743fcb1a9133b15c9b8d4edd328b5a
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: content_sha256=accce92d03eed56e78dbd04b609f110a3994f4d5adfd43b61093df1570db2079
+- kind: section
+  id: sec-01-02-propriano
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: content_sha256=6022df2a5fabd4ce52c50a71a9daaaad47ab13210ebeeb407ea9b939144e2e92
+- kind: chapter
+  id: ch-01-propriano-und-der-golfe-de-valinco
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: content_sha256=d40fab61e8241a04d0cb7d7e5575fb1e85670b29885b8e5a51eb70e237645b3c
+- kind: section
+  id: sec-02-02-ankern-schwell-und-beschraenkte-wasserflaechen
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: content_sha256=65d7d436061938c05fca5161d5bd24ce23a4066d100d6443aa48c20681aed079
+- kind: section
+  id: sec-02-03-ergaenzende-amtliche-einordnung
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: content_sha256=dd65c39628a34a98fca17bdbd347658073506521a9911f25fd8f5ccaeb7657f1
+- kind: chapter
+  id: ch-02-ajaccio-und-sein-golf
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: content_sha256=d26f384050399027c90cf8a4f0b9dfb8a306e6fa6ef184a6028e3559afde46b6
+- kind: section
+  id: sec-03-02-lava-und-sagone
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: content_sha256=d5c4727b3db1bbe916ea22ab39e139552829b868c29bc5cab27fb5fb1541ccba
+- kind: chapter
+  id: ch-03-die-iles-sanguinaires-und-der-golfe-de-sagone
+  action: granted
+  at: '2026-12-25T20:30:03+00:00'
+  by: chat
+  commit: 2024015212c90e8e4b8a86cc66aece95420671dd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

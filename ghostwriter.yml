@@ -89,7 +89,7 @@ structure:
     public: true
     title: Propriano und der Golfe de Valinco
     path: chapters/01-propriano-und-der-golfe-de-valinco
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Ajaccio und sein Golf
     path: chapters/02-ajaccio-und-sein-golf
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -121,7 +121,7 @@ structure:
     public: true
     title: Die Îles Sanguinaires und der Golfe de Sagone
     path: chapters/03-die-iles-sanguinaires-und-der-golfe-de-sagone
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
