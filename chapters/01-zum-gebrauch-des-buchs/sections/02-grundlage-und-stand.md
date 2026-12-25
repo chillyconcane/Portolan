@@ -17,7 +17,7 @@ Erklären, worauf die Angaben der Serie beruhen, wie Stand und Datum gekennzeich
 
 ## Kurzbeschreibung
 
-Abgleich mit einem bis Oktober 2026 berichtigten Seehandbuch, einem Planungshandbuch von 2026 und dem Feuerverzeichnis von November 2025; veränderliche Angaben tragen „(Stand …)“; Lücken stehen als „hier noch nicht beschrieben“ im Text.
+Abgleich mit einem bis Oktober 2026 berichtigten Seehandbuch, einem Planungshandbuch von 2026 und dem Feuerverzeichnis von November 2025; veränderliche Angaben tragen „(Stand …)“; Lücken stehen als „nicht belegt (Stand 12/2026)“ im Text.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -27,4 +27,4 @@ Abgleich mit einem bis Oktober 2026 berichtigten Seehandbuch, einem Planungshand
 
 Die Küsten- und Hafenbeschreibungen der Serie sind mit einem Seehandbuch abgeglichen, das bis Oktober 2026 berichtigt ist, die Sperr-, Schieß- und Landungsregeln zusätzlich mit einem Planungshandbuch von 2026 und die Feuer mit dem Feuerverzeichnis von November 2025. Beide Seehandbücher richten sich an die Berufsschifffahrt; kleine Häfen, Marinas und Ankerbuchten kommen dort selten vor. Angaben für Yachten zu Marinas, Gebühren und Formalitäten stammen aus weiteren Quellen.
 
-Angaben, die sich ändern können, tragen ein Datum in der Form „(Stand 2026)“. Was für einen Ort noch fehlt, steht im Text als „hier noch nicht beschrieben“. Das Buch ersetzt weder amtliche Seekarten noch die Nachrichten für Seefahrer; maßgeblich sind die aktuellen Karten und Bekanntmachungen des türkischen Hydrographischen Dienstes und die Weisungen der Hafenbehörden.
+Angaben, die sich ändern können, tragen ein Datum in der Form „(Stand 2026)“. Was für einen Ort noch fehlt, steht im Text als „nicht belegt (Stand 12/2026)“, weil sich dafür keine verlässliche Quelle fand. Das Buch ersetzt weder amtliche Seekarten noch die Nachrichten für Seefahrer; maßgeblich sind die aktuellen Karten und Bekanntmachungen des türkischen Hydrographischen Dienstes und die Weisungen der Hafenbehörden.

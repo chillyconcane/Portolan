@@ -25,7 +25,7 @@ Besondere Umweltschutzgebiete mit Regeln zu Ankern, Fischen und Abwasser; Ankerv
 
 ## Manuskript
 
-Mehrere Küstenabschnitte im Revier sind als besondere Umweltschutzgebiete ausgewiesen, mit Regeln zum Ankern, Fischen und zur Abwasserentsorgung. Welche Gebiete das sind und wo ihre Grenzen liegen, ist hier noch nicht beschrieben.
+Mehrere Küstenabschnitte im Revier sind als besondere Umweltschutzgebiete ausgewiesen, mit Regeln zum Ankern, Fischen und zur Abwasserentsorgung. Welche Gebiete das sind und wo ihre Grenzen liegen, ist nicht belegt (Stand 12/2026).
 
 Für alle Buchten gilt die Abwasserpflicht (5.2); in einzelnen Schutzgebieten dürfen Boote ohne Grau- und Schwarzwassertank nicht ankern. In der Bucht von Bozburun wird die Pflicht häufig kontrolliert, im Golf von Gökova und im Golf von Hisarönü seltener (Stand 2025).
 

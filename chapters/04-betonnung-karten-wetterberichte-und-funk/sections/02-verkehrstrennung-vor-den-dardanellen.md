@@ -2,11 +2,11 @@
 id: sec-04-02-verkehrstrennung-vor-den-dardanellen
 number: '4.2'
 title: Verkehrstrennung vor den Dardanellen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Verkehrstrennung vor den Dardanellen

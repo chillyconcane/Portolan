@@ -2,11 +2,11 @@
 id: sec-05-03-visum
 number: '5.3'
 title: Visum
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Visum

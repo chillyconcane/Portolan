@@ -25,4 +25,4 @@ Amtliche Seekarten des türkischen Hydrographischen Dienstes (SHOD), dazu Karten
 
 ## Manuskript
 
-Amtliche türkische Seekarten gibt der Hydrographische Dienst der türkischen Marine heraus (Seyir, Hidrografi ve Oşinografi Dairesi, SHOD). Neben den amtlichen Seekarten gibt er Kartensätze für Yachten heraus; 2006 erschienen die ersten beiden: 3001 für Bodrum bis Marmaris und 3002 von dort bis Finike, jeweils mit Übersichtskarten im Maßstab 1:300 000 und Plänen bis etwa 1:5 000. Welche Sätze heute die Ägäisküste nördlich von Bodrum abdecken, ist hier noch nicht beschrieben. Die Dardanellen selbst beschreiben eigene Seehandbücher.
+Amtliche türkische Seekarten gibt der Hydrographische Dienst der türkischen Marine heraus (Seyir, Hidrografi ve Oşinografi Dairesi, SHOD). Neben den amtlichen Seekarten gibt er Kartensätze für Yachten heraus; 2006 erschienen die ersten beiden: 3001 für Bodrum bis Marmaris und 3002 von dort bis Finike, jeweils mit Übersichtskarten im Maßstab 1:300 000 und Plänen bis etwa 1:5 000. Welche Sätze heute die Ägäisküste nördlich von Bodrum abdecken, ist nicht belegt (Stand 12/2026). Die Dardanellen selbst beschreiben eigene Seehandbücher.

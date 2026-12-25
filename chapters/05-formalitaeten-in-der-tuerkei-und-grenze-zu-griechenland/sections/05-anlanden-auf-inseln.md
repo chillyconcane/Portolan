@@ -2,11 +2,11 @@
 id: sec-05-05-anlanden-auf-inseln
 number: '5.5'
 title: Anlanden auf Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Anlanden auf Inseln
@@ -25,6 +25,6 @@ Landungsverbot auf den Saros-Inseln und an der Küste zwischen Kavaksuyu und Gü
 
 ## Manuskript
 
-Auf den Saros-Inseln und an der Küste des Golfs von Saros zwischen den Mündungen von Kavaksuyu und Güneyli ist das Anlanden verboten (Stand 2026). Für Bozcaada, die Tavşan Adaları und Gökçeada ist eine besondere Genehmigung vorgeschrieben. Ob das auch für eine Yacht in den Häfen der bewohnten Inseln Bozcaada und Gökçeada gilt, ist hier noch nicht beschrieben; vor dem Anlaufen fragt man beim Hafenamt. Am Nordufer des Kanals zwischen Lesbos und dem Festland ist das Anlanden ebenfalls untersagt.
+Auf den Saros-Inseln und an der Küste des Golfs von Saros zwischen den Mündungen von Kavaksuyu und Güneyli ist das Anlanden verboten (Stand 2026). Für Bozcaada, die Tavşan Adaları und Gökçeada ist eine besondere Genehmigung vorgeschrieben. Ob das auch für eine Yacht in den Häfen der bewohnten Inseln Bozcaada und Gökçeada gilt, ist nicht belegt (Stand 12/2026); vor dem Anlaufen fragt man beim Hafenamt. Am Nordufer des Kanals zwischen Lesbos und dem Festland ist das Anlanden ebenfalls untersagt.
 
 An Uzunada im Golf von İzmir sind Ankern, Annähern und Anlanden verboten; die Insel liegt in einem Marinesperrgebiet (6.1).

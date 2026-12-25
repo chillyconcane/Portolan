@@ -2,11 +2,11 @@
 id: sec-05-04-grenze-zu-griechenland
 number: '5.4'
 title: Grenze zu Griechenland
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Grenze zu Griechenland

@@ -2,11 +2,11 @@
 id: sec-02-01-der-sommerwind-aus-norden
 number: '2.1'
 title: Der Sommerwind aus Norden
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Der Sommerwind aus Norden

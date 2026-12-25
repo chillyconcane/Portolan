@@ -2,11 +2,11 @@
 id: sec-03-01-der-ausstrom-der-dardanellen
 number: '3.1'
 title: Der Ausstrom der Dardanellen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.1 Der Ausstrom der Dardanellen
