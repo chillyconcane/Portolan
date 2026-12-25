@@ -32,22 +32,22 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Die schmale Bucht Bademli Limanı (39°01′N 26°48′E) öffnet sich 3,7 sm nördlich von Maltepe Burnu. In ihrer Südwestanfahrt liegen die beiden Baston Adaları; das äußere Inselchen Garip Adası ist 24 m hoch und liegt 0,9 sm vor der Küste. Die weißen Kliffe an ihren Südenden heben sich gut gegen die rotbraunen Kliffe des Festlands ab. Pisa Burnu, die nördliche Einfahrtsspitze, trägt ein Feuer; ihr sind Untiefen bis etwa 1,2 sm nach W vorgelagert. Das Einfahrtsfahrwasser ist nur etwa 100 m breit und mindestens 6,1 m tief. Im äußeren Teil der Bucht stehen 6 bis 11 m, der innere Teil ist flach.
 
-Pisa Burnu Feuer (im Feuerverzeichnis „Adatepe Burnu“): Q(9) WR 15s, 31 m, W 10 sm, R 6 sm (Stand 2025).
+Pisa Burnu Feuer (im Feuerverzeichnis „Adatepe Burnu“): Q(9)WR 15 s, 31 m, W 10 sm, R 6 sm (Stand 2025).
 
 ### Dikili
 
-Der kleine Hafen Dikili (39°04′N 26°53′E) liegt am Kopf einer Bucht und ist nach NW durch eine Mole geschützt. Ein 100 m langer Jetty ragt vor der Stadt nach W und NW; an beiden Seiten liegen Liegeplätze von etwa 65 m Länge mit 6 bis 10 m. Ihn nutzen kleine Fahrzeuge, Fähren, Küstenfahrer und kleine Frachter bis 6.000 tdw; Kreuzfahrtschiffe setzen hier Fahrgäste für einen Besuch der Ruinen von Pergamon ab. 0,3 bis 1 sm westlich des Hafens kann auf 20 bis 30 m geankert werden. Für ausländische Schiffe gilt Lotsenpflicht, die ETA wird 24 Stunden vorher gemeldet; der Hafen ist über UKW-Kanal 16 erreichbar (Stand 2026). Liegeplätze und Versorgung für Yachten sind hier noch nicht beschrieben.
+Der kleine Hafen Dikili (39°04′N 26°53′E) liegt am Kopf einer Bucht und ist nach NW durch eine Mole geschützt. Ein 100 m langer Jetty ragt vor der Stadt nach W und NW; an beiden Seiten liegen Liegeplätze von etwa 65 m Länge mit 6 bis 10 m. Ihn nutzen kleine Fahrzeuge, Fähren, Küstenfahrer und kleine Frachter bis 6.000 tdw; Kreuzfahrtschiffe setzen hier Fahrgäste für einen Besuch der Ruinen von Pergamon ab. 0,3 bis 1 sm westlich des Hafens kann auf 20 bis 30 m geankert werden. Für ausländische Schiffe gilt Lotsenpflicht, die ETA wird 24 Stunden vorher gemeldet; der Hafen ist über UKW-Kanal 16 erreichbar (Stand 2026). Liegeplätze und Versorgung für Yachten sind nicht belegt (Stand 12/2026).
 
-Dikili, Wellenbrecher Südwestarm Feuer: F R, 5 m, 4 sm. Jettykopf Feuer: Fl Y 4s, 10 m, 3 sm (Stand 2025).
+Dikili, Wellenbrecher Südwestarm Feuer: F.R, 5 m, 4 sm. Jettykopf Feuer: Fl.Y 4 s, 10 m, 3 sm (Stand 2025).
 
 ### Madra Çayı
 
 Der Fluss Madra Çayı (39°10′N 26°46′E) mündet 9 sm NNW von Bademli Limanı an der Ostseite der Straße von Mytilini. Nahe der Mündung steht ein Feuer.
 
-Madra Çayı Feuer: Fl(4) W 15s, 12 m, 3 sm (Stand 2025).
+Madra Çayı Feuer: Fl(4)W 15 s, 12 m, 3 sm (Stand 2025).
 
 ### Kurbağa Burnu
 
 Kurbağa Burnu, 3,5 sm NW der Flussmündung, ist eine sandige Landzunge, die nach NW vorspringt. Der Küste zwischen Mündung und Spitze ist eine Bank mit weniger als 9 m bis 0,8 sm vorgelagert.
 
-Kurbağa Burnu, Wellenbrecherkopf Feuer: Fl W 5s, 3 m, 3 sm (Stand 2025).
+Kurbağa Burnu, Wellenbrecherkopf Feuer: Fl.W 5 s, 3 m, 3 sm (Stand 2025).

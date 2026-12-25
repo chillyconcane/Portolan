@@ -36,11 +36,11 @@ Der Golf von Çandarlı (Çandarlı Körfezi, 38°52′N 26°55′E) liegt unmit
 
 Das 41 m hohe Inselchen Tavşan Adası (38°51′N 26°53′E) liegt 1,5 sm NNW vom Ilıca Burnu; auf dem Gipfel steht das Feuer auf einem auffälligen, 6 m hohen Bauwerk. Pırasa Adası, 37 m hoch, liegt 0,8 sm NE und ist ebenfalls befeuert. Die İkiz Adaları, zwei felsige Inselchen mit vorgelagerten Untiefen, liegen im Nordteil des Golfs 1,6 sm NNE von Pırasa Adası.
 
-Tavşan Adası Feuer: Fl(3) W 10s, 61 m, 10 sm. Pırasa Adası Feuer: Fl W 5s, 44 m, 10 sm (Stand 2025).
+Tavşan Adası Feuer: Fl(3)W 10 s, 61 m, 10 sm. Pırasa Adası Feuer: Fl.W 5 s, 44 m, 10 sm (Stand 2025).
 
 ### Çandarlı
 
-Değirmenada Burnu (38°55′N 26°56′E), 4 sm östlich von Kemikli Burun, ist das Ende einer Landzunge, die vom Nordufer nach Süden in den Golf ragt. Im Ort Çandarlı steht 0,6 sm NNW davon eine auffällige Festung. Östlich der Landzunge kann auf 7 bis 15 m über Schlick mit gutem Halt geankert werden. Hafen und Liegeplätze sind hier noch nicht beschrieben.
+Değirmenada Burnu (38°55′N 26°56′E), 4 sm östlich von Kemikli Burun, ist das Ende einer Landzunge, die vom Nordufer nach Süden in den Golf ragt. Im Ort Çandarlı steht 0,6 sm NNW davon eine auffällige Festung. Östlich der Landzunge kann auf 7 bis 15 m über Schlick mit gutem Halt geankert werden. Hafen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Mardalık Adası
 

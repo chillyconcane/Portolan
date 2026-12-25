@@ -36,7 +36,7 @@ Die 202 m hohe Uzan Ada (Uzunada, 38°30′N 26°43′E) ist die größte Insel 
 
 **Vorsicht:** Vor der Uzan Ada ist das Ankern verboten, ebenso die Annäherung an ihre Küste ohne Erlaubnis; Landen ist untersagt. Um die Insel liegt ein Marinesperrgebiet, ein weiteres reicht bei Menteş von der Südküste des Golfs nach Norden in Richtung Menteş Geçidi (Stand 2026). Wer den Mordoğan Geçidi oder den Menteş Geçidi nimmt, legt den Kurs nach den Grenzen in der aktuellen Seekarte.
 
-Uzan Ada Feuer: Fl(3) W 15s, 50 m, 12 sm (Stand 2025).
+Uzan Ada Feuer: Fl(3)W 15 s, 50 m, 12 sm (Stand 2025).
 
 ### Hekim Adası
 
@@ -50,16 +50,16 @@ Der Gülbahçe Körfezi (38°26′N 26°39′E) ist ein kleiner Golf im Südwest
 
 Die Çiçek Adaları (38°24′N 26°47′E) sind eine Gruppe von Inselchen und Felsen vor dem Südostufer des Golfs. Ihr östliches Inselchen ist die 29 m hohe Yassıca Ada, 2,3 sm SSE von Hekim Adası; das Feuer steht auf einem Felsen 0,4 sm nördlich ihres Nordendes. In der Nähe liegen das Ankergebiet Nr. 3 um 38°23,9′N 26°51,4′E und das Sprengstoffankergebiet Nr. 4 um 38°23,9′N 26°49,5′E; 1,9 sm NE von Yassıca Ada liegt ein Verklappungsgebiet. Alle drei zeigt die Seekarte.
 
-Yassıca Ada Feuer (im Feuerverzeichnis „Kortas Island“): Fl W 5s, 7 m, 10 sm (Stand 2025).
+Yassıca Ada Feuer (im Feuerverzeichnis „Kortas Island“): Fl.W 5 s, 7 m, 10 sm (Stand 2025).
 
 ### Urla İskele
 
-Der Urla Limanı (38°23′N 26°46′E) ist eine Bucht am Südende des Golfs, vor der die Çiçek Adaları liegen. Vor dem Kopf der Bucht liegt Karantina Adası, über einen Damm mit dem Ufer verbunden; auf dem Inselchen steht ein auffälliges Krankenhaus. Das Inselchen Adacık, 2,1 sm NW von Karantina Adası, ist ebenfalls über einen Damm verbunden und trägt ein auffälliges Hotel. Etwa 0,5 sm SE von Adacık kann auf 18 m geankert werden. Hafen und Liegeplätze von Urla İskele sind hier noch nicht beschrieben.
+Der Urla Limanı (38°23′N 26°46′E) ist eine Bucht am Südende des Golfs, vor der die Çiçek Adaları liegen. Vor dem Kopf der Bucht liegt Karantina Adası, über einen Damm mit dem Ufer verbunden; auf dem Inselchen steht ein auffälliges Krankenhaus. Das Inselchen Adacık, 2,1 sm NW von Karantina Adası, ist ebenfalls über einen Damm verbunden und trägt ein auffälliges Hotel. Etwa 0,5 sm SE von Adacık kann auf 18 m geankert werden. Hafen und Liegeplätze von Urla İskele sind nicht belegt (Stand 12/2026).
 
-Urla Feuer: Fl G 3s, 8 m, 2 sm (Stand 2025).
+Urla Feuer: Fl.G 3 s, 8 m, 2 sm (Stand 2025).
 
 ### Güzelbahçe
 
-Güzelbahçe liegt am Südufer des Golfs östlich von Urla. Am Ufer steht ein Feuer, daneben liegt ein Fischerhafen mit befeuerter Haupt- und Nebenmole. Liegeplätze sind hier noch nicht beschrieben.
+Güzelbahçe liegt am Südufer des Golfs östlich von Urla. Am Ufer steht ein Feuer, daneben liegt ein Fischerhafen mit befeuerter Haupt- und Nebenmole. Liegeplätze sind nicht belegt (Stand 12/2026).
 
-Güzelbahçe Feuer: Fl(2) W 10s, 14 m, 18 sm. Fischerhafen, Hauptmole Feuer: Fl(2) R 6s, 10 m, 5 sm. Nebenmole Feuer: Fl(2) G 6s, 9 m, 5 sm (Stand 2025).
+Güzelbahçe Feuer: Fl(2)W 10 s, 14 m, 18 sm. Fischerhafen, Hauptmole Feuer: Fl(2)R 6 s, 10 m, 5 sm. Nebenmole Feuer: Fl(2)G 6 s, 9 m, 5 sm (Stand 2025).

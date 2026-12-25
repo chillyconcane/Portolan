@@ -32,20 +32,20 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Ilıca Burnu, 8,9 sm NE vom Aslan Burnu, ist das Ende einer steilen, kliffigen Landzunge und trägt ein Feuer. Etwa 1,2 sm ESE liegt ein schwimmendes LNG-Terminal mit einem 340 m langen T-Kopf-Jetty und 18 m Wassertiefe, an dem Tanker längsseits des Speicherschiffs festmachen.
 
-Ilıca Burnu Feuer: Fl W 5s, 50 m, 10 sm (Stand 2025).
+Ilıca Burnu Feuer: Fl.W 5 s, 50 m, 10 sm (Stand 2025).
 
 ### Aliağa
 
 Der kleine Hafen Aliağa (38°49′N 26°57′E) liegt im Aliağa Limanı, einem Einschnitt 3 sm östlich vom Ilıca Burnu. Am südwestlichen Kopf steht eine auffällige Raffinerie, die Stadt liegt am Südostufer. Süd- und Ostseite des Einschnitts säumt eine flache Bank; Tiefen unter 5 m reichen bis 0,5 sm vom Kopf. An der Nordwestseite ragt eine VLCC-Ölpier mit 480 m Liegelänge vor, an der Westseite ein T-förmiger Raffineriejetty mit vier Liegeplätzen, an der Südwestseite eine 80 m lange Ladepier mit 7 m. In der Mitte des Südteils liegt eine LPG-Plattform aus Dalben, über eine Unterwasserleitung mit dem Südufer verbunden. Die Einfahrtspunkte tragen Feuer.
 
-Für ausländische Schiffe über 500 BRZ gilt Lotsenpflicht; der Lotse steigt bei 38°50,5′N 26°57,3′E über und wird mindestens zwei Stunden vorher über UKW-Kanal 12 gerufen (Stand 2026). Für Gefahrgutschiffe über 1.000 BRZ und andere Frachtschiffe über 2.000 BRZ sind Schlepper vorgeschrieben. Um Aliağa und Nemrut liegen acht Ankergebiete für Tanker, Marine, Schiffe mit und ohne Gefahrgut und für die Abwrackwerft; ihre Lage zeigt die Seekarte. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Für ausländische Schiffe über 500 BRZ gilt Lotsenpflicht; der Lotse steigt bei 38°50,5′N 26°57,3′E über und wird mindestens zwei Stunden vorher über UKW-Kanal 12 gerufen (Stand 2026). Für Gefahrgutschiffe über 1.000 BRZ und andere Frachtschiffe über 2.000 BRZ sind Schlepper vorgeschrieben. Um Aliağa und Nemrut liegen acht Ankergebiete für Tanker, Marine, Schiffe mit und ohne Gefahrgut und für die Abwrackwerft; ihre Lage zeigt die Seekarte. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** In den Süd- und Westteil des Aliağa Limanı darf ohne Erlaubnis der Hafenbehörde nicht eingelaufen werden; der Einschnitt ist ein besonderes Sicherheitsgebiet (Stand 2026).
 
-Aliağa Limanı, Westeinfahrt Taşlı Burnu Feuer: Q G, 11 m, 5 sm. Osteinfahrt Tuzla Burnu Feuer: Q W, 8 m, 5 sm (Stand 2025).
+Aliağa Limanı, Westeinfahrt Taşlı Burnu Feuer: Q.G, 11 m, 5 sm. Osteinfahrt Tuzla Burnu Feuer: Q.W, 8 m, 5 sm (Stand 2025).
 
 ### Nemrut
 
-Der kleine Hafen Nemrut (38°46′N 26°55′E) liegt am Kopf des Nemrut Limanı, einer Bucht an der Südostseite des Golfs 3 sm SSE vom Ilıca Burnu. Er dient einer Raffinerie und mehreren Industrieanlagen. Ein kleines, durch einen Wellenbrecher geschütztes Becken liegt vor der Raffinerie Petkim, mit Liegeplätzen für Stückgut, Tanker und Chemikalienschiffe auf 6 bis 10 m. 0,2 sm SE des Beckens ragt die Ölpier Petrol Ofisi nach WSW; vor der Ammoniakfabrik an der Südseite der Bucht liegt ein L-förmiger Jetty, und von Süd- und Westufer reichen vier Jettys für Schrott und Stahl mit bis zu 30 m Tiefe. In der Bucht kann nach Bedarf geankert werden. Lotsenpflicht und Lotsenposition sind dieselben wie für Aliağa; die ETA wird 72, 48 und 24 Stunden vorher über den Hafenmeister in Aliağa gemeldet und über UKW-Kanal 16 bestätigt. Die Hafenkontrolle hört UKW-Kanal 12 und 16 (Stand 2026). Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Der kleine Hafen Nemrut (38°46′N 26°55′E) liegt am Kopf des Nemrut Limanı, einer Bucht an der Südostseite des Golfs 3 sm SSE vom Ilıca Burnu. Er dient einer Raffinerie und mehreren Industrieanlagen. Ein kleines, durch einen Wellenbrecher geschütztes Becken liegt vor der Raffinerie Petkim, mit Liegeplätzen für Stückgut, Tanker und Chemikalienschiffe auf 6 bis 10 m. 0,2 sm SE des Beckens ragt die Ölpier Petrol Ofisi nach WSW; vor der Ammoniakfabrik an der Südseite der Bucht liegt ein L-förmiger Jetty, und von Süd- und Westufer reichen vier Jettys für Schrott und Stahl mit bis zu 30 m Tiefe. In der Bucht kann nach Bedarf geankert werden. Lotsenpflicht und Lotsenposition sind dieselben wie für Aliağa; die ETA wird 72, 48 und 24 Stunden vorher über den Hafenmeister in Aliağa gemeldet und über UKW-Kanal 16 bestätigt. Die Hafenkontrolle hört UKW-Kanal 12 und 16 (Stand 2026). Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Der Bereich an der Ölpier ist ein Sperrgebiet, das nur berechtigte Fahrzeuge befahren dürfen. Im Hafen wird umfangreich gebaut; Auskunft geben die örtlichen Behörden. Bei 38°45,2′N 26°52,8′E liegt ein Wrack.
