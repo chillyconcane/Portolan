@@ -1399,3 +1399,10 @@ entries:
   by: chat
   commit: 045cddfadd95cd89f7ff843025a5dde97fd7b27d
   note: content_sha256=b39357b04e537188832360f38c312790f27f000197a7eaa8769600fd12ddaff8
+- kind: section
+  action: revoked
+  id: sec-07-03-lopud
+  at: '2026-12-25T14:20:00+00:00'
+  by: chat
+  commit: 20fb8748a12f2be8e622b4fee6eb7c406e93a388
+  note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
