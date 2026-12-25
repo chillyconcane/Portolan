@@ -2,11 +2,11 @@
 id: sec-06-03-weitere-hinweise-der-vorlage
 number: '6.3'
 title: Leitungen, Ankerverbote und Geschwindigkeit
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Leitungen, Ankerverbote und Geschwindigkeit

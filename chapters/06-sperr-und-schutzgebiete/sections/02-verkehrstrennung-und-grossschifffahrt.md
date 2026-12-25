@@ -2,11 +2,11 @@
 id: sec-06-02-verkehrstrennung-und-grossschifffahrt
 number: '6.2'
 title: Verkehrstrennung und Großschifffahrt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Verkehrstrennung und Großschifffahrt

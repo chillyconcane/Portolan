@@ -2,11 +2,11 @@
 id: sec-02-04-winter
 number: '2.4'
 title: Winter
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.4 Winter

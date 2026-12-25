@@ -2,11 +2,11 @@
 id: sec-02-03-der-norden-vor-den-dardanellen
 number: '2.3'
 title: Der Norden vor den Dardanellen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Der Norden vor den Dardanellen

@@ -2,11 +2,11 @@
 id: sec-01-05-was-das-buch-weglaesst
 number: '1.5'
 title: Was das Buch weglässt
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.5 Was das Buch weglässt
