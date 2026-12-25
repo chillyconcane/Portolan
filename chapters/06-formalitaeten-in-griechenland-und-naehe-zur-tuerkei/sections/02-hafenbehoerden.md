@@ -42,4 +42,4 @@ In den großen Häfen tritt die Hafenpolizei als Hafenkapitän und als „Hellen
 | Alexandroupolis | +30 2551 356200 | alexandroupoli@hcg.gr |
 | Volos | +30 2421 353800 | volo@hcg.gr |
 
-Daneben gibt es in diesen Häfen Hafengesellschaften, die den Hafen betreiben, etwa in Thessaloniki die ThPA (thpa.gr), in Kavala portkavala.gr und in Alexandroupolis ola-sa.gr; die Abfertigung der Yacht bleibt Sache der Hafenpolizei. Für Mytilini, Chios, Vathy, Myrina und Skiathos liegen keine Kontaktangaben vor; die Rettungsunterzentren Thessaloniki und Mytilini nennt 5.5.
+Daneben gibt es in diesen Häfen Hafengesellschaften, die den Hafen betreiben, etwa in Thessaloniki die ThPA (thpa.gr), in Kavala portkavala.gr und in Alexandroupolis ola-sa.gr; die Abfertigung der Yacht bleibt Sache der Hafenpolizei. Kontaktangaben für Mytilini, Chios, Vathy, Myrina und Skiathos sind nicht belegt (Stand 12/2026); die Rettungsunterzentren Thessaloniki und Mytilini nennt 5.5.

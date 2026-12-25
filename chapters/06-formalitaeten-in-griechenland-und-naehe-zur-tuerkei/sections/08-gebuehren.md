@@ -29,6 +29,6 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Neben den Liegegebühren der Häfen und Marinas erheben einige Gemeinden Gebühren für Wasser, Strom oder Müll. Eine Übersicht über die Gebühren im Revier liegt nicht vor.
+Neben den Liegegebühren der Häfen und Marinas erheben einige Gemeinden Gebühren für Wasser, Strom oder Müll. Liege- und Gemeindegebühren im Revier sind nicht belegt (Stand 12/2026).
 
 Für die Kernzone A des Meeresnationalparks Alonissos ist eine Eintrittskarte vorgeschrieben (siehe 7.2).
