@@ -83,3 +83,9 @@ Das dunkle Vorgebirge 3,5 sm ostsüdöstlich der Île des Embiez steigt zu zwei 
 #### Feuer
 
 Cap Sicié Fl(2)W 6 s, Feuerhöhe 47 m, Tragweite 9 sm, weißer Mast, sichtbar 147°–094° (Stand 2025).
+
+### Redaktionsstand und Positionsangaben
+
+Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+
+Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
