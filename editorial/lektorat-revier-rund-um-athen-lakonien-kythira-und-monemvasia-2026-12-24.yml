@@ -6,14 +6,16 @@ befunde:
   schweregrad: mittel
   befund: 'Ausführlichkeit: strecken. Gythio ist der größte Hafen des Bandes, hat aber nur Lage, Kais mit 2 bis 8 m und ein Molenfeuer; Ansteuerung, Liegeplätze für Yachten, Wetterschutz, Versorgung und Behörden fehlen. Q6.2 hat Gythio nicht bearbeitet.'
   richtung: 'Belegbare Hafenangaben Gythio (Hafenbehörde, Betreiber, Hafenführer, Pub. 132) ergänzen; wo nichts belegbar ist, „nicht belegt (Stand 12/2026)“; kein Fülltext (Q6.4).'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Gythio knapp, Quellen ausgeschöpft (Pub. 132 12.6 vollständig übernommen); Gastliegeplätze, Versorgung und Formalitäten als nicht belegt (Stand 12/2026) gekennzeichnet.'
 - id: b-002
   abschnitt: sec-03-01-ueberblick
   art: aufbau
   schweregrad: mittel
   befund: 'Im Absatz zu Kapsali steht der Satz „Tiefen am Kai und die Plätze in Diakofti und Agia Pelagia sind nicht belegt“. Die Angabe betrifft 3.2. Dort fehlen die Aussage zu Diakofti und Agia Pelagia und der Hinweis aus Q6.2, Diakofti sei der Fährhafen der Ostseite.'
   richtung: 'Satz aus 3.1 streichen (Kapsali: nur Kai-Tiefen), in 3.2 bei Diakofti und Agia Pelagia „nicht belegt (Stand 12/2026)“ und die Fährhafen-Angabe mit Quellenkennzeichnung ergänzen (Q6.4).'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Satz in 3.1 auf Kapsali beschränkt; in 3.2 Diakofti als Fährhafen der Ostseite (visitkythera.com) und Vermerke „nicht belegt (Stand 12/2026)“ für Diakofti und Agia Pelagia.'
 - id: b-003
   abschnitt: sec-03-03-antikythira-und-die-aeusseren-passagen
   absatz: 3
@@ -22,7 +24,8 @@ befunde:
   befund: 'Die Kofinidia liegen laut Text „5 sm ostnordöstlich von Avgo“; die Koordinaten (36°06′N 23°00′E und 36°06′N 23°09′E) ergeben rund 7 sm fast genau östlich.'
   richtung: 'Abstand und Richtung gegen Pub. 132, Abschn. 12.12 und Seekarte prüfen; Text oder Koordinate angleichen (Q6.4).'
   frage: 'Stimmt der Abstand 5 sm oder die Koordinate der Kofinidia?'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Pub. 132 (2026) 12.12 nennt 5 sm ENE, die Koordinaten ergeben rund 7 sm östlich; beide Angaben im Text genannt, Seekarte maßgeblich.'
 - id: b-004
   abschnitt: sec-03-02-ostkueste-diakofti-und-agia-pelagia
   absatz: 2
@@ -31,7 +34,8 @@ befunde:
   befund: 'Bei Dragonera heißt es „zwischen der Insel und den beiden Inselchen“. Vorher sind nur Dragonera und Antidragonera genannt, keine weiteren Inselchen; der Bezug ist unklar.'
   richtung: 'Gegen Pub. 132, Abschn. 12.10 klären, welche Inselchen gemeint sind, und im Text benennen (Q6.4).'
   frage: 'Welche zwei Inselchen sind gemeint?'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Pub. 132 (2026) 12.11: Ankerplatz „between the island and the two islets“ = zwischen Kythira und den Dragonera-Inselchen; Text angepasst.'
 - id: b-005
   abschnitt: sec-04-01-ueberblick
   art: fakt
@@ -39,11 +43,13 @@ befunde:
   befund: 'In 4.1 liegt der alte Kai an der Brücke „offen zum Nordwind“; 4.2 sagt, die Bucht von Monemvasia schütze gegen Nord, Nordwest und Nordost. Beide Angaben stehen ohne Erklärung nebeneinander.'
   richtung: 'Klären, ob der Kai dem Wind abseits des Ankerplatzes ausgesetzt ist; beide Stellen aufeinander beziehen oder Quelle der Kai-Angabe (Revierführer) kennzeichnen (Q6.4).'
   frage: 'Ist der Kai offen zum Nordwind, obwohl die Bucht gegen Nord schützt?'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Kai-Angabe als Revierführer-Angabe gekennzeichnet und auf 4.2 bezogen.'
 - id: b-006
   abschnitt: book
   art: buchweit
   schweregrad: gering
   befund: 'Titel von 2.2 („Maleas: Wind und Strom“) deckt Elafonisos-Straße und Kap Zovollo nicht ab; die ID von 1.2 stammt aus einer älteren Fassung; `target_audience` nennt Lakonien und Monemvasia nicht.'
   richtung: 'Titel 2.2 und Zielgruppe angleichen (Q6.4, Zielgruppe mit der Serie abstimmen); IDs unverändert lassen.'
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Titel 2.2 jetzt „Elafonisos-Straße und Kap Maleas“; Zielgruppe nennt Lakonien, Kythira und Monemvasia; IDs unverändert.'

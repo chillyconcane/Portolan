@@ -34,7 +34,7 @@ Kap Kamili, ein kleines, niedriges Vorgebirge, liegt 6,5 sm nordwestlich von Kap
 
 Monemvasia (36°41′N 23°03′E) ist eine kleine, schmale, 199 m hohe Insel; eine auffällige Burg krönt den Gipfel. An der Südseite liegt die ummauerte Stadt. Im Westen verbinden ein Damm und eine Brücke die Insel mit dem Festland; unter der Brücke kommen nur Boote hindurch. Am Ostende zeigt ein viereckiger Turm Fl.W 5 s, 15 m, 11 sm (Stand 2025).
 
-An der Nordwestseite der Insel, in der Südwestecke der Bucht, liegt ein kleiner, von einer Mole geschützter Hafen mit 4 bis 5 m für kleine Fahrzeuge; der Molenkopf zeigt Fl.R 2 s, 7 m, 3 sm (Stand 2025). Revierführer nennen im Hafen nur 2 bis 3 m Wasser für Yachten bis etwa 15 m, Wasser am Kai, aber selten Strom, und vor der Einfahrt nicht gekennzeichnete Untiefen und Felsen; die Angaben widersprechen den 4 bis 5 m des Seehandbuchs und sind nicht amtlich (Stand 12/2026). Ein alter Kai an der Brücke liegt offen zum Nordwind.
+An der Nordwestseite der Insel, in der Südwestecke der Bucht, liegt ein kleiner, von einer Mole geschützter Hafen mit 4 bis 5 m für kleine Fahrzeuge; der Molenkopf zeigt Fl.R 2 s, 7 m, 3 sm (Stand 2025). Revierführer nennen im Hafen nur 2 bis 3 m Wasser für Yachten bis etwa 15 m, Wasser am Kai, aber selten Strom, und vor der Einfahrt nicht gekennzeichnete Untiefen und Felsen; die Angaben widersprechen den 4 bis 5 m des Seehandbuchs und sind nicht amtlich (Stand 12/2026). Nach denselben Revierführern liegt ein alter Kai an der Brücke offen zum Nordwind; das Seehandbuch nennt dagegen die Bucht als Ganzes gegen Nord geschützt (Abschnitt 4.2).
 
 ### Gefyra
 

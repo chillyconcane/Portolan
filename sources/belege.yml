@@ -40,14 +40,14 @@ belege:
   - sec-02-01-ueberblick
 - id: bel-0007
   src: src-nga-pub113-2025-11
-  claim: 'Maleas: Wind und Strom: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
+  claim: 'Elafonisos-Straße und Kap Maleas: Kennungen, Feuerhöhen und Tragweiten der genannten Feuer (Stand 2025)'
   locator: Nr. 15040, 15044
   certainty: confirmed
   sections:
   - sec-02-02-maleas-wind-und-strom
 - id: bel-0008
   src: src-nga-pub132-2026
-  claim: 'Maleas: Wind und Strom: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
+  claim: 'Elafonisos-Straße und Kap Maleas: Angaben nach dieser Quelle (siehe Recherche-Notiz)'
   certainty: likely
   sections:
   - sec-02-02-maleas-wind-und-strom
