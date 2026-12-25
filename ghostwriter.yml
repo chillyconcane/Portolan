@@ -87,13 +87,13 @@ structure:
   chapters:
   - id: ch-01-leonidio-und-kyparissi
     public: true
-    title: Leonidio und Kyparissi
+    title: Kyparissi und Leonidio
     path: chapters/01-leonidio-und-kyparissi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
-      title: Leonidio und Kyparissi
+      title: Kyparissi und Leonidio
       path: chapters/01-leonidio-und-kyparissi/sections/01-ueberblick.md
     - id: sec-01-02-kuestenbuchten-und-sommerlicher-wind
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Nafplio
     path: chapters/02-nafplio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Tolo und Porto Cheli
     path: chapters/03-tolo-und-porto-cheli
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Spetses
     path: chapters/04-spetses
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -145,7 +145,7 @@ structure:
     public: true
     title: Ermioni
     path: chapters/05-ermioni
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

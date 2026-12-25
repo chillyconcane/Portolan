@@ -6,14 +6,16 @@ befunde:
   schweregrad: mittel
   befund: 'Ausführlichkeit strecken: Nafplio, Hauptort am Golfkopf, hat 225 Wörter (Bandmedian 310) und keine Angaben zu Liegeplätzen für Yachten, Wetterschutz im Hafen, Versorgung und Formalitäten.'
   richtung: Belegbare Angaben aus Hafenamt, Gemeinde, Betreiberseiten oder Revierführer ergänzen, sonst „nicht belegt (Stand 12/2026)“; danach 2.1 erneut prüfen (Q6.4).
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Nafplio knapp, Quellen ausgeschöpft (Pub. 132 12.20 vollständig übernommen); Yachtplätze, Schutz, Versorgung und Gebühren als nicht belegt (Stand 12/2026) gekennzeichnet.'
 - id: b-002
   abschnitt: sec-05-01-ueberblick
   art: aufbau
   schweregrad: gering
   befund: Der Hafen Ermioni steht in zwei Abschnitten (Kai, Piers und Hafenamt in 5.1, Baustelle, Marina und Liegeplätze in 5.2); 5.1 erwähnt die Baustelle nicht.
   richtung: Verweis auf 5.2 in 5.1 oder beide Absätze unter „Ermioni“ zusammenführen (Q6.4); betrifft auch sec-05-02-baumeldung-und-oestliche-kueste.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 5.1 verweist für Baugebiet, Marina und Liegeplätze auf 5.2.'
 - id: b-003
   abschnitt: sec-01-02-kuestenbuchten-und-sommerlicher-wind
   art: aufbau
@@ -21,7 +23,8 @@ befunde:
   befund: Das Golfbild mit See- und Landwind steht erst in 1.2, nach den Kaps und Häfen aus 1.1, gilt aber für den ganzen Band.
   richtung: Hinweis auf 1.2 am Anfang von 1.1 oder Reihenfolge der Abschnitte ändern (Autorenentscheidung).
   frage: Soll das Golfbild an den Anfang des Kapitels 1?
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Reihenfolge bleibt; 1.1 verweist auf das Golfbild in 1.2.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: sprache
@@ -30,18 +33,21 @@ befunde:
   richtung: Mit Feuerliste 2011 Nr. 15144 abgleichen und Insel Tolo oder Bucht Tolo benennen.
   alt: am Südostende des Tolo-Gebiets
   frage: Ist die Insel Tolo oder die Bucht Tolo gemeint?
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Pub. 113 (Nov. 2025) Nr. 15144: Akra Skala ist das Südostende der Insel Tolo, Fl(2)WR 10 s, 23 m, 6/4 sm; im Absatz Insel Tolo eingesetzt, „Tolo-Gebiet“ gestrichen. Ebenso Limin Khaidhari (Nr. 15152) mit Kennung.'
 - id: b-005
   abschnitt: sec-05-02-baumeldung-und-oestliche-kueste
   art: aufbau
   schweregrad: gering
   befund: Zwei Quellenschlüssel in Backticks im Fließtext (src-web-…); sonst steht kein Schlüssel im Band.
   richtung: Schlüssel streichen und im Quellenverzeichnis führen (sources/sources.yml) oder so lassen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Quellenschlüssel bei Fremdangaben im Text sind Serienmuster (auch Lakonien, Attika, Euripos); belassen.'
 - id: b-006
   abschnitt: sec-01-01-ueberblick
   art: aufbau
   schweregrad: gering
   befund: Der Titel nennt Leonidio zuerst, der Text beginnt mit Kyparissi; Leonidio kommt nur als „Plaka (Skala Leonidiou)“ vor.
   richtung: Titel „Kyparissi und Leonidio“ (ghostwriter.yml, Kapitel-README, Dateikopf, Issues) oder Zwischenüberschrift „Plaka und Leonidio“.
-  status: offen
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Kapitel- und Abschnittstitel jetzt „Kyparissi und Leonidio“ (ghostwriter.yml, Dateikopf, Kapitel-README, Belege).'

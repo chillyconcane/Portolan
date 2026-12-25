@@ -1,14 +1,14 @@
 ---
 id: sec-01-01-ueberblick
 number: '1.1'
-title: Leonidio und Kyparissi
-status: revision
+title: Kyparissi und Leonidio
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 1.1 Leonidio und Kyparissi
+# 1.1 Kyparissi und Leonidio
 
 ## Ziel des Abschnitts
 
@@ -32,7 +32,7 @@ Kyparissi liegt in der kleinen Bucht Ormos Kiparissiou zwischen Kap Nisaki (36°
 
 ### Kap Sambateki
 
-Kap Sambateki (37°11′N 22°55′E), 14 sm nordnordwestlich von Kap Nisaki, ist die südwestliche Einfahrtsspitze des Argolischen Golfs. Es ist von Felsen gesäumt und zeigt LFl.W 7,5 s, 22 m, 6 sm (Stand 2025). Rund 16 sm südöstlich davon liegt ein U-Boot-Übungsgebiet; seine Grenzen stehen in der Seekarte.
+Kap Sambateki (37°11′N 22°55′E), 14 sm nordnordwestlich von Kap Nisaki, ist die südwestliche Einfahrtsspitze des Argolischen Golfs. Es ist von Felsen gesäumt und zeigt LFl.W 7,5 s, 22 m, 6 sm (Stand 2025). Rund 16 sm südöstlich davon liegt ein U-Boot-Übungsgebiet; seine Grenzen stehen in der Seekarte. Golf, Küste und Tageswind beschreibt Abschnitt 1.2.
 
 Im Golf selbst liegt ein weiteres Übungsgebiet für U-Boot-Waffen (Argolikos, etwa 37°09′ bis 37°21′N, 22°52′ bis 23°06′E), südlich von Spetses und Hydra das Schießgebiet LGD 84 (37°00′ bis 37°10′N, 23°00′ bis 23°36′E). Übungen werden mindestens 48 Stunden vorher als griechische Navigationswarnung über die Küstenfunkstellen angekündigt.
 

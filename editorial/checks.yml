@@ -105,3 +105,93 @@ checks:
   report: editorial/lektorat-q63-rundumpruefung-2026-12-24.md
   note: Q6.3 Schlusskorrektur
   notes: 6
+- id: pr-005
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  - sec-02-01-ueberblick
+  - sec-02-02-reede-und-golfkopf
+  - sec-03-01-ueberblick
+  - sec-03-02-porto-cheli-und-koilada
+  - sec-04-01-ueberblick
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  - sec-05-01-ueberblick
+  - sec-05-02-baumeldung-und-oestliche-kueste
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 905648fe63568f0c3041dfb45d65b2afc631b7cb
+  digests:
+    sec-01-01-ueberblick: sha256:27b937e542e52417
+    sec-01-02-kuestenbuchten-und-sommerlicher-wind: sha256:eb5fdd16bd2b263e
+    sec-02-01-ueberblick: sha256:abb25ac6d5ca4191
+    sec-02-02-reede-und-golfkopf: sha256:9373fc1994e9788a
+    sec-03-01-ueberblick: sha256:8bd4c4a319a8334f
+    sec-03-02-porto-cheli-und-koilada: sha256:3c240faca5de857f
+    sec-04-01-ueberblick: sha256:cae555612322ca28
+    sec-04-02-spetses-strasse-und-quellenwiderspruch: sha256:666018ffc39ab314
+    sec-05-01-ueberblick: sha256:d86e6f66f63890a2
+    sec-05-02-baumeldung-und-oestliche-kueste: sha256:7aa6be3acaca1c6e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  - sec-02-01-ueberblick
+  - sec-02-02-reede-und-golfkopf
+  - sec-03-01-ueberblick
+  - sec-03-02-porto-cheli-und-koilada
+  - sec-04-01-ueberblick
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  - sec-05-01-ueberblick
+  - sec-05-02-baumeldung-und-oestliche-kueste
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 905648fe63568f0c3041dfb45d65b2afc631b7cb
+  digests:
+    sec-01-01-ueberblick: sha256:27b937e542e52417
+    sec-01-02-kuestenbuchten-und-sommerlicher-wind: sha256:eb5fdd16bd2b263e
+    sec-02-01-ueberblick: sha256:abb25ac6d5ca4191
+    sec-02-02-reede-und-golfkopf: sha256:9373fc1994e9788a
+    sec-03-01-ueberblick: sha256:8bd4c4a319a8334f
+    sec-03-02-porto-cheli-und-koilada: sha256:3c240faca5de857f
+    sec-04-01-ueberblick: sha256:cae555612322ca28
+    sec-04-02-spetses-strasse-und-quellenwiderspruch: sha256:666018ffc39ab314
+    sec-05-01-ueberblick: sha256:d86e6f66f63890a2
+    sec-05-02-baumeldung-und-oestliche-kueste: sha256:7aa6be3acaca1c6e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-007
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-kuestenbuchten-und-sommerlicher-wind
+  - sec-02-01-ueberblick
+  - sec-02-02-reede-und-golfkopf
+  - sec-03-01-ueberblick
+  - sec-03-02-porto-cheli-und-koilada
+  - sec-04-01-ueberblick
+  - sec-04-02-spetses-strasse-und-quellenwiderspruch
+  - sec-05-01-ueberblick
+  - sec-05-02-baumeldung-und-oestliche-kueste
+  date: '2026-12-25'
+  result: passed
+  time: '20:41'
+  commit: 905648fe63568f0c3041dfb45d65b2afc631b7cb
+  digests:
+    sec-01-01-ueberblick: sha256:27b937e542e52417
+    sec-01-02-kuestenbuchten-und-sommerlicher-wind: sha256:eb5fdd16bd2b263e
+    sec-02-01-ueberblick: sha256:abb25ac6d5ca4191
+    sec-02-02-reede-und-golfkopf: sha256:9373fc1994e9788a
+    sec-03-01-ueberblick: sha256:8bd4c4a319a8334f
+    sec-03-02-porto-cheli-und-koilada: sha256:3c240faca5de857f
+    sec-04-01-ueberblick: sha256:cae555612322ca28
+    sec-04-02-spetses-strasse-und-quellenwiderspruch: sha256:666018ffc39ab314
+    sec-05-01-ueberblick: sha256:d86e6f66f63890a2
+    sec-05-02-baumeldung-und-oestliche-kueste: sha256:7aa6be3acaca1c6e
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
