@@ -84,7 +84,7 @@ structure:
     public: true
     title: Cavalaire, Cap Lardier und Briande
     path: chapters/01-cavalaire-und-die-baie-de-cavalaire
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Cap Camarat und Saint-Tropez
     path: chapters/02-cap-camarat-und-saint-tropez
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Port Grimaud und Sainte-Maxime
     path: chapters/03-port-grimaud-und-sainte-maxime
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

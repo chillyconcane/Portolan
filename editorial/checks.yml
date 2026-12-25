@@ -433,3 +433,69 @@ checks:
     sec-03-02-sainte-maxime-und-sardinaux: sha256:3f74fdf869f83df7
   report: editorial/lektorat-nachpruefung-2026-12-24.md
   notes: 0
+- id: pr-037
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-briande-und-taillat
+  - sec-02-01-ueberblick
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  - sec-03-01-ueberblick
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-25'
+  result: passed
+  time: '20:29'
+  commit: e66fe59862cc6eec49f9c6b9d4a9f12ccbc687bc
+  digests:
+    sec-01-01-ueberblick: sha256:45ed14bb72b8f260
+    sec-01-02-briande-und-taillat: sha256:c9e1f3c2e121b95f
+    sec-02-01-ueberblick: sha256:ce54ba47c306cc4c
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:465209b7c87c42c8
+    sec-03-01-ueberblick: sha256:819b3afed0a1895a
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:94ea9c1ea8471bb3
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-038
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-briande-und-taillat
+  - sec-02-01-ueberblick
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  - sec-03-01-ueberblick
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-25'
+  result: passed
+  time: '20:29'
+  commit: e66fe59862cc6eec49f9c6b9d4a9f12ccbc687bc
+  digests:
+    sec-01-01-ueberblick: sha256:45ed14bb72b8f260
+    sec-01-02-briande-und-taillat: sha256:c9e1f3c2e121b95f
+    sec-02-01-ueberblick: sha256:ce54ba47c306cc4c
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:465209b7c87c42c8
+    sec-03-01-ueberblick: sha256:819b3afed0a1895a
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:94ea9c1ea8471bb3
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-039
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-briande-und-taillat
+  - sec-02-01-ueberblick
+  - sec-02-02-saint-tropez-und-die-aeusseren-gefahren
+  - sec-03-01-ueberblick
+  - sec-03-02-sainte-maxime-und-sardinaux
+  date: '2026-12-25'
+  result: passed
+  time: '20:29'
+  commit: e66fe59862cc6eec49f9c6b9d4a9f12ccbc687bc
+  digests:
+    sec-01-01-ueberblick: sha256:45ed14bb72b8f260
+    sec-01-02-briande-und-taillat: sha256:c9e1f3c2e121b95f
+    sec-02-01-ueberblick: sha256:ce54ba47c306cc4c
+    sec-02-02-saint-tropez-und-die-aeusseren-gefahren: sha256:465209b7c87c42c8
+    sec-03-01-ueberblick: sha256:819b3afed0a1895a
+    sec-03-02-sainte-maxime-und-sardinaux: sha256:94ea9c1ea8471bb3
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

@@ -2,11 +2,11 @@
 id: sec-02-02-saint-tropez-und-die-aeusseren-gefahren
 number: '2.2'
 title: Saint-Tropez und die äußeren Gefahren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Saint-Tropez und die äußeren Gefahren
 
@@ -34,7 +34,7 @@ Zwischen dem Kap und der Pointe de la Rabiou, 1,2 sm nordwestlich, ist die Küst
 
 Beim Einlaufen in den Golf sind das Château Borelly mit seinem Turm 0,5 sm südlich der Pointe de la Rabiou und die Stadt Saint-Tropez gut zu erkennen, die mit Zitadelle und Kirchturm als weiße Masse erscheint; 0,7 sm südwestlich der Stadt steht ein 46 m hoher Wasserturm.
 
-Die NGA nennt bei Saint-Tropez zwei Ankerplätze. Die Anse des Canebiers, 1 sm östlich der Stadt, ist gegen Süd- und Südostwind geschützt; ein guter Platz liegt etwa 0,3 sm nördlich des Buchtscheitels auf 12 bis 15 m. Vor dem Hafen findet man etwa 0,2 sm westsüdwestlich der Einfahrt auf 15 m weichem Schlick guten Halt. Dort liegt jedoch auch ein Wrack mit mindestens 3 m, 0,2 sm westsüdwestlich der Einfahrt. Dicht westlich des Hafens reichen Sperrflächen für Ankern, Baggern und Fischen bis 0,1 sm vom Ufer, östlich des Hafens bis in die Mitte des Golfs (NGA, Stand Juli 2025). Der Hafenführer nennt dazu eine Schutzbetonnung 300 m vor dem Ufer, einen besonderen Schutz für die Canebiers, den Ankerplatz Le Pilon mit Schutz bei Ostwind und eine mit gelben Bojen bezeichnete Anflugzone des Hubschrauberlandeplatzes, die für die Schifffahrt gesperrt ist (Stand 12/2026). Die Grenzen zeigt die Seekarte.
+Die NGA nennt bei Saint-Tropez zwei Ankerplätze. Die Anse des Canebiers, 1 sm östlich der Stadt, ist gegen Süd- und Südostwind geschützt; ein guter Platz liegt etwa 0,3 sm nördlich des Buchtscheitels auf 12 bis 15 m. Vor dem Hafen findet man etwa 0,2 sm westsüdwestlich der Einfahrt auf 15 m weichem Schlick guten Halt. An derselben Stelle liegt jedoch ein Wrack mit mindestens 3 m Wassertiefe. Dicht westlich des Hafens reichen Sperrflächen für Ankern, Baggern und Fischen bis 0,1 sm vom Ufer, östlich des Hafens bis in die Mitte des Golfs (NGA, Stand Juli 2025). Der Hafenführer nennt dazu eine Schutzbetonnung 300 m vor dem Ufer, einen besonderen Schutz für die Canebiers, den Ankerplatz Le Pilon mit Schutz bei Ostwind und eine mit gelben Bojen bezeichnete Anflugzone des Hubschrauberlandeplatzes, die für die Schifffahrt gesperrt ist (Stand 12/2026). Die Grenzen zeigt die Seekarte.
 
 ### Hafen Saint-Tropez
 
