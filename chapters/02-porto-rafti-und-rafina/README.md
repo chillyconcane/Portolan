@@ -4,7 +4,7 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Porto Rafti | `revision` |
+| 2.1 | Petalischer Golf und Porto Rafti | `revision` |
 | 2.2 | Rafina und die nördliche Attikaküste | `revision` |
 
 ## Kapitelstatus

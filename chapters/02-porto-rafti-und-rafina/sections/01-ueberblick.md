@@ -1,14 +1,14 @@
 ---
 id: sec-02-01-ueberblick
 number: '2.1'
-title: 'Porto Rafti'
+title: Petalischer Golf und Porto Rafti
 status: revision
 fact_check: requested
 approvals:
   writing: true
   section: false
 ---
-# 2.1 Porto Rafti
+# 2.1 Petalischer Golf und Porto Rafti
 
 ## Ziel des Abschnitts
 
@@ -28,7 +28,7 @@ Petalischer Golf zwischen Kap Sounion und Kap Mandili bis Kap Marathonas; Porto 
 
 ### Petalischer Golf
 
-Der Petalische Golf (Kolpos Petalion, 37°50′N 24°15′E) öffnet sich zwischen Kap Sounion und Kap Mandili, das 29 sm nordöstlich liegt. Er liegt zwischen dem Festland und der Südwestseite des Südostendes von Euböa; seine Nordgrenze liegt bei Kap Marathonas, 29 sm nördlich von Kap Sounion. Die Strömung zwischen den Inseln des Golfs hängt stark vom vorherrschenden Wind ab.
+Der Petalische Golf (Kolpos Petalion, 37°50′N 24°15′E) öffnet sich zwischen Kap Sounion und Kap Mandili, das 29 sm nordöstlich liegt. Er liegt zwischen dem Festland und der Südwestseite des Südostendes von Euböa; seine Nordgrenze liegt bei Kap Marathonas, 29 sm nördlich von Kap Sounion. Die Strömung zwischen den Inseln des Golfs beschreibt Abschnitt 4.1.
 
 ### Porto Rafti
 
@@ -50,4 +50,4 @@ Das kleine Inselchen Perati liegt rund 0,4 sm vor der Küste, 1,3 sm nördlich d
 
 ### Pounda
 
-Kap Pounda ist das Ende einer schmalen Halbinsel, die vom Buchtkopf vorspringt und ihn in zwei Buchten teilt. An beiden stehen kleine Orte mit Kleinfahrzeughäfen.
+Kap Pounda ist das Ende einer schmalen Halbinsel, die vom Buchtkopf vorspringt und ihn in zwei Buchten teilt. An beiden stehen kleine Orte mit Kleinfahrzeughäfen; Liegeplätze, Tiefen und Gebühren für Yachten sind dort nicht belegt (Stand 12/2026).

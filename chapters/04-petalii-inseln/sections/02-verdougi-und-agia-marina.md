@@ -44,7 +44,7 @@ Kap Agia Marina (38°12′N 24°05′E), 4,7 sm nordnordöstlich von Kap Maratho
 
 ### Verdougi-Inseln
 
-Die Verdougi-Inseln (Nisidhes Verdhouyi), eine Gruppe von vier Inselchen, liegen 1,6 sm ostsüdöstlich von Kap Agia Marina. Das nordwestliche Inselchen zeigt Fl.W 3 s, 17 m, 6 sm, verdeckt durch das Inselchen Parthenopi, das südöstliche Fl(2)W 16 s, 10 m, 6 sm (Stand 2025). Das Fahrwasser westlich der Gruppe hat mindestens 11 m, das östliche ist tief und frei.
+Die Verdougi-Inseln (Nisidhes Verdhouyi), eine Gruppe von vier Inselchen, liegen 1,6 sm ostsüdöstlich von Kap Agia Marina. Das nordwestliche Inselchen zeigt Fl.W 3 s, 17 m, 6 sm, das südöstliche Fl(2)W 16 s, 10 m, 6 sm (Stand 2025). Das Feuer auf dem nordwestlichen Inselchen ist nach dem Feuerverzeichnis durch das Inselchen Parthenopi verdeckt; wo Parthenopi liegt, nennen die Unterlagen nicht. Das Fahrwasser westlich der Gruppe hat mindestens 11 m, das östliche ist tief und frei.
 
 ### Stouronisia
 
