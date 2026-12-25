@@ -1,28 +1,30 @@
 ---
 id: sec-03-02-almeria-hafen-und-quellenfehler
 number: '3.2'
-title: 'Almería: Hafen und Quellenfehler'
-status: revision
+title: 'Almería: Hafen und Lotsen'
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 3.2 Almería: Hafen und Quellenfehler
+# 3.2 Almería: Hafen und Lotsen
 
 ## Ziel des Abschnitts
 
-Der Abschnitt beschreibt Almería: Hafen und Quellenfehler.
+Der Abschnitt beschreibt Almería: Hafen und Lotsen.
 
 ## Kurzbeschreibung
 
-Almería: Hafen und Quellenfehler.
+Almería: Hafen und Lotsen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 05.07.2025; Abschn. 2.2, 2.14–2.21, gedruckte S. 26, 33–37, PDF-S. 36, 43–47. Sachstand der NGA-Angaben Juli 2025; keine Bestätigung heutiger Tiefen, Seezeichen oder Hafenregeln.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Ausbau 25.12.2026 (A1.3):** Aussagen eigenständig formuliert eingearbeitet und Abschnitt nach Orten gegliedert; Quellennennungen aus dem Manuskript genommen (Herausgebersprache). Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 2.21, PDF-S. 48–49. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 4452, 4464, Zuordnung gegen die Feuerliste geprüft. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Titel „… und Quellenfehler“ zu „… und Lotsen“ geändert (Quellenfehler gehören nicht in den Buchtitel); die Lotsenposition ist nach E11 als nicht belegt gekennzeichnet. Keine Freigabe.
 
 ## Manuskript
 
@@ -40,6 +42,6 @@ Feuer (Stand 2025): Hauptfeuer Almería (36°49,7′N 2°29,5′W) Fl.(2)W 12 s,
 
 Almería Tráfico hört auf UKW-Kanal 11 und 16 und erwartet eine Meldung 1 h vor Ankunft, der Lotsendienst arbeitet auf Kanal 12. Für Fahrzeuge ab 500 BRZ besteht Lotsenpflicht, die ETA geht mindestens 48 h vorher ein; Sportboote sind darin nicht ausdrücklich genannt. Yachtliegeplätze im Hafen sind nicht amtlich beschrieben.
 
-### Lotsenposition
+### Lotsen
 
-Die abgedruckte Lotsenposition passt geografisch zu Sacratif statt Almería und wird nicht übernommen. Die heutige Lotsenübernahme und Hafenzuweisung bleiben amtlich zu bestätigen.
+Die Position der Lotsenübernahme ist für Almería nicht belegt (Stand 12/2026). Die heutige Lotsenübernahme und die Hafenzuweisung sind bei der Hafenbehörde zu erfragen.

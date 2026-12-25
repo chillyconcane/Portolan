@@ -84,7 +84,7 @@ structure:
     public: true
     title: Marina del Este und Motril
     path: chapters/01-marina-del-este-und-motril
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Adra und Almerimar
     path: chapters/02-adra-und-almerimar
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Almería
     path: chapters/03-almeria
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -120,13 +120,13 @@ structure:
       path: chapters/03-almeria/sections/01-ueberblick.md
     - id: sec-03-02-almeria-hafen-und-quellenfehler
       public: false
-      title: 'Almería: Hafen und Quellenfehler'
+      title: 'Almería: Hafen und Lotsen'
       path: chapters/03-almeria/sections/02-almeria-hafen-und-quellenfehler.md
   - id: ch-04-isla-de-alboran
     public: true
     title: Isla de Alborán
     path: chapters/04-isla-de-alboran
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

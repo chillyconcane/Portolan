@@ -1,0 +1,84 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-motril-und-sacratif
+  - sec-02-01-ueberblick
+  - sec-02-02-almerimar-und-die-flache-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-almeria-hafen-und-quellenfehler
+  - sec-04-01-ueberblick
+  - sec-04-02-meeresschutz-und-fischereigebiet
+  date: '2026-12-25'
+  result: passed
+  time: '14:28'
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  digests:
+    sec-01-01-ueberblick: sha256:6a022e2762566565
+    sec-01-02-motril-und-sacratif: sha256:956639dea3257ded
+    sec-02-01-ueberblick: sha256:ebd15734348f2623
+    sec-02-02-almerimar-und-die-flache-kueste: sha256:f47865469b669a10
+    sec-03-01-ueberblick: sha256:29861a3c41837a63
+    sec-03-02-almeria-hafen-und-quellenfehler: sha256:368bc61fc5ca590e
+    sec-04-01-ueberblick: sha256:e69b3595aff2b436
+    sec-04-02-meeresschutz-und-fischereigebiet: sha256:b4d26f724a936b3c
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-motril-und-sacratif
+  - sec-02-01-ueberblick
+  - sec-02-02-almerimar-und-die-flache-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-almeria-hafen-und-quellenfehler
+  - sec-04-01-ueberblick
+  - sec-04-02-meeresschutz-und-fischereigebiet
+  date: '2026-12-25'
+  result: passed
+  time: '14:28'
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  digests:
+    sec-01-01-ueberblick: sha256:6a022e2762566565
+    sec-01-02-motril-und-sacratif: sha256:956639dea3257ded
+    sec-02-01-ueberblick: sha256:ebd15734348f2623
+    sec-02-02-almerimar-und-die-flache-kueste: sha256:f47865469b669a10
+    sec-03-01-ueberblick: sha256:29861a3c41837a63
+    sec-03-02-almeria-hafen-und-quellenfehler: sha256:368bc61fc5ca590e
+    sec-04-01-ueberblick: sha256:e69b3595aff2b436
+    sec-04-02-meeresschutz-und-fischereigebiet: sha256:b4d26f724a936b3c
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-motril-und-sacratif
+  - sec-02-01-ueberblick
+  - sec-02-02-almerimar-und-die-flache-kueste
+  - sec-03-01-ueberblick
+  - sec-03-02-almeria-hafen-und-quellenfehler
+  - sec-04-01-ueberblick
+  - sec-04-02-meeresschutz-und-fischereigebiet
+  date: '2026-12-25'
+  result: passed
+  time: '14:28'
+  commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
+  digests:
+    sec-01-01-ueberblick: sha256:6a022e2762566565
+    sec-01-02-motril-und-sacratif: sha256:956639dea3257ded
+    sec-02-01-ueberblick: sha256:ebd15734348f2623
+    sec-02-02-almerimar-und-die-flache-kueste: sha256:f47865469b669a10
+    sec-03-01-ueberblick: sha256:29861a3c41837a63
+    sec-03-02-almeria-hafen-und-quellenfehler: sha256:368bc61fc5ca590e
+    sec-04-01-ueberblick: sha256:e69b3595aff2b436
+    sec-04-02-meeresschutz-und-fischereigebiet: sha256:b4d26f724a936b3c
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

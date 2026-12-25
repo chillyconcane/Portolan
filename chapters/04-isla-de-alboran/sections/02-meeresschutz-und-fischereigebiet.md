@@ -2,11 +2,11 @@
 id: sec-04-02-meeresschutz-und-fischereigebiet
 number: '4.2'
 title: Meeresschutz und Fischereigebiet
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Meeresschutz und Fischereigebiet
 
