@@ -22,6 +22,8 @@ Direkter Weg von Westen in die Ägäis, starker Verkehr; kräftiger Wind und pl�
 
 **Initialisierung 15.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 12.9, 12.10 (Kabel) und 12.15, S. 196 bis 198. Feuer Pub. 113 (Nov. 2025) Nr. 15040, 15044; Bauwerk Kap Maleas: Pub. 132 15 m, Pub. 113 49 Fuß. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Kap Zovollo um Lage, Bauwerk und Position ergänzt. Beleg: Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 15040, 15044; Abstand aus den Feuerpositionen errechnet (3,7 sm; die Aussagenliste nannte 5 sm, das trifft nicht zu). Pub. 132 beschreibt das Kap nicht; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Elafonisos-Straße
@@ -32,7 +34,7 @@ Kräftiger Wind und plötzliche Wetterwechsel sind hier häufig. Westlich von Ka
 
 ### Kap Zovollo
 
-Kap Zovollo, die Südspitze der Halbinsel östlich der Bucht von Neapoli, zeigt Fl.W 7 s, 13 m, 12 sm (Stand 2025).
+Kap Zovollo, die Südspitze der Halbinsel östlich der Bucht von Neapoli, liegt rund 3,7 sm westsüdwestlich des Feuers von Kap Maleas an der Nordseite der Elafonisos-Straße. Eine weiße Laterne, rund 4 m hoch, zeigt Fl.W 7 s, 13 m, 12 sm (36°25,8′N 23°07,7′E, Stand 2025). Strom und empfohlene Abstände vor dem Kap sind nicht eigens belegt (Stand 12/2026).
 
 ### Kap Maleas
 
