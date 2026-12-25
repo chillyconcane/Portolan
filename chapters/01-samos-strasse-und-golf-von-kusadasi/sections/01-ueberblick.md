@@ -34,10 +34,10 @@ Die Straße von Samos (Dilek Boğazı, 37°41′N 27°00′E) trennt Samos vom g
 
 **Vorsicht:** Rund um Tavşan Adası liegen zahlreiche Fischzuchtanlagen, nur zum Teil mit besonderen Leuchttonnen bezeichnet; ihre Lage zeigt die Seekarte (Stand 2026).
 
-Tavşan Adası Feuer: Fl(2) W 10s, 30 m, 9 sm (Stand 2025).
+Tavşan Adası Feuer: Fl(2)W 10 s, 30 m, 9 sm (Stand 2025).
 
 ### Baytak Adası
 
 Das 16 m hohe Inselchen Baytak Adası (37°41′N 27°01′E) liegt in der Straße 3 sm östlich von Kap Fonias und trägt ein Feuer auf einem auffälligen Turm. Man kann südlich oder nördlich an ihm vorbeifahren. Das nördliche Fahrwasser ist breiter und wird meist gewählt, doch dort stehen schwere Stromkabbelungen, und 0,5 sm NE des Inselchens liegt eine Stelle mit 9 m. In der Enge setzt der Strom meist nach E, manchmal mit 3 kn, in der Straße insgesamt gelegentlich mit 3 bis 4 kn; im Durchlass südlich von Baytak Adası setzt er zeitweise nach W. Die Grenze zwischen Griechenland und der Türkei verläuft nördlich von Baytak Adası.
 
-Baytak Adası Feuer: Fl W 5s, 23 m, 8 sm (Stand 2025).
+Baytak Adası Feuer: Fl.W 5 s, 23 m, 8 sm (Stand 2025).

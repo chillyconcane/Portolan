@@ -28,6 +28,6 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 ### Sığacık
 
-Das Dorf Sığacık (38°12′N 26°47′E) steht am Südostende eines engen Einschnitts, den man durch die Bucht Sığacık Limanı im Nordostteil des Golfs erreicht. Die Einfahrt ist aus der Ferne nicht leicht zu erkennen; ein tiefes Tal 2,5 sm westlich fällt dagegen auf und wirkt wie eine Öffnung im Land. Das Dorf ist von einer Mauer umschlossen, davor steht eine Burg, dicht SE davon eine auffällige Moschee. Dicht vor der südlichen Einfahrtsspitze des Einschnitts liegt das Inselchen Eşek Adası mit einem Feuer; bei gutem Wetter ankert man WSW des Feuers auf 27 bis 37 m. Vor dem Dorf liegen ein Kleinfahrzeughafen hinter einer Mole und eine Yachtmarina. Liegeplätze und Gebühren für Yachten sind hier noch nicht beschrieben.
+Das Dorf Sığacık (38°12′N 26°47′E) steht am Südostende eines engen Einschnitts, den man durch die Bucht Sığacık Limanı im Nordostteil des Golfs erreicht. Die Einfahrt ist aus der Ferne nicht leicht zu erkennen; ein tiefes Tal 2,5 sm westlich fällt dagegen auf und wirkt wie eine Öffnung im Land. Das Dorf ist von einer Mauer umschlossen, davor steht eine Burg, dicht SE davon eine auffällige Moschee. Dicht vor der südlichen Einfahrtsspitze des Einschnitts liegt das Inselchen Eşek Adası mit einem Feuer; bei gutem Wetter ankert man WSW des Feuers auf 27 bis 37 m. Vor dem Dorf liegen ein Kleinfahrzeughafen hinter einer Mole und eine Yachtmarina. Liegeplätze und Gebühren für Yachten sind nicht belegt (Stand 12/2026).
 
-Eşek Adası Feuer: Fl W 10s, 9 m, 5 sm. Sığacık Limanı, Nordwellenbrecherkopf Feuer: Fl G 4s, 9 m, 2 sm (Stand 2025).
+Eşek Adası Feuer: Fl.W 10 s, 9 m, 5 sm. Sığacık Limanı, Nordwellenbrecherkopf Feuer: Fl.G 4 s, 9 m, 2 sm (Stand 2025).

@@ -32,9 +32,9 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 Der Golf von Ildır (38°24′N 26°23′E) schneidet in die Südostseite der Straße von Chios ein, zwischen Üç Burunlar und Çolak Burnu, 6,5 sm NE. Çolak Burnu (38°27′N 26°24′E) ist das Südende des 312 m hohen Vorgebirges Teke Dağı. Vor dem Golf liegen die Kumuthi-Inseln, eine Gruppe von Felsstellen und Inseln. Die größte, Kara Ada, 218 m hoch, liegt 2,4 sm westlich von Çolak Burnu; Uzan Ada, zwei Inselchen mit mehreren Untiefen, liegt 1 sm SW ihres Südwestendes; Toprak Ada, 105 m hoch, 1 sm SW von Çolak Burnu, ist das äußere Inselchen vor der Südostseite von Kara Ada. Die nördliche Zufahrt zwischen Çolak Burnu und Toprak Ada ist mindestens 0,6 sm breit und tief, die westliche Zufahrt südwestlich von Uzan Ada mindestens 1,5 sm breit mit mindestens 14 m. Das kleine Inselchen Ufak Ada, 3,6 sm SSE von Çolak Burnu, ist das äußere mehrerer Inselchen vor dem Südufer und trägt ein Feuer.
 
-Der Südwestteil des Golfs ist ein Feriengebiet; an der Küste stehen zahlreiche auffällige Gebäude und Hotels, mehrere Kleinfahrzeughäfen und Yachtmarinas säumen das Ufer. Tiefen und Liegeplätze in den Marinas sind hier noch nicht beschrieben.
+Der Südwestteil des Golfs ist ein Feriengebiet; an der Küste stehen zahlreiche auffällige Gebäude und Hotels, mehrere Kleinfahrzeughäfen und Yachtmarinas säumen das Ufer. Tiefen und Liegeplätze in den Marinas sind nicht belegt (Stand 12/2026).
 
-Ufak Ada Feuer: Fl(2) W 10s, 14 m, 8 sm (Stand 2025).
+Ufak Ada Feuer: Fl(2)W 10 s, 14 m, 8 sm (Stand 2025).
 
 ### Gerence
 

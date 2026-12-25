@@ -32,7 +32,7 @@ Die Straße von Chios (Çeşme Boğazı, 38°25′N 26°15′E) trennt das Festl
 
 **Vorsicht:** Etwa 2 sm SSE von Ak Burun liegt ein gefährliches Wrack. Etwa 0,5 sm WSW und 0,4 sm NE des Feuers Fener Adası liegen einzelne Untiefen mit 10 m und 9,1 m.
 
-Fener Adası Feuer: Fl WR 5s, 42 m (Stand 2025).
+Fener Adası Feuer: Fl.WR 5 s, 42 m (Stand 2025).
 
 ### Batı Burnu
 
@@ -40,10 +40,10 @@ Batı Burnu (38°18′N 26°14′E), 1,6 sm nördlich von Ak Burun, ist von Fels
 
 **Vorsicht:** Die felsige Untiefe Kaloyeri (38°20′N 26°16′E) liegt auf einer Flachbank 0,7 sm NW von Fener Burnu; auf einem Felsen in Wasserhöhe nahe ihrer Mitte steht ein Feuer auf einem auffälligen Turm.
 
-Fener Burnu Feuer: Fl W 3s, 10 m, 8 sm. Kaloyeri Feuer: Fl W 5s, 10 m, 7 sm (Stand 2025).
+Fener Burnu Feuer: Fl.W 3 s, 10 m, 8 sm. Kaloyeri Feuer: Fl.W 5 s, 10 m, 7 sm (Stand 2025).
 
 ### Çeşme
 
-Der kleine Hafen Çeşme (38°19′N 26°18′E) mit Kaimauer liegt im Südostscheitel der Bucht von Çeşme, die man nordöstlich von Fener Burnu anläuft. An der Südwestseite des breiten Vorgebirges Kara Dağ Burnu, 0,5 sm ESE von Fener Burnu, steht ein auffälliger Steinbogen. Die Stadt steht am Hang an der Ostseite der Bucht, mit einer auffälligen Burg und einem auffälligen Fernsehturm auf einem Rücken dicht nördlich davon. Ein Wellenbrecher aus Steinschüttung schützt den Hafen gegen NW; an der Kaimauer stehen bis 4 m, genutzt von Kleinfahrzeugen, Küstenschiffen und örtlichen Fähren. Für ausländische Schiffe über 500 BRZ gilt Lotsenpflicht, die Lotsen sind über UKW-Kanal 16 erreichbar, der Hafen über Kanal 12 und 16 (Stand 2026); Schiffe melden ihre Ankunft 24 Stunden vorher, über 2.000 BRZ sind Schlepper vorgeschrieben. Etwa 0,3 sm NE von Fener Burnu ankert man auf 22 m. Çeşme ist Grenzhafen. Marina und Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Der kleine Hafen Çeşme (38°19′N 26°18′E) mit Kaimauer liegt im Südostscheitel der Bucht von Çeşme, die man nordöstlich von Fener Burnu anläuft. An der Südwestseite des breiten Vorgebirges Kara Dağ Burnu, 0,5 sm ESE von Fener Burnu, steht ein auffälliger Steinbogen. Die Stadt steht am Hang an der Ostseite der Bucht, mit einer auffälligen Burg und einem auffälligen Fernsehturm auf einem Rücken dicht nördlich davon. Ein Wellenbrecher aus Steinschüttung schützt den Hafen gegen NW; an der Kaimauer stehen bis 4 m, genutzt von Kleinfahrzeugen, Küstenschiffen und örtlichen Fähren. Für ausländische Schiffe über 500 BRZ gilt Lotsenpflicht, die Lotsen sind über UKW-Kanal 16 erreichbar, der Hafen über Kanal 12 und 16 (Stand 2026); Schiffe melden ihre Ankunft 24 Stunden vorher, über 2.000 BRZ sind Schlepper vorgeschrieben. Etwa 0,3 sm NE von Fener Burnu ankert man auf 22 m. Çeşme ist Grenzhafen. Marina und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
-Çeşme, Anleger Feuer: Iso Y 3s, 8 m, 3 sm (Stand 2025).
+Çeşme, Anleger Feuer: Iso.Y 3 s, 8 m, 3 sm (Stand 2025).

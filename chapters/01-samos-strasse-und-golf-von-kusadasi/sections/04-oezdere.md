@@ -42,4 +42,4 @@ Doğanbey Burnu (38°02′N 26°52′E) ist die nördliche Einfahrtsspitze des G
 
 **Vorsicht:** Bei 38°01,3′N 26°53,3′E ist ein Felsen in Wasserhöhe gemeldet.
 
-Doğanbey Adası Feuer: Fl(2) W 5s, 51 m, 8 sm (Stand 2025).
+Doğanbey Adası Feuer: Fl(2)W 5 s, 51 m, 8 sm (Stand 2025).
