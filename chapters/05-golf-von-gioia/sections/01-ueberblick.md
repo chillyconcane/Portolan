@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Gioia und der Containerhafen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Gioia und der Containerhafen
 
@@ -44,9 +44,9 @@ Die große Stadt Gioia Tauro (38°26' N, 15°54' O) ist weit zu sehen, wird aber
 
 #### Industriehafen
 
-Der Industriehafen Gioia Tauro (38°27' N, 15°54' O) ist ein Container-Umschlaghafen. Zwei Wellenbrecher bilden eine 250 m breite Einfahrt, dahinter führt ein etwa 1,2 sm langer Kanal zu einem Becken mit Ro-Ro-Terminal. Innerhalb von 0,5 sm vom Feuer auf dem Molo Sud ist im Kanal weder Begegnen noch Überholen erlaubt. Der Nordwellenbrecher zeigt Fl R 4s, Feuerhöhe 14 m, Tragweite 8 sm, der Südwellenbrecher Fl G 4s, Feuerhöhe 14 m, Tragweite 8 sm; ein Richtfeuer weist die Einfahrt (Stand 2025).
+Der Industriehafen Gioia Tauro (38°27' N, 15°54' O) ist ein Container-Umschlaghafen. Zwei Wellenbrecher bilden eine 250 m breite Einfahrt, dahinter führt ein etwa 1,2 sm langer Kanal zu einem Becken mit Ro-Ro-Terminal. Innerhalb von 0,5 sm vom Feuer auf dem Molo Sud ist im Kanal weder Begegnen noch Überholen erlaubt. Der Nordwellenbrecher zeigt Fl R 4s, Feuerhöhe 14 m, Tragweite 8 sm, der Südwellenbrecher Fl G 4s, Feuerhöhe 14 m, Tragweite 8 sm; ein Richtfeuer weist die Einfahrt (Stand 2025). Kennung, Feuerhöhe und Tragweite des Richtfeuers: nicht belegt (Stand 12/2026).
 
-Wer den Hafen anlaufen will, braucht mindestens 24 Stunden vorher die Erlaubnis der Seebehörde und meldet sich mindestens 1 Stunde vor Ankunft beim Hafenkapitän auf UKW-Kanal 16. Im Hafen gilt höchstens 6 kn. Innerhalb von 1 sm um die Einfahrt müssen Fischerei- und Sportfahrzeuge, ob gerudert, gesegelt oder motorisiert, ein- und auslaufenden Schiffen ausweichen. Für Fahrzeuge über 500 BRZ ist Lotsenpflicht. Innerhalb des Hafens wurden geänderte Tiefen gemeldet (2020).
+Wer den Hafen anlaufen will, braucht mindestens 24 Stunden vorher die Erlaubnis der Seebehörde und meldet sich mindestens 1 Stunde vor Ankunft beim Hafenkapitän auf UKW-Kanal 16. Im Hafen gilt höchstens 6 kn. Innerhalb von 1 sm um die Einfahrt müssen Fischerei- und Sportfahrzeuge, ob gerudert, gesegelt oder motorisiert, ein- und auslaufenden Schiffen ausweichen. Für Fahrzeuge ab 500 BRZ ist Lotsenpflicht. Innerhalb des Hafens wurden geänderte Tiefen gemeldet (2020).
 
 #### Ankerplatz und Sperrgebiete
 
@@ -56,4 +56,4 @@ Wartende Schiffe ankern nördlich der Linie von 38°35,1' N, 15°42,9' O zum Feu
 
 Der Fiume Petrace (38°25' N, 15°53' O) mündet 1 sm südwestlich von Gioia Tauro zwischen zwei dicht bewaldeten Uferstreifen; eine Eisenbrücke mit gemauerten Bögen an beiden Enden ist von See aus zu sehen. Vor der Mündung färben Schwebstoffe das Wasser bis weit hinaus. Dicht südlich der Mündung beginnt eine doppelte Methangasleitung nach SW zur sizilianischen Küste. Der 189 m hohe Monte Tezzo steht 1,5 sm südlich der Mündung.
 
-Der hohe, helle Torre di Pietri Nere (38°23' N, 15°52' O) steht 1 sm westsüdwestlich des Monte Tezzo auf einem Felssporn; von NW und SW ist er gut zu sehen, von W verschmilzt er mit dem Hintergrund. Dicht südwestlich des Turms liegt ein kleiner Fischerhafen hinter einer Mole, die erst nach WSW und dann nach S verläuft.
+Der hohe, helle Torre di Pietri Nere (38°23' N, 15°52' O) steht 1 sm westsüdwestlich des Monte Tezzo auf einem Felssporn; von NW und SW ist er gut zu sehen, von W verschmilzt er mit dem Hintergrund. Dicht südwestlich des Turms liegt ein kleiner Fischerhafen hinter einer Mole, die erst nach WSW und dann nach S verläuft. Name und Tiefen des Fischerhafens: nicht belegt (Stand 12/2026).

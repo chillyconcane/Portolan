@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Golf von Policastro und Kalabrien: Kapitel 1 – Golf von Policastro; Kapitel 2 – Von Scalea bis Amantea; Kapitel 3 – Golf von Sant''Eufemia; Kapitel 4 – Tropea und Capo Vaticano; Kapitel 5 – Golf von.'
-  description: 'Golf von Policastro und Kalabrien: Kapitel 1 – Golf von Policastro; Kapitel 2 – Von Scalea bis Amantea; Kapitel 3 – Golf von Sant''Eufemia; Kapitel 4 – Tropea und Capo Vaticano; Kapitel 5 – Golf von Gioia. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description: 'Der Band reicht vom Golf von Policastro mit Scario, Sapri und Maratea an der tyrrhenischen Küste Kalabriens nach Süden. Er beschreibt die Ankerplätze bei Isola di Dino und Scalea, die Küste über Diamante, Cetraro und Paola bis Amantea mit dem Schutzgebiet Oasi Blu di Isca, den Golf von Sant''Eufemia mit Vibo Valentia Marina, Tropea und Capo Vaticano sowie den Golf von Gioia mit dem Containerhafen Gioia Tauro. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Golf von Policastro
     path: chapters/01-golf-von-policastro
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Von Scalea bis Amantea
     path: chapters/02-von-scalea-bis-amantea
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Golf von Sant'Eufemia
     path: chapters/03-golf-von-sant-eufemia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Tropea und Capo Vaticano
     path: chapters/04-tropea-und-capo-vaticano
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -124,7 +124,7 @@ structure:
     public: true
     title: Golf von Gioia
     path: chapters/05-golf-von-gioia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

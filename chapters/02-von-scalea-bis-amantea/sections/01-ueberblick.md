@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Scalea, Cirella und die Küste bis Amantea
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Scalea, Cirella und die Küste bis Amantea
 
@@ -90,6 +90,6 @@ Amantea (39°08' N, 16°05' O), 1 sm südöstlich von Scoglio Isca, liegt teils 
 
 Der Fiume Oliva mündet 1,2 sm südlich des Torre di Guardia, der Fiume Savuto 4 sm südsüdöstlich mit weißlicher Mündung und einer Brücke mit drei Feldern. Der dunkle runde Torre del Casale steht 1,5 sm südöstlich der Savuto-Mündung, der Torre Lupo (Torre dei Lupi) 2 sm südsüdöstlich davon auf einem Felssporn.
 
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+### Häfen an dieser Küste
 
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Häfen zwischen Praia a Mare und Amantea beschreibt das amtliche Seehandbuch nicht. Ob und wo Yachten an diesem Abschnitt festmachen können, ist nicht belegt (Stand 12/2026).
