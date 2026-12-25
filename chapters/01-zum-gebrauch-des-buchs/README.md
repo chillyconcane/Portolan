@@ -16,12 +16,12 @@ Zeigt, wie der Band aufgebaut ist, worauf seine Angaben beruhen und wie Stand un
 | 1.2 | Grundlage und Stand | `approved` |
 | 1.3 | Einheiten und Richtungen | `approved` |
 | 1.4 | Ortsnamen | `approved` |
-| 1.5 | Was das Buch nicht beschreibt | `approved` |
-| 1.6 | Nicht zur Navigation | `approved` |
+| 1.5 | Was das Buch nicht beschreibt | `revision` |
+| 1.6 | Nicht zur Navigation | `revision` |
 
 ## Kapitelstatus
 
-`approved`
+`in_progress`
 
 ## Kapitelzusammenführung
 

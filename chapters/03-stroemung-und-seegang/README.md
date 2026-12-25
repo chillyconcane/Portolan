@@ -17,11 +17,11 @@ Beschreibt Gezeitenströme, Küstenströme, Gezeiten und Seegang so, dass der Sk
 | 3.3 | Stromkabbelungen | `approved` |
 | 3.4 | Gezeiten | `approved` |
 | 3.5 | Küstenströme | `approved` |
-| 3.6 | Seegang | `approved` |
+| 3.6 | Seegang | `revision` |
 
 ## Kapitelstatus
 
-`approved`
+`in_progress`
 
 ## Kapitelzusammenführung
 
