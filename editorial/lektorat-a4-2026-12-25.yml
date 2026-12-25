@@ -1,0 +1,33 @@
+bericht: editorial/lektorat-a4-2026-12-25.md
+befunde:
+- id: b-001
+  abschnitt: sec-05-01-spanien
+  art: aufbau
+  schweregrad: wesentlich
+  befund: Die Matrix der Länderpaare (Spanien/Gibraltar, Spanien/Marokko, Spanien/Portugal) mit je zwei Hafenfragen fehlt (S-02 vom 22.12.2026, nur die Liste der Einklarierungshäfen ist umgesetzt).
+  richtung: Matrix mit Ja, Nein, Bedingung oder noch zu prüfen ergänzen, sobald die Befunde b-003 und b-005 amtlich geklärt sind.
+  status: offen
+- id: b-002
+  abschnitt: sec-01-02-grundlage-und-stand
+  art: kontinuitaet
+  schweregrad: gering
+  befund: 1.2 nannte nur den Berichtigungsstand vom 5. Juli 2025, 4.3, 6.4 und 6.5 nennen Pub. 131 bis 27.08.2026 und Pub. 140 bis 24.09.2026.
+  richtung: Stand in 1.2 an die verwendeten Ausgaben angleichen.
+  status: erledigt
+  quelle: 'Abschlusslauf 25.12.2026: 1.2 nennt Pub. 131 bis 27.08.2026, Ausgangsstand Juli 2025 und Pub. 140 bis 24.09.2026.'
+- id: b-003
+  abschnitt: sec-03-02-stromkabbelungen
+  art: wiederholung
+  schweregrad: gering
+  befund: „Wind gegen Strom erzeugt kurze, steile See“ steht in 2.1, 3.2 und 3.5.
+  richtung: Erklärung einmal in 3.5, sonst Verweis.
+  status: erledigt
+  quelle: 'Abschlusslauf 25.12.2026: 3.2 verweist auf 3.5.'
+- id: b-004
+  abschnitt: sec-06-03-meeresschutzgebiete
+  art: sprache
+  schweregrad: gering
+  befund: Recherchevermerke im Lesetext („abgerufen am“, „wurde gelesen; … nicht ermittelt“).
+  richtung: Als Stand fassen, Unbelegtes als „nicht belegt (Stand 12/2026)“ kennzeichnen.
+  status: erledigt
+  quelle: 'Abschlusslauf 25.12.2026: Text in 6.3 angepasst.'
