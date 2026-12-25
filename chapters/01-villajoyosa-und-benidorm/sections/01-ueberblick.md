@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Yachthäfen der Costa Blanca: Betreiberseiten nicht abrufbar oder ohne belastbare Angaben, Drittquellen widersprüchlich. Befund b-004 bleibt offen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A7.3):** Cabezo del Tosal um Position ergänzt; kein eigenes Feuer in Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`). Beleg: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 3.9, PDF-S. 64. Sonst knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Cabo de las Huertas
@@ -38,7 +40,7 @@ Der kleine Hafen La Vila Joiosa (Villajoyosa) liegt 13 sm nordöstlich von Cabo 
 
 ### Cabezo del Tosal
 
-Der kleine Vorsprung 2,8 sm ostnordöstlich von La Vila Joiosa ist weißlich, auffällig und trägt eine Station der Küstenwache.
+Der kleine Vorsprung (38°31′N 0°10′W) 2,8 sm ostnordöstlich von La Vila Joiosa ist weißlich, auffällig und trägt eine Station der Küstenwache. Ein Feuer steht dort nicht; nachts orientiert man sich am Feuer des Islote de Benidorm (Abschnitt 1.2).
 
 ### Benidorm
 

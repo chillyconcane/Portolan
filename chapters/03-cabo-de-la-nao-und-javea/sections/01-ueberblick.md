@@ -26,11 +26,13 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** Moraira: Pub. 113 (Nov. 2025) enthält kein Feuer für Moraira (Namenssuche und Lagesuche 38°40′–42′N 0°06′–09′E ohne Treffer). Befund b-001 (Bericht 16.12.) bleibt offen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A7.3):** Cap Blanc um Position und nächstes Feuer, Cap de Sant Martí um Feuerlage und Bezug zu Xàbia ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 3.11, PDF-S. 65 (Xàbia 2,4 sm NNW, nicht 4 sm wie in der Aussagenliste); Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 4741, 5300. Keine Freigabe.
+
 ## Manuskript
 
 ### Cap Blanc
 
-Cap Blanc, 3 sm nordöstlich von Punta Ifach, fällt steil zur See ab. Das hohe Land über dem Kap trägt einen Turm.
+Cap Blanc (38°40′N 0°07′E), 3 sm nordöstlich von Punta Ifach, fällt steil zur See ab. Das hohe Land über dem Kap trägt einen Turm. Ein eigenes Feuer hat das Kap nicht; das nächste zeigt die Mole an der Cala Canaret rund 1,5 sm westlich (Abschnitt 2.2).
 
 ### Moraira
 
@@ -54,4 +56,4 @@ Cap Negre, 1 sm nördlich von Cap de la Nau, ist senkrecht abgeschnitten und von
 
 ### Cap de Sant Martí
 
-Das Kap liegt 1,2 sm nördlich von Cap Negre; an seinem Ende steht ein steiler Hügel.
+Das Kap liegt 1,2 sm nördlich von Cap Negre; an seinem Ende steht ein steiler Hügel. Ein eigenes Feuer ist nicht verzeichnet, nachts gibt Cap de la Nau die Lage. 2,4 sm nordnordwestlich liegt der Hafen Xàbia (Abschnitt 3.2).
