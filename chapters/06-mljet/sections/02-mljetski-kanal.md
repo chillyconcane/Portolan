@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Okuklje: Feuer nach Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 13956, 13960, 13964 geprüft und ergänzt. Tiefen, Grund, Bojen und Schutz nur als Hinweis aus Revierführern (sailnboat.com, safetyanchoralarm.com, boat4you.com, splendid.hr, abgerufen 25.12.2026); deren Angaben zum Schutz widersprechen sich, der Satz „schützt bei allen Winden“ ist ersetzt. Pub. 132 Abschn. 10.5 nennt Okuklje nicht eigens. Keine Freigabe.
+
 ## Manuskript
 
 ### Mljetski kanal
@@ -49,4 +51,6 @@ Sobra ist der Fährhafen der Insel und hat eine Tankstelle. Die Restaurants biet
 
 ### Okuklje
 
-Die Bucht Okuklje schützt bei allen Winden; vor den Restaurants liegen viele Plätze. Rt Stoba an der Einfahrt trägt ein Leuchtfeuer.
+Die Bucht Okuklje an der Nordküste von Mljet hat eine schmale Einfahrt. Rt Stoba an der Einfahrt trägt das Feuer Fl(2)W 5 s, 10 m, 6 sm, weißer Turm mit Galerie (42°43,8'N, 17°40,8'E). Innen zeigen eine Landspitze und der Hafenkopf je Fl.G 2 s mit 1 sm Tragweite, auf 7 m und 4 m Höhe (Stand 2025).
+
+Revierführer (Hinweis, nicht amtlich) nennen 4 bis 10 m Wassertiefe auf gut haltendem Sand und Schlick. Die schmale Einfahrt hält den Seegang ab. Vor den Restaurants gibt es Stege und Saisonbojen, daneben Platz zum Ankern. Zum Windschutz widersprechen sich die Führer: Einer nennt Schutz bei fast allen Winden, ein anderer warnt vor Fallböen bei Bora aus NO.

@@ -517,3 +517,16 @@ references:
     Küste enthält die Parkordnung nicht.'
   gw:
     kind: web
+- id: src-web-pp-lastovo-sidrista-2026
+  type: webpage
+  title: Sidrišta
+  author:
+  - literal: JU Park prirode Lastovsko otočje
+  URL: https://pp-lastovo.hr/sidrista/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Parkverwaltung; Bojenfeld Škoj od Zaklopatice (15 Boote bis 20 m, in Reihe, quer zur Südküste des Inselchens),
+    Räumen bei Böen über 20 m/s, Besatzungspflicht nach der Hafenordnung direkt gelesen (A12.3).

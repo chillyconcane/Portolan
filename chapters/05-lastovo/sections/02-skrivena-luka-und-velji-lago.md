@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Überarbeitung 08.12.2026 (Entwurf):** Ortsgliederung und eigenständige Neufassung nach dem Regelwerk für regionale Revierbände. Abgleich mit NGA Pub. 132, 16. Aufl. 2020, berichtigt bis 06.04.2024 (PDF-Textebene, Abschn. 9.31 und 10.1–10.20, PDF-S. 155–168, elektronisch gelesen), Palagruža mit NGA Pub. 131, 19. Aufl. 2025, Abschn. 18.3; Feuer gegen NGA Pub. 113, Ausgabe November 2025, Nr. 11052 und 13704–14036 (elektronisch). Betreiberdaten ACI Korčula und Slano nach der Nachrecherche vom 08.12.2026 (aci-marinas.com, #556); übrige Marina-, Park- und Gebührenangaben aus der Recherche vom 27.11.2026 (Revierportale), nicht beim Betreiber bestätigt. Quellenmarker in research/beleguebertragung-2026-12-08.yml, offene Punkte in editorial/initialisierung-sueddalmatien-2026-12-08.yml. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Zaklopatica nach der Parkverwaltung neu gefasst (pp-lastovo.hr, Seite „Sidrišta“, direkt gelesen 25.12.2026; `src-web-pp-lastovo-sidrista-2026`): Bojenfeld am Škoj, Räumen ab 20 m/s, Besatzung an Bord. Tiefen und Schutz nur als gekennzeichneter Hinweis aus Revierportalen (noa-yachting.com, boat4you.com, abgerufen 25.12.2026). Pub. 131/132 und Pub. 113 nennen die Bucht nicht. Der Satz „bei allen Winden geschützt“ ist durch die widersprechende Bora-Angabe ersetzt. Keine Freigabe.
+
 ## Manuskript
 
 ### Skrivena Luka
@@ -45,4 +47,6 @@ In Pasadur liegen nach Revierportalen 15 Bojen; Ankern ist dort verboten.
 
 ### Zaklopatica
 
-Die Bucht Zaklopatica an der Nordküste ist bei allen Winden geschützt. Revierportale nennen 15 Bojen oder Liegeplätze vor den Restaurants.
+Die Bucht Zaklopatica an der Nordküste von Lastovo liegt im Naturpark Lastovsko otočje. Die Parkverwaltung hat am Inselchen Škoj ein Bojenfeld für 15 Boote bis 20 m Länge eingerichtet. Die Boote liegen in einer Reihe quer zur Südküste des Inselchens, jedes an einer eigenen Boje. Die Bojen sollen freies Ankern auf den Seegraswiesen verhindern. Sagt die Vorhersage Böen über 20 m/s an, müssen die Boote das Feld räumen. Solange ein Schiff dort liegt, muss die Besatzung an Bord bleiben, die es auch in Fahrt braucht; so verlangt es die kroatische Hafenordnung, auf die der Park verweist. Die Gebühren stehen in der Preisliste des Parks, Tel. +385 20 801 252.
+
+Nach Revierportalen (Hinweis, nicht amtlich) ist die Bucht gut geschützt, nur nicht bei Bora. Die Ostseite ist dort rund 6 m tief, die Westseite flacher als 1 m. Die Restaurants vergeben eigene Liegeplätze nach Reservierung. Eine amtliche Beschreibung von Lage und Zufahrt fehlt; nur nach aktueller Seekarte ansteuern.
