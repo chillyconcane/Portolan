@@ -32,7 +32,7 @@ Feuer: Fl W 4s, 16 m, 11 sm (Stand 2025).
 
 ### Portopalo
 
-Portopalo liegt auf der Festlandseite gegenüber der Isola di Capo Passero, 0,2 sm südsüdöstlich des Feuers Cozzo Spadaro, das auf einem weißen Turm mit Wohnhaus auf einem Hügel steht; dicht südlich davon ist eine frühere Signalstation schwarz-weiß gewürfelt. Vor dem Ort liegt eine befeuerte Mole. Liegeplätze sind hier noch nicht beschrieben.
+Portopalo liegt auf der Festlandseite gegenüber der Isola di Capo Passero, 0,2 sm südsüdöstlich des Feuers Cozzo Spadaro, das auf einem weißen Turm mit Wohnhaus auf einem Hügel steht; dicht südlich davon ist eine frühere Signalstation schwarz-weiß gewürfelt. Vor dem Ort liegt eine befeuerte Mole. Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Cozzo Spadaro Feuer: Fl(3) W 15s, 82 m, 24 sm. Mole Portopalo Feuer: Fl G 3s, 6 m, 3 sm (Stand 2025).
 
@@ -44,6 +44,6 @@ Feuer: Fl(2) W 10s, 39 m, 9 sm (Stand 2025).
 
 ### Marzamemi
 
-Marzamemi liegt auf einer kleinen Felsspitze 3 sm nördlich der Isola di Capo Passero; die Küste zwischen Isola Grande und Capo Passero ist dürr und kahl. Dicht südlich des Ortes liegen in einer flachen Bucht die kleinen Inseln Isola Piccola und Isola Grande; im Südteil der Bucht liegt der kleine Hafen Fossa dell'Isola Grande hinter einer Mole. Die Stadt Pachino steht 2 sm südwestlich auf einem Hügel. Nördlich bis zur Isola Vendicari ist die Küste bis 1 sm hinaus von Untiefen gesäumt; etwa 1 sm nordöstlich des Ortes liegen einzelne Untiefen mit 11 m. Liegeplätze sind hier noch nicht beschrieben.
+Marzamemi liegt auf einer kleinen Felsspitze 3 sm nördlich der Isola di Capo Passero; die Küste zwischen Isola Grande und Capo Passero ist dürr und kahl. Dicht südlich des Ortes liegen in einer flachen Bucht die kleinen Inseln Isola Piccola und Isola Grande; im Südteil der Bucht liegt der kleine Hafen Fossa dell'Isola Grande hinter einer Mole. Die Stadt Pachino steht 2 sm südwestlich auf einem Hügel. Nördlich bis zur Isola Vendicari ist die Küste bis 1 sm hinaus von Untiefen gesäumt; etwa 1 sm nordöstlich des Ortes liegen einzelne Untiefen mit 11 m. Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Mole Feuer: Fl R 5s, 10 m, 3 sm. Nordwellenbrecher Feuer: Fl G 5s, 8 m, 4 sm (Stand 2025).

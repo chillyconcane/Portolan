@@ -30,12 +30,12 @@ Torre di Manfria (37°06′N 14°08′E), 9 sm ostsüdöstlich von Licata, ist e
 
 Gela (37°04′N 14°15′E) hat einen kleinen Hafen hinter Wellenbrechern; 1 sm südöstlich liegt das Ölterminal Porto Isola mit einer 2800 m langen Pier, einem freiliegenden Wellenbrecher mit Tankerplätzen, einer Chemiepier und einer Tankertonne 1 sm südlich, von der eine Leitung zum Land führt. Die Tankerplätze am Wellenbrecher sind seit 2024 wegen Bauschäden außer Betrieb. Östlich der Stadt steht eine Raffinerie mit Fackeln, im Westteil eine Kirche mit Kuppel. Das Hafenamt ist auf UKW-Kanal 13 und 16 zu erreichen (Stand 2025).
 
-0,6 sm ostnordöstlich des Wellenbrechers stehen zwei befeuerte Förderplattformen mit Laufsteg, 7 sm südlich von Gela die Plattform Perla, 9 sm nordwestlich davon die Plattform Prezioso, alle mit Leitungen untereinander und zum Land. Gefährliche Wracks liegen 0,5 sm nördlich des Westendes des Wellenbrechers und 2,5 sm nordöstlich von Prezioso. Ankern und Fischen sind bis 1,5 sm südwestlich des Wellenbrechers, bis 2 sm vor der Raffinerie und an allen Leitungen verboten. In einem Kreis von 1 sm Radius um 37°02,0′N 14°07,9′E sind Fahren, Anhalten und jede Tätigkeit verboten (Stand 2025). Liegeplätze für Yachten sind hier noch nicht beschrieben.
+0,6 sm ostnordöstlich des Wellenbrechers stehen zwei befeuerte Förderplattformen mit Laufsteg, 7 sm südlich von Gela die Plattform Perla, 9 sm nordwestlich davon die Plattform Prezioso, alle mit Leitungen untereinander und zum Land. Gefährliche Wracks liegen 0,5 sm nördlich des Westendes des Wellenbrechers und 2,5 sm nordöstlich von Prezioso. Ankern und Fischen sind bis 1,5 sm südwestlich des Wellenbrechers, bis 2 sm vor der Raffinerie und an allen Leitungen verboten. In einem Kreis von 1 sm Radius um 37°02,0′N 14°07,9′E sind Fahren, Anhalten und jede Tätigkeit verboten (Stand 2025). Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 Porto Rifugio, Molo di Levante Feuer: Fl G 3s, 5 m, 8 sm. Molo di Ponente Feuer: Fl R 3s, 8 m, 8 sm (Stand 2025).
 
 ### Scoglitti
 
-Scoglitti (36°53′N 14°26′E), 14 sm südsüdöstlich von Gela, hat einen kleinen Hafen hinter zwei Molen; das Feuer steht im Ort. Liegeplätze sind hier noch nicht beschrieben.
+Scoglitti (36°53′N 14°26′E), 14 sm südsüdöstlich von Gela, hat einen kleinen Hafen hinter zwei Molen; das Feuer steht im Ort. Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Feuer: Fl(3) W 10s, 15 m, 11 sm (Stand 2025).
