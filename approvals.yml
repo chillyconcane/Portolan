@@ -48,3 +48,101 @@ entries:
   by: chillyconcane
   commit: febd33ab3d43f8c55fd319f4cfcf16ce2920c380
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: content_sha256=7f199558d16d985c21e1bdc058de0a07f969df825946e5289ba7bcf9749db1a2
+- kind: chapter
+  id: ch-01-mazara-del-vallo
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: content_sha256=ef54a79f0c2ab01f7b409d397a577359ada4f10ef190ff9cd306a223e6a21ea7
+- kind: chapter
+  id: ch-02-sciacca
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: content_sha256=ffce096feafe87766cdc2b9c6c00ea3be5e564fe89284b3597df46335012f7c4
+- kind: chapter
+  id: ch-03-porto-empedocle
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: content_sha256=866fb039f7e52d089e5f10effea1fce122ab4cc813da036e47c30f55384c7369
+- kind: chapter
+  id: ch-04-licata
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: content_sha256=411aa608ad918e4eacb0039df7d8fb0bbebdd8ea8ec97c782f8477801c1bd3e5
+- kind: chapter
+  id: ch-05-gela-und-scoglitti
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-06-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: content_sha256=0c1b976bf5bfb3fe28961fc4eb4592864a988fb67a8c98ea1ffb692a27fa78be
+- kind: chapter
+  id: ch-06-marina-di-ragusa-und-pozzallo
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-07-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: content_sha256=a91ab9024ecf43e67ef5e68683cc4ba6c5c7284e87d431bd00ebef0e8cea3d0b
+- kind: chapter
+  id: ch-07-capo-passero-und-portopalo
+  action: granted
+  at: '2026-12-25T20:36:57+00:00'
+  by: chat
+  commit: aebef6968bf62664e1d7d0034fadfb11c2a4fcbd
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

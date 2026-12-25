@@ -6,39 +6,52 @@ befunde:
   schweregrad: wesentlich
   befund: Liegeplätze für Yachten in Mazara del Vallo nicht belegt.
   richtung: Gastliegeplätze, Tiefen und Betreiber vor Ort oder bei der Hafenbehörde ermitteln und eintragen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.1: Liegeplätze im Yachthafen Mazara del Vallo im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet
+    (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze,
+    Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen,
+    Browser-Nachlauf nötig.'
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Yachtliegeplätze Sciacca und Marinella di Selinunte nicht belegt.
   richtung: Stege, Tiefen und Gastplätze beider Häfen ermitteln und mit Datum eintragen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.1: Stege in Sciacca (Lega Navale mit Gastplätzen, UKW 12) nach Hafenführern ergänzt; Marinella
+    di Selinunte bleibt nach dem Ausbau A19.3 als „nicht amtlich belegt“ gekennzeichnet. Vorher: Q7/E12 24.12.2026: Nicht
+    ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe
+    gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-003
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Liegeplätze für Yachten in Porto Empedocle nicht belegt.
   richtung: Bei der Hafenbehörde Westsizilien oder vor Ort ermitteln, ob und wo Yachten liegen können.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 3.1: Liegeplätze Porto Empedocle im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters
+    Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen,
+    UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf
+    nötig.'
 - id: b-004
   abschnitt: sec-04-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Yachthafen Licata (Liegeplätze, Tiefen, Gastplätze) nicht belegt.
   richtung: Angaben des Yachthafens Licata mit Datum ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 4.1: Marina di Cala del Sole (Plätze, Tiefen, UKW 74, Sandbänke) nach Hafenführern ergänzt. Vorher:
+    Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes
+    wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: 'Gela und Scoglitti: Nutzbarkeit für Yachten nicht belegt.'
-  richtung: 'Prüfen, ob die Häfen Gela und Scoglitti Gastplätze bieten, und Tiefen in der Einfahrt ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Stand 27.8.2026), Abschn. 14.34, beschreibt Gela nur als kleinen Hafen hinter Wellenbrechern; Tiefen in der Einfahrt, Gastplätze und die Nutzbarkeit für Yachten sind nicht belegt, für Scoglitti ebenso.'
+  richtung: 'Prüfen, ob die Häfen Gela und Scoglitti Gastplätze bieten, und Tiefen in der Einfahrt ergänzen. Entschieden 24.12.2026
+    (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 131 (Stand 27.8.2026), Abschn. 14.34, beschreibt Gela nur als kleinen Hafen hinter
+    Wellenbrechern; Tiefen in der Einfahrt, Gastplätze und die Nutzbarkeit für Yachten sind nicht belegt, für Scoglitti ebenso.'
   status: entschieden
 - id: b-006
   abschnitt: sec-06-01-ueberblick
@@ -46,21 +59,30 @@ befunde:
   schweregrad: wesentlich
   befund: 'Marina di Ragusa und Pozzallo: Liegeplätze und Tiefen nicht belegt.'
   richtung: Angaben des Yachthafens Marina di Ragusa und zu Yachtplätzen in Pozzallo mit Datum ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 6.1: Liegeplätze und Tiefen Marina di Ragusa und Pozzallo im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben
+    (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt
+    ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-007
   abschnitt: sec-07-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: Liegeplätze Portopalo und Marzamemi nicht belegt.
   richtung: Gastplätze und Tiefen in Portopalo und Marzamemi ermitteln und eintragen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 7.1: Liegeplätze Portopalo und Marzamemi im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet
+    (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze,
+    Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen,
+    Browser-Nachlauf nötig.'
 - id: b-008
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Positionen von Capo Granitola, Marinella und Marzamemi sowie der vorhandenen Orte sind genähert.
-  richtung: 'Positionen im Nachlauf an der Karte prüfen und auf Hafeneinfahrt oder Kapspitze setzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
+  richtung: 'Positionen im Nachlauf an der Karte prüfen und auf Hafeneinfahrt oder Kapspitze setzen. Entschieden 24.12.2026
+    (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet
+    im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Abgleich gegen die Seekarte braucht eine Quelle, die im Projekt nicht vorliegt (IIM-Karten
+    sind nicht eingelesen); die Positionen bleiben Näherungen aus Pub. 131 und Feuerverzeichnis.'
   status: entschieden

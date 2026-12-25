@@ -2,11 +2,11 @@
 id: sec-06-01-ueberblick
 number: '6.1'
 title: Ragusa und Pozzallo
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.1 Ragusa und Pozzallo
 
@@ -32,13 +32,13 @@ Scaramia Feuer: Fl(2) W 8s, 37 m, 16 sm (Stand 2025).
 
 ### Marina di Ragusa
 
-Marina di Ragusa liegt 3 sm östlich von Capo Scaramia; ein Feuer steht am Strand, vor dem Ort eine kleine Pier. Punta Religione, 5 sm ostsüdöstlich des Kaps, ist eine felsige Spitze mit Sandufern und zwei weißen Gebäuden. Liegeplätze und Tiefen der Marina sind hier noch nicht beschrieben.
+Marina di Ragusa liegt 3 sm östlich von Capo Scaramia; ein Feuer steht am Strand, vor dem Ort eine kleine Pier. Punta Religione, 5 sm ostsüdöstlich des Kaps, ist eine felsige Spitze mit Sandufern und zwei weißen Gebäuden. Liegeplätze und Tiefen der Marina sind nicht belegt (Stand 12/2026).
 
 Feuer: Fl W 5s, 12 m, 8 sm (Stand 2025).
 
 ### Pozzallo
 
-Pozzallo (36°43′N 14°51′E) liegt 3,2 sm ostnordöstlich von Punta Religione und ist an einem 30 m hohen Turm mit hohem Schornstein dicht nordöstlich zu erkennen. Dicht südwestlich der Stadt liegt ein kleiner Fischerhafen hinter Wellenbrechern, dicht westlich der neue Hafen mit Außenwellenbrecher und Innenpier. Die Winde wehen meist aus W und NW. Angelaufen wird durch ein Verkehrstrennungsgebiet mit einem halbkreisförmigen Vorsichtsgebiet von 1,2 sm Radius; eingelaufen wird östlich des Kopfs der Molo di Sopraflutto. Auf der Reede liegen fünf Ankerplätze. Wegen Seekabeln sind Ankern und Fischen in einem Gebiet verboten, das bis 6 sm vor Pozzallo reicht. Liegeplätze für Yachten sind hier noch nicht beschrieben.
+Pozzallo (36°43′N 14°51′E) liegt 3,2 sm ostnordöstlich von Punta Religione und ist an einem 30 m hohen Turm mit hohem Schornstein dicht nordöstlich zu erkennen. Dicht südwestlich der Stadt liegt ein kleiner Fischerhafen hinter Wellenbrechern, dicht westlich der neue Hafen mit Außenwellenbrecher und Innenpier. Die Winde wehen meist aus W und NW. Angelaufen wird durch ein Verkehrstrennungsgebiet mit einem halbkreisförmigen Vorsichtsgebiet von 1,2 sm Radius; eingelaufen wird östlich des Kopfs der Molo di Sopraflutto. Auf der Reede liegen fünf Ankerplätze. Wegen Seekabeln sind Ankern und Fischen in einem Gebiet verboten, das bis 6 sm vor Pozzallo reicht. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
 14,5 sm südwestlich von Pozzallo liegt das Ölfeld Vega (36°33′N 14°38′E) mit befeuerten Plattformen, eine mit Racon, und Leitungen dazwischen.
 
