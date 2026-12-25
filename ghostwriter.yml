@@ -89,7 +89,7 @@ structure:
     public: true
     title: Strymonischer Golf
     path: chapters/01-strymonischer-golf
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Kavala
     path: chapters/02-kavala
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Keramoti
     path: chapters/03-keramoti
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Thasos
     path: chapters/04-thasos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -145,7 +145,7 @@ structure:
     public: true
     title: Porto Lagos und Fanari
     path: chapters/05-porto-lagos-und-fanari
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -155,7 +155,7 @@ structure:
     public: true
     title: Alexandroupolis
     path: chapters/06-alexandroupolis
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false

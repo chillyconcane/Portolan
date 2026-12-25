@@ -2,11 +2,11 @@
 id: sec-01-02-kavanas-stavros-und-strymon
 number: '1.2'
 title: Kavkanas, Stavros und Strymon
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Kavkanas, Stavros und Strymon
 

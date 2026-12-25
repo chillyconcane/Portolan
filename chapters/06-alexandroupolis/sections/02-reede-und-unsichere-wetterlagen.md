@@ -2,11 +2,11 @@
 id: sec-06-02-reede-und-unsichere-wetterlagen
 number: '6.2'
 title: Reede und unsichere Wetterlagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Reede und unsichere Wetterlagen
 
