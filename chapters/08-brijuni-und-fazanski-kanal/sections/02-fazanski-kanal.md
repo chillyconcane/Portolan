@@ -2,11 +2,11 @@
 id: sec-08-02-fazanski-kanal
 number: '8.2'
 title: Fažanski kanal
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 8.2 Fažanski kanal
@@ -33,6 +33,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Lektorat 16.12.2026:** Pub. 131 (2025), Abschn. 20.12 und 20.10 gelesen. Der Satz zum Übungsbetrieb (Befund b-005 vom 11.12.2026) stützt sich auf Abschn. 20.12 („Submarines exercise frequently in the N entrance“) und nennt die Quelle jetzt; ergänzt sind das Durchfahrtsverbot ohne Erlaubnis aus derselben Stelle und der VTS-Sektor Pula aus Abschn. 20.10. Pub. 131 gibt für Rt Barbariga „6.4 miles NE“ an; nach den Positionen im Band liegt es NNW, der Text folgt den Positionen. Bericht `editorial/lektorat-restabschnitte-band-2-2026-12-16.md`.
 
+**Ausbau 25.12.2026 (A12.3):** Kozada um Lage im Kanal und Passierseite ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 20.12, PDF-S. 490. Kein Feuer in Pub. 113. Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 Der Fažanski kanal (44°53'N, 13°48'E) liegt zwischen dem Festland und den Brijuni und reicht von Rt Kristo bis Rt Barbariga, 6,4 sm NNW. Im südlichen Teil liegen Sveti Jerolim, Kozada und die Untiefe Plićina Kozada mitten im Kanal; der beste Weg führt westlich an allen dreien vorbei. An der engsten Stelle ist das Fahrwasser etwa 300 m breit und mindestens 10,4 m tief. Die Ostseite säumt ein schmales, flaches Riff mit kleinen, flachen Buchten.
@@ -43,7 +45,7 @@ Sveti Jerolim hat zwei Hügel; der höhere im Nordwesten ist 17 m hoch. Ein auff
 
 ### Kozada
 
-Kozada ist 9 m hoch und von einem schmalen Riff umgeben; an ihrer Nordostseite liegt ein kurzer Steg mit 3 m Tiefe.
+Kozada ist 9 m hoch und von einem schmalen Riff umgeben; an ihrer Nordostseite liegt ein kurzer Steg mit 3 m Tiefe. Mit Sveti Jerolim und der Untiefe Plićina Kozada liegt sie mitten im Südteil des Kanals; man passiert alle drei an der Westseite. Ein Feuer trägt die Insel nicht. Für das Anlegen gelten die Regeln des Nationalparks (siehe unten).
 
 ### Fažanski kanal – Durchfahrt und Sperrgebiete
 

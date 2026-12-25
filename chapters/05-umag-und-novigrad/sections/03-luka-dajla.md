@@ -29,12 +29,14 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Nachlauf 16.12.2026 (INITIAL #1305, Teilauftrag N3):** Offenheit der Ankerlage: nur Hafenführerniveau (sea-seek.com, Text Stand 2011: gut geschützt, Bora/Süd genannt, kleine Boote auf 7 bis 8 m NNO des Klosterturms; Suchauszug eines Cruising-Guides: gut gegen Bora und Scirocco, offen gegen W/NW). Keine Betreiber- oder Amtsquelle; im Text vorsichtig mit Quellenvorbehalt formuliert. Gefahren der Küste Umag bis Rt Dajla (N2 c, N2b): kein Beleg gefunden, bleibt offen.
 
+**Ausbau 25.12.2026 (A12.3):** Feuer mit Position und Betreiberangabe ergänzt, nach Pub. 113 (Nov. 2025, `src-nga-pub113-2025`) Nr. 11888 geprüft (Kennung, Höhe, Reichweite, Lage passen). Pub. 131 Abschn. 20.17 nennt das Feuer nicht; Zuordnung zur Mole nach dem Eintrag „Dajla, mole, head“. Übrige Aussagen standen schon im Text. Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 Von Umag läuft die Küste rund 5 sm nach SSO bis Rt Dajla (45°21'N, 13°32'E), 2 sm NNW von Novigrad; von dort bis Novigrad ist sie flach und frei von Gefahren. Die kleine Luka Dajla zwischen Rt Dajla und Rt Komun eignet sich für kleine Fahrzeuge. Nahe dem südlichen Einfahrtskap steht ein auffälliges Kloster. Ein Riff reicht etwa 0,3 sm nach NW von Rt Dajla; eine Tonne bezeichnet sein Ende. Am Nordostufer liegt ein kleiner Steg mit 3,9 m Tiefe am Kopf. Kleine Fahrzeuge ankern mit Ortskenntnis dicht nördlich des Klosters auf 6 bis 8 m. Nach Hafenführern ist die Ankerlage gegen Bora und Scirocco geschützt, aber nach West bis Nordwest offen, wobei Schwell möglich ist; bei Nord- oder Nordwestwind bietet Novigrad die bessere Zuflucht. Diese Angabe stammt aus Hafenführern teils älteren Stands und ist nicht amtlich bestätigt.
 
 ### Luka Dajla – Feuer
 
-- Molenkopf Dajla: F.R, 7 m, 1 sm, rote Säule.
+- Molenkopf Dajla (45°21,6'N, 13°33,1'E): F.R, 7 m, 1 sm, rote Säule, privat betrieben.
 
 Kennungen nach Stand November 2025.

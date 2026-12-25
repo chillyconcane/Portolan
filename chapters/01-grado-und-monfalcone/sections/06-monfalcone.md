@@ -27,15 +27,17 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 17.12, S. 427–431; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.6, S. 467–468; NGA Pub. 131, 19. Aufl. 2025 (berichtigt 05.07.2025), Abschn. 20.5, S. 466–467. Zahlen, Wind- und Funkangaben: 5 von 8 in der Quelle bestätigt; nicht gefunden: 40 m; nur in anderem Quellabschnitt: 3 m; 1 ohne klaren Ortsbezug. Der Text nennt den Stand 2011 der Vorlage; Gebühren, Regeln, Kontakte und Funkkanäle gegen aktuelle amtliche Quellen prüfen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A12.3):** Hafenbehörde (Funk, Lotsen, Meldefrist) und Landmarken eigenständig formuliert ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 20.6, PDF-S. 487–488. E-Mail und Öffnungszeiten der Hafenbehörde in der Quelle nicht eindeutig, nicht übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Monfalcone – Überblick
 
-Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut und Standort einer großen Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Das rund 2,4 sm lange und 170 m breite Fahrwasser ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm südlich der Burg Duino. Im Fahrwasser und im Hafen ist eine Höchstgeschwindigkeit von 5 kn verzeichnet (Stand 2025); örtliche Anweisungen können weitere Beschränkungen enthalten. Zwischen Duino und Triest verläuft eine Wasserleitung (siehe Duino – Leitung nach Triest). Eine weitere Unterwasserleitung führt vom Golfo di Panzano nach SSO; ihre Art nennt Pub. 131 nicht, der Verlauf ist der Seekarte zu entnehmen. Sie meidet man vorsorglich als Ankerplatz.
+Der Hafen von Monfalcone (45°47'N, 13°33'E) liegt in der Nordwestecke des Golfo di Panzano und ist vor allem Umschlagplatz für Massengut und Standort einer großen Werft. Die Stadt liegt 1,5 sm landeinwärts und ist von See aus hinter Werft und Hafenanlagen kaum zu sehen. Gute Landmarken sind die Burg Duino, die Silos am Kopf des Hafens und der hohe Schornstein des Kraftwerks. Das rund 2,4 sm lange und 170 m breite Fahrwasser wurde 1993 auf 10,5 m ausgebaggert; neuere Baggertiefen sind nicht verzeichnet. Es ist mit befeuerten Tonnen und Baken bezeichnet; eine befeuerte Ansteuerungsbake liegt etwa 1,5 sm südlich der Burg Duino. Im Fahrwasser und im Hafen ist eine Höchstgeschwindigkeit von 5 kn verzeichnet (Stand 2025); örtliche Anweisungen können weitere Beschränkungen enthalten. Zwischen Duino und Triest verläuft eine Wasserleitung (siehe Duino – Leitung nach Triest). Eine weitere Unterwasserleitung führt vom Golfo di Panzano nach SSO; ihre Art nennt Pub. 131 nicht, der Verlauf ist der Seekarte zu entnehmen. Sie meidet man vorsorglich als Ankerplatz.
 
 ### Monfalcone – Hafenbehörde
 
-Zuständig ist die Capitaneria di porto Monfalcone, Tel. +39 0481 496611.
+Zuständig ist die Capitaneria di porto Monfalcone, UKW-Kanäle 11 und 16, Tel. +39 0481 496611 (Stand 2025). Die Lotsen („Piloti Monfalcone“) arbeiten auf Kanal 14. Lotsenpflicht besteht für Schiffe über 500 BRZ, gelotst wird nur bei Tageslicht. Wer einen Liegeplatz im Handelshafen anläuft, meldet sich mindestens 72 Stunden vor der Ankunft bei der Hafenbehörde, Fahrzeuge mit gefährlicher oder umweltschädlicher Ladung 24 Stunden vorher. Diese Fristen sind für die Berufsschifffahrt geschrieben; ob sie für eine Yacht gelten, die eine der Marinas ansteuert, beantwortet die Hafenbehörde.
 
 ### Marina Hannibal (Marina Monfalcone)
 

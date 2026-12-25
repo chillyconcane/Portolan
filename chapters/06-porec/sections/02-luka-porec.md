@@ -2,11 +2,11 @@
 id: sec-06-02-luka-porec
 number: '6.2'
 title: Luka Poreč
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 6.2 Luka Poreč
@@ -27,6 +27,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Strukturlektorat umgesetzt 09.12.2026** (Bericht `editorial/strukturlektorat-kapitel-06-2026-12-09.md`): Abschnitt nach Ort und Themen gegliedert (b-004); Lotsen nach Pub. 131 (2025) Abschn. 20.15, S. 471 („Pilots are provided from Pula and must be requested 24 hours in advance“); Marina Poreč und Hafenbehörde aus 6.3 hierher (b-001); Feuer nach Pub. 113 (Nov. 2025) Nr. 11908, 11912, 11914, 11920. Die Formulierung zu Marina-Kanal und Platztiefe ersetzt den früheren Belegvermerk in 6.3 (b-002): Kanal 17 ist für mehrere Marinas der Küste überliefert, eine aktuelle Bestätigung je Betreiber fehlt. Kapazität rund 130 Plätze ist eine ältere Orientierungsangabe.
 
+**Ausbau 25.12.2026 (A12.3):** Reede um Lage zur Einfahrt und Abstand zur Küste ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 20.14, PDF-S. 491; Feuer Pub. 113 (Nov. 2025) Nr. 11908 (Position Hrid Barbaran). Übrige Aussagen standen schon im Text. Bojen und Ankerverbote vor der Altstadt nicht in der Quelle. Knapp. Keine Freigabe.
+
 ## Manuskript
 
 ### Luka Poreč
@@ -42,7 +44,7 @@ Direkt nördlich der Einfahrt liegt der flache Fels Hrid Barbaran auf einem Riff
 
 ### Luka Poreč – Reede
 
-Größere Schiffe ankern WNW von Hrid Barbaran in 22 m Tiefe auf gutem Haltegrund.
+Größere Schiffe ankern bei Bedarf WNW von Hrid Barbaran (Feuer auf 45°13,8'N, 13°35,2'E) in 22 m Tiefe auf gutem Haltegrund. Wer von Süden kommt, hält Abstand: Zwischen dem Limski kanal und Poreč liegen Inselchen, Felsen und Untiefen bis 1,5 sm vor dem Ufer (6.3). Eine Reedezone ist nicht eigens begrenzt; Lage und Ankerverbote zeigt die aktuelle Seekarte.
 
 ### Marina Poreč
 
