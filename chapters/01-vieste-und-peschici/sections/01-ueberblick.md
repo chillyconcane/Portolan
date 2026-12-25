@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Gebrauch, Gargano und Küstensperren
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.1 Gebrauch, Gargano und Küstensperren
@@ -53,7 +53,7 @@ Die Küsten des Gargano und der Tremiti bestehen aus senkrecht aus dem Meer stei
 
 ### Nationalpark Gargano und Abstandsregel
 
-Das Promontorio del Gargano ist Nationalpark (Parco Nazionale del Gargano, gegründet mit D.P.R. vom 5. Juni 1995); vor den Isole Tremiti liegt das Meeresschutzgebiet Isole Tremiti. Für Nationalparks und die nationalen Meeres- und Küstenschutzgebiete nach den Gesetzen 979/1982 und 394/1991 verbietet ein Dekret des Infrastrukturministeriums vom 2. März 2012 Handelsschiffen, die Güter oder Fahrgäste befördern und über 500 BRZ (Bruttoraumzahl) messen, Fahrt, Ankern und Halten innerhalb von 2 sm vor den Außengrenzen des Schutzgebiets und in seinem Inneren. Für die äußere Zone kann die zuständige Hafenbehörde andere Abstände festlegen, etwa für die Zufahrt zu den Häfen. Sportboote trifft dieses Verbot nicht; im Meeresschutzgebiet Isole Tremiti gelten die Zonenregeln aus Abschnitt 2.1, sonst erteilen die Hafenämter Auskunft.
+Das Promontorio del Gargano ist Nationalpark (Parco Nazionale del Gargano, gegründet mit D.P.R. vom 5. Juni 1995); vor den Isole Tremiti liegt das Meeresschutzgebiet Isole Tremiti. Für Nationalparks und die nationalen Meeres- und Küstenschutzgebiete nach den Gesetzen 979/1982 und 394/1991 verbietet ein Dekret des Infrastrukturministeriums vom 2. März 2012 Handelsschiffen, die Güter oder Fahrgäste befördern und ab 500 BRZ (Bruttoraumzahl) messen, Fahrt, Ankern und Halten innerhalb von 2 sm vor den Außengrenzen des Schutzgebiets und in seinem Inneren. Für die äußere Zone kann die zuständige Hafenbehörde andere Abstände festlegen, etwa für die Zufahrt zu den Häfen. Sportboote trifft dieses Verbot nicht; im Meeresschutzgebiet Isole Tremiti gelten die Zonenregeln aus Abschnitt 2.1, sonst erteilen die Hafenämter Auskunft.
 
 ### Plattformen und Leitungen
 

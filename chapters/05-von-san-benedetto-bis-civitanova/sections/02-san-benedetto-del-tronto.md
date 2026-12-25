@@ -39,7 +39,7 @@ Der kleine Hafen San Benedetto del Tronto (42°57'N, 13°53'E), 3,7 sm NNW der T
 
 ### Landmarken und Feuer
 
-Die Stadt ist Fischereizentrum und Badeort, an der Küste viele Villen und Ferienanlagen. Auffällig sind der Glockenturm der Kathedrale, ein Wasserbehälter an der Wurzel der Nordmole und ein großes schwarzes Kreuz auf einem Hügel 1 sm SW. Das Feuer San Benedetto steht auf einem 31 m hohen Turm an der Wurzel der Südmole: Fl.(2)W 10 s, 31 m, 22 sm, sichtbar von 135° bis 045°. An den Molenköpfen stehen Fl.G 3 s, 8 m, 8 sm und Fl.R 3 s, 8 m, 8 sm.
+Die Stadt ist Fischereizentrum und Badeort, an der Küste viele Villen und Ferienanlagen. Auffällig sind der Glockenturm der Kathedrale, ein Wasserbehälter an der Wurzel der Nordmole und ein großes schwarzes Kreuz auf einem Hügel 1 sm SW. Das Feuer San Benedetto steht auf einem 31 m hohen Turm an der Wurzel der Südmole: Fl(2)W 10 s, 31 m, 22 sm, sichtbar von 135° bis 045°. An den Molenköpfen stehen Fl.G 3 s, 8 m, 8 sm und Fl.R 3 s, 8 m, 8 sm.
 
 ### Ankern und Gefahren
 

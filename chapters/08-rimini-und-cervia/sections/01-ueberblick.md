@@ -2,11 +2,11 @@
 id: sec-08-01-ueberblick
 number: '8.1'
 title: Plattformen und Sperrgebiete bis Porto Corsini
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.1 Plattformen und Sperrgebiete bis Porto Corsini

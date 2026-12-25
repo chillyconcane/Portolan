@@ -2,11 +2,11 @@
 id: sec-06-01-monte-conero-und-numana
 number: '6.1'
 title: Monte Conero und Numana
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.1 Monte Conero und Numana
@@ -33,7 +33,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Numana
 
-Zwischen Porto Recanati und Numana fällt das breite Tal des Musone zum Meer ab. Das Dorf Numana, 2,1 sm südlich von Punta Mezzaluna, wird von einer Landspitze mit einem Turm wie ein einzelner Bogen geteilt. Hier liegt ein kleiner Hafen für Sportboote. Nach Hafenverzeichnissen läuft man von der Südmole her ein, und der Hafen hört UKW-Kanal 16. Navily nennt für die Marina der Società Cooperativa Numanese 780 Liegeplätze für Yachten bis 24 m und höchstens 1,6 m Tiefgang (Verzeichnisangabe, gelesen am 08.12.2026); Gastplätze sind nach Erfahrungsberichten knapp. Eine Betreiberangabe war im Dezember 2026 nicht belegt.
+Zwischen Porto Recanati und Numana fällt das breite Tal des Musone zum Meer ab. Das Dorf Numana, 2,1 sm südlich von Punta Mezzaluna, wird von einer Landspitze mit einem Turm wie ein einzelner Bogen geteilt. Hier liegt ein kleiner Hafen für Sportboote. Nach Hafenverzeichnissen läuft man von der Südmole her ein, und der Hafen hört UKW-Kanal 16. Navily nennt für die Marina der Società Cooperativa Numanese 780 Liegeplätze für Yachten bis 24 m und höchstens 1,6 m Tiefgang (Verzeichnisangabe, gelesen am 08.12.2026); Gastplätze sind nach Erfahrungsberichten knapp. Betreiberangaben sind nicht belegt (Stand 12/2026).
 
 ### Punta Mezzaluna und Monte Conero
 
@@ -41,4 +41,4 @@ Punta Mezzaluna (43°33'N, 13°38'E) ist das Ostende eines auffälligen Vorgebir
 
 ### Erdrutsche
 
-Zwischen Numana und Ancona kann es zu Erdrutschen kommen. Bei Bedarf richtet das Hafenamt Sperrgebiete bis 100 m vor der Küste ein; Hinweise an Land und die Bekanntmachungen des Hafenamts Ancona beachten.
+Zwischen Numana und Ancona kann es zu Erdrutschen kommen. Bei Bedarf richtet das Hafenamt Sperrgebiete bis 100 m vor der Küste ein; Hinweise an Land und die Bekanntmachungen des Hafenamts Ancona beachten. Das Vorgebirge gehört zum Parco del Conero; dessen Regeln für das Ankern vor der Steilküste, in Portonovo und an den Due Sorelle sowie geeignete Ankerbuchten unter dem Monte Conero sind nicht belegt (Stand 12/2026).

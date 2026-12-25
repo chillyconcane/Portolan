@@ -2,11 +2,11 @@
 id: sec-07-04-pesaro
 number: '7.4'
 title: Pesaro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.4 Pesaro
@@ -39,7 +39,7 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Der kleine Hafen Pesaro (43°55'N, 12°54'E) an der Mündung der Foglia wird von zwei Molen gebildet, mit 580 m Kai und 2 bis 4 m Tiefe. Mit Ortskenntnis können Fahrzeuge bis 90 m Länge und 3,4 m Tiefgang einlaufen. An den Kais liegen Reste der alten Kaimauer unter Wasser. Im Hafen gilt höchstens 5 kn; er versandet. Der Hafen hört UKW-Kanal 9, 12, 14 und 16.
 
-Die Stadt Pesaro nennt nach Angaben der Capitaneria rund 400 Liegeplätze und einen mittleren zulässigen Tiefgang von 3,5 m für die Einfahrt, in der Nuova Darsena etwa 1,5 m (undatiert, gelesen am 24.12.2026). Der Hafen ist rund um die Uhr zugänglich. Yachten auf der Durchreise brauchen vor dem Einlaufen die Erlaubnis der Einsatzzentrale der Capitaneria über UKW-Kanal 16. Bei Wind aus N bis E kann das Einlaufen schwierig werden, und die Wassertiefe in der Einfahrt ändert sich. Die Zahl der Gastplätze ist nicht belegt.
+Die Stadt Pesaro nennt nach Angaben der Capitaneria für den Hafen rund 400 Liegeplätze und einen mittleren zulässigen Tiefgang von 3,5 m für die Einfahrt, in der Nuova Darsena etwa 1,5 m (undatiert, gelesen am 24.12.2026). Der Hafen ist rund um die Uhr zugänglich. Yachten auf der Durchreise brauchen vor dem Einlaufen die Erlaubnis der Einsatzzentrale der Capitaneria über UKW-Kanal 16. Bei Wind aus N bis E kann das Einlaufen schwierig werden, und die Wassertiefe in der Einfahrt ändert sich. Die Zahl der Gastplätze ist nicht belegt (Stand 12/2026).
 
 ### Untiefen
 
@@ -47,7 +47,7 @@ Felsen mit weniger als 1,8 m liegen auf Untiefen bis etwa 400 m vor der Einfahrt
 
 ### Feuer und Landmarken
 
-Auffällig sind eine Kirchenkuppel in der Stadtmitte und ein Pavillon am Strand. Das Feuer Pesaro steht auf einem weißen Turm auf einem zweistöckigen Gebäude am Monte San Bartolo 1 sm NW: Fl.(2)W 15 s, 175 m, 25 sm. Nahe den Molenköpfen stehen Fl.R 5 s, 10 m, 8 sm und Fl.G 5 s, 10 m, 8 sm.
+Auffällig sind eine Kirchenkuppel in der Stadtmitte und ein Pavillon am Strand. Das Feuer Pesaro steht auf einem weißen Turm auf einem zweistöckigen Gebäude am Monte San Bartolo 1 sm NW: Fl(2)W 15 s, 175 m, 25 sm. Nahe den Molenköpfen stehen Fl.R 5 s, 10 m, 8 sm und Fl.G 5 s, 10 m, 8 sm.
 
 ### Ankern
 

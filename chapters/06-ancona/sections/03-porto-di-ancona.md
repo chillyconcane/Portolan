@@ -39,7 +39,7 @@ Die Stadt liegt wie ein Amphitheater unter drei Hügeln: dem Monte Guasco mit Do
 
 ### Feuer
 
-Das Hauptfeuer Ancona steht auf dem Colle dei Cappuccini, ein grauer Turm mit weißem Band von 15 m: Fl.(4)W 30 s, 118 m, 25 sm. Am Kopf des Molo Foraneo Nord steht Fl.R 4 s, 11 m, 5 sm mit Racon (A), an der Nordwestverlängerung des Molo Foraneo Sud Fl.G 4 s, 11 m, 5 sm. Der abgesetzte Wellenbrecher trägt Feuer mit der Kennung Fl.(2)R 6 s und Fl.(2)G 6 s.
+Das Hauptfeuer Ancona steht auf dem Colle dei Cappuccini, ein grauer Turm mit weißem Band von 15 m: Fl(4)W 30 s, 118 m, 25 sm. Am Kopf des Molo Foraneo Nord steht Fl.R 4 s, 11 m, 5 sm mit Racon (A), an der Nordwestverlängerung des Molo Foraneo Sud Fl.G 4 s, 11 m, 5 sm. Der abgesetzte Wellenbrecher trägt Feuer mit der Kennung Fl(2)R 6 s und Fl(2)G 6 s.
 
 ### Wasserstand
 

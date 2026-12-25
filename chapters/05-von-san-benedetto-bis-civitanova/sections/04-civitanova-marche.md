@@ -37,7 +37,7 @@ Der kleine Hafen Porto Civitanova (43°19'N, 13°44'E), 8,3 sm NNW von Porto San
 
 ### Landmarken
 
-Die Stadt auf einem 155 m hohen Hügel ist an drei auffälligen Campanili und einem viereckigen Turm zu erkennen; dazu ein großer Palast, ein Wasserbehälter und ein hoher Schornstein. Das Feuer Civitanova steht auf dem 46 m hohen Glockenturm der Kirche Cristo Re in der Stadt: Fl.(4)W 20 s, 42 m, 11 sm. Der Monte San Vicino mit trapezförmigem Gipfel, etwa 30 sm westlich, ist eine der besten Landmarken dieser Küste.
+Die Stadt auf einem 155 m hohen Hügel ist an drei auffälligen Campanili und einem viereckigen Turm zu erkennen; dazu ein großer Palast, ein Wasserbehälter und ein hoher Schornstein. Das Feuer Civitanova steht auf dem 46 m hohen Glockenturm der Kirche Cristo Re in der Stadt: Fl(4)W 20 s, 42 m, 11 sm. Der Monte San Vicino mit trapezförmigem Gipfel, etwa 30 sm westlich, ist eine der besten Landmarken dieser Küste.
 
 ### Ankern
 

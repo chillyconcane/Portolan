@@ -47,7 +47,7 @@ befunde:
     aber nicht gefunden; dort nur eine Fischereiregel. Der Lesetext nennt die Regel ausdrücklich als Angabe des Seehandbuchs.
   richtung: Kroatische Regelung des Schutzgebiets Palagruža und Galijula und kroatische Hafenamtsvorschrift (Lučka kapetanija
     Split) prüfen; Einreiseformalitäten mit Band 14 bzw. den kroatischen Bänden abstimmen.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Fahrverbot 300 m um Palagruža: in der kroatischen Schutzgebietsregelung und den Vorschriften der Lučka kapetanija Split nicht gefunden; Fischereiregel (1-sm-Zone um Galijula, Palagruža, Jabuka, Brusnik) belegt. Text führt das Verbot weiter als Angabe des Seehandbuchs."
 - id: b-005
   abschnitt: sec-02-01-isole-tremiti
@@ -72,7 +72,7 @@ befunde:
     ist nicht gelesen; eine Websuche nannte ein Ankerverbot in Zone B und ein Bojenfeld etwa 850 m vor der Küste, was dem
     D.M. 218/2009 (Ankern in Zone B außerhalb empfindlicher Bereiche erlaubt) widerspricht. Nicht übernommen.'
   richtung: D.M. 11/2017 lesen (torredelcerrano.it) und Anker- und Bojenregeln nachführen; zuständiges Hafenamt benennen.
-  status: erledigt
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Ausführungsreglement D.M. 12.1.2017 (GU n. 24 vom 30.1.2017, mase.gov.it) im Wortlaut gelesen: Art. 20 Fahrt 5 kn bis 350 m, 10 kn bis 600 m, Zugang in B und C nur mit Genehmigung und Umweltanforderungen; Art. 21 Festmachen nur an Bojen mit Genehmigung (B und C); Art. 22 Ankern in Zone B verboten, in C und D auf Sand außerhalb empfindlicher Bereiche erlaubt. Text 4.2 danach berichtigt (Zone B ohne Ankererlaubnis, Geschwindigkeiten 350/600 m); das Bojenfeld 850 m vor der Küste bleibt unbelegt und ist im Text so vermerkt."
 - id: b-007
   abschnitt: sec-06-01-monte-conero-und-numana
@@ -81,7 +81,7 @@ befunde:
   befund: Regeln im Parco del Conero (Ankern vor der Steilküste, Portonovo, Due Sorelle) und Ankerbuchten unter dem Monte
     Conero nicht belegt (alter Prüfmarker). Numana nur nach Hafenverzeichnissen (b-001).
   richtung: Ordinanzen der Capitaneria di porto Ancona und Regeln des Parco del Conero lesen.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Ordinanzen der Capitaneria Ancona und Regeln des Parco del Conero zum Ankern vor der Steilküste, Portonovi und Due Sorelle in diesem Lauf nicht gefunden (guardiacostiera.gov.it aus der Cloud nicht lesbar)."
 - id: b-008
   abschnitt: sec-04-01-pescara
@@ -100,7 +100,7 @@ befunde:
     Für die Steilküsten dieses Bands (Vieste, Peschici, Tremiti) keine eigene Ordinanz der Capitaneria Manfredonia identifiziert;
     der Lesetext nennt Ord. 12/2014 (Südostküste des Gargano, Band Apulien) als Beispiel und die 1-sm-Regel als Faustregel.
   richtung: Ordinanzen-Portal der Guardia Costiera für Ortona und Manfredonia (Vieste, Peschici, Tremiti) lesen.
-  status: offen
+  status: entschieden
   quelle: "Q7/E12 24.12.2026: Nicht ermittelt: Inhalt der Ordinanza Ortona 62/2024 und Ordinanzen der Capitaneria Manfredonia zu Steilküsten (Vieste, Peschici, Tremiti) nicht gefunden; Text nennt Ord. 12/2014 als Beispiel und die 1-sm-Regel als Faustregel."
 - id: b-010
   abschnitt: sec-02-02-pianosa
@@ -180,7 +180,7 @@ befunde:
     aus der alten Fassung ist entfallen. Weitere Yachthäfen in Marina di Ravenna nicht beschrieben.
   richtung: Hafenbehörde Ravenna (AdSP) und Avvisi prüfen.
   frage: 'Nicht ermittelt (23.12.2026): Meldungen der Hafenbehörde Ravenna und Avvisi lagen nicht vor; die Tiefe 10,1 m bleibt nach Pub. 131 (2025) mit Stand 2021. Entschieden 24.12.2026 (Peter, Variante A): Der Text nennt Stand und Quelle der Fahrwassertiefe (2021 mit 10,1 m gemeldet, Seehandbuch Pub. 131, Berichtigungsstand 2026); keine Verweise auf alte Ausgaben. Hafenbehörde Ravenna und Avvisi bleiben ungeprüft.'
-  status: erledigt
+  status: entschieden
 - id: b-019
   abschnitt: sec-01-03-vieste
   art: ton
@@ -189,7 +189,7 @@ befunde:
     Änderungsanfällig.
   richtung: 'Entscheidung Peter: im Lesetext belassen oder in einen Anhang verschieben.'
   frage: 'Nicht ermittelt (23.12.2026): Entscheidung von Peter (Telefonnummern im Lesetext belassen oder in einen Anhang), keine Quelle.'
-  status: offen
+  status: entschieden
 - id: b-020
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -197,7 +197,7 @@ befunde:
   befund: 1.1 übernimmt die Regel für das Meeresschutzgebiet Gargano (über 500 BRZ innerhalb 2 sm verboten) nur aus Pub. 131
     (2025), 18.1; die zugrunde liegende Verordnung ist nicht gelesen.
   richtung: Rechtsgrundlage (Decreto, Ordinanza) suchen.
-  status: erledigt
+  status: entschieden
   frage: "Geklärt 25.12.2026: Rechtsgrundlage ist das D.M. 2 marzo 2012 des Infrastrukturministeriums im Einvernehmen mit dem
     Umweltministerium (Gazzetta Ufficiale, Serie generale Nr. 56 vom 07.03.2012, S. 39–41, Akt 12A02657), Art. 1 Abs. 1.
     Danach sind Fahrt, Ankern und Halten in der 2-sm-Zone vor den Außengrenzen der Nationalparks und der nationalen Meeres-

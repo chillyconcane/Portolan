@@ -2,11 +2,11 @@
 id: sec-02-03-palagruza
 number: '2.3'
 title: Palagruža
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Palagruža
@@ -43,7 +43,7 @@ Galijula, 8 m hoch, liegt 3 sm OSO von Palagruža und ist von Riffen bis etwa 0,
 
 ### Schutzgebiet und Fahrverbot
 
-Palagruža und Galijula sind ein kroatisches Meeresschutzgebiet. Nach dem Seehandbuch ist die Fahrt innerhalb von 300 m vor Palagruža verboten. Grenzen des Schutzgebiets und Regeln für das Anlanden beschreiben die amtlichen Seehandbücher nicht; Auskunft geben die örtlichen kroatischen Behörden.
+Palagruža und Galijula sind ein kroatisches Meeresschutzgebiet. Nach dem Seehandbuch ist die Fahrt innerhalb von 300 m vor Palagruža verboten; in der kroatischen Schutzgebietsregelung ist dieses Verbot nicht belegt (Stand 12/2026). Grenzen des Schutzgebiets und Regeln für das Anlanden sind ebenfalls nicht belegt; Auskunft geben die örtlichen kroatischen Behörden.
 
 ### Verkehrstrennungsgebiet
 

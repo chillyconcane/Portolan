@@ -2,11 +2,11 @@
 id: sec-05-05-porto-recanati
 number: '5.5'
 title: Porto Recanati
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Porto Recanati

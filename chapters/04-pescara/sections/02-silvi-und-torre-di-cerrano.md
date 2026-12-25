@@ -2,11 +2,11 @@
 id: sec-04-02-silvi-und-torre-di-cerrano
 number: '4.2'
 title: Silvi und Torre di Cerrano
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Silvi und Torre di Cerrano
@@ -43,7 +43,7 @@ Torre di Cerrano, ein zinnenbewehrtes Gebäude mit zurückgesetztem Aufbau, steh
 - Zone C umgibt Zone B und reicht etwa von 42°36,8'N bis 42°33,6'N und bis rund 1,5 sm vor die Küste. Hier sind mit Genehmigung auch Yachten über 24 m zugelassen, wenn sie die Umweltanforderungen erfüllen (Fäkalientanks oder MARPOL Anlagen IV und VI). Festmachen an Bojenfeldern mit Genehmigung; Ankern ist auf Sand und anderen unempfindlichen Gründen außerhalb der vom Betreiber bezeichneten empfindlichen Bereiche erlaubt.
 - Zone D umfasst das übrige Schutzgebiet bis an die Grenze, mit einer künstlichen Riffanlage nahe der 3-sm-Linie; dort sind Schleppnetzfischerei und Unterwasserjagd verboten. Sportfahrzeuge haben freien Zugang, geankert wird wie in Zone C.
 
-Im ganzen Schutzgebiet gilt für Motorfahrt Verdrängerfahrt mit höchstens 5 kn innerhalb von 350 m vor der Küste und höchstens 10 kn zwischen 350 und 600 m (Art. 20 des Reglements). Schiffe über 500 BRZ dürfen nach einer Verordnung des Hafenamts (Ord. 2/2013) im angrenzenden Gebiet weder fahren noch ankern. Ankerplätze und Bojenfelder legt der Betreiber durch eigene Verfügungen fest und ändert sie; die aktuellen Bereiche beim Betreiber des Schutzgebiets (Tel. +39 085 9492322) erfragen. Ein im Netz genanntes Bojenfeld etwa 850 m vor der Küste ist nicht amtlich belegt.
+Im ganzen Schutzgebiet gilt für Motorfahrt Verdrängerfahrt mit höchstens 5 kn innerhalb von 350 m vor der Küste und höchstens 10 kn zwischen 350 und 600 m (Art. 20 des Reglements). Schiffe ab 500 BRZ dürfen nach einer Verordnung des Hafenamts (Ord. 2/2013) im angrenzenden Gebiet weder fahren noch ankern. Ankerplätze und Bojenfelder legt der Betreiber durch eigene Verfügungen fest und ändert sie; die aktuellen Bereiche beim Betreiber des Schutzgebiets (Tel. +39 085 9492322) erfragen. Ein im Netz genanntes Bojenfeld etwa 850 m vor der Küste ist amtlich nicht belegt (Stand 12/2026).
 
 ### Vomano-Mündung
 
