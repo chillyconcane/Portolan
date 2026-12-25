@@ -89,7 +89,7 @@ structure:
     public: true
     title: Lipari
     path: chapters/01-lipari
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -99,7 +99,7 @@ structure:
     public: true
     title: Vulcano
     path: chapters/02-vulcano
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -109,7 +109,7 @@ structure:
     public: true
     title: Salina
     path: chapters/03-salina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -119,7 +119,7 @@ structure:
     public: true
     title: Panarea
     path: chapters/04-panarea
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -129,7 +129,7 @@ structure:
     public: true
     title: Stromboli
     path: chapters/05-stromboli
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -139,7 +139,7 @@ structure:
     public: true
     title: Filicudi und Alicudi
     path: chapters/06-filicudi-und-alicudi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
