@@ -2,11 +2,11 @@
 id: sec-03-02-oran-handelsbecken-strom-und-reede
 number: '3.2'
 title: Oran und Küste bis Cap Carbon
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Oran und Küste bis Cap Carbon
 
@@ -52,11 +52,11 @@ Lotsenpflicht besteht. Die Lotsenstation ist auf UKW-Kanal 12, 14 oder 16 zu err
 
 #### Reede
 
-Geankert wird auf der Reede und im Hafen. Der beste Ankerplatz liegt vor der Einfahrt auf 26 bis 40 m, außerhalb des Sperrgebiets.
+Geankert wird auf der Reede und im Hafen. Der beste Ankerplatz liegt vor der Einfahrt auf 26 bis 40 m, außerhalb des Sperrgebiets vor dem Militärhafen Mers el-Kébir (Abschnitt 3.1).
 
 #### Feuer
 
-Feuer (alle Stand 2025): Jetée du Large Fl(2+1)W 15 s, Feuerhöhe 21 m, Tragweite 22 sm, weißes Gittergerüst, sichtbar 062°–332°, Nebelhorn; Épi du Large Iso.G 4 s, Feuerhöhe 8 m, Tragweite 7 sm; Traverse du Large Iso.R 4 s, Feuerhöhe 9 m, Tragweite 8 sm; Sporn nördlich Môle du Ravin Blanc Oc(2+1)G 12 s, Feuerhöhe 9 m, Tragweite 6 sm; Sporn gegenüber Môle Millerand Oc(3)G 12 s, Feuerhöhe 9 m, Tragweite 6 sm. Die Molen im Hafen tragen weitere Feuer (Pub. 113 Nr. 22604 bis 22644), darunter Vieux Port, Ostmole F.R, Feuerhöhe 6 m, Tragweite 7 sm.
+Feuer (alle Stand 2025): Jetée du Large Fl(4)W 12 s, Feuerhöhe 21 m, Tragweite 10 sm, weißes Gittergerüst, sichtbar 062°–332°, Nebelhorn; Épi du Large Iso.G 4 s, Feuerhöhe 8 m, Tragweite 7 sm; Traverse du Large Iso.R 4 s, Feuerhöhe 9 m, Tragweite 12 sm; Sporn nördlich Môle du Ravin Blanc Oc(2+1)G 12 s, Feuerhöhe 9 m, Tragweite 6 sm; Sporn gegenüber Môle Millerand Fl.G 3 s, Feuerhöhe 9 m, Tragweite 6 sm, sichtbar 213°–123°. Die Molen im Hafen tragen weitere Feuer (Pub. 113 Nr. 22604 bis 22644), darunter Vieux Port, Ostmole F.R, Feuerhöhe 6 m, Tragweite 7 sm.
 
 ### Pointe Canastel
 
@@ -66,7 +66,7 @@ Pointe Canastel (Kef el Menzah), 5 sm nordöstlich der Hafeneinfahrt, ist von Fe
 
 Cap de l'Aiguille, 5,7 sm nordnordöstlich von Pointe Canastel, ist ein felsiger Vorsprung unter einem 225 m hohen Hügel. Auf dem Djebel Kristel (510 m), 2 sm südöstlich, steht ein stillgelegter Signalturm; der Djebel Orousse (631 m) liegt 1,5 sm ostnordöstlich davon. Der 48 m hohe, kegelförmige Rocher de l'Aiguille liegt 1 sm nordöstlich des Kaps und ist durch ein Riff mit der Küste verbunden.
 
-Feuer (Stand 2025): Cap de l'Aiguille Fl(2)W 10 s, Feuerhöhe 62 m, Tragweite 26 sm, weißer Turm mit Wohnhaus, zwischen 000° und 010° teilweise verdeckt.
+Feuer (Stand 2025): Cap de l'Aiguille Fl(2)W 10 s, Feuerhöhe 62 m, Tragweite 21 sm, weißer Turm mit Wohnhaus, zwischen 000° und 010° teilweise verdeckt; nach Pub. 113 zeitweise gelöscht (Meldung 2024).
 
 ### Cap Ferrat und Cap Carbon
 

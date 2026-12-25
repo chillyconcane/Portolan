@@ -2,11 +2,11 @@
 id: sec-02-02-rachgoun-und-die-westliche-kueste
 number: '2.2'
 title: Von Cap Tarsa bis Rachgoun
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Von Cap Tarsa bis Rachgoun
 
@@ -27,6 +27,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 ## Manuskript
 
 ### Cap Tarsa
+
+Der Abschnitt führt von Ghazaouet nach Osten bis Rachgoun und Cap d'Acra, westlich von Beni Saf (Abschnitt 2.1).
 
 Cap Tarsa (Tarca), 3,5 sm nordöstlich von Ghazaouet, ist ein weißliches, felsiges Doppelkap. Die Baie Erkene dicht östlich bietet vorübergehenden Schutz gegen Westwind. Bis Cap Noé, 6,5 sm nordöstlich, ziehen sich 90 m hohe Felskliffs; Mers Arobat und Oued Kiouma sind zwei auffällige Einschnitte darin.
 
@@ -60,4 +62,4 @@ Im Kanal südlich der Insel liegt ein Ankerplatz mit Schutz gegen Nord- und Nord
 
 #### Feuer
 
-Feuer (Stand 2025): Île Rachgoun Fl(2)R 6 s, Feuerhöhe 81 m, Tragweite 23 sm, gelber quadratischer Turm auf einer Hütte nahe dem Nordende der Insel.
+Feuer (Stand 2025): Île Rachgoun Fl(2)R 6 s, Feuerhöhe 81 m, Tragweite 23 sm, gelber quadratischer Turm auf einer Hütte nahe dem Nordende der Insel; nach Pub. 113 zeitweise gelöscht (Meldung 2025), in Betrieb ist dann ein Reservefeuer Fl.R 5 s.

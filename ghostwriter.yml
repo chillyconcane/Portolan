@@ -7,8 +7,8 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Westalgeriens Küste von der marokkanischen Grenze bis Mostaganem: Häfen, Kaps, Inseln, Ankerplätze und Feuer.'
-  description: 'Der Band führt entlang der westalgerischen Küste von der Mündung des Oued Kiss an der marokkanischen Grenze über Ghazaouet, Honaïne, die Insel Rachgoun und Beni Saf, die Inselgruppen Habibas und Île Plane, den Golf von Oran mit dem Militärhafen Mers el-Kébir und dem Handelshafen Oran bis in den Golf von Arzew mit Arzew, dem Gashafen Bethioua und Mostaganem. Er beschreibt Ansteuerung, Landmarken, Strom, Gefahren, Lotsen- und Meldepflichten, Reeden und Ankerplätze sowie die Feuer mit Kennung nach dem Stand 2025.'
+  description_short: 'Westalgeriens Küste von der marokkanischen Grenze bis zur Mündung des Oued Cheliff: Häfen, Kaps, Inseln, Ankerplätze und Feuer.'
+  description: 'Der Band führt entlang der westalgerischen Küste von der Mündung des Oued Kiss an der marokkanischen Grenze über Ghazaouet, Honaïne, die Insel Rachgoun und Beni Saf, die Inselgruppen Habibas und Île Plane, den Golf von Oran mit dem Militärhafen Mers el-Kébir und dem Handelshafen Oran bis in den Golf von Arzew mit Arzew, dem Gashafen Bethioua und Mostaganem und weiter bis zur Mündung des Oued Cheliff. Er beschreibt Ansteuerung, Landmarken, Strom, Gefahren, Lotsen- und Meldepflichten, Reeden und Ankerplätze sowie die Feuer mit Kennung nach dem Stand 2025.'
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Ghazaouet und die Îles Habibas
     path: chapters/01-ghazaouet-und-die-iles-habibas
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Beni Saf
     path: chapters/02-beni-saf
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Oran und Mers el-Kébir
     path: chapters/03-oran-und-mers-el-kebir
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Arzew und Mostaganem
     path: chapters/04-arzew-und-mostaganem
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

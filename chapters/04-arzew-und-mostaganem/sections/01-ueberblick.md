@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Golfe d’Arzew, Arzew und Bethioua
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Golfe d’Arzew, Arzew und Bethioua
 
@@ -32,7 +32,7 @@ Der Golf öffnet sich zwischen Cap Carbon und Cap Ivi (Ras Ouillis), 30 sm ostno
 
 #### Seegang und Strom
 
-Im Golf steht zeitweise hohe See. Bei starkem Nordwest- oder Nordwind lenkt die Ostküste zwischen Mostaganem und Cap Ivi die Seen nach Südwesten ab, bis auf die Reede von Arzew. Ein zeitweise kräftiger Strom setzt meist westwärts entlang dem Ufer und verlässt den Golf bei Arzew nach Osten.
+Im Golf steht zeitweise hohe See. Bei starkem Nordwest- oder Nordwind lenkt die Ostküste zwischen Mostaganem und Cap Ivi die Seen nach Südwesten ab, bis auf die Reede von Arzew. Entlang dem Ufer des Golfs setzt meist ein zeitweise kräftiger Strom nach West. An der Westseite, bei Arzew, kehrt er um und verlässt den Golf nach Osten (Pub. 131, Abschn. 6.13).
 
 #### Gefahren
 
@@ -62,7 +62,7 @@ Lotsenpflicht besteht für Schiffe, die einlaufen oder ankern wollen. Die Lotsen
 
 #### Reede
 
-Die Reede ist gegen Wind aus Nord bis Nordnordost geschützt, doch steht zuweilen schwere See, besonders bei Nordwestwind.
+Die Reede ist gegen Wind aus Nord bis Nordnordost geschützt, doch steht zuweilen schwere See, besonders bei Nordwestwind. Tiefe und Grund der Reede nennt Pub. 131 nicht; der Gezeitenhub ist mit 0,3 m gering.
 
 #### Feuer
 
@@ -82,4 +82,4 @@ Ankern nordöstlich des Sperrgebiets um Bethioua ist nur im Notfall oder für be
 
 #### Feuer
 
-Feuer (alle Stand 2025): Westwellenbrecher, Kopf Fl.G 2 s; Ostwellenbrecher, Kopf Fl.R 2 s; Port de Servitude, Ostwellenbrecher Iso.R 3 s, Feuerhöhe 6 m, Tragweite 4 sm; Westwellenbrecher Fl(2)G 6 s; Feuerhöhe und Tragweite nicht angegeben.
+Feuer (alle Stand 2025): Gashafen, Westwellenbrecher, Kopf Fl.G 2 s; Gashafen, Ostwellenbrecher, Kopf Fl.R 2 s; Port de Servitude, Ostwellenbrecher Iso.R 3 s, Feuerhöhe 6 m, Tragweite 4 sm; Port de Servitude, Westwellenbrecher Fl(2)G 6 s. Für die Feuer der Wellenbrecher des Gashafens und für den Westwellenbrecher des Port de Servitude nennt Pub. 113 weder Feuerhöhe noch Tragweite.
