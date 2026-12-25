@@ -256,3 +256,60 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 25.12.2026 nach Kennzeichnung bestanden
   notes: 0
+- id: pr-010
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-05-was-das-buch-weglaesst
+  date: '2026-12-25'
+  result: passed
+  time: '16:03'
+  commit: a7e423c3478b0d962905a83a8a1c364f1663c6e2
+  digests:
+    sec-01-01-ueberblick: sha256:1a172202addedffe
+    sec-01-02-grundlage-und-stand: sha256:4df3d93ed6a890c8
+    sec-01-03-einheiten-und-richtungen: sha256:e32ebe6187cf4c83
+    sec-01-05-was-das-buch-weglaesst: sha256:eeae42f091fb6fa0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 25.12.2026 nach Zusammenlegung bestanden
+  notes: 0
+- id: pr-011
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-05-was-das-buch-weglaesst
+  date: '2026-12-25'
+  result: passed
+  time: '16:03'
+  commit: a7e423c3478b0d962905a83a8a1c364f1663c6e2
+  digests:
+    sec-01-01-ueberblick: sha256:1a172202addedffe
+    sec-01-02-grundlage-und-stand: sha256:4df3d93ed6a890c8
+    sec-01-03-einheiten-und-richtungen: sha256:e32ebe6187cf4c83
+    sec-01-05-was-das-buch-weglaesst: sha256:eeae42f091fb6fa0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 25.12.2026 nach Zusammenlegung bestanden
+  notes: 0
+- id: pr-012
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-grundlage-und-stand
+  - sec-01-03-einheiten-und-richtungen
+  - sec-01-05-was-das-buch-weglaesst
+  date: '2026-12-25'
+  result: passed
+  time: '16:04'
+  commit: a7e423c3478b0d962905a83a8a1c364f1663c6e2
+  digests:
+    sec-01-01-ueberblick: sha256:1a172202addedffe
+    sec-01-02-grundlage-und-stand: sha256:4df3d93ed6a890c8
+    sec-01-03-einheiten-und-richtungen: sha256:e32ebe6187cf4c83
+    sec-01-05-was-das-buch-weglaesst: sha256:eeae42f091fb6fa0
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 25.12.2026 nach Zusammenlegung bestanden
+  notes: 0

@@ -230,3 +230,24 @@ entries:
   by: chat
   commit: 2b64b28304608e6044ee1cbe66eec0cef519853c
   note: 'Freigabe zurückgenommen für die Zusammenlegung (A.4, Strukturempfehlung 1.3/1.4 und 1.5/1.6).'
+- kind: section
+  id: sec-01-03-einheiten-und-richtungen
+  action: granted
+  at: '2026-12-25T16:03:55+00:00'
+  by: chat
+  commit: a7e423c3478b0d962905a83a8a1c364f1663c6e2
+  note: content_sha256=e32ebe6187cf4c83280bb9f42fc49eecac57019202447c88ebf92c326b632350
+- kind: section
+  id: sec-01-05-was-das-buch-weglaesst
+  action: granted
+  at: '2026-12-25T16:03:55+00:00'
+  by: chat
+  commit: a7e423c3478b0d962905a83a8a1c364f1663c6e2
+  note: content_sha256=eeae42f091fb6fa056bcfe78a06608dca1f08faa274bb8ddbfd34e38364933be
+- kind: chapter
+  id: ch-01-zum-gebrauch-des-buchs
+  action: granted
+  at: '2026-12-25T16:03:55+00:00'
+  by: chat
+  commit: a7e423c3478b0d962905a83a8a1c364f1663c6e2
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026; Strukturentscheidung (Zusammenlegung) nach Empfehlung des Assistenten, Auftrag 25.12.2026.'
