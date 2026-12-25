@@ -24,6 +24,8 @@ Zwei felsige Inselteile mit schmalem Isthmus; Kap Flouda mit Feuer; Chora mit Bu
 
 **Geringe Befunde 23.12.2026:** Befund b-008 (Bericht 15.12.): Nicht ermittelt (23.12.2026): Skala: Der Hauptkai mit 100 m und 5 bis 5,9 m für Fähren steht im Text (Pub. 132, 2026, Abschn. 18.5). Maltezana: Pub. 132 beschreibt gute Zuflucht und die Zufahrten, aber keine Liegeplätze. Yachtplätze in beiden Orten nicht belegt. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A9.3):** Ort Livadi aus der Aussagenliste ergänzt (Lage, Ankern für Ortskundige, kein Feuer, Praxishinweise zu Grund, Schutz und Badezone). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.5 (Ormos Livadhia); Pub. 113 (Nov. 2025) ohne Eintrag für Livadi. Praxishinweise nach Sailingissues (`src-web-sailingissues-astypalea`), als nicht amtlich gekennzeichnet. Verworfen: Ankertiefe 6 bis 8 m (nicht amtlich, Tiefen nur amtlich). Keine Freigabe.
+
 ## Manuskript
 
 ### Astypalea
@@ -44,4 +46,4 @@ Skala, Nordseite der Einfahrt Feuer: Fl WR 3s, 16 m. Südostkai Feuer: 3 F R (se
 
 ### Livadi
 
-In der Bucht Livadi südwestlich der Chora ankern Kleinfahrzeuge mit Ortskenntnis.
+Die Bucht Livadi öffnet sich südwestlich der Chora an der Südostseite der Insel; die Landzunge mit der Chora trennt sie von Skala. Kleinfahrzeuge mit Ortskenntnis ankern in der Bucht; Tiefen dafür sind amtlich nicht verzeichnet, ein Feuer hat die Bucht nicht. Fahrtensegler berichten, amtlich nicht bestätigt, von gutem Halt auf Sand weit vor dem Strand in der Nordwestecke und von Schutz bei Wind aus Süd bis Ostnordost, auch bei starkem Nordwind und Meltemi. Im Hochsommer grenzen gelbe Tonnen eine Badezone ab.
