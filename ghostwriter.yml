@@ -89,7 +89,7 @@ structure:
     public: true
     title: Patmos
     path: chapters/01-patmos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Lipsi, Arki und Agathonisi
     path: chapters/02-lipsi-arki-und-agathonisi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Leros
     path: chapters/03-leros
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Kalymnos und Pserimos
     path: chapters/04-kalymnos-und-pserimos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -145,7 +145,7 @@ structure:
     public: true
     title: Astypalea
     path: chapters/05-astypalea
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

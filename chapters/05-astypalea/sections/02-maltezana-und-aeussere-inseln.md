@@ -2,11 +2,11 @@
 id: sec-05-02-maltezana-und-aeussere-inseln
 number: '5.2'
 title: Maltezana und äußere Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.2 Maltezana und äußere Inseln
 

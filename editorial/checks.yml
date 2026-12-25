@@ -1,0 +1,93 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussengefahren-und-quellenfehler
+  - sec-02-01-ueberblick
+  - sec-02-02-agathonisi
+  - sec-03-01-ueberblick
+  - sec-03-02-partheni-und-alinda
+  - sec-04-01-ueberblick
+  - sec-04-02-westkueste-und-pserimos
+  - sec-05-01-ueberblick
+  - sec-05-02-maltezana-und-aeussere-inseln
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: f368944629b92f81813a7d6b9a089d6e97e9fa22
+  digests:
+    sec-01-01-ueberblick: sha256:5752964e9f16e5d2
+    sec-01-02-aussengefahren-und-quellenfehler: sha256:c32da6b0ee0ee04f
+    sec-02-01-ueberblick: sha256:8ee6b4e46c625e34
+    sec-02-02-agathonisi: sha256:1f83f9ca1e1e80ec
+    sec-03-01-ueberblick: sha256:f5e3ea914f8a2b23
+    sec-03-02-partheni-und-alinda: sha256:51d06ebf335cb08a
+    sec-04-01-ueberblick: sha256:5172b00d160fa522
+    sec-04-02-westkueste-und-pserimos: sha256:80c4fe0b1c47c964
+    sec-05-01-ueberblick: sha256:bf5889b4dd13d341
+    sec-05-02-maltezana-und-aeussere-inseln: sha256:a9aa542e8b17c45c
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussengefahren-und-quellenfehler
+  - sec-02-01-ueberblick
+  - sec-02-02-agathonisi
+  - sec-03-01-ueberblick
+  - sec-03-02-partheni-und-alinda
+  - sec-04-01-ueberblick
+  - sec-04-02-westkueste-und-pserimos
+  - sec-05-01-ueberblick
+  - sec-05-02-maltezana-und-aeussere-inseln
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: f368944629b92f81813a7d6b9a089d6e97e9fa22
+  digests:
+    sec-01-01-ueberblick: sha256:5752964e9f16e5d2
+    sec-01-02-aussengefahren-und-quellenfehler: sha256:c32da6b0ee0ee04f
+    sec-02-01-ueberblick: sha256:8ee6b4e46c625e34
+    sec-02-02-agathonisi: sha256:1f83f9ca1e1e80ec
+    sec-03-01-ueberblick: sha256:f5e3ea914f8a2b23
+    sec-03-02-partheni-und-alinda: sha256:51d06ebf335cb08a
+    sec-04-01-ueberblick: sha256:5172b00d160fa522
+    sec-04-02-westkueste-und-pserimos: sha256:80c4fe0b1c47c964
+    sec-05-01-ueberblick: sha256:bf5889b4dd13d341
+    sec-05-02-maltezana-und-aeussere-inseln: sha256:a9aa542e8b17c45c
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-aussengefahren-und-quellenfehler
+  - sec-02-01-ueberblick
+  - sec-02-02-agathonisi
+  - sec-03-01-ueberblick
+  - sec-03-02-partheni-und-alinda
+  - sec-04-01-ueberblick
+  - sec-04-02-westkueste-und-pserimos
+  - sec-05-01-ueberblick
+  - sec-05-02-maltezana-und-aeussere-inseln
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: f368944629b92f81813a7d6b9a089d6e97e9fa22
+  digests:
+    sec-01-01-ueberblick: sha256:5752964e9f16e5d2
+    sec-01-02-aussengefahren-und-quellenfehler: sha256:c32da6b0ee0ee04f
+    sec-02-01-ueberblick: sha256:8ee6b4e46c625e34
+    sec-02-02-agathonisi: sha256:1f83f9ca1e1e80ec
+    sec-03-01-ueberblick: sha256:f5e3ea914f8a2b23
+    sec-03-02-partheni-und-alinda: sha256:51d06ebf335cb08a
+    sec-04-01-ueberblick: sha256:5172b00d160fa522
+    sec-04-02-westkueste-und-pserimos: sha256:80c4fe0b1c47c964
+    sec-05-01-ueberblick: sha256:bf5889b4dd13d341
+    sec-05-02-maltezana-und-aeussere-inseln: sha256:a9aa542e8b17c45c
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

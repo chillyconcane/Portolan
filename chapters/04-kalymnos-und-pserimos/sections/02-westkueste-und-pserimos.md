@@ -2,11 +2,11 @@
 id: sec-04-02-westkueste-und-pserimos
 number: '4.2'
 title: Westküste und Pserimos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Westküste und Pserimos
 

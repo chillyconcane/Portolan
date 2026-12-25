@@ -2,11 +2,11 @@
 id: sec-03-02-partheni-und-alinda
 number: '3.2'
 title: Partheni und Alinda
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Partheni und Alinda
 
