@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.2, S. 295; 13.3, S. 295–297; 10.40, S. 241; Feuer Pub. 113 (Nov. 2025) Nr. 8992, 8996, 9000 (8996 in Pub. 113 unter „Isola d’Elba“ gruppiert, nach Position La Rocchetta Piombino). Hafenplan wie im Altstand (`src-adsp-tirreno-programma-2026`). Yachtliegeplätze Piombino ohne Beleg; Nachlauf. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A11.3):** Cerboli um Position, Feuerlage und Nationalpark ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 10.33, PDF-S. 257, und 10.40, PDF-S. 260; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 8992, für Cerboli kein Eintrag. Zoneneinstufung für Cerboli in Pub. 131 nicht angegeben. Keine Freigabe.
+
 ## Manuskript
 
 ### Kanal von Piombino
@@ -40,7 +42,7 @@ Feuer Palmaiola: Fl W 5s, Feuerhöhe 105 m, Tragweite 10 sm (Stand 2025).
 
 ### Cerboli
 
-Die steile, kleine Insel liegt 3,2 sm ostsüdöstlich von Palmaiola. Von Nordwest und Südost wirkt ihr Umriss unregelmäßig; auf dem 71 m hohen Gipfel steht ein alter Turm.
+Die steile, kleine Insel (42°52′N 10°33′E) liegt 3,2 sm ostsüdöstlich von Palmaiola. Von Nordwest und Südost wirkt ihr Umriss unregelmäßig; auf dem 71 m hohen Gipfel steht ein alter Turm. Ein eigenes Feuer hat Cerboli nicht, nachts gibt Palmaiola die Orientierung. Die Insel gehört zum Nationalpark Toskanischer Archipel; ob die Gewässer um sie in Zone 1 oder 2 liegen, ist vor dem Anlaufen in der Seekarte und beim Park nachzusehen (Band „Ligurien und Toskana – Reviergrundlagen“, Abschnitt 6.1).
 
 ### Piombino
 
