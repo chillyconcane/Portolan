@@ -27,3 +27,87 @@ entries:
   by: chillyconcane
   commit: fa06b7c859303780d1febc3d18de92869e9733ef
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: writing
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: content_sha256=a1631cb807fc49c0f15959c81af71aa9c3859665d986087d916e4170421dd002
+- kind: writing
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: content_sha256=8a5811b96e0a53cd8e86371819ef73cd49d0d93e5fa961cff854d11f2c3a7aec
+- kind: writing
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: content_sha256=d34a53291c03434eb7adb97445400f22d4e806c27854e6172aeb86b9376c03fa
+- kind: writing
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026).
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: content_sha256=4dc90dfdee9337e5dd5fb09d2ed74df316041bec2e5264d4e9c9d705de7e4421
+- kind: chapter
+  id: ch-01-golf-von-palmas
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-sant-antioco-und-calasetta
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-03-carloforte-und-san-pietro
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-04-von-portoscuso-bis-capo-pecora
+  action: granted
+  at: '2026-12-25T18:00:00+00:00'
+  by: chat
+  commit: 66bb8d87f6a8f3f070b255b78bc2191a51711f10
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
