@@ -41,3 +41,80 @@ entries:
   by: chillyconcane
   commit: f970290d77488a9fcc3b1d61c0350943b7f5a6e1
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: content_sha256=76df7eb3bdf6433b1a74b33925bdacfc292fcf651f99160131491cc704e03cbb
+- kind: chapter
+  id: ch-01-marzamemi-und-vendicari
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: content_sha256=7e1b680f0c40969c1257922626704043576667227ea0f044d3b8fe4ef2b74928
+- kind: section
+  id: sec-02-02-plemmirio
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: content_sha256=136e817b7c059604a54c1c7e590916804d80a1b7be869716fb7ab67139025efc
+- kind: chapter
+  id: ch-02-siracusa
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: content_sha256=6b82f1616383f7f566ccac1ad6dab9c6abef99b32aaea1b26ec8f42690a1e56c
+- kind: chapter
+  id: ch-03-augusta
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: content_sha256=7d25ff6ff927bf5f7ad60dca9301540149ee1d8f45526e6233c9ae72b9ec04cc
+- kind: chapter
+  id: ch-04-catania
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: content_sha256=817affd77ac0f0ebe92967d0d6680165cf98515288276c168cfa308d2a1ffe5e
+- kind: chapter
+  id: ch-05-riposto-und-giardini-naxos
+  action: granted
+  at: '2026-12-25T20:39:07+00:00'
+  by: chat
+  commit: c672dba7a56bf636952ed9e48c12557d1352e46b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

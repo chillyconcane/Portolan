@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Riposto und Giardini Naxos
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Riposto und Giardini Naxos
 
@@ -22,6 +22,8 @@ Lavaküste mit kleinen Häfen; Riposto mit Funk und Liegeplätzen hinter Wellenb
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`) Abschn. 15.37, S. 410 (Capo d'Alì, Capo Sant'Alessio, Isola Bella, Rada di Taormina, Naxos, Ankerplätze), 15.38, S. 410 (Giardini, Capo Schisò, Nachtfischerei), 15.39, S. 410–411 (Ätna, Riposto, Santa Maria la Scala), 15.40, S. 411 (Pozzillo, Santa Tecla). Ätna-Höhe wechselt mit den Ausbrüchen, gerundet. Feuer Pub. 113 (Nov. 2025) Nr. 10434, 10436, 10440, 10442. Riposto: Bauarbeiten (Stand 2001) überholt, heutiger Yachthafen nicht belegt, Befund. Küste Capo d'Alì bis Capo Sant'Alessio ergänzt (Anschluss an den Band Straße von Messina). Keine Freigabe.
 
+**A.4 25.12.2026:** Porto dell’Etna nach noonsite.com, portbooker.com und skipper.adac.de (Plätze, Stege, Travellift, UKW 74 bzw. 14), abgerufen 25.12.2026.
+
 ## Manuskript
 
 ### Santa Maria la Scala
@@ -30,7 +32,7 @@ Santa Maria la Scala ist ein kleiner Fischerhafen 1 sm südlich von Santa Tecla,
 
 ### Riposto
 
-Über der Küste steht der Ätna, rund 3300 m hoch; seine Höhe ändert sich mit den Ausbrüchen, und er ist von weit her zu sehen. Riposto (37°44′N 15°13′E) liegt an seiner Ostseite hinter zwei Wellenbrechern; der Dom mit seiner Kuppel und das Zollgebäude mit Turm an der Südostecke kennzeichnen den Ort, das Feuer steht auf Punta del Chiancone am Südende der Stadt. An der Innenseite des äußeren Wellenbrechers liegt ein 280 m langer Kai mit 3,8 bis 8 m Wasser. Kleine Fahrzeuge ankern auf 3 bis 10 m in der Hafenmitte, größere vor dem Hafen. Hafen und Reede liegen offen nach E; bei Ostwind läuft schwere See hinein. Der Hafen ist auf UKW-Kanal 14, 16 oder 68 zu erreichen (Stand 2025). Den heutigen Yachthafen mit Liegeplätzen und Tiefen beschreibt dieser Stand noch nicht.
+Über der Küste steht der Ätna, rund 3300 m hoch; seine Höhe ändert sich mit den Ausbrüchen, und er ist von weit her zu sehen. Riposto (37°44′N 15°13′E) liegt an seiner Ostseite hinter zwei Wellenbrechern; der Dom mit seiner Kuppel und das Zollgebäude mit Turm an der Südostecke kennzeichnen den Ort, das Feuer steht auf Punta del Chiancone am Südende der Stadt. An der Innenseite des äußeren Wellenbrechers liegt ein 280 m langer Kai mit 3,8 bis 8 m Wasser. Kleine Fahrzeuge ankern auf 3 bis 10 m in der Hafenmitte, größere vor dem Hafen. Hafen und Reede liegen offen nach E; bei Ostwind läuft schwere See hinein. Der Hafen ist auf UKW-Kanal 14, 16 oder 68 zu erreichen (Stand 2025). Im Hafen liegt heute der Yachthafen Porto dell’Etna mit rund 370 Plätzen für Yachten bis 40 m an einer Mittelpier und fünf Schwimmstegen, mit Tankstelle und 160-t-Travellift; als UKW-Kanal werden 74 und 14 angegeben (Hafenführer noonsite.com, portbooker.com, skipper.adac.de, Stand 12/2026).
 
 Punta del Chiancone Feuer: LFl W 5s, 15 m, 11 sm. Ostmole Feuer: Fl R 3s, 11 m, 5 sm. Westmole Feuer: Fl G 3s, 6 m, 4 sm (Stand 2025).
 

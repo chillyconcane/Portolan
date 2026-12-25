@@ -1,0 +1,69 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-plemmirio
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 22cdd3b78a934219966336d340d542ffd99c551c
+  digests:
+    sec-01-01-ueberblick: sha256:76df7eb3bdf6433b
+    sec-02-01-ueberblick: sha256:7e1b680f0c40969c
+    sec-02-02-plemmirio: sha256:136e817b7c059604
+    sec-03-01-ueberblick: sha256:6b82f1616383f7f5
+    sec-04-01-ueberblick: sha256:7d25ff6ff927bf5f
+    sec-05-01-ueberblick: sha256:817affd77ac0f0eb
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-plemmirio
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 22cdd3b78a934219966336d340d542ffd99c551c
+  digests:
+    sec-01-01-ueberblick: sha256:76df7eb3bdf6433b
+    sec-02-01-ueberblick: sha256:7e1b680f0c40969c
+    sec-02-02-plemmirio: sha256:136e817b7c059604
+    sec-03-01-ueberblick: sha256:6b82f1616383f7f5
+    sec-04-01-ueberblick: sha256:7d25ff6ff927bf5f
+    sec-05-01-ueberblick: sha256:817affd77ac0f0eb
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-plemmirio
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-05-01-ueberblick
+  date: '2026-12-25'
+  result: passed
+  time: '20:39'
+  commit: 22cdd3b78a934219966336d340d542ffd99c551c
+  digests:
+    sec-01-01-ueberblick: sha256:76df7eb3bdf6433b
+    sec-02-01-ueberblick: sha256:7e1b680f0c40969c
+    sec-02-02-plemmirio: sha256:136e817b7c059604
+    sec-03-01-ueberblick: sha256:6b82f1616383f7f5
+    sec-04-01-ueberblick: sha256:7d25ff6ff927bf5f
+    sec-05-01-ueberblick: sha256:817affd77ac0f0eb
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

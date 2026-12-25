@@ -89,7 +89,7 @@ structure:
     public: true
     title: Marzamemi und Vendicari
     path: chapters/01-marzamemi-und-vendicari
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -99,7 +99,7 @@ structure:
     public: true
     title: Siracusa
     path: chapters/02-siracusa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -113,7 +113,7 @@ structure:
     public: true
     title: Augusta
     path: chapters/03-augusta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -123,7 +123,7 @@ structure:
     public: true
     title: Catania
     path: chapters/04-catania
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -133,7 +133,7 @@ structure:
     public: true
     title: Riposto und Giardini Naxos
     path: chapters/05-riposto-und-giardini-naxos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
