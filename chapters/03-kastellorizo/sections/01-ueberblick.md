@@ -32,7 +32,7 @@ Kap Agios Stefanos Feuer: Fl WR 4,5s, 18 m (Stand 2025).
 
 ### Hafen Kastellorizo
 
-Der Hafen Kastellorizo (36°09′N 29°37′E) ist ein kleiner Einschnitt in der Reede an der Nordostseite der Insel und bietet guten Schutz. Er wird durch einen engen Kanal mit 6 bis 12 m im mittleren Teil angelaufen. Fahrzeuge mit Ortskenntnis ankern auf der Reede auf 6 bis 13 m. Der Ankerplatz im Hafen ist beengt, Ortskenntnis wird empfohlen. Liegeplätze für Yachten am Kai sind hier noch nicht beschrieben.
+Der Hafen Kastellorizo (36°09′N 29°37′E) ist ein kleiner Einschnitt in der Reede an der Nordostseite der Insel und bietet guten Schutz. Er wird durch einen engen Kanal mit 6 bis 12 m im mittleren Teil angelaufen. Fahrzeuge mit Ortskenntnis ankern auf der Reede auf 6 bis 13 m. Der Ankerplatz im Hafen ist beengt, Ortskenntnis wird empfohlen. Liegeplätze für Yachten am Kai sind nicht belegt (Stand 12/2026).
 
 Kastellorizo, Ostseite der Einfahrt Feuer: Fl R 2,4s, 10 m, 3 sm (Stand 2025).
 

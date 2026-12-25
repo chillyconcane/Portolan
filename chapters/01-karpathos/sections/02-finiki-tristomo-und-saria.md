@@ -48,7 +48,7 @@ Kap Palaiokastro, 2 sm NE von Kap Agioi Theodoroi, ist die Westspitze einer Halb
 
 ### Finiki
 
-Die kleine Bucht Finiki liegt dicht nördlich von Arkasa und ist durch einen Wellenbrecher von ihrer westlichen Einfahrtsspitze geschützt. Den Kai an der Westseite nutzen Kleinfahrzeuge mit Ortskenntnis. Liegeplätze und Tiefen sind hier noch nicht beschrieben.
+Die kleine Bucht Finiki liegt dicht nördlich von Arkasa und ist durch einen Wellenbrecher von ihrer westlichen Einfahrtsspitze geschützt. Den Kai an der Westseite nutzen Kleinfahrzeuge mit Ortskenntnis. Liegeplätze und Tiefen sind nicht belegt (Stand 12/2026).
 
 Finiki Feuer: Fl R 3s, 9 m, 3 sm (Stand 2025).
 
@@ -62,7 +62,7 @@ Die kleine Bucht Agia Irini liegt 5 sm NE von Kap Sokastro und ist nach W und SW
 
 ### Tristomo
 
-Der Einschnitt Tristomo, 2,5 sm NE von Kap Vourgounda, bildet einen Naturhafen mit ausgezeichnetem Schutz. An der Südseite der Einfahrt steht ein Feuer. Auf der Barre sind mindestens 4,9 m; kleine Fahrzeuge bis 64 m Länge können einlaufen. Von Juni bis Mitte September ist die Einfahrt meist nicht befahrbar, weil der Nordwestwind dann anhaltend schwere See und starken Strom erzeugt.
+Der Einschnitt Tristomo, 2,5 sm NE von Kap Vourgounda, bildet einen Naturhafen mit ausgezeichnetem Schutz. An der Südseite der Einfahrt steht ein Feuer. Auf der Barre sind mindestens 4,9 m; Fahrzeuge bis 64 m Länge können einlaufen. Von Juni bis Mitte September ist die Einfahrt meist nicht befahrbar, weil der Nordwestwind dann anhaltend schwere See und starken Strom erzeugt.
 
 Tristomo, Südinselchen Feuer: Fl R 5s, 12 m, 4 sm (Stand 2025).
 
@@ -74,6 +74,6 @@ Kap Paraspori Feuer: Fl(2) W 16s, 49 m, 12 sm (Stand 2025).
 
 ### Diafani
 
-Das Dorf Diafani steht am Südwestufer einer kleinen Bucht an der Ostseite von Karpathos, 14,7 sm nördlich der Bucht Pigadia. Davor liegt eine Pier für Kleinfahrzeuge, dicht SE davon ein Feuer. Etwa 1 sm NNE von Diafani liegt ein gefährliches Wrack. Liegeplätze und Tiefen an der Pier sind hier noch nicht beschrieben.
+Das Dorf Diafani steht am Südwestufer einer kleinen Bucht an der Ostseite von Karpathos, 14,7 sm nördlich der Bucht Pigadia. Davor liegt eine Pier für Kleinfahrzeuge, dicht SE davon ein Feuer. Etwa 1 sm NNE von Diafani liegt ein gefährliches Wrack. Liegeplätze und Tiefen an der Pier sind nicht belegt (Stand 12/2026).
 
 Diafani Feuer: Fl W 3s, 18 m, 4 sm. Molenkopf Feuer: Fl R 3s, 7 m, 3 sm (Stand 2025).

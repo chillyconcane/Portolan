@@ -6,7 +6,8 @@ befunde:
   schweregrad: wesentlich
   befund: 'Pigadia: Liegeplätze für Yachten im Hafen nicht belegt.'
   richtung: Yachtplätze Pigadia mit Datum ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-002
   abschnitt: sec-01-02-finiki-tristomo-und-saria
   art: fakt
@@ -22,14 +23,16 @@ befunde:
   befund: 'Kasos: Liegeplätze in Fri und Emborios nicht belegt; Feuer Kap Avlaki im Verzeichnis 2025 nicht gefunden.'
   richtung: Häfen Fri und Emborios ergänzen, Feuer Kap Avlaki prüfen.
   frage: 'Teilbefund erledigt: Das Feuer Kap Avlaki steht im Feuerverzeichnis als „Akra Aviaki“ (Pub. 113, Nov. 2025, Nr. 20360, 35°20,9′N 26°50,9′E, Fl W 4s, 10 m, 6 sm); Feuerzeile im Text ergänzt. Nicht ermittelt (23.12.2026): Liegeplätze in Fri und Emborios: Pub. 132 (2026) nennt nur den kleinen flachen Hafen hinter einem Wellenbrecher und den Ankerplatz auf 6 m (steht im Text).'
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: wesentlich
   befund: 'Kastellorizo: Liegeplätze für Yachten im Hafen nicht belegt.'
   richtung: Yachtplätze am Kai mit Datum ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet, nicht in allen Abschnitten des Bandes; nach Peters Regel vom 25.12.2026 und E11 als entschieden geschlossen.'
 - id: b-005
   abschnitt: sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
   art: fakt
@@ -41,8 +44,7 @@ befunde:
   abschnitt: sec-01-01-ueberblick
   art: fakt
   schweregrad: gering
-  befund: Viele Positionen genähert (Kaps und Buchten an Süd- und Westküste von Karpathos, Saria, Kasos-Gruppe, Kastellorizo-Golf,
-    Ulu Burnu, Kormenli).
+  befund: Viele Positionen genähert (Kaps und Buchten an Süd- und Westküste von Karpathos, Saria, Kasos-Gruppe, Kastellorizo-Golf, Ulu Burnu, Kormenli).
   richtung: 'Positionen im Nachlauf an der Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
   frage: 'Nicht ermittelt (23.12.2026): Unter den vorhandenen Quellen liegt keine Seekarte. Die Positionen sind aus Pub. 132 (2026) und Pub. 113 (2025) genähert; für Orte mit Feuer steht der Abgleich mit dem Feuerverzeichnis im Feuerabgleich vom 16.12.2026 (research/feuerabgleich-2026-12-16.yml).'
   status: entschieden

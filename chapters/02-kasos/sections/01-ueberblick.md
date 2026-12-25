@@ -48,7 +48,7 @@ Strongyli (Kasos) Feuer: Fl(2) WR 10s, 23 m (Stand 2025).
 
 ### Fri
 
-Das Dorf Fri steht am Scheitel einer kleinen Bucht an der Nordseite von Kasos, 4,5 sm WSW von Strongyli. Davor liegt ein kleiner, flacher Hafen hinter einem Wellenbrecher von der Westseite der Bucht. Bei gutem Wetter wird auf 6 m geankert, etwa 0,5 sm nördlich eines kleinen Inselchens, das 0,7 sm vor der Küste im Südteil der Bucht liegt. Liegeplätze im Hafen und im benachbarten Emborios sind hier noch nicht beschrieben.
+Das Dorf Fri steht am Scheitel einer kleinen Bucht an der Nordseite von Kasos, 4,5 sm WSW von Strongyli. Davor liegt ein kleiner, flacher Hafen hinter einem Wellenbrecher von der Westseite der Bucht. Bei gutem Wetter wird auf 6 m geankert, etwa 0,5 sm nördlich eines kleinen Inselchens, das 0,7 sm vor der Küste im Südteil der Bucht liegt. Liegeplätze im Hafen und im benachbarten Emborios sind nicht belegt (Stand 12/2026).
 
 Kap Agios Georgios Feuer: Fl WR 3s, 30 m. Bouka Feuer: Fl R 3s, 8 m, 3 sm. Emborios Feuer: Fl G 1,5s, 10 m, 3 sm (Stand 2025).
 
