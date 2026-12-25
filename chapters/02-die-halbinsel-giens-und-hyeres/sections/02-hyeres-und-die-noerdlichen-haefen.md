@@ -2,11 +2,11 @@
 id: sec-02-02-hyeres-und-die-noerdlichen-haefen
 number: '2.2'
 title: Hyères und die nördlichen Häfen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Hyères und die nördlichen Häfen
 
@@ -26,7 +26,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Die Rade d’Hyères öffnet sich zwischen dem Cap de l’Estérel und Cap Bénat 9 sm ostnordöstlich und wird von den Inseln abgeschirmt. Über ihrem Nordwestufer liegt eine Hügelkette; auf dem südlichen Hügel steht die weithin sichtbare Kapelle Notre-Dame d’Hyères.
+Die Rade d’Hyères öffnet sich zwischen der Pointe de l’Estérel und Cap Bénat 9 sm ostnordöstlich und wird von den Inseln abgeschirmt. Über ihrem Nordwestufer liegt eine Hügelkette; auf dem südlichen Hügel steht die weithin sichtbare Kapelle Notre-Dame d’Hyères.
 
 **Port d’Hyères (Saint-Pierre).** Der große Hafen, bei der NGA Port d’Hyères-Plage, liegt 3 sm nordnordwestlich der Pointe de l’Estérel hinter Wellenbrechern und dient Yachten, kleineren Marinefahrzeugen und Fähren zu den Inseln. Nach dem Hafenführer der Stadt Hyères (2022) hat er 1.432 Liegeplätze, davon 500 für Gäste; eingelaufen wird über das 1. und das 3. Becken, an denen je eine Capitainerie liegt (UKW-Kanal 9). Die Hauptcapitainerie am 1. Becken nimmt Motorboote bis 36,99 m und 3 m Tiefgang auf, die des 3. Beckens Boote bis 20 m und 2 m Tiefgang. Gäste melden sich bei der Ankunft mit Bootspapieren und Versicherungsnachweis an. Die Tankstelle am Fuß der Hauptcapitainerie gibt alle Kraftstoffe ab, rund um die Uhr mit Karte, und saugt Grau- und Schwarzwasser ab. Im Juli und August sind die Capitainerien täglich von 7 bis 20 Uhr besetzt. Etwa 0,7 sm vor dem Hafen nennt die NGA Ankergrund auf 15 m; nördlich beginnt jedoch ein Ankerverbotsbereich, der sich von der Küste dicht nördlich des Hafens 2 sm nach Südosten erstreckt.
 
@@ -36,4 +36,4 @@ Die Rade d’Hyères öffnet sich zwischen dem Cap de l’Estérel und Cap Béna
 
 **Port Pothuau und Miramar.** Port Pothuau vor Les Salins d’Hyères ist von zwei Molen geschützt; die Einfahrt ist 60 m breit, und der Hafen nimmt kleine Fahrzeuge bis 4 m Tiefgang auf (Feuer am Kopf der Ostmole Oc(3)WG 12 s, 9 m). Kai an der Ostmole und Slip im Nordostwinkel sind der französischen Marine vorbehalten, die Westseite dient Fischern und Sportbooten. Liegeplätze für Gäste: nicht belegt (Stand 12/2026). Der kleine, flache Yachthafen Miramar liegt 2 sm östlich (Molenfeuer Fl(2)G 6 s, 8 m, 7 sm).
 
-**Ansteuerungsbild.** Die Stadt Hyères liegt 2,5 sm nordwestlich von Port d’Hyères wie ein Amphitheater am Fuß eines dunklen Bergs. Le Fenouillet (291 m), 1,5 sm nordwestlich der Stadt, trägt einen auffälligen Fels auf dem Gipfel. Die niedrigen Ufer, die Stadt am Berghang und Le Fenouillet prägen das Ansteuerungsbild.
+**Ansteuerungsbild.** Die Stadt Hyères liegt 2,5 sm nordwestlich von Port d’Hyères wie ein Amphitheater am Fuß eines dunklen Bergs. Le Fenouillet (291 m), 1,5 sm nordwestlich der Stadt, trägt einen auffälligen Fels auf dem Gipfel.

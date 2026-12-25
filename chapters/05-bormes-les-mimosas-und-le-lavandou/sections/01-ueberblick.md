@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Brégançon und Cap Bénat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Brégançon und Cap Bénat
 
@@ -34,4 +34,4 @@ Cap Bénat bildet den hohen, rauen Südostvorsprung der anschließenden Küste, 
 
 **Port de Bormes-les-Mimosas (La Favière).** Der Yachthafen liegt 1,2 sm nördlich der Pointe de l’Esquillette hinter einem Wellenbrecher (Feuer am Kopf der Ostmole Fl(2)R 6 s, 10 m, 10 sm). Ihn betreibt der Yacht Club International de Bormes-les-Mimosas (YCIBM); nach der Hafenseite nimmt er rund 950 Boote auf und hat einen Platz für Arbeiten am Unterwasserschiff von 5.500 m². Zahl der Gästeplätze, Tiefen und UKW-Kanal: nicht belegt (Stand 12/2026). Von der Küste dicht nördlich des Hafens läuft nach Südosten ein Gebiet, in dem Seekabel Ankern und Baggern verbieten.
 
-La Fourmigue, 2 sm nordöstlich des Kaps, ist ein 6 m hoher Fels mit Leuchtbake (Fl(2)W 6 s, 8 m, 8 sm). Er ist von unter Wasser liegenden Felsen umgeben und darf nicht nur nach dem sichtbaren Kopf beurteilt werden.
+La Fourmigue, 2 sm nordöstlich von Cap Bénat, ist ein 6 m hoher Fels mit Leuchtbake (Fl(2)W 6 s, 8 m, 8 sm). Er ist von unter Wasser liegenden Felsen umgeben und darf nicht nur nach dem sichtbaren Kopf beurteilt werden.

@@ -84,7 +84,7 @@ structure:
     public: true
     title: Toulon und Saint-Mandrier
     path: chapters/01-toulon-und-saint-mandrier
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Die Halbinsel Giens und Hyères
     path: chapters/02-die-halbinsel-giens-und-hyeres
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Porquerolles
     path: chapters/03-porquerolles
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Port-Cros und die Île du Levant
     path: chapters/04-port-cros-und-die-ile-du-levant
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Bormes-les-Mimosas und Le Lavandou
     path: chapters/05-bormes-les-mimosas-und-le-lavandou
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

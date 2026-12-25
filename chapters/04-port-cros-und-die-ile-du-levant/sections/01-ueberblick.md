@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Port-Cros und Bagaud
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Port-Cros und Bagaud
 
@@ -28,7 +28,7 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 ## Manuskript
 
-Bagaud ist felsig und bewaldet, Port-Cros höher und überwiegend bewaldet. Ein Gebäude mit zwei weißen Kuppeln hebt sich auf dem Gipfel Port-Cros’ ab. Die NGA bezeichnet beide Inseln als Nationalpark und nennt pauschal ein Verbot von Navigation, Ankern und Fischerei innerhalb von 600 m. Maßgeblich sind die genaueren Regeln, die der Park nach den Verordnungen des Seepräfekten mit eigenen Betonnungs- und Zonenplänen veröffentlicht.
+Östlich von Porquerolles liegen die kleine Île de Bagaud und dicht östlich von ihr Port-Cros. Bagaud ist felsig und bewaldet, Port-Cros höher und überwiegend bewaldet. Ein Gebäude mit zwei weißen Kuppeln hebt sich auf dem Gipfel Port-Cros’ ab. Die NGA bezeichnet beide Inseln als Nationalpark und nennt pauschal ein Verbot von Navigation, Ankern und Fischerei innerhalb von 600 m. Maßgeblich sind die genaueren Regeln, die der Park nach den Verordnungen des Seepräfekten mit eigenen Betonnungs- und Zonenplänen veröffentlicht.
 
 Nach dem Merkblatt des Parks für 2026 dürfen in den Gewässern von Port-Cros nur Fahrzeuge mit Schwarzwassertank ankern, Fahrzeuge über 24 m überhaupt nicht. Innerhalb von 300 m vor der Küste und in der Liegezone (ZMEL) gelten höchstens 5 kn, zwischen 300 und 600 m 12 kn, im Hafen 3 kn.
 
