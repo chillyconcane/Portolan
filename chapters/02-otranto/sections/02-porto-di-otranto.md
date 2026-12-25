@@ -57,7 +57,7 @@ Wer in den Innenhafen will, hält sich möglichst dicht am Nordwestufer, um genu
 
 #### Ankern und Liegen
 
-Die Ankergebiete N1 bis N6 liegen in einem Gebiet etwa 2,7 sm nördlich des Kopfs des Molo San Nicola. Das Ankergebiet C (40°09,3'N, 18°30,3'E) ist Fahrgastschiffen und privaten Fahrzeugen über 500 BRZ vorbehalten.
+Die Ankergebiete N1 bis N6 liegen in einem Gebiet etwa 2,7 sm nördlich des Kopfs des Molo San Nicola. Das Ankergebiet C (40°09,3'N, 18°30,3'E) ist Fahrgastschiffen und privaten Fahrzeugen ab 500 BRZ vorbehalten.
 
 Der Handelskai am Molo San Nicola ist 260 m lang und hat 3,6 bis 5,8 m Wassertiefe.
 

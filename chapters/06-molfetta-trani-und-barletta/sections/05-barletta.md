@@ -2,11 +2,11 @@
 id: sec-06-05-barletta
 number: '6.5'
 title: Barletta
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.5 Barletta
@@ -45,7 +45,7 @@ Das Leuchtfeuer steht auf einem 29 m hohen achteckigen Turm an einem inneren Spo
 
 #### Tiefen und Regeln
 
-An den Kais innen an den Wellenbrechern sind 8 bis 8,5 m Wasser. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht. Das Hafenamt hört UKW-Kanal 16.
+An den Kais innen an den Wellenbrechern sind 8 bis 8,5 m Wasser. Für Fahrzeuge ab 500 BRZ besteht Lotsenpflicht. Das Hafenamt hört UKW-Kanal 16.
 
 #### Ankern
 

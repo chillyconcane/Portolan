@@ -1140,3 +1140,73 @@ entries:
   by: chat
   commit: 076d8b298a85dc2df295ddfe791d9750a4c9a411
   note: 'Ausbau A12.3 Teil 4 (Serie Adria, 25.12.2026): Abschnitt zum Einpflegen der Aussagen geöffnet; bleibt offen, Lektorate folgen.'
+- kind: writing
+  id: sec-03-03-porto-di-brindisi
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'Automatischer Abschluss nach Peters Regel vom 23.12.2026 und Freigabe für Apulien (24.12.2026); Hinweis S-01 nach Peters Vorgabe vom 25.12.2026 („immer ab“) erledigt; Struktur, Sprache und Schlusskorrektur bestanden, Faktenpunkte erledigt oder entschieden. Eingetragen durch den Claude-Thread, nicht von Peter selbst.'
+- kind: section
+  id: sec-03-03-porto-di-brindisi
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'content_sha256=ac0e2e575e54b35c82a59d6e61d845f1a578610bf06aab696eb1aed7f71a9107'
+- kind: writing
+  id: sec-05-02-ansteuerung
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'Automatischer Abschluss nach Peters Regel vom 23.12.2026 und Freigabe für Apulien (24.12.2026); Hinweis S-01 nach Peters Vorgabe vom 25.12.2026 („immer ab“) erledigt; Struktur, Sprache und Schlusskorrektur bestanden, Faktenpunkte erledigt oder entschieden. Eingetragen durch den Claude-Thread, nicht von Peter selbst.'
+- kind: section
+  id: sec-05-02-ansteuerung
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'content_sha256=fa17075925e79ff34a7bc6478cc57417a59eb2e0849b60bd37564d384bd2abc3'
+- kind: writing
+  id: sec-06-02-molfetta
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'Automatischer Abschluss nach Peters Regel vom 23.12.2026 und Freigabe für Apulien (24.12.2026); Hinweis S-01 nach Peters Vorgabe vom 25.12.2026 („immer ab“) erledigt; Struktur, Sprache und Schlusskorrektur bestanden, Faktenpunkte erledigt oder entschieden. Eingetragen durch den Claude-Thread, nicht von Peter selbst.'
+- kind: section
+  id: sec-06-02-molfetta
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'content_sha256=cf89de5669dadf7711e5d029e14e750fd7eff9832843459dc0edc1c3d8367124'
+- kind: writing
+  id: sec-06-05-barletta
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'Automatischer Abschluss nach Peters Regel vom 23.12.2026 und Freigabe für Apulien (24.12.2026); Hinweis S-01 nach Peters Vorgabe vom 25.12.2026 („immer ab“) erledigt; Struktur, Sprache und Schlusskorrektur bestanden, Faktenpunkte erledigt oder entschieden. Eingetragen durch den Claude-Thread, nicht von Peter selbst.'
+- kind: section
+  id: sec-06-05-barletta
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'content_sha256=7a55be813fa97253503a56ebd78007f1ce3dab95d3b97f9797a3b06a30e4036b'
+- kind: writing
+  id: sec-07-03-manfredonia
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'Automatischer Abschluss nach Peters Regel vom 23.12.2026 und Freigabe für Apulien (24.12.2026); Hinweis S-01 nach Peters Vorgabe vom 25.12.2026 („immer ab“) erledigt; Struktur, Sprache und Schlusskorrektur bestanden, Faktenpunkte erledigt oder entschieden. Eingetragen durch den Claude-Thread, nicht von Peter selbst.'
+- kind: section
+  id: sec-07-03-manfredonia
+  action: granted
+  at: '2026-12-25T16:10:01+00:00'
+  by: chillyconcane
+  commit: f2715d8c20ef376d4156d9ccd01808bdc4b50d9a
+  note: 'content_sha256=488467a07135d19942089be20b8fc3445db96523c91b9d32be6587d371ca8d4c'

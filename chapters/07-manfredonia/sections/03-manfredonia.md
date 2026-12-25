@@ -2,11 +2,11 @@
 id: sec-07-03-manfredonia
 number: '7.3'
 title: Manfredonia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.3 Manfredonia
@@ -51,7 +51,7 @@ Der alte Hafen hat zusammen 700 m Kai mit 2 bis 7,5 m Wassertiefe; er dient klei
 
 #### Lotsen, Ankern und Regeln
 
-Für Fahrzeuge über 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht. Der Hafen liegt in einer Schutzzone; Fahrzeuge über 500 BRZ erkundigen sich beim Hafenamt nach den Bestimmungen.
+Für Fahrzeuge ab 500 BRZ (Bruttoraumzahl) besteht Lotsenpflicht. Der Hafen liegt in einer Schutzzone; Fahrzeuge ab 500 BRZ erkundigen sich beim Hafenamt nach den Bestimmungen.
 
 In den Zufahrten liegen die Ankergebiete A1 bis A5 für Frachtschiffe und A6 und A7 für Fahrzeuge mit gefährlicher Ladung; ihre Lage zeigt die Seekarte. Für jedes Ankern ist eine Erlaubnis des Hafenamts über UKW-Kanal 16 nötig.
 
