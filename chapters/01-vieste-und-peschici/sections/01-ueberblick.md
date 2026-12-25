@@ -17,7 +17,7 @@ Nutzungshinweise und Redaktionsstand des Bands; Steilküsten, Sperrabstände und
 
 ## Kurzbeschreibung
 
-Redaktionsstand, Positionsangaben, Formalitäten-Verweis; Steilküste und Felssturzsperren am Gargano, Meeresschutzgebiet, Plattformen.
+Redaktionsstand, Positionsangaben, Formalitäten-Verweis; Steilküste und Felssturzsperren am Gargano, Nationalpark und Abstandsregel, Plattformen.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -30,6 +30,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Nachrecherche 08.12.2026 (zweiter Durchgang):** Liegeplatzangaben aus Hafenverzeichnissen (ADAC Skipper bzw. Navily, im Browser gelesen am 08.12.2026) als Verzeichnisangabe mit Quelle eingetragen; siehe research/abrufe-2026-12-08.yml und Befund b-001.
 
 Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Sprengstoffversenkungsgebiete nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025, PDF-S. 379–380, Nr. 14–18, 22–26, 29f); Abstände aus den Mittelpunkten berechnet, keine Koordinaten im Text.
+
+**Rechtsgrundlage 25.12.2026 (Befund b-020):** Die 2-sm-Regel im Wortlaut geprüft: D.M. 2 marzo 2012 des Infrastrukturministeriums im Einvernehmen mit dem Umweltministerium, Gazzetta Ufficiale Serie generale Nr. 56 vom 07.03.2012, S. 39–41 (Akt 12A02657), Art. 1 Abs. 1, amtliches PDF am 25.12.2026 gelesen (SHA-256 6567ed9578b86d61…). Danach gilt das Verbot für Handelsschiffe, die Güter oder Fahrgäste befördern und über 500 tsl messen, in der 2-sm-Zone vor den Außengrenzen der Nationalparks und der nationalen Meeres- und Küstenschutzgebiete und in deren Innerem; die zuständige Hafenbehörde kann für die äußere Zone abweichende Abstände festlegen. Der frühere Satz (alle Fahrzeuge über 500 BRZ, 2 sm vor der Küste) war zu weit gefasst und ist berichtigt; Schutzgebietsbezug nach Ente Parco Nazionale del Gargano (D.P.R. 5. Juni 1995) und MASE (Meeresschutzgebiet Isole Tremiti, D.M. 14. Juli 1989). Pub. 131 war am 25.12.2026 nicht abrufbar (NGA 503), die Übernahme aus Abschn. 18.1 stammt aus dem Abgleich vom 08.12.2026. Belege in `research/belege-gargano-abstand-2026-12-25.yml`, Bericht `editorial/rechtsgrundlage-gargano-abstand-2026-12-25.md`. Keine Freigabe.
 
 ## Manuskript
 
@@ -49,9 +51,9 @@ Feuer sind nach dem Leuchtfeuerverzeichnis der NGA (Pub. 113, Ausgabe November 2
 
 Die Küsten des Gargano und der Tremiti bestehen aus senkrecht aus dem Meer steigenden Felsabschnitten mit Höhlen und Grotten, stellenweise von Felsen umgeben. Wegen Steinschlag und Felsstürzen sind vor gefährdeten Abschnitten Fahrt und Halten verboten. Die Capitaneria di porto Manfredonia regelt das durch Ordinanzen für einzelne Küstenabschnitte. Für die Steilküsten zwischen Chiusa dei Monaci und Gravaglione an der Südostseite des Gargano, im Band Apulien beschrieben, gilt ein Verbot von Fahrt, Halten und Ankern, Fischen, Baden und Tauchen bis zu einem Abstand vom Klippenfuß, der der doppelten Klippenhöhe entspricht (Ord. 12/2014, geändert durch Ord. 15/2014). Für die Abschnitte dieses Bands die geltenden Ordinanzen beim Hafenamt erfragen.
 
-### Meeresschutzgebiet Gargano
+### Nationalpark Gargano und Abstandsregel
 
-Das Promontorio del Gargano ist als Meeresschutzgebiet ausgewiesen. Fahrzeugen über 500 BRZ (Bruttoraumzahl) sind Fahrt, Ankern und Halten innerhalb von 2 sm vor der Küste verboten. Für Sportboote ist keine eigene Abstandsregel belegt; die örtlichen Behörden erteilen Auskunft.
+Das Promontorio del Gargano ist Nationalpark (Parco Nazionale del Gargano, gegründet mit D.P.R. vom 5. Juni 1995); vor den Isole Tremiti liegt das Meeresschutzgebiet Isole Tremiti. Für Nationalparks und die nationalen Meeres- und Küstenschutzgebiete nach den Gesetzen 979/1982 und 394/1991 verbietet ein Dekret des Infrastrukturministeriums vom 2. März 2012 Handelsschiffen, die Güter oder Fahrgäste befördern und über 500 BRZ (Bruttoraumzahl) messen, Fahrt, Ankern und Halten innerhalb von 2 sm vor den Außengrenzen des Schutzgebiets und in seinem Inneren. Für die äußere Zone kann die zuständige Hafenbehörde andere Abstände festlegen, etwa für die Zufahrt zu den Häfen. Sportboote trifft dieses Verbot nicht; im Meeresschutzgebiet Isole Tremiti gelten die Zonenregeln aus Abschnitt 2.1, sonst erteilen die Hafenämter Auskunft.
 
 ### Plattformen und Leitungen
 

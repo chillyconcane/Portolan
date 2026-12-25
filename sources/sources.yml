@@ -94,6 +94,49 @@ references:
     show_url: true
     attribution: 'Quelle: Gazzetta Ufficiale della Repubblica Italiana'
     version_date: '2010-04-07'
+- id: src-dm-2012-03-02-aree-sensibili
+  type: legislation
+  title: 'Decreto 2 marzo 2012: Disposizioni generali per limitare o vietare il transito delle navi mercantili per la protezione
+    di aree sensibili nel mare territoriale'
+  authority: Ministero delle Infrastrutture e dei Trasporti, di concerto con il Ministero dell’Ambiente e della Tutela del
+    Territorio e del Mare
+  issued:
+    date-parts:
+    - - 2012
+      - 3
+      - 2
+  URL: https://www.gazzettaufficiale.it/eli/id/2012/03/07/12A02657/sg
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Gazzetta Ufficiale, Serie generale Nr. 56 vom 07.03.2012, S. 39–41 (Akt 12A02657). Art. 1 Abs. 1 am 25. Dezember
+    2026 im amtlichen PDF der Ausgabe (https://www.gazzettaufficiale.it/eli/gu/2012/03/07/56/sg/pdf, SHA-256 beginnt mit 6567ed9578b8)
+    gelesen.
+  gw:
+    kind: norm
+    license: Amtliches Werk der Italienischen Republik
+    show_url: true
+    attribution: 'Quelle: Gazzetta Ufficiale della Repubblica Italiana'
+    version_date: '2012-03-07'
+- id: src-web-parcogargano-ente
+  type: webpage
+  title: 'Ente Parco Nazionale del Gargano: Decreto istitutivo, Fläche und Gemeinden'
+  author:
+  - literal: Ente Parco Nazionale del Gargano
+  URL: https://www.parcogargano.it/ente/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Amtliche Seite des Schutzgebiets, undatiert; D.P.R. 5. Juni 1995 als Gründungsdekret, 121.118 ha, 18 Gemeinden einschließlich
+    Isole Tremiti (Unterseite „Identikit Comuni“), am 25. Dezember 2026 gelesen.
+  gw:
+    kind: web
+    show_url: true
+    attribution: 'Quelle: Ente Parco Nazionale del Gargano'
 - id: src-web-torredelcerrano-zonazione
   type: webpage
   title: Delimitazione e Zonazione AMP
