@@ -24,6 +24,8 @@ Golf von Atalanti zwischen Kap Kerata und Kap Livanates; Insel Atalanti 125 m mi
 
 **Fakten Q6.2 24.12.2026:** Loutra Edipsou, Limni, Kammena Vourla, Oreoi: keine Betreiber- oder Behördenangaben zu Yachtliegeplätzen und Tiefen auffindbar; nach E11 als nicht belegt (Stand 12/2026) gekennzeichnet.
 
+**Ausbau 25.12.2026 (A13.3):** Gaidharos und Skala Livanates ergänzt. Belege: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.19, S. 238; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 16352, 16353, 16356; Abstand Skala Livanates aus den Feuerpositionen errechnet. Die Aussagenliste verortete Skala Livanates an der Ostseite der Bucht; nach den Positionen liegt es am Westufer nördlich der Insel Atalanti, so übernommen. Websuche zu Skala Livanates ohne Hafenangaben; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf von Atalanti
@@ -38,11 +40,11 @@ Die große, 125 m hohe Insel Atalanti liegt dicht vor dem Westufer der Bucht. Au
 
 ### Gaidharos
 
-Das Inselchen Gaidharos (Nisis Gaidharos) liegt im Südwestteil der Bucht und ist über einen Damm mit dem Ufer verbunden.
+Das Inselchen Gaidharos (Nisis Gaidharos) liegt im Südwestteil der Bucht und ist über einen Damm mit dem Ufer verbunden; an seiner Südostseite steht eine der alten Erzverladepiers. Es ist nicht zu verwechseln mit Kap Gaidharos und dem Inselchen Ktiponisi (Nisos Gaidharos) im Süden des nördlichen Euböischen Golfs (Abschnitt 1.1). Wassertiefen am Damm sind nicht belegt (Stand 12/2026).
 
 ### Skala Livanates
 
-Skala Livanates nahe Kap Livanates zeigt Fl.G 3 s, 7 m, 3 sm (Stand 2025).
+Skala Livanates liegt am Westufer der Bucht, rund 1,9 sm nordwestlich des Feuers auf der Insel Atalanti und nahe Kap Livanates, der nordwestlichen Einfahrtsspitze der Bucht. Ein Gittermast mit grünem Band zeigt dort Fl.G 3 s, 7 m, 3 sm (38°42,4′N 23°03,8′E, Stand 2025). Hafenanlagen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 ### Kap Arkitsa
 

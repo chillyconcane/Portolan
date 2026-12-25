@@ -22,6 +22,8 @@ Gardiki mit Ankerplatz auf 26 bis 33 m; Glyfa auf 26 m nahe dem Buchtkopf; Agios
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 15.23, S. 239–240. Feuer Pub. 113 (Nov. 2025) Nr. 16416, 16417; Pegadi (Nr. 16421, 39°02,1′N) liegt außerhalb des Kanals, nicht aufgenommen. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A13.3):** Glyfa und Neos Pyrgos ergänzt. Belege: Pub. 132 (2026, `src-nga-pub132-2026`) Abschn. 15.23 und 15.24, S. 239–240; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 16410, 16412, 16416, 16417; Abstände aus den Feuerpositionen errechnet. Neos Pyrgos ist in Pub. 132 nicht beschrieben, Websuche ohne Hafenangaben; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
 ## Manuskript
 
 ### Gardiki
@@ -30,7 +32,7 @@ Die Bucht Gardiki (Ormos Gardhikiou) öffnet sich 2,7 sm nordnordöstlich von Ka
 
 ### Glyfa
 
-Die Bucht Glyfa (Ormos Glifas) liegt dicht westlich von Kap Agios Sostis und bietet Ankergrund auf 26 m nahe dem Buchtkopf.
+Die Bucht Glyfa (Ormos Glifas) liegt dicht westlich von Kap Agios Sostis und bietet Ankergrund auf 26 m nahe dem Buchtkopf. Vom Kap führt ein Seekabel nach Südost über den Kanal; in seiner Nähe ist Ankern und Fischen verboten. Wie gut die Bucht gegen Wind schützt, ist nicht belegt (Stand 12/2026).
 
 ### Agios Nikolaos
 
@@ -42,4 +44,4 @@ Die Bucht Oreoi (Ormos Oreon) öffnet sich östlich von Kap Nisiotissa, 2,8 sm �
 
 ### Neos Pyrgos
 
-Der Molenkopf von Neos Pyrgos westlich von Oreoi zeigt Fl.G 3 s, 7 m, 3 sm (Stand 2025).
+Neos Pyrgos liegt westlich von Oreoi, rund 1 sm westsüdwestlich der Nordpier von Skala Oreon. Sein Molenkopf zeigt von einem rund 6 m hohen Gittermast Fl.G 3 s, 7 m, 3 sm (38°56,4′N 23°04,1′E, Stand 2025). Rund 1,2 sm nordwestlich liegt das befeuerte Riff Ifalos Oreon (Abschnitt 5.1). Hafen, Tiefen und Liegeplätze von Neos Pyrgos sind nicht belegt (Stand 12/2026).
