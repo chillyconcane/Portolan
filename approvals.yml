@@ -34,3 +34,59 @@ entries:
   by: chillyconcane
   commit: 6e12a06f62c3910a72732c3b9bc85f7996e56cec
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:58:22+00:00'
+  by: chat
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  note: content_sha256=dd51fb09ee224ee44fc10e23ab9d50981593f7efe10725082131d62a7ff28f10
+- kind: chapter
+  id: ch-01-scilla
+  action: granted
+  at: '2026-12-25T16:58:22+00:00'
+  by: chat
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:58:22+00:00'
+  by: chat
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  note: content_sha256=4f83d05deee89ea954c51b123a49aa8c36d62cfb069e0bbfa0d497898c722348
+- kind: section
+  id: sec-02-02-reggio-calabria-und-pentimele
+  action: granted
+  at: '2026-12-25T16:58:22+00:00'
+  by: chat
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  note: content_sha256=b4dedb69caf59cba900adf9650cd68111503fdcc83cbac680f61ffaaf1423719
+- kind: chapter
+  id: ch-02-villa-san-giovanni-und-reggio-calabria
+  action: granted
+  at: '2026-12-25T16:58:22+00:00'
+  by: chat
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T16:58:22+00:00'
+  by: chat
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  note: content_sha256=dc22699958d8de3ef5d3d5378d2cb693cee41396d3ad42a9641347ea37c87c8f
+- kind: section
+  id: sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  action: granted
+  at: '2026-12-25T16:58:22+00:00'
+  by: chat
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  note: content_sha256=bb39485c61768f03d09b864591085635d86cfde4a294813e678a94129b3d34b2
+- kind: chapter
+  id: ch-03-von-capo-dell-armi-bis-capo-spartivento
+  action: granted
+  at: '2026-12-25T16:58:22+00:00'
+  by: chat
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

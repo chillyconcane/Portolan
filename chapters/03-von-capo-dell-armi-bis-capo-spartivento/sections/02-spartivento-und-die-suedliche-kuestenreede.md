@@ -2,11 +2,11 @@
 id: sec-03-02-spartivento-und-die-suedliche-kuestenreede
 number: '3.2'
 title: Torre Mozza und Capo Spartivento
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Torre Mozza und Capo Spartivento
 

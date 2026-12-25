@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Kalabrische Seite der Straße von Messina: Kapitel 1 – Scilla; Kapitel 2 – Villa San Giovanni und Reggio Calabria; Kapitel 3 – Von Capo dell''Armi bis Capo Spartivento. Der Band begleitet die Planung.'
-  description: 'Kalabrische Seite der Straße von Messina: Kapitel 1 – Scilla; Kapitel 2 – Villa San Giovanni und Reggio Calabria; Kapitel 3 – Von Capo dell''Armi bis Capo Spartivento. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und Wetterlagen, Strom, Seezeichen, Formalitäten und örtlichen Regeln. Er ergänzt die Reviergrundlagen und die weiteren Bände der Serie. Tiefen, Seezeichen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
+  description: 'Der Band beschreibt die Ostseite der Straße von Messina von Palmi und Bagnara Calabra bis zur Südspitze Kalabriens. Er führt über Scilla und Capo Paci an den Nordeingang der Meerenge mit Verkehrstrennung, Messina Traffic und Strom, nach Villa San Giovanni und Reggio Calabria mit Hafenregeln und der Rada di Pentimele und an der Südküste über Capo dell''Armi und Saline bis Capo Spartivento. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn an der Küste von Latium, Kampanien oder Kalabrien selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Scilla
     path: chapters/01-scilla
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Villa San Giovanni und Reggio Calabria
     path: chapters/02-villa-san-giovanni-und-reggio-calabria
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Von Capo dell'Armi bis Capo Spartivento
     path: chapters/03-von-capo-dell-armi-bis-capo-spartivento
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

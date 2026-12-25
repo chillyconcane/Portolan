@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Villa San Giovanni
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Villa San Giovanni
 
@@ -55,7 +55,3 @@ Der südsetzende Strom der Meerenge drückt manchmal gegen die Mole und in den H
 ### Catona und Gallico
 
 Acciarello dicht südlich von Villa San Giovanni wirkt wie eine Fortsetzung der Stadt. Catona, 2 sm südlich, überragt eine Kirche mit gelbem Glockenturm und Pyramidenspitze; dicht südlich steht die Kirche San Francesco mit rotem Dach und fünf Spitzen auf dem Glockenturm. Gallico, 1 sm südlich von Catona, zieht sich als lange Häuserreihe am Strand hin, dahinter eine Kirche mit rotem Dach. Vor Gallico liegt man nur bei mäßigem Wind; der Platz ist nicht zu empfehlen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

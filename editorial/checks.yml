@@ -52,3 +52,63 @@ checks:
   report: editorial/lektorat-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-messina-2026-12-11.md
   note: 'Schlusskorrektur 11.12.2026: Abschnitts-, Kapitel- und Buchebene geprüft; zwei Hinweise offen. Stempel aus der Initialisierung (1. Lauf, Umfang book); zählt nicht als Lektorat (Entscheidung K1, 23.12.2026).'
   notes: 2
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-reggio-calabria-und-pentimele
+  - sec-03-01-ueberblick
+  - sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  digests:
+    sec-01-01-ueberblick: sha256:dd51fb09ee224ee4
+    sec-02-01-ueberblick: sha256:4f83d05deee89ea9
+    sec-02-02-reggio-calabria-und-pentimele: sha256:b4dedb69caf59cba
+    sec-03-01-ueberblick: sha256:dc22699958d8de3e
+    sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:bb39485c61768f03
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-reggio-calabria-und-pentimele
+  - sec-03-01-ueberblick
+  - sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  digests:
+    sec-01-01-ueberblick: sha256:dd51fb09ee224ee4
+    sec-02-01-ueberblick: sha256:4f83d05deee89ea9
+    sec-02-02-reggio-calabria-und-pentimele: sha256:b4dedb69caf59cba
+    sec-03-01-ueberblick: sha256:dc22699958d8de3e
+    sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:bb39485c61768f03
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-reggio-calabria-und-pentimele
+  - sec-03-01-ueberblick
+  - sec-03-02-spartivento-und-die-suedliche-kuestenreede
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: 5a6db9892638a5fa1cdd12e95a9d38873c1c647c
+  digests:
+    sec-01-01-ueberblick: sha256:dd51fb09ee224ee4
+    sec-02-01-ueberblick: sha256:4f83d05deee89ea9
+    sec-02-02-reggio-calabria-und-pentimele: sha256:b4dedb69caf59cba
+    sec-03-01-ueberblick: sha256:dc22699958d8de3e
+    sec-03-02-spartivento-und-die-suedliche-kuestenreede: sha256:bb39485c61768f03
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
