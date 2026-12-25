@@ -135,7 +135,8 @@ befunde:
     Brainstorming-Ergebnisse“ mit dem Vermerk „Übertragung als ungeprüfter Manuskriptentwurf“ und Initialisierungs-
     und Q4.2-Notizen.
   richtung: Vor dem Abschluss entscheiden, was als interner Block bleibt und was aus dem Buchtext entfällt (.4/.5).
-  status: offen
+  status: entschieden
+  neu: 'A.4 25.12.2026: Die Kopfblöcke stehen vor „## Manuskript“, sind interne Arbeitsblöcke und gehen nicht in den Buchtext; sie bleiben als Arbeitsnachweis stehen.'
   quelle: alle Abschnitte
 - id: b-013
   abschnitt: book

@@ -2,11 +2,11 @@
 id: sec-04-02-ankerverbote-und-schutzflaechen
 number: '4.2'
 title: Ankerverbote und Schutzflächen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Ankerverbote und Schutzflächen
 

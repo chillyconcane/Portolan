@@ -2,11 +2,11 @@
 id: sec-02-02-schleuse-und-aussenbereich
 number: '2.2'
 title: Schleuse und Théy de la Gracieuse
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Schleuse und Théy de la Gracieuse
 
@@ -34,6 +34,11 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 Am Westende verbindet eine Schleuse den Kanal mit der Rhône. Sie ist 135 m lang und hat 19 m nutzbare Breite, an den Seiten 5,5 m und in der Mitte 6,9 m Wassertiefe. Die Schleuse liegt im Bereich der Verkehrsüberwachung Marseille-Fos; man hört UKW-Kanal 12 mit.
 
+#### Betrieb der Schleuse (Stand 12/2026)
+
+Die Schleuse ist auf UKW-Kanal 19 und unter Tel. +33 4 42 86 02 04 erreichbar. Handelsschiffe schleust man das ganze Jahr täglich von 5 bis 21 Uhr. Sportboote werden zusammen mit einem Handelsschiff geschleust oder nach einem festen Fahrplan; die Schifffahrtsmitteilung (Avis à la batellerie) von 2016 nennt für die Rhône-Seite die Öffnung um 6.00, 8.15, 11.50, 16.15 und 18.45 Uhr und für die Meerseite um 6.20, 8.45, 12.30, 16.45 und 19.15 Uhr. Ob dieser Fahrplan heute noch gilt, ist nicht belegt (Stand 12/2026); das Hafenbüro nennt die gültigen Zeiten. An den Toren zeigen zwei feste rote Lichter, dass die Schleuse geschlossen ist; ein rotes und ein grünes Licht bedeuten, dass sie sich öffnet, zwei grüne Lichter erlauben die Einfahrt.
+(Avis à la batellerie „Le Rhône, le Canal de Barcarin et le Canal d'Arles à Bouc“ (2016); Hafenführer Figaro Nautisme, Abruf 24.12.2026.)
+
 ### Théy de la Gracieuse
 
 Die niedrige Bank an der Ostseite der Rhône-Mündung reicht 4,5 sm nach Nordost. Dicht an ihrem Ufer liegen mehrere gestrandete Wracks. Die Barre vor der Rhône-Mündung schiebt sich jährlich um etwa 50 m seewärts vor. Vor dem Nordende der Bank wurde 1987 weniger Wasser gemeldet, als die Karte zeigt.
@@ -43,8 +48,3 @@ Leuchttonnen etwa 0,5 sm nördlich, 1,2 sm südsüdöstlich und 2,5 sm südlich 
 #### Feuer
 
 Feuer (alle Stand 2025): Balancelle VQ(3)W 5 s, Feuerhöhe 4 m, Tragweite 4 sm, Ost-Kardinalbake; Annibal Est Q(2)W 10 s, Feuerhöhe 7 m, Tragweite 3 sm, im Feuerverzeichnis als Ost-Kardinalbake geführt. Für ein Ost-Kardinalzeichen wäre die Kennung Q(3) zu erwarten; welche Kennung die Bake zeigt, ist nicht belegt (Stand 12/2026), maßgeblich ist die aktuelle Seekarte.
-
-#### Betrieb der Schleuse (Stand 12/2026)
-
-Die Schleuse ist auf UKW-Kanal 19 und unter Tel. +33 4 42 86 02 04 erreichbar. Handelsschiffe schleust man das ganze Jahr täglich von 5 bis 21 Uhr. Sportboote werden zusammen mit einem Handelsschiff geschleust oder nach einem festen Fahrplan; die Schifffahrtsmitteilung (Avis à la batellerie) von 2016 nennt für die Rhône-Seite die Öffnung um 6.00, 8.15, 11.50, 16.15 und 18.45 Uhr und für die Meerseite um 6.20, 8.45, 12.30, 16.45 und 19.15 Uhr. Ob dieser Fahrplan heute noch gilt, ist nicht belegt (Stand 12/2026); das Hafenbüro nennt die gültigen Zeiten. An den Toren zeigen zwei feste rote Lichter, dass die Schleuse geschlossen ist; ein rotes und ein grünes Licht bedeuten, dass sie sich öffnet, zwei grüne Lichter erlauben die Einfahrt.
-(Avis à la batellerie „Le Rhône, le Canal de Barcarin et le Canal d'Arles à Bouc“ (2016); Hafenführer Figaro Nautisme, Abruf 24.12.2026.)

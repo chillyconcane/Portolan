@@ -2,11 +2,11 @@
 id: sec-03-02-port-de-bouc-und-caronte
 number: '3.2'
 title: Port-de-Bouc, Caronte und Étang de Berre
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Port-de-Bouc, Caronte und Étang de Berre
 
@@ -57,7 +57,7 @@ Feuer (alle Stand 2025): Turm des Fort de Bouc Oc(2)WRG 6 s, Feuerhöhe 30 m, Tr
 
 ### Canal de Caronte und Martigues
 
-Der Kanal führt vom Golfe de Fos zum Étang de Berre. An seiner Nordseite nahe der Osteinfahrt liegt in Martigues ein kleiner Hafen für Yachten und Fischereifahrzeuge. Fahrzeuge über 6000 BRZ fahren nur bei Tag durch.
+Der Kanal führt vom Golfe de Fos zum Étang de Berre. An seiner Nordseite nahe der Osteinfahrt liegt in Martigues ein kleiner Hafen für Yachten und Fischereifahrzeuge. Fahrzeuge ab 6000 BRZ fahren nur bei Tag durch.
 
 #### Brücken
 

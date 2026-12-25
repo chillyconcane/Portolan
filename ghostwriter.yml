@@ -84,7 +84,7 @@ structure:
     public: true
     title: Saintes-Maries-de-la-Mer und die Rhône-Mündungen
     path: chapters/01-saintes-maries-de-la-mer-und-die-rhone-muendungen
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Port-Saint-Louis-du-Rhône
     path: chapters/02-port-saint-louis-du-rhone
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Golfe de Fos und Port-de-Bouc
     path: chapters/03-golfe-de-fos-und-port-de-bouc
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Die Côte Bleue
     path: chapters/04-die-cote-bleue
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
