@@ -207,3 +207,120 @@ checks:
     sec-05-03-einreise-und-papiere: sha256:173fe7f94d557f30
   report: editorial/lektorat-umsetzung-q2-4-2026-12-24.md
   note: 'Q2.4: Nachprüfung nach Zusammenführen der Doppelung (vorübergehende Verwendung).'
+- id: pr-011
+  kind: structure
+  scope:
+  - sec-02-04-wind-bei-ajaccio
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-02-04-wind-bei-ajaccio: sha256:35a2e6da8d6bf707
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-012
+  kind: language
+  scope:
+  - sec-02-04-wind-bei-ajaccio
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-02-04-wind-bei-ajaccio: sha256:35a2e6da8d6bf707
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-013
+  kind: proofreading
+  scope:
+  - sec-02-04-wind-bei-ajaccio
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-02-04-wind-bei-ajaccio: sha256:35a2e6da8d6bf707
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-014
+  kind: structure
+  scope:
+  - sec-03-01-gezeiten-und-wasserstand
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-03-01-gezeiten-und-wasserstand: sha256:599bf2b5538cb9a6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-015
+  kind: language
+  scope:
+  - sec-03-01-gezeiten-und-wasserstand
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-03-01-gezeiten-und-wasserstand: sha256:599bf2b5538cb9a6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-016
+  kind: proofreading
+  scope:
+  - sec-03-01-gezeiten-und-wasserstand
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-03-01-gezeiten-und-wasserstand: sha256:599bf2b5538cb9a6
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-017
+  kind: structure
+  scope:
+  - sec-05-02-was-die-vorlage-regelt
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-05-02-was-die-vorlage-regelt: sha256:d0fed5e660815e67
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-018
+  kind: language
+  scope:
+  - sec-05-02-was-die-vorlage-regelt
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-05-02-was-die-vorlage-regelt: sha256:d0fed5e660815e67
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-019
+  kind: proofreading
+  scope:
+  - sec-05-02-was-die-vorlage-regelt
+  date: '2026-12-25'
+  result: passed
+  time: '20:31'
+  commit: e728c12af17aa464600516e4e28accd3728d57d8
+  digests:
+    sec-05-02-was-die-vorlage-regelt: sha256:d0fed5e660815e67
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
