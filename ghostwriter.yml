@@ -7,7 +7,7 @@ project:
   author: ''
   language: de
   translations_planned: []
-  description_short: 'Costa Smeralda und Gallura: Kapitel 1 – Porto Cervo; Kapitel 2 – Cala di Volpe und Porto Rotondo; Kapitel 3 – Golfo Aranci; Kapitel 4 – Olbia; Kapitel 5 – Tavolara und Capo Coda Cavallo; Kapitel 6 –.'
+  description_short: 'Nordostküste Sardiniens von Capo Ferro bis La Caletta: Porto Cervo, Golfo di Congianus mit Porto Rotondo, Golfo Aranci, Olbia, Meeresschutzgebiet Tavolara und San Teodoro.'
   description: 'Der Band beschreibt die Nordostküste Sardiniens von Capo Ferro bis La Caletta. Er führt durch Porto Cervo und den Golfo Pevero, die Inseln und Yachthäfen im Golfo di Congianus mit Cala di Volpe, Portisco und Porto Rotondo, den Fährhafen Golfo Aranci, die Zufahrt nach Olbia mit Verkehrstrennung, Lotsen und Verkehrsdienst, das Meeresschutzgebiet Tavolara Punta Coda Cavallo mit seinen Ankerregeln und die flachere Küste bei San Teodoro, Posada und La Caletta. Feuer, Tiefen und Regeln sind mit Stand versehen; veränderliche Angaben sind vor der Fahrt zu prüfen.'
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
@@ -84,7 +84,7 @@ structure:
     public: true
     title: Porto Cervo
     path: chapters/01-porto-cervo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Cala di Volpe und Porto Rotondo
     path: chapters/02-cala-di-volpe-und-porto-rotondo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Golfo Aranci
     path: chapters/03-golfo-aranci
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Olbia
     path: chapters/04-olbia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -124,7 +124,7 @@ structure:
     public: true
     title: Tavolara und Capo Coda Cavallo
     path: chapters/05-tavolara-und-capo-coda-cavallo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -134,7 +134,7 @@ structure:
     public: true
     title: San Teodoro und La Caletta
     path: chapters/06-san-teodoro-und-la-caletta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
