@@ -1,0 +1,63 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-finiki-tristomo-und-saria
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  date: '2026-12-25'
+  result: passed
+  time: '16:58'
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  digests:
+    sec-01-01-ueberblick: sha256:417e9f8062556e30
+    sec-01-02-finiki-tristomo-und-saria: sha256:1e30f97f94a053b9
+    sec-02-01-ueberblick: sha256:63345fbc608cd558
+    sec-03-01-ueberblick: sha256:3632bccbc77d9e79
+    sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge: sha256:a4fbc1900a1e3a6a
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-finiki-tristomo-und-saria
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  date: '2026-12-25'
+  result: passed
+  time: '16:59'
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  digests:
+    sec-01-01-ueberblick: sha256:417e9f8062556e30
+    sec-01-02-finiki-tristomo-und-saria: sha256:1e30f97f94a053b9
+    sec-02-01-ueberblick: sha256:63345fbc608cd558
+    sec-03-01-ueberblick: sha256:3632bccbc77d9e79
+    sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge: sha256:a4fbc1900a1e3a6a
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-finiki-tristomo-und-saria
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
+  date: '2026-12-25'
+  result: passed
+  time: '16:59'
+  commit: 628c55f8f0e7f8a1f8b0f0a11f7bdcd48f5a7fcd
+  digests:
+    sec-01-01-ueberblick: sha256:417e9f8062556e30
+    sec-01-02-finiki-tristomo-und-saria: sha256:1e30f97f94a053b9
+    sec-02-01-ueberblick: sha256:63345fbc608cd558
+    sec-03-01-ueberblick: sha256:3632bccbc77d9e79
+    sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge: sha256:a4fbc1900a1e3a6a
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

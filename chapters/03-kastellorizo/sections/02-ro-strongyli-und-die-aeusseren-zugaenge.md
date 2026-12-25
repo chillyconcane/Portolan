@@ -2,11 +2,11 @@
 id: sec-03-02-ro-strongyli-und-die-aeusseren-zugaenge
 number: '3.2'
 title: Ro, Strongyli und die äußeren Zugänge
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Ro, Strongyli und die äußeren Zugänge
 

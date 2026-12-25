@@ -2,11 +2,11 @@
 id: sec-01-02-finiki-tristomo-und-saria
 number: '1.2'
 title: Finiki, Tristomo und Saria
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Finiki, Tristomo und Saria
 
