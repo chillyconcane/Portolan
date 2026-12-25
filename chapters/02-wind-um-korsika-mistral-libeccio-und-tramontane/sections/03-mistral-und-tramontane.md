@@ -2,11 +2,11 @@
 id: sec-02-03-mistral-und-tramontane
 number: '2.3'
 title: Mistral und Tramontane
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Mistral und Tramontane

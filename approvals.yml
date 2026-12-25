@@ -558,3 +558,66 @@ entries:
   by: claude
   commit: 00e2cee7411b52361134b6fb675bb298ffc864e9
   note: 'A10.3 Korsika: Abschnitt 3.1 ausgebaut, Kapitelfreigabe zurückgenommen'
+- kind: section
+  id: sec-02-03-mistral-und-tramontane
+  action: granted
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: content_sha256=df0e4a86faa165faad9ac90c43fdddfed3fd00a27d3198dfcffcf9702c490efb
+- kind: section
+  id: sec-02-04-wind-bei-ajaccio
+  action: granted
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: content_sha256=35a2e6da8d6bf707d2d40898901a92560d605b6c2ba033cdc7b1a256834e1ac9
+- kind: chapter
+  id: ch-02-wind-um-korsika-mistral-libeccio-und-tramontane
+  action: granted
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-gezeiten-und-wasserstand
+  action: granted
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: content_sha256=599bf2b5538cb9a6a9595dc3f5db7277444d29898c4b361e2e1e5da286211948
+- kind: chapter
+  id: ch-03-stroemung-und-seegang
+  action: granted
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-02-was-die-vorlage-regelt
+  action: revoked
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: 'A.4 Korsika: Text geändert (BRZ „ab“), Freigabe zurückgenommen und nach Nachprüfung neu erteilt'
+- kind: section
+  id: sec-05-02-was-die-vorlage-regelt
+  action: granted
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: content_sha256=d0fed5e660815e67187aa151149ff021fd0a4b0e1832b54a7415568ef48d1da2
+- kind: section
+  id: sec-05-03-einreise-und-papiere
+  action: granted
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: content_sha256=173fe7f94d557f30d6791447b06a018a834e9541cd7a6e072107dd68f8e31340
+- kind: chapter
+  id: ch-05-formalitaeten-in-frankreich
+  action: granted
+  at: '2026-12-25T20:31:30+00:00'
+  by: chat
+  commit: dca75ab4e259b69061a12bcbda0f6d1aab6d27f3
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
