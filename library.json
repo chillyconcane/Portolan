@@ -822,6 +822,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-25T08:22:30Z",
       "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
       "editions": [],
