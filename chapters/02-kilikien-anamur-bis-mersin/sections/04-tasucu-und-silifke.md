@@ -2,11 +2,11 @@
 id: sec-02-04-tasucu-und-silifke
 number: '2.4'
 title: "Taşucu und Silifke"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Taşucu und Silifke
 

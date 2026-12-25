@@ -2,11 +2,11 @@
 id: sec-03-05-arsuz
 number: '3.5'
 title: "Arsuz"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.5 Arsuz
 

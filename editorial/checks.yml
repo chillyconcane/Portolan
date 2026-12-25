@@ -1,0 +1,126 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-side-und-manavgat
+  - sec-01-03-alanya
+  - sec-01-04-gazipasa
+  - sec-02-01-ueberblick
+  - sec-02-02-anamur-und-bozyazi
+  - sec-02-03-aydincik-und-soguksu
+  - sec-02-04-tasucu-und-silifke
+  - sec-02-05-kizkalesi-und-erdemli
+  - sec-02-06-mersin
+  - sec-03-01-ueberblick
+  - sec-03-02-karatas
+  - sec-03-03-yumurtalik
+  - sec-03-04-iskenderun
+  - sec-03-05-arsuz
+  date: '2026-12-25'
+  result: passed
+  time: '15:25'
+  commit: 5ecc19904513d5f436d265bd902b1de9cb9cd8c1
+  digests:
+    sec-01-01-ueberblick: sha256:90ffc5caff9a0d76
+    sec-01-02-side-und-manavgat: sha256:d9c501ce314f57db
+    sec-01-03-alanya: sha256:fc195feffad9dd79
+    sec-01-04-gazipasa: sha256:84b93bdb4a2f63b2
+    sec-02-01-ueberblick: sha256:619fbe653837b63b
+    sec-02-02-anamur-und-bozyazi: sha256:0f0ccb1611064cc2
+    sec-02-03-aydincik-und-soguksu: sha256:a831521edb554278
+    sec-02-04-tasucu-und-silifke: sha256:b441400a333eaaca
+    sec-02-05-kizkalesi-und-erdemli: sha256:fd7b6b100bca509a
+    sec-02-06-mersin: sha256:c8ce79de58393488
+    sec-03-01-ueberblick: sha256:2375fe871b57abc5
+    sec-03-02-karatas: sha256:792165c8d8e305d0
+    sec-03-03-yumurtalik: sha256:80a6fb163123fb4c
+    sec-03-04-iskenderun: sha256:ccb10d683962244e
+    sec-03-05-arsuz: sha256:4340b0efd912ecd4
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-side-und-manavgat
+  - sec-01-03-alanya
+  - sec-01-04-gazipasa
+  - sec-02-01-ueberblick
+  - sec-02-02-anamur-und-bozyazi
+  - sec-02-03-aydincik-und-soguksu
+  - sec-02-04-tasucu-und-silifke
+  - sec-02-05-kizkalesi-und-erdemli
+  - sec-02-06-mersin
+  - sec-03-01-ueberblick
+  - sec-03-02-karatas
+  - sec-03-03-yumurtalik
+  - sec-03-04-iskenderun
+  - sec-03-05-arsuz
+  date: '2026-12-25'
+  result: passed
+  time: '15:25'
+  commit: 5ecc19904513d5f436d265bd902b1de9cb9cd8c1
+  digests:
+    sec-01-01-ueberblick: sha256:90ffc5caff9a0d76
+    sec-01-02-side-und-manavgat: sha256:d9c501ce314f57db
+    sec-01-03-alanya: sha256:fc195feffad9dd79
+    sec-01-04-gazipasa: sha256:84b93bdb4a2f63b2
+    sec-02-01-ueberblick: sha256:619fbe653837b63b
+    sec-02-02-anamur-und-bozyazi: sha256:0f0ccb1611064cc2
+    sec-02-03-aydincik-und-soguksu: sha256:a831521edb554278
+    sec-02-04-tasucu-und-silifke: sha256:b441400a333eaaca
+    sec-02-05-kizkalesi-und-erdemli: sha256:fd7b6b100bca509a
+    sec-02-06-mersin: sha256:c8ce79de58393488
+    sec-03-01-ueberblick: sha256:2375fe871b57abc5
+    sec-03-02-karatas: sha256:792165c8d8e305d0
+    sec-03-03-yumurtalik: sha256:80a6fb163123fb4c
+    sec-03-04-iskenderun: sha256:ccb10d683962244e
+    sec-03-05-arsuz: sha256:4340b0efd912ecd4
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-side-und-manavgat
+  - sec-01-03-alanya
+  - sec-01-04-gazipasa
+  - sec-02-01-ueberblick
+  - sec-02-02-anamur-und-bozyazi
+  - sec-02-03-aydincik-und-soguksu
+  - sec-02-04-tasucu-und-silifke
+  - sec-02-05-kizkalesi-und-erdemli
+  - sec-02-06-mersin
+  - sec-03-01-ueberblick
+  - sec-03-02-karatas
+  - sec-03-03-yumurtalik
+  - sec-03-04-iskenderun
+  - sec-03-05-arsuz
+  date: '2026-12-25'
+  result: passed
+  time: '15:25'
+  commit: 5ecc19904513d5f436d265bd902b1de9cb9cd8c1
+  digests:
+    sec-01-01-ueberblick: sha256:90ffc5caff9a0d76
+    sec-01-02-side-und-manavgat: sha256:d9c501ce314f57db
+    sec-01-03-alanya: sha256:fc195feffad9dd79
+    sec-01-04-gazipasa: sha256:84b93bdb4a2f63b2
+    sec-02-01-ueberblick: sha256:619fbe653837b63b
+    sec-02-02-anamur-und-bozyazi: sha256:0f0ccb1611064cc2
+    sec-02-03-aydincik-und-soguksu: sha256:a831521edb554278
+    sec-02-04-tasucu-und-silifke: sha256:b441400a333eaaca
+    sec-02-05-kizkalesi-und-erdemli: sha256:fd7b6b100bca509a
+    sec-02-06-mersin: sha256:c8ce79de58393488
+    sec-03-01-ueberblick: sha256:2375fe871b57abc5
+    sec-03-02-karatas: sha256:792165c8d8e305d0
+    sec-03-03-yumurtalik: sha256:80a6fb163123fb4c
+    sec-03-04-iskenderun: sha256:ccb10d683962244e
+    sec-03-05-arsuz: sha256:4340b0efd912ecd4
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

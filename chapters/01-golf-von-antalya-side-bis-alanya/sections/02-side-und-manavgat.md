@@ -2,11 +2,11 @@
 id: sec-01-02-side-und-manavgat
 number: '1.2'
 title: "Side und Manavgat"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Side und Manavgat
 

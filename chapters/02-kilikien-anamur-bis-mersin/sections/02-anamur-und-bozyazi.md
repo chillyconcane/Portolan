@@ -2,11 +2,11 @@
 id: sec-02-02-anamur-und-bozyazi
 number: '2.2'
 title: "Anamur und Bozyazı"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Anamur und Bozyazı
 

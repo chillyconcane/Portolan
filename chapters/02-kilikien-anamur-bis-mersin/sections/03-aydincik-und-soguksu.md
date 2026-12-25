@@ -2,11 +2,11 @@
 id: sec-02-03-aydincik-und-soguksu
 number: '2.3'
 title: "Aydıncık und Soğuksu Limanı"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Aydıncık und Soğuksu Limanı
 

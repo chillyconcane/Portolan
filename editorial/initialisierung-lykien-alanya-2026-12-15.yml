@@ -6,28 +6,32 @@ befunde:
   schweregrad: wesentlich
   befund: Marina Alanya ohne Liegeplätze, Tiefen und Funk; Quelle beschreibt nur den Passagier- und Fischerhafen.
   richtung: Im Nachlauf Marina Alanya (Liegeplätze, Tiefen, UKW, Versorgung) aus Hafen- oder Revierquelle ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Marina Alanya nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-002
   abschnitt: sec-01-04-gazipasa
   art: fakt
   schweregrad: wesentlich
   befund: Side, Manavgat und Gazipaşa ohne Hafen-, Marina- und Ankerangaben.
   richtung: Im Nachlauf Häfen Side und Manavgat sowie Marina Gazipaşa mit Tiefen und Liegeplätzen ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Side, Manavgat, Gazipaşa: Hafen, Marina, Anker nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-003
   abschnitt: sec-02-05-kizkalesi-und-erdemli
   art: fakt
   schweregrad: wesentlich
   befund: Fischerhäfen Anamur, Bozyazı, Kızkalesi und Erdemli ohne Tiefen und Liegeplätze.
   richtung: Im Nachlauf die Fischerhäfen der kilikischen Küste für Yachten prüfen und ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Fischerhäfen Anamur, Bozyazı, Kızkalesi, Erdemli nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-004
   abschnitt: sec-02-06-mersin
   art: fakt
   schweregrad: wesentlich
   befund: Yachtliegeplätze in Mersin, İskenderun und Karataş nicht beschrieben (u. a. Marina Mersin).
   richtung: Im Nachlauf Marina Mersin und Yachtplätze İskenderun/Karataş mit Funk, Tiefen und Einklarierung ergänzen.
-  status: offen
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Yachtliegeplätze Mersin, İskenderun, Karataş nicht belegt (Pub. 132, Pub. 113), im Text nach E11 als „nicht belegt (Stand 12/2026)“ gekennzeichnet.'
 - id: b-005
   abschnitt: sec-02-06-mersin
   art: fakt

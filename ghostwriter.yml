@@ -100,7 +100,7 @@ structure:
     public: true
     title: "Golf von Antalya: Side bis Alanya"
     path: chapters/01-golf-von-antalya-side-bis-alanya
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: "Kilikien: Anamur bis Mersin"
     path: chapters/02-kilikien-anamur-bis-mersin
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -152,7 +152,7 @@ structure:
     public: true
     title: "Golf von İskenderun"
     path: chapters/03-golf-von-iskenderun
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false

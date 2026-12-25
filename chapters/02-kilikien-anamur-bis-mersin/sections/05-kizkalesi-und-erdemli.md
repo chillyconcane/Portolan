@@ -2,11 +2,11 @@
 id: sec-02-05-kizkalesi-und-erdemli
 number: '2.5'
 title: "Kızkalesi und Erdemli"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Kızkalesi und Erdemli
 
