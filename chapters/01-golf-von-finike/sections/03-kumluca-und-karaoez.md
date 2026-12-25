@@ -28,7 +28,7 @@ Kleiner Einschnitt von Karaöz an der Ostseite des Golfs von Finike, amtlich nic
 
 ### Karaöz
 
-An der Ostseite des Golfs von Finike, unter dem Vorsprung des Yardımcı Burnu, liegt der kleine Einschnitt von Karaöz, ein Küstenort im Ortsteil Mavikent. Das amtliche Seehandbuch übergeht ihn; Position, Tiefen, Ankergrund und Anleger sind nirgends verzeichnet. Die nächste Befeuerung ist das Feuer am Yardımcı Burnu (Abschnitt 2.1).
+An der Ostseite des Golfs von Finike, nahe dem Yardımcı Burnu, liegt nach Ortskenntnis der kleine Einschnitt von Karaöz, ein Küstenort im Ortsteil Mavikent. Die Zuordnung zum Einschnitt an der Ostseite sowie Position, Tiefen, Ankergrund und Anleger sind nicht belegt (Stand 12/2026). Die nächste Befeuerung ist das Feuer am Yardımcı Burnu (Abschnitt 2.1).
 
 Nach Angaben der Akdeniz-Universität (nicht amtlich) liegt 3 bis 4 km weiter in Richtung Gelidonya der Korsan Koyu, das antike Melanippe: eine geschützte Naturbucht, deren Zugang sich zwischen zwei Felskuppen auf etwa 25 m verengt. Tiefen und Grund lotet man dort selbst.
 

@@ -32,4 +32,4 @@ Der Yardımcı Burnu (Taşlık Burnu, 36°13′N 30°24′E), die westliche Eing
 
 ### Suluada
 
-Suluada (36°14′N 30°29′E), eine raue, kahle, 165 m hohe Insel, liegt 1,2 sm vor der Küste, 3,6 sm südlich des Küçükçavuş Burnu, und ist von Riffen umgeben. Ein natürlicher Felsbogen durch die Insel lässt sich mit Booten durchfahren. Auf der Insel gibt es weder Unterkunft noch Gastronomie; die Ausflugsboote aus Adrasan und Kemer ankern nach örtlichen Angaben (nicht amtlich) in den Buchten der Insel, darunter die Amerikan Koyu. Tiefen und Ankergrund sind amtlich nicht verzeichnet.
+Suluada (36°14′N 30°29′E), eine raue, kahle, 165 m hohe Insel, liegt 1,2 sm vor der Küste, 3,6 sm südlich des Küçükçavuş Burnu, und ist von Riffen umgeben. Ein natürlicher Felsbogen durch die Insel lässt sich mit Booten durchfahren. Nach örtlichen Angaben (nicht amtlich) gibt es auf der Insel weder Unterkunft noch Gastronomie; die Ausflugsboote aus Adrasan und Kemer ankern in den Buchten der Insel, darunter die Amerikan Koyu. Tiefen und Ankergrund sind nicht belegt (Stand 12/2026).

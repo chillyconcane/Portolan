@@ -28,4 +28,4 @@ Der Golf von Finike (Finike Körfezi, 36°16′N 30°16′E) ist eine offene Buc
 
 ### Bunda Burnu
 
-Der Bunda Burnu, die westliche Eingangsspitze, steigt landeinwärts zu hohen, aufragenden Gipfeln an, die im Winter Schnee tragen. Auf dem Kum Burnu, 6 sm westsüdwestlich, steht eine Burgruine.
+Der Bunda Burnu, die westliche Eingangsspitze, steigt landeinwärts zu hohen, aufragenden Gipfeln an, die im Winter Schnee tragen. Auf dem Kum Burnu, 6 sm westsüdwestlich des Bunda Burnu, steht eine Burgruine.
