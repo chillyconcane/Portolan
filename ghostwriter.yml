@@ -89,7 +89,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: true
@@ -119,7 +119,7 @@ structure:
     public: true
     title: Wind in der Straße von Gibraltar und vor dem Maghreb
     path: chapters/02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: true
@@ -141,7 +141,7 @@ structure:
     public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: true
@@ -171,7 +171,7 @@ structure:
     public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-betonnung-und-leuchtfeuer
       public: false
@@ -197,7 +197,7 @@ structure:
     public: true
     title: Formalitäten in Marokko, Algerien und den spanischen Exklaven
     path: chapters/05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: true
@@ -227,7 +227,7 @@ structure:
     public: true
     title: Verkehrstrennung, Sperr- und Schutzgebiete
     path: chapters/06-verkehrstrennung-sperr-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar
       public: false

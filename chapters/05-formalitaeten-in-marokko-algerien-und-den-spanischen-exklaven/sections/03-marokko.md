@@ -2,11 +2,11 @@
 id: sec-05-03-marokko
 number: '5.3'
 title: Marokko
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.3 Marokko
@@ -35,7 +35,7 @@ Marokko gehört nicht zum Schengen-Raum; wer von dort nach Ceuta, Melilla oder S
 
 **Einklarierungshäfen.** Das erste Anlaufen in Marokko muss in einem offiziellen Einklarierungshafen geschehen. An der Mittelmeerküste und in der Meerenge beschreibt noonsite das Verfahren für Marina Smir, Al Hoceïma und Saïdia (alle 2018) und Tanger (2025). Ob auch Kabila, M’diq oder Nador Yachten abfertigen, ist nicht bestätigt; eine amtliche Liste führt die Hafenbehörde Agence Nationale des Ports, sie lag für diesen Band nicht vor.
 
-**Ablauf.** Man ruft den Hafen vor dem Einlaufen über UKW, setzt die Q-Flagge und die Gastlandflagge, und die Crew bleibt an Bord, bis alles erledigt ist. Polizei, Zoll und Einwanderung kommen oft an Bord und fragen nach Drohnen, Harpunen, Waffen und Signalmitteln; die Pässe können bis zur Ausreise einbehalten werden, dafür gibt es einen Landgangsausweis. Der Skipper meldet sich binnen 24 Stunden beim Zoll und erhält das Papier für die vorübergehende Einfuhr der Yacht (Admission Temporaire) beziehungsweise ein Sailing Permit; dazu kommt eine Erklärung bei der Capitainerie. Gebühren werden nach den Angaben der Revierportale nicht erhoben. In Marina Smir legt man zuerst am Zoll- und Tankanleger an, in Tanger am Empfangssteg; dort dauert die Abfertigung zwei bis drei Stunden.
+**Ablauf.** Man ruft den Hafen vor dem Einlaufen über UKW, setzt die Q-Flagge und die Gastlandflagge, und die Crew bleibt an Bord, bis alles erledigt ist. Polizei, Zoll und Einwanderung kommen oft an Bord und fragen nach Drohnen, Harpunen, Waffen und Signalmitteln; die Pässe können bis zur Ausreise einbehalten werden, dafür gibt es einen Landgangsausweis. Der Skipper meldet sich binnen 24 Stunden beim Zoll und erhält das Papier für die vorübergehende Einfuhr der Yacht (Admission Temporaire) beziehungsweise ein Sailing Permit; dazu kommt eine Erklärung bei der Capitainerie. Gebühren werden nach den Angaben der Revierportale nicht erhoben. In Marina Smir legt man zuerst am Zoll- und Tankanleger an, in Tanger am Empfangssteg; in Tanger dauert die Abfertigung zwei bis drei Stunden (noonsite 2025).
 
 **Unterwegs.** In jedem Hafen sind Ankunft und Abfahrt bei Polizei, Zoll und Hafen zu melden; noonsite rechnet jeweils mit etwa drei Stunden. Ankern zwischen den Häfen und Anlanden mit dem Beiboot brauchen eine Erlaubnis der Gendarmerie Royale oder des Hafenmeisters.
 

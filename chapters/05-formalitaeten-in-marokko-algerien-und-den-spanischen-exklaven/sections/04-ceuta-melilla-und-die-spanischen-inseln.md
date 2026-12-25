@@ -2,11 +2,11 @@
 id: sec-05-04-ceuta-melilla-und-die-spanischen-inseln
 number: '5.4'
 title: Ceuta, Melilla und die spanischen Inseln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.4 Ceuta, Melilla und die spanischen Inseln
@@ -31,4 +31,4 @@ Ceuta und Melilla gehören zu Spanien und zum Schengen-Raum, liegen aber außerh
 
 Seit dem 10. April 2026 ist an den Schengen-Außengrenzen das Einreise-/Ausreisesystem EES voll in Betrieb. Es erfasst Staatsangehörige von Drittstaaten bei Kurzaufenthalten mit Gesichtsbild und Fingerabdrücken und ersetzt den Stempel im Pass; ihr Aufenthalt wird auf die erlaubten 90 Tage innerhalb von 180 Tagen angerechnet. Deutsche, Österreicher und Schweizer erfasst es nicht, sie zeigen ihr Reisedokument vor (Verordnung (EU) 2017/2226; Europäische Kommission). Mitsegler aus anderen Staaten registriert das System bei der Ankunft aus Marokko in Ceuta oder Melilla. Wie die Abfertigung einer Yacht bei Ankunft aus Marokko abläuft und ob es zollfreien Kraftstoff gibt, ist nicht ermittelt.
 
-Für die Islas Chafarinas gelten die Regeln des Schutzgebiets (siehe Abschnitt 6.6). Für den Peñón de Vélez de la Gomera und den Peñón de Alhucemas sind Regeln für Besucher nicht ermittelt; Yachten halten Abstand.
+Für die Islas Chafarinas gelten die Regeln des Schutzgebiets (siehe Abschnitt 6.6). Für den Peñón de Vélez de la Gomera und den Peñón de Alhucemas sind Regeln für Besucher nicht ermittelt. Beide sind militärisch besetzte spanische Felsinseln; es empfiehlt sich, Abstand zu halten und nicht anzulanden (Empfehlung des Buchs, kein amtlicher Beleg).

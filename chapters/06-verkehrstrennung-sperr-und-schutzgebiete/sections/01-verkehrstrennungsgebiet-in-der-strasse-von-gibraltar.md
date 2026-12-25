@@ -2,11 +2,11 @@
 id: sec-06-01-verkehrstrennungsgebiet-in-der-strasse-von-gibraltar
 number: '6.1'
 title: Verkehrstrennungsgebiet in der Straße von Gibraltar
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.1 Verkehrstrennungsgebiet in der Straße von Gibraltar
@@ -35,6 +35,6 @@ In der Enge und in der westlichen Zufahrt der Meerenge liegt ein von der IMO ang
 
 Im Meldesystem GIBREP meldepflichtig sind Schiffe ab 300 BRZ, Schiffe mit gefährlicher oder umweltschädlicher Ladung, Schlepp- und Schubverbände sowie kleinere Fahrzeuge, die in einem Verkehrsweg oder der Trennzone fischen oder ihn benutzen, um einer unmittelbaren Gefahr auszuweichen. Westwärts meldet man sich bei Tarifa Traffic beim Überqueren von 5°15′ W, ostwärts bei Tanger Traffic beim Überqueren von 5°58′ W. Wer aus einem Hafen innerhalb des Gebiets ausläuft, meldet sich bei der nächsten Zentrale, aus Tanger Med immer bei Tanger Traffic. Eine Yacht unter 300 BRZ, die die Küstenverkehrszone nutzt oder das Gebiet rechtwinklig quert, fällt nicht unter die Meldepflicht; eine Hörwache auf dem Kanal der zuständigen Zentrale ist trotzdem ratsam.
 
-Im amerikanischen Seehandbuch Pub. 131 ist der Text zu GIBREP und zur Verkehrstrennung zwischen den Berichtigungsständen Juli 2025 und August 2026 unverändert. Welche Regeln darüber hinaus für Sportboote in den Küstenverkehrszonen gelten, ist nicht ermittelt.
+Die Angaben folgen Pub. 131 (19. Aufl. 2025, Stand 27.8.2026, Abschn. 1.1). Welche Regeln darüber hinaus für Sportboote in den Küstenverkehrszonen gelten, ist nicht ermittelt.
 
 In der Meerenge herrscht sehr dichter Verkehr: Durchgangsschiffe, Fähren zwischen Tarifa, Algeciras und Gibraltar auf der einen und Ceuta, Tanger und Tanger Med auf der anderen Seite, dazu Schnellfähren. Zum Schwell der Schnellfähren und zu den Walen siehe Abschnitt 6.4.

@@ -2,11 +2,11 @@
 id: sec-02-02-strasse-von-gibraltar
 number: '2.2'
 title: Straße von Gibraltar
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.2 Straße von Gibraltar
@@ -29,7 +29,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Vor Tanger kommt der Wind von Oktober bis Mai überwiegend aus West bis Südwest. Von Mai bis Oktober dreht er auf Ost bis Nordost und weht dann oft sehr kräftig. In Ceuta verteilt er sich so:
+Vor Tanger kommt der Wind im Winterhalbjahr, von Oktober bis Mai, überwiegend aus West bis Südwest. Im Sommerhalbjahr, etwa von Mai bis Oktober, herrscht Ost bis Nordost vor, und der Wind weht dann oft sehr kräftig; Mai und Oktober sind Übergangsmonate mit beiden Lagen (Pub. 131, Abschn. 1.17). Der Westwind heißt in der Meerenge Poniente: der Wind aus West, der vom Atlantik her durch die Enge strömt und dort ebenso wie der Levante beschleunigt wird (Abschnitt 2.1). In Ceuta verteilt er sich so:
 
 | Jahreszeit | vorherrschende Richtung |
 |---|---|

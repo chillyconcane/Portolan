@@ -2,11 +2,11 @@
 id: sec-04-02-seekarten-und-vermessung
 number: '4.2'
 title: Seekarten und Vermessung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.2 Seekarten und Vermessung
@@ -33,12 +33,16 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 ## Manuskript
 
-Die NGA hat ihre elektronischen Karten (DNC) inzwischen vollständig in ENC umgestellt (Stand Oktober 2024).
-
 Die marokkanische Mittelmeerküste ist nur abschnittsweise vermessen: zwischen Punta Almina und Cabo Mazari sowie zwischen Cap des Trois Fourches und der Mündung des Oued Moulouya. Die übrige Küste nur mit besonderer Vorsicht ansteuern. Seit diesen Vermessungen sind an der Küste Häfen neu gebaut und erweitert worden.
+
+Die amerikanische NGA, Herausgeberin des Seehandbuchs, hat ihre militärischen elektronischen Karten (Digital Nautical Charts, DNC) inzwischen vollständig auf elektronische Seekarten im Normformat der IHO (Electronic Navigational Charts, ENC) umgestellt (Stand Oktober 2024).
 
 Die amtlichen Seekarten Marokkos gibt der hydrografische Dienst der Königlich Marokkanischen Marine heraus, die Division Hydrographie, Océanographie et Cartographie (DHOC). Die DHOC arbeitet dabei mit dem französischen Shom zusammen; die gemeinsam erstellten elektronischen Karten veröffentlicht der Shom, vertrieben werden sie über PRIMAR. Bis 2024 waren es 16 ENC-Zellen und neun internationale Papierkarten, alle an der Atlantikküste; für die Mittelmeerküste nennt der Landesbericht von 2024 weder neue Karten noch neue Vermessungen (DHOC, Bericht an die Ostatlantische Hydrografische Kommission, 2024).
 
 In den Zufahrten zur Straße von Gibraltar sind örtliche magnetische Störungen gemeldet, eine weitere an der Küste des Golfe d’Oran, besonders beim Ankerplatz von Mers el-Kébir (Pub. 140, 18. Aufl. 2025, Stand 24.9.2026, Länderkapitel Marokko und Algerien). Der Kompass kann dort abweichen; Kurse deshalb mit GPS und Peilungen gegenprüfen.
 
-Der Gesamtkatalog des Shom (Stand 15.12.2026) führt für die marokkanische Mittelmeerküste nur wenige und alte französische Papierkarten: die Baie de Tétouan (1:25 000, 1940), eine Sammelkarte der Häfen und Ankerplätze an der Nordküste Marokkos mit Nebenkarten unter anderem von Al Hoceïma, Melilla und Nador und den Islas Chafarinas (1988) sowie die Südhälfte des Alborán-Meers (1:203 000, 1968). Für Algerien ist die Abdeckung dichter. Neuere Ausgaben gibt es für den Hafen von Algier (2016), die Küste von Algier bis Dellys und von Dellys bis Cap Sigli (beide 2021), Arzew (2015 und 2022), Mostaganem (2017), Annaba (2019) und Béjaïa (2023); die übrigen Blätter sind überwiegend Ausgaben von 1928 bis 1958. Als ergänzende ausländische Karten führt derselbe Katalog die britischen Admiralty-Karten im Maßstab 1:300 000 GB773 (Strait of Gibraltar to Isla de Alboran), GB2437 (Ras Tarf to Oran), GB1909 (Ile Plane to Cherchell) und GB1910 (Cherchell to Bejaïa), alle in der Ausgabe 2026, dazu GB2742 für Ceuta (1:10 000, 2025). Das Ausgabejahr sagt nichts über das Alter der Vermessung; ob vor Algerien neu vermessen wurde, ist nicht belegt (Stand 12/2026).
+Der Gesamtkatalog des Shom (Stand 15.12.2026) führt für die marokkanische Mittelmeerküste nur wenige und alte französische Papierkarten: die Baie de Tétouan (1:25 000, 1940), eine Sammelkarte der Häfen und Ankerplätze an der Nordküste Marokkos mit Nebenkarten unter anderem von Al Hoceïma, Melilla und Nador und den Islas Chafarinas (1988) sowie die Südhälfte des Alborán-Meers (1:203 000, 1968).
+
+Für Algerien ist die Abdeckung dichter. Neuere Ausgaben gibt es für den Hafen von Algier (2016), die Küste von Algier bis Dellys und von Dellys bis Cap Sigli (beide 2021), Arzew (2015 und 2022), Mostaganem (2017), Annaba (2019) und Béjaïa (2023); die übrigen Blätter sind überwiegend Ausgaben von 1928 bis 1958.
+
+Als ergänzende ausländische Karten führt derselbe Katalog die britischen Admiralty-Karten im Maßstab 1:300 000 GB773 (Strait of Gibraltar to Isla de Alboran), GB2437 (Ras Tarf to Oran), GB1909 (Ile Plane to Cherchell) und GB1910 (Cherchell to Bejaïa), alle in der Ausgabe 2026, dazu GB2742 für Ceuta (1:10 000, 2025). Das Ausgabejahr sagt nichts über das Alter der Vermessung; ob vor Algerien neu vermessen wurde, ist nicht belegt (Stand 12/2026).

@@ -2,11 +2,11 @@
 id: sec-05-05-algerien
 number: '5.5'
 title: Algerien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.5 Algerien
@@ -33,7 +33,7 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 Sperrgebiete vor der algerischen Küste (Mers el-Kébir, östlich von Algier) stehen in Abschnitt 6.3, Sicherheitshinweise und Reisewarnung in Abschnitt 6.5.
 
-Deutsche brauchen ein Visum, das mindestens vier Wochen vor der Reise persönlich bei der Botschaft in Berlin oder dem Generalkonsulat in Frankfurt zu beantragen ist; an der Grenze gibt es keine Visa. Seeleute können bei der Grenzpolizei im Hafen einen Landgangsschein (Permis d’escale) beantragen; er wird nach Ermessen erteilt und gelegentlich verweigert, besonders in Algier. GPS-Empfänger, Satellitentelefone, Funkgeräte und Ferngläser dürfen ohne Genehmigung nicht eingeführt werden, Devisen sind anzumelden, und militärische Anlagen dürfen nicht fotografiert werden (AA). Was das für die Ausrüstung einer Yacht bedeutet, ist vorher mit den Behörden zu klären.
+Deutsche brauchen ein Visum, das mindestens vier Wochen vor der Reise persönlich bei der Botschaft in Berlin oder dem Generalkonsulat in Frankfurt zu beantragen ist; an der Grenze gibt es keine Visa. Seeleute können bei der Grenzpolizei im Hafen einen Landgangsschein (Permis d’escale) beantragen; er wird nach Ermessen erteilt und gelegentlich verweigert, besonders in Algier. GPS-Empfänger, Satellitentelefone, Funkgeräte und Ferngläser dürfen ohne Genehmigung nicht eingeführt werden, Devisen sind anzumelden, und militärische Anlagen dürfen nicht fotografiert werden (AA Algerien, Stand 2.12.2026). Was das für die Ausrüstung einer Yacht bedeutet, ist vorher mit den Behörden zu klären.
 
 Die Seglerberichte bei noonsite sind älter (2014 bis 2018). Nach ihnen meldet man sich beim Einlaufen in die Hoheitsgewässer bei der Küstenwache auf Kanal 16 (für Oran und Annaba nennt noonsite die Kanäle 16 und 14) und klariert in jedem Hafen ein und aus, bei Zoll, Polizei und Militär. Als bester Einklarierungshafen gilt die Marina Sidi Fredj westlich von Algier; Oran und, bei Ankunft aus Tunesien, Annaba werden ebenfalls genannt. Yachten werden mindestens täglich kontrolliert. Wer nicht vorher Visa und Genehmigungen für das Boot hat, soll außerhalb der 12-Seemeilen-Zone bleiben.
 
