@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Mahdia und Cap Afrique
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Mahdia und Cap Afrique
 
@@ -25,6 +25,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.23, 8.24, S. 147, PDF-S. 156; Feuer Pub. 113 (Nov. 2025) Nr. 21904, 21908, 21912, 21913, 21916, 21917. Keine Freigabe.
 
 **Ausbau 25.12.2026 (A5.3):** Ort Cap Afrique um Erkennbarkeit, Fischzucht und Offshore-Anlagen ergänzt, eigenständig formuliert. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 8.23–8.24, PDF-S. 159–160; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 21904; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`), S. 735, PDF-S. 747. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Befund b-007 als nicht belegt gekennzeichnet. Keine Freigabe.
 
 ## Manuskript
 
@@ -46,7 +48,7 @@ Die Stadt Mahdia (Al Mahdiyah; 35°30' N, 11°04' O) steht auf der Halbinsel dic
 
 #### Hafen
 
-Der kleine Hafen liegt an der Südseite der Halbinsel hinter einem äußeren und zwei inneren Wellenbrechern. Er hat 2,3 bis 4,5 m und wird von kleinen Küstenschiffen genutzt. Der Kopf der Südmole zeigt Fl W 2s, 9 m, 4 sm, der äußere Sporn Fl(2) G 10s, 6 m, 6 sm, der Sporn F G, 6 m, 3 sm, der Westsporn F R, 5 m, 3 sm und der Südostkopf des Wellenbrechers Fl(2) R 10s, 4 m, 6 sm (Stand 2025).
+Der kleine Hafen liegt an der Südseite der Halbinsel hinter einem äußeren und zwei inneren Wellenbrechern. Er hat 2,3 bis 4,5 m und wird von kleinen Küstenschiffen genutzt; Gastplätze und die Nutzung durch Yachten sind nicht belegt (Stand 12/2026). Der Kopf der Südmole zeigt Fl W 2s, 9 m, 4 sm, der äußere Sporn Fl(2) G 10s, 6 m, 6 sm, der Sporn F G, 6 m, 3 sm, der Westsporn F R, 5 m, 3 sm und der Südostkopf des Wellenbrechers Fl(2) R 10s, 4 m, 6 sm (Stand 2025).
 
 #### Ankern
 

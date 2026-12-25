@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Von Sidi Daoud bis Cap Bon
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Von Sidi Daoud bis Cap Bon
 
@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 
 **Geringe Befunde 23.12.2026:** b-001 bleibt offen: Pub. 131 (2026) Abschn. 8.13 nennt den Yachthafen an der Südseite von Île Zembra, die Nutzbarkeit für Gastyachten ist trotz Militärgebiet und Landeverbot nicht belegt. Keine Freigabe.
 
+**Lektorat A.4 25.12.2026:** Zustand des Südmolenfeuers Sidi Daoud (Nr. 21991) nach Pub. 113 (Nov. 2025) berichtigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Pointe Er Reis
@@ -38,7 +40,7 @@ Ras Dourdass liegt 4,5 sm nordnordöstlich von Pointe Er Reis; dazwischen steht 
 
 ### Sidi Daoud
 
-Der kleine Hafen liegt 3 sm südsüdwestlich von Rass el Ahmar hinter Wellenbrechern und dient vor allem Fischern und Yachten. Die Molenköpfe zeigen Fl R 5s, 3 m, 6 sm und Fl G 4s, 3 m, 6 sm (Stand 2025).
+Der kleine Hafen liegt 3 sm südsüdwestlich von Rass el Ahmar hinter Wellenbrechern und dient vor allem Fischern und Yachten. Die Molenköpfe zeigen Fl R 5s und Fl G 4s, je 3 m, 6 sm (Stand 2025); das Feuer der Südmole (Fl G 4s) ist nach dem Feuerverzeichnis (Nov. 2025) seit 2024 vorübergehend gelöscht.
 
 ### Rass el Ahmar
 

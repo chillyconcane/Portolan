@@ -84,7 +84,7 @@ structure:
     public: true
     title: Cap Bon, El Haouaria und Kélibia
     path: chapters/01-cap-bon-el-haouaria-und-kelibia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -98,7 +98,7 @@ structure:
     public: true
     title: Hammamet und Yasmine Hammamet
     path: chapters/02-hammamet-und-yasmine-hammamet
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -112,7 +112,7 @@ structure:
     public: true
     title: Sousse und Port El-Kantaoui
     path: chapters/03-sousse-und-port-el-kantaoui
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: Monastir
     path: chapters/04-monastir
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Mahdia
     path: chapters/05-mahdia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

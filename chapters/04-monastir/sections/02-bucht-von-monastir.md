@@ -2,11 +2,11 @@
 id: sec-04-02-bucht-von-monastir
 number: '4.2'
 title: Bucht von Monastir
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Bucht von Monastir
 
@@ -25,6 +25,8 @@ NGA Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 8.22, S. 146, PDF-S. 155; Feuer Pub. 113 (Nov. 2025) Nr. 21919, 21921, 21922, 21924, 21925, 21926. Keine Freigabe.
 
 **Ausbau 25.12.2026 (A5.3):** Ort Bekalta um Position, Westmolenfeuer, Fischzucht und Zufahrtshinweis ergänzt, eigenständig formuliert. Belege: Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 21919, 21921 (Abstand aus den Positionen berechnet); Hinweis (nicht amtlich): La Presse (Tunis), 16.04.2025, zu Blockade und fehlender Baggerung. Pub. 131 und 140 nennen Bekalta nicht; knapp, Quellen ausgeschöpft. Keine Freigabe.
+
+**Lektorat A.4 25.12.2026:** Befund b-006 als nicht belegt gekennzeichnet. Keine Freigabe.
 
 ## Manuskript
 
@@ -46,4 +48,4 @@ Der Hafen von Teboulba liegt rund 3 sm östlich von Sayada. Seine Molen zeigen L
 
 ### Bekalta
 
-Der Fischereihafen Bekalta (35°37,5' N, 11°03,0' O) liegt rund 5 sm ostsüdöstlich von Teboulba nahe Ras Dimasse. Die Ostmole zeigt Fl G 4s, die Westmole Fl R 5s, je 9 m, 7 sm (Stand 2025). Zwischen 3,2 und 5,8 sm ostsüdöstlich bis südsüdöstlich der Mole liegen bezeichnete Fischzuchtanlagen, die man bei der Ansteuerung umfährt; die Zuchtbetriebe nutzen den Hafen auch selbst. Tiefen und Zufahrt beschreiben die amtlichen Quellen nicht. Nach Presseberichten blockierten Fischer im April 2025 die Einfahrt, weil die Zufahrt nicht gebaggert war. Wer einlaufen will, fragt vorher nach der aktuellen Tiefe.
+Der Fischereihafen Bekalta (35°37,5' N, 11°03,0' O) liegt rund 5 sm ostsüdöstlich von Teboulba nahe Ras Dimasse. Die Ostmole zeigt Fl G 4s, die Westmole Fl R 5s, je 9 m, 7 sm (Stand 2025). Zwischen 3,2 und 5,8 sm ostsüdöstlich bis südsüdöstlich der Mole liegen bezeichnete Fischzuchtanlagen, die man bei der Ansteuerung umfährt; die Zuchtbetriebe nutzen den Hafen auch selbst. Tiefen und Zufahrt beschreiben die amtlichen Quellen nicht; für Sayada und Teboulba sind Tiefen und die Nutzung durch Yachten ebenfalls nicht belegt (Stand 12/2026). Nach Presseberichten blockierten Fischer im April 2025 die Einfahrt, weil die Zufahrt nicht gebaggert war. Wer einlaufen will, fragt vorher nach der aktuellen Tiefe.
