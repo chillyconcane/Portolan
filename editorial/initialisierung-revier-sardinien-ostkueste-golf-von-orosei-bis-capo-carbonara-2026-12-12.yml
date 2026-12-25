@@ -6,5 +6,10 @@ befunde:
   schweregrad: gering
   befund: Fachliche Nachprüfung der Grundlagenangaben steht aus.
   richtung: Grundlagenangaben gegen amtliche Quellen prüfen.
-  frage: 'Nicht ermittelt (23.12.2026): Sammelbefund ohne konkrete Angabe. Die geprüften Einzelpunkte stehen als eigene Befunde im Bericht vom 15.12.2026; eine Nachprüfung aller Grundlagenangaben ist kein geringer Einzelbefund und lässt sich aus den vorhandenen Quellen nicht abhaken.'
-  status: offen
+  frage: 'Nicht ermittelt (23.12.2026): Sammelbefund ohne konkrete Angabe. Die geprüften Einzelpunkte stehen als eigene Befunde
+    im Bericht vom 15.12.2026; eine Nachprüfung aller Grundlagenangaben ist kein geringer Einzelbefund und lässt sich aus
+    den vorhandenen Quellen nicht abhaken.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: beim Lektorat mitgeprüft (Entscheidung E4): Feuer aller Abschnitte mit Kennung, Feuerhöhe und Tragweite
+    gegen Pub. 113 (Nov. 2025) abgeglichen, keine Abweichung; Hafen-, Lotsen- und Ankerangaben stichprobenweise gegen Pub.
+    131 (19. Aufl. 2025).'

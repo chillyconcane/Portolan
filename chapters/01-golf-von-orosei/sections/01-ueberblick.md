@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Golf von Orosei
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Golf von Orosei
 
@@ -44,7 +44,7 @@ Orosei, 2,5 sm westlich von Punta Nera am Südufer des Cedrino, ist von See teil
 
 #### Cala Gonone
 
-Cala Gonone, 7,5 sm südwestlich von Punta Nera, ist an einer Häusergruppe am Ufer leicht zu erkennen, die das sonst unbewohnte Bild dieser Küste unterbricht. Das auffälligste Gebäude ist die hellblaue Villa Maria Luisa mit gelben Fensterläden.
+Cala Gonone, 7,5 sm südwestlich von Punta Nera, ist an einer Häusergruppe am Ufer leicht zu erkennen, die das sonst unbewohnte Bild dieser Küste unterbricht. Das auffälligste Gebäude ist die hellblaue Villa Maria Luisa mit gelben Fensterläden. Der kleine Hafen trägt an der Außenmole ein grünes Festfeuer (siehe unten); Tiefen, Liegeplätze und UKW-Kanal sind nicht belegt (Stand 12/2026).
 
 #### Feuer
 
