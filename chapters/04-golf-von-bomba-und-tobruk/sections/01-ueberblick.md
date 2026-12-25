@@ -26,6 +26,8 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Geringe Befunde 23.12.2026:** b-006 bleibt offen: Pub. 132 (2026) gibt für den Golf von Bumbah dieselbe Position wie für Ras at Tin; Koordinaten der Orte im Golf nicht ermittelt. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Ort Jazirat Bardaah ergänzt (Nutzen als Tagmarke, Befeuerung, fehlende Tiefen). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`, Stand 29.10.2026) Abschn. 1.32, PDF-S. 32; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 21468 (Vermerk „Temporarily Extinguished (2024)“ in der Vermerkspalte geprüft); für die Insel kein Eintrag. Position der Insel nicht amtlich, daher nicht genannt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ras at Tin
@@ -50,7 +52,7 @@ Die Melelao Bay liegt zwischen Punta Bumbah, 14 sm südlich von Ras at Tin, und 
 
 ### Jazirat Bardaah
 
-Die hohe, felsige Insel Jazirat Bardaah liegt 5 sm ostsüdöstlich von Punta Bumbah und ist die auffälligste Insel im Golf.
+Die hohe, felsige Insel Jazirat Bardaah liegt 5 sm ostsüdöstlich von Punta Bumbah und ist die auffälligste Insel im Golf. Bei Tag hilft sie, die Ankerplätze südlich von Punta Bumbah und westlich von Jazirat al Ulbah zu finden, solange der morgendliche Dunst die Sicht nicht nimmt. Ein eigenes Feuer hat die Insel nicht; das nächste steht auf Ras at Tin und ist als zeitweise gelöscht gemeldet. Höhe der Insel und Wassertiefe zwischen ihr und der Küste sind nicht angegeben. Da die Untiefen vor Punta Bumbah bis 2 sm nach NO reichen, rundet man die Spitze auf dem Weg zur Insel in weitem Abstand.
 
 ### Jazirat al Ulbah
 

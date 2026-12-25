@@ -24,11 +24,13 @@ NGA Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, Ausgabe 2020;
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020, Stand 2024) Abschn. 1.35, S. 23, PDF-S. 34; Feuer Pub. 113 (Nov. 2025) Nr. 21436. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A5.3):** Ort Marsa Umm ash Shawush ergänzt (fehlende Tiefen, Lage zur Hafenordnung Tobruk, Anmeldepunkt). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`, Stand 29.10.2026) Abschn. 1.34, 1.35, PDF-S. 33–34; NGA Pub. 140, 18. Aufl. 2025 (`src-nga-pub140-2025`, Stand 24.09.2026), Libya, Approach Reporting Points, PDF-S. 427 (Eintrag Mina Tubruq; Tabelle im Auszug für Tobruk eindeutig). Keine Freigabe.
+
 ## Manuskript
 
 ### Marsa Umm ash Shawush
 
-Die kleine Bucht Marsa Umm ash Shawush (32°03' N, 24°01' O) öffnet sich dicht östlich der südlichen Einfahrtsspitze von Tobruk. Kleine Fahrzeuge nutzen sie.
+Die kleine Bucht Marsa Umm ash Shawush (32°03' N, 24°01' O) öffnet sich dicht östlich der südlichen Einfahrtsspitze von Tobruk. Kleine Fahrzeuge nutzen sie. Tiefen, Grund und Schutz der Bucht sind nicht angegeben; wer sie ansteuert, muss sich auf das Lot verlassen. Die Bucht liegt unmittelbar an der Einfahrt von Tobruk, wo Lotsenpflicht und Meldepflicht für den Hafen gelten und das Ölterminal Marsa al Hariga von einem Sperrgebiet umgeben ist (Abschnitt 4.2). Als Anmeldepunkt des libyschen Meldesystems für Tobruk gilt 32°10' N, 24°02' O. Von Osten kommend passiert man vorher die Untiefen vor der Küste (unten). Zur Sicherheitslage siehe Abschnitt 1.3.
 
 ### Untiefen östlich von Tobruk
 
