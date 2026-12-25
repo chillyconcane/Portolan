@@ -2,11 +2,11 @@
 id: sec-03-02-strom-vor-haefen-und-kanaelen
 number: '3.2'
 title: Strom vor Häfen und Kanälen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.2 Strom vor Häfen und Kanälen

@@ -2,11 +2,11 @@
 id: sec-05-01-was-die-vorlage-regelt
 number: '5.1'
 title: Einreise, Zoll und Papiere
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.1 Einreise, Zoll und Papiere

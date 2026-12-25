@@ -2,11 +2,11 @@
 id: sec-06-04-meeresnaturpark-golfe-du-lion-und-reserve-cerberebanyuls
 number: '6.4'
 title: Meeresnaturpark Golfe du Lion und Reserve Cerbère–Banyuls
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.4 Meeresnaturpark Golfe du Lion und Reserve Cerbère–Banyuls

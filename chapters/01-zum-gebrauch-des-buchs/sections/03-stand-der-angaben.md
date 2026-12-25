@@ -2,11 +2,11 @@
 id: sec-01-03-stand-der-angaben
 number: '1.3'
 title: Stand der Angaben
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Stand der Angaben
