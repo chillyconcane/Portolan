@@ -27,3 +27,59 @@ entries:
   by: chillyconcane
   commit: 9f5970b3af67f89a6924b17a38b6a3f8067193bd
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:02+00:00'
+  by: chat
+  commit: 3aaf4755b310aaebcf561aae89304c8193772a25
+  note: content_sha256=1f837bb979e8503228fbfd42d38aec245e1cb34be4bb674a375780a76bea8f13
+- kind: chapter
+  id: ch-01-cefalu
+  action: granted
+  at: '2026-12-25T20:33:02+00:00'
+  by: chat
+  commit: 3aaf4755b310aaebcf561aae89304c8193772a25
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:02+00:00'
+  by: chat
+  commit: 3aaf4755b310aaebcf561aae89304c8193772a25
+  note: content_sha256=cdda8fcf3abf67ccab9ac2e5731f44076a560bb4b85d7334be0d9ab6a70ea8fe
+- kind: chapter
+  id: ch-02-termini-imerese
+  action: granted
+  at: '2026-12-25T20:33:02+00:00'
+  by: chat
+  commit: 3aaf4755b310aaebcf561aae89304c8193772a25
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:02+00:00'
+  by: chat
+  commit: 3aaf4755b310aaebcf561aae89304c8193772a25
+  note: content_sha256=68a54f0c0977fe16b07dfc223a74c73917b3a731d83fc0ab31f026db0eedd9d4
+- kind: chapter
+  id: ch-03-palermo
+  action: granted
+  at: '2026-12-25T20:33:02+00:00'
+  by: chat
+  commit: 3aaf4755b310aaebcf561aae89304c8193772a25
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:02+00:00'
+  by: chat
+  commit: 3aaf4755b310aaebcf561aae89304c8193772a25
+  note: content_sha256=0f6990de1eb5a788a8cd2a2ee4dc3fb1555b572431a7d3ee33dadb51ddd1976f
+- kind: chapter
+  id: ch-04-ustica
+  action: granted
+  at: '2026-12-25T20:33:02+00:00'
+  by: chat
+  commit: 3aaf4755b310aaebcf561aae89304c8193772a25
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
