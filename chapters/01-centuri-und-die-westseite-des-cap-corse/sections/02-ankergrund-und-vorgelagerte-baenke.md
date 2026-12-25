@@ -2,11 +2,11 @@
 id: sec-01-02-ankergrund-und-vorgelagerte-baenke
 number: '1.2'
 title: Ankergrund und vorgelagerte Bänke
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Ankergrund und vorgelagerte Bänke
 

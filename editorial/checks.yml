@@ -110,3 +110,42 @@ checks:
     sec-02-02-schutzinseln-am-kap: sha256:a69edfeeb04ff6b5
   report: editorial/lektorat-korsika-cap-corse-q2-4-2026-12-24.md
   notes: 1
+- id: pr-008
+  kind: structure
+  scope:
+  - sec-03-02-reede-und-verkehrsraeume
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: d21843d253df442851151db1caeb8fa2004230ca
+  digests:
+    sec-03-02-reede-und-verkehrsraeume: sha256:2f8b9a13925ba909
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-009
+  kind: language
+  scope:
+  - sec-03-02-reede-und-verkehrsraeume
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: d21843d253df442851151db1caeb8fa2004230ca
+  digests:
+    sec-03-02-reede-und-verkehrsraeume: sha256:2f8b9a13925ba909
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
+- id: pr-010
+  kind: proofreading
+  scope:
+  - sec-03-02-reede-und-verkehrsraeume
+  date: '2026-12-25'
+  result: passed
+  time: '20:28'
+  commit: d21843d253df442851151db1caeb8fa2004230ca
+  digests:
+    sec-03-02-reede-und-verkehrsraeume: sha256:2f8b9a13925ba909
+  report: editorial/lektorat-a4-2026-12-25.md
+  note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
+  notes: 0
