@@ -2,11 +2,11 @@
 id: sec-04-05-wetterberichte-und-kuestenfunk
 number: '4.5'
 title: Wetterberichte und Küstenfunk
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.5 Wetterberichte und Küstenfunk

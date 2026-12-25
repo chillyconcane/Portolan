@@ -2,11 +2,11 @@
 id: sec-06-01-sicherheitslage
 number: '6.1'
 title: Sicherheitslage
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.1 Sicherheitslage

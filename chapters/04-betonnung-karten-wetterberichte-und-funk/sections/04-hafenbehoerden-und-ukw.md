@@ -2,11 +2,11 @@
 id: sec-04-04-hafenbehoerden-und-ukw
 number: '4.4'
 title: Hafenbehörden und UKW
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 4.4 Hafenbehörden und UKW

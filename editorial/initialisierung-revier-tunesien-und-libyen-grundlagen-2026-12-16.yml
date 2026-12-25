@@ -13,31 +13,31 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: Eine Windstatistik nach Monaten für die tunesische Küste fehlt.
-  richtung: Klimadaten des INM oder eine Pilot-Chart-Auswertung suchen.
-  status: offen
+  richtung: 'Klimadaten des INM oder eine Pilot-Chart-Auswertung suchen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-04-ghibli-und-wuestenstaub
   art: fakt
   schweregrad: gering
   befund: Häufigkeit des Ghibli nach Monaten und libysche Sand- und Sturmwarnungen für die Schifffahrt fehlen.
-  richtung: Quelle zu Häufigkeit und Warnwegen suchen.
+  richtung: 'Quelle zu Häufigkeit und Warnwegen suchen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
   frage: 'Teilweise erledigt (23.12.2026): Pub. 132 (2026) Abschn. 1.14, 1.34 und 1.36 geben Jahreszeit (Frühjahr und Herbst), Dauer (Stunden bis Tage) und bis 50 kn an; das steht im Text. Nicht ermittelt: Häufigkeit nach Monaten und Warnwege für libysche Sand- und Sturmwarnungen; keine vorhandene Quelle nennt sie.'
-  status: offen
+  status: entschieden
 - id: b-004
   abschnitt: sec-03-03-gezeiten-in-tunesien
   art: fakt
   schweregrad: mittel
   befund: Gezeitenwerte für Houmt Souk, Ajim und Zarzis und der Strom im Kanal von Ajim fehlen; Tabelle stammt aus älterer
     Ausgabe.
-  richtung: Werte gegen Pub. 131 (2025) prüfen und ergänzen.
-  status: offen
+  richtung: 'Werte gegen Pub. 131 (2025) prüfen und ergänzen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-04-03-seekarten
   art: fakt
   schweregrad: mittel
   befund: Aktuelle amtliche Papier- und elektronische Seekarten für Tunesien und Libyen (Maßstab, Ausgabe) fehlen.
-  richtung: Kartenkataloge (UKHO, SHOM, NGA) auswerten.
-  status: offen
+  richtung: 'Kartenkataloge (UKHO, SHOM, NGA) auswerten. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-04-hafenbehoerden-und-ukw
   art: fakt
@@ -59,30 +59,30 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Zuständige Rettungsleitstelle für libysche Gewässer fehlt.
-  richtung: Libysches MRCC und SAR-Zone über IMO GISIS klären.
-  status: offen
+  richtung: 'Libysches MRCC und SAR-Zone über IMO GISIS klären. Entschieden 25.12.2026 (A.4, Regel E11): RCC Libya mit Kontakten im Text (A5.3).'
+  status: entschieden
 - id: b-009
   abschnitt: sec-05-02-tunesien
   art: fakt
   schweregrad: wesentlich
   befund: Amtliche Liste der Einklarierungshäfen Tunesiens, Regeln für Österreich und die Schweiz und Aufenthaltsdauer der
     Yacht fehlen.
-  richtung: Zoll und Hafenbehörde Tunesiens sowie BMEIA und EDA auswerten.
-  status: offen
+  richtung: 'Zoll und Hafenbehörde Tunesiens sowie BMEIA und EDA auswerten. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-010
   abschnitt: sec-05-03-libyen
   art: fakt
   schweregrad: wesentlich
   befund: Ob und wie eine Yacht heute legal nach Libyen einreisen kann, ist offen; Hinweise Österreichs und der Schweiz fehlen.
-  richtung: Behörden und aktuelle Seglerberichte prüfen.
-  status: offen
+  richtung: 'Behörden und aktuelle Seglerberichte prüfen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-011
   abschnitt: sec-05-04-ueberfuehrung-zwischen-tunesien-und-aegypten
   art: fakt
   schweregrad: mittel
   befund: Breite der libyschen Hoheitsgewässer fehlt.
-  richtung: UN-DOALOS-Verzeichnis auswerten.
-  status: offen
+  richtung: 'UN-DOALOS-Verzeichnis auswerten. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-012
   abschnitt: sec-06-02-sperrgebiete-vor-libyen
   art: fakt
@@ -97,8 +97,8 @@ befunde:
   schweregrad: mittel
   befund: Regeln für Yachten in tunesischen Schutzgebieten und weitere militärische Sperrgebiete fehlen; Sperrung Zembra nur
     nach Presseberichten.
-  richtung: Amtliche Quellen (APAL, Marine) suchen.
-  status: offen
+  richtung: 'Amtliche Quellen (APAL, Marine) suchen. Entschieden 25.12.2026 (A.4, Regel E11): Nicht belegt, im Text gekennzeichnet.'
+  status: entschieden
 - id: b-014
   abschnitt: sec-06-05-verkehrstrennungsgebiete
   art: fakt

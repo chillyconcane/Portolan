@@ -2,11 +2,11 @@
 id: sec-06-03-weitere-gefahren-vor-libyen
 number: '6.3'
 title: Weitere Gefahren vor Libyen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.3 Weitere Gefahren vor Libyen
