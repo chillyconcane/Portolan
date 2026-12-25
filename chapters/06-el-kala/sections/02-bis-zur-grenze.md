@@ -2,11 +2,11 @@
 id: sec-06-02-bis-zur-grenze
 number: '6.2'
 title: Bis zur tunesischen Grenze
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 6.2 Bis zur tunesischen Grenze
 
@@ -42,6 +42,6 @@ Cap Roux, 8,5 sm ostnordöstlich von El Kala, ist an den rötlichen Kliffs seine
 
 ### Ras Tabarqah
 
-Ras Tabarqah (Cap Tabarka), 6 sm ostnordöstlich von Cap Roux auf tunesischer Seite, besteht aus zerklüfteten grauen Kliffs mit vorgelagerten Felsen; dicht westlich steht ein markantes weißes Haus auf einem Küstenhügel. Die 95 m hohe Insel Jazirat Tabarqah, 0,2 sm vor der Küste und 0,7 sm ostsüdöstlich des Kaps, trägt eine Burgruine mit einem Feuer und ist an ihrem Südende über einen Steindamm mit dem Festland verbunden.
+Ras Tabarqah (Cap Tabarka), 6 sm ostnordöstlich von Cap Roux auf tunesischer Seite, besteht aus zerklüfteten grauen Kliffs mit vorgelagerten Felsen; dicht westlich steht ein markantes weißes Haus auf einem Küstenhügel. Die 95 m hohe Insel Jazirat Tabarqah (Île de Tabarka), 0,2 sm vor der Küste und 0,7 sm ostsüdöstlich des Kaps, wird von einer Burgruine gekrönt. Ihre Nordseite fällt mit steilen Kliffs ab, nach Süden senkt sie sich sanft zu einem Ende mit weiteren Ruinen. Das Feuer steht auf einem 8 m hohen Bauwerk auf der Burgruine. Am Südende verbindet ein Steindamm die Insel mit dem Festland; der kleine Hafen an ihrer Südwestseite ist versandet (Pub. 131, Abschn. 7.25). Den heutigen Hafen Tabarka mit seinen Feuern beschreibt der Band „Tunesien und Libyen“.
 
 Feuer (Stand 2025): Jazirat Tabarqah Fl.W 5 s, Feuerhöhe 72 m, Tragweite 17 sm, weißer Turm.
