@@ -229,3 +229,87 @@ checks:
     sec-05-02-morinjski-zaliv-und-risan: sha256:cad0f1f7ec8ef6ab
   report: editorial/lektorat-dubrovnik-und-montenegro-2026-12-24.md
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - sec-02-01-molunat
+  - sec-04-01-kumborski-tjesnac
+  - sec-04-02-tivatski-zaliv
+  - sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  - sec-06-03-uvala-jaz-und-uvala-trsteno
+  date: '2026-12-25'
+  result: passed
+  time: '20:35'
+  commit: 47e31400e67fa4df0146db9d5787c1d98ac37e76
+  digests:
+    sec-02-01-molunat: sha256:1d15fb2546939267
+    sec-04-01-kumborski-tjesnac: sha256:87c821815c32d6f8
+    sec-04-02-tivatski-zaliv: sha256:490dadfaabcdc97d
+    sec-05-01-sveti-ore-und-gospa-od-skrpjela: sha256:8fac547a700640c3
+    sec-06-03-uvala-jaz-und-uvala-trsteno: sha256:696e91c105a09bac
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - sec-02-01-molunat
+  - sec-04-01-kumborski-tjesnac
+  - sec-04-02-tivatski-zaliv
+  - sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  - sec-06-03-uvala-jaz-und-uvala-trsteno
+  date: '2026-12-25'
+  result: passed
+  time: '20:35'
+  commit: 47e31400e67fa4df0146db9d5787c1d98ac37e76
+  digests:
+    sec-02-01-molunat: sha256:1d15fb2546939267
+    sec-04-01-kumborski-tjesnac: sha256:87c821815c32d6f8
+    sec-04-02-tivatski-zaliv: sha256:490dadfaabcdc97d
+    sec-05-01-sveti-ore-und-gospa-od-skrpjela: sha256:8fac547a700640c3
+    sec-06-03-uvala-jaz-und-uvala-trsteno: sha256:696e91c105a09bac
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - sec-02-01-molunat
+  - sec-04-01-kumborski-tjesnac
+  - sec-04-02-tivatski-zaliv
+  - sec-05-01-sveti-ore-und-gospa-od-skrpjela
+  - sec-06-03-uvala-jaz-und-uvala-trsteno
+  date: '2026-12-25'
+  result: passed
+  time: '20:35'
+  commit: 47e31400e67fa4df0146db9d5787c1d98ac37e76
+  digests:
+    sec-02-01-molunat: sha256:1d15fb2546939267
+    sec-04-01-kumborski-tjesnac: sha256:87c821815c32d6f8
+    sec-04-02-tivatski-zaliv: sha256:490dadfaabcdc97d
+    sec-05-01-sveti-ore-und-gospa-od-skrpjela: sha256:8fac547a700640c3
+    sec-06-03-uvala-jaz-und-uvala-trsteno: sha256:696e91c105a09bac
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-010
+  kind: proofreading
+  scope:
+  - sec-01-03-luka-gruz-und-rijeka-dubrovacka
+  - sec-02-02-cavtat
+  - sec-03-01-boka-kotorska
+  - sec-03-02-einfahrt
+  - sec-03-03-topaljski-zaliv
+  - sec-05-04-kotor
+  - sec-07-02-barski-zaliv-und-bar
+  date: '2026-12-25'
+  result: passed
+  time: '20:36'
+  commit: 47e31400e67fa4df0146db9d5787c1d98ac37e76
+  digests:
+    sec-01-03-luka-gruz-und-rijeka-dubrovacka: sha256:e3367cd73432710c
+    sec-02-02-cavtat: sha256:7fc96602ee3a4cd9
+    sec-03-01-boka-kotorska: sha256:31f3049742c2a6f5
+    sec-03-02-einfahrt: sha256:65ca9316139187b9
+    sec-03-03-topaljski-zaliv: sha256:fc392d86a1022f0c
+    sec-05-04-kotor: sha256:9a0e3b1815ad2111
+    sec-07-02-barski-zaliv-und-bar: sha256:51baa587e2ff51d7
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

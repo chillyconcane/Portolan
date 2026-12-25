@@ -2,11 +2,11 @@
 id: sec-01-03-luka-gruz-und-rijeka-dubrovacka
 number: '1.3'
 title: Luka Gruž und Rijeka dubrovačka
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Luka Gruž und Rijeka dubrovačka
@@ -43,7 +43,7 @@ Der Seeraum zwischen Lapad, Koločep und der Küste ist Manövriersektor der kro
 
 #### Einklarieren
 
-Gruž ist Grenzübergang für die Einreise über See. Zum Einklarieren machen Yachten längsseits am Zollkai fest; Zollamt und Grenzpolizei liegen beim Fährterminal. Nach Revierportalen ist die Abfertigung ganzjährig rund um die Uhr besetzt (Stand November 2026); amtlich ist das hier nicht bestätigt.
+Gruž ist Grenzübergang für die Einreise über See. Zum Einklarieren machen Yachten längsseits am Zollkai fest; Zollamt und Grenzpolizei liegen beim Fährterminal. Nach Revierportalen ist die Abfertigung ganzjährig rund um die Uhr besetzt (Stand November 2026); amtlich ist das nicht belegt (Stand 12/2026).
 
 #### Marina in Gruž
 

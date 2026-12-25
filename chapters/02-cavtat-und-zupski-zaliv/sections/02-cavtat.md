@@ -2,11 +2,11 @@
 id: sec-02-02-cavtat
 number: '2.2'
 title: Cavtat
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Cavtat
@@ -31,11 +31,11 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ### Cavtatska luka
 
-Rt Sustjepan (42°35'N, 18°13'E), 49 m hoch, ist das Nordwestende eines schmalen Vorsprungs, der 1 sm nach NW reicht. Rt Rat, das Ende eines ähnlichen, 42 m hohen Vorsprungs, liegt 0,3 sm NO. Zwischen beiden öffnet sich die Cavtatska luka mit dem Ort Cavtat nahe ihrem Ende. Die Bucht ist bis auf ihr Ende steil und gibt Küstenschiffen Schutz; in der Mitte liegt eine Festmachertonne. Vor dem Ort gibt es 270 m Kai für kleine Fahrzeuge und kleine Küstenschiffe. Das Hafenfeuer (42°35,1'N, 18°12,7'E) hat weiße, rote und grüne Sektoren. Am Kopf des Westkais steht ein Feuer auf einem roten Turm, am Kopf des Hafenkais eines auf einem weißen Turm. Etwa 370 m südlich von Rt Sveti Roko steht ein befeuertes Einzelgefahrenzeichen. Nach dem Seehandbuch hört der Hafen UKW 10 und 16 ab.
+Rt Sustjepan (42°35'N, 18°13'E), 49 m hoch, ist das Nordwestende eines schmalen Vorsprungs, der 1 sm nach NW reicht. Rt Rat, das Ende eines ähnlichen, 42 m hohen Vorsprungs, liegt 0,3 sm NO. Zwischen beiden öffnet sich die Cavtatska luka mit dem Ort Cavtat nahe ihrem Ende. Die Bucht ist bis auf ihr Ende steil und gibt Küstenschiffen Schutz; in der Mitte liegt eine Festmachertonne. Vor dem Ort gibt es 270 m Kai für kleine Fahrzeuge und kleine Küstenschiffe. Das Hafenfeuer (42°35,1'N, 18°12,7'E) hat weiße, rote und grüne Sektoren. Am Kopf des Westkais steht ein Feuer auf einem roten Turm, am Kopf des Hafenkais eines auf einem weißen Turm. Ein befeuertes Einzelgefahrenzeichen steht etwa 370 m südlich von Rt Sveti Roko; die Lage des Kaps ist nicht belegt (Stand 12/2026), maßgeblich ist die Seekarte. Nach dem Seehandbuch hört der Hafen UKW 10 und 16 ab.
 
 ### Ein- und Ausklarieren
 
-Cavtat ist ein ständiger Grenzübergang für den internationalen Personenverkehr über See und für Yachten der letzte kroatische Hafen vor Montenegro. Zum Ein- und Ausklarieren macht man am abgesperrten Kaiabschnitt mit dem gelben „Q“-Schild fest. Nach Revierportalen ist die Abfertigung für Yachten vor allem in der Saison besetzt (Stand November 2026); die Öffnungszeiten vor dem Anlaufen bei der Grenzpolizei erfragen.
+Cavtat ist ein ständiger Grenzübergang für den internationalen Personenverkehr über See und für Yachten der letzte kroatische Hafen vor Montenegro. Zum Ein- und Ausklarieren macht man am abgesperrten Kaiabschnitt mit dem gelben „Q“-Schild fest. Nach Revierportalen ist die Abfertigung für Yachten vor allem in der Saison besetzt (Stand November 2026); amtlich ist das nicht belegt (Stand 12/2026). Die Öffnungszeiten vor dem Anlaufen bei der Grenzpolizei erfragen.
 
 ### Liegen in Cavtat
 

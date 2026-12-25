@@ -2,11 +2,11 @@
 id: sec-06-03-uvala-jaz-und-uvala-trsteno
 number: '6.3'
 title: Uvala Jaz und Uvala Trsteno
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Uvala Jaz und Uvala Trsteno
@@ -31,6 +31,6 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 ## Manuskript
 
-Die kleine Uvala Jaz (42°17'N, 18°49'E) liegt 1 sm westlich von Budva, die Uvala Trsteno 1 sm westlich davon. Beide Buchten sind geschützt, aber nach Süden offen. Unter dem Ostufer der Uvala Jaz ankert man auf 7 bis 18 m, Sand. Von einem Punkt dicht SW des Hafens von Budva führt eine Rohrleitung zum Nordwestteil des Buchtendes der Uvala Jaz; über ihr nicht ankern.
+Die kleine Uvala Jaz (42°17'N, 18°49'E) liegt 1 sm westlich von Budva, die Uvala Trsteno 1 sm westlich davon. Beide Buchten bieten Schutz, sind aber nach Süden offen. Unter dem Ostufer der Uvala Jaz ankert man auf 7 bis 18 m, Sand. Von einem Punkt dicht SW des Hafens von Budva führt eine Rohrleitung zum Nordwestteil des Buchtendes der Uvala Jaz; über ihr nicht ankern.
 
 Bei Nacht helfen die Feuer der Nachbarschaft (Stand 2025): im Westen Rt Platamuni Fl.W 6 s, 32 m, 9 sm (siehe 6.2), im Osten der Molenkopf von Budva Fl.R 3 s, 6 m, 3 sm, sichtbar von 090° bis 270° (siehe 6.4). Die Buchten selbst haben kein Feuer.

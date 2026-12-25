@@ -2,11 +2,11 @@
 id: sec-05-04-kotor
 number: '5.4'
 title: Kotor
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Kotor
@@ -36,10 +36,10 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 Kotor (42°25'N, 18°46'E) ist ein kleiner Hafen an der Ostseite des Buchtendes, 15 sm innerhalb der Einfahrt in die Boka Kotorska. Der Hauptkai vor der Stadt ist etwa 360 m lang und hat 5,1 bis 8 m Wassertiefe. Die alten Mauern um einen Teil der Stadt sind von See gut zu sehen. An der Nordseite der Stadt steht nahe dem Ufer ein auffälliger Obelisk, der ein rotes Feuer trägt.
 
 - **Ankern:** etwa 0,3 sm NW des Kaikopfs auf 16 bis 18 m, Schlick; große Schiffe etwa 1 sm NW von Sveti Stasije auf 31 m, Schlick.
-- **Funk:** Das Hafenamt Kotor hört UKW 12 und 16, die Lotsen (Kotor Pilot) UKW 16 und 17. Für Schiffe über 500 BRZ besteht Lotsenpflicht.
+- **Funk:** Das Hafenamt Kotor hört UKW 12 und 16, die Lotsen (Kotor Pilot) UKW 16 und 17. Für Schiffe ab 500 BRZ besteht Lotsenpflicht.
 
 Eine Warnung aus dem Kriegsjahr 1999, nach der der Kotorski zaliv vermint und gesperrt sei, stand bis 2024 im Seehandbuch; die Ausgabe 2026 führt sie nicht mehr. Kotor wird heute auch von großen Kreuzfahrtschiffen angelaufen (Stand November 2026).
 
 ### Einklarieren und Liegen
 
-Kotor ist Einreisehafen; zum Einklarieren macht man am Zollkai fest. Der innere Hafen wird als Marina betrieben, mit Muringen, Wasser und Strom für 50 bis 60 Yachten bis 50 m auf etwa 5 m Wassertiefe. Die Yachtplätze sieht man oft erst, wenn man das Kreuzfahrtschiff am Außenkai gerundet hat. Als Landmarke dient ein Denkmal im Park 100 m NNO.
+Kotor ist Einreisehafen; zum Einklarieren macht man am Zollkai fest. Der innere Hafen wird als Marina betrieben, nach Revierportalen mit Muringen, Wasser und Strom für 50 bis 60 Yachten bis 50 m auf etwa 5 m Wassertiefe; vom Betreiber ist das nicht belegt (Stand 12/2026). Die Yachtplätze sieht man oft erst, wenn man das Kreuzfahrtschiff am Außenkai gerundet hat. Als Landmarke dient ein Denkmal im Park 100 m NNO.
