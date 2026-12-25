@@ -89,7 +89,7 @@ structure:
     public: true
     title: Skiathos
     path: chapters/01-skiathos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -103,7 +103,7 @@ structure:
     public: true
     title: Skopelos
     path: chapters/02-skopelos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Glossa und Loutraki
     path: chapters/03-glossa-und-loutraki
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -127,7 +127,7 @@ structure:
     public: true
     title: Alonnisos
     path: chapters/04-alonnisos
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -141,7 +141,7 @@ structure:
     public: true
     title: Peristera, Kyra Panagia, Gioura und Psathoura
     path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -153,13 +153,13 @@ structure:
       path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura/sections/02-kyra-panagia-gioura-und-psathoura.md
     - id: sec-05-03-schutzgebiet-und-damaliges-meidegebiet
       public: false
-      title: Schutzgebiet und damaliges Meidegebiet
+      title: Schutzgebiet und Meidegebiet
       path: chapters/05-peristera-kyra-panagia-gioura-und-psathoura/sections/03-schutzgebiet-und-damaliges-meidegebiet.md
   - id: ch-06-skantzoura
     public: true
     title: Skantzoura
     path: chapters/06-skantzoura
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
