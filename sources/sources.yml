@@ -100,3 +100,20 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-ifq-ospedaletti-2023
+  type: webpage
+  title: Liguria, per il porto di Ospedaletti c'è un nuovo progetto
+  author:
+  - literal: Il Fatto Quotidiano
+  issued:
+    date-parts:
+    - - 2023
+      - 3
+      - 14
+  URL: https://www.ilfattoquotidiano.it/2023/03/14/liguria-per-il-porto-di-ospedaletti-ce-un-nuovo-progetto-la-solita-colata-di-cemento/7093441/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 25
+  note: Pressebericht, nicht amtlich. Nur für die Baugeschichte des Hafens (Grundsteinlegung 2007, Konkurs der Baufirma, neues Projekt 2023); keine Betriebs- oder Tiefenangaben.

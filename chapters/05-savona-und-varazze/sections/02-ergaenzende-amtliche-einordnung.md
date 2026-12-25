@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert; Titel nach den beschriebenen Orten, der bisherige Inhalt (amtliche Hafenkarte, `src-ihm-savona-vado`, Recherche 04.12.2026) ist am Ende erhalten. Belege: Pub. 131 (2025) Abschn. 10.12, S. 207–211; 10.13, S. 211; Feuer Pub. 113 (Nov. 2025) Nr. 7490, 7500, 7504. Yachtliegeplätze Savona und Varazze ohne Beleg; Nachlauf. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A11.3):** Albisola Marina ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 10.12, PDF-S. 223, und 10.13, PDF-S. 227; Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) ohne Eintrag für Albisola. Das Schutzgebiet bei Punta del Maiolo und die Verbotsgebiete im Hinweis zu Varazze (Pub. 131 10.13) gehören nicht zu Albisola und wurden dort nicht übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Savona
@@ -42,7 +44,7 @@ Feuer (Stand 2025): Verlängerung des Wellenbrechers Fl R 2s, Feuerhöhe 12 m, T
 
 ### Albisola Marina
 
-Das Städtchen liegt 1,5 sm nordöstlich von Savona und ist an Bahnhof, Eisenbahnbrücke und einer Kirche mit Statue zu erkennen.
+Das Städtchen (44°20′N 8°30′E) liegt 1,5 sm nordöstlich von Savona und ist an Bahnhof, Eisenbahnbrücke und einer Kirche mit Statue zu erkennen. Bis Capo d’Albisola reicht das Lotsengebiet von Savona; Lotsenpflicht haben dort nur Schiffe über 500 BRZ. Einen eigenen Yachthafen und ein eigenes Feuer verzeichnen die amtlichen Quellen für Albisola nicht; der nächste Hafen ist Savona.
 
 ### Celle Ligure
 
