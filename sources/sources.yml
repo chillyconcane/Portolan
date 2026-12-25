@@ -78,3 +78,35 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-mase-dm-parchi-sommersi-baia-gaiola-2002
+  type: legislation
+  title: Decreti ministeriali 7 agosto 2002, Istituzione del Parco sommerso di Baia e del Parco sommerso di Gaiola
+  author:
+  - literal: Ministero dell'Ambiente e della Tutela del Territorio
+  issued:
+    date-parts:
+    - - 2002
+      - 8
+      - 7
+  gw:
+    kind: norm
+    version_date: '2002-08-07'
+    license: Amtliches Werk (Art. 5 L. 633/1941), nur zitiert
+    attribution: Ministero dell'Ambiente, DM 7 agosto 2002 (Parco sommerso di Baia, Parco sommerso di Gaiola)
+  note: Gazzetta Ufficiale vom 12.09.2002; Text über mase.gov.it, ermittelt 25.12.2026 (A8.2). Zonen und Eckpunkte Art. 2, 4, Aufsicht Art. 5; spätere Änderungen nicht geprüft.
+- id: src-mase-dm-amp-punta-campanella-2010
+  type: legislation
+  title: Decreto ministeriale 30 luglio 2010, Regolamento di esecuzione e organizzazione dell'Area marina protetta Punta Campanella
+  author:
+  - literal: Ministero dell'Ambiente e della Tutela del Territorio e del Mare
+  issued:
+    date-parts:
+    - - 2010
+      - 7
+      - 30
+  gw:
+    kind: norm
+    version_date: '2010-07-30'
+    license: Amtliches Werk (Art. 5 L. 633/1941), nur zitiert
+    attribution: Ministero dell'Ambiente, DM 30 luglio 2010 (AMP Punta Campanella)
+  note: Gazzetta Ufficiale Nr. 195 vom 21.08.2010; Text über mase.gov.it, ermittelt 25.12.2026 (A8.2). Fahrt Art. 14, Ankern Art. 16, Bojenfelder.

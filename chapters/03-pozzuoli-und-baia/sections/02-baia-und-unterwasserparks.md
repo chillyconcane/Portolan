@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.30, S. 311, PDF-S. 318; Feuer Pub. 113 (Nov. 2025) Nr. 9384. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A8.3):** Aussagen eigenständig formuliert eingearbeitet (Herausgebersprache). Unterwasserparks: NGA Pub. 131 (`src-nga-pub131-2025`) Abschn. 13.29, 13.30; Zonen und Eckpunkte nach den Ministerialdekreten des Umweltministeriums vom 07.08.2002 über den Parco sommerso di Baia und den Parco sommerso di Gaiola (`src-mase-dm-parchi-sommersi-baia-gaiola-2002`), Art. 2, 4, 5; Gaiola-Eckpunkte von Grad/Minuten/Sekunden in Dezimalminuten umgerechnet. Spätere Änderungen, Tonnenfelder und Parkordnung nicht ermittelt. Keine Freigabe.
+
 ## Manuskript
 
 ### Baia
@@ -40,4 +42,14 @@ Vor dem Hafen ankert man auf 29 m über gut haltendem Schlamm. Dicht südöstlic
 
 ### Unterwasserparks
 
-Bei Baia ist ein Unterwasserpark eingerichtet. Weitere Unterwasserparks liegen 0,4 sm südwestlich von Punta della Gaiola und 0,8 sm nordnordöstlich von Fortino Tenaglia.
+Bei Baia ist ein Unterwasserpark eingerichtet. Weitere Unterwasserparks liegen 0,4 sm südwestlich von Punta della Gaiola und 0,8 sm nordnordöstlich von Fortino Tenaglia. Handels- und Fahrgastschiffe über 500 BRZ dürfen sich den Meeresschutzgebieten an dieser Küste nicht auf weniger als 2 sm nähern. Für Sportboote gelten die Zonen der beiden Parks Parco sommerso di Baia und Parco sommerso di Gaiola, die das italienische Umweltministerium 2002 eingerichtet hat; spätere Änderungen der Verordnungen sind nicht geprüft.
+
+#### Parco sommerso di Baia
+
+Der Park reicht vom Kopf der Südmole des Hafens Baia bis zur Mole des Lido di Augusto; Eckpunkte sind unter anderem 40°49,91' N, 14°05,94' O, 40°49,60' N, 14°05,94' O und 40°49,07' N, 14°04,61' O. Zone A vor Punta Epitaffio steht unter Vollschutz: Baden, Tauchen, Fahren, Ankern, Festmachen und Fischen sind verboten. Ausnahmen gelten für Dienst- und Forschungsboote, genehmigte geführte Tauchgänge und weitere genehmigte Fahrten. In Zone B, vom Lido di Augusto bis zum Lido Montenuovo, darf man baden und schnorcheln; freies Fahren, Ankern und Festmachen sind verboten, Motorfahrt ist mit Genehmigung bis 5 kn zulässig. Im übrigen Park, Zone C, sind Fahren, Ankern und Festmachen ebenfalls nicht frei; geankert und festgemacht wird nur in den Feldern mit Tonnen, die der Parkträger ausweist.
+
+#### Parco sommerso di Gaiola
+
+Der Park liegt vor Posillipo; Eckpunkte sind unter anderem 40°47,73' N, 14°11,61' O, 40°47,13' N, 14°11,32' O und 40°47,70' N, 14°10,93' O. Zone A steht unter Vollschutz. In Zone B, der übrigen Fläche, ist Motorfahrt bis 5 kn erlaubt; geankert und festgemacht wird nur an ausgewiesenen Stellen.
+
+Die Aufsicht über beide Parks führen die Capitaneria di Porto Napoli und die Carabinieri; die Verwaltung lag bei der Einrichtung vorläufig bei der Soprintendenza. Die heute geltende Parkordnung, die Lage der Tonnenfelder und Zonenkarten sind nicht ermittelt. Wer ankern oder tauchen will, fragt vorher beim Parkträger nach.

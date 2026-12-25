@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.24–13.26, S. 309, 310, PDF-S. 316, 317; Feuer Pub. 113 (Nov. 2025) Nr. 9328, 9332, 9344, 9348, 9352, 9356. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A8.3):** Aussagen eigenständig formuliert eingearbeitet (Herausgebersprache). Casamicciola Terme: Lage NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 13.25, PDF-S. 327; Position und Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 9340, 9341, gegen die Feuerliste geprüft. Nicht amtlich und als solches gekennzeichnet: Versorgung und Hafenbüro nach Betreiberseite ischia.it; Verschlammung nach Bericht des Vizekommissars vom 14.02.2023 (Presse). Tiefen- und Längenangaben der Betreiber (bis 5,5 m) und von ADAC-Skipper (3,5 m) widersprechen sich und sind nicht übernommen. Keine Freigabe.
+
 ## Manuskript
 
 ### Ischia
@@ -46,7 +48,9 @@ Lacco Ameno an der Nordküste erkennt man an einem Turm und einem weißen Haus a
 
 ### Casamicciola Terme
 
-Casamicciola Terme, 0,7 sm östlich von Lacco Ameno, ist ein weiterer auffälliger Ort mit kleinem Hafen, an dem Tragflügelfähren anlegen.
+Casamicciola Terme (40°45,1' N, 13°54,6' O, Hafenfeuer), 0,7 sm östlich von Lacco Ameno, ist ein weiterer auffälliger Ort mit kleinem Hafen, an dem Tragflügelfähren anlegen. Die Außenmole trägt 20 m vor ihrem Kopf einen grünen Pfosten mit Fl G 4s, Feuerhöhe 7 m, Tragweite 5 sm, die Innenmole einen roten Pfosten mit F R, Feuerhöhe 7 m, Tragweite 2 sm (Stand 2025). Beide Feuer sind privat; das erste ist als nicht genehmigt, das zweite als vorübergehend verzeichnet. Bei Nacht verlässt man sich also besser nicht allein auf sie. Der Ort liegt im Schutzgebiet Regno di Nettuno (siehe 1.2).
+
+Nach der Unwetterflut vom 26. November 2022 verschlammte das Hafenbecken, die Fähren wichen in den Hafen von Ischia aus, und der Grund wurde neu vermessen (Stand der Berichte Februar 2023). Amtliche Tiefen für den heutigen Zustand liegen nicht vor. Nicht amtlich, nach Angaben des Hafenbetreibers: Wasser, Strom, Slipanlage, Duschen und Müllentsorgung sind vorhanden, Treibstoff und Kran nicht; das Hafenbüro der Gemeinde ist rund um die Uhr besetzt. Tiefgang und Liegeplatz klärt man vor dem Anlaufen mit dem Hafen.
 
 ### Porto d'Ischia
 

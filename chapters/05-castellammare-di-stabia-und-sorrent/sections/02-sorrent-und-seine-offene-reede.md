@@ -24,6 +24,8 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 **Initialisierung 16.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 13.36–13.38, S. 321, 322, PDF-S. 328, 329; Feuer Pub. 113 (Nov. 2025) Nr. 9552, 9560, 9564, 9568. Keine Freigabe.
 
+**Ausbau 25.12.2026 (A8.3):** Aussagen eigenständig formuliert eingearbeitet (Herausgebersprache). Bocca Piccola: NGA Pub. 131 (`src-nga-pub131-2025`) Abschn. 13.38, 13.39, 13.41, PDF-S. 339–341; Regeln des Meeresschutzgebiets Punta Campanella nach DM 30.07.2010 (`src-mase-dm-amp-punta-campanella-2010`), Art. 14, 16 und Abschnitt Bojenfelder. Breite, Strom und Verkehr der Durchfahrt nicht in den Quellen. Keine Freigabe.
+
 ## Manuskript
 
 ### Küste bis Punta Campanella
@@ -68,4 +70,8 @@ Punta Campanella ist die südliche Einfahrtsspitze des Golfs von Neapel. Das Feu
 
 ### Bocca Piccola
 
-Die Bocca Piccola (40°34' N, 14°18' O) zwischen Punta Campanella und Capri ist tief und frei von Gefahren.
+Die Bocca Piccola (40°34' N, 14°18' O) zwischen Punta Campanella und Capri ist tief und frei von Gefahren. Capri liegt am Südende des Golfs von Neapel und zugleich am Nordende des Golfs von Salerno; die Bocca Piccola verbindet also die beiden Golfe. Breite der Durchfahrt, Strom und Verkehr sind in den Quellen nicht angegeben; die Seekarte zeigt die Lage.
+
+Die Durchfahrt grenzt an das Meeresschutzgebiet Punta Campanella. Wassermotorräder sind dort verboten. In Zone A ist jede Fahrt untersagt. In den Zonen B und C darf man unter Segel, mit Riemen, Pedalen oder Elektromotor frei fahren; mit Verbrennungsmotor gelten innerhalb von 300 m vor der Küste höchstens 5 kn, außerhalb höchstens 10 kn. Ankern ist in den Zonen A und B verboten. In Zone C ist es nur von 8 bis 20 Uhr erlaubt, nicht näher als 100 m an Stränden und 50 m an Steilküsten, nicht auf Seegraswiesen (Posidonia) oder Korallenbewuchs und nicht in oder nahe bei Bojenfeldern. Bojen läuft man mit höchstens 3 kn und senkrecht zur Boje an; die übrigen Festmacherregeln stehen in der Verordnung des Schutzgebiets (Stand 2010).
+
+An der Küste von Punta Campanella nach Positano liegen weitere Naturreservate bis Capo di Sorrento und um Li Galli, mit einem Randstreifen von 2 sm, in dem Schiffe ab 500 BRZ nicht fahren dürfen. Von Juni bis September soll dort die Fahrt näher als 0,3 sm an der Küste verboten sein.
