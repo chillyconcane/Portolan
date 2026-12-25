@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Castelsardo und die Golfostseite
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Castelsardo und die Golfostseite
 
@@ -32,7 +32,7 @@ Von Porto Torres bis Punta Tramontana, 11,3 sm ostnordöstlich, besteht das Ufer
 
 ### Castelsardo
 
-Die Stadt Castelsardo steht auf einem kleinen, kegelförmigen Vorsprung 4 sm nordöstlich von Punta Tramontana. Auf seinem 114 m hohen Gipfel steht eine alte befestigte Zitadelle mit der hohen Antenne eines Fernsehumsetzers. Von Westen sieht man den Glockenturm des Doms tiefer am Hang; er gleicht einem Leuchtturm. Dicht westlich der Stadt steht die teilweise verfallene Torre Fragiano.
+Die Stadt Castelsardo steht auf einem kleinen, kegelförmigen Vorsprung 4 sm nordöstlich von Punta Tramontana. Auf seinem 114 m hohen Gipfel steht eine alte befestigte Zitadelle mit der hohen Antenne eines Fernsehumsetzers. Von Westen sieht man den Glockenturm des Doms tiefer am Hang; er gleicht einem Leuchtturm. Dicht westlich der Stadt steht die teilweise verfallene Torre Fragiano. Den Sportboothafen Castelsardo Marina verzeichnet OpenStreetMap um 40°54,8′N 8°42,0′E (Übersichtspunkt); Liegeplätze, Tiefen und UKW-Kanal sind nicht belegt (Stand 12/2026).
 
 #### Untiefen
 

@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Stintino und die Asinara-Durchlässe
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Stintino und die Asinara-Durchlässe
 
@@ -22,7 +22,7 @@ Porto Ferro mit Türmen, Capo dell'Argentiera mit Bergwerk, unzugängliche Küst
 
 NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 291–293; PDF-Seiten 298–300.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
-**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 398 (Zugangsverbot über 500 BRZ, Asinara). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
+**Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Italien PDF-S. 398 (Zugangsverbot ab 500 BRZ, Asinara). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-b.md`.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 12.47, 12.48, S. 291–292, PDF-S. 298–299; Parkregeln unverändert nach src-parco-asinara-arrivo und src-nga-pub140-2025; Feuer Pub. 113 (Nov. 2025) Nr. 8212, 8264, 8264.5, 8265, 8266, 8268. Keine Freigabe.
 
@@ -56,16 +56,16 @@ Punta Trabuccato, 4,3 sm südsüdöstlich von Punta della Scorno, ist das Ende e
 
 Insel und Küstengewässer bilden den Nationalpark Asinara. Um die Insel liegt ein Sperrgebiet; Landen ist nur Rettungs- und Aufsichtskräften und Personen mit Genehmigung der Parkverwaltung erlaubt.
 
-Der Nationalpark nennt für private Segelboote Zugang mit Aufenthalt an verwalteten Bojenfeldern zwischen Fornelli und Cala d’Oliva. Die konkrete Ankunft und Festmacheberechtigung ist innerhalb der Schutzgebietsordnung zu regeln; die alten Reedeplätze sind keine freie Ankererlaubnis.
+Private Yachten liegen an den Bojenfeldern des Parks zwischen Fornelli und Cala d’Oliva (siehe unten); die alten Reedeplätze sind keine freie Ankererlaubnis.
 
-Für Fahrzeuge über 500 BRZ ist der Zugang bis 2 sm um das Meeresschutzgebiet Asinara verboten. Sportboote unter dieser Größe betrifft das nicht; für sie gelten Zonenplan und Reglement des Nationalparks.
+Für Fahrzeuge ab 500 BRZ ist der Zugang bis 2 sm um das Meeresschutzgebiet Asinara verboten. Sportboote unter dieser Größe betrifft das nicht; für sie gelten Zonenplan und Reglement des Nationalparks.
 
 
 ### Stintino
 
 Der Golfo dell'Asinara östlich der Insel bietet gute Ankerplätze, geschützt gegen Wind aus dem Nordwest-, Südwest- und Südostquadranten. Von Punta Negra, 1,8 sm südöstlich von Capo del Falcone, bis Porto Torres, 9 sm südöstlich, sind seine Ufer niedrig und sandig mit Teichen dahinter. Im Golf herrscht Nordwest vor, oft stürmisch; der seltene Nordost bringt meist grobe See. Ist die Küste Sardiniens von See klar zu sehen, ist meist Nordost- oder Südostwind zu erwarten; trägt der Monte Scomunica eine Wolkenkappe, meist starker Nordwest oder Südwest. Feste Strömungen gibt es nicht, nur windabhängige Oberflächenströme.
 
-Der kleine Ort Stintino liegt 1 sm südlich von Punta Negra und hat mehrere auffällige weiße Häuser; 1 sm südlich stehen zwei auffällige Schornsteine einer Thunfischerei. Etwa 0,7 sm östlich des Ortes ankert man auf 29 m über Sand mit gutem Halt.
+Der kleine Ort Stintino liegt 1 sm südlich von Punta Negra und hat mehrere auffällige weiße Häuser; 1 sm südlich stehen zwei auffällige Schornsteine einer Thunfischerei. Etwa 0,7 sm östlich des Ortes ankert man auf 29 m über Sand mit gutem Halt. Für Sportboote verzeichnet OpenStreetMap in Stintino die Häfen Porto Mannu und Stintino Marina (um 40°56,3′N 8°13,9′E, Übersichtspunkt); Liegeplätze, Tiefen und UKW-Kanal sind nicht belegt (Stand 12/2026).
 
 #### Feuer
 
@@ -73,4 +73,4 @@ Feuer (alle Stand 2025): Isola Asinara, Punta della Scorno Fl(4) W 20s, Feuerhö
 
 ### Bojenfelder und Zugang
 
-Der Park hat fünf Bojenfelder an der Ostseite der Insel, von Süden nach Norden: Fornelli, Cala Reale mit Lazzaretto, Punta Trabuccato mit Cala delle Barche Napoletane, Cala del Bianco mit Ponte Bianco und Cala d'Oliva. Vor dem Einlaufen in den Meeresschutzbereich ist eine Anmeldung Pflicht. Die Zone A der Vollreserve darf weder unter Segel noch unter Motor befahren werden. Mit dem Beiboot dürfen nur die Hauptmolen von Cala d'Oliva und Cala Reale angelaufen werden. Der Zugang zur Insel ist nach dem Disciplinare 2026 nur an den Molen von Fornelli, Cala Reale und Cala d'Oliva erlaubt. Vor Cala Reale reicht eine Untiefe mit aufragenden Felsen von der großen Leuchtbake fast eine Meile nach Südosten.
+Der Park hat fünf Bojenfelder an der Ostseite der Insel, von Süden nach Norden: Fornelli, Cala Reale mit Lazzaretto, Punta Trabuccato mit Cala delle Barche Napoletane, Cala del Bianco mit Ponte Bianco und Cala d'Oliva. Vor dem Einlaufen in den Meeresschutzbereich ist eine Anmeldung Pflicht. Die Zone A der Vollreserve darf weder unter Segel noch unter Motor befahren werden. Mit dem Beiboot dürfen nur die Hauptmolen von Cala d'Oliva und Cala Reale angelaufen werden. Der Zugang zur Insel ist nach dem Disciplinare 2026 nur an den Molen von Fornelli, Cala Reale und Cala d'Oliva erlaubt. Vor Cala Reale reicht eine Untiefe mit aufragenden Felsen von der großen Leuchtbake fast eine Meile nach Südosten. Die Zonengrenzen in Koordinaten sind nicht belegt (Stand 12/2026); sie stehen in der Zonenkarte des Parks, die Regeln im Grundlagenband (6.1).

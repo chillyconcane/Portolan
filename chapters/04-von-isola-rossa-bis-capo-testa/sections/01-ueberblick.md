@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Isola Rossa bis Capo Testa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Isola Rossa bis Capo Testa
 
@@ -28,7 +28,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 ### Isola Rossa
 
-Die 27 m hohe Isola Rossa, 9 sm nordöstlich von Castelsardo, ist kahl, rötlich und von Klippen umgeben. Auf einer 23 m hohen Spitze dicht östlich der Insel steht ein auffälliger Turm. Etwa 0,5 sm südlich der Insel liegt eine Untiefe mit 7,9 m. Etwa 4 sm nordöstlich liegt ein Sperrgebiet.
+Die 27 m hohe Isola Rossa, 9 sm nordöstlich von Castelsardo, ist kahl, rötlich und von Klippen umgeben. Auf einer 23 m hohen Spitze dicht östlich der Insel steht ein auffälliger Turm. Etwa 0,5 sm südlich der Insel liegt eine Untiefe mit 7,9 m. Etwa 4 sm nordöstlich liegt ein Sperrgebiet. Beim gleichnamigen Ort verzeichnet OpenStreetMap den kleinen Hafen Marina Isola Rossa (um 41°00,8′N 8°52,3′E, Übersichtspunkt).
 
 ### Punta di li Francesi
 

@@ -5,8 +5,12 @@ befunde:
   art: fakt
   schweregrad: gering
   befund: Registerposition Isola Rossa lag in der Toskana (42°22′N, OSM-Verwechslung); entfernt, Ort jetzt ohne Position.
-  richtung: 'Position aus Seekarte oder italienischer Feuerliste nachtragen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt für Isola Rossa (Gallura) kein Feuer, Pub. 131 nennt nur die Insel Isola Rossa bei Bosa; eine Position für den Ort lässt sich aus den vorhandenen Quellen nicht ableiten, Seekarte oder Elenco Fari nötig.'
+  richtung: 'Position aus Seekarte oder italienischer Feuerliste nachtragen. Entschieden 24.12.2026 (Peter, Entscheidung E7):
+    OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht
+    gegen Seekarte geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt für Isola Rossa (Gallura) kein Feuer, Pub. 131 nennt nur
+    die Insel Isola Rossa bei Bosa; eine Position für den Ort lässt sich aus den vorhandenen Quellen nicht ableiten, Seekarte
+    oder Elenco Fari nötig.'
   status: entschieden
 - id: b-002
   abschnitt: sec-01-01-ueberblick
@@ -14,8 +18,11 @@ befunde:
   schweregrad: gering
   befund: 'Stintino: Quelle nennt 39°56′N (Druckfehler, richtig etwa 40°56′N); Registerposition beibehalten. Yachthäfen Stintino
     ohne Daten.'
-  richtung: 'Position gegen Seekarte bestätigen, Hafenangaben ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Position bestätigt: Pub. 113 (Nov. 2025, Nr. 8264 und 8264.5) setzt die Hafenfeuer von Stintino auf 40°56,2′N 8°13,9′E, also 40°56′N (nicht 39°56′N). Yachthafenangaben für Stintino liegen in keiner vorhandenen Quelle vor.'
+  richtung: 'Position gegen Seekarte bestätigen, Hafenangaben ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11):
+    Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Position bestätigt: Pub. 113 (Nov. 2025, Nr. 8264 und 8264.5) setzt die Hafenfeuer
+    von Stintino auf 40°56,2′N 8°13,9′E, also 40°56′N (nicht 39°56′N). Yachthafenangaben für Stintino liegen in keiner vorhandenen
+    Quelle vor.'
   status: entschieden
 - id: b-003
   abschnitt: sec-01-01-ueberblick
@@ -23,15 +30,22 @@ befunde:
   schweregrad: wesentlich
   befund: Zonen, Bojenfelder und Zugangsregeln des Nationalparks Asinara nur allgemein beschrieben.
   richtung: Zonenkarte und aktuelle Regeln des Parco Nazionale dell'Asinara einarbeiten.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Ergänzt: Bojenfelder nach Parkseite asinaramarina.com (Fornelli, Cala Reale–Lazzaretto, Punta Trabuccato–Cala delle Barche Napoletane, Cala del Bianco–Ponte Bianco, Cala d''Oliva) und Disciplinare 2026 (parcoasinara.org, Beschluss Nr. 4 vom 19.02.2026, Nulla osta MASE vom 09.03.2026: Zugang zur Insel nur an den Molen Fornelli, Cala Reale und Cala d''Oliva). Nicht ermittelt: Zonengrenzen in Koordinaten (Zonenkarte nicht im Volltext).'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: Bojenfelder und Zugang nach Disciplinare 2026 im Text; Zonengrenzen in Koordinaten im Text als
+    „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Ergänzt: Bojenfelder
+    nach Parkseite asinaramarina.com (Fornelli, Cala Reale–Lazzaretto, Punta Trabuccato–Cala delle Barche Napoletane, Cala
+    del Bianco–Ponte Bianco, Cala d''Oliva) und Disciplinare 2026 (parcoasinara.org, Beschluss Nr. 4 vom 19.02.2026, Nulla
+    osta MASE vom 09.03.2026: Zugang zur Insel nur an den Molen Fornelli, Cala Reale und Cala d''Oliva). Nicht ermittelt:
+    Zonengrenzen in Koordinaten (Zonenkarte nicht im Volltext).'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: gering
   befund: Hafen Castelsardo und Marina Isola Rossa ohne Daten; Abschnitt ohne Feuer.
-  richtung: 'Hafenangaben und Feuer ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt weder für Castelsardo noch für Isola Rossa ein Feuer unter diesem Namen; Hafendaten stehen in keiner vorhandenen Quelle.'
+  richtung: 'Hafenangaben und Feuer ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text
+    als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Pub. 113 (Nov. 2025) führt weder für Castelsardo noch für Isola Rossa ein Feuer unter
+    diesem Namen; Hafendaten stehen in keiner vorhandenen Quelle.'
   status: entschieden
 - id: b-005
   abschnitt: book
@@ -39,5 +53,8 @@ befunde:
   schweregrad: mittel
   befund: Quelle src-adsp-sardegna-piani-2026 wird im Text nicht verwendet.
   richtung: Verwendung klären oder Quelle entfernen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Quellverzeichnis-Eintrag bleibt; die Piani und Disciplinari der Hafenbehörde ADSP Sardegna wurden hier nicht ausgewertet, der Text verwendet sie nicht.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Quelleneintrag bleibt als Verweis für die Hafenbehörde; der Text stützt sich auf Pub. 131 und die
+    Parkregeln (Entscheidung E9: Protokolleintrag, kein Textmangel). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Quellverzeichnis-Eintrag
+    bleibt; die Piani und Disciplinari der Hafenbehörde ADSP Sardegna wurden hier nicht ausgewertet, der Text verwendet sie
+    nicht.'

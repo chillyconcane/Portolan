@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Porto Torres
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Porto Torres
 
@@ -34,7 +34,7 @@ Heftiger Nordwest, im Winter häufig, kann in den Zufahrten schwere See und star
 
 #### Alter Hafen
 
-Der alte Hafen an der Ostseite wird von zwei Wellenbrechern geschützt, die eine 270 m breite, nach Nordost offene Einfahrt bilden. Er teilt sich in das Außenbecken (Avamporto) und das Innenbecken (Porto Interno). Der Molo di Ponente ist innen mit drei Liegeplätzen ausgebaut. Der 448 m lange Molo di Levante verläuft nach Nordwest und hat 10,4 bis 13 m; an seiner Innenseite, der Banchina Alti Fondali, liegen Fähren und Frachter. Die 80 m breite Einfahrt zum Innenbecken führt zwischen zwei Molen hindurch; das Becken hat 740 m Kai mit 5,5 bis 6,5 m. Der alte Hafen nimmt Fahrzeuge bis 150 m Länge und 8 m Tiefgang auf. In seiner Einfahrt liegt ein Stromkabel.
+Der alte Hafen an der Ostseite wird von zwei Wellenbrechern geschützt, die eine 270 m breite, nach Nordost offene Einfahrt bilden. Er teilt sich in das Außenbecken (Avamporto) und das Innenbecken (Porto Interno). Der Molo di Ponente ist innen mit drei Liegeplätzen ausgebaut. Der 448 m lange Molo di Levante verläuft nach Nordwest und hat 10,4 bis 13 m; an seiner Innenseite, der Banchina Alti Fondali, liegen Fähren und Frachter. Die 80 m breite Einfahrt zum Innenbecken führt zwischen zwei Molen hindurch; das Becken hat 740 m Kai mit 5,5 bis 6,5 m. Der alte Hafen nimmt Fahrzeuge bis 150 m Länge und 8 m Tiefgang auf. In seiner Einfahrt liegt ein Stromkabel. Sportboote liegen nach OpenStreetMap in der Cormorano Marina am alten Hafen (um 40°50,4′N 8°24,3′E, Übersichtspunkt); Plätze und Tiefen beim Betreiber erfragen.
 
 #### Neuer Hafen
 
@@ -42,7 +42,7 @@ Der neue Hafen mit Ölterminal an der Westseite wird von einem Wellenbrecher ges
 
 #### Lotsen und Vorschriften
 
-Für Fahrzeuge über 500 t ist das Lotsen Pflicht; die Lotsen sind über UKW-Kanal 12 oder 16 erreichbar und steigen meist etwa 1 sm vor dem Wellenbrecher über, bei großen Tankern bis 3 sm. Für Handelsschiffe über 500 BRZ ist der Festmacherdienst Pflicht; Schlepper sind Pflicht für Fahrzeuge mit Gefahrgut, für Fahrzeuge über 20 Jahre und bei mehr als 25 kn Wind.
+Für Fahrzeuge ab 500 t ist das Lotsen Pflicht; die Lotsen sind über UKW-Kanal 12 oder 16 erreichbar und steigen meist etwa 1 sm vor dem Wellenbrecher über, bei großen Tankern bis 3 sm. Für Handelsschiffe ab 500 BRZ ist der Festmacherdienst Pflicht; Schlepper sind Pflicht für Fahrzeuge mit Gefahrgut, für Fahrzeuge über 20 Jahre und bei mehr als 25 kn Wind.
 
 #### Reeden und Verbote
 
@@ -51,7 +51,3 @@ Zwei Reedegebiete liegen nordöstlich des Hafens: Balai 1, etwa 2 sm nordöstlic
 #### Feuer
 
 Feuer (alle Stand 2025): Porto Torres LFl(2) W 10s, Feuerhöhe 45 m, Tragweite 16 sm; alter Hafen, Ostwellenbrecher LFl R 6s, Feuerhöhe 11 m, Tragweite 8 sm, Westwellenbrecher LFl G 6s, Feuerhöhe 11 m, Tragweite 11 sm; Pontile di Levante Fl(3) R 10s, Feuerhöhe 10 m, Tragweite 4 sm; Ostkopf Fl(3) G 10s, Feuerhöhe 9 m, Tragweite 4 sm; Richtfeuer Ost, Unterfeuer Iso R 2s, Feuerhöhe 16 m, Oberfeuer 120 m in 180° F R, Feuerhöhe 23 m; Richtfeuer West, Unterfeuer Iso G 2s, Feuerhöhe 27 m, Oberfeuer 120 m in 180° F G, Feuerhöhe 35 m; alle Richtfeuer Tragweite 2 sm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
