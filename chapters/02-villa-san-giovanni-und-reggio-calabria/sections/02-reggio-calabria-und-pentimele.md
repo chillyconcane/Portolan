@@ -2,11 +2,11 @@
 id: sec-02-02-reggio-calabria-und-pentimele
 number: '2.2'
 title: Reggio Calabria und Pentimele
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Reggio Calabria und Pentimele
 
@@ -32,7 +32,7 @@ Reggio Calabria ist eine große Stadt mit bedeutendem Handels- und Fischereihafe
 
 #### Hafen
 
-Nach W schließt den Hafen der Molo di Ponente mit durchgehendem Kai und hoher Brüstungsmauer ab, an dessen Nordende ein Wellenbrecher nach NNO anschließt. Es gibt Anlagen für Fischerei, Ro-Ro-, Massengut-, Fähr- und Containerschiffe, ein Yachtbecken und einen Tragflügelboot-Anleger. Der Kopf des Wellenbrechers zeigt Iso G 2s, Feuerhöhe 14 m, Tragweite 7 sm, der Kopf des Molo di Sottoflutto Iso R 2s, Feuerhöhe 11 m, Tragweite 6 sm (Stand 2025). Die Hafenbehörde hört auf UKW-Kanal 8 und 16.
+Nach W schließt den Hafen der Molo di Ponente mit durchgehendem Kai und hoher Brüstungsmauer ab, an dessen Nordende ein Wellenbrecher nach NNO anschließt. Es gibt Anlagen für Fischerei, Ro-Ro-, Massengut-, Fähr- und Containerschiffe, ein Yachtbecken und einen Tragflügelboot-Anleger. Tiefen, Liegeplätze und Anmeldung im Yachtbecken: nicht belegt (Stand 12/2026). Der Kopf des Wellenbrechers zeigt Iso G 2s, Feuerhöhe 14 m, Tragweite 7 sm, der Kopf des Molo di Sottoflutto Iso R 2s, Feuerhöhe 11 m, Tragweite 6 sm (Stand 2025). Die Hafenbehörde hört auf UKW-Kanal 8 und 16.
 
 Für Villa San Giovanni, Reggio und Saline ist die Autorità di Sistema Portuale dello Stretto die gemeinsame Hafenbehörde. Die Fähranlagen sind keine Liegeplätze für Yachten.
 

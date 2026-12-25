@@ -7,8 +7,13 @@ befunde:
   befund: 'Straße von Messina: Strömungstabellen bzw. Stromkenterzeiten und Hinweise zur Querung für Sportboote fehlen; Verkehrstrennung
     nur erwähnt.'
   richtung: Strömungsangaben (Istituto Idrografico) und Querungsregeln für Sportboote ergänzen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Teilweise ergänzt: Stromwechsel etwa alle sechs Stunden, Bezeichnungen Montante und Scendente, Stromstärken bis 5 bis 6 kn nach Seglerquellen (marenauta.com, scirocco.app, oubliettemagazine.com); amtliche Kenterzeiten stehen in IIM I.3133 (Tavole di marea e correnti), diese Tafel wurde nicht eingesehen und nicht übernommen. Nicht ermittelt: Kenterzeiten.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Strom in der Meerenge nach Pub. 131, Mosetti und Seglerberichten mit Quelle beschrieben; für Kenterzeiten
+    verweist das Buch auf IIM I.3133 „Tavole di marea e correnti“, eine Zeittafel enthält es nicht. Verkehrstrennung und Messina
+    Traffic stehen im Text. Vorher: Q7/E12 24.12.2026: Teilweise ergänzt: Stromwechsel etwa alle sechs Stunden, Bezeichnungen
+    Montante und Scendente, Stromstärken bis 5 bis 6 kn nach Seglerquellen (marenauta.com, scirocco.app, oubliettemagazine.com);
+    amtliche Kenterzeiten stehen in IIM I.3133 (Tavole di marea e correnti), diese Tafel wurde nicht eingesehen und nicht
+    übernommen. Nicht ermittelt: Kenterzeiten.'
 - id: b-002
   abschnitt: sec-01-01-ueberblick
   art: fakt
@@ -24,13 +29,19 @@ befunde:
   schweregrad: wesentlich
   befund: 'Reggio Calabria: Yachtbecken genannt, aber ohne Tiefen, Liegeplätze und Anmeldung.'
   richtung: Angaben zum Yachtbecken bei der Hafenbehörde (src-adsp-stretto) erheben.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 2.2: Tiefen, Liegeplätze und Anmeldung im Yachtbecken im Text als „nicht belegt (Stand 12/2026)“
+    gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben
+    (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt
+    ohne Zahlen, Browser-Nachlauf nötig.'
 - id: b-004
   abschnitt: sec-03-01-ueberblick
   art: fakt
   schweregrad: mittel
   befund: 'Porto Saline: Feuer im Leuchtfeuerverzeichnis zeitweise gelöscht; Zustand von Hafen und Marina unklar.'
   richtung: Aktuellen Zustand über Hafenbehörde und Avvisi ai Naviganti prüfen.
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Betreiber- und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 3.1: gelöschte Feuer mit Stand 2025 genannt; Betrieb von Hafen und Marina im Text als „nicht belegt
+    (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Betreiber-
+    und Hafenbehördenangaben (Liegeplätze, Tiefen, UKW-Kanal) dieses Ortes wurden in diesem Lauf (Stufe gering) nicht gezielt
+    abgerufen; der Text bleibt ohne Zahlen, Browser-Nachlauf nötig.'

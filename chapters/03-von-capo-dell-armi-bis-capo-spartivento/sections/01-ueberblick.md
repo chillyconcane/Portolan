@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Capo dell'Armi, Saline und Bova Marina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Capo dell'Armi, Saline und Bova Marina
 
@@ -36,7 +36,7 @@ Saline, 1,5 sm ostsüdöstlich von Capo dell'Armi an der Mündung der Fiumara di
 
 #### Porto Saline
 
-Porto Saline di Montebello Joniche (37°56' N, 15°43' O), 1 sm südlich von Saline, ist ein kleiner Hafen hinter Wellenbrechern mit einem auf 12 m gebaggerten Wendebecken, einem auf 8 m gebaggerten Hafenbecken und einer Marina. Dicht östlich liegt eine befeuerte Meerwasserentnahme. Die Hafenfeuer und das Feuer der Entnahme sind im Leuchtfeuerverzeichnis als zeitweise gelöscht geführt (Stand 2025).
+Porto Saline di Montebello Joniche (37°56' N, 15°43' O), 1 sm südlich von Saline, ist ein kleiner Hafen hinter Wellenbrechern mit einem auf 12 m gebaggerten Wendebecken, einem auf 8 m gebaggerten Hafenbecken und einer Marina. Dicht östlich liegt eine befeuerte Meerwasserentnahme. Die Hafenfeuer und das Feuer der Entnahme sind im Leuchtfeuerverzeichnis als zeitweise gelöscht geführt (Stand 2025). Ob Hafen und Marina heute betrieben werden: nicht belegt (Stand 12/2026).
 
 ### Melito di Porto Salvo
 

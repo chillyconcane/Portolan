@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Palmi, Bagnara, Scilla und der Nordeingang der Meerenge
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Palmi, Bagnara, Scilla und der Nordeingang der Meerenge
 
@@ -54,7 +54,7 @@ Von Bagnara Calabra bis Capo Paci liegen zahlreiche Felsen innerhalb der 10-m-Li
 
 ### Straße von Messina
 
-In der ganzen Meerenge und vor den angrenzenden Küsten treten starke Strömungen, Neerströme und Wirbel auf; dazu kommen heftige Fallböen. Für die Zufahrten und die Meerenge gilt ein Verkehrstrennungsgebiet. Das VTS Messina Traffic (UKW-Kanal 10, 13, 14 und 16) gibt Informationen, Navigationshilfe und Verkehrsregelung. Teilnahmepflichtig sind unter anderem alle Fahrgastschiffe, Handelsschiffe über 300 BRZ sowie Fischerei- und Sportfahrzeuge über 45 m; für kleinere Sportfahrzeuge ist die Teilnahme freiwillig. Alle Fahrzeuge halten in der Meerenge Hörwache auf UKW-Kanal 10 und 16. Durchfahrende Fahrzeuge halten die Maschine sofort manöverbereit.
+In der ganzen Meerenge und vor den angrenzenden Küsten treten starke Strömungen, Neerströme und Wirbel auf; dazu kommen heftige Fallböen. Für die Zufahrten und die Meerenge gilt ein Verkehrstrennungsgebiet. Das VTS Messina Traffic (UKW-Kanal 10, 13, 14 und 16) gibt Informationen, Navigationshilfe und Verkehrsregelung. Teilnahmepflichtig sind unter anderem alle Fahrgastschiffe, Handelsschiffe ab 300 BRZ sowie Fischerei- und Sportfahrzeuge über 45 m; für kleinere Sportfahrzeuge ist die Teilnahme freiwillig. Alle Fahrzeuge halten in der Meerenge Hörwache auf UKW-Kanal 10 und 16. Durchfahrende Fahrzeuge halten die Maschine sofort manöverbereit.
 
 Viele Seekabel liegen in der Meerenge; ihre Landungsstellen bezeichnen Paare von Baken mit gelb-schwarzen Kugeln und weißem T. Mehrere Anker- und Fischereiverbotsgebiete zeigt die Seekarte.
 
