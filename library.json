@@ -1364,7 +1364,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1382,
+        "words": 2095,
         "sections": {
           "total": 10,
           "open": 0,
@@ -1414,7 +1414,7 @@
           },
           {
             "date": "2026-12-25",
-            "words": 1382,
+            "words": 2095,
             "sections": {
               "total": 10,
               "open": 0,
@@ -1426,8 +1426,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T13:15:07+01:00",
-      "last_commit": "Merge pull request #3606 from chillyconcane/claude/project-thread-yozdqx-sol",
+      "updated_at": "2026-12-25T13:27:26+01:00",
+      "last_commit": "Merge pull request #3607 from chillyconcane/claude/project-thread-q7y3dt-sol",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1456,7 +1456,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 592,
+        "words": 1430,
         "sections": {
           "total": 8,
           "open": 0,
@@ -1503,13 +1503,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 1430,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:23:27Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T13:27:29+01:00",
+      "last_commit": "Merge pull request #3608 from chillyconcane/claude/project-thread-q7y3dt-trop",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1640,7 +1650,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 725,
+        "words": 2087,
         "sections": {
           "total": 8,
           "open": 0,
@@ -1697,13 +1707,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 2087,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T08:23:42Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.0.1 (95bcc66)",
+      "updated_at": "2026-12-25T13:27:31+01:00",
+      "last_commit": "Merge pull request #3609 from chillyconcane/claude/project-thread-q7y3dt-gib",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
