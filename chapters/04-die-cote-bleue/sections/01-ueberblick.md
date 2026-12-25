@@ -84,7 +84,7 @@ Der kleine Hafen liegt in einer Bucht 2 sm östlich von Sausset-les-Pins. Dicht 
 
 Die Angaben stammen aus Hafenführern und Betreiberseiten, nicht aus amtlichen Veröffentlichungen; die Capitainerie meldet man vor der Ankunft auf UKW-Kanal 9.
 
-Der Hafen hat 559 Liegeplätze, davon 30 bis 48 für Gäste (bis 15 m). Die Capitainerie liegt am Quai Vayssière (Tel. +33 4 95 09 50 64, UKW 9); Gäste legen an der Empfangspanne vor der Capitainerie an. Der Hafen schützt gegen Seegang, ist aber bei starkem Mistral ungeschützt.
+Der Hafen hat 559 Liegeplätze, davon 30 bis 48 für Gäste (bis 15 m). Die Capitainerie liegt am Quai Vayssière (Tel. +33 4 95 09 50 64, UKW 9); Gäste legen am Empfangsponton vor der Capitainerie an. Der Hafen schützt gegen Seegang, ist aber bei starkem Mistral ungeschützt.
 (Hafenführer Figaro Nautisme und Betreiberseiten, Abruf 24.12.2026.)
 
 #### Feuer
