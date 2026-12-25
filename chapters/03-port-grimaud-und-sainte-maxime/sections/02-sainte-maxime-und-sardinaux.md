@@ -2,11 +2,11 @@
 id: sec-03-02-sainte-maxime-und-sardinaux
 number: '3.2'
 title: Sainte-Maxime und Sardinaux
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Sainte-Maxime und Sardinaux
 
@@ -32,7 +32,7 @@ Vor dem Ansatz der Südmole reicht eine Felsbank mit mindestens 6 m etwa 0,2 sm 
 
 Die Einfahrt ist rund 60 m breit. Nach dem Hafenführer hat der Hafen 780 Plätze für Boote von 5 bis 30 m, davon 170 für Gäste, und 1,6 bis 3 m Tiefe; die NGA nennt längsseits Tiefgang bis 3,4 m. Gäste melden sich am Tanksteg an, Anruf und Besuch der Capitainerie sind Pflicht. Die Capitainerie am Quai Léon Condroyer hört auf UKW-Kanal 9 und ist in der Saison von 8 bis 20 Uhr besetzt. Festgemacht wird an Muringleinen; Wasser und Strom liegen am Steg, die Tankstelle hat einen Automaten rund um die Uhr (Stand 12/2026).
 
-Vor dem Hafen kann man mit Schutz gegen Mistral ankern, der Platz ist aber gegen Ost- und Südostwind offen. Der Grund hält gut; die Felsbänke südöstlich des Hafens sind zu meiden (NGA). Eigene Anker- oder Sperrflächen für die 300-m-Zone von Sainte-Maxime sind nicht belegt (Stand 12/2026); die Grenzen der Sperrflächen im Golf zeigt die Seekarte. Zum Fährverkehr nach Saint-Tropez liegen keine belegten Angaben vor (Stand 12/2026).
+Vor dem Hafen kann man mit Schutz gegen Mistral ankern, der Platz ist aber gegen Ost- und Südostwind offen. Der Grund hält gut; die Felsbänke südöstlich des Hafens sind zu meiden (NGA). Eigene Anker- oder Sperrflächen für die 300-m-Zone von Sainte-Maxime sind nicht belegt (Stand 12/2026); die Grenzen der Sperrflächen im Golf zeigt die Seekarte.
 
 ### Cap Sardinaux
 
