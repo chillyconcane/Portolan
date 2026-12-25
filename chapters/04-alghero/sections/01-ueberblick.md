@@ -16,13 +16,15 @@ Der Abschnitt beschreibt die Rada d'Alghero mit Landmarken, Wind und Ankerplätz
 
 ## Kurzbeschreibung
 
-Reede zwischen Alghero und Capo Galera, Ostufer sandig, Westufer felsig; Isolotto della Maddalena mit Feuer und flachem Grund; Monte Doglia, Villa auf Capo Galera, Torre Lazzaretto; Südwestwind bis 8 Tage, Wolken- und Nebelzeichen; Ankerplätze auf 20 und 14 m; Hafen Alghero hinter zwei Wellenbrechern bis 70 m und 4 m Tiefgang, Lotsen auf Anfrage, Ankergebiete A bis C; Fertilia mit kleinem flachem Hafen; Feuer.
+Reede zwischen Alghero und Capo Galera, Ostufer sandig, Westufer felsig; Isolotto della Maddalena mit Feuer und flachem Grund; Monte Doglia, Villa auf Capo Galera, Torre Lazzaretto; Südwestwind bis 8 Tage, Wolken- und Nebelzeichen; Ankerplätze auf 20 und 14 m; Hafen Alghero hinter zwei Wellenbrechern bis 70 m und 4 m Tiefgang, Lotsen auf Anfrage, Hafenbehörde auf UKW, Ankergebiete A bis C; Fertilia mit kleinem flachem Hafen ohne eigenes Feuer; Feuer.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
 NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt 05.07.2025; gedruckte Seiten 287–291; PDF-Seiten 294–298.. Ergänzende Primärquellen sind im Quellenverzeichnis einzeln nachgewiesen. Übertragung als ungeprüfter Manuskriptentwurf, keine inhaltliche Freigabe.
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 131 (2025) Abschn. 12.45, S. 290, PDF-S. 297; Feuer Pub. 113 (Nov. 2025) Nr. 8284, 8286, 8288, 8296. Keine Freigabe.
+
+**Ausbau 25.12.2026 (A18.3):** Fertilia knapp ergänzt, Quellen ausgeschöpft; Funk der Hafenbehörde Alghero ergänzt. Belege: NGA Pub. 131, 19. Aufl. 2025 (`src-nga-pub131-2025`, Abgleichsfassung Stand 27.08.2026) Abschn. 12.44 und Tabelle „Alghero – Contact Information“ (Abschn. 12.45), PDF-S. 307; Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`): kein Eintrag für Fertilia. Ob die Hafenbehörde Alghero auch für Fertilia zuständig ist, ist nicht belegt und steht nicht im Text. Marina-Angaben aus Seglerführern (Liegeplätze, Tiefe höchstens 3 m) und das Vertiefungsprojekt von 2019 nicht übernommen, weil nicht amtlich bestätigt bzw. Ausführung ungeklärt. Keine Freigabe.
 
 ## Manuskript
 
@@ -42,7 +44,7 @@ Etwa 0,7 sm westlich des Isolotto della Maddalena ankert man auf 20 m über Sand
 
 ### Alghero
 
-Die Stadt steht auf einem kleinen, felsigen Vorsprung innerhalb mittelalterlicher Mauern. Zwei Wellenbrecher schützen den kleinen Hafen; er ist Fahrzeugen bis 70 m Länge und 4 m Tiefgang zugänglich. Lotsen sind nicht Pflicht, aber verfügbar; Ortslotsen erreicht man über UKW-Kanal 16 oder per E-Mail. Drei Ankergebiete sind ausgewiesen: A auf 40°34,0′N 8°17,5′E, B auf 40°33,7′N 8°17,7′E und C auf 40°34,3′N 8°16,7′E.
+Die Stadt steht auf einem kleinen, felsigen Vorsprung innerhalb mittelalterlicher Mauern. Zwei Wellenbrecher schützen den kleinen Hafen; er ist Fahrzeugen bis 70 m Länge und 4 m Tiefgang zugänglich. Lotsen sind nicht Pflicht, aber verfügbar; Ortslotsen erreicht man über UKW-Kanal 16 oder per E-Mail, die Hafenbehörde über UKW-Kanal 11 und 16. Drei Ankergebiete sind ausgewiesen: A auf 40°34,0′N 8°17,5′E, B auf 40°33,7′N 8°17,7′E und C auf 40°34,3′N 8°16,7′E.
 
 #### Feuer
 
@@ -50,4 +52,4 @@ Feuer (alle Stand 2025): Isolotto della Maddalena Fl R 5s, Feuerhöhe 10 m, Trag
 
 ### Fertilia
 
-Die kleine Stadt Fertilia, 2,5 sm nordöstlich von Capo Galera, hat einen auffälligen Kirchturm; vor ihr liegt ein kleiner, flacher Hafen.
+Die kleine Stadt Fertilia, 2,5 sm nordöstlich von Capo Galera, hat einen auffälligen Kirchturm; vor ihr liegt ein kleiner, flacher Hafen. Ein eigenes Feuer ist für ihn nicht verzeichnet, belastbare Tiefenangaben fehlen; wer einläuft, tut es langsam und mit dem Lot.
