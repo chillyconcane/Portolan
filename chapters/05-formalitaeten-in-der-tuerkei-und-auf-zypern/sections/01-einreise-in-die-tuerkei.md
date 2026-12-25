@@ -2,11 +2,11 @@
 id: sec-05-01-einreise-in-die-tuerkei
 number: '5.1'
 title: Einreise in die Türkei
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.1 Einreise in die Türkei

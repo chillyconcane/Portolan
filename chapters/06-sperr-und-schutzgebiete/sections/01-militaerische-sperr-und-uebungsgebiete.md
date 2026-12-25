@@ -2,11 +2,11 @@
 id: sec-06-01-militaerische-sperr-und-uebungsgebiete
 number: '6.1'
 title: Militärische Sperr- und Übungsgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 6.1 Militärische Sperr- und Übungsgebiete

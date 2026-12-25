@@ -2,11 +2,11 @@
 id: sec-03-01-strom-an-der-tuerkischen-suedkueste
 number: '3.1'
 title: Strom an der türkischen Südküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 3.1 Strom an der türkischen Südküste

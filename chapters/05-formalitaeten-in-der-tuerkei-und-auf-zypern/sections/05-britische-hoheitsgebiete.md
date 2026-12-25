@@ -2,11 +2,11 @@
 id: sec-05-05-britische-hoheitsgebiete
 number: '5.5'
 title: Britische Hoheitsgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 5.5 Britische Hoheitsgebiete

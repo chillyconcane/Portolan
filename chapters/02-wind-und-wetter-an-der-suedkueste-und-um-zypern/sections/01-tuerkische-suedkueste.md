@@ -2,11 +2,11 @@
 id: sec-02-01-tuerkische-suedkueste
 number: '2.1'
 title: Türkische Südküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 2.1 Türkische Südküste
