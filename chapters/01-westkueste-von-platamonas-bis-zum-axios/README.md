@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Platamonas bis Axios: flache Küstensäume | `revision` |
-| 1.2 | Flussmündungen und Ankerangaben | `revision` |
+| 1.2 | Stomio und die Pinios-Mündung | `revision` |
 
 ## Kapitelstatus
 

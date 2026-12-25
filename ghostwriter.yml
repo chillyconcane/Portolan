@@ -97,7 +97,7 @@ structure:
       path: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/01-ueberblick.md
     - id: sec-01-02-flussmuendungen-und-ankerangaben
       public: false
-      title: Flussmündungen und Ankerangaben
+      title: Stomio und die Pinios-Mündung
       path: chapters/01-westkueste-von-platamonas-bis-zum-axios/sections/02-flussmuendungen-und-ankerangaben.md
   - id: ch-02-thessaloniki
     public: true
