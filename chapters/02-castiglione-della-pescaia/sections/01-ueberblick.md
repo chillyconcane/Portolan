@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Castiglione und die Ombrone-Küste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Castiglione und die Ombrone-Küste
 
@@ -36,7 +36,7 @@ Der Ort steht am Nordufer eines Kanals, teils in der Ebene, teils an einem Hang,
 
 Westlich von Castiglione liegen Kampfmittel auf 6,4 m Wassertiefe, innerhalb von etwa 1,7 sm um das westliche Hafenfeuer. Fahren und Ankern in diesem Bereich sind gefährlich.
 
-Feuer (alle Stand 2025): Südmole Fl G 3s, Feuerhöhe 8 m, Tragweite 8 sm; Nordmole Fl R 3s, Feuerhöhe 8 m, Tragweite 8 sm.
+Feuer (alle Stand 2025): Südmole Fl.G 3 s, Feuerhöhe 8 m, Tragweite 8 sm; Nordmole Fl.R 3 s, Feuerhöhe 8 m, Tragweite 8 sm.
 
 ### Marina di Grosseto
 
@@ -50,8 +50,4 @@ Der Fluss mündet 4 sm südlich von Marina di Grosseto durch einen niedrigen Str
 
 Die Gruppe aus drei Felsen liegt etwa 7 sm südwestlich der Ombrone-Mündung. Der nördliche Felsen ist 12 m hoch, weißlich und der größte; auf ihm steht das Feuer. Der mittlere ist schwärzlich, der südliche der kleinste und niedrigste. Bei Sturm wurde mehr als 0,5 sm südlich davon Kabbelung beobachtet.
 
-Feuer (Stand 2025): Formica Maggiore Fl W 6s, Feuerhöhe 23 m, Tragweite 11 sm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
+Feuer (Stand 2025): Formica Maggiore Fl.W 6 s, Feuerhöhe 23 m, Tragweite 11 sm.

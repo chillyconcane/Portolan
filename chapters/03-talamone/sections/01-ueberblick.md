@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Bucht von Talamone
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Bucht von Talamone
 
@@ -34,4 +34,4 @@ Dicht nördlich des Orts steht ein auffälliger Kirchturm, der nur aus Süd bis 
 
 Bei Nordwind bietet die Bucht einen guten Ankerplatz auf 12 m über Schlamm, südöstlich des Friedhofs und ostnordöstlich der westlichen Einfahrtsspitze. In einer dreieckigen Fläche, die bis 0,7 sm südlich von Talamone reicht, ist Ankern verboten; die Grenzen zeigt die Karte. Etwa 0,7 sm südöstlich von Talamone liegt ein gefährliches Wrack.
 
-Feuer (alle Stand 2025): Talamone Fl(2) W 10s, Feuerhöhe 30 m, Tragweite 15 sm; Außenmole Fl(2) R 6s, Feuerhöhe 10 m, Tragweite 7 sm.
+Feuer (alle Stand 2025): Talamone Fl(2)W 10 s, Feuerhöhe 30 m, Tragweite 15 sm; Außenmole Fl(2)R 6 s, Feuerhöhe 10 m, Tragweite 7 sm.
