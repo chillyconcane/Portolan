@@ -2,11 +2,11 @@
 id: sec-06-05-wracks-leitungen-und-kabel
 number: '6.5'
 title: Wracks, Leitungen und Kabel
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.5 Wracks, Leitungen und Kabel

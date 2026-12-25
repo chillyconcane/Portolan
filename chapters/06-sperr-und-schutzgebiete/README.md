@@ -12,16 +12,16 @@ Orca- und Walschutz, Meeresschutzgebiete, militärische Beschränkungen und Unte
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Orcas in der Meerenge | `ready_for_approval` |
-| 6.2 | Wale | `ready_for_approval` |
-| 6.3 | Meeresschutzgebiete | `revision` |
-| 6.4 | Militärische Gebiete und Sperrgebiete | `ready_for_approval` |
-| 6.5 | Wracks, Leitungen und Kabel | `ready_for_approval` |
+| 6.1 | Orcas in der Meerenge | `approved` |
+| 6.2 | Wale | `approved` |
+| 6.3 | Meeresschutzgebiete | `approved` |
+| 6.4 | Militärische Gebiete und Sperrgebiete | `approved` |
+| 6.5 | Wracks, Leitungen und Kabel | `approved` |
 
 ## Kapitelstatus
 
-`review`
+`approved`
 
 ## Kapitelzusammenführung
 
-Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.
+Redaktionell bereinigt; Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 25. Dezember 2026 bestanden, Fakten eingearbeitet. Alle Abschnitte und das Kapitel sind seit dem 25. Dezember 2026 abgeschlossen.

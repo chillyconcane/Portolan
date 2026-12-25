@@ -14,9 +14,9 @@ Verkehrstrennung, fahrzeugbezogene Meldungen, Betonnung, acht Küstenfeuer und n
 |---|---|---|
 | 4.1 | Verkehrstrennungsgebiet und Meldesystem | `revision` |
 | 4.2 | Gibraltar VTS | `revision` |
-| 4.3 | Betonnung und Thunfischnetze | `ready_for_approval` |
-| 4.4 | Wichtige Leuchtfeuer | `ready_for_approval` |
-| 4.5 | Seekarten, Wetterberichte und Seenotrettung | `revision` |
+| 4.3 | Betonnung und Thunfischnetze | `approved` |
+| 4.4 | Wichtige Leuchtfeuer | `approved` |
+| 4.5 | Seekarten, Wetterberichte und Seenotrettung | `approved` |
 
 ## Kapitelstatus
 

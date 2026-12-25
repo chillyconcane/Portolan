@@ -2,11 +2,11 @@
 id: sec-05-03-spanien-zoll-und-steuern
 number: '5.3'
 title: 'Spanien: Zoll und Steuern'
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Spanien: Zoll und Steuern

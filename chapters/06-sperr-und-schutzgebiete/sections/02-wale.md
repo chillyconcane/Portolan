@@ -2,11 +2,11 @@
 id: sec-06-02-wale
 number: '6.2'
 title: Wale
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Wale

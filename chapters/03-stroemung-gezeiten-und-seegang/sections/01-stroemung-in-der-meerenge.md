@@ -2,11 +2,11 @@
 id: sec-03-01-stroemung-in-der-meerenge
 number: '3.1'
 title: Strömung in der Meerenge
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.1 Strömung in der Meerenge

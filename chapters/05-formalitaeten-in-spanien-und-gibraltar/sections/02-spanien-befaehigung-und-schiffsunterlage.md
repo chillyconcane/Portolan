@@ -2,11 +2,11 @@
 id: sec-05-02-spanien-befaehigung-und-schiffsunterlage
 number: '5.2'
 title: 'Spanien: Befähigung und Schiffsunterlagen'
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Spanien: Befähigung und Schiffsunterlagen
