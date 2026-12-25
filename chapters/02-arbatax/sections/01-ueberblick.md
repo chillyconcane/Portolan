@@ -36,7 +36,7 @@ Wind aus dem Nordwest- und Nordostquadranten setzt hier plötzlich ein und weht 
 
 ### Isola dell'Ogliastra
 
-Die 47 m hohe Isola dell'Ogliastra, 3 sm südlich von Punta Pedra Longa, ist rötlich, felsig und spärlich bewachsen. Vor ihrer Nordostseite reichen Klippen bis 0,2 sm hinaus. Die Torre Santa Maria Navarrese steht auf einer Spitze 1 sm nordwestlich der Insel. Die Durchfahrt zwischen Insel und Küste ist 0,5 sm breit und hat 8,5 m im Fahrwasser. Etwa 0,2 sm südsüdwestlich der Insel ankert man auf 15 m über Sand und Seegras, etwa 200 m westlich auf 8 m; beide Plätze sind bei Südost gefährlich.
+Die 47 m hohe Isola dell'Ogliastra, 3 sm südlich von Punta Pedra Longa, ist rötlich, felsig und spärlich bewachsen. Vor ihrer Nordostseite reichen Klippen bis 0,2 sm hinaus. Die Torre Santa Maria Navarrese steht auf einer Spitze 1 sm nordwestlich der Insel. Die Durchfahrt zwischen Insel und Küste ist 0,5 sm breit und hat 8,5 m im Fahrwasser. Etwa 0,2 sm südsüdwestlich der Insel ankert man auf 15 m über Sand und Seegras, etwa 200 m westlich auf 8 m; beide Plätze sind bei Südost gefährlich. Nordwestlich der Insel liegt bei Santa Maria Navarrese ein Porto turistico, den OpenStreetMap mit 375 Plätzen verzeichnet (um 39°59,5′N 9°41,6′E, Übersichtspunkt).
 
 ### Tortolì
 
@@ -44,7 +44,7 @@ Der Golfo di Tortolì öffnet sich zwischen der Isola dell'Ogliastra und dem bef
 
 ### Arbatax
 
-Der Hafen Arbatax liegt im Südteil des Golfo di Tortolì an der Nordseite des Vorgebirges von Capo Bellavista. Er ist der einzige Schutzhafen an der Ostküste Sardiniens südlich von Olbia. Zwei Wellenbrecher bilden ihn: der östliche reicht von der Nordspitze des Capo Bellavista nach Nordwest, der westliche vom Golfkopf nach Nordost. Die Einfahrt liegt im Nordwesten, der Außenteil hat 12 m. Der Westkai bietet 450 m Liegeplatz mit 8 bis 8,4 m, der Mittelkai 100 m mit 5,6 m, der Südkai 80 m mit 8,7 m; dazu kommen Ro-Ro-Anleger und weitere Plätze an der Innenseite des Ostwellenbrechers. Der Hafen nimmt Fahrzeuge bis 200 m Länge und 7,6 m Tiefgang auf; die aktuellen Tiefen erfragt man bei den Behörden.
+Der Hafen Arbatax liegt im Südteil des Golfo di Tortolì an der Nordseite des Vorgebirges von Capo Bellavista. Er ist der einzige Schutzhafen an der Ostküste Sardiniens südlich von Olbia. Zwei Wellenbrecher bilden ihn: der östliche reicht von der Nordspitze des Capo Bellavista nach Nordwest, der westliche vom Golfkopf nach Nordost. Die Einfahrt liegt im Nordwesten, der Außenteil hat 12 m. Der Westkai bietet 450 m Liegeplatz mit 8 bis 8,4 m, der Mittelkai 100 m mit 5,6 m, der Südkai 80 m mit 8,7 m; dazu kommen Ro-Ro-Anleger und weitere Plätze an der Innenseite des Ostwellenbrechers. Der Hafen nimmt Fahrzeuge bis 200 m Länge und 7,6 m Tiefgang auf; die aktuellen Tiefen erfragt man bei den Behörden. Für Sportboote verzeichnet OpenStreetMap im Hafen die Marina di Arbatax (um 39°56,2′N 9°42,2′E, Übersichtspunkt).
 
 Die graue Torre di Arbatax mit rotem Dach steht an der Westseite des Ortes, 0,5 sm westlich davon ein auffälliger Schornstein. Die weißen Gebäude der Colonia Marina mit roten Dächern stehen am Strand des Südufers.
 
@@ -59,7 +59,3 @@ Etwa 1 sm nördlich des Feuers am Kopf des Ostwellenbrechers liegt auf 39°57,7�
 #### Feuer
 
 Feuer (alle Stand 2025): Mole di Levante, Kopf F R, Feuerhöhe 14 m, Tragweite 5 sm; Molenkopf Fl R 3s, Feuerhöhe 9 m, Tragweite 8 sm; Molo di Ponente Fl RG 3s, Feuerhöhe 13 m, Tragweite 8 sm.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.

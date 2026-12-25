@@ -46,7 +46,7 @@ Die Torre di Murtas steht 7 sm südlich der Torre San Giovanni di Saralla; dicht
 
 ### Capo San Lorenzo
 
-Capo San Lorenzo, 184 m hoch, ist dunkel und felsig und an dem dunklen Turm auf seinem Gipfel leicht zu erkennen. Westlich des Kaps liegt ein Feriendorf mit niedrigen Häusern, von Norden sichtbar. Auf 3 sm südlich des Kaps stehen dicht hinter der Küste Hügel mit abgeflachten Kegelgipfeln; die Küste ist von Untiefen gesäumt und mit mindestens 0,5 sm Abstand zu passieren. Die Torre Motta (Monte Rosso) steht 2 sm südlich des Kaps, die 15 m hohe Torre di Porto Corallo auf einer niedrigen, felsigen Spitze 1,3 sm weiter südlich. Von dort bis Capo Ferrato ist die Küste niedrig und sandig, hinter ihr liegen Salzlagunen; auch hier säumen Untiefen die Küste, Abstand mindestens 0,5 sm.
+Capo San Lorenzo, 184 m hoch, ist dunkel und felsig und an dem dunklen Turm auf seinem Gipfel leicht zu erkennen. Westlich des Kaps liegt ein Feriendorf mit niedrigen Häusern, von Norden sichtbar. Auf 3 sm südlich des Kaps stehen dicht hinter der Küste Hügel mit abgeflachten Kegelgipfeln; die Küste ist von Untiefen gesäumt und mit mindestens 0,5 sm Abstand zu passieren. Die Torre Motta (Monte Rosso) steht 2 sm südlich des Kaps, die 15 m hohe Torre di Porto Corallo auf einer niedrigen, felsigen Spitze 1,3 sm weiter südlich; dicht dabei verzeichnet OpenStreetMap den kleinen Hafen Porto Corallo (um 39°26,4′N 9°38,4′E, Übersichtspunkt). Von dort bis Capo Ferrato ist die Küste niedrig und sandig, hinter ihr liegen Salzlagunen; auch hier säumen Untiefen die Küste, Abstand mindestens 0,5 sm.
 
 #### Kampfmittel
 

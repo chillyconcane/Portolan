@@ -48,13 +48,9 @@ Die 40 m hohe Isola dei Cavoli liegt 0,3 sm südöstlich von Capo Carbonara; sie
 
 #### Meeresschutzgebiet
 
-Für das Meeresschutzgebiet Capo Carbonara gilt ein eigenes Ausführungsreglement mit getrennten Bestimmungen für Navigation, Festmachen und Ankern sowie Genehmigungsverfahren. Die Ankerplätze dieses Abschnitts gelten nur, soweit diese Regeln sie zulassen.
+Die Gewässer um Capo Carbonara gehören zum Meeresschutzgebiet Capo Carbonara, das die Gemeinde Villasimius verwaltet. In der Zone A sind Fahrt, Ankern und Festmachen verboten. In den Zonen B, C und D darf nur auf sandigem Grund ohne Seegras geankert werden, und nur dort, wo die Behörde das Baden nicht ausgeschlossen hat. Innerhalb von 300 m vor der Küste gelten 5 kn, bis 600 m 10 kn, jeweils in Verdrängerfahrt. Die beiden Ankerflächen der Zone C vor Campulongu und Porto Giunco mit ihren Eckpunkten, die Bojenfelder und das Genehmigungsverfahren beschreibt der Band Golf von Cagliari und Südküste (1.1). In welcher Zone die Ankerplätze von Porto Giunco und Punta Molentis dieses Abschnitts liegen, ist nicht belegt (Stand 12/2026); maßgeblich ist die Zonenkarte der Gemeinde. Den Sportboothafen Marina di Villasimius verzeichnet OpenStreetMap nordwestlich von Capo Carbonara (um 39°07,1′N 9°30,5′E, Übersichtspunkt).
 
 
 #### Feuer
 
 Feuer (alle Stand 2025): Capo Carbonara Fl W 7,5s, Feuerhöhe 120 m, Tragweite 23 sm; Isola dei Cavoli Fl(2) WR 10s, Feuerhöhe 74 m, Tragweite weiß 11 sm, rot 8 sm; Secca dei Berni Fl(2) W 6s, Feuerhöhe 9 m, Tragweite 4 sm; Secca di Santa Caterina Q(9) W 15s, Feuerhöhe 5 m, Tragweite 5 sm; Baia di Carbonara Fl W 5s, Feuerhöhe 14 m, Tragweite 6 sm.
-
-### Ankern im Meeresschutzgebiet
-
-In der Zone A des Meeresschutzgebiets sind Fahrt, Ankern und Festmachen verboten. In den Zonen B, C und D darf nur auf sandigem Grund ohne Seegras geankert werden, und nur dort, wo die Behörde das Baden nicht ausgeschlossen hat. Innerhalb von 300 m vor der Küste gelten 5 kn, bis 600 m 10 kn, jeweils in Verdrängerfahrt. In welcher Zone die Ankerplätze von Porto Giunco und Punta Molentis liegen, zeigt die Zonenkarte der Gemeinde Villasimius.
