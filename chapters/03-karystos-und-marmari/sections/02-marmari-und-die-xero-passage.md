@@ -2,11 +2,11 @@
 id: sec-03-02-marmari-und-die-xero-passage
 number: '3.2'
 title: Marmari und die Xero-Passage
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Marmari und die Xero-Passage
 
@@ -28,11 +28,11 @@ Xero-Passage zwischen den beiden großen Petalii-Inseln und Euböa, im Norden du
 
 ### Xero-Passage
 
-Die schmale Xero-Passage (Stenon Xero) führt zwischen den beiden größeren Petalii-Inseln und der Küste von Euböa hindurch. An ihrem Nordende reichen Bänke von beiden Ufern hinaus und verengen das Fahrwasser, das mindestens 11 m hat. Zwischen den Inseln läuft die Strömung kräftig und richtet sich nach dem vorherrschenden Wind. **Wer die Passage von Süden ansteuert, meidet zwei Untiefen, die bis 1,2 sm vor der Küste liegen, 3,5 sm nordwestlich von Paximadhi.**
+Die schmale Xero-Passage (Stenon Xero) führt zwischen den beiden größeren Petalii-Inseln und der Küste von Euböa hindurch. An ihrem Nordende reichen Bänke von beiden Ufern hinaus und verengen das Fahrwasser, das mindestens 11 m hat. Zur Strömung zwischen den Inseln siehe Abschnitt 4.1. **Wer die Passage von Süden ansteuert, meidet zwei Untiefen, die bis 1,2 sm vor der Küste liegen, 3,5 sm nordwestlich von Paximadhi.**
 
 ### Marmari
 
-Marmari (38°03′N 24°19′E) liegt an der Ostseite einer kleinen Bucht vor niedriger Küste; die Gebäude des Orts sind gut zu sehen. Vor dem Ort liegt ein Kleinfahrzeughafen hinter einer Mole, den Yachten, örtliche Fähren und Fischer nutzen. Dicht vor dem Ort ankert man auf 22 bis 31 m Schlick.
+Marmari (38°03′N 24°19′E) liegt an der Ostseite einer kleinen Bucht vor niedriger Küste; die Gebäude des Orts sind gut zu sehen. Vor dem Ort liegt ein Kleinfahrzeughafen hinter einer Mole, den Yachten, örtliche Fähren und Fischer nutzen. Dicht vor dem Ort ankert man auf 22 bis 31 m Schlick. Liegeplätze und Tiefen im Hafen und die Versorgung sind nicht belegt (Stand 12/2026).
 
 ### Nea Stira und Rozani
 

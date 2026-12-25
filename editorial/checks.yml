@@ -79,3 +79,81 @@ checks:
     sec-04-02-verdougi-und-agia-marina: sha256:de0c0e64d075faff
   report: editorial/lektorat-rundumpruefung-2026-12-24.md
   notes: 12
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-warten-und-verkehrsdienst
+  - sec-02-01-ueberblick
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+  - sec-03-01-ueberblick
+  - sec-03-02-marmari-und-die-xero-passage
+  - sec-04-01-ueberblick
+  - sec-04-02-verdougi-und-agia-marina
+  date: '2026-12-25'
+  result: passed
+  time: '20:36'
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  digests:
+    sec-01-01-ueberblick: sha256:b0e566e1172b55de
+    sec-01-02-warten-und-verkehrsdienst: sha256:2b231a166c663c7e
+    sec-02-01-ueberblick: sha256:f2c382cc4e43c0e3
+    sec-02-02-rafina-und-die-noerdliche-attikakueste: sha256:c0a3dd2ae087f1c3
+    sec-03-01-ueberblick: sha256:f26181c0c02629f3
+    sec-03-02-marmari-und-die-xero-passage: sha256:3d08f14c073b9fb3
+    sec-04-01-ueberblick: sha256:4eaba8c6ba16a239
+    sec-04-02-verdougi-und-agia-marina: sha256:afa78ac9bb3f829f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-warten-und-verkehrsdienst
+  - sec-02-01-ueberblick
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+  - sec-03-01-ueberblick
+  - sec-03-02-marmari-und-die-xero-passage
+  - sec-04-01-ueberblick
+  - sec-04-02-verdougi-und-agia-marina
+  date: '2026-12-25'
+  result: passed
+  time: '20:36'
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  digests:
+    sec-01-01-ueberblick: sha256:b0e566e1172b55de
+    sec-01-02-warten-und-verkehrsdienst: sha256:2b231a166c663c7e
+    sec-02-01-ueberblick: sha256:f2c382cc4e43c0e3
+    sec-02-02-rafina-und-die-noerdliche-attikakueste: sha256:c0a3dd2ae087f1c3
+    sec-03-01-ueberblick: sha256:f26181c0c02629f3
+    sec-03-02-marmari-und-die-xero-passage: sha256:3d08f14c073b9fb3
+    sec-04-01-ueberblick: sha256:4eaba8c6ba16a239
+    sec-04-02-verdougi-und-agia-marina: sha256:afa78ac9bb3f829f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-warten-und-verkehrsdienst
+  - sec-02-01-ueberblick
+  - sec-02-02-rafina-und-die-noerdliche-attikakueste
+  - sec-03-01-ueberblick
+  - sec-03-02-marmari-und-die-xero-passage
+  - sec-04-01-ueberblick
+  - sec-04-02-verdougi-und-agia-marina
+  date: '2026-12-25'
+  result: passed
+  time: '20:36'
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  digests:
+    sec-01-01-ueberblick: sha256:b0e566e1172b55de
+    sec-01-02-warten-und-verkehrsdienst: sha256:2b231a166c663c7e
+    sec-02-01-ueberblick: sha256:f2c382cc4e43c0e3
+    sec-02-02-rafina-und-die-noerdliche-attikakueste: sha256:c0a3dd2ae087f1c3
+    sec-03-01-ueberblick: sha256:f26181c0c02629f3
+    sec-03-02-marmari-und-die-xero-passage: sha256:3d08f14c073b9fb3
+    sec-04-01-ueberblick: sha256:4eaba8c6ba16a239
+    sec-04-02-verdougi-und-agia-marina: sha256:afa78ac9bb3f829f
+  report: editorial/lektorat-a4-2026-12-25.md
+  notes: 0

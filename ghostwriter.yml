@@ -8,7 +8,7 @@ project:
   language: de
   translations_planned: []
   description_short: 'Attika und der Petalische Golf: Makronisos-Straße, Lavrio, Thoriko, Porto Rafti, Rafina, Karystos, Marmari, die Petalii-Inseln und Agia Marina, mit Feuern, Ankerplätzen und Verkehrsdiensten.'
-  description: 'Der Petalische Golf verbindet Kap Sounion mit dem südlichen Euböischen Golf. Der Band führt durch die Makronisos-Straße nach Lavrio und zu den Ankerbuchten Thoriko und Agios Nikolaos, an der attischen Küste nach Porto Rafti und Rafina, auf der Euböa-Seite nach Karystos und Marmari und zwischen den Petalii-Inseln und den Inselchen des Nordteils bis Agia Marina. Feuer und Verkehrsdienste tragen ihren Stand.'
+  description: 'Der Petalische Golf verbindet Kap Sounion mit dem südlichen Euböischen Golf. Der Band führt durch die Makronisos-Straße nach Lavrio und zu den Ankerbuchten Thoriko und Agios Nikolaos, an der attischen Küste nach Porto Rafti und Rafina, auf der Euböa-Seite nach Karystos, Marmari, Nea Stira und Rozani und zwischen den Petalii-Inseln und den Inselchen des Nordteils bis Agia Marina. Für Lavrio nennt er die Yachtplätze des Hafens und der Olympic Marine, für Rafina den Aufbau des Hafens. Feuer und Verkehrsdienste tragen ihren Stand.'
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
@@ -89,7 +89,7 @@ structure:
     public: true
     title: Lavrio
     path: chapters/01-lavrio
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -97,17 +97,17 @@ structure:
       path: chapters/01-lavrio/sections/01-ueberblick.md
     - id: sec-01-02-warten-und-verkehrsdienst
       public: false
-      title: Warten und Verkehrsdienst
+      title: 'Lavrio: Hafenamt, Verkehrsdienst und Ankerbuchten'
       path: chapters/01-lavrio/sections/02-warten-und-verkehrsdienst.md
   - id: ch-02-porto-rafti-und-rafina
     public: true
     title: Porto Rafti und Rafina
     path: chapters/02-porto-rafti-und-rafina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
-      title: 'Porto Rafti'
+      title: Petalischer Golf und Porto Rafti
       path: chapters/02-porto-rafti-und-rafina/sections/01-ueberblick.md
     - id: sec-02-02-rafina-und-die-noerdliche-attikakueste
       public: false
@@ -117,7 +117,7 @@ structure:
     public: true
     title: Karystos und Marmari
     path: chapters/03-karystos-und-marmari
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -131,7 +131,7 @@ structure:
     public: true
     title: Petalii-Inseln
     path: chapters/04-petalii-inseln
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

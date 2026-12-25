@@ -55,3 +55,87 @@ entries:
   by: chillyconcane
   commit: 3b17e3990e3bd6053e4f76365d2a64a000a2f9d9
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: content_sha256=b0e566e1172b55dec8a190fcc3d30fcd900381f91cc3c6ae13b41d83eddcb606
+- kind: section
+  id: sec-01-02-warten-und-verkehrsdienst
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: content_sha256=2b231a166c663c7e06fb1647b294ad6c2420e594c4d3a69bd767d89db9d6d7fa
+- kind: chapter
+  id: ch-01-lavrio
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: content_sha256=f2c382cc4e43c0e37bb96de2bb6d551235859ff323bb90536b9a3cf9e2c85f05
+- kind: section
+  id: sec-02-02-rafina-und-die-noerdliche-attikakueste
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: content_sha256=c0a3dd2ae087f1c35b816f1acf2d2c957d9980113bfae0517ef3bcb8e61b02cf
+- kind: chapter
+  id: ch-02-porto-rafti-und-rafina
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: content_sha256=f26181c0c02629f3800c65698188f04272f2ae6d216878deb7ad9da1b4e27482
+- kind: section
+  id: sec-03-02-marmari-und-die-xero-passage
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: content_sha256=3d08f14c073b9fb3f364f11378d76e57c7ea79615ae0fa1152c21723a5033dd7
+- kind: chapter
+  id: ch-03-karystos-und-marmari
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: content_sha256=4eaba8c6ba16a239d628185486cf719d615ef9ea7efff8554ea16fde5b293812
+- kind: section
+  id: sec-04-02-verdougi-und-agia-marina
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: content_sha256=afa78ac9bb3f829fce749ecbce47ec9319843371c330e17b0c4a0de055a37701
+- kind: chapter
+  id: ch-04-petalii-inseln
+  action: granted
+  at: '2026-12-25T20:36:39+00:00'
+  by: chat
+  commit: 7a78a545633f5eb74b9b28cda25b5f2440ce170b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'

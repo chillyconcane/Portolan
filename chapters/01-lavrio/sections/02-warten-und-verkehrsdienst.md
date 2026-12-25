@@ -1,14 +1,14 @@
 ---
 id: sec-01-02-warten-und-verkehrsdienst
 number: '1.2'
-title: Warten und Verkehrsdienst
-status: revision
+title: 'Lavrio: Hafenamt, Verkehrsdienst und Ankerbuchten'
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
-# 1.2 Warten und Verkehrsdienst
+# 1.2 Lavrio: Hafenamt, Verkehrsdienst und Ankerbuchten
 
 ## Ziel des Abschnitts
 
@@ -28,7 +28,7 @@ In der Bucht von Lavrio kein Ankern, am Südufer Abwrackwerft mit Hulks; Hafenam
 
 In der kleinen Bucht von Lavrio wird Ankern nicht empfohlen. Vom Südufer hält man sich frei, weil dort vor einer Abwrackwerft mehrere Hulks liegen. Zuständig ist das Hafenamt Lavrio (UKW-Kanal 7 und 12). Für Berufsschiffe besteht Lotsenpflicht; die Lotsen gehen 0,4 sm südlich des Feuers Kap Ergastiria an Bord.
 
-Um Lavrio arbeitet der Verkehrsdienst Lavrio Traffic auf UKW-Kanal 71, Ausweichkanal 74 (Stand Dezember 2026). Sein Gebiet umfasst die Gewässer um Kap Sounion, die Kea-Straße, die Makronisos-Straße und das Seegebiet zwischen Kea und Gyaros; im Norden reicht es bis Kap Mavroneri an der attischen Küste. Wer dort fährt, hört UKW-Kanal 16 ständig ab und verfolgt den Verkehrsdienst auf Kanal 71.
+Um Lavrio arbeitet der Verkehrsdienst Lavrio Traffic auf UKW-Kanal 71, Ausweichkanal 74 (Stand Dezember 2026). Sein Gebiet umfasst die Gewässer um Kap Sounion, die Kea-Straße, die Makronisos-Straße und das Seegebiet zwischen Kea und Gyaros; im Norden reicht es bis Kap Mavroneri an der attischen Küste. Nach Pub. 132 (2026) läuft der Dienst im Probebetrieb, die Teilnahme ist für alle Fahrzeuge freiwillig. Wer dort fährt, hört UKW-Kanal 16 ab und verfolgt den Verkehrsdienst auf Kanal 71.
 
 ### Thoriko
 
@@ -36,7 +36,7 @@ Die kleine Bucht Thoriko (Ormos Thorikou) öffnet sich 1 sm nördlich von Kap Er
 
 ### Agios Nikolaos
 
-Die kleine Bucht Agios Nikolaos (Ormos Ayiou Nikolaou, 37°45′N 24°04′E) öffnet sich 0,7 sm nordöstlich von Thoriko und ist gegen Nordwind geschützt. Kap Vrisaki, die nördliche Einfahrtsspitze, zeigt Fl.W 5 s, 21 m, 16 sm (Stand 2025). An der Nordwestseite reicht eine 70 m lange Erzverladebrücke mit 5 m am Kopf hinaus, davor liegen zwei Festmachertonnen; an der Nordseite des Buchtkopfs steht eine Chemiepier mit 6 m. Ein Kraftwerk mit mehreren Fabriken liegt 0,5 sm westlich von Kap Vrisaki; seine Pier reicht 150 m nach Südost und hat am Kopf 14 m. **Zwischen der Bucht und dem Nordwestende der Insel Agios Georgios liegt ein Seekabel, das in der Seekarte eingetragen ist.**
+Die kleine Bucht Agios Nikolaos (Ormos Ayiou Nikolaou, 37°45′N 24°04′E) öffnet sich 0,7 sm nordöstlich von Thoriko und ist gegen Nordwind geschützt. Kap Vrisaki, die nördliche Einfahrtsspitze, zeigt Fl.W 5 s, 21 m, 16 sm (Stand 2025). An der Nordwestseite reicht eine 70 m lange Erzverladebrücke mit 5 m am Kopf hinaus, davor liegen zwei Festmachertonnen; an der Nordseite des Buchtkopfs steht eine Chemiepier mit 6 m. Ein Kraftwerk mit mehreren Fabriken liegt 0,5 sm westlich von Kap Vrisaki; seine Pier reicht 150 m nach Südost und hat am Kopf 14 m. **Von der Bucht führt ein Stromkabel zum Nordwestende der 300 m hohen Insel Agios Georgios (37°29′N 23°55′E), die rund 17 sm südsüdwestlich in der Südostzufahrt des Saronischen Golfs liegt; es ist in der Seekarte eingetragen.**
 
 ### Avlaki
 

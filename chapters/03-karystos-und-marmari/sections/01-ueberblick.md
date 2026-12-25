@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: 'Karystos'
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Karystos
 
@@ -40,4 +40,4 @@ Das kleine, 13 m hohe Inselchen Paximadhi liegt dicht südlich von Kap Paximadhi
 
 ### Karystos
 
-Die Stadt Karystos steht am Kopf der Bucht; in ihrer Mitte steht eine auffällige weiße Kirche. Der kleine Hafen mit Kais wird von zwei Wellenbrechern gebildet, hat 2,6 bis 5 m und dient Kleinfahrzeugen und örtlichen Fähren. Am Westwellenbrecher wurde 2007 noch gebaut; ob die Arbeiten abgeschlossen sind, ist nicht belegt (Stand 12/2026). Der Kopf der Innenpier zeigt 2 F.R senkrecht, 8 m, 3 sm (Stand 2025).
+Die Stadt Karystos steht am Kopf der Bucht; in ihrer Mitte steht eine auffällige weiße Kirche. Der kleine Hafen mit Kais wird von zwei Wellenbrechern gebildet, hat 2,6 bis 5 m und dient Kleinfahrzeugen und örtlichen Fähren. Am Westwellenbrecher wurde 2007 noch gebaut; ob die Arbeiten abgeschlossen sind, ist nicht belegt (Stand 12/2026). Der Kopf der Innenpier zeigt 2 F.R senkrecht, 8 m, 3 sm (Stand 2025). Liegeplätze für Yachten, Versorgung und Schutz im Hafen bei Süd- und Ostwind sind nicht belegt (Stand 12/2026).
