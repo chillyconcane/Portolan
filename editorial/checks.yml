@@ -91,3 +91,39 @@ checks:
     sec-05-02-dionysaden-und-kap-sidero: sha256:e5afa38ba96309c1
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:59'
+  commit: d6df58c66f305119df3b102877341d4fb8a9e026
+  digests:
+    mat-vorwort: sha256:07f21b1aaeafc6f8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:59'
+  commit: d6df58c66f305119df3b102877341d4fb8a9e026
+  digests:
+    mat-vorwort: sha256:07f21b1aaeafc6f8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:59'
+  commit: d6df58c66f305119df3b102877341d4fb8a9e026
+  digests:
+    mat-vorwort: sha256:07f21b1aaeafc6f8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
