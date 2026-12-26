@@ -157,3 +157,39 @@ checks:
     sec-04-02-wasserstand-reeden-und-verkehr: sha256:83e969bb7724c902
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:51'
+  commit: 64671e99b0e1e3019a57125813f79a791dfc3d0b
+  digests:
+    mat-vorwort: sha256:1d52954ed69387c8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:51'
+  commit: 64671e99b0e1e3019a57125813f79a791dfc3d0b
+  digests:
+    mat-vorwort: sha256:1d52954ed69387c8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:51'
+  commit: 64671e99b0e1e3019a57125813f79a791dfc3d0b
+  digests:
+    mat-vorwort: sha256:1d52954ed69387c8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
