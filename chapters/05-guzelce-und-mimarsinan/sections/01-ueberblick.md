@@ -30,5 +30,3 @@ Güzelce und Mimarsinan liegen an der Nordküste des Marmarameers im Distrikt B�
 Güzelce hat eine Marina mit 250 Liegeplätzen; Mimarsinan einen Fischerhafen. Beide Anlagen liegen an einer offenen Küste. Bei Wind aus südlichen Richtungen kann Schwell in die Häfen laufen. Die Marina wird von einem Betreiber bewirtschaftet; der Fischerhafen dient der örtlichen Fischerei.
 
 Tiefen, Gebühren und Funkkanäle sind nicht für alle Anlagen belegt. Auskunft erteilen Betreiber oder Hafenmeister. Für die Einfahrt ist die aktuelle Seekarte maßgeblich.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

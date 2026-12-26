@@ -35,7 +35,7 @@ Für den Hafen von Şarköy ist im Leuchtfeuerverzeichnis kein eigenes Feuer gef
 
 #### Liegemöglichkeiten
 
-Die vorliegenden Erfahrungshinweise nennen einen Hafen oder Marina im Ort und einen Ankerplatz westlich davon. Für den Hafen wird eine durchschnittliche Bewertung von 3,0 aus zwölf Bewertungen genannt (letzte Bewertung 11.10.2026). Für den westlichen Ankerplatz werden Algen als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest genannt (2,7 aus drei Bewertungen, letzte Bewertung 21.09.2024). Die Angaben sind Erfahrungswerte, nicht repräsentativ und keine Buchbelege. Tiefen, Liegeplätze, Gebühren und Funkkanal sind offen.
+Die vorliegenden Seglerberichte nennen einen Hafen oder Marina im Ort und einen Ankerplatz westlich davon. Für den Hafen wird eine durchschnittliche Bewertung von 3,0 aus zwölf Bewertungen genannt (letzte Bewertung 11.10.2026). Für den westlichen Ankerplatz werden Algen als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest genannt (2,7 aus drei Bewertungen, letzte Bewertung 21.09.2024). Die Angaben sind Erfahrungswerte, nicht repräsentativ und keine Buchbelege. Tiefen, Liegeplätze, Gebühren und Funkkanal sind offen.
 
 #### Betrieb und Versorgung
 
@@ -44,5 +44,3 @@ Die vorliegenden Erfahrungshinweise nennen einen Hafen oder Marina im Ort und ei
 #### Warnungen
 
 Die Einfahrt ist nicht durch ein eigenes Feuer bezeichnet. Fischerboote, Netze und örtlicher Verkehr können die Bucht einschränken. Der Schutz ist gering. Positionen und Tiefen sind an der aktuellen Seekarte zu prüfen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

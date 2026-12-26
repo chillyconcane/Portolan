@@ -31,15 +31,15 @@ Silivri ist ein Distrikt der Provinz Istanbul an der Nordküste des Marmarameers
 
 #### Ansteuerung
 
-Das Feuer am mittleren Wellenbrecher steht bei 41°04,3′ N 28°14,3′ E und zeigt Fl.G 5s. Der weiße Betonturm ist 5 m hoch, die Feuerhöhe 6 m, die Nenntragweite 5 sm; das Feuer trägt die AIS-Kennung 992711045. Das Feuer am Hilfswellenbrecher steht bei 41°04,4′ N 28°14,4′ E und zeigt Fl.R 5s (AIS 992711046). Die beiden Feuer markieren die Einfahrt; die Stadt ist bei Nacht gut zu erkennen.
+Das Feuer am mittleren Wellenbrecher steht bei 41°04,3′ N 28°14,3′ E und zeigt Fl.G 5 s. Der weiße Betonturm ist 5 m hoch, die Feuerhöhe 6 m, die Nenntragweite 5 sm; das Feuer trägt die AIS-Kennung 992711045. Das Feuer am Hilfswellenbrecher steht bei 41°04,4′ N 28°14,4′ E und zeigt Fl.R 5 s (AIS 992711046). Die beiden Feuer markieren die Einfahrt; die Stadt ist bei Nacht gut zu erkennen.
 
 #### Liegemöglichkeiten
 
-Die Erfahrungshinweise nennen für den Hafen Silivri eine Bewertung von 2,0 aus vier Bewertungen (letzte Bewertung 26.05.2026). Für den Ankerplatz Silivri werden Schlamm als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest genannt (3,5 aus zwei Bewertungen, letzte Bewertung 22.06.2025). Der südliche Ankerplatz wird mit Sand und Schutz bei Nord, Nordost, Ost und Nordwest beschrieben (4,0 aus einer Bewertung, letzte Bewertung 22.06.2024). Die Angaben sind ungeprüfte Erfahrungswerte. Tiefen, Liegeplätze und Gebühren sind nicht bestätigt.
+Die Seglerberichte nennen für den Hafen Silivri eine Bewertung von 2,0 aus vier Bewertungen (letzte Bewertung 26.05.2026). Für den Ankerplatz Silivri werden Schlamm als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest genannt (3,5 aus zwei Bewertungen, letzte Bewertung 22.06.2025). Der südliche Ankerplatz wird mit Sand und Schutz bei Nord, Nordost, Ost und Nordwest beschrieben (4,0 aus einer Bewertung, letzte Bewertung 22.06.2024). Die Angaben sind ungeprüfte Erfahrungswerte. Tiefen, Liegeplätze und Gebühren sind nicht bestätigt.
 
 #### Sicherheitsbereich
 
-Westlich des Hafens liegt die Silivri Maritime Special Security Area. Sie reicht von 41°02,4′ N bis 41°04,5′ N und von 28°10,8′ E bis 28°11,8′ E. Die Zone ist zu meiden; die Grenzen sind der aktuellen Seekarte und den Bekanntmachungen zu entnehmen.
+Westlich des Hafens liegt das Sondersicherheitsgebiet Silivri. Sie reicht von 41°02,4′ N bis 41°04,5′ N und von 28°10,8′ E bis 28°11,8′ E. Die Zone ist zu meiden; die Grenzen sind der aktuellen Seekarte und den Bekanntmachungen zu entnehmen.
 
 #### Übungsgebiet
 
@@ -52,5 +52,3 @@ Silivri bietet Grundversorgung. Ganzjähriger Yachtservice ist nicht belegt. Vor
 #### Warnungen
 
 Der Hafen ist nach Süden offen. Bei starkem Wind aus Süd oder Südwest kann Schwell in den Hafen laufen. Fischerboote und örtlicher Verkehr sind möglich. Feuer und Tiefen sind an der aktuellen Seekarte zu prüfen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

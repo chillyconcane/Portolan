@@ -31,7 +31,7 @@ Die West Istanbul Marina liegt im Distrikt Beylikdüzü an der Westküste Istanb
 
 #### Ansteuerung
 
-Der Betreiber gibt die Position N 40°57′46″ E 28°39′49″ und VHF 72 an. Die Einfahrt ist durch rote und grüne Feuer auf den Molen bezeichnet. Vor der Ankunft und vor dem Auslaufen ist die Marina über VHF zu kontaktieren; auf die Palamarhilfe ist zu warten. Im Hafen ist Ankern verboten. Für Fahrzeuge über 1000 GT ist ein Lotse vorgeschrieben; der Lotse wird über das Palamarteam organisiert.
+Der Betreiber gibt die Position 40°57,8′ N 28°39,8′ E und VHF 72 an. Die Einfahrt ist durch rote und grüne Feuer auf den Molen bezeichnet. Vor der Ankunft und vor dem Auslaufen ist die Marina über VHF zu kontaktieren; auf die Palamarhilfe ist zu warten. Im Hafen ist Ankern verboten. Für Fahrzeuge ab 1000 BRZ (Bruttoraumzahl) ist ein Lotse vorgeschrieben; der Lotse wird über das Palamarteam organisiert.
 
 #### Liegemöglichkeiten
 
@@ -44,5 +44,3 @@ Die Marina ist ein Zoll- und Einreisehafen (Marmara Port of Entry). Zur Einreise
 #### Warnungen
 
 Die Einfahrt liegt offen zum Marmarameer und südlichen Winden frei. Der Marinaverkehr und die Zollabfertigung erfordern eine vorherige Anmeldung. Tiefen sind nicht belegt; die Einfahrt ist nach der aktuellen Seekarte zu planen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

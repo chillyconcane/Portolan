@@ -35,7 +35,7 @@ Für Mürefte ist im Leuchtfeuerverzeichnis kein eigenes Feuer geführt. Die Ans
 
 #### Liegemöglichkeiten
 
-Die Erfahrungshinweise nennen einen Hafen oder Marina mit einer Bewertung von 2,3 aus zwei Bewertungen (letzte Bewertung 22.07.2025). Zu Tiefen, Liegeplätzen, Gebühren und Funkkanal liegen keine bestätigten Angaben vor. Der Hafen ist nach den vorliegenden Hinweisen klein und für Yachten nur bei passenden Verhältnissen geeignet.
+Die Seglerberichte nennen einen Hafen oder Marina mit einer Bewertung von 2,3 aus zwei Bewertungen (letzte Bewertung 22.07.2025). Zu Tiefen, Liegeplätzen, Gebühren und Funkkanal liegen keine bestätigten Angaben vor. Der Hafen ist nach den vorliegenden Hinweisen klein und für Yachten nur bei passenden Verhältnissen geeignet.
 
 #### Betrieb und Versorgung
 
@@ -51,11 +51,11 @@ Hoşköy liegt östlich von Mürefte an der Nordküste. Der Ort gehört zum Dist
 
 #### Ansteuerung
 
-Das Feuer Hoşköy steht bei 40°42,2′ N 27°18,4′ E und zeigt Fl(2)W 10s. Der weiße Metallturm ist 22 m hoch, die Feuerhöhe beträgt 50 m, die Nenntragweite 19 sm. Das Feuer trägt die AIS-Kennung 992711086. Es ist ein Landfallzeichen für die Küste zwischen Mürefte und Hoşköy. Die Einfahrt in den Hafen ist nicht durch ein eigenes Feuer bezeichnet; sie erfolgt nach Sicht und Seekarte.
+Das Feuer Hoşköy steht bei 40°42,2′ N 27°18,4′ E und zeigt Fl(2)W 10 s. Der weiße Metallturm ist 22 m hoch, die Feuerhöhe beträgt 50 m, die Nenntragweite 19 sm. Das Feuer trägt die AIS-Kennung 992711086. Es ist ein Landfallzeichen für die Küste zwischen Mürefte und Hoşköy. Die Einfahrt in den Hafen ist nicht durch ein eigenes Feuer bezeichnet; sie erfolgt nach Sicht und Seekarte.
 
 #### Liegemöglichkeiten
 
-Die Erfahrungshinweise nennen für Hoşköy einen Ankerplatz und einen Hafen oder Marina. Als Ankergrund werden Sand und Schlamm, als Schutz Nord, West und Nordwest genannt (3,0 aus einer und 3,6 aus zwei Bewertungen, letzte Bewertung 05.07.2024). Die Angaben sind Erfahrungswerte ohne Gewähr. Zu Tiefen, Liegeplätzen, Gebühren und Funkkanal liegen keine bestätigten Angaben vor.
+Die Seglerberichte nennen für Hoşköy einen Ankerplatz und einen Hafen oder Marina. Als Ankergrund werden Sand und Schlamm, als Schutz Nord, West und Nordwest genannt (3,0 aus einer und 3,6 aus zwei Bewertungen, letzte Bewertung 05.07.2024). Die Angaben sind Erfahrungswerte ohne Gewähr. Zu Tiefen, Liegeplätzen, Gebühren und Funkkanal liegen keine bestätigten Angaben vor.
 
 #### Betrieb und Versorgung
 
@@ -64,5 +64,3 @@ Ganzjähriger Yachtservice ist nicht belegt. Auskunft erteilen der Hafenmeister 
 #### Warnungen
 
 Das Feuer markiert den Ort, nicht die Hafeneinfahrt. Der Hafen liegt südlichen Winden frei. Fischerboote und Netze sind möglich.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

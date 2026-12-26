@@ -35,7 +35,7 @@ Für die Marina ist im Leuchtfeuerverzeichnis kein eigenes Feuer geführt. Die E
 
 #### Liegemöglichkeiten
 
-Die Marina bietet nach Angaben des Betreibers 24/7 Palamar- und Schlepperdienst, technische Dienste, einen Mobilkran, einen Gabelstapler, Landparkplätze, Strom 220–380 V, Wasser, Sanitär und Kommunikationsmöglichkeiten. Ankünfte sind drei Tage vorher anzumelden. Die Erfahrungshinweise nennen für den Ankerplatz Güzelce Sand und Fels als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest (4,0 aus einer Bewertung, letzte Bewertung 26.07.2022); für die Marina wird eine Bewertung von 3,3 aus vier Bewertungen genannt (letzte Bewertung 23.06.2025). Die Angaben sind Erfahrungswerte und nicht als Buchbeleg zu lesen.
+Die Marina bietet nach Angaben des Betreibers 24/7 Palamar- und Schlepperdienst, technische Dienste, einen Mobilkran, einen Gabelstapler, Landparkplätze, Strom 220–380 V, Wasser, Sanitär und Kommunikationsmöglichkeiten. Ankünfte sind drei Tage vorher anzumelden. Die Seglerberichte nennen für den Ankerplatz Güzelce Sand und Fels als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest (4,0 aus einer Bewertung, letzte Bewertung 26.07.2022); für die Marina wird eine Bewertung von 3,3 aus vier Bewertungen genannt (letzte Bewertung 23.06.2025). Die Angaben sind Erfahrungswerte und nicht als Buchbeleg zu lesen.
 
 #### Betrieb und Versorgung
 
@@ -44,5 +44,3 @@ Die Marina ist ein Service- und Reparaturstandort. Kontakt: Güzelce Mah. Çevik
 #### Warnungen
 
 Die Marina liegt offen zum Marmarameer und südlichen Winden frei. Die Einfahrt ist nicht durch ein eigenes Feuer bezeichnet; Tiefen sind nicht belegt.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

@@ -30,5 +30,3 @@ Büyükçekmece ist ein Distrikt der Provinz Istanbul an der Nordküste des Marm
 Die Bucht ist nach Süden offen; Schwell kann bis in den Ankerbereich laufen. Die Einfahrt ist durch das Feuer Değirmen Burnu und zwei Molenfeuer bezeichnet. Im Westen der Bucht liegt der Ankerplatz Baba Burnu. Die Marina liegt östlich der Bucht und ist Teil des Kıyı-İstanbul-Komplexes.
 
 Tiefen, Liegeplätze und Gebühren sind nicht für alle Plätze belegt. Vor dem Anlaufen sind Betreiber oder Hafenmeister zu fragen. Die Einfahrt ist anhand der aktuellen Seekarte zu planen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

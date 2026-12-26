@@ -44,5 +44,3 @@ Ein ganzjähriger Service ist nicht bekannt. Vor dem Anlaufen ist die Hafenbehö
 #### Warnungen
 
 Fischerboote, Netze und örtlicher Verkehr sind möglich. Die Einfahrt ist eng; Tiefen sind nicht belegt.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.
