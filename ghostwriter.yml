@@ -4,7 +4,7 @@ project:
   title_short: Costa Brava
   working_title: Costa Brava
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Costa Brava: Kapitel 1 – Blanes und Tossa de Mar; Kapitel 2 – Sant Feliu de Guíxols und Palamós; Kapitel 3 – Cap de Begur und L''Estartit; Kapitel 4 – Der Golf von Roses; Kapitel 5 – Cadaqués, Cap de.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der spanischen Mittelmeerküste zwischen Cabo de Palos und der französischen Grenze selbst planen und verantworten, auch als Überführung entlang der Küste. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
