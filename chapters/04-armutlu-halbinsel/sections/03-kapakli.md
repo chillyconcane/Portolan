@@ -27,4 +27,4 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Kapaklı
 
-Kapaklı liegt an der Südküste der Armutlu-Halbinsel, am Nordufer des Golfs von Gemlik. Navily führt dort einen Hafen mit einer einzigen, niedrigen Bewertung aus dem Jahr 2019. In der List of Lights ist kein Hafenfeuer verzeichnet. Lage der Mole, Tiefen, Liegeplätze und Versorgung sind nicht belegt. Kapaklı ist damit derzeit nur ein Ortshinweis; wer hier anlegen will, erkundigt sich vorher vor Ort oder in einem der Nachbarhäfen.
+Kapaklı liegt an der Südküste der Armutlu-Halbinsel, am Nordufer des Golfs von Gemlik. Seglerberichte nennen dort einen Hafen mit einer einzigen, niedrigen Bewertung aus dem Jahr 2019. In der Leuchtfeuerverzeichnis ist kein Hafenfeuer verzeichnet. Lage der Mole, Tiefen, Liegeplätze und Versorgung sind nicht belegt. Kapaklı ist damit derzeit nur ein Ortshinweis; wer hier anlegen will, erkundigt sich vorher vor Ort oder in einem der Nachbarhäfen.

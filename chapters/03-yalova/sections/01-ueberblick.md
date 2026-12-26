@@ -31,8 +31,8 @@ Yalova liegt am Südufer des Golfeingangs gegenüber von Tuzla. Von hier läuft 
 
 #### Feuer
 
-Das Feuer Sivrikaya Burnu steht bei 40°38,7′ N 29°00,5′ E, Fl.W 10s, Feuerhöhe 20 m, Nenntragweite 12 sm. Östlich von Yalova folgen die Industriefeuer von Aksa (Fl(3)G 10s, Plattform, 40°41,9′ N 29°24,6′ E) und Çavuşçiftliği (Fl.Y 5s, 40°41,7′ N 29°27,4′ E).
+Das Feuer Sivrikaya Burnu steht bei 40°38,7′ N 29°00,5′ E, Fl.W 10 s, Feuerhöhe 20 m, Nenntragweite 12 sm. Östlich von Yalova folgen die Industriefeuer von Aksa (Fl(3)G 10 s, Plattform, 40°41,9′ N 29°24,6′ E) und Çavuşçiftliği (Fl.Y 5 s, 40°41,7′ N 29°27,4′ E).
 
 #### Sicherheitsgebiet
 
-Bei Yalova ist eine sehr kleine Naval Security Area ausgewiesen, begrenzt durch die Küste und die Punkte 40°39′58,8″ N 29°18′05,4″ E (Küste), 40°40′03,0″ N 29°18′04,8″ E, 40°40′03,6″ N 29°18′10,8″ E und 40°40′00,6″ N 29°18′12,0″ E (Küste). Sie liegt östlich der Stadt und ist nicht zu befahren.
+Bei Yalova ist eine sehr kleine Marinesicherheitsgebiet ausgewiesen, begrenzt durch die Küste und die Punkte 40°39,98′ N 29°18,09′ E (Küste), 40°40,05′ N 29°18,08′ E, 40°40,06′ N 29°18,18′ E und 40°40,01′ N 29°18,20′ E (Küste). Sie liegt östlich der Stadt und ist nicht zu befahren.

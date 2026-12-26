@@ -7,7 +7,8 @@ befunde:
   befund: 'B5-01: List of Lights Nr. 17296 „Pendik, breakwater, head“ mit 29°06,0′ E: Länge passt nicht zu Pendik; ebenso
     Nr. 17288 (29°06,2′ E).'
   richtung: Am Original-PDF und an der Seekarte prüfen (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -22,7 +23,8 @@ befunde:
   befund: 'B5-03: Platzzahlen und Längengrenzen der Marinas (1.2, 1.3, 3.2) weichen zwischen Verzeichnissen ab; Betreiberangaben
     fehlen.'
   richtung: Betreiberseiten (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-03-02-yalova
   art: fakt
@@ -46,7 +48,8 @@ befunde:
   befund: 'B5-06: Hafen- und Ankerplatzangaben in 4.2, 4.3, 5.2, 5.3 und 7.2 beruhen nur auf Navily (Evidenz C); Tiefen, Betreiber,
     Feuer fehlen. Dieselben Abschnitte meldet die Ausführlichkeits-Vorprüfung als kurz.'
   richtung: Amtliche bzw. Betreiberquellen im Nachlauf; Strecken nur mit Belegen (Strukturlektorat).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-007
   abschnitt: book
   art: fakt

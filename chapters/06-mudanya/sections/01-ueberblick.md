@@ -31,8 +31,8 @@ Mudanya liegt an der Südküste des Golfs von Gemlik, rund 1 sm östlich von Arn
 
 #### Liegemöglichkeiten im Überblick
 
-Nach einem Revierführer-Eintrag bei Noonsite gibt es drei Stellen, an denen Yachten festmachen können: im Ortszentrum von Mudanya, im östlichen Nachbarort Burgaz rund 1 sm entfernt und in Trilye rund 3 sm westlich. Der Eintrag war beim Abruf am 15.12.2026 nur in der Suchvorschau lesbar; Stand und Einzelheiten sind nicht geprüft. Die Orte sind in 6.2 und 6.3 beschrieben.
+Nach einem Revierführer gibt es drei Stellen, an denen Yachten festmachen können: im Ortszentrum von Mudanya, im östlichen Nachbarort Burgaz rund 1 sm entfernt und in Trilye rund 3 sm westlich. Stand und Einzelheiten sind nicht belegt (Stand 12/2026). Die Orte sind in 6.2 und 6.3 beschrieben.
 
 #### Feuer
 
-An der Mole von Mudanya steht ein gelbes Feuer Fl(3)Y 9s (siehe 6.2). Den Golfeingang bezeichnet Arnavut Burnu (siehe 5.1).
+An der Mole von Mudanya steht ein gelbes Feuer Fl(3)Y 9 s (siehe 6.2). Den Golfeingang bezeichnet Arnavut Burnu (siehe 5.1).

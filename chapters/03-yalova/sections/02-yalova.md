@@ -29,11 +29,11 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 #### Ansteuerung
 
-Der Hafen Yalova (Samanlı) ist durch zwei Molenfeuer bezeichnet: Westmole Fl.G 3s bei 40°39,7′ N 29°14,7′ E, Ostmole Fl.R 3s bei 40°39,6′ N 29°14,8′ E, beide mit 9 m Feuerhöhe und 8 sm Nenntragweite. Weiter östlich tragen zwei Kaiköpfe gelbe Feuer Fl(4)Y 10s bei 40°39,6′ N 29°16,2′ E und 40°39,7′ N 29°16,8′ E.
+Der Hafen Yalova (Samanlı) ist durch zwei Molenfeuer bezeichnet: Westmole Fl.G 3 s bei 40°39,7′ N 29°14,7′ E, Ostmole Fl.R 3 s bei 40°39,6′ N 29°14,8′ E, beide mit 9 m Feuerhöhe und 8 sm Nenntragweite. Weiter östlich tragen zwei Kaiköpfe gelbe Feuer Fl(4)Y 10 s bei 40°39,6′ N 29°16,2′ E und 40°39,7′ N 29°16,8′ E.
 
 #### Warnungen
 
-Die kleine Naval Security Area östlich der Stadt ist in 3.1 beschrieben.
+Die kleine Marinesicherheitsgebiet östlich der Stadt ist in 3.1 beschrieben.
 
 ### Setur Yalova Marina
 
@@ -45,4 +45,4 @@ Marinaverzeichnisse nennen 240 Liegeplätze für Yachten bis 30 m und rund 80 Tr
 
 #### Betrieb und Versorgung
 
-Seglerberichte auf Navily (Gemeinschaftsdaten, nicht geprüft) nennen die Marina unter den am besten bewerteten Plätzen des östlichen Marmarameers; die jüngste Bewertung stammt von 2025. Leistungen und Preise beim Betreiber erfragen.
+Seglerberichte (Gemeinschaftsdaten, nicht geprüft) nennen die Marina unter den am besten bewerteten Plätzen des östlichen Marmarameers; die jüngste Bewertung stammt von 2025. Leistungen und Preise beim Betreiber erfragen.

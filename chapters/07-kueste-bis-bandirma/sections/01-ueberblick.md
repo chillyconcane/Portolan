@@ -31,7 +31,7 @@ Westlich von Arnavut Burnu läuft die Südküste des Marmarameers rund 40 sm bis
 
 #### Feuer
 
-Etwa auf halbem Weg steht das Feuer Karacabey bei Sazlı Kahve Burnu, 40°23,4′ N 28°31,1′ E, Fl(3)W 15s, Feuerhöhe 13 m, Nenntragweite 10 sm. Weiter westlich folgt die Kapıdağ-Halbinsel mit den Feuern, die Band 2 beschreibt.
+Etwa auf halbem Weg steht das Feuer Karacabey bei Sazlı Kahve Burnu, 40°23,4′ N 28°31,1′ E, Fl(3)W 15 s, Feuerhöhe 13 m, Nenntragweite 10 sm. Weiter westlich folgt die Kapıdağ-Halbinsel mit den Feuern, die Band 2 beschreibt.
 
 #### Sperr- und Übungsgebiete
 

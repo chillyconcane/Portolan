@@ -27,8 +27,8 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Güzelyalı
 
-Navily führt bei Güzelyalı eine Marina ohne Bewertung und ohne weitere Angaben. In der List of Lights ist kein Feuer verzeichnet. Ob es dort Gastliegeplätze für Yachten gibt, ist nicht belegt.
+Seglerberichte nennen bei Güzelyalı eine Marina ohne Bewertung und ohne weitere Angaben. In der Leuchtfeuerverzeichnis ist kein Feuer verzeichnet. Ob es dort Gastliegeplätze für Yachten gibt, ist nicht belegt.
 
 ### Kumyaka
 
-In Kumyaka führt Navily einen Fischerhafen (Balıkçı Barınağı) ohne Bewertung. Fischerhäfen in der Türkei sind in erster Linie für Fischerboote bestimmt; ob und wie lange Yachten liegen dürfen, entscheidet die Hafenverwaltung vor Ort. Feuer, Tiefen und Liegeplätze sind nicht belegt.
+In Kumyaka nennen Seglerberichte einen Fischerhafen (Balıkçı Barınağı) ohne Bewertung. Fischerhäfen in der Türkei sind in erster Linie für Fischerboote bestimmt; ob und wie lange Yachten liegen dürfen, entscheidet die Hafenverwaltung vor Ort. Feuer, Tiefen und Liegeplätze sind nicht belegt.

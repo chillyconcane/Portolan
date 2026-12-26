@@ -31,7 +31,7 @@ Pendik ist ein Stadtteil am östlichen Rand von Istanbul. Die große Marina am O
 
 #### Ansteuerung
 
-Am Kopf des Wellenbrechers von Pendik Burnu steht bei 40°52,1′ N 29°14,4′ E ein Feuer Fl.R 3s, Feuerhöhe 9 m, Nenntragweite 3 sm. Ein weiteres Feuer „Pendik, breakwater, head“ (Fl.G 5s, 11 m, 8 sm) ist mit 40°52,8′ N 29°06,0′ E verzeichnet; diese Länge passt nicht zu Pendik und ist am Original der List of Lights und an der Seekarte zu prüfen, bevor das Feuer zur Ansteuerung herangezogen wird.
+Am Kopf des Wellenbrechers von Pendik Burnu steht bei 40°52,1′ N 29°14,4′ E ein Feuer Fl.R 3 s, Feuerhöhe 9 m, Nenntragweite 3 sm. Ein weiteres Feuer „Pendik, breakwater, head“ (Fl.G 5 s, 11 m, 8 sm) ist mit 40°52,8′ N 29°06,0′ E verzeichnet; diese Länge passt nicht zu Pendik und ist am Original der Leuchtfeuerverzeichnis und an der Seekarte zu prüfen, bevor das Feuer zur Ansteuerung herangezogen wird.
 
 #### Liegemöglichkeiten
 
@@ -39,4 +39,4 @@ Marinaverzeichnisse nennen rund 750 Liegeplätze an Schwimmstegen, einen Trocken
 
 #### Warnungen
 
-Unmittelbar östlich der Marina liegt die Pendik Naval Security Area. Sie ist durch die Küste und die Punkte 40°52′06″ N 29°15′16″ E (Küste), 40°51′33″ N 29°14′56″ E, 40°51′15″ N 29°15′16″ E, 40°51′06″ N 29°15′55″ E, 40°51′18″ N 29°16′14″ E und 40°51′25″ N 29°16′04″ E (Küste) begrenzt. Das Einfahren ist verboten. Wer die Marina von Osten anläuft, hält sich außerhalb dieser Linie.
+Unmittelbar östlich der Marina liegt die Pendik Marinesicherheitsgebiet. Sie ist durch die Küste und die Punkte 40°52,10′ N 29°15,27′ E (Küste), 40°51,55′ N 29°14,93′ E, 40°51,25′ N 29°15,27′ E, 40°51,10′ N 29°15,92′ E, 40°51,30′ N 29°16,23′ E und 40°51,42′ N 29°16,07′ E (Küste) begrenzt. Das Einfahren ist verboten. Wer die Marina von Osten anläuft, hält sich außerhalb dieser Linie.
