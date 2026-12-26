@@ -18,7 +18,7 @@ Eine Yacht von der Nordostküste des Golfs nach Triest und in die Baia di Muggia
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
