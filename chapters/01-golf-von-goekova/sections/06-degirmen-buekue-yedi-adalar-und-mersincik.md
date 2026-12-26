@@ -2,11 +2,11 @@
 id: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
 number: '1.6'
 title: "Değirmen Bükü, Yedi Adalar und Mersincik"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.6 Değirmen Bükü, Yedi Adalar und Mersincik
 

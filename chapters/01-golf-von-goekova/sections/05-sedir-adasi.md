@@ -2,11 +2,11 @@
 id: sec-01-05-sedir-adasi
 number: '1.5'
 title: "Sedir Adası"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.5 Sedir Adası
 

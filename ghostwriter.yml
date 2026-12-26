@@ -100,7 +100,7 @@ structure:
     public: true
     title: "Golf von Gökova"
     path: chapters/01-golf-von-goekova
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false

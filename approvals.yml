@@ -10,3 +10,60 @@ entries:
   by: chat
   commit: ff604fbdebe3ee8b6f910c5538f8eeaf3aa87239
   note: content_sha256=743446f42273800e0cce8f7f7e94edaa42f90e1fbf38ba3c64f30bfa581cc649
+- kind: section
+  id: sec-01-02-akyaka-und-goekova-iskelesi
+  action: granted
+  at: '2026-12-26T16:06:14+00:00'
+  by: chat
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  note: content_sha256=99ecd6d9f79e968006f6b598275a0aa503b357de3b7f0ef49f9d805c849df0c4
+- kind: section
+  id: sec-01-03-english-harbour
+  action: granted
+  at: '2026-12-26T16:06:14+00:00'
+  by: chat
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  note: content_sha256=dc9c553d8055b326e08ff165dc97b80b5af043959d35ba29277962bc52a31b2e
+- kind: section
+  id: sec-01-04-soeguet-limani
+  action: granted
+  at: '2026-12-26T16:06:14+00:00'
+  by: chat
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  note: content_sha256=728ea2431361792729bf2cad343f5350939e01f7ceb62a38ebf025092a205e15
+- kind: section
+  id: sec-01-05-sedir-adasi
+  action: granted
+  at: '2026-12-26T16:06:14+00:00'
+  by: chat
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  note: content_sha256=86d832a9647ba7611985f23b91ef6eaaaa799cdca95565f2d4700100749f3528
+- kind: section
+  id: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
+  action: granted
+  at: '2026-12-26T16:06:14+00:00'
+  by: chat
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  note: content_sha256=5d311cfbc7edcee8d313e7fd41df83d45115bef3fa824ae53462cbe1ae0d40e5
+- kind: section
+  id: sec-01-07-oeren-und-der-golfkopf
+  action: granted
+  at: '2026-12-26T16:06:14+00:00'
+  by: chat
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  note: content_sha256=7390fcf928b855e1dac99bc84afb2dd126dea51b38d3df2fd29f41b0dd602eba
+- kind: section
+  id: sec-01-08-coekertme-kargicik-und-alakisla
+  action: granted
+  at: '2026-12-26T16:06:14+00:00'
+  by: chat
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  note: content_sha256=11342a7a70316fd441bed2e4ff100e686d3077f423781f73081d869c389664cd
+- kind: chapter
+  id: ch-01-golf-von-goekova
+  action: granted
+  at: '2026-12-26T16:06:14+00:00'
+  by: chat
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'

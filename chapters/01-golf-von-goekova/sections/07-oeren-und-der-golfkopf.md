@@ -2,11 +2,11 @@
 id: sec-01-07-oeren-und-der-golfkopf
 number: '1.7'
 title: "Ören und der Golfkopf"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.7 Ören und der Golfkopf
 

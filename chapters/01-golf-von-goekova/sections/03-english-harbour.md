@@ -2,11 +2,11 @@
 id: sec-01-03-english-harbour
 number: '1.3'
 title: "English Harbour (İngiliz Limanı)"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 English Harbour (İngiliz Limanı)
 

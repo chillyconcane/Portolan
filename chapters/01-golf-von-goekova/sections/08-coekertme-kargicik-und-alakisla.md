@@ -2,11 +2,11 @@
 id: sec-01-08-coekertme-kargicik-und-alakisla
 number: '1.8'
 title: "Çökertme, Kargıcık und Alakışla"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.8 Çökertme, Kargıcık und Alakışla
 
