@@ -241,7 +241,7 @@ structure:
     public: true
     title: Brijuni und Fažanski kanal
     path: chapters/08-brijuni-und-fazanski-kanal
-    status: in_progress
+    status: approved
     sections:
     - id: sec-08-01-brijuni
       public: false

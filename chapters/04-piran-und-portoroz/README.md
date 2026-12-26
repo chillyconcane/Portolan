@@ -12,13 +12,13 @@ Der Leser läuft Piran und Portorož mit einer Yacht an: Er erkennt die Bucht un
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Piranski zaliv | `revision` |
-| 4.2 | Piran | `revision` |
+| 4.1 | Piranski zaliv | `approved` |
+| 4.2 | Piran | `approved` |
 | 4.3 | Portorož | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

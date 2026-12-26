@@ -13,12 +13,12 @@ Führt von Rt Barbariga zu den Brijuni und nach Fažana: was der Nationalpark ei
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 8.1 | Brijuni | `approved` |
-| 8.2 | Fažanski kanal | `revision` |
+| 8.2 | Fažanski kanal | `approved` |
 | 8.3 | Fažana und Küste bis Rt Barbariga | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
