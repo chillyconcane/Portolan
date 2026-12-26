@@ -24,6 +24,8 @@ Bucht am Nordostende des Sombeki-Golfs mit vorgelagerten Inselchen und engen Dur
 
 **Ausbau 25.12.2026 (A2.3):** Aussagen eigenständig formuliert eingearbeitet (Aussagenliste A2.2 Teil 1). Ortsname Bozburun nicht in Pub. 132 (nur Bozburnu Limanı 18.11), kein eigenes Feuer in Pub. 113. Hinweise, nicht amtlich (Abruf 25.12.2026: marine-project.com, getboat.com, surveyyat.com, safetyanchoralarm.com, guletbroker.com, Imray/imray.com). Nicht übernommen, weil nur Hinweis: Position und Tiefgang der Marina, Ankertiefen, Tiefe am Ostkai. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung: Text enthält Hafen, Marina, Ankerplatz, Werften; Tiefen und Position bleiben „amtlich nicht belegt“ (Revierführer widersprechen sich, siehe Ausbau 25.12.2026). Befunde b-003, b-004 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Bozburun

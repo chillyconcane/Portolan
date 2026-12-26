@@ -24,6 +24,8 @@ Zwei Buchten 4,5 sm NE von Alobi Burnu; Pirnarbükü ohne Ankerplatz, steile Fel
 
 **Ausbau 25.12.2026 (A2.3):** Aussagen eigenständig formuliert eingearbeitet (Aussagenliste A2.2 Teil 1). Pub. 132 5.34 gibt nur die Lage (schon im Text). Hinweise, nicht amtlich (Abruf 25.12.2026: edibasailing.com, surveyyat.com) für Einfahrt, Arme, Restaurant, Böen, Pier und Piste. Nicht übernommen, weil nur Hinweis: Tiefen in Einfahrt und Bucht, Ankertiefe und Grund im Südarm, Felsen vor der Westspitze der Einfahrt, alte Grundkette am Südstrand. Vor Übernahme mit Karte prüfen. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026: surveyyat.com, sailnboat.com): zwei Arme, rundum geschützt, Böen aus den Schluchten, Piste nach Taşlıca stimmen mit dem Text überein; Tiefenangaben der Quellen widersprechen sich (6 bis 10 m gegen 30 bis 40 m) und werden nicht übernommen, im Text „amtlich nicht belegt“. Befund b-002 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Serçe Limanı

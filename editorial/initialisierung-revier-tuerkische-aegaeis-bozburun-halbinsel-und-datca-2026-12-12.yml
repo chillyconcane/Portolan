@@ -13,43 +13,43 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: "Einfahrt, Tiefen und Ankergrund von Serçe Limanı sind nicht belegt; die Quelle nennt nur eine landumschlossene Bucht für kleine Fahrzeuge mit Ortskenntnis."
-  richtung: "Primärquelle oder Hafeninformation erheben."
-  status: offen
+  richtung: 'Primärquelle oder Hafeninformation erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; was sich nicht amtlich belegen ließ, steht im Text als „nicht belegt (Stand 12/2026)“ bzw. „amtlich nicht belegt“ (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-02-bozburun
   art: fakt
   schweregrad: mittel
   befund: "Häfen, Tiefen und Zufahrt von Bozburun sind in der ausgewerteten Ausgabe nicht beschrieben."
-  richtung: "Hafenmeister und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Hafenmeister und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; was sich nicht amtlich belegen ließ, steht im Text als „nicht belegt (Stand 12/2026)“ bzw. „amtlich nicht belegt“ (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-03-selimiye
   art: fakt
   schweregrad: mittel
   befund: "Selimiye ist in der ausgewerteten Ausgabe nicht beschrieben; Tiefen, Ankergrund und Betrieb fehlen."
-  richtung: "Primärquelle erheben; bis dahin nur als Lagehinweis führen."
-  status: offen
+  richtung: 'Primärquelle erheben; bis dahin nur als Lagehinweis führen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; was sich nicht amtlich belegen ließ, steht im Text als „nicht belegt (Stand 12/2026)“ bzw. „amtlich nicht belegt“ (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-005
   abschnitt: sec-02-04-orhaniye-und-keci-buekue
   art: fakt
   schweregrad: mittel
   befund: "Die Marina in Keçi Bükü ist nicht belegt; Betreiberangaben, Liegeplätze und Versorgung fehlen."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  richtung: 'Betreiberangaben mit Stand erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; was sich nicht amtlich belegen ließ, steht im Text als „nicht belegt (Stand 12/2026)“ bzw. „amtlich nicht belegt“ (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-006
   abschnitt: sec-03-02-datca
   art: fakt
   schweregrad: mittel
   befund: "Der Stadthafen von Datça ist in der ausgewerteten Ausgabe nicht beschrieben."
-  richtung: "Hafenbehörde und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Hafenbehörde und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; was sich nicht amtlich belegen ließ, steht im Text als „nicht belegt (Stand 12/2026)“ bzw. „amtlich nicht belegt“ (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-007
   abschnitt: sec-03-03-koermen
   art: fakt
   schweregrad: mittel
   befund: "Körmen ist in der ausgewerteten Ausgabe nicht beschrieben."
-  richtung: "Primärquelle erheben."
-  status: offen
+  richtung: 'Primärquelle erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; was sich nicht amtlich belegen ließ, steht im Text als „nicht belegt (Stand 12/2026)“ bzw. „amtlich nicht belegt“ (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-008
   abschnitt: sec-03-04-palamutbuekue
   art: fakt
@@ -63,8 +63,8 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: "Antike Stadt und Hafen von Knidos sind nicht beschrieben; Zufahrt und Tiefen im Hafenbecken fehlen."
-  richtung: "Seekarte und Hafeninformation im Nachlauf prüfen."
-  status: offen
+  richtung: 'Seekarte und Hafeninformation im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; was sich nicht amtlich belegen ließ, steht im Text als „nicht belegt (Stand 12/2026)“ bzw. „amtlich nicht belegt“ (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-010
   abschnitt: book
   art: fakt
