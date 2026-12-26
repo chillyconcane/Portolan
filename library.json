@@ -529,9 +529,9 @@
       "work_branch": "ghostwriter/buch/revier-aegypten-und-levante-nildelta-und-port-said",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 1,
       "sections_total": 6,
-      "sections_approved": 0,
+      "sections_approved": 4,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -546,7 +546,7 @@
           "total": 6,
           "open": 0,
           "written": 6,
-          "approved": 0
+          "approved": 4
         },
         "history": [
           {
@@ -596,22 +596,15 @@
               "total": 6,
               "open": 0,
               "written": 6,
-              "approved": 0
+              "approved": 4
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-26T17:39:08+01:00",
-      "last_commit": "Merge pull request #4261 from chillyconcane/claude/project-thread-i028sb-ael3",
+      "updated_at": "2026-12-26T18:31:04+01:00",
+      "last_commit": "Merge pull request #4389 from chillyconcane/claude/project-thread-i028sb-a3-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -628,9 +621,9 @@
       "work_branch": "ghostwriter/buch/revier-aegypten-und-levante-syrien",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 1,
       "sections_total": 6,
-      "sections_approved": 0,
+      "sections_approved": 3,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -645,7 +638,7 @@
           "total": 6,
           "open": 0,
           "written": 6,
-          "approved": 0
+          "approved": 3
         },
         "history": [
           {
@@ -695,22 +688,15 @@
               "total": 6,
               "open": 0,
               "written": 6,
-              "approved": 0
+              "approved": 3
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-26T17:39:11+01:00",
-      "last_commit": "Merge pull request #4264 from chillyconcane/claude/project-thread-i028sb-ael6",
+      "updated_at": "2026-12-26T18:31:46+01:00",
+      "last_commit": "Merge pull request #4392 from chillyconcane/claude/project-thread-i028sb-a6-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -1502,8 +1488,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T18:12:26+01:00",
-      "last_commit": "Merge pull request #4326 from chillyconcane/claude/project-thread-7pwyo2-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
+      "updated_at": "2026-12-26T17:29:49Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -4265,8 +4251,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T18:22:25+01:00",
-      "last_commit": "Merge pull request #4353 from chillyconcane/claude/project-thread-eevnz8-ligurien-und-toskana-elba",
+      "updated_at": "2026-12-26T17:30:12Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -6459,8 +6445,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T18:12:33+01:00",
-      "last_commit": "Merge pull request #4372 from chillyconcane/claude/project-thread-7pwyo2-marokko-und-algerien-von-tenes-bis-algier",
+      "updated_at": "2026-12-26T17:30:05Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -9434,8 +9420,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T18:28:04+01:00",
-      "last_commit": "Merge pull request #4366 from chillyconcane/claude/project-thread-eevnz8-sardinien-asinara-und-nordkueste",
+      "updated_at": "2026-12-26T17:31:25Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
