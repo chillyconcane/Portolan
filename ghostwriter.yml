@@ -131,7 +131,7 @@ structure:
     public: true
     title: Tripoli
     path: chapters/04-tripoli
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false

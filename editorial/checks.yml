@@ -1,0 +1,60 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  - sec-04-01-ueberblick
+  - sec-04-02-hafen-und-aeussere-reede
+  date: '2026-12-26'
+  result: passed
+  time: '17:03'
+  commit: 840621fab792028bfd40578f9d461a2eba1123a7
+  digests:
+    sec-02-01-ueberblick: sha256:7d2b00225e3ab07e
+    sec-03-02-byblos-amchit-und-die-kueste-nach-norden: sha256:686d71512b78738a
+    sec-04-01-ueberblick: sha256:d68677af2fa31fc0
+    sec-04-02-hafen-und-aeussere-reede: sha256:8ccd559b5721771b
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  - sec-04-01-ueberblick
+  - sec-04-02-hafen-und-aeussere-reede
+  date: '2026-12-26'
+  result: passed
+  time: '17:03'
+  commit: 840621fab792028bfd40578f9d461a2eba1123a7
+  digests:
+    sec-02-01-ueberblick: sha256:7d2b00225e3ab07e
+    sec-03-02-byblos-amchit-und-die-kueste-nach-norden: sha256:686d71512b78738a
+    sec-04-01-ueberblick: sha256:d68677af2fa31fc0
+    sec-04-02-hafen-und-aeussere-reede: sha256:8ccd559b5721771b
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  - sec-04-01-ueberblick
+  - sec-04-02-hafen-und-aeussere-reede
+  date: '2026-12-26'
+  result: passed
+  time: '17:03'
+  commit: 840621fab792028bfd40578f9d461a2eba1123a7
+  digests:
+    sec-02-01-ueberblick: sha256:7d2b00225e3ab07e
+    sec-03-02-byblos-amchit-und-die-kueste-nach-norden: sha256:686d71512b78738a
+    sec-04-01-ueberblick: sha256:d68677af2fa31fc0
+    sec-04-02-hafen-und-aeussere-reede: sha256:8ccd559b5721771b
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

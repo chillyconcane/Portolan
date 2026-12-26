@@ -55,3 +55,38 @@ entries:
   by: chillyconcane
   commit: 0750e4abaf0109000620a3c6574e1d920a2d187f
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-26T17:03:45+00:00'
+  by: chat
+  commit: 840621fab792028bfd40578f9d461a2eba1123a7
+  note: content_sha256=7d2b00225e3ab07ec4a2f30416acf191cf8a0b1537d06786741e8acc64fa043a
+- kind: section
+  id: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
+  action: granted
+  at: '2026-12-26T17:03:45+00:00'
+  by: chat
+  commit: 840621fab792028bfd40578f9d461a2eba1123a7
+  note: content_sha256=686d71512b78738a7cffb3bf8c3d8f0538a5dd0b7e2d80c263cda95451e97a38
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-26T17:03:45+00:00'
+  by: chat
+  commit: 840621fab792028bfd40578f9d461a2eba1123a7
+  note: content_sha256=d68677af2fa31fc0bf9869cfe3e05a8fff38fdb15025a2aacd831f2786e21537
+- kind: section
+  id: sec-04-02-hafen-und-aeussere-reede
+  action: granted
+  at: '2026-12-26T17:03:45+00:00'
+  by: chat
+  commit: 840621fab792028bfd40578f9d461a2eba1123a7
+  note: content_sha256=8ccd559b5721771b256741e7a0bfdd2216239b5f520f4bf2305fdeba0fde2a06
+- kind: chapter
+  id: ch-04-tripoli
+  action: granted
+  at: '2026-12-26T17:03:45+00:00'
+  by: chat
+  commit: 840621fab792028bfd40578f9d461a2eba1123a7
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt oder als nicht belegt gekennzeichnet, keine offene Rückfrage.'

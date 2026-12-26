@@ -2,11 +2,11 @@
 id: sec-04-02-hafen-und-aeussere-reede
 number: '4.2'
 title: Hafen und äußere Reede
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Hafen und äußere Reede
 

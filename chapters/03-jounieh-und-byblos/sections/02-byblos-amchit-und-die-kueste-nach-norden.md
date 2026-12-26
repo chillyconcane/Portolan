@@ -2,11 +2,11 @@
 id: sec-03-02-byblos-amchit-und-die-kueste-nach-norden
 number: '3.2'
 title: Byblos, Amchit und die Küste nach Norden
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Byblos, Amchit und die Küste nach Norden
 
