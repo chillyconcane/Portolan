@@ -2,11 +2,11 @@
 id: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
 number: '3.2'
 title: Ras Ibn Hani bis Ras al Bassit
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Ras Ibn Hani bis Ras al Bassit
 

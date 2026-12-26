@@ -2,11 +2,11 @@
 id: sec-02-02-jableh-und-ras-ziyarah
 number: '2.2'
 title: Jableh und Ras Ziyarah
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Jableh und Ras Ziyarah
 
