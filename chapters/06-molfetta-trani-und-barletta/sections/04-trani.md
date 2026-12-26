@@ -2,11 +2,11 @@
 id: sec-06-04-trani
 number: '6.4'
 title: Trani
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.4 Trani

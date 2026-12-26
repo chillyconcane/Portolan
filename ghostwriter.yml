@@ -78,7 +78,7 @@ structure:
     public: true
     title: Santa Maria di Leuca und Castro
     path: chapters/01-santa-maria-di-leuca-und-castro
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -96,7 +96,7 @@ structure:
     public: true
     title: Otranto
     path: chapters/02-otranto
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-capo-d-otranto
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Brindisi
     path: chapters/03-brindisi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-kueste-vor-brindisi
       public: false
@@ -132,7 +132,7 @@ structure:
     public: true
     title: Monopoli und Polignano a Mare
     path: chapters/04-monopoli-und-polignano-a-mare
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-torre-canne-und-villanova
       public: false
@@ -154,7 +154,7 @@ structure:
     public: true
     title: Bari
     path: chapters/05-bari
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -180,7 +180,7 @@ structure:
     public: true
     title: Molfetta, Trani und Barletta
     path: chapters/06-molfetta-trani-und-barletta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-santo-spirito-und-giovinazzo
       public: false
@@ -206,7 +206,7 @@ structure:
     public: true
     title: Manfredonia
     path: chapters/07-manfredonia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-golfo-di-manfredonia
       public: false
