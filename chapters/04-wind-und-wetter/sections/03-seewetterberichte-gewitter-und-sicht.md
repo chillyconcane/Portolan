@@ -2,11 +2,11 @@
 id: sec-04-03-seewetterberichte-gewitter-und-sicht
 number: '4.3'
 title: Seewetterberichte, Gewitter und Sicht
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.3 Seewetterberichte, Gewitter und Sicht

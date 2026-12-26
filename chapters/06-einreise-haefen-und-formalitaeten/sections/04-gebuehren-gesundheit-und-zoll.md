@@ -2,11 +2,11 @@
 id: sec-06-04-gebuehren-gesundheit-und-zoll
 number: '6.4'
 title: Gebühren, Gesundheit und Zoll
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.4 Gebühren, Gesundheit und Zoll

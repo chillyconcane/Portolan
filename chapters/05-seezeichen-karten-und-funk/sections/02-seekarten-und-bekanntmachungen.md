@@ -2,11 +2,11 @@
 id: sec-05-02-seekarten-und-bekanntmachungen
 number: '5.2'
 title: Seekarten und Bekanntmachungen
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Seekarten und Bekanntmachungen

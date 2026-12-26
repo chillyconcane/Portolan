@@ -2,11 +2,11 @@
 id: sec-04-02-poyraz-und-lodos
 number: '4.2'
 title: Poyraz und Lodos
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Poyraz und Lodos

@@ -2,11 +2,11 @@
 id: sec-05-03-funk-ais-und-rettung
 number: '5.3'
 title: Funk, AIS und Rettung
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Funk, AIS und Rettung

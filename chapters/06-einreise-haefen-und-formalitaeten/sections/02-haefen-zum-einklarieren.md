@@ -2,11 +2,11 @@
 id: sec-06-02-haefen-zum-einklarieren
 number: '6.2'
 title: Häfen zum Einklarieren
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Häfen zum Einklarieren

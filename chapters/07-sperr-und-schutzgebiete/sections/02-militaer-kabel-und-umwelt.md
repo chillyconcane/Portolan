@@ -2,11 +2,11 @@
 id: sec-07-02-militaer-kabel-und-umwelt
 number: '7.2'
 title: Militär, Kabel und Umwelt
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Militär, Kabel und Umwelt

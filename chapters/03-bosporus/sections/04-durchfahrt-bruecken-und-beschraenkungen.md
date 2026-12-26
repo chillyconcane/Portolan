@@ -2,11 +2,11 @@
 id: sec-03-04-durchfahrt-bruecken-und-beschraenkungen
 number: '3.4'
 title: Durchfahrt, Brücken und Beschränkungen
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.4 Durchfahrt, Brücken und Beschränkungen

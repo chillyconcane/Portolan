@@ -100,7 +100,7 @@ structure:
     public: true
     title: "Zum Gebrauch des Buchs"
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: "Dardanellen"
     path: chapters/02-dardanellen
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-annaeherung-und-einfahrt
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: "Bosporus"
     path: chapters/03-bosporus
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-annaeherung-und-einfahrt
       public: false
@@ -162,7 +162,7 @@ structure:
     public: true
     title: "Wind und Wetter"
     path: chapters/04-wind-und-wetter
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-winde-und-wetterlagen
       public: false
@@ -180,7 +180,7 @@ structure:
     public: true
     title: "Seezeichen, Karten und Funk"
     path: chapters/05-seezeichen-karten-und-funk
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-betonnung-und-seezeichen
       public: false
@@ -198,7 +198,7 @@ structure:
     public: true
     title: "Einreise, Häfen und Formalitäten"
     path: chapters/06-einreise-haefen-und-formalitaeten
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-einreise-und-grenzformalitaeten
       public: false
@@ -220,7 +220,7 @@ structure:
     public: true
     title: "Sperr- und Schutzgebiete"
     path: chapters/07-sperr-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-verkehrstrennung-und-sperrzonen
       public: false

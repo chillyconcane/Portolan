@@ -2,11 +2,11 @@
 id: sec-01-03-grundlage-quellen-und-stand
 number: '1.3'
 title: Grundlage, Quellen und Stand
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Grundlage, Quellen und Stand

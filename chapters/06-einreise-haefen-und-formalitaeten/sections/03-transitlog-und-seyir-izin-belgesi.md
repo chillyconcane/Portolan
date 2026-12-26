@@ -2,11 +2,11 @@
 id: sec-06-03-transitlog-und-seyir-izin-belgesi
 number: '6.3'
 title: Transitlog und Seyir İzin Belgesi
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Transitlog und Seyir İzin Belgesi

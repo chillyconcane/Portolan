@@ -2,11 +2,11 @@
 id: sec-02-03-strom-durchfahrt-und-beschraenkungen
 number: '2.3'
 title: Strom, Durchfahrt und Beschränkungen
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Strom, Durchfahrt und Beschränkungen

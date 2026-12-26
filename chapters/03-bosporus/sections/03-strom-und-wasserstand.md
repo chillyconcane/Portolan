@@ -2,11 +2,11 @@
 id: sec-03-03-strom-und-wasserstand
 number: '3.3'
 title: Strom und Wasserstand
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.3 Strom und Wasserstand
