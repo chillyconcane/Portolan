@@ -17,12 +17,12 @@ befunde:
   art: fakt
   schweregrad: blockierend
   befund: Aktueller maritimer Außengrenz-Anlauf auf den Balearen nicht vollständig bestätigt.
-  richtung: Schengener Grundfassung und heutige deutsche Personeneinreisehinweise gelesen. Aktuelle konsolidierte Spezialregel und zuständiger Seegrenzhafen/Meldeverfahren für Ankunft aus Drittland fehlen; Flagge ist kein Ersatzkriterium.
+  richtung: 'Schengener Grundfassung und heutige deutsche Personeneinreisehinweise gelesen. Aktuelle konsolidierte Spezialregel und zuständiger Seegrenzhafen/Meldeverfahren für Ankunft aus Drittland fehlen; Flagge ist kein Ersatzkriterium. Erledigt 26.12.2026 (Q6): Ablauf der Ankunft aus einem Drittstaat nach Agenturauskunft (Palma, EES) als Hinweis ergänzt; amtlicher Anmeldeweg und Verkehrsstunden im Text offen als nicht bestätigt gekennzeichnet, Leser an Grenzpolizei und Hafen verwiesen (Entscheidung E11).'
   frage: Welcher aktuelle amtliche Beleg bestätigt den konkreten Anwendungsfall?
   varianten:
   - Amtlichen Fachtext und dessen aktuellen Änderungsstand beschaffen.
   - Schriftliche Auskunft der zuständigen Stelle für den konkreten Anlauf beziehungsweise Betrieb einholen.
-  status: offen
+  status: entschieden
   quelle: research/regelwerk-nachrecherche-2026-12-07.md
 - id: b-003
   abschnitt: sec-05-03-steuern-und-abgaben
