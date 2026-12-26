@@ -4,7 +4,7 @@ project:
   title_short: Cabo de Palos bis Alicante
   working_title: Cabo de Palos bis Alicante
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Cabo de Palos bis Alicante: Kapitel 1 – Cabo de Palos und Islas Hormigas; Kapitel 2 – Mar Menor und San Pedro del Pinatar; Kapitel 3 – Torrevieja; Kapitel 4 – Santa Pola und Tabarca; Kapitel 5 –.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der spanischen Mittelmeerküste zwischen Cabo de Palos und der französischen Grenze selbst planen und verantworten, auch als Überführung entlang der Küste. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
