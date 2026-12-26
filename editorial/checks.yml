@@ -259,3 +259,33 @@ checks:
     sec-04-03-veraenderte-tiefen-nach-den-unwettern: sha256:2d904360e11af11a
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-016
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: ba27563e68ae9cf93e441c0c7dfb5f8f2ffe33f5
+  digests:
+    mat-vorwort: sha256:ee3868da2ff58abc
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-017
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: ba27563e68ae9cf93e441c0c7dfb5f8f2ffe33f5
+  digests:
+    mat-vorwort: sha256:ee3868da2ff58abc
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-018
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: ba27563e68ae9cf93e441c0c7dfb5f8f2ffe33f5
+  digests:
+    mat-vorwort: sha256:ee3868da2ff58abc
+  report: editorial/vorwort-pruefung-2026-12-26.md
