@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Piombino und der Kanal nach Elba
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Piombino und der Kanal nach Elba
 
@@ -38,7 +38,7 @@ Im Winter ist der Strom im Kanal schwach und folgt dem Wind. Im Sommer setzt er 
 
 Die kegelförmige, 105 m hohe Insel liegt 2,8 sm östlich der Nordspitze von Elba. Sie fällt steil ab und ist sauber bis auf die Nordseite, wo Gefahren bis 0,3 sm vor die Küste reichen.
 
-Feuer Palmaiola: Fl W 5s, Feuerhöhe 105 m, Tragweite 10 sm (Stand 2025).
+Feuer Palmaiola: Fl.W 5 s, Feuerhöhe 105 m, Tragweite 10 sm (Stand 2025).
 
 ### Cerboli
 
@@ -56,4 +56,4 @@ Ankerplatz A für Fahrzeuge bis 7 m Tiefgang liegt 0,7 sm nordöstlich der Hafen
 
 Der Entwicklungsplan 2024–2026 der Hafenbehörde behandelt Piombino und die Häfen von Elba gemeinsam; geplante Tiefen und Anlagen sind von bereits freigegebenen Liegeflächen zu unterscheiden.
 
-Feuer (Stand 2025): La Rocchetta Fl(3) W 15s, Feuerhöhe 18 m, Tragweite 11 sm; Molo Batteria Fl R 5s, Feuerhöhe 10 m, Tragweite 8 sm.
+Feuer (Stand 2025): La Rocchetta Fl(3)W 15 s, Feuerhöhe 18 m, Tragweite 11 sm; Molo Batteria Fl.R 5 s, Feuerhöhe 10 m, Tragweite 8 sm.

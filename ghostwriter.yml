@@ -84,7 +84,7 @@ structure:
     public: true
     title: Marina di Pisa
     path: chapters/01-marina-di-pisa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Livorno und die Secche della Meloria
     path: chapters/02-livorno-und-die-secche-della-meloria
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -108,7 +108,7 @@ structure:
     public: true
     title: Von Castiglioncello bis Cecina
     path: chapters/03-von-castiglioncello-bis-cecina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -118,7 +118,7 @@ structure:
     public: true
     title: San Vincenzo und Baratti
     path: chapters/04-san-vincenzo-und-baratti
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -128,7 +128,7 @@ structure:
     public: true
     title: Piombino und der Kanal von Piombino
     path: chapters/05-piombino-und-der-kanal-von-piombino
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -162,3 +162,6 @@ cover:
   image: cover/front.png
   front: cover/front.png
   image_mode: finished
+
+plugins:
+  guide: {}

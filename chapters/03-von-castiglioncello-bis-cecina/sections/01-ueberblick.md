@@ -2,11 +2,11 @@
 id: sec-03-01-ueberblick
 number: '3.1'
 title: Castiglioncello, Vada und Cecina
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.1 Castiglioncello, Vada und Cecina
 
@@ -30,7 +30,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Südlich von Livorno wird die Küste felsig. Der Torre del Boccale, 4 sm südsüdöstlich des Südwellenbrechers, bildet mit einer Villa ein burgähnliches Bild; 0,2 sm südsüdöstlich steht nahe einem gemauerten Viadukt der Torre Calafuria. 1 sm östlich trägt der 253 m hohe Montaccio die Ruine einer Signalstation. Der helle Torre del Romito steht 1,2 sm ostsüdöstlich von Calafuria auf der 91 m hohen, steilen, bewaldeten Punta del Romito. Die Punta Fortulino, 2,5 sm südöstlich, erkennt man an einem rötlichen Gebäude zwischen Bäumen.
 
-Feuer (Stand 2025): Antignano Fl G 3s, Feuerhöhe 7 m, Tragweite 4 sm; Quercianella F R, Feuerhöhe 7 m, Tragweite 3 sm.
+Feuer (Stand 2025): Antignano Fl.G 3 s, Feuerhöhe 7 m, Tragweite 4 sm; Quercianella F.R, Feuerhöhe 7 m, Tragweite 3 sm.
 
 ### Castiglioncello
 
@@ -44,13 +44,13 @@ Rosignano Marittimo steht 3 sm östlich der Punta Castiglioncello, erkennbar an 
 
 Der kleine Hafen liegt 13 sm südöstlich von Livorno. Der Ort mit einer Kirche mit schlanker Turmspitze ist von See aus gut zu sehen. Vor ihm liegt ein kurzer Pier, nach Norden durch einen parallelen Wellenbrecher und nach Süden durch einen gebogenen Wellenbrecher geschützt. Von der Wurzel des Nordwellenbrechers reicht ein 1 sm langer Pier nach West und Westnordwest mit einem Liegeplatz für Flüssiggastanker.
 
-Feuer Vada, Pierkopf: F G und F R übereinander, Feuerhöhe 7 m (Stand 2025).
+Feuer Vada, Pierkopf: F.G und F.R übereinander, Feuerhöhe 7 m (Stand 2025).
 
 ### Secche di Vada
 
 Die felsige Untiefe liegt etwa 4,5 sm westsüdwestlich von Vada und hat 2 m geringste Tiefe; sie liegt in einer Bank mit weniger als 11 m vor der Küste. Auf ihr steht ein schwarzer Betonrundturm mit rotem Band. Etwa 1 sm nordöstlich des Feuers ankert man auf 16 m über Sand und Seegras, etwa 1,7 sm ostnordöstlich auf 13 m über Schlick und Seegras.
 
-Feuer Secche di Vada: Fl(2) W 10s, Feuerhöhe 18 m, Tragweite 12 sm (Stand 2025).
+Feuer Secche di Vada: Fl(2)W 10 s, Feuerhöhe 18 m, Tragweite 12 sm (Stand 2025).
 
 ### Cecina
 
