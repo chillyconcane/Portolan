@@ -157,3 +157,33 @@ checks:
     sec-04-02-verdougi-und-agia-marina: sha256:afa78ac9bb3f829f
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 1f0e4adc7affbd0174281ca619282ce03aae57c3
+  digests:
+    mat-vorwort: sha256:ce7f93e095a48f74
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-008
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 1f0e4adc7affbd0174281ca619282ce03aae57c3
+  digests:
+    mat-vorwort: sha256:ce7f93e095a48f74
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-009
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 1f0e4adc7affbd0174281ca619282ce03aae57c3
+  digests:
+    mat-vorwort: sha256:ce7f93e095a48f74
+  report: editorial/vorwort-pruefung-2026-12-26.md
