@@ -26,9 +26,9 @@ Kap Chekka und die Bucht Al Huri mit Zementhäfen, Anfah mit Felsrücken, die fl
 
 ### Chekka
 
-2,3 sm nordöstlich von Ras Selata endet bei Chekka (Ras Shikka) ein 233 m hohes Tafelland mit steilen, bewaldeten Flanken und einer Kapelle an der Nordwestkante. Zwischen Ras Shikka und Ras an Natur, 4,5 sm weiter nordöstlich, öffnet sich die kleine Bucht Al Huri; auf Ras an Natur steht ein großes, gut sichtbares quadratisches Gebäude. Etwa in der Mitte der Bucht steht im Dorf Shikka Atiqah ein nachts beleuchteter Schornstein, dessen weiße Rauchwolke tagsüber weit hinaus zu sehen ist. Zementwerke haben hier Liegeplätze, einer davon an einem 40 m langen Steg mit Muringbojen. Man ankert im Südteil der Bucht auf 16 m Sand. Ra's ash Shaq'ah zeigt Fl R 3s (Stand 2025).
+2,3 sm nordöstlich von Ras Selata endet bei Chekka (Ras Shikka) ein 233 m hohes Tafelland mit steilen, bewaldeten Flanken und einer Kapelle an der Nordwestkante. Zwischen Ras Shikka und Ras an Natur, 4,5 sm weiter nordöstlich, öffnet sich die kleine Bucht Al Huri; auf Ras an Natur steht ein großes, gut sichtbares quadratisches Gebäude. Etwa in der Mitte der Bucht steht im Dorf Shikka Atiqah ein nachts beleuchteter Schornstein, dessen weiße Rauchwolke tagsüber weit hinaus zu sehen ist. Zementwerke haben hier Liegeplätze, einer davon an einem 40 m langen Steg mit Muringbojen. Man ankert im Südteil der Bucht auf 16 m Sand. Ra's ash Shaq'ah zeigt Fl R 3 s (Stand 2025).
 
-Im Nordteil der Bucht liegt das Dorf Anfah (Enfe) mit dem Feuer Fl G 3s (Stand 2025); ein Felsrücken reicht von dort bis 1 sm hinaus. Bis Al Mina säumen Felsen und Untiefen die Küste stellenweise etwa 1 sm weit. Kalmoun zeigt Fl W 3s (Stand 2025), und 4,2 sm südsüdwestlich von Al Mina steht ein auffälliges Kloster auf einem Hügel.
+Im Nordteil der Bucht liegt das Dorf Anfah (Enfe) mit dem Feuer Fl G 3 s (Stand 2025); ein Felsrücken reicht von dort bis 1 sm hinaus. Bis Al Mina säumen Felsen und Untiefen die Küste stellenweise etwa 1 sm weit. Kalmoun zeigt Fl W 3 s (Stand 2025), und 4,2 sm südsüdwestlich von Al Mina steht ein auffälliges Kloster auf einem Hügel.
 
 ### Al Mina
 
@@ -36,4 +36,4 @@ Al Mina ist die niedrige Halbinsel an der Westseite von Tripoli, 6 sm nordöstli
 
 ### Jazirat Ramkin
 
-Jazirat Ramkin ist die äußerste Insel der Kette. An ihrer Westseite steht das Feuer Fl W 3,3s, 22 m, 18 sm (Stand 2025). Wer die Reede von Tripoli aus Süden ansteuert, rundet die Insel mit großem Abstand an ihrer Westseite.
+Jazirat Ramkin ist die äußerste Insel der Kette. An ihrer Westseite steht das Feuer Fl W 3,3 s, 22 m, 18 sm (Stand 2025). Wer die Reede von Tripoli aus Süden ansteuert, rundet die Insel mit großem Abstand an ihrer Westseite.
