@@ -181,3 +181,10 @@ entries:
   by: chat
   commit: 9be6b5b6389d759be1fa46ff1f69456bf6ffd03a
   note: content_sha256=4414722f9c1dca218017fd9562e8edd62c0d9200a78b9210dce1dc72f0158265
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-26T16:48:00+00:00'
+  by: chat
+  commit: 54a916a7f9b22b1780e4fcd496abdfa7bfcf3b35
+  note: content_sha256=a0456e7c0c1879ad13d2b58ab50c757a491efc8228da04617c7aea9a3ab49d42
