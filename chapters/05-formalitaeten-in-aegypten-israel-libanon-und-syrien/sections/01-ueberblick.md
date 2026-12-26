@@ -31,4 +31,4 @@ Die Flagge der Yacht bestimmt nicht die Staatsangehörigkeit ihrer Crew. Ebenso 
 
 Zur Vorbereitung dienen Crewliste, gültige Reisedokumente, Registrierungs- und Eigentumsnachweis beziehungsweise Vollmacht, Versicherungsnachweis sowie die verlangten Angaben zu letzter Abfahrt und geplanter Weiterreise. Welche Originale und Übersetzungen tatsächlich verlangt werden, ist am bestätigten Grenzhafen zu erfragen. Eine normale Liegeplatzreservierung ist keine Grenzabfertigung.
 
-In den folgenden Länderabschnitten sind die bestätigten Voraussetzungen und die vor einer Reise noch erforderlichen Auskünfte getrennt aufgeführt. Gebühren und Meldefristen sind für den konkreten Anlauf zu bestätigen. Alle Angaben ohne Gewähr; rechtsverbindliche Auskunft erteilen die zuständigen Stellen des Ziellands.
+In den folgenden Länderabschnitten sind die bestätigten Voraussetzungen und die vor einer Reise noch erforderlichen Auskünfte getrennt aufgeführt. Gebühren und Meldefristen sind für den konkreten Anlauf zu bestätigen. Rechtsverbindliche Auskunft erteilen die zuständigen Stellen des Ziellands.

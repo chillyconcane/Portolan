@@ -25,7 +25,7 @@ Quellenabgleich: `research/abgleich-2026-12-07.md`, Abschnitt 3.2. Prüfbericht:
 
 ## Manuskript
 
-Die astronomischen Gezeiten sind im Revier klein, für eine Yacht mit geringer Tiefenreserve aber nicht bedeutungslos. Bei Sīdī Kirīr beträgt der Springtidenhub etwa 0,5 m. In Alexandria und Būr Saʿīd liegt das mittlere Springhochwasser (MHWS) bei 0,4 m über Kartennull, das mittlere Springniedrigwasser (MLWS) bei 0,2 m. Daraus ergeben sich rund 0,2 m mittlerer Springtidenhub, nicht 0,4 m. Eine Hochwasserhöhe darf nicht mit dem Tidenhub verwechselt werden.
+Die astronomischen Gezeiten sind im Revier klein, für eine Yacht mit geringer Tiefenreserve aber nicht bedeutungslos. Bei Sīdī Kirīr beträgt der Springtidenhub etwa 0,5 m. In Alexandria und Būr Saʿīd liegt das mittlere Springhochwasser (MHWS) bei 0,4 m über Kartennull, das mittlere Springniedrigwasser (MLWS) bei 0,2 m. Daraus ergeben sich rund 0,2 m mittlerer Springtidenhub. Eine Hochwasserhöhe über Kartennull darf nicht mit dem Tidenhub verwechselt werden.
 
 Wind kann den Wasserstand erheblich verändern. In Alexandria kann starker Westwind das Wasser um etwa 0,5 m anheben. In Ashdod sind bei W- und SW-Wind Erhöhungen, bei Ostwind Absenkungen um bis etwa 0,6 m möglich. Diese örtlichen Erfahrungswerte sind weder Prognosen noch garantierte Grenzen.
 
