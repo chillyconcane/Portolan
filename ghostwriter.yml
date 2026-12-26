@@ -4,7 +4,7 @@ project:
   title_short: Nördlicher Euböischer Golf und Malischer Golf
   working_title: Nördlicher Euböischer Golf und Malischer Golf
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Der nördliche Euböische Golf und der Malische Golf: Larymna, Skroponeri, Limni, Atalanti, Loutra Edipsou, die Lichaden, Stylida und der Oreoi-Kanal, mit Feuern, Ankerplätzen und Strom.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
