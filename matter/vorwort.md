@@ -2,10 +2,10 @@
 id: mat-vorwort
 kind: foreword
 title: Vorwort
-status: writing
+status: approved
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vorwort
@@ -20,7 +20,7 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 Dieser Band beschreibt die Nordwestküste Korsikas und die Balagne von Cargèse bis zum Golfe de Saint-Florent: Cap Rosso, den Golfe de Porto mit Girolata, das Naturreservat Scandola mit Gargalu und Elbo, Galeria, Crovani und die Revellata, den Golf und Hafen von Calvi, Sant'Ambrogio und Algajola, L'Île-Rousse mit seinen Untiefen, die Küste der Agriates und den Golfe de Saint-Florent. Er nennt Landmarken, Gefahren, Feuer, Ankerplätze und die Regeln in Häfen und Schutzgebieten; die Westseite des Cap Corse steht im Band Cap Corse, Wind, Funk und Einreise im Grundlagenband der Serie.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis August 2026 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit dem Seehandbuch Pub. 131 in der 19. Auflage von 2025 (berichtigt bis Juli 2025) abgeglichen, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
 
 ### Positionsangaben
 
