@@ -159,3 +159,33 @@ checks:
     sec-05-02-antipsara-lageangabe-der-quelle: sha256:96c51f3742a652ca
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-008
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 97c17ac394046256a4db516dc61e65b59bc220e4
+  digests:
+    mat-vorwort: sha256:b862c6dfb0922b35
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-009
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 97c17ac394046256a4db516dc61e65b59bc220e4
+  digests:
+    mat-vorwort: sha256:b862c6dfb0922b35
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-010
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 97c17ac394046256a4db516dc61e65b59bc220e4
+  digests:
+    mat-vorwort: sha256:b862c6dfb0922b35
+  report: editorial/vorwort-pruefung-2026-12-26.md
