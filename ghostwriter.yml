@@ -4,7 +4,7 @@ project:
   title_short: Straße von Bonifacio und La Maddalena
   working_title: Straße von Bonifacio und La Maddalena
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Straße von Bonifacio und Archipel La Maddalena: Durchfahrt und Meldesystem, Santa Teresa Gallura, Palau, La Maddalena, die Inseln im Nationalpark und der Golf von Arzachena.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
