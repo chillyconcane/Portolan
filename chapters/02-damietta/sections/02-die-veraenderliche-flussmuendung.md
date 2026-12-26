@@ -2,11 +2,11 @@
 id: sec-02-02-die-veraenderliche-flussmuendung
 number: '2.2'
 title: Die veränderliche Flussmündung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Die veränderliche Flussmündung
 
