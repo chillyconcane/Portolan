@@ -5,43 +5,43 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: "Gümbet, Bitez und Gümüşlük sind in Pub. 132 nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-04-turgutreis-und-yalikavak
   art: fakt
   schweregrad: mittel
   befund: "Turgutreis und Yalıkavak mit ihren Marinas sind nicht beschrieben."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  richtung: 'Betreiberangaben mit Stand erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-003
   abschnitt: sec-02-02-guendogan-tuerkbuekue-und-torba
   art: fakt
   schweregrad: mittel
   befund: "Gündoğan und Türkbükü sind nur über die Bucht beschrieben; Liegeplätze fehlen."
-  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Betreiberangaben und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-03-guelluek
   art: fakt
   schweregrad: mittel
   befund: "Die Marina von Güllük ist nicht beschrieben."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  richtung: 'Betreiberangaben mit Stand erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-005
   abschnitt: sec-02-04-iasos-kuyucak-und-kazikli
   art: fakt
   schweregrad: mittel
   befund: "Iasos, Kuyucak und Kazıklı sind nicht beschrieben."
-  richtung: "Seekarte und Ortskenntnis im Nachlauf ergänzen."
-  status: offen
+  richtung: 'Seekarte und Ortskenntnis im Nachlauf ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-006
   abschnitt: sec-02-05-didim
   art: fakt
   schweregrad: mittel
   befund: "Didim und seine Marina sind nicht beschrieben."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  richtung: 'Betreiberangaben mit Stand erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-007
   abschnitt: book
   art: fakt

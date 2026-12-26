@@ -24,6 +24,8 @@ Büyük Farilya als schmale, geschützte Bucht für Ortskundige; Konel Adası un
 
 **Geringe Befunde 23.12.2026:** Feuername: Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 20172 steht als „Kara Ada, NW. point“ im Verzeichnis, liegt aber bei 37°10,5′ N 27°21,3′ E an Fener Adası (Pub. 132, 2026, Abschn. 18.30). Der Namensteil von Befund b-005 ist damit geklärt; die Liegeplätze bleiben offen. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): keine verlässliche Quelle für Liegeplätze und Tiefen gefunden; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Gündoğan

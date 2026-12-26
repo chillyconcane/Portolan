@@ -14,22 +14,22 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Liegeplätze, Gebühren und Abfertigung für Yachten in Bodrum (Karada Marina, Milta Marina) sind nicht belegt.
-  richtung: Aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-03-guembet-bitez-und-guemuesluek
   art: fakt
   schweregrad: wesentlich
   befund: Gümbet, Bitez und Gümüşlük werden von der Grundlage nicht beschrieben.
-  richtung: Tiefen, Ankergrund und Liegeplätze aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Tiefen, Ankergrund und Liegeplätze aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-04-turgutreis-und-yalikavak
   art: fakt
   schweregrad: wesentlich
   befund: Marinas Turgutreis und Yalıkavak sind nicht beschrieben.
-  richtung: Aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-005
   abschnitt: sec-02-02-guendogan-tuerkbuekue-und-torba
   art: fakt
@@ -44,8 +44,8 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Marina und Liegeplätze für Yachten in Güllük sind nicht belegt.
-  richtung: Aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-007
   abschnitt: sec-02-04-iasos-kuyucak-und-kazikli
   art: fakt
@@ -59,8 +59,8 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Didim: Marina, Liegeplätze und Abfertigung (Grenzhafen) sind nicht belegt.'
-  richtung: Aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-009
   abschnitt: sec-01-01-ueberblick
   art: fakt

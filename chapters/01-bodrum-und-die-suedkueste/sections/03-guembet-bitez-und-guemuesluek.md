@@ -24,6 +24,8 @@ Gümbet mit Bojenfeld der Gemeinde, Bitez als Sandstrand- und Surfbucht, Gümü�
 
 **Ausbau 25.12.2026 (A2.3):** Aussagen eigenständig formuliert eingearbeitet (Aussagenliste A2.2 Teil 1). Für die drei Buchten gibt es keine amtliche Fundstelle (Pub. 132 2026, Pub. 113 Nov. 2025 ohne Eintrag); alle Angaben sind Hinweise aus Revier- und Betreiberseiten (Abruf 25.12.2026: marinaviya.com, angelbodrum.com, allaboutturkey.com, safetyanchoralarm.com, turkeymarinas.blogspot.com) und im Text als solche gekennzeichnet. Bewusst nicht übernommen, weil nur Hinweis: Tiefen (Angaben für Gümüşlük widersprechen sich), Positionen, die teils überspülte Mauer zwischen Tavşan Adası und Land, Ankerverbot auf Seegras und Ruinen sowie die Geschwindigkeitsgrenze in Gümüşlük. Diese Punkte vor Übernahme mit Karte und Hafenamt Bodrum prüfen. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): Gümbet (Bojenfeld der Gemeinde), Bitez (Surfrevier), Gümüşlük (offen für SW bis NW) bleiben ohne weitere verlässliche Quelle; im Text „amtlich nicht belegt“. Befunde b-001 und b-003 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Gümbet

@@ -22,6 +22,8 @@ Bucht zwischen Değirmen Burnu und Ecme Burnu mit Ankerplatz 18 m; Burg Sankt Pe
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Kontaktdaten ausgelassen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.17, S. 267–268 (Bodrum, Wind, Tidenhub, Kais, Karada Marina, Kreuzfahrtpier, Burg, Lotsen, UKW, Schlepper, 3 kn, Ankergebiete); 18.18, S. 268 (Bucht, Burg, Hotel, Ankerplatz, Vorsicht). Kreuzfahrtpier und Ankergebiet Nr. 2 wie im Quellenabgleich Q6 (Issue #2308, V2, V3). Feuer Pub. 113 (Nov. 2025) Nr. 20216, 20220, 20221, 20222. Liegeplätze und Gebühren der Marinas für Yachten nicht belegt, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung: Der Text enthält Stadthafen, Kaitiefen und Marinas; Gebühren und Abfertigung der Marinas bleiben nicht belegt (Stand 12/2026), Preise ändern sich zu rasch für ein Buch. Befunde b-002 (beide Berichte) erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Bodrum

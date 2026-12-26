@@ -24,6 +24,8 @@ Kazıklı 4 sm NNW von İncegöl Burnu, Ankern 15 bis 22 m Schlick, kleine Fahrz
 
 **Ausbau 25.12.2026 (A2.3):** Iasos eigenständig formuliert ergänzt (Aussagenliste A2.2 Teil 1). Hinweise, nicht amtlich (Abruf 25.12.2026): hoyuk.gov.tr (Fachzeitschrift der Kulturverwaltung, 2023), turkisharchaeonews.net, marinaviya.com, charterworld.com. Nicht übernommen: Wassertiefe der Marina (nur Betreiberangabe); Güllük-Feuer und Erzpier (stehen schon in 2.3, Doppelung). Regeln für das Anlanden an der Ruinenstätte nicht belegt. Kuyucak: drei Suchen ohne Treffer, knapp, Quellen ausgeschöpft. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): keine verlässliche Quelle für Liegeplätze und Tiefen gefunden; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Kazıklı
