@@ -27,16 +27,16 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Göztepe und Caddebostan
 
-Navily führt vor Göztepe und Caddebostan je einen Ankerplatz; als Grund werden Sand, Seegras und Schlamm genannt, als Schutz Winde aus Nord bis Ost. Die Bewertungen sind wenige und teils alt (Göztepe zuletzt 2019). Die Küste ist nach Süden und Südwesten offen. Vor Caddebostan steht das Einzelgefahrenzeichen Yıldız Kayalığı (siehe 4.1).
+Seglerberichte nennen vor Göztepe und Caddebostan je einen Ankerplatz; als Grund werden Sand, Seegras und Schlamm genannt, als Schutz Winde aus Nord bis Ost. Die Bewertungen sind wenige und teils alt (Göztepe zuletzt 2019). Die Küste ist nach Süden und Südwesten offen. Vor Caddebostan steht das Einzelgefahrenzeichen Yıldız Kayalığı (siehe 4.1).
 
 ### Bostancı
 
-Bostancı hat einen Fähranleger mit Feuer Fl.G 3s am Pierkopf (40°57,1′ N 29°05,6′ E) und einen Südwellenbrecher mit Feuer Fl.R 2s (40°57,0′ N 29°05,7′ E). Liegeplätze für Yachten sind nicht belegt; der Anleger ist freizuhalten.
+Bostancı hat einen Fähranleger mit Feuer Fl.G 3 s am Pierkopf (40°57,1′ N 29°05,6′ E) und einen Südwellenbrecher mit Feuer Fl.R 2 s (40°57,0′ N 29°05,7′ E). Liegeplätze für Yachten sind nicht belegt; der Anleger ist freizuhalten.
 
 ### Küçükyalı und İdealtepe
 
-Bei Küçükyalı und İdealtepe führt Navily je einen kleinen Hafen und vor İdealtepe einen Ankerplatz mit Sand, Seegras und Schlamm, zweimal bewertet, zuletzt 2023. Der Schutz „aus allen Richtungen“, den der Eintrag angibt, ist für einen Platz vor offener Küste nicht plausibel. Betreiber, Tiefen und Zugang für Gastyachten sind nicht belegt.
+Bei Küçükyalı und İdealtepe nennen Seglerberichte je einen kleinen Hafen und vor İdealtepe einen Ankerplatz mit Sand, Seegras und Schlamm, zweimal bewertet, zuletzt 2023. Der Schutz „aus allen Richtungen“, den die Angabe nennt, ist für einen Platz vor offener Küste nicht plausibel. Betreiber, Tiefen und Zugang für Gastyachten sind nicht belegt.
 
 ### Kartal
 
-Kartal bildet die Ostgrenze dieses Bands. In den ausgewerteten Quellen sind dort weder Feuer noch Liegeplätze für Yachten verzeichnet. Die nächsten belegten Marinas liegen in Pendik (Band 5) und bei Kalamış (4.2).
+Kartal bildet die Ostgrenze dieses Bands. Dort sind weder Feuer noch Liegeplätze für Yachten verzeichnet. Die nächsten belegten Marinas liegen in Pendik (Band 5) und bei Kalamış (4.2).

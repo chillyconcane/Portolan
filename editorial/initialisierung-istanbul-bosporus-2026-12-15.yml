@@ -7,7 +7,8 @@ befunde:
   befund: 'B4-01: Pub. 140 gibt die Yeşilköy Maritime Special Security Area mit 41°58′ N an (Schwarzes Meer); Breite offensichtlich
     falsch. Kandidat für eine NGA-Berichtigungsmeldung.'
   richtung: Lage an der türkischen Seekarte klären (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-02-yesilkoey-und-atakoey
   art: fakt
@@ -15,21 +16,24 @@ befunde:
   befund: 'B4-02: Platzzahlen, Längen und Tiefgänge von Ataköy (1.2) und Kalamış-Fenerbahçe (4.2) widersprechen sich zwischen
     Verzeichnissen; Betreiberangaben fehlen.'
   richtung: Betreiberseiten im Browser (Nachlauf, Direktabruf aus der Cloud HTTP 403).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-02-02-karakoey-und-goldenes-horn
   art: fakt
   schweregrad: mittel
   befund: 'B4-03: Goldenes Horn: keine Feuer, Brückenhöhen oder Regeln für Yachten in den ausgewerteten Quellen.'
   richtung: Hafenbehörde Istanbul und Seekarte (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-03-02-europaeisches-ufer-bis-tarabya
   art: fakt
   schweregrad: mittel
   befund: 'B4-04: Marinas am Bosporus (İstinye, Tarabya, Kanlıca) nur als Verzeichniskandidaten ohne Angaben (3.2, 3.3).'
   richtung: Betreiber (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-005
   abschnitt: sec-05-01-ueberblick
   art: fakt
@@ -37,7 +41,8 @@ befunde:
   befund: 'B4-05: Ankerplätze der Prinzeninseln (5.1 bis 5.4) nur Evidenz C; Inselzuordnung aus Verzeichniskoordinaten abgeleitet,
     Dil Burnu offen; Ankerverbote (Kabel, Fähranleger) nicht amtlich belegt.'
   richtung: Seekarte und Hafenbehörde (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-006
   abschnitt: sec-04-03-caddebostan-bis-kartal
   art: fakt

@@ -31,12 +31,12 @@ Südöstlich der Bosporus-Einfahrt läuft die asiatische Küste von Moda über d
 
 #### Feuer und Landmarken
 
-Fener Burnu trägt bei 40°58,1′ N 29°01,9′ E ein Feuer Fl(2)W 12s, Feuerhöhe 25 m, Nenntragweite 15 sm. Unmittelbar vor dem Kap steht auf dem Felsen Öreke Taşı ein Feuer Fl(2)W 5s, Feuerhöhe 5 m, Nenntragweite 3 sm (40°58,0′ N 29°01,8′ E).
+Fener Burnu trägt bei 40°58,1′ N 29°01,9′ E ein Feuer Fl(2)W 12 s, Feuerhöhe 25 m, Nenntragweite 15 sm. Unmittelbar vor dem Kap steht auf dem Felsen Öreke Taşı ein Feuer Fl(2)W 5 s, Feuerhöhe 5 m, Nenntragweite 3 sm (40°58,0′ N 29°01,8′ E).
 
 #### Untiefen
 
-Zwei Untiefen vor der Küste sind bezeichnet: Yıldız Kayalığı mit einem Einzelgefahrenzeichen Fl(2)W 5s bei 40°56,2′ N 29°05,2′ E vor Caddebostan und Dilek Kayalığı mit einem Südkardinalzeichen Q(6)+LFl 15s und Racon B bei 40°54,9′ N 29°05,4′ E zwischen Küste und Prinzeninseln. Das Einzelgefahrenzeichen steht auf der Gefahr; es ist mit Abstand zu umfahren. Das Südkardinalzeichen ist südlich zu passieren.
+Zwei Untiefen vor der Küste sind bezeichnet: Yıldız Kayalığı mit einem Einzelgefahrenzeichen Fl(2)W 5 s bei 40°56,2′ N 29°05,2′ E vor Caddebostan und Dilek Kayalığı mit einem Südkardinalzeichen Q(6)+LFl 15 s und Racon B bei 40°54,9′ N 29°05,4′ E zwischen Küste und Prinzeninseln. Das Einzelgefahrenzeichen steht auf der Gefahr; es ist mit Abstand zu umfahren. Das Südkardinalzeichen ist südlich zu passieren.
 
 #### Sperrgebiet Fenerbahçe
 
-Am Kap Fener Burnu ist eine Naval Prohibited Area ausgewiesen, begrenzt durch die Punkte 40°58′04″ N 29°01′56″ E, 40°57′59″ N 29°01′59″ E, 40°57′51″ N 29°01′57″ E, 40°57′51″ N 29°01′23″ E, 40°58′14″ N 29°01′23″ E und 40°58′14″ N 29°01′47″ E. Das Gebiet umschließt den Seeraum westlich und südlich des Kaps bis nahe an die Marina Fenerbahçe. Es ist nicht zu befahren. Wer von Westen kommend das Kap rundet, hält sich außerhalb dieser Linie.
+Am Kap Fener Burnu ist ein Marinesperrgebiet ausgewiesen, begrenzt durch die Punkte 40°58,07′ N 29°01,93′ E, 40°57,98′ N 29°01,98′ E, 40°57,85′ N 29°01,95′ E, 40°57,85′ N 29°01,38′ E, 40°58,23′ N 29°01,38′ E und 40°58,23′ N 29°01,78′ E. Das Gebiet umschließt den Seeraum westlich und südlich des Kaps bis nahe an die Marina Fenerbahçe. Es ist nicht zu befahren. Wer von Westen kommend das Kap rundet, hält sich außerhalb dieser Linie.
