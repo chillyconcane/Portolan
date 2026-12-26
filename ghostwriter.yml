@@ -18,7 +18,7 @@ project:
     planen; Grundbegriffe von Navigation und Seemannschaft werden vorausgesetzt.
   book_type: Fachbuch
   status: revision
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
