@@ -2,11 +2,11 @@
 id: sec-02-04-iasos-kuyucak-und-kazikli
 number: '2.4'
 title: "Iasos, Kuyucak und Kazıklı"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Iasos, Kuyucak und Kazıklı
 
@@ -23,6 +23,8 @@ Kazıklı 4 sm NNW von İncegöl Burnu, Ankern 15 bis 22 m Schlick, kleine Fahrz
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.30, S. 271–272 (Kazıklı, Toprak Adası). Iasos und Kuyucak in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
 
 **Ausbau 25.12.2026 (A2.3):** Iasos eigenständig formuliert ergänzt (Aussagenliste A2.2 Teil 1). Hinweise, nicht amtlich (Abruf 25.12.2026): hoyuk.gov.tr (Fachzeitschrift der Kulturverwaltung, 2023), turkisharchaeonews.net, marinaviya.com, charterworld.com. Nicht übernommen: Wassertiefe der Marina (nur Betreiberangabe); Güllük-Feuer und Erzpier (stehen schon in 2.3, Doppelung). Regeln für das Anlanden an der Ruinenstätte nicht belegt. Kuyucak: drei Suchen ohne Treffer, knapp, Quellen ausgeschöpft. Keine Freigabe.
+
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): keine verlässliche Quelle für Liegeplätze und Tiefen gefunden; im Text als „nicht belegt (Stand 12/2026)“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
 
 ## Manuskript
 

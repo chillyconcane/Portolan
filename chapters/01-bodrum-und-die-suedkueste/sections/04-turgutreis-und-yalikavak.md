@@ -2,11 +2,11 @@
 id: sec-01-04-turgutreis-und-yalikavak
 number: '1.4'
 title: "Turgutreis und Yalıkavak"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Turgutreis und Yalıkavak
 
@@ -22,6 +22,8 @@ Inselkette vor der Westküste mit Karabakla-Kanal für Ortskundige; Çatal Ada, 
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Inseln vor der Westküste ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.28, S. 271 (Çuka-Kanal, Ince Burnu, Karabakla, Çatal Ada, Yassı Ada, Wrack 1994, Topan, Çavuş, Büyük Kiremit, Kardak). Feuer Pub. 113 (Nov. 2025) Nr. 20176, 20204, 20205. Turgutreis und Yalıkavak in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** Marinas Turgutreis und Yalıkavak ergänzt (Betreiber- und Revierführerangaben, nicht amtlich; Abruf 26.12.2026: dailynautica.com, naviva.net, coastnav.com, bodrumguru.com). Befunde b-002 und b-004 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Inseln vor der Westküste
@@ -34,8 +36,8 @@ Zwischen Fener Burnu und Ince Burnu (37°08′N 27°15′E), der Nordwestspitze 
 
 ### Turgutreis
 
-Der Ort Turgutreis mit seiner Marina liegt an der Südwestküste der Halbinsel gegenüber der Inselgruppe um Çatal Ada. Hafen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Der Ort Turgutreis mit seiner Marina liegt an der Südwestküste der Halbinsel gegenüber der Inselgruppe um Çatal Ada. Die D-Marin Turgutreis hat nach Betreiberangabe 532 Liegeplätze für Yachten von 8 bis 75 m, hört UKW-Kanal 72 und verlangt bei mehr als 3,5 m Tiefgang eine Anmeldung im Büro; Revierführer nennen Wassertiefen von 4 bis 10 m. Amtlich belegt sind Tiefen und Liegeplätze nicht (Stand 12/2026).
 
 ### Yalıkavak
 
-Der Ort Yalıkavak mit seiner Marina liegt an der Nordwestküste der Halbinsel östlich von Ince Burnu. Hafen, Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Der Ort Yalıkavak mit seiner Marina liegt an der Nordwestküste der Halbinsel östlich von Ince Burnu. Die Marina Yalıkavak (Palmarina) hat nach Betreiberangabe 620 Liegeplätze für Yachten bis 140 m; der Turm ist rund um die Uhr besetzt und wird vor dem Einlaufen und vor dem Auslaufen auf UKW-Kanal 72 gerufen. Revierführer nennen Wassertiefen bis 12 m. Amtlich belegt sind Tiefen und Liegeplätze nicht (Stand 12/2026).

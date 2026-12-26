@@ -17,3 +17,68 @@ entries:
   by: chat
   commit: ff61e213ff837e4b58b7969731b8fa68b9e754cc
   note: content_sha256=8c21b04fed54c6c4c154e19c53d606ec8c46ec1d9e0bb7f7b7ea1b279ba91feb
+- kind: section
+  id: sec-01-02-bodrum
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: content_sha256=e52ddaa0b4bdc47d7fb5d5b96ee764ad67545f795ee30e92b1db2b7419635bc2
+- kind: section
+  id: sec-01-03-guembet-bitez-und-guemuesluek
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: content_sha256=c8e4268b6f2bd7f18986bf7902526fade7dd96c68b581769b1311140c7b2a657
+- kind: section
+  id: sec-01-04-turgutreis-und-yalikavak
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: content_sha256=88dd6ee0a9c0ffa9502016fe412ab4d762192f5ccbd93ff28933cacab9417916
+- kind: section
+  id: sec-02-02-guendogan-tuerkbuekue-und-torba
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: content_sha256=2b315d39490a684eae464e544f62196e006c9557950b1ec45727c1f945da4161
+- kind: section
+  id: sec-02-03-guelluek
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: content_sha256=d820b333df508ad7959972542146ee5a4f6c958681101068f005326c923e1a21
+- kind: section
+  id: sec-02-04-iasos-kuyucak-und-kazikli
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: content_sha256=691afe5f1f3cdc399bd9ced887f87a9dac10b29200140d3c66a3282c85755dbb
+- kind: section
+  id: sec-02-05-didim
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: content_sha256=06ade33f5a99de279a53c51d27a29c665ce1d6ee6f9bdf8fb0531adae38904b5
+- kind: chapter
+  id: ch-01-bodrum-und-die-suedkueste
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-nordkueste-und-golf-von-guelluek
+  action: granted
+  at: '2026-12-26T16:07:49+00:00'
+  by: chat
+  commit: 9d5af41f4e9f9db8bb0ca63399586c1cd436bb4d
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'

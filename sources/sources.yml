@@ -80,3 +80,33 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-bodrum-marinas
+  type: webpage
+  title: 'Bodrum by boat: marinas, clearing in, rules and winds'
+  author:
+  - literal: Dailynautica
+  publisher: Dailynautica
+  URL: https://www.dailynautica.com/en/places/bodrum-by-boat
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Liegeplätze, UKW und Länge der Marinas Turgutreis, Yalıkavak, Milta; Abschnitt 1.4.'
+  gw:
+    kind: web
+- id: src-imray-gulluk
+  type: webpage
+  title: 'Turkey Mediterranean Coast, Update (Imray)'
+  author:
+  - literal: Imray
+  publisher: Imray
+  URL: https://www.imray.com/media/bwofn0tw/ib0186-s.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Güllük Ege Su Marina: 350 Liegeplätze, 3 bis 10 m, UKW 16/73; Abschnitt 2.3.'
+  gw:
+    kind: web
