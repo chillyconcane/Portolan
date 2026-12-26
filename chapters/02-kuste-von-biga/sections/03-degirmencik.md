@@ -31,8 +31,8 @@ Değirmencik ist ein Dorf des Kreises Biga, rund 3 sm östlich von Kemer. Unmitt
 
 #### Liegemöglichkeiten
 
-Navily führt den Fischerhafen „Değirmencik Barınak“ (40°27,0′ N 27°07,3′ E) ohne Bewertung, mit 1 m Höchsttiefgang und Wasser am Kai. Für Kielyachten ist der Hafen danach zu flach. Ein Ankerplatz vor dem Dorf ist nicht beschrieben.
+Seglerberichte nennen den Fischerhafen „Değirmencik Barınak“ (40°27,0′ N 27°07,3′ E) ohne Bewertung, mit 1 m Höchsttiefgang und Wasser am Kai. Für Kielyachten ist der Hafen danach zu flach. Ein Ankerplatz vor dem Dorf ist nicht beschrieben.
 
 ### Sahmelek Plajı
 
-Weiter östlich, bei Aksaz, führt Navily den Ankerplatz Sahmelek Plajı (40°26,2′ N 27°12,2′ E) mit Sandgrund und Schutz bei Ost- bis Südwestwind, einmal bewertet (2026, Note 2 von 5). Bei Wind aus nördlichen Richtungen liegt er offen.
+Weiter östlich, bei Aksaz, nennen Seglerberichte den Ankerplatz Sahmelek Plajı (40°26,2′ N 27°12,2′ E) mit Sandgrund und Schutz bei Ost- bis Südwestwind, einmal bewertet (2026, Note 2 von 5). Bei Wind aus nördlichen Richtungen liegt er offen.

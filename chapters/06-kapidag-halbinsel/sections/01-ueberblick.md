@@ -33,10 +33,10 @@ Von Erdek nach Bandırma braucht der Minibus über Land rund 20 Minuten. Auf dem
 
 #### Feuer
 
-- Balyos Burnu, Westspitze: Fl(2)W 10s, Feuerhöhe 38 m, Nenntragweite 10 sm, 40°29,7′ N 27°41,0′ E.
-- Tavşan Adası vor Erdek: Fl.W 10s, Feuerhöhe 55 m, 10 sm, 40°22,6′ N 27°47,3′ E.
-- Kapsül Burnu, Nordostspitze: Fl(2)R 10s, Feuerhöhe 20 m, 12 sm, 40°28,6′ N 28°02,1′ E.
-- Fener Adası (Mola Adaları) vor der Nordostspitze: Fl.W 5s, Feuerhöhe 43 m, 10 sm, 40°27,7′ N 28°04,2′ E, mit Sektoren (siehe 7.3).
+- Balyos Burnu, Westspitze: Fl(2)W 10 s, Feuerhöhe 38 m, Nenntragweite 10 sm, 40°29,7′ N 27°41,0′ E.
+- Tavşan Adası vor Erdek: Fl.W 10 s, Feuerhöhe 55 m, 10 sm, 40°22,6′ N 27°47,3′ E.
+- Kapsül Burnu, Nordostspitze: Fl(2)R 10 s, Feuerhöhe 20 m, 12 sm, 40°28,6′ N 28°02,1′ E.
+- Fener Adası (Mola Adaları) vor der Nordostspitze: Fl.W 5 s, Feuerhöhe 43 m, 10 sm, 40°27,7′ N 28°04,2′ E, mit Sektoren (siehe 7.3).
 
 Die Hafenfeuer von Erdek stehen in 6.2.
 

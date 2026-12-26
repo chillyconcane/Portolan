@@ -31,11 +31,11 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 #### Ansteuerung
 
-Ein Hafenfeuer führt das Verzeichnis nicht. Nächste Feuer sind Kapsül Burnu (Fl(2)R 10s) im Osten und Balyos Burnu (Fl(2)W 10s) weit im Westen.
+Ein Hafenfeuer führt das Verzeichnis nicht. Nächste Feuer sind Kapsül Burnu (Fl(2)R 10 s) im Osten und Balyos Burnu (Fl(2)W 10 s) weit im Westen.
 
 #### Liegemöglichkeiten
 
-Navily führt den Hafen (40°29,5′ N 27°58,5′ E) mit 9 Liegeplätzen für Yachten bis 20 m und 3 m Tiefgang, Wasser und Strom am Kai und Toiletten. Nach einem Seglerbericht von 2025 kommen rund 30 Plätze für kleine Motorboote dazu, und der Hafenmeister ordnet den Hafen seit 2025 neu; Wasser lag am Kai, Strom war noch provisorisch, die Tankstelle wirkte heruntergekommen. Im Ort gibt es einen kleinen Markt, Cafés und einfache Lokale. Der Eintrag ist nur einmal bewertet.
+Seglerberichte nennen den Hafen (40°29,5′ N 27°58,5′ E) mit 9 Liegeplätzen für Yachten bis 20 m und 3 m Tiefgang, Wasser und Strom am Kai und Toiletten. Nach einem Seglerbericht von 2025 kommen rund 30 Plätze für kleine Motorboote dazu, und der Hafenmeister ordnet den Hafen seit 2025 neu; Wasser lag am Kai, Strom war noch provisorisch, die Tankstelle wirkte heruntergekommen. Im Ort gibt es einen kleinen Markt, Cafés und einfache Lokale. Die Angabe ist nur einmal bewertet.
 
 ### Fener Adası (Mola Adaları)
 
@@ -43,8 +43,8 @@ Fener Adası ist die Feuerinsel der Mola Adaları vor der Nordostspitze der Kap�
 
 #### Feuer
 
-Fl.W 5s, Feuerhöhe 43 m, Nenntragweite 10 sm, weißer Metallmast mit Gebäude, 40°27,7′ N 28°04,2′ E. Das Feuer ist nur in Sektoren sichtbar: 028° bis 256°, 259° bis 296° und 303° bis 312°. Dazwischen ist es verdeckt.
+Fl.W 5 s, Feuerhöhe 43 m, Nenntragweite 10 sm, weißer Metallmast mit Gebäude, 40°27,7′ N 28°04,2′ E. Das Feuer ist nur in Sektoren sichtbar: 028° bis 256°, 259° bis 296° und 303° bis 312°. Dazwischen ist es verdeckt.
 
 #### Ankern
 
-Navily führt an der Südostseite der Insel einen Ankerplatz (40°27,3′ N 28°04,8′ E) mit Sand und Fels und Schutz bei Wind aus Südost über Süd bis Nordwest, einmal bewertet (2021). Der Bericht nennt einen ruhigen Platz für die Nacht. Auf der Insel weiden Ziegen und Kühe.
+Seglerberichte nennen an der Südostseite der Insel einen Ankerplatz (40°27,3′ N 28°04,8′ E) mit Sand und Fels und Schutz bei Wind aus Südost über Süd bis Nordwest, einmal bewertet (2021). Der Bericht nennt einen ruhigen Platz für die Nacht. Auf der Insel weiden Ziegen und Kühe.

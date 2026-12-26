@@ -37,7 +37,7 @@ Bei Kemer und Değirmencik liegen die Industriehäfen İçdaş 1 (40°27′ N 27
 
 #### Feuer
 
-Die Feuer stehen erst an der Bucht von Karabiga: İnce Burun (Fl(3)W 10s, 40°28,5′ N 27°17,1′ E) und Kale Burnu (Fl.W 5s, 40°24,6′ N 27°20,0′ E), dazu die Molenfeuer von Karabiga (siehe 2.4). Zwischen Çardak und İnce Burun führt das Verzeichnis kein Feuer an der Küste.
+Die Feuer stehen erst an der Bucht von Karabiga: İnce Burun (Fl(3)W 10 s, 40°28,5′ N 27°17,1′ E) und Kale Burnu (Fl.W 5 s, 40°24,6′ N 27°20,0′ E), dazu die Molenfeuer von Karabiga (siehe 2.4). Zwischen Çardak und İnce Burun führt das Verzeichnis kein Feuer an der Küste.
 
 #### Übungsgebiet
 

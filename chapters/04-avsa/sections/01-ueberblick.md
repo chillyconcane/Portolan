@@ -31,13 +31,13 @@ Avşa, früher Türkeli, gehört zum Kreis Marmara. Die Insel liegt rund 4 sm s�
 
 #### Feuer
 
-- İnce Burun im Süden der Insel: Fl(2)W 10s, Feuerhöhe 40 m, Nenntragweite 10 sm, 40°28,2′ N 27°29,3′ E.
-- Vor der Westseite (im Verzeichnis unter Ekinlik geführt): Fl.W 5s, Feuerhöhe 18 m, 8 sm, 40°30,8′ N 27°28,7′ E.
-- Yiğitler, Wellenbrecher: Fl.G 5s und Fl.R 5s (siehe 4.3).
+- İnce Burun im Süden der Insel: Fl(2)W 10 s, Feuerhöhe 40 m, Nenntragweite 10 sm, 40°28,2′ N 27°29,3′ E.
+- Vor der Westseite (im Verzeichnis unter Ekinlik geführt): Fl.W 5 s, Feuerhöhe 18 m, 8 sm, 40°30,8′ N 27°28,7′ E.
+- Yiğitler, Wellenbrecher: Fl.G 5 s und Fl.R 5 s (siehe 4.3).
 
 #### Verkehr und Wind
 
-Seebusse fahren von Istanbul in etwa zweieinhalb Stunden nach Avşa, Schiffe von Erdek in knapp zwei Stunden; dazu kommen Fähren aus Tekirdağ. Nach dem CruisersWiki laufen bei mäßigem bis starkem Nordostwind Böen durch die Durchfahrt zwischen Avşa und Ekinlik.
+Seebusse fahren von Istanbul in etwa zweieinhalb Stunden nach Avşa, Schiffe von Erdek in knapp zwei Stunden; dazu kommen Fähren aus Tekirdağ. Nach Seglerberichten laufen bei mäßigem bis starkem Nordostwind Böen durch die Durchfahrt zwischen Avşa und Ekinlik.
 
 #### Übungsgebiet
 

@@ -33,11 +33,11 @@ Von Çardak läuft die Südküste nach Osten an Kemer und Değirmencik vorbei bi
 
 #### Feuer und Seezeichen an der Einfahrt
 
-- Çardak Burnu, auf der flachen Sandnehrung: Fl.G 3s, Feuerhöhe 12 m, Nenntragweite 7 sm, 40°23,1′ N 26°42,6′ E.
-- Çardak Bankı: Westkardinalzeichen VQ(9) 10s, 40°23,6′ N 26°42,4′ E, nördlich vor der Nehrung.
-- Gelibolu am gegenüberliegenden Ufer: Fl.W 5s, Feuerhöhe 34 m, Nenntragweite 15 sm, 40°24,6′ N 26°41,0′ E, mit Racon G und Nebelsignal.
-- Zincirbozan Bankı, „Westeinfahrt Marmarameer“: Fl.W 10s, Nenntragweite 7 sm, 40°25,2′ N 26°45,2′ E, mit Radarreflektor.
-- Doğanaslan Bankı: Südkardinalzeichen, 40°29,8′ N 26°51,4′ E. Das Verzeichnis gibt die Kennung als Q(7)+LFl 15s an; an der Seekarte prüfen.
+- Çardak Burnu, auf der flachen Sandnehrung: Fl.G 3 s, Feuerhöhe 12 m, Nenntragweite 7 sm, 40°23,1′ N 26°42,6′ E.
+- Çardak Bankı: Westkardinalzeichen VQ(9) 10 s, 40°23,6′ N 26°42,4′ E, nördlich vor der Nehrung.
+- Gelibolu am gegenüberliegenden Ufer: Fl.W 5 s, Feuerhöhe 34 m, Nenntragweite 15 sm, 40°24,6′ N 26°41,0′ E, mit Racon G und Nebelsignal.
+- Zincirbozan Bankı, „Westeinfahrt Marmarameer“: Fl.W 10 s, Nenntragweite 7 sm, 40°25,2′ N 26°45,2′ E, mit Radarreflektor.
+- Doğanaslan Bankı: Südkardinalzeichen, 40°29,8′ N 26°51,4′ E. Die Kennung ist nicht belegt (Stand 12/2026): Ein Südkardinalzeichen führt Q(6)+LFl 15 s, das Leuchtfeuerverzeichnis nennt Q(7)+LFl 15 s. An der Seekarte prüfen.
 
 Zincirbozan und Doğanaslan bezeichnen Bänke im Fahrwasser nordöstlich von Çardak. Wer von Çardak entlang der Südküste nach Osten fährt, bleibt südlich beider Zeichen.
 

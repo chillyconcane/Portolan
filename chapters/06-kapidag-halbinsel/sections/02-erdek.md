@@ -31,16 +31,16 @@ Erdek ist Kreisstadt und Ferienort am Golf von Erdek, an der Westseite der Kapı
 
 #### Ansteuerung
 
-- Tavşan Adası, gut 1 sm südlich: Fl.W 10s, Feuerhöhe 55 m, Nenntragweite 10 sm.
-- Wellenbrecherkopf: Fl.R 5s, Feuerhöhe 8 m, 5 sm, 40°23,2′ N 27°48,3′ E; am Südwestpier F.R.
+- Tavşan Adası, gut 1 sm südlich: Fl.W 10 s, Feuerhöhe 55 m, Nenntragweite 10 sm.
+- Wellenbrecherkopf: Fl.R 5 s, Feuerhöhe 8 m, 5 sm, 40°23,2′ N 27°48,3′ E; am Südwestpier F.R.
 - Nordpier: F.R, 40°24,0′ N 27°48,0′ E.
-- Nordwestpier: Iso.Y 2s, Feuerhöhe 9 m, 7 sm, 40°23,6′ N 27°47,5′ E.
+- Nordwestpier: Iso.Y 2 s, Feuerhöhe 9 m, 7 sm, 40°23,6′ N 27°47,5′ E.
 
 Der Lotse für die Berufsschifffahrt steigt gut 2 sm südlich des Hafens über (40°21,5′ N 27°46,8′ E).
 
 #### Marinesperrgebiet
 
-Unmittelbar östlich des Hafens liegt das Marinesperrgebiet Erdek. Es reicht vom Ufer bei 40°23,1′ N 27°48,1′ E nach Osten bis 27°49,0′ E und nach Norden bis 40°24,0′ N und umfasst den Bereich um den Wellenbrecherkopf mit dem Feuer Fl.R 5s. Nicht einfahren und nicht ankern; die Grenzen an der aktuellen Seekarte prüfen.
+Unmittelbar östlich des Hafens liegt das Marinesperrgebiet Erdek. Es reicht vom Ufer bei 40°23,1′ N 27°48,1′ E nach Osten bis 27°49,0′ E und nach Norden bis 40°24,0′ N und umfasst den Bereich um den Wellenbrecherkopf mit dem Feuer Fl.R 5 s. Nicht einfahren und nicht ankern; die Grenzen an der aktuellen Seekarte prüfen.
 
 #### Liegemöglichkeiten
 
@@ -48,10 +48,10 @@ Nach Hafenbeschreibungen von etwa 2016 bis 2018 hat der Stadthafen eine etwa 270
 
 #### Schutz
 
-Nach dem CruisersWiki ist der Hafen bei den vorherrschenden Nordostwinden gut geschützt, bei starkem Südwind unbequem.
+Nach Seglerberichten ist der Hafen bei den vorherrschenden Nordostwinden gut geschützt, bei starkem Südwind unbequem.
 
 #### Ankerplätze vor Erdek
 
-Navily führt südlich der Stadt einen Ankerplatz (40°23,4′ N 27°47,7′ E) mit Sand und Seegras, fünfmal bewertet, zuletzt 2026. Seglerberichte nennen 11 m auf Schlick, guten Halt bei drehendem Wind bis 25 kn und kaum Schwell, auch nicht von den Fähren; offen ist der Platz bei Südwest (Lodos). Er liegt dicht westlich des Marinesperrgebiets. Das CruisersWiki nennt als Ausweichplatz das Ankern vor dem Oststrand in 5 bis 10 m; ob dieser Platz außerhalb des Sperrgebiets liegt, an der Seekarte prüfen.
+Seglerberichte nennen südlich der Stadt einen Ankerplatz (40°23,4′ N 27°47,7′ E) mit Sand und Seegras, fünfmal bewertet, zuletzt 2026. Sie nennen 11 m auf Schlick, guten Halt bei drehendem Wind bis 25 kn und kaum Schwell, auch nicht von den Fähren; offen ist der Platz bei Südwest (Lodos). Er liegt dicht westlich des Marinesperrgebiets. Ein Seglerbericht nennt als Ausweichplatz das Ankern vor dem Oststrand in 5 bis 10 m. Weil das Marinesperrgebiet unmittelbar östlich des Hafens beginnt, ist nicht belegt, dass dieser Platz außerhalb liegt; dort nicht ankern, solange die Seekarte das nicht zeigt.
 
-Knapp 2 sm nordnordwestlich führt Navily den Strandankerplatz „Motto Beach“ (40°25,1′ N 27°45,9′ E) mit Sandgrund und Schutz bei Nord- bis Ostwind, einmal bewertet (2025). Der Bericht nennt 3,5 m, tagsüber Betrieb und Musik von der Strandbar, ruhige Nächte und eine Muschelzucht in der nächsten Bucht.
+Knapp 2 sm nordnordwestlich nennen Seglerberichte den Strandankerplatz „Motto Beach“ (40°25,1′ N 27°45,9′ E) mit Sandgrund und Schutz bei Nord- bis Ostwind, einmal bewertet (2025). Der Bericht nennt 3,5 m, tagsüber Betrieb und Musik von der Strandbar, ruhige Nächte und eine Muschelzucht in der nächsten Bucht.

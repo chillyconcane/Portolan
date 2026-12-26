@@ -31,16 +31,16 @@ Der Hafen des Hauptorts Marmara ist Fähranleger, Fischerhafen und Liegeplatz f�
 
 #### Ansteuerung
 
-- Wellenbrecherkopf: Fl.R 3s, Feuerhöhe 10 m, Nenntragweite 8 sm, 40°35,0′ N 27°33,6′ E.
-- Molenkopf: Fl.G 3s, 5 sm, 40°35,0′ N 27°33,7′ E.
-- Fähranleger: Fl(3)Y 12s, 40°35,1′ N 27°33,3′ E.
-- Ada Burnu, rund 1 sm südöstlich: Fl.W 3s.
+- Wellenbrecherkopf: Fl.R 3 s, Feuerhöhe 10 m, Nenntragweite 8 sm, 40°35,0′ N 27°33,6′ E.
+- Molenkopf: Fl.G 3 s, 5 sm, 40°35,0′ N 27°33,7′ E.
+- Fähranleger: Fl(3)Y 12 s, 40°35,1′ N 27°33,3′ E.
+- Ada Burnu, rund 1 sm südöstlich: Fl.W 3 s.
 
-Nach dem CruisersWiki hat die Einfahrt 6 bis 7 m, die Hafenmitte 4 bis 5 m und der Kai nur 1,5 bis 2,5 m. Auf ein- und auslaufende Fähren achten.
+Nach Seglerberichten hat die Einfahrt 6 bis 7 m, die Hafenmitte 4 bis 5 m und der Kai nur 1,5 bis 2,5 m. Auf ein- und auslaufende Fähren achten.
 
 #### Liegemöglichkeiten
 
-Navily führt 10 Gastplätze für Yachten bis 24 m und 2,5 m Tiefgang, Wasser und Strom am Kai; der Eintrag ist siebzehnmal bewertet, zuletzt im Oktober 2026. Hafenbeschreibungen aus der Zeit um 2016 bis 2018 nennen Platz für etwa 125 Yachten bis 18 m. Die Angaben widersprechen sich; die Zahl der Gastplätze vor Ort erfragen.
+Seglerberichte nennen 10 Gastplätze für Yachten bis 24 m und 2,5 m Tiefgang, Wasser und Strom am Kai; die Angabe ist siebzehnmal bewertet, zuletzt im Oktober 2026. Hafenbeschreibungen aus der Zeit um 2016 bis 2018 nennen Platz für etwa 125 Yachten bis 18 m. Die Angaben widersprechen sich; die Zahl der Gastplätze vor Ort erfragen.
 
 Festgemacht wird mit Buganker und Heckleinen zur Pier. Seglerberichte von 2025 und 2026 raten, den Platz vorher abzusprechen und sich vom Hafenmeister zeigen zu lassen, wo der Anker fallen darf, weil die Ketten der Fischerboote über den Hafengrund laufen. Fähren erzeugen Schwell bis an die Pier.
 
@@ -54,8 +54,8 @@ Wasser und Strom am Kai. Ältere Hafenbeschreibungen nennen Treibstoff und einen
 
 ### Keyif Beach
 
-Navily führt nordwestlich des Orts den Ankerplatz Keyif Beach (40°35,5′ N 27°32,8′ E) mit Sand und Seegras, dreimal bewertet, zuletzt im Oktober 2026. Seglerberichte nennen 3 bis 5 m und Schutz bei Nord- bis Ostwind, bei starkem Nordwind Böen; ein Bericht von 2026 warnt vor einem in den Seekarten eingetragenen Unterwasserkabel, an dem ein Anker slippte. Die Lage des Kabels an der Seekarte prüfen und mit Abstand ankern.
+Seglerberichte nennen nordwestlich des Orts den Ankerplatz Keyif Beach (40°35,5′ N 27°32,8′ E) mit Sand und Seegras, dreimal bewertet, zuletzt im Oktober 2026. Sie nennen 3 bis 5 m und Schutz bei Nord- bis Ostwind, bei starkem Nordwind Böen; ein Bericht von 2026 warnt vor einem in den Seekarten eingetragenen Unterwasserkabel, an dem ein Anker slippte. Die Lage des Kabels an der Seekarte prüfen und mit Abstand ankern.
 
 ### Avize Koyu
 
-An der Südküste östlich von Ada Burnu führt Navily die Bucht Avize (40°34,6′ N 27°36,3′ E) mit Sand und Seegras und Schutz bei Nordwest- bis Nordostwind, zweimal bewertet (zuletzt 2026). Ein Bericht warnt vor flachem Wasser an der Westseite der Einfahrt.
+An der Südküste östlich von Ada Burnu nennen Seglerberichte die Bucht Avize (40°34,6′ N 27°36,3′ E) mit Sand und Seegras und Schutz bei Nordwest- bis Nordostwind, zweimal bewertet (zuletzt 2026). Ein Bericht warnt vor flachem Wasser an der Westseite der Einfahrt.

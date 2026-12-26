@@ -31,17 +31,17 @@ Bandırma ist Kreisstadt der Provinz Balıkesir am Kopf der gleichnamigen Bucht,
 
 #### Ansteuerung
 
-- Westmole: Fl.G 5s, Feuerhöhe 10 m, Nenntragweite 6 sm, 40°21,4′ N 27°57,5′ E.
-- Ostwellenbrecher: Fl.R 5s, Feuerhöhe 10 m, 10 sm, 40°21,5′ N 27°57,5′ E.
+- Westmole: Fl.G 5 s, Feuerhöhe 10 m, Nenntragweite 6 sm, 40°21,4′ N 27°57,5′ E.
+- Ostwellenbrecher: Fl.R 5 s, Feuerhöhe 10 m, 10 sm, 40°21,5′ N 27°57,5′ E.
 - Südmole: 2 F.G senkrecht, 40°21,3′ N 27°58,0′ E.
-- Weitere Einfahrt östlich: Fl.G 4s (40°21,6′ N 27°58,4′ E) und Fl.R 4s (40°21,7′ N 27°58,4′ E).
+- Weitere Einfahrt östlich: Fl.G 4 s (40°21,6′ N 27°58,4′ E) und Fl.R 4 s (40°21,7′ N 27°58,4′ E).
 
 Die Lotsen für die Berufsschifffahrt steigen vor dem Hafen (40°22,0′ N 27°57,2′ E) und vor dem Bagfaş-Terminal (40°23,4′ N 27°56,0′ E) über. Im Anlauf auf Fähren, Frachter und manövrierende Lotsenboote achten.
 
 #### Liegemöglichkeiten
 
-Für Yachten sind keine Liegeplätze belegt. Navily führt zwei Hafeneinträge ohne Bewertung, das CruisersWiki eine als unvollständig gekennzeichnete Seite ohne Liegeplatzangaben. Ältere Beschreibungen erwähnen eine Marina in der Nähe, ohne Lage und Angaben.
+Für Yachten sind keine Liegeplätze belegt. Seglerberichte nennen zwei Hafeneinträge ohne Bewertung und eine unvollständige Seite ohne Liegeplatzangaben. Ältere Beschreibungen erwähnen eine Marina in der Nähe, ohne Lage und Angaben.
 
-Vor dem Stadtzentrum führt Navily einen Ankerplatz (40°21,5′ N 27°57,7′ E), einmal bewertet (2024, Note 1 von 5). Nach dem Bericht verwies die Küstenwache eine dort ankernde Yacht wegen Unterwasserkabeln und eines Küstenwachstützpunkts auf die andere Seite der Bucht. Vor der Stadt nicht ankern.
+Vor dem Stadtzentrum nennen Seglerberichte einen Ankerplatz (40°21,5′ N 27°57,7′ E), einmal bewertet (2024, Note 1 von 5). Nach dem Bericht verwies die Küstenwache eine dort ankernde Yacht wegen Unterwasserkabeln und eines Küstenwachstützpunkts auf die andere Seite der Bucht. Vor der Stadt nicht ankern.
 
 Für einen Besuch der Stadt liegt man besser in Erdek (6.2) und fährt mit dem Minibus herüber.
