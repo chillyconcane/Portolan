@@ -4,7 +4,7 @@ project:
   title_short: Rund um Athen – Reviergrundlagen
   working_title: Das Revier im Überblick
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Grundlagen für das Revier rund um Athen: Meltemi und Golfwinde, Strömung in den Straßen und im Euripos, Feuer, Karten, Funk und Wetter, Formalitäten in Griechenland, Verkehrstrennung, Sperrgebiete und Schutzgebiete.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
