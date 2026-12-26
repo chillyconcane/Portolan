@@ -28,13 +28,15 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge a
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Kontaktdaten ausgelassen; Bucht und Golf getrennt (Golf in 1.2). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.6, S. 275–276 (Kuşadası, Wind, Piers, Fischerhafen, Akburun, Güvercin Adası, Lotsen, Schlepper, UKW, Ankergebiete). Position des Ankergebiets Nr. 1 wie im Quellenabgleich Q6 nicht übernommen (Länge 22° fehlerhaft). Feuer Pub. 113 (Nov. 2025) Nr. 20004, 20008, 20012, 20013, 20014. Liegeplätze und Gebühren der Marina nicht belegt, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** Marina Kuşadası nach der Betreiberseite seturmarinas.com (Abruf 26.12.2026) ergänzt; die Seite nennt 510 und 557 Plätze, daher als Spanne. Befund b-002 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Kuşadası
 
 Die Stadt Kuşadası (37°52′N 27°15′E) steht teils auf ebenem Grund, teils am Hang eines Hügels im Scheitel einer Bucht zwischen Yalancı Burnu und Akburun, 1,3 sm NE. Akburun ist ein auffälliges, vorspringendes weißes Kliff mit einem auffälligen Hotel darauf. Das Inselchen Güvercin Adası liegt 0,3 sm NE von Yalancı Burnu und ist über einen Damm mit dem Land verbunden; etwa in seiner Mitte steht ein auffälliger Turm, an seinem Nordwestende das Feuer. Vor der Stadt liegen ein kleiner Handelshafen, ein Becken für Fischerfahrzeuge und eine Yachtmarina.
 
-Der Handelshafen hat zwei parallele Piers von 250 und 330 m Länge mit Dalben, durch einen Kai verbunden; an beiden Seiten stehen 6,5 bis 13,5 m. Sie nehmen Stückgut-, Ro-Ro- und Fahrgastschiffe auf; Fahrzeuge unter 300 t können mit dem Heck an der Nordostseite des Damms festmachen. Der vom Kai geschützte Fischerhafen vor der Stadt ist örtlichen Fahrzeugen und Fischern vorbehalten. Liegeplätze und Gebühren für Yachten in der Marina sind nicht belegt (Stand 12/2026).
+Der Handelshafen hat zwei parallele Piers von 250 und 330 m Länge mit Dalben, durch einen Kai verbunden; an beiden Seiten stehen 6,5 bis 13,5 m. Sie nehmen Stückgut-, Ro-Ro- und Fahrgastschiffe auf; Fahrzeuge unter 300 t können mit dem Heck an der Nordostseite des Damms festmachen. Der vom Kai geschützte Fischerhafen vor der Stadt ist örtlichen Fahrzeugen und Fischern vorbehalten. Die Setur Marina Kuşadası liegt bei 37°52,1′N 27°15,6′E und hört UKW-Kanal 73 und 16. Der Betreiber nennt zwischen 510 und 557 Liegeplätze im Wasser, Yachten bis 90 m und eine größte Wassertiefe von 5 m. Gebühren sind nicht belegt (Stand 12/2026).
 
 Für ausländische Schiffe ab 500 BRZ gilt Lotsenpflicht; der Lotse steigt 1 sm NW des Piers bei 37°52,6′N 27°13,5′E über, Schlepperhilfe ist über 2.000 BRZ vorgeschrieben. Hafenmeister und Lotsen sind über UKW-Kanal 12 und 16 erreichbar (Stand 2026). Schiffe ankern NNW des Hafens auf 40 bis 52 m; dort liegt auch der Quarantäne- und Sprengstoffankerplatz Nr. 2 um 37°55,0′N 27°14,3′E. Eine Yacht, die vor der Stadt auf Reede geht, hält sich von diesen Plätzen frei.
 

@@ -26,6 +26,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Geringe Befunde 23.12.2026:** Feuername Toprak Adası: Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 19974 („Alev Ada“, 38°23,3′ N 26°16,4′ E, Q(9) W 15s) und Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.19, S. 279 (Toprak Adası 38°23′N 26°16′E, Feuer) beschreiben dieselbe Stelle. Der Namensteil von Befund b-007 ist damit geklärt; die Hafenangaben bleiben offen. Keine Freigabe.
 
+**Q6 26.12.2026:** Setur Çeşme (Altınyunus) nach predictwind.com, dailynautica.com und Turkey Cruising Companion (Abruf 26.12.2026) ergänzt. Dalyan: kein Hafen belegt, im Text offen. Befunde b-005 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Üç Burunlar
@@ -44,6 +46,6 @@ Dalyan Feuer: Fl.W 5 s, 10 m, 7 sm (Stand 2025).
 
 ### Ilıca
 
-Der Ort Ilıca liegt östlich von Çeşme an der Südseite des Golfs von Ildır; am Yachthafen Altın Yunus stehen zwei Wellenbrecherfeuer. Hafen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Der Ort Ilıca liegt östlich von Çeşme an der Südseite des Golfs von Ildır; am Yachthafen Altın Yunus stehen zwei Wellenbrecherfeuer. Die Setur Marina Çeşme im Altınyunus-Komplex hat nach Betreiber- und Revierführerangaben rund 180 Liegeplätze im Wasser und 60 an Land für Yachten bis 45 m, hört UKW-Kanal 73 und hat an der Einfahrt etwa 5 m Wassertiefe. Gebühren sind nicht belegt (Stand 12/2026).
 
 Altın Yunus, Wellenbrecherköpfe Feuer: Fl.R 3 s und Fl.G 3 s, 6 m, 2 sm (Stand 2025).

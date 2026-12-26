@@ -26,13 +26,15 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Inseln, Zufahrten und Gerence ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.20, S. 279. Marinesperrgebiete nach Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (`src-nga-pub140-2025`), wie im Quellenabgleich Q6. Feuer Pub. 113 (Nov. 2025) Nr. 19970. Marinas im Golf nicht beschrieben, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): keine weitere verlässliche Quelle zu den übrigen Marinas im Golf von Ildır; Text auf das Belegte eingegrenzt. Befunde b-006 und b-008 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Golf von Ildır
 
 Der Golf von Ildır (38°24′N 26°23′E) schneidet in die Südostseite der Straße von Chios ein, zwischen Üç Burunlar und Çolak Burnu, 6,5 sm NE. Çolak Burnu (38°27′N 26°24′E) ist das Südende des 312 m hohen Vorgebirges Teke Dağı. Vor dem Golf liegen die Kumuthi-Inseln, eine Gruppe von Felsstellen und Inseln. Die größte, Kara Ada, 218 m hoch, liegt 2,4 sm westlich von Çolak Burnu; Uzan Ada, zwei Inselchen mit mehreren Untiefen, liegt 1 sm SW ihres Südwestendes; Toprak Ada, 105 m hoch, 1 sm SW von Çolak Burnu, ist das äußere Inselchen vor der Südostseite von Kara Ada. Die nördliche Zufahrt zwischen Çolak Burnu und Toprak Ada ist mindestens 0,6 sm breit und tief, die westliche Zufahrt südwestlich von Uzan Ada mindestens 1,5 sm breit mit mindestens 14 m. Das kleine Inselchen Ufak Ada, 3,6 sm SSE von Çolak Burnu, ist das äußere mehrerer Inselchen vor dem Südufer und trägt ein Feuer.
 
-Der Südwestteil des Golfs ist ein Feriengebiet; an der Küste stehen zahlreiche auffällige Gebäude und Hotels, mehrere Kleinfahrzeughäfen und Yachtmarinas säumen das Ufer. Tiefen und Liegeplätze in den Marinas sind nicht belegt (Stand 12/2026).
+Der Südwestteil des Golfs ist ein Feriengebiet; an der Küste stehen zahlreiche auffällige Gebäude und Hotels, mehrere Kleinfahrzeughäfen und Yachtmarinas säumen das Ufer. Die Marinas im Südwestteil sind nicht einzeln belegt; belegt sind nur die Setur Marina Çeşme (2.5) und Gerence als Marinesperrgebiet (siehe oben). Tiefen und Liegeplätze der übrigen Marinas sind nicht belegt (Stand 12/2026).
 
 Ufak Ada Feuer: Fl(2)W 10 s, 14 m, 8 sm (Stand 2025).
 

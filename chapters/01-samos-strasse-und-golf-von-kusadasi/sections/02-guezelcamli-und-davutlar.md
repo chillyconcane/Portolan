@@ -26,6 +26,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Ausbau 25.12.2026 (A2.3):** Güzelçamlı und Davutlar eigenständig formuliert ausgebaut. Belege: Davutlar-Genossenschaft als Betreiberin (sevgiplajikoop.com, abgerufen 25.12.2026); Hochwasser Januar 2026 und Planung Güzelçamlı nur nach Presseberichten (Hinweis, als solche gekennzeichnet; Datum des Gerichtsbeschlusses nicht erhoben). Güzelçamlı und Davutlar stehen in keiner NGA-Quelle. Befund: Pub. 132 19.5/19.6 schreibt für denselben Ort „Arslan Burnu“ und „Aslan Burnu“; 19.6 gibt für Anchorage Area No. 1 die Länge 22°14,8′E (gemeint vermutlich 27°14,8′E). Golf, Arslan Burnu, Riffe und Ölterminal standen schon im Text, Reede und Schwell von Kuşadası in 1.3. Knapp, Quellen ausgeschöpft. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): keine weitere verlässliche Quelle; im Text als „nicht belegt“ bzw. „amtlich nicht belegt“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Arslan Burnu

@@ -55,3 +55,48 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-setur-kusadasi
+  type: webpage
+  title: 'Kuşadası Marina'
+  author:
+  - literal: Setur Marinas
+  publisher: Setur Marinas
+  URL: https://www.seturmarinas.com/marinalar/kusadasi
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Lage, UKW 73/16, 510 bis 557 Liegeplätze, 5 m, 90 m; Abschnitt 1.3.'
+  gw:
+    kind: web
+- id: src-teos-marina
+  type: webpage
+  title: 'Teos Marina (Betreiberseite)'
+  author:
+  - literal: Teos Marina
+  publisher: Teos Marina
+  URL: https://teosmarina.com.tr/en/kurumsal.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. 480 Liegeplätze im Wasser, 80 an Land, 75-t-Kran; Abschnitt 2.2.'
+  gw:
+    kind: web
+- id: src-cruising-companion-2014
+  type: webpage
+  title: 'Turkey Cruising Companion, Update No. 1 (August 2014)'
+  author:
+  - literal: Fernhurst Books
+  publisher: Fernhurst Books
+  URL: https://fernhurstbooks.com/_userfiles/pages/files/additional_rescorces/cruising_companion_updates/turkey_cruising_companion_all_updates.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Port Alaçatı, Çeşme, Setur Çeşme, Teos; Stand 2014.'
+  gw:
+    kind: web

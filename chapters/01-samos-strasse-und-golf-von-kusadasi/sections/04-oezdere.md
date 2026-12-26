@@ -26,6 +26,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Ausbau 25.12.2026 (A2.3):** Özdere eigenständig formuliert ergänzt. Belege: Liste der Fischereihäfen des Landwirtschaftsministeriums (Stand 2025); Inventarliste der Hafenanlagen 2023 („yatırımı planlanan“). Küçük Menderes, Ephesos, Ankerplatz, Doğanbey und Feuer Nr. 20000 standen schon im Text (Feuer erneut gegen Pub. 113, Nov. 2025, geprüft). Revierführerangabe zu Tagesankerplätzen und Flachs nördlich Çamlımanı Burnu (Coast Guide TR) nicht übernommen, weil Sicherheitsangabe ohne amtlichen Beleg. Knapp, Quellen ausgeschöpft. Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): keine weitere verlässliche Quelle; im Text als „nicht belegt“ bzw. „amtlich nicht belegt“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Küçük Menderes
