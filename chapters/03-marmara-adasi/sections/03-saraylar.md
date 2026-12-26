@@ -31,13 +31,13 @@ Saraylar liegt an der Nordküste von Marmara Adası. Neben dem Ort liegt ein gro
 
 #### Ansteuerung
 
-Der Kopf der Schutzmole trägt ein Feuer Fl.G 3s, Feuerhöhe 11 m, Nenntragweite 5 sm (40°39,4′ N 27°39,7′ E). Gut 1 sm westlich steht auf Domuz Burnu ein Feuer Fl.W 10s.
+Der Kopf der Schutzmole trägt ein Feuer Fl.G 3 s, Feuerhöhe 11 m, Nenntragweite 5 sm (40°39,4′ N 27°39,7′ E). Gut 1 sm westlich steht auf Domuz Burnu ein Feuer Fl.W 10 s.
 
 #### Liegemöglichkeiten
 
-Die Tiefenangaben gehen auseinander. Das CruisersWiki nennt 2,5 bis 3,5 m am östlichen Wellenbrecher und etwa 1,5 m an der Westkaikante; ein türkisches Hafenverzeichnis nennt 4 bis 8 m. Navily führt 10 Plätze für Yachten bis 12 m und 2,5 m Tiefgang, sechsmal bewertet, zuletzt im Oktober 2026. Nach Seglerberichten machen Yachten auch längsseits an Schleppern fest, wenn kein Kaiplatz frei ist. Ein Seglerbericht von 2026 nennt guten Schutz; der Grund hält nach älteren Beschreibungen gut in Schlick.
+Die Tiefenangaben gehen auseinander. Seglerberichte nennen 2,5 bis 3,5 m am östlichen Wellenbrecher und etwa 1,5 m an der Westkaikante; ein türkisches Hafenverzeichnis nennt 4 bis 8 m. Sie nennen 10 Plätze für Yachten bis 12 m und 2,5 m Tiefgang, sechsmal bewertet, zuletzt im Oktober 2026. Nach Seglerberichten machen Yachten auch längsseits an Schleppern fest, wenn kein Kaiplatz frei ist. Ein Seglerbericht von 2026 nennt guten Schutz; der Grund hält nach älteren Beschreibungen gut in Schlick.
 
-Navily führt an der Ostseite des Hafens außerdem den Ankerplatz „Abrouz Beach“ (40°39,4′ N 27°40,1′ E) mit Sand und Seegras, sechsmal bewertet (zuletzt 2025). Seglerberichte nennen eine Betonpier links der Einfahrt, an der Yachten mit Fendern an alten Reifen festmachen; beim Ankern nicht tiefer als etwa 7 m gehen, weil Nordwestwind das Boot sonst auf den Strand drückt.
+Seglerberichte nennen an der Ostseite des Hafens außerdem den Ankerplatz „Abrouz Beach“ (40°39,4′ N 27°40,1′ E) mit Sand und Seegras, sechsmal bewertet (zuletzt 2025). Sie nennen eine Betonpier links der Einfahrt, an der Yachten mit Fendern an alten Reifen festmachen; beim Ankern nicht tiefer als etwa 7 m gehen, weil Nordwestwind das Boot sonst auf den Strand drückt.
 
 #### Versorgung
 
@@ -45,4 +45,4 @@ Navily führt an der Ostseite des Hafens außerdem den Ankerplatz „Abrouz Beac
 
 ### Baba Koyu
 
-Rund 2,3 sm westlich von Saraylar führt Navily die Bucht Baba (40°39,4′ N 27°36,7′ E) mit Sand und Seegras, viermal bewertet (zuletzt 2025). Seglerberichte nennen 8 bis 10 m, guten Halt und einen ruhigen Innenteil der Bucht auch bei Schwell draußen.
+Rund 2,3 sm westlich von Saraylar nennen Seglerberichte die Bucht Baba (40°39,4′ N 27°36,7′ E) mit Sand und Seegras, viermal bewertet (zuletzt 2025). Sie nennen 8 bis 10 m, guten Halt und einen ruhigen Innenteil der Bucht auch bei Schwell draußen.

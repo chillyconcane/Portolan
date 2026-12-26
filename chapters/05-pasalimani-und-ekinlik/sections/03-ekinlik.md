@@ -31,10 +31,10 @@ Ekinlik ist eine kleine Insel nordwestlich von Avşa und südwestlich von Marmar
 
 #### Ansteuerung
 
-Das nächste Feuer steht vor der Westseite von Avşa (Fl.W 5s, 40°30,8′ N 27°28,7′ E, Nenntragweite 8 sm). Am Hafen von Ekinlik führt das Verzeichnis kein Feuer.
+Das nächste Feuer steht vor der Westseite von Avşa (Fl.W 5 s, 40°30,8′ N 27°28,7′ E, Nenntragweite 8 sm). Am Hafen von Ekinlik führt das Verzeichnis kein Feuer.
 
 #### Liegemöglichkeiten
 
 Ältere Hafenbeschreibungen nennen einen Fischerhafen für etwa 165 Boote mit Strom, Wasser und Slip sowie Fähren nach Erdek, Tekirdağ und Silivri und ein Boot nach Avşa. Plätze für Gastyachten sind nicht belegt.
 
-Navily führt einen Ankerplatz (40°32,3′ N 27°28,0′ E) mit Sandgrund und Schutz bei Nord- und Nordostwind, einmal bewertet (2024). Der Bericht nennt sehr klares Wasser und im Sommer ein Strandlokal.
+Seglerberichte nennen einen Ankerplatz (40°32,3′ N 27°28,0′ E) mit Sandgrund und Schutz bei Nord- und Nordostwind, einmal bewertet (2024). Der Bericht nennt sehr klares Wasser und im Sommer ein Strandlokal.

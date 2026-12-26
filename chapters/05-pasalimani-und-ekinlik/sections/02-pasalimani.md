@@ -35,20 +35,20 @@ Von Norden her liegen Untiefen und Riffe vor der Bucht (siehe 5.1). Die Gefahren
 
 #### Ankern
 
-Nach dem CruisersWiki wird in 5 bis 10 m auf Sand und Seegras geankert; der Anker hält nach mehreren Versuchen gut, kann sich im Seegras aber festsetzen. Navily führt den Platz bei 40°29,1′ N 27°36,5′ E, zehnmal bewertet, zuletzt im Oktober 2026. Seglerberichte nennen 3,5 bis 7 m auf Sand, teils Schlick und kleinen Steinen, und guten Halt bei Nordostböen bis 30 kn. Bei Nordost läuft allerdings Schwell zwischen den Inseln in die Bucht; die Nordostseite gilt als am besten gegen Nordwind geschützt. Bei Wind aus Südwest bis Nordwest liegt die Bucht offen.
+Nach Seglerberichten wird in 5 bis 10 m auf Sand und Seegras geankert; der Anker hält nach mehreren Versuchen gut, kann sich im Seegras aber festsetzen. Sie nennen den Platz bei 40°29,1′ N 27°36,5′ E, zehnmal bewertet, zuletzt im Oktober 2026. Sie nennen 3,5 bis 7 m auf Sand, teils Schlick und kleinen Steinen, und guten Halt bei Nordostböen bis 30 kn. Bei Nordost läuft allerdings Schwell zwischen den Inseln in die Bucht; die Nordostseite gilt als am besten gegen Nordwind geschützt. Bei Wind aus Südwest bis Nordwest liegt die Bucht offen.
 
 ### Harmanlı
 
-Das Dorf Harmanlı liegt an der Bucht. Navily führt davor zwei Ankerplätze (um 40°28,8′ N 27°36,4′ E und 40°29,0′ N 27°35,7′ E) mit Sandgrund (nach Seglerberichten teils Schlick), zusammen sechsmal bewertet, zuletzt im Mai 2026. Seglerberichte nennen 10 m Ankertiefe und kaum Schwell. Nach einem Bericht von 2023 kann man mit Heckleinen an der Mitte des Dorfanlegers festmachen; an der Steuerbordseite des Anlegers ist es flach, die Tiefen liegen zwischen 1,5 und 3,5 m. Viel Kette stecken. Im Dorf gibt es nach älteren Beschreibungen ein einfaches Lokal und eine Bäckerei.
+Das Dorf Harmanlı liegt an der Bucht. Seglerberichte nennen davor zwei Ankerplätze (um 40°28,8′ N 27°36,4′ E und 40°29,0′ N 27°35,7′ E) mit Sandgrund (nach Seglerberichten teils Schlick), zusammen sechsmal bewertet, zuletzt im Mai 2026. Sie nennen 10 m Ankertiefe und kaum Schwell. Nach einem Bericht von 2023 kann man mit Heckleinen an der Mitte des Dorfanlegers festmachen; an der Steuerbordseite des Anlegers ist es flach, die Tiefen liegen zwischen 1,5 und 3,5 m. Viel Kette stecken. Im Dorf gibt es nach älteren Beschreibungen ein einfaches Lokal und eine Bäckerei.
 
 ### Balıklı
 
-Balıklı liegt rund 1,5 sm südöstlich der Bucht. Navily führt den Ankerplatz (40°27,6′ N 27°37,6′ E) mit Sand und Schlick, neunmal bewertet, zuletzt im August 2026. Seglerberichte nennen guten Halt, steil abfallenden Grund und Schutz gegen Nordwind; zur Fährrampe mindestens 100 m Abstand halten. Im Dorf gibt es einen kleinen Laden und ein Café.
+Balıklı liegt rund 1,5 sm südöstlich der Bucht. Seglerberichte nennen den Ankerplatz (40°27,6′ N 27°37,6′ E) mit Sand und Schlick, neunmal bewertet, zuletzt im August 2026. Sie nennen guten Halt, steil abfallenden Grund und Schutz gegen Nordwind; zur Fährrampe mindestens 100 m Abstand halten. Im Dorf gibt es einen kleinen Laden und ein Café.
 
-Westlich davon führt Navily den Ankerplatz „Alonya Park“ (40°28,0′ N 27°34,1′ E), nach der Navily-Region bei Paşalimanı, mit Schutz nur bei West- und Nordwestwind, einmal bewertet (2025). Der Bericht nennt Schwell aus Süd bei Windstille und Wellen der Fähren nach Erdek.
+Westlich davon nennen Seglerberichte den Ankerplatz „Alonya Park“ (40°28,0′ N 27°34,1′ E), bei Paşalimanı, mit Schutz nur bei West- und Nordwestwind, einmal bewertet (2025). Der Bericht nennt Schwell aus Süd bei Windstille und Wellen der Fähren nach Erdek.
 
 ### Tuzla
 
-An der Ostspitze der Insel, nahe dem Feuer Tuzla Burnu, liegt das Dorf Tuzla mit einem kleinen Hafen (Navily-Position 40°27,8′ N 27°39,6′ E). Navily führt ihn ohne Bewertung; Tiefen und Liegeplätze sind nicht belegt.
+An der Ostspitze der Insel, nahe dem Feuer Tuzla Burnu, liegt das Dorf Tuzla mit einem kleinen Hafen (Position nach Seglerangaben 40°27,8′ N 27°39,6′ E). Seglerberichte nennen ihn ohne Bewertung; Tiefen und Liegeplätze sind nicht belegt.
 
-Gegenüber an der Kapıdağ-Küste liegt nach dem CruisersWiki das Dorf Narlı mit einem Ankerplatz in 5 bis 7 m auf Sand und Seegras.
+Gegenüber an der Kapıdağ-Küste liegt nach Seglerberichten das Dorf Narlı mit einem Ankerplatz in 5 bis 7 m auf Sand und Seegras.

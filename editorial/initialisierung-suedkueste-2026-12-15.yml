@@ -14,7 +14,8 @@ befunde:
   schweregrad: mittel
   befund: 'B2-02: Doğanaslan Bankı: LoL nennt für ein Südkardinalzeichen Q(7)+LFl 15s; erwartet wäre Q(6)+LFl 15s.'
   richtung: An der Seekarte prüfen (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-06-02-erdek
   art: fakt
@@ -22,7 +23,8 @@ befunde:
   befund: 'B2-03: Als Ausweichankerplatz wird der Oststrand von Erdek genannt; unmittelbar östlich des Hafens liegt das Marinesperrgebiet
     Erdek (Pub. 140).'
   richtung: Lage an der Seekarte klären (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-03-02-port-marmara
   art: fakt
@@ -30,7 +32,8 @@ befunde:
   befund: 'B2-04: Kapazität und Tiefen der Inselhäfen (3.2, 3.3, 3.5, 4.3) widersprechen sich zwischen Verzeichnissen und
     älteren Hafenbeschreibungen (z. B. Port Marmara 10 gegen 125 Plätze; Saraylar 1,5 bis 8 m); Hafenmeisterangaben fehlen.'
   richtung: Hafenmeister bzw. Betreiber fragen (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-005
   abschnitt: sec-02-02-kemer
   art: fakt
@@ -38,7 +41,8 @@ befunde:
   befund: 'B2-05: İçdaş 1 und 2 liegen unmittelbar bei Değirmencik und Kemer (2.2, 2.3); Einfluss auf Ankerplätze und Fischerhäfen
     (Sperrzonen um die Piers) nicht belegt.'
   richtung: Hafenbehörde bzw. Seekarte (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-006
   abschnitt: sec-07-02-bandirma
   art: fakt
@@ -46,7 +50,8 @@ befunde:
   befund: 'B2-06: Für Bandırma ist kein Yachtliegeplatz belegt; ältere Beschreibungen erwähnen eine Marina ohne Lage. Pub.
     140 schreibt „Bagfaz Iskur Terminal“, im Text als Bagfaş-Terminal geführt.'
   richtung: Hafenbehörde Bandırma (Nachlauf).
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-007
   abschnitt: sec-06-04-cakil
   art: fakt

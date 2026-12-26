@@ -33,11 +33,11 @@ Südlich der Insel liegen Avşa, Ekinlik und Paşalimanı (Kapitel 4 und 5).
 
 #### Feuer
 
-- Hayırsız Ada, Nordgipfel: Fl.W 3s, Feuerhöhe 112 m, Nenntragweite 10 sm, 40°38,7′ N 27°29,1′ E.
-- Domuz Burnu (Nordküste): Fl.W 10s, Feuerhöhe 25 m, 10 sm, 40°40,0′ N 27°38,0′ E.
-- Fener Adası bei Asmalı (Ostende): Fl(3)W 15s, Feuerhöhe 40 m, 12 sm, 40°38,0′ N 27°45,7′ E.
-- Ada Burnu (südöstlich des Hauptorts): Fl.W 3s, 6 sm, 40°34,5′ N 27°34,5′ E.
-- Adataş (Paçanoz) vor Çınarlı: Fl(2)W 10s, 3 sm, 40°36,6′ N 27°31,6′ E, schwarzer Rundturm mit rotem Band über einem Felsen.
+- Hayırsız Ada, Nordgipfel: Fl.W 3 s, Feuerhöhe 112 m, Nenntragweite 10 sm, 40°38,7′ N 27°29,1′ E.
+- Domuz Burnu (Nordküste): Fl.W 10 s, Feuerhöhe 25 m, 10 sm, 40°40,0′ N 27°38,0′ E.
+- Fener Adası bei Asmalı (Ostende): Fl(3)W 15 s, Feuerhöhe 40 m, 12 sm, 40°38,0′ N 27°45,7′ E.
+- Ada Burnu (südöstlich des Hauptorts): Fl.W 3 s, 6 sm, 40°34,5′ N 27°34,5′ E.
+- Adataş (Paçanoz) vor Çınarlı: Fl(2)W 10 s, 3 sm, 40°36,6′ N 27°31,6′ E, schwarzer Rundturm mit rotem Band über einem Felsen.
 
 Die Hafenfeuer stehen bei den Orten.
 
@@ -47,4 +47,4 @@ Fähren und Seebusse verbinden die Insel mit Istanbul, Tekirdağ und Erdek; in d
 
 #### Ankern
 
-Navily führt rund um die Insel gut ein Dutzend Ankerplätze, die meisten mit Sand und Seegras als Grund. Mehrere Berichte nennen größere Tiefen, als die elektronischen Karten zeigen. Der Schutz hängt ganz von der Windrichtung ab; die Navily-Angaben stehen bei den Orten. Fast alle Einträge sind nur ein- bis sechsmal bewertet.
+Seglerberichte nennen rund um die Insel gut ein Dutzend Ankerplätze, die meisten mit Sand und Seegras als Grund. Mehrere Berichte nennen größere Tiefen, als die elektronischen Karten zeigen. Der Schutz hängt ganz von der Windrichtung ab; die Seglerangaben stehen bei den Orten. Fast alle Angaben sind nur ein- bis sechsmal bewertet.

@@ -31,21 +31,21 @@ Karabiga ist eine Kleinstadt des Kreises Biga am Westrand des Golfs von Erdek. D
 
 #### Ansteuerung
 
-- İnce Burun: Fl(3)W 10s, Feuerhöhe 50 m, Nenntragweite 10 sm, 40°28,5′ N 27°17,1′ E.
-- Kale Burnu: Fl.W 5s, Feuerhöhe 23 m, Nenntragweite 8 sm, 40°24,6′ N 27°20,0′ E.
-- Kule Burnu, Pierkopf: Fl.Y 3s, 40°25,4′ N 27°19,9′ E.
-- Hafen Karabiga: Nordwellenbrecher Fl.G 5s (40°24,1′ N 27°18,6′ E), Südwellenbrecher Fl.R 5s (40°24,0′ N 27°18,3′ E), Innenhafen Fl.Y 3s (40°24,1′ N 27°18,4′ E).
+- İnce Burun: Fl(3)W 10 s, Feuerhöhe 50 m, Nenntragweite 10 sm, 40°28,5′ N 27°17,1′ E.
+- Kale Burnu: Fl.W 5 s, Feuerhöhe 23 m, Nenntragweite 8 sm, 40°24,6′ N 27°20,0′ E.
+- Kule Burnu, Pierkopf: Fl.Y 3 s, 40°25,4′ N 27°19,9′ E.
+- Hafen Karabiga: Nordwellenbrecher Fl.G 5 s (40°24,1′ N 27°18,6′ E), Südwellenbrecher Fl.R 5 s (40°24,0′ N 27°18,3′ E), Innenhafen Fl.Y 3 s (40°24,1′ N 27°18,4′ E).
 
 Die Bucht vor dem Hafen öffnet sich nach Osten zum Golf von Erdek.
 
 #### Liegemöglichkeiten
 
-Yachten liegen nach dem CruisersWiki längsseits außen am Fischerkai. Der Schutz ist mäßig; bei mäßigem Wind aus Ost bis Nordost läuft Schwell in den Hafen. Navily führt den Hafen mit zwei Bewertungen (zuletzt 2025): Einmal half ein Einheimischer gegen eine kleine Gebühr beim Festmachen, ein anderes Mal schickte der Hafenmeister eine Yacht wieder hinaus. Den Liegeplatz vorher klären, UKW-Kanal 16.
+Yachten liegen nach Seglerberichten längsseits außen am Fischerkai. Der Schutz ist mäßig; bei mäßigem Wind aus Ost bis Nordost läuft Schwell in den Hafen. Sie nennen den Hafen mit zwei Bewertungen (zuletzt 2025): Einmal half ein Einheimischer gegen eine kleine Gebühr beim Festmachen, ein anderes Mal schickte der Hafenmeister eine Yacht wieder hinaus. Den Liegeplatz vorher klären, UKW-Kanal 16.
 
 ### Ankerplatz Karabiga
 
-Navily führt einen Ankerplatz in der Bucht (40°24,4′ N 27°19,0′ E) mit Sand und Schlick, dreimal bewertet, zuletzt 2023. Seglerberichte nennen 4 bis 7 m und guten Halt; Navily gibt Schutz bei Wind aus Süd über West und Nord bis Nordost an. Bei Ost- und Südostwind liegt er offen. Ein Kommentar von 2011 im CruisersWiki nennt schlechten Halt; Ankergeschirr prüfen.
+Seglerberichte nennen einen Ankerplatz in der Bucht (40°24,4′ N 27°19,0′ E) mit Sand und Schlick, dreimal bewertet, zuletzt 2023. Sie nennen 4 bis 7 m und guten Halt; Seglerberichte geben Schutz bei Wind aus Süd über West und Nord bis Nordost an. Bei Ost- und Südostwind liegt er offen. Ein Seglerbericht von 2011 nennt schlechten Halt; Ankergeschirr prüfen.
 
 ### Klarya Koyu
 
-Knapp 3 sm nördlich des Hafens, zwischen Kale Burnu und İnce Burun, führt Navily die Bucht Klarya Koyu (40°26,9′ N 27°18,7′ E) mit Sand und Fels, einmal bewertet (2026). Der Bericht nennt 5 m und sichtbare Felsen am Grund; der Strand ist Nord- und Nordostwind ausgesetzt. Nur bei ruhigem Wetter und mit sorgfältig gewähltem Ankerplatz nutzen.
+Knapp 3 sm nördlich des Hafens, zwischen Kale Burnu und İnce Burun, nennen Seglerberichte die Bucht Klarya Koyu (40°26,9′ N 27°18,7′ E) mit Sand und Fels, einmal bewertet (2026). Der Bericht nennt 5 m und sichtbare Felsen am Grund; der Strand ist Nord- und Nordostwind ausgesetzt. Nur bei ruhigem Wetter und mit sorgfältig gewähltem Ankerplatz nutzen.

@@ -27,14 +27,14 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 #### Die Küste bis Mudanya
 
-Von der Bucht von Bandırma bis Mudanya läuft die Südküste rund 42 sm nach Osten. Sie ist flach und nach Norden offen. In den ausgewerteten Quellen ist auf diesem Stück westlich von Kumyaka kein Hafen und kein Ankerplatz für Yachten belegt. Güzelyalı, Kumyaka und Mudanya beschreibt Band 5 (Östliches Marmarameer, Kapitel 6 und 7).
+Von der Bucht von Bandırma bis Mudanya läuft die Südküste rund 42 sm nach Osten. Sie ist flach und nach Norden offen. Auf diesem Stück westlich von Kumyaka ist kein Hafen und kein Ankerplatz für Yachten belegt. Güzelyalı, Kumyaka und Mudanya beschreibt Band 5 (Östliches Marmarameer, Kapitel 6 und 7).
 
 #### Feuer
 
-- Karacabey, Sazlı Kahve Burnu, etwa auf halbem Weg: Fl(3)W 15s, Feuerhöhe 13 m, Nenntragweite 10 sm, 40°23,4′ N 28°31,1′ E.
-- İmralı Adası, Martı Burnu: Fl.R 10s, Feuerhöhe 110 m, 10 sm, 40°33,9′ N 28°31,2′ E.
-- İmralı Adası, Değirmen Burnu: Fl.R 3s, 40°33,4′ N 28°33,0′ E.
-- Mudanya, Mole: Fl(3)Y 9s, 40°22,5′ N 28°53,3′ E.
+- Karacabey, Sazlı Kahve Burnu, etwa auf halbem Weg: Fl(3)W 15 s, Feuerhöhe 13 m, Nenntragweite 10 sm, 40°23,4′ N 28°31,1′ E.
+- İmralı Adası, Martı Burnu: Fl.R 10 s, Feuerhöhe 110 m, 10 sm, 40°33,9′ N 28°31,2′ E.
+- İmralı Adası, Değirmen Burnu: Fl.R 3 s, 40°33,4′ N 28°33,0′ E.
+- Mudanya, Mole: Fl(3)Y 9 s, 40°22,5′ N 28°53,3′ E.
 
 #### Sperr- und Übungsgebiete
 

@@ -31,15 +31,15 @@ Yiğitler ist ein Ortsteil an der Ostseite von Avşa mit Fähr- und Fischerhafen
 
 #### Ansteuerung
 
-- Wellenbrecherkopf: Fl.G 5s, Feuerhöhe 10 m, Nenntragweite 5 sm, 40°29,9′ N 27°31,6′ E.
-- Westseite der Einfahrt: Fl.R 5s, 40°29,9′ N 27°31,5′ E.
+- Wellenbrecherkopf: Fl.G 5 s, Feuerhöhe 10 m, Nenntragweite 5 sm, 40°29,9′ N 27°31,6′ E.
+- Westseite der Einfahrt: Fl.R 5 s, 40°29,9′ N 27°31,5′ E.
 
-Nach dem CruisersWiki hat die Einfahrt 6 m Wassertiefe.
+Nach Seglerberichten hat die Einfahrt 6 m Wassertiefe.
 
 #### Liegemöglichkeiten
 
-Nach dem CruisersWiki wird mit Buganker und Heck zum Kai festgemacht; der Anker hält gut in Sand. Vor dem mittleren Kai stehen 4 bis 5 m, längsseits nur etwa 2 m; Navily nennt 2,3 m Höchsttiefgang. Ältere Hafenbeschreibungen nennen etwa 220 Boote, eine 620 m lange Außenmole und an der Westwand nur 2,3 bis 2,5 m. Der östliche Teil gilt danach als gut geschützt; der Wind kann Boote aber vom Kai drücken, deshalb Ankerkette gut steif holen. Auf Fähren achten.
+Nach Seglerberichten wird mit Buganker und Heck zum Kai festgemacht; der Anker hält gut in Sand. Vor dem mittleren Kai stehen 4 bis 5 m, längsseits nur etwa 2 m; Sie nennen 2,3 m Höchsttiefgang. Ältere Hafenbeschreibungen nennen etwa 220 Boote, eine 620 m lange Außenmole und an der Westwand nur 2,3 bis 2,5 m. Der östliche Teil gilt danach als gut geschützt; der Wind kann Boote aber vom Kai drücken, deshalb Ankerkette gut steif holen. Auf Fähren achten.
 
 #### Versorgung
 
-Wasser und Strom am Kai; nach Seglerberichten von 2023 und 2025 ohne weitere Einrichtungen (keine Duschen, kein WLAN, keine Müllentsorgung). Diesel gibt es an einer Tankstelle in der Nähe im Kanister. Lebensmittelläden sind in der Nähe. Navily führt den Hafen mit sieben Bewertungen, zuletzt 2025.
+Wasser und Strom am Kai; nach Seglerberichten von 2023 und 2025 ohne weitere Einrichtungen (keine Duschen, kein WLAN, keine Müllentsorgung). Diesel gibt es an einer Tankstelle in der Nähe im Kanister. Lebensmittelläden sind in der Nähe. Sie nennen den Hafen mit sieben Bewertungen, zuletzt 2025.

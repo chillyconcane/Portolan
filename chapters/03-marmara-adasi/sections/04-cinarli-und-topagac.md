@@ -31,13 +31,13 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 #### Ansteuerung
 
-Vor dem Ort steht auf dem Felsen Adataş (Paçanoz) ein Feuer Fl(2)W 10s, Feuerhöhe 13 m, Nenntragweite 3 sm (40°36,6′ N 27°31,6′ E), schwarzer Rundturm mit rotem Band. Den Felsen mit Abstand runden.
+Vor dem Ort steht auf dem Felsen Adataş (Paçanoz) ein Feuer Fl(2)W 10 s, Feuerhöhe 13 m, Nenntragweite 3 sm (40°36,6′ N 27°31,6′ E), schwarzer Rundturm mit rotem Band. Den Felsen mit Abstand runden.
 
 #### Liegemöglichkeiten
 
-Navily führt den Fischerhafen als Ankerplatz „Çınarlı Harbour“ (40°36,5′ N 27°32,0′ E) mit Schutz aus allen Richtungen, zweimal bewertet (zuletzt 2025). Seglerberichte schildern, wie Yachten bei Starkwind aus Nordost mit 30 bis 45 kn im Hafen Schutz fanden, längsseits an Fischerbooten; Böen stehen trotzdem in den Hafen, deshalb zusätzliche Leinen ausbringen. Ältere Hafenbeschreibungen nennen etwa 90 Fischerboote, Strom, Wasser und eine Tankstelle.
+Seglerberichte nennen den Fischerhafen als Ankerplatz „Çınarlı Harbour“ (40°36,5′ N 27°32,0′ E) mit Schutz aus allen Richtungen, zweimal bewertet (zuletzt 2025). Seglerberichte schildern, wie Yachten bei Starkwind aus Nordost mit 30 bis 45 kn im Hafen Schutz fanden, längsseits an Fischerbooten; Böen stehen trotzdem in den Hafen, deshalb zusätzliche Leinen ausbringen. Ältere Hafenbeschreibungen nennen etwa 90 Fischerboote, Strom, Wasser und eine Tankstelle.
 
-Nördlich davon führt Navily einen Ankerplatz vor dem Strand (40°37,1′ N 27°32,0′ E) mit Sandgrund und Schutz bei Nordost- bis Südostwind. Ein Bericht von 2025 nennt bis etwa 70 m vor dem Strand größere Tiefen als die elektronische Karte und 5 m Ankertiefe in Sand mit gutem Halt. Bei Westwind liegt der Platz offen.
+Nördlich davon nennen Seglerberichte einen Ankerplatz vor dem Strand (40°37,1′ N 27°32,0′ E) mit Sandgrund und Schutz bei Nordost- bis Südostwind. Ein Bericht von 2025 nennt bis etwa 70 m vor dem Strand größere Tiefen als die elektronische Karte und 5 m Ankertiefe in Sand mit gutem Halt. Bei Westwind liegt der Platz offen.
 
 ### Topağaç
 
@@ -45,4 +45,4 @@ Topağaç ist ein Fischerdorf an der Südküste, rund 5 sm östlich des Hauptort
 
 #### Liegemöglichkeiten
 
-Navily führt den Hafen (40°36,3′ N 27°39,9′ E) mit einer Bewertung (2026) und davor einen Ankerplatz (40°35,9′ N 27°39,8′ E) mit Sand und Seegras und Schutz bei Nordwest- bis Nordostwind, dreimal bewertet (zuletzt 2023). Seglerberichte nennen 5 m und größere Tiefen als in der Karte, guten Halt bei Nordwind, aber auch trübes Wasser und viele Quallen. Ältere Hafenbeschreibungen nennen einen gut geschützten Fischerhafen mit etwa 110 Booten, einer 210 m langen Außenmole und einer Tankstelle; ob Gastyachten dort Platz finden, ist nicht belegt.
+Seglerberichte nennen den Hafen (40°36,3′ N 27°39,9′ E) mit einer Bewertung (2026) und davor einen Ankerplatz (40°35,9′ N 27°39,8′ E) mit Sand und Seegras und Schutz bei Nordwest- bis Nordostwind, dreimal bewertet (zuletzt 2023). Sie nennen 5 m und größere Tiefen als in der Karte, guten Halt bei Nordwind, aber auch trübes Wasser und viele Quallen. Ältere Hafenbeschreibungen nennen einen gut geschützten Fischerhafen mit etwa 110 Booten, einer 210 m langen Außenmole und einer Tankstelle; ob Gastyachten dort Platz finden, ist nicht belegt.

@@ -35,12 +35,12 @@ Feuer für Kemer führt das Verzeichnis nicht. Bei Nacht die Mole von İçdaş 2
 
 #### Liegemöglichkeiten
 
-Navily führt zwei Ankerplätze vor dem Ort (um 40°25,4′ N 27°03,9′ E) mit Sand und Seegras als Grund und Schutz bei Nordwest- bis Nordostwind; zusammen sind sie zwanzigmal bewertet, zuletzt im Juli 2026. Nach Seglerberichten ankern Yachten vor den Häusern nahe der Einfahrt zum Fischerhafen in 4 bis 6 m. Der Anker greift im Seegras nicht immer beim ersten Versuch. Das CruisersWiki empfahl 1998, östlich des Hafens zu ankern und eine Leine zur Mole zu legen; diese Angabe ist alt.
+Seglerberichte nennen zwei Ankerplätze vor dem Ort (um 40°25,4′ N 27°03,9′ E) mit Sand und Seegras als Grund und Schutz bei Nordwest- bis Nordostwind; zusammen sind sie zwanzigmal bewertet, zuletzt im Juli 2026. Nach Seglerberichten ankern Yachten vor den Häusern nahe der Einfahrt zum Fischerhafen in 4 bis 6 m. Der Anker greift im Seegras nicht immer beim ersten Versuch. Ein Seglerbericht von 1998 empfahl, östlich des Hafens zu ankern und eine Leine zur Mole zu legen; diese Angabe ist alt.
 
 ### Fischerhafen Kemer
 
-Der Fischerhafen (Navily-Position 40°25,3′ N 27°04,0′ E) ist meist mit einheimischen Booten belegt. Seglerberichte von 2026 nennen Liegen längsseits an einem Fischerboot. Einrichtungen für Yachten gibt es nicht; im Dorf sind nach Seglerberichten ein kleiner Laden und eine Bäckerei.
+Der Fischerhafen (Position nach Seglerangaben 40°25,3′ N 27°04,0′ E) ist meist mit einheimischen Booten belegt. Seglerberichte von 2026 nennen Liegen längsseits an einem Fischerboot. Einrichtungen für Yachten gibt es nicht; im Dorf sind nach Seglerberichten ein kleiner Laden und eine Bäckerei.
 
 ### Uzundere
 
-Etwas östlich von Kemer führt Navily den Ankerplatz Uzundere (40°25,7′ N 27°04,3′ E) mit Sandgrund und Schutz bei Ost- bis Südwestwind, einmal bewertet (2025). Der Bericht nennt weniger als 3 m Wassertiefe und Kabel in der Bucht nordöstlich davon. Bei Nordwind liegt der Platz offen.
+Etwas östlich von Kemer nennen Seglerberichte den Ankerplatz Uzundere (40°25,7′ N 27°04,3′ E) mit Sandgrund und Schutz bei Ost- bis Südwestwind, einmal bewertet (2025). Der Bericht nennt weniger als 3 m Wassertiefe und Kabel in der Bucht nordöstlich davon. Bei Nordwind liegt der Platz offen.

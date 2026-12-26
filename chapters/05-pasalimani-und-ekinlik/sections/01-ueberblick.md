@@ -31,14 +31,14 @@ Paşalimanı liegt südlich von Marmara Adası zwischen Avşa im Westen und der 
 
 #### Feuer und Durchfahrt
 
-- Tuzla Burnu, Ostspitze von Paşalimanı: Fl.W 3s, Feuerhöhe 22 m, Nenntragweite 12 sm, 40°27,7′ N 27°40,1′ E.
-- Balyos Burnu, Westspitze der Kapıdağ-Halbinsel: Fl(2)W 10s, Feuerhöhe 38 m, 10 sm, 40°29,7′ N 27°41,0′ E.
+- Tuzla Burnu, Ostspitze von Paşalimanı: Fl.W 3 s, Feuerhöhe 22 m, Nenntragweite 12 sm, 40°27,7′ N 27°40,1′ E.
+- Balyos Burnu, Westspitze der Kapıdağ-Halbinsel: Fl(2)W 10 s, Feuerhöhe 38 m, 10 sm, 40°29,7′ N 27°41,0′ E.
 
 Zwischen den beiden Feuern, rund 2 sm voneinander entfernt, führt die Durchfahrt vom offenen Marmarameer in den Golf von Erdek.
 
 #### Gefahren
 
-Nach dem CruisersWiki liegen nördlich der Ankerbucht Untiefen und Riffe; die Annäherung von Norden verlangt Vorsicht. Nordöstlich von İncirli Burnu liegen Riffe, an der Südspitze von Koyun Adası steht ein Gefahrenzeichen. Die Lage der Untiefen an der aktuellen Seekarte festlegen.
+Nach Seglerberichten liegen nördlich der Ankerbucht Untiefen und Riffe; die Annäherung von Norden verlangt Vorsicht. Nordöstlich von İncirli Burnu liegen Riffe, an der Südspitze von Koyun Adası steht ein Gefahrenzeichen. Die Lage der Untiefen an der aktuellen Seekarte festlegen.
 
 #### Verkehr
 

@@ -31,10 +31,10 @@ Grundlage: Recherche-, Brainstorming- und Fachabgleichsläufe vom 14.12.2026 (`r
 
 #### Ansteuerung
 
-Kapsül Burnu trägt das Feuer Fl(2)R 10s, Feuerhöhe 20 m, Nenntragweite 12 sm (40°28,6′ N 28°02,1′ E). Knapp 2 sm östlich liegt Fener Adası mit dem Feuer Fl.W 5s (siehe 7.3).
+Kapsül Burnu trägt das Feuer Fl(2)R 10 s, Feuerhöhe 20 m, Nenntragweite 12 sm (40°28,6′ N 28°02,1′ E). Knapp 2 sm östlich liegt Fener Adası mit dem Feuer Fl.W 5 s (siehe 7.3).
 
 #### Ankern
 
-Navily führt vor dem Dorf einen Ankerplatz (40°27,6′ N 28°01,5′ E) mit Sand und Schlick und Schutz bei Süd- bis Nordwestwind, zweimal bewertet (zuletzt 2026). Ein Bericht nennt 6 m auf Schlick mit sehr gutem Halt, aber starkes Rollen, sobald See steht; ein anderer nennt den Platz bei ruhigem Wetter sehr gut. Bei Wind aus Nord bis Südost liegt er offen. Den Platz nur bei ruhiger See nutzen.
+Seglerberichte nennen vor dem Dorf einen Ankerplatz (40°27,6′ N 28°01,5′ E) mit Sand und Schlick und Schutz bei Süd- bis Nordwestwind, zweimal bewertet (zuletzt 2026). Ein Bericht nennt 6 m auf Schlick mit sehr gutem Halt, aber starkes Rollen, sobald See steht; ein anderer nennt den Platz bei ruhigem Wetter sehr gut. Bei Wind aus Nord bis Südost liegt er offen. Den Platz nur bei ruhiger See nutzen.
 
 Der nahe Hafen ist nach Seglerberichten voll mit Fischerbooten. Ältere Hafenbeschreibungen nennen rund 1,5 sm südwestlich einen größeren Fischerhafen (Karşıyaka, 40°26,4′ N 28°00,1′ E) für etwa 190 Boote mit Strom, Wasser und Werft; Liegeplätze für Gastyachten sind nicht belegt.
