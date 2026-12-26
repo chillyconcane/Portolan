@@ -47,6 +47,8 @@ Der Hafen ist eine natürliche Bucht, im Norden von einem zweiarmigen Wellenbrec
 
 Es gibt Trinkwasser, Sanitärräume mit Duschen, einen Wetterdienst, eine Slipanlage, einen mobilen Kran sowie Motor- und Elektroreparaturen; in der Nähe arbeitet eine Bootswerft. Zuständig ist das Hafenamt Bisceglie der Guardia Costiera, Telefon 080 3921612 (Stand 2026).
 
+### Küste von Bisceglie bis Trani
+
 Zwischen Bisceglie und Trani, 4,5 sm WNW, fällt felsiges, zerrissenes Gelände steil zu einem schmalen Sandstrand ab. 2 sm NW von Bisceglie überqueren zwei Steinbrücken mit vielen Bögen einen Bach; dicht nördlich davon steht ein auffälliger Turm.
 
 Capo Punta Colonna, 1 sm ESE von Trani, ist felsig und recht hoch und trägt ein großes weißliches Kloster. Andria mit drei großen, auffälligen Glockentürmen liegt 6,5 sm WSW von Trani landeinwärts.
