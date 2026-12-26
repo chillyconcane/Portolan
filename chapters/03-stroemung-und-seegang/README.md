@@ -12,10 +12,10 @@ Die Wasserbewegungen im Revier beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Der Ausstrom der Dardanellen | `revision` |
-| 3.2 | Engen weiter südlich | `revision` |
-| 3.3 | Gezeiten und Wasserstand | `revision` |
-| 3.4 | Seegang | `revision` |
+| 3.1 | Der Ausstrom der Dardanellen | `approved` |
+| 3.2 | Engen weiter südlich | `approved` |
+| 3.3 | Gezeiten und Wasserstand | `approved` |
+| 3.4 | Seegang | `approved` |
 
 ## Kapitelstatus
 

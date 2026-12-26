@@ -174,3 +174,70 @@ entries:
   by: chat
   commit: 87560339617b6a56cd02237a3d253a8b69faf843
   note: content_sha256=207e6751a5e81042167b78c160db849ed6d2996f3828a1cd1669190bd3f5098c
+- kind: section
+  id: sec-01-02-grundlage-und-stand
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: content_sha256=3266c199ca16281be0757818b45c1081d72f13c17740618cd2719db8da8952fa
+- kind: section
+  id: sec-04-03-seekarten
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: content_sha256=c65d40e8d71a918fdab9f49beece9e01e43f24edb54a6456125dcb20f9b5ad67
+- kind: section
+  id: sec-04-04-wetterberichte-und-funk
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: content_sha256=469cca4a9f7108fe14153eb0c29a743c80a8b89c483802342c7203e03c17f366
+- kind: section
+  id: sec-05-01-einreise-in-die-tuerkei
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: content_sha256=33cc6f23883598c3d22bd60c69f7657e4c2745d31faf72c3b08e9b3128abb3b2
+- kind: section
+  id: sec-06-04-schutzgebiete
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: content_sha256=1b176c69e12931787c898b48ff8acf11942ce8bec53d16fd96b16ed55e990958
+- kind: chapter
+  id: ch-01-zum-gebrauch-des-buchs
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-04-betonnung-karten-wetterberichte-und-funk
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-06-sperr-und-schutzgebiete
+  action: granted
+  at: '2026-12-26T16:02:42+00:00'
+  by: chat
+  commit: 6c186d37023e8b048d1c6798548cfc74f8b7305c
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'

@@ -6,9 +6,8 @@ befunde:
   schweregrad: wesentlich
   befund: In den Revierbänden stehen noch Vermerke „Stand 2011“ aus der alten Ausgabe; die Grundlage ist inzwischen die Ausgabe
     2026.
-  richtung: Beim ersten Lauf der Revierbände prüfen und den Vermerk durch den Stand der Neuausgabe ersetzen oder als Befund
-    führen.
-  status: offen
+  richtung: 'Beim ersten Lauf der Revierbände prüfen und den Vermerk durch den Stand der Neuausgabe ersetzen oder als Befund führen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet, Rest als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-002
   abschnitt: sec-02-01-der-sommerwind-aus-norden
   art: fakt
@@ -36,24 +35,24 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Aktueller Katalog der amtlichen Seekarten und Yachtkartensätze des SHOD für die Ägäisküste fehlt.
-  richtung: Kartennummern und Kartensätze aus dem aktuellen SHOD-Katalog ergänzen.
-  status: offen
+  richtung: 'Kartennummern und Kartensätze aus dem aktuellen SHOD-Katalog ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet, Rest als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-006
   abschnitt: sec-04-04-wetterberichte-und-funk
   art: fakt
   schweregrad: wesentlich
   befund: Navtex-Zeiten, UKW-Kanal 67 und Sendezeiten des Wetterdienstes sind nicht gegen das aktuelle Verzeichnis der Funkdienste
     geprüft.
-  richtung: Gegen aktuelle ITU- oder NGA-Funkdienstliste (Pub. 117) prüfen und Stand setzen.
-  status: offen
+  richtung: 'Gegen aktuelle ITU- oder NGA-Funkdienstliste (Pub. 117) prüfen und Stand setzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet, Rest als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-007
   abschnitt: sec-05-01-einreise-in-die-tuerkei
   art: fakt
   schweregrad: wesentlich
   befund: Einreise, Transitlog, Eignerregel, Grenzhäfen, Abwasserverfahren und Visum (5.1 bis 5.3) tragen keinen Stand und
     sind nicht gegen aktuelle amtliche Quellen geprüft.
-  richtung: Gegen Ministerium, Zoll und Auswärtiges Amt prüfen und Stand setzen.
-  status: offen
+  richtung: 'Gegen Ministerium, Zoll und Auswärtiges Amt prüfen und Stand setzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet, Rest als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-008
   abschnitt: sec-05-05-anlanden-auf-inseln
   art: fakt
@@ -67,5 +66,5 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: Liste und Grenzen der Umweltschutzgebiete an der türkischen Ägäisküste fehlen.
-  richtung: Besondere Umweltschutzgebiete (ÖÇK) mit Ankerregeln aus amtlicher Quelle ergänzen.
-  status: offen
+  richtung: 'Besondere Umweltschutzgebiete (ÖÇK) mit Ankerregeln aus amtlicher Quelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet, Rest als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden

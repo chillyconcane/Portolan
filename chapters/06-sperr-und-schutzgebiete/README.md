@@ -12,15 +12,15 @@ Gebiete nennen, die gesperrt oder geschützt sind oder besondere Vorsicht verlan
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Militärische Sperr- und Warngebiete | `revision` |
-| 6.2 | Verkehrstrennung und Großschifffahrt | `revision` |
-| 6.3 | Leitungen, Ankerverbote und Geschwindigkeit | `revision` |
-| 6.4 | Schutzgebiete | `revision` |
+| 6.1 | Militärische Sperr- und Warngebiete | `approved` |
+| 6.2 | Verkehrstrennung und Großschifffahrt | `approved` |
+| 6.3 | Leitungen, Ankerverbote und Geschwindigkeit | `approved` |
+| 6.4 | Schutzgebiete | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.
