@@ -2,11 +2,11 @@
 id: sec-04-04-funk-und-meldungen
 number: '4.4'
 title: Funk und Meldungen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.4 Funk und Meldungen

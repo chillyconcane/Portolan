@@ -2,11 +2,11 @@
 id: sec-02-02-aegyptens-nordkueste
 number: '2.2'
 title: Ägyptens Nordküste
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Ägyptens Nordküste

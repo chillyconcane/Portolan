@@ -89,7 +89,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: ready_for_approval
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -119,7 +119,7 @@ structure:
     public: true
     title: Wind und Wetter im Südosten des Mittelmeers
     path: chapters/02-wind-und-wetter-im-suedosten-des-mittelmeers
-    status: ready_for_approval
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -149,7 +149,7 @@ structure:
     public: true
     title: Strömung und Seegang
     path: chapters/03-stroemung-und-seegang
-    status: ready_for_approval
+    status: approved
     sections:
     - id: sec-03-01-kuestenstrom
       public: false
@@ -171,7 +171,7 @@ structure:
     public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
-    status: review
+    status: approved
     sections:
     - id: sec-04-01-betonnung
       public: false
@@ -197,7 +197,7 @@ structure:
     public: true
     title: Formalitäten in Ägypten, Israel, Libanon und Syrien
     path: chapters/05-formalitaeten-in-aegypten-israel-libanon-und-syrien
-    status: review
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -223,7 +223,7 @@ structure:
     public: true
     title: Sicherheitslage, Sperr- und Schutzgebiete
     path: chapters/06-sicherheitslage-sperr-und-schutzgebiete
-    status: review
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false

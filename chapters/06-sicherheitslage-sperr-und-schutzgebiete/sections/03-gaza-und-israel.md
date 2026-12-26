@@ -2,11 +2,11 @@
 id: sec-06-03-gaza-und-israel
 number: '6.3'
 title: Gaza und Israel
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Gaza und Israel

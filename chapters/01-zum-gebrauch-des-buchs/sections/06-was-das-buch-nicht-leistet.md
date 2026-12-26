@@ -2,11 +2,11 @@
 id: sec-01-06-was-das-buch-nicht-leistet
 number: '1.6'
 title: Was das Buch nicht leistet
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.6 Was das Buch nicht leistet

@@ -2,11 +2,11 @@
 id: sec-06-05-syrien
 number: '6.5'
 title: Syrien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.5 Syrien
