@@ -15225,7 +15225,7 @@
       "chapters_total": 5,
       "chapters_approved": 5,
       "sections_total": 17,
-      "sections_approved": 17,
+      "sections_approved": 14,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -15235,12 +15235,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 5893,
+        "words": 6118,
         "sections": {
           "total": 17,
           "open": 0,
           "written": 17,
-          "approved": 17
+          "approved": 14
         },
         "history": [
           {
@@ -15312,20 +15312,23 @@
               "written": 17,
               "approved": 17
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 6118,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 14
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-25T21:44:13+01:00",
-      "last_commit": "Merge pull request #3804 from chillyconcane/claude/guide-plugin-test-golf-von-venedig",
+      "updated_at": "2026-12-26T06:30:20+01:00",
+      "last_commit": "Merge pull request #3980 from chillyconcane/claude/adria-b-003-mose-sperrwerke",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
