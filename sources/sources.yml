@@ -735,3 +735,33 @@ references:
       - 22
   gw:
     kind: web
+- id: src-noonsite-gpa
+  type: webpage
+  title: 'Gibraltar Port Authority'
+  author:
+  - literal: Noonsite
+  publisher: Noonsite
+  URL: https://www.noonsite.com/business/gibraltar-port-authority
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Hörwache UKW 12, nicht amtlich'
+  gw:
+    kind: web
+- id: src-naviboss-gibraltar
+  type: webpage
+  title: 'Gibraltar port guide: pilot, draft and reporting'
+  author:
+  - literal: NaviBoss
+  publisher: NaviBoss
+  URL: https://naviboss.app/ports/gibraltar-gigib
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Hafenführer, nicht amtlich'
+  gw:
+    kind: web

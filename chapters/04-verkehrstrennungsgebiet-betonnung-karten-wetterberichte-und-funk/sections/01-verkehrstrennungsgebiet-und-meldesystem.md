@@ -29,6 +29,8 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 
 **Textvorschläge Q6 15.12.2026 (Issue #2308):** GIBREP-Stand nach Abgleich Pub. 131 Juli 2025 gegen August 2026 ergänzt (V4, Projektordner `quellen-abgleich/q6-west-a.md`).
 
+**Q6 26.12.2026:** GIBREP: Anwendbarkeit auf Yachten geprüft; keine amtliche Quelle für eine pauschale Sportbootausnahme (Marina-Berichte nennen eine solche, ohne Beleg). Text bleibt bei den belegten Angaben und kennzeichnet die Lücke offen.
+
 ## Manuskript
 
 In der Meerenge und ihrer westlichen Zufahrt besteht ein Verkehrstrennungsgebiet mit Küstenverkehrszonen. Lage, Enden und Querungsstellen sind aus der aktuellen Karte zu bestimmen. Kleine Fahrzeuge und Segelfahrzeuge dürfen die sichere Durchfahrt eines Maschinenfahrzeugs auf dem Einbahnweg nicht behindern. Beim erforderlichen Queren soll die Kielrichtung möglichst rechtwinklig zur allgemeinen Verkehrsrichtung liegen; die übrigen Ausweichregeln bleiben bestehen.
