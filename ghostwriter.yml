@@ -4,7 +4,7 @@ project:
   title_short: Ostküste Euböas und Skyros
   working_title: Ostküste Euböas und Skyros
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Ostküste Euböas und Skyros: Kafireas, Petries, Kymi, Prasouda, Mandoudi und Kymassi, Levkonisia, Artemision, Kalamitsa, Linaria, Tris Boukes und die Nordspitze von Skyros, mit Feuern, Strom und Ankerplätzen.'
@@ -12,7 +12,7 @@ project:
   target_audience: ''
   book_type: ''
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
