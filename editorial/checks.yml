@@ -94,3 +94,39 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:47'
+  commit: 47b4622f55609b9c715a6dc658c3636b4ab7c723
+  digests:
+    mat-vorwort: sha256:66fdba4c0fb9e3c9
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:47'
+  commit: 47b4622f55609b9c715a6dc658c3636b4ab7c723
+  digests:
+    mat-vorwort: sha256:66fdba4c0fb9e3c9
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:47'
+  commit: 47b4622f55609b9c715a6dc658c3636b4ab7c723
+  digests:
+    mat-vorwort: sha256:66fdba4c0fb9e3c9
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
