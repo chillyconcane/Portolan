@@ -178,7 +178,7 @@ structure:
     public: true
     title: Verkehrstrennungsgebiet, Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
-    status: review
+    status: approved
     sections:
     - id: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
       public: false

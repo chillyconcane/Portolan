@@ -1184,3 +1184,48 @@ checks:
     sec-06-05-wracks-leitungen-und-kabel: sha256:a9d16bbbc90b2804
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-060
+  kind: structure
+  scope:
+  - sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  - sec-04-02-gibraltar-vts
+  date: '2026-12-26'
+  result: passed
+  time: '17:04'
+  commit: 6c43f6b73cf59cf3494193eaf74350dd75f93ba4
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:9ba77c48aad78010
+    sec-04-02-gibraltar-vts: sha256:114db2ad7764b6c4
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-061
+  kind: language
+  scope:
+  - sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  - sec-04-02-gibraltar-vts
+  date: '2026-12-26'
+  result: passed
+  time: '17:04'
+  commit: 6c43f6b73cf59cf3494193eaf74350dd75f93ba4
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:9ba77c48aad78010
+    sec-04-02-gibraltar-vts: sha256:114db2ad7764b6c4
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-062
+  kind: proofreading
+  scope:
+  - sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  - sec-04-02-gibraltar-vts
+  date: '2026-12-26'
+  result: passed
+  time: '17:04'
+  commit: 6c43f6b73cf59cf3494193eaf74350dd75f93ba4
+  digests:
+    sec-04-01-verkehrstrennungsgebiet-und-meldesystem: sha256:9ba77c48aad78010
+    sec-04-02-gibraltar-vts: sha256:114db2ad7764b6c4
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0

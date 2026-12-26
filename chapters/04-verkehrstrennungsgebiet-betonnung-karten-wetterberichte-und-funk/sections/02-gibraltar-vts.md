@@ -2,11 +2,11 @@
 id: sec-04-02-gibraltar-vts
 number: '4.2'
 title: Gibraltar VTS
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Gibraltar VTS

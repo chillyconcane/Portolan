@@ -2,11 +2,11 @@
 id: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
 number: '4.1'
 title: Verkehrstrennungsgebiet und Meldesystem
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.1 Verkehrstrennungsgebiet und Meldesystem

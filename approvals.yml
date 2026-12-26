@@ -479,3 +479,25 @@ entries:
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 25.12.2026): Struktur
     mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene
     Rückfrage.'
+- kind: section
+  id: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
+  action: granted
+  at: '2026-12-26T17:04:46+00:00'
+  by: chat
+  commit: 6c43f6b73cf59cf3494193eaf74350dd75f93ba4
+  note: content_sha256=9ba77c48aad7801006590ea90af5dd54fd888ef65d42b7b984379bd39e0d33cf
+- kind: section
+  id: sec-04-02-gibraltar-vts
+  action: granted
+  at: '2026-12-26T17:04:46+00:00'
+  by: chat
+  commit: 6c43f6b73cf59cf3494193eaf74350dd75f93ba4
+  note: content_sha256=114db2ad7764b6c4adbe76af8dc3a2f7fe8e008582a919c06b349c8734d87ad6
+- kind: chapter
+  id: ch-04-verkehrstrennungsgebiet-betonnung-karten-wetterberichte-und-funk
+  action: granted
+  at: '2026-12-26T17:04:46+00:00'
+  by: chat
+  commit: 6c43f6b73cf59cf3494193eaf74350dd75f93ba4
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
