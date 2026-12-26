@@ -13,12 +13,12 @@ Die Gewässer zwischen Pelješac und dem Festland mit Neum und Ston beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 4.1 | Malo more und Kanal Malog Stona | `approved` |
-| 4.2 | Neum | `revision` |
-| 4.3 | Stonski kanal und Ston | `revision` |
+| 4.2 | Neum | `approved` |
+| 4.3 | Stonski kanal und Ston | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

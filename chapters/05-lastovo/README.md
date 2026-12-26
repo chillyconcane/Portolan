@@ -12,15 +12,15 @@ Lastovo und die Außeninseln Sušac und Palagruža beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Skrivena Luka, Velji Lago und Zaklopatica | `revision` |
-| 5.3 | Gefahren um Lastovo | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Skrivena Luka, Velji Lago und Zaklopatica | `approved` |
+| 5.3 | Gefahren um Lastovo | `approved` |
 | 5.4 | Lastovski kanal | `approved` |
-| 5.5 | Sušac und Palagruža | `revision` |
+| 5.5 | Sušac und Palagruža | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

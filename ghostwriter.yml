@@ -82,7 +82,7 @@ structure:
     public: true
     title: Korčula
     path: chapters/01-korcula
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Pelješac
     path: chapters/02-peljesac
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -122,7 +122,7 @@ structure:
     public: true
     title: Neretva und Ploče
     path: chapters/03-neretva-und-ploce
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-neretvanski-kanal
       public: false
@@ -140,7 +140,7 @@ structure:
     public: true
     title: Neum, Malo more und Ston
     path: chapters/04-neum-malo-more-und-ston
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-malo-more-und-kanal-malog-stona
       public: false
@@ -158,7 +158,7 @@ structure:
     public: true
     title: Lastovo
     path: chapters/05-lastovo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -184,7 +184,7 @@ structure:
     public: true
     title: Mljet
     path: chapters/06-mljet
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
@@ -198,7 +198,7 @@ structure:
     public: true
     title: Die Elaphiten
     path: chapters/07-die-elaphiten
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-ueberblick
       public: false

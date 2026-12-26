@@ -2,11 +2,11 @@
 id: sec-02-02-peljeski-kanal
 number: '2.2'
 title: Pelješki kanal und Orebić
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Pelješki kanal und Orebić

@@ -2,11 +2,11 @@
 id: sec-05-02-skrivena-luka-und-velji-lago
 number: '5.2'
 title: Skrivena Luka, Velji Lago und Zaklopatica
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Skrivena Luka, Velji Lago und Zaklopatica
