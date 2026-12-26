@@ -2,11 +2,11 @@
 id: sec-01-02-sarkoy
 number: "1.2"
 title: "Şarköy"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.2 Şarköy

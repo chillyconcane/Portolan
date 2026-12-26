@@ -2,11 +2,11 @@
 id: sec-03-03-marmara-ereglisi
 number: "3.3"
 title: "Marmara Ereğlisi"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.3 Marmara Ereğlisi

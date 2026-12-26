@@ -2,11 +2,11 @@
 id: sec-06-03-kiyi-istanbul-marina
 number: "6.3"
 title: "Kıyı İstanbul Marina"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Kıyı İstanbul Marina

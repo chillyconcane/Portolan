@@ -2,11 +2,11 @@
 id: sec-05-03-mimarsinan
 number: "5.3"
 title: "Mimarsinan"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Mimarsinan
