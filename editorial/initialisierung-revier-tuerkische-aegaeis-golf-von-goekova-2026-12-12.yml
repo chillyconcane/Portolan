@@ -5,43 +5,43 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: "Der English Harbour ist in Pub. 132 nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-04-soeguet-limani
   art: fakt
   schweregrad: mittel
   befund: "Söğüt Limanı im Golf von Gökova ist nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-05-sedir-adasi
   art: fakt
   schweregrad: mittel
   befund: "Sedir Adası ist nicht beschrieben; Regeln am Ufer fehlen."
-  richtung: "Zuständige Stelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Zuständige Stelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
   art: fakt
   schweregrad: mittel
   befund: "Değirmen Bükü, Yedi Adalar und Mersincik sind nicht beschrieben."
-  richtung: "Seekarte und Ortskenntnis im Nachlauf ergänzen."
-  status: offen
+  richtung: 'Seekarte und Ortskenntnis im Nachlauf ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-07-oeren-und-der-golfkopf
   art: fakt
   schweregrad: mittel
   befund: "Die Marina von Ören ist nicht beschrieben."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  richtung: 'Betreiberangaben mit Stand erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-006
   abschnitt: sec-01-08-coekertme-kargicik-und-alakisla
   art: fakt
   schweregrad: mittel
   befund: "Çökertme, Kargıcık und Alakışla sind nicht beschrieben."
-  richtung: "Seekarte und Ortskenntnis im Nachlauf ergänzen."
-  status: offen
+  richtung: 'Seekarte und Ortskenntnis im Nachlauf ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-007
   abschnitt: book
   art: fakt

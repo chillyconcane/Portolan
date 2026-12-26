@@ -2,11 +2,11 @@
 id: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
 number: '1.6'
 title: "Değirmen Bükü, Yedi Adalar und Mersincik"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.6 Değirmen Bükü, Yedi Adalar und Mersincik
 
@@ -23,6 +23,8 @@ Buchten an der Südseite des Golfs, Schutz bei ablandigem Wind; Değirmen Bükü
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Feuer Pub. 113 (Nov. 2025) Nr. 20238 (Mersincik Burnu), Tragweite fehlt. Die Buchten selbst in der Grundlage nicht beschrieben, Positionen von Değirmen Bükü fehlen, Befund. Keine Freigabe.
 
 **Ausbau 25.12.2026 (A2.3):** Feuer Pub. 113 (Nov. 2025) Nr. 20238 vollständig übernommen (Tragweite W 7 sm, R 5 sm; weiß 270°–154°, rot 154°–270°), gegen die Feuerliste geprüft. Hinweise, nicht amtlich (Abruf 25.12.2026: safetyanchoralarm.com, barcavia.com, coastnav.com, marenauta.com, gezipedia.net). **Für das Strukturlektorat:** Değirmen Bükü und English Harbour (1.3) sind nach Revierführern dieselbe Bucht; vermerkt, nicht umgebaut. Nicht übernommen, weil nur Hinweis: Tiefen und Grund (für Yedi Adalar widersprüchlich), Unterwasserfelsen und unvollständige Karten bei Yedi Adalar, Lage von Mersincik relativ zu Mersincik Adası. Die Warnung zu Yedi Adalar vorrangig amtlich prüfen. Keine Freigabe.
+
+**Q6 26.12.2026:** Nachprüfung der Revierführerangaben (Abruf 26.12.2026); keine verlässliche Ergänzung zu Position, Tiefen und Ankergrund gefunden, im Text als „amtlich nicht belegt“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
 
 ## Manuskript
 

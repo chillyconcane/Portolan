@@ -40,3 +40,78 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-02-akyaka-und-goekova-iskelesi
+  - sec-01-03-english-harbour
+  - sec-01-04-soeguet-limani
+  - sec-01-05-sedir-adasi
+  - sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
+  - sec-01-07-oeren-und-der-golfkopf
+  - sec-01-08-coekertme-kargicik-und-alakisla
+  date: '2026-12-26'
+  result: passed
+  time: '16:06'
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  digests:
+    sec-01-02-akyaka-und-goekova-iskelesi: sha256:99ecd6d9f79e9680
+    sec-01-03-english-harbour: sha256:dc9c553d8055b326
+    sec-01-04-soeguet-limani: sha256:728ea24313617927
+    sec-01-05-sedir-adasi: sha256:86d832a9647ba761
+    sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik: sha256:5d311cfbc7edcee8
+    sec-01-07-oeren-und-der-golfkopf: sha256:7390fcf928b855e1
+    sec-01-08-coekertme-kargicik-und-alakisla: sha256:11342a7a70316fd4
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-02-akyaka-und-goekova-iskelesi
+  - sec-01-03-english-harbour
+  - sec-01-04-soeguet-limani
+  - sec-01-05-sedir-adasi
+  - sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
+  - sec-01-07-oeren-und-der-golfkopf
+  - sec-01-08-coekertme-kargicik-und-alakisla
+  date: '2026-12-26'
+  result: passed
+  time: '16:06'
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  digests:
+    sec-01-02-akyaka-und-goekova-iskelesi: sha256:99ecd6d9f79e9680
+    sec-01-03-english-harbour: sha256:dc9c553d8055b326
+    sec-01-04-soeguet-limani: sha256:728ea24313617927
+    sec-01-05-sedir-adasi: sha256:86d832a9647ba761
+    sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik: sha256:5d311cfbc7edcee8
+    sec-01-07-oeren-und-der-golfkopf: sha256:7390fcf928b855e1
+    sec-01-08-coekertme-kargicik-und-alakisla: sha256:11342a7a70316fd4
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-02-akyaka-und-goekova-iskelesi
+  - sec-01-03-english-harbour
+  - sec-01-04-soeguet-limani
+  - sec-01-05-sedir-adasi
+  - sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
+  - sec-01-07-oeren-und-der-golfkopf
+  - sec-01-08-coekertme-kargicik-und-alakisla
+  date: '2026-12-26'
+  result: passed
+  time: '16:06'
+  commit: 4c8163d08da4401bb6653d15c7ca2674f7feb789
+  digests:
+    sec-01-02-akyaka-und-goekova-iskelesi: sha256:99ecd6d9f79e9680
+    sec-01-03-english-harbour: sha256:dc9c553d8055b326
+    sec-01-04-soeguet-limani: sha256:728ea24313617927
+    sec-01-05-sedir-adasi: sha256:86d832a9647ba761
+    sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik: sha256:5d311cfbc7edcee8
+    sec-01-07-oeren-und-der-golfkopf: sha256:7390fcf928b855e1
+    sec-01-08-coekertme-kargicik-und-alakisla: sha256:11342a7a70316fd4
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0

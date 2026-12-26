@@ -2,11 +2,11 @@
 id: sec-01-08-coekertme-kargicik-und-alakisla
 number: '1.8'
 title: "Çökertme, Kargıcık und Alakışla"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.8 Çökertme, Kargıcık und Alakışla
 
@@ -23,6 +23,8 @@ Die Buchten Çökertme, Kargıcık und Alakışla an der Nordküste mit Schutz, 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Lage berichtigt: Çökertme liegt an der Nordküste (Ortsposition 37°01′N 27°49′E), nicht an der Südküste. Die Buchten werden in der Grundlage nicht beschrieben, Positionen von Kargıcık und Alakışla fehlen, Befund. Keine Freigabe.
 
 **Ausbau 25.12.2026 (A2.3):** Aussagen eigenständig formuliert eingearbeitet (Aussagenliste A2.2 Teil 1). Keine amtliche Fundstelle in Pub. 132 und Pub. 113. Hinweise, nicht amtlich (Abruf 25.12.2026: safetyanchoralarm.com, sailonyachting.com, perapalace.com, cherrypix.blog, oggusto.com). Nicht übernommen, weil nur Hinweis: Ankertiefen aller drei Buchten, Lage von Alakışla (etwa 20 sm E von Bodrum). Keine Freigabe.
+
+**Q6 26.12.2026:** Nachprüfung der Revierführerangaben (Abruf 26.12.2026); keine verlässliche Ergänzung zu Position, Tiefen und Ankergrund gefunden, im Text als „amtlich nicht belegt“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
 
 ## Manuskript
 

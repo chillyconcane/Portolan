@@ -55,3 +55,18 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-goekova-oeren-marina
+  type: webpage
+  title: 'Gökova Ören Marina'
+  author:
+  - literal: Gökova Ören Marina (Betreiber)
+  publisher: Gökova Ören Marina (Betreiber)
+  URL: http://www.gokovaorenmarina.com.tr/en/our-marina
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. 415 Liegeplätze im Wasser, 130 an Land, UKW 72, Lage; Abschnitt 1.7.'
+  gw:
+    kind: web
