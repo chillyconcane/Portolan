@@ -28,7 +28,7 @@ Handelshafen nördlich der Lakhish-Mündung mit Ansteuerungsweg, Tankerliegeplä
 
 Der Hafen liegt dicht nördlich der Mündung des Lakhish, rund 24 sm südlich von Tel Aviv. Er besteht aus einem von Wellenbrechern geschützten Hafen und einem vorgelagerten Ölterminal. Ein 4 sm breiter empfohlener Weg führt über 45 sm nach Ostsüdost auf den Hafen zu; die Einfahrt wird von Nordwest angesteuert, frei von den Tankerliegeplätzen. Diese liegen auf 16 m, 1,3 sm nordöstlich der Einfahrt, sind mit Leuchttonnen bezeichnet und über Unterwasserleitungen angeschlossen.
 
-Das Feuer Aschdod steht auf einem markanten, 42 m hohen Bauwerk am Südende des Hafens: Fl(3) W 20s, Feuerhöhe 76 m, Tragweite 22 sm (Stand 2025). Fünf auffällige Schornsteine und ein Funkmast stehen 1,5 sm nordöstlich davon. Zwei Leuchttonnen bezeichnen das Einfahrtsfahrwasser, eine weitere liegt rund 4,5 sm nordwestlich des Hauptwellenbrecherkopfs. Die Wellenbrecherköpfe zeigen Fl G 2s und Fl R 2s (Stand 2025).
+Das Feuer Aschdod steht auf einem markanten, 42 m hohen Bauwerk am Südende des Hafens: Fl(3)W 20 s, Feuerhöhe 76 m, Tragweite 22 sm (Stand 2025). Fünf auffällige Schornsteine und ein Funkmast stehen 1,5 sm nordöstlich davon. Zwei Leuchttonnen bezeichnen das Einfahrtsfahrwasser, eine weitere liegt rund 4,5 sm nordwestlich des Hauptwellenbrecherkopfs. Die Wellenbrecherköpfe zeigen Fl G 2 s und Fl R 2 s (Stand 2025).
 
 Der Hafen wird nach Norden erweitert; der Ausbau des Einfahrtswellenbrechers hat die Einfahrt verengt. Tiefen, Seezeichen und Bauzustand erfährt man bei der Hafenverwaltung. Für Handelsschiffe besteht Lotsenpflicht; die Lotsen kommen etwa 1 sm westnordwestlich des Hauptwellenbrechers an Bord, die Ankunft ist mindestens 12 Stunden vorher zu melden.
 
