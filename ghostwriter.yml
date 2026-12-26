@@ -103,7 +103,7 @@ structure:
     public: true
     title: Baniyas und Jableh
     path: chapters/02-baniyas-und-jableh
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false

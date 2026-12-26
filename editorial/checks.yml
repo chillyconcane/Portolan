@@ -1,0 +1,54 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-jableh-und-ras-ziyarah
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  date: '2026-12-26'
+  result: passed
+  time: '17:04'
+  commit: 52cac892cfc63628bfe157c82747b2de89945fa9
+  digests:
+    sec-02-01-ueberblick: sha256:10c3ddd1ea2b9907
+    sec-02-02-jableh-und-ras-ziyarah: sha256:69088340a9a44b04
+    sec-03-02-ras-ibn-hani-bis-ras-al-bassit: sha256:bc5e2277bc63ba02
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-jableh-und-ras-ziyarah
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  date: '2026-12-26'
+  result: passed
+  time: '17:04'
+  commit: 52cac892cfc63628bfe157c82747b2de89945fa9
+  digests:
+    sec-02-01-ueberblick: sha256:10c3ddd1ea2b9907
+    sec-02-02-jableh-und-ras-ziyarah: sha256:69088340a9a44b04
+    sec-03-02-ras-ibn-hani-bis-ras-al-bassit: sha256:bc5e2277bc63ba02
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  - sec-02-02-jableh-und-ras-ziyarah
+  - sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  date: '2026-12-26'
+  result: passed
+  time: '17:04'
+  commit: 52cac892cfc63628bfe157c82747b2de89945fa9
+  digests:
+    sec-02-01-ueberblick: sha256:10c3ddd1ea2b9907
+    sec-02-02-jableh-und-ras-ziyarah: sha256:69088340a9a44b04
+    sec-03-02-ras-ibn-hani-bis-ras-al-bassit: sha256:bc5e2277bc63ba02
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

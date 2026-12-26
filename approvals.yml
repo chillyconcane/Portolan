@@ -41,3 +41,31 @@ entries:
   by: chillyconcane
   commit: 71e6ba00202e939e4cdc6df7518f5b2b0b742229
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-26T17:04:37+00:00'
+  by: chat
+  commit: 52cac892cfc63628bfe157c82747b2de89945fa9
+  note: content_sha256=10c3ddd1ea2b99074ba162b585485045f6569d4fb1d3db4b116039bc68019c1c
+- kind: section
+  id: sec-02-02-jableh-und-ras-ziyarah
+  action: granted
+  at: '2026-12-26T17:04:37+00:00'
+  by: chat
+  commit: 52cac892cfc63628bfe157c82747b2de89945fa9
+  note: content_sha256=69088340a9a44b049631dac89c7dc26bd0babfadbfcaa2fcd9fb0fbccf7e523d
+- kind: section
+  id: sec-03-02-ras-ibn-hani-bis-ras-al-bassit
+  action: granted
+  at: '2026-12-26T17:04:37+00:00'
+  by: chat
+  commit: 52cac892cfc63628bfe157c82747b2de89945fa9
+  note: content_sha256=bc5e2277bc63ba020192e9d8ad1cad53af1229353ec9be4f05edd71e33bf8ef8
+- kind: chapter
+  id: ch-02-baniyas-und-jableh
+  action: granted
+  at: '2026-12-26T17:04:37+00:00'
+  by: chat
+  commit: 52cac892cfc63628bfe157c82747b2de89945fa9
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt oder als nicht belegt gekennzeichnet, keine offene Rückfrage.'
