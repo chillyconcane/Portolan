@@ -133,3 +133,39 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 Nachprüfung 5.2 nach Entfernen eines doppelten Absatzes
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:48'
+  commit: 54a916a7f9b22b1780e4fcd496abdfa7bfcf3b35
+  digests:
+    mat-vorwort: sha256:87ce8f487e5514d8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:48'
+  commit: 54a916a7f9b22b1780e4fcd496abdfa7bfcf3b35
+  digests:
+    mat-vorwort: sha256:87ce8f487e5514d8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:48'
+  commit: 54a916a7f9b22b1780e4fcd496abdfa7bfcf3b35
+  digests:
+    mat-vorwort: sha256:87ce8f487e5514d8
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
