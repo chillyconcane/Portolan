@@ -45,7 +45,7 @@ Koper (italienisch Capodistria, 45°33'N, 13°44'E) liegt im Nordostteil der Buc
 
 Die Berufsschifffahrt läuft über eine in der Seekarte eingetragene Baggerrinne mit 15 m Solltiefe zum Becken 1; die Lotsen steigen westlich der befeuerten Ansteuerungstonne auf 45°33,8'N, 13°41,6'E über (Stand 2025). Alter Hafen und Marina liegen abseits der Becken des Handelshafens.
 
-Am alten Hafen zeigt die Nordmole auf einem roten Metallturm Fl(2)R 10s, 7 m, 4 sm, die Südmole Fl G 5s, 6 m, 3 sm auf einem weißen Metallturm; das Feuer der Südmole ist vorübergehend gelöscht (2024). Die Marina-Einfahrt 0,2 sm NO davon ist mit Fl R 5s und Fl(2)G 5s befeuert, beide 7 m, 3 sm (Stand November 2025).
+Am alten Hafen zeigt die Nordmole auf einem roten Metallturm Fl(2)R 10 s, 7 m, 4 sm, die Südmole Fl.G 5 s, 6 m, 3 sm auf einem weißen Metallturm; das Feuer der Südmole ist vorübergehend gelöscht (2024). Die Marina-Einfahrt 0,2 sm NO davon ist mit Fl.R 5 s und Fl(2)G 5 s befeuert, beide 7 m, 3 sm (Stand November 2025).
 
 ![](bild:img-02-03-koper-marina)
 

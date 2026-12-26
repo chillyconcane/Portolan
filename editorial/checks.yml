@@ -2416,3 +2416,75 @@ checks:
     sec-09-03-hafen: sha256:d58c56ac17df1f0b
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-208
+  kind: structure
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-02-koper
+  - sec-03-03-izola
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-08-01-brijuni
+  - sec-10-04-rt-marlera
+  date: '2026-12-26'
+  result: passed
+  time: '16:07'
+  commit: a5e4d872a37fba951820579a8ffd94bc3cb059ae
+  digests:
+    sec-03-01-koperski-zaliv: sha256:b12d79e014d1043e
+    sec-03-02-koper: sha256:eef681eedd2593b5
+    sec-03-03-izola: sha256:1963eccbe7033560
+    sec-03-04-anlaufen-sloweniens: sha256:e4eb7badafe63a15
+    sec-04-01-piranski-zaliv: sha256:02cb1b2dba6c1fee
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-10-04-rt-marlera: sha256:3a29e21187fe28ff
+  report: editorial/lektorat-a4-2026-12-26.md
+  notes: 0
+- id: pr-209
+  kind: language
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-02-koper
+  - sec-03-03-izola
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-08-01-brijuni
+  - sec-10-04-rt-marlera
+  date: '2026-12-26'
+  result: passed
+  time: '16:07'
+  commit: a5e4d872a37fba951820579a8ffd94bc3cb059ae
+  digests:
+    sec-03-01-koperski-zaliv: sha256:b12d79e014d1043e
+    sec-03-02-koper: sha256:eef681eedd2593b5
+    sec-03-03-izola: sha256:1963eccbe7033560
+    sec-03-04-anlaufen-sloweniens: sha256:e4eb7badafe63a15
+    sec-04-01-piranski-zaliv: sha256:02cb1b2dba6c1fee
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-10-04-rt-marlera: sha256:3a29e21187fe28ff
+  report: editorial/lektorat-a4-2026-12-26.md
+  notes: 0
+- id: pr-210
+  kind: proofreading
+  scope:
+  - sec-03-01-koperski-zaliv
+  - sec-03-02-koper
+  - sec-03-03-izola
+  - sec-03-04-anlaufen-sloweniens
+  - sec-04-01-piranski-zaliv
+  - sec-08-01-brijuni
+  - sec-10-04-rt-marlera
+  date: '2026-12-26'
+  result: passed
+  time: '16:07'
+  commit: a5e4d872a37fba951820579a8ffd94bc3cb059ae
+  digests:
+    sec-03-01-koperski-zaliv: sha256:b12d79e014d1043e
+    sec-03-02-koper: sha256:eef681eedd2593b5
+    sec-03-03-izola: sha256:1963eccbe7033560
+    sec-03-04-anlaufen-sloweniens: sha256:e4eb7badafe63a15
+    sec-04-01-piranski-zaliv: sha256:02cb1b2dba6c1fee
+    sec-08-01-brijuni: sha256:2fa31f211f312b97
+    sec-10-04-rt-marlera: sha256:3a29e21187fe28ff
+  report: editorial/lektorat-a4-2026-12-26.md
+  notes: 0
