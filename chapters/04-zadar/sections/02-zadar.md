@@ -44,7 +44,7 @@ Der kroatische Verkehrsdienst teilt das Gebiet um Zadar in zwei Sektoren (Stand 
 - **VTS Zadar**, Leitsektor, UKW-Kanal 12 und 60: südlicher Velebitski kanal, Novigradsko und Karinsko more, Virsko more, Kvarnerićka vrata und die Gewässer um Dugi otok und Kornat bis zur Küste.
 - **Zadar Traffic**, Manövriersektor, UKW-Kanal 9: Teile des Zadarski kanal, die Ankergebiete von Zadar und Diklo und die Luka Gaženica.
 
-Für die Berufsschifffahrt ist die Teilnahme Pflicht. Die Hafenbehörde hört UKW-Kanal 9, 10 und 16 ab. Für Fahrzeuge über 500 BRZ besteht Lotsenpflicht rund um die Uhr; die Lotsen sind über UKW-Kanal 12 erreichbar und steigen etwa 1 sm westlich oder 2 sm SO der Hafeneinfahrt über.
+Für die Berufsschifffahrt ist die Teilnahme Pflicht. Die Hafenbehörde hört UKW-Kanal 9, 10 und 16 ab. Für Fahrzeuge ab 500 BRZ besteht Lotsenpflicht rund um die Uhr; die Lotsen sind über UKW-Kanal 12 erreichbar und steigen etwa 1 sm westlich oder 2 sm SO der Hafeneinfahrt über.
 
 #### Ankern und Verbote
 

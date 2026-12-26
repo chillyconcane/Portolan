@@ -42,7 +42,7 @@ Der Grund besteht fast überall aus Sand und Muscheln. Das meist klare Wasser l�
 
 Im Pašmanski tjesnac gelten nach der kroatischen Verordnung über die Sicherheit der Seeschifffahrt (2025, geändert 2026):
 
-- Schiffe und Yachten über 50 BRZ benutzen die beiden Fahrstreifen: nach SO den südwestlichen, nach NW den nordöstlichen. Den Streifen wechseln sie nur auf den Linien Rt Brižine–Feuer Ričul und Tkon–Biograd.
+- Schiffe und Yachten ab 50 BRZ benutzen die beiden Fahrstreifen: nach SO den südwestlichen, nach NW den nordöstlichen. Den Streifen wechseln sie nur auf den Linien Rt Brižine–Feuer Ričul und Tkon–Biograd.
 - Im südwestlichen Streifen ab Rt Brižine und im nordöstlichen Streifen von der Einfahrt bis zum Feuer Komornik fahren alle Fahrzeuge, auch kleine Boote, höchstens 8 kn.
 - Wer von einem Streifen in den anderen wechselt, lässt dem Verkehr im Streifen den Vortritt.
 - Auf den Fahrstreifen ist Ankern und Liegenbleiben verboten.
@@ -52,7 +52,7 @@ Auch außerhalb des Tjesnac gilt nach derselben Verordnung innerhalb von 300 m v
 
 #### Sperrbereich südlich Rt Podvara
 
-Die Durchfahrt im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) für Fahrzeuge über 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge verboten (Stand 2024). Sportboote betrifft die Regel nicht; für große Yachten gilt die Lotsenpflicht der Verordnung (oben).
+Die Durchfahrt im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) für Fahrzeuge ab 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge verboten (Stand 2024). Sportboote betrifft die Regel nicht; für große Yachten gilt die Lotsenpflicht der Verordnung (oben).
 
 ### Otočić Ostarije
 

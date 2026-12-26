@@ -43,4 +43,4 @@ Größere Schiffe ankern etwa 0,7 sm NW der Kirchturmspitze von Pag auf 18 bis 2
 
 Die kleine Stadt Pag liegt im Südteil der Bucht, 2,3 sm SSW von Rt Kristofor. Ihr Hafen hat 4 m Wassertiefe und wird von kleinen Frachtschiffen und Fähren genutzt; das Hafenfeuer bei Rt Golija zeigt Fl(2)R 5 s. Die Westseite der Stadt ist mit einem Kai eingefasst, zu dem eine bezeichnete Rinne von 50 m Breite und 4,3 m Tiefe führt. In dieser Rinne läuft beträchtlicher Gezeitenstrom, zeitweise bis 4 kn. Südöstlich der Stadt füllt eine 3 sm lange Saline das Tal; eine Brücke führt darüber.
 
-Der Hafen hört UKW-Kanal 10 und 16 ab (Stand 2024). Ausländische Fahrzeuge über 500 BRZ nehmen vor Rt Kristofor nach Voranmeldung einen Lotsen.
+Der Hafen hört UKW-Kanal 10 und 16 ab (Stand 2024). Ausländische Fahrzeuge ab 500 BRZ nehmen vor Rt Kristofor nach Voranmeldung einen Lotsen.

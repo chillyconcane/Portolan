@@ -45,7 +45,7 @@ Vom hohen Velebit fallen Borafallböen mit großer Gewalt in den Kanal; an der N
 
 #### Brücke und Lotsen
 
-Die Paška-Brücke über die Ljubačka vrata am Südostende der Insel hat 35 m lichte Höhe (2.2). Für ausländische Fahrzeuge über 500 BRZ (Bruttoraumzahl) besteht im Paški zaljev und in den Ljubačka vrata Lotsenpflicht (Stand 2024).
+Die Paška-Brücke über die Ljubačka vrata am Südostende der Insel hat 35 m lichte Höhe (2.2). Für ausländische Fahrzeuge ab 500 BRZ (Bruttoraumzahl) besteht im Paški zaljev und in den Ljubačka vrata Lotsenpflicht (Stand 2024).
 
 #### Aquakulturen
 
