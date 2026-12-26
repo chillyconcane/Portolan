@@ -2,11 +2,11 @@
 id: sec-01-02-grundlage-und-stand
 number: '1.2'
 title: Grundlage und Stand
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.2 Grundlage und Stand

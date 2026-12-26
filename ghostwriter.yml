@@ -89,7 +89,7 @@ structure:
     public: true
     title: Zum Gebrauch des Buchs
     path: chapters/01-zum-gebrauch-des-buchs
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -163,7 +163,7 @@ structure:
     public: true
     title: Betonnung, Karten, Wetterberichte und Funk
     path: chapters/04-betonnung-karten-wetterberichte-und-funk
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-betonnung
       public: false
@@ -185,7 +185,7 @@ structure:
     public: true
     title: Formalitäten in der Türkei und Grenze zu Griechenland
     path: chapters/05-formalitaeten-in-der-tuerkei-und-grenze-zu-griechenland
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-einreise-in-die-tuerkei
       public: false
@@ -211,7 +211,7 @@ structure:
     public: true
     title: Sperr- und Schutzgebiete
     path: chapters/06-sperr-und-schutzgebiete
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-militaerische-sperr-und-warngebiete
       public: false

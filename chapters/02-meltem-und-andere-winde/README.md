@@ -12,10 +12,10 @@ Die Windverhältnisse im Revier so beschreiben, dass der Skipper Tagesetappen da
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Der Sommerwind aus Norden | `revision` |
-| 2.2 | Land- und Seewind | `revision` |
-| 2.3 | Der Norden vor den Dardanellen | `revision` |
-| 2.4 | Winter | `revision` |
+| 2.1 | Der Sommerwind aus Norden | `approved` |
+| 2.2 | Land- und Seewind | `approved` |
+| 2.3 | Der Norden vor den Dardanellen | `approved` |
+| 2.4 | Winter | `approved` |
 
 ## Kapitelstatus
 

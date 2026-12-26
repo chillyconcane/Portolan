@@ -12,15 +12,15 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper die 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Betonnung | `revision` |
-| 4.2 | Verkehrstrennung vor den Dardanellen | `revision` |
-| 4.3 | Seekarten | `revision` |
-| 4.4 | Wetterberichte und Funk | `revision` |
+| 4.1 | Betonnung | `approved` |
+| 4.2 | Verkehrstrennung vor den Dardanellen | `approved` |
+| 4.3 | Seekarten | `approved` |
+| 4.4 | Wetterberichte und Funk | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.

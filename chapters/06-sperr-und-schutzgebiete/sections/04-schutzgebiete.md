@@ -2,11 +2,11 @@
 id: sec-06-04-schutzgebiete
 number: '6.4'
 title: Schutzgebiete
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.4 Schutzgebiete

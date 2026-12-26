@@ -2,11 +2,11 @@
 id: sec-04-04-wetterberichte-und-funk
 number: '4.4'
 title: Wetterberichte und Funk
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.4 Wetterberichte und Funk
