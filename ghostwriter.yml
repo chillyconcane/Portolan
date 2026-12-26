@@ -131,7 +131,7 @@ structure:
     public: true
     title: Haifa, Akko und die Küste bis Rosch haNikra
     path: chapters/04-haifa-akko-und-die-kueste-bis-rosch-hanikra
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
