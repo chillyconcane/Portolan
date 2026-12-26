@@ -29,4 +29,4 @@ Für ausländische Privatfahrzeuge sieht die türkische Seetourismus-Verordnung 
 
 Das Dokument ist von der Einreise der Personen und von der Zollbehandlung des Fahrzeugs zu unterscheiden. Es belegt nicht, dass die Crew einreisen darf, und es ersetzt keine Zollanmeldung. Ebenso wenig sagt eine erteilte Erlaubnis, dass die geplante Route tatsächlich befahren werden kann; Verkehrslage, Wetter und Sperrungen können die Durchfahrt verzögern.
 
-Die genauen Voraussetzungen, die Gültigkeitsdauer, die einzutragenden Häfen und die Gebühren sind an der aktuellen Fassung der Verordnung und bei der zuständigen Hafenbehörde zu prüfen.
+Die Angaben beruhen auf dem Stand 12/2026; der Wortlaut der aktuellen Fassung der Verordnung ist nicht belegt. Die genauen Voraussetzungen, die Gültigkeitsdauer, die einzutragenden Häfen und die Gebühren sind an der aktuellen Fassung der Verordnung und bei der zuständigen Hafenbehörde zu prüfen.

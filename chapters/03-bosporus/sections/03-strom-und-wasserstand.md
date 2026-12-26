@@ -27,7 +27,7 @@ VTS-Leitfaden 2020, Abschnitte 7.4 und 7.7; Durchführungsanweisung 2025, Artike
 
 ## Manuskript
 
-Im Bosporus ist die Strömung das bestimmende Element der Durchfahrt. Die vorherrschende Richtung verläuft von Norden nach Süden, also vom Schwarzen Meer in das Marmarameer. Die Verkehrszentrale misst die Strömung und gibt sie an die Fahrzeuge weiter. Bei einer Strömung von mehr als 4 Knoten warten große, tiefgehende und gefährliche Ladung führende Fahrzeuge mit einer Manövriergeschwindigkeit von 10 Knoten oder weniger auf günstigere Bedingungen. Zwischen 6 und 7 Knoten wird der Verkehr auf eine Richtung beschränkt; ab 7 Knoten wird er in beide Richtungen ausgesetzt.
+Im Bosporus ist die Strömung das bestimmende Element der Durchfahrt. Die vorherrschende Richtung verläuft von Norden nach Süden, also vom Schwarzen Meer in das Marmarameer. Die Verkehrszentrale misst die Strömung und gibt sie an die Fahrzeuge weiter. Es gelten dieselben Stufen wie in den Dardanellen (2.3): Ab einer Strömung von 4 Knoten werden Fahrzeuge mit gefährlicher Ladung sowie große und tiefgehende Fahrzeuge mit geringer Manövriergeschwindigkeit nicht in die Meerenge aufgenommen und warten auf günstigere Bedingungen. Zwischen 6 und 7 Knoten wird der Verkehr auf eine Richtung beschränkt; ab 7 Knoten wird er in beide Richtungen ausgesetzt.
 
 Starker Lodos kann Gegen- und Wechselströmungen erzeugen. Diese Orkoz genannten Strömungen sind in der Verkehrsregelung berücksichtigt und können die Durchfahrt auch bei sonst günstigen Bedingungen erschweren.
 

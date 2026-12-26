@@ -30,5 +30,3 @@ Für die Durchfahrt und die Abfertigung fallen Gebühren an. Die Segelplanmeldun
 Für die Durchfahrt durch die Meerengen sind Sanitätskontrollen nach der Montreux-Konvention von 1936 vorgesehen. Für Yachten, die in einem Hafen ein- oder ausreisen, gelten die Gesundheitsformalitäten des Grenzhafens. Aktuelle Anforderungen, etwa zu Impfungen oder Gesundheitserklärungen, sind vor der Reise zu prüfen.
 
 Zoll- und Einfuhrbestimmungen für das Schiff und seine Ausrüstung sind von den Personenformalitäten getrennt. Die vorübergehende Einfuhr, die Behandlung von Bordvorräten und die Rückausreise richten sich nach den türkischen Zollvorschriften. Pauschale Beträge oder Fristen werden in diesem Band nicht genannt, solange sie nicht an einer aktuellen amtlichen Quelle belegt sind.
-
-Angaben ohne Gewähr.

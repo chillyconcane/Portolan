@@ -36,5 +36,3 @@ Bei der Einreise wird die Yacht von den Zollbehörden im Pass des Eigentümers o
 Die Türkei ist nicht Mitglied der Europäischen Union. Schengen-, EU- und Zollregeln sind nicht ohne Weiteres übertragbar. Visum-, Zoll- und Gesundheitsbestimmungen richten sich nach Staatsangehörigkeit, Flagge und Reiseverlauf. Vor der Einreise sind die aktuellen Bestimmungen der zuständigen Stellen zu prüfen.
 
 In den Häfen des Marmarameers gilt für ausländische Fahrzeuge, die nach der Durchfahrt durch eine der Meerengen einen Hafen anlaufen, eine Lotsenpflicht; in den einzelnen Häfen meist ab 500 BRZ (Bruttoraumzahl, Stand 2026). Die Regel ist für die Berufsschifffahrt geschrieben. Ob und wie sie eine Yacht betrifft, ist vor dem Einlaufen mit der Hafenbehörde oder einem Agenten zu klären.
-
-Angaben ohne Gewähr.
