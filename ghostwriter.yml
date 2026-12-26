@@ -4,7 +4,7 @@ project:
   title_short: Die Südwestküste
   working_title: Die Südwestküste
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Südwestküste Korsikas vom Golfe de Valinco bis Cargèse: Campomoro, Porto Pollo, Propriano, der Golf und Hafen von Ajaccio, die Îles Sanguinaires und die Golfe de Lava und de Sagone, mit Feuern, Ankerplätzen und Hafenregeln.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
