@@ -28,10 +28,10 @@ Zwischen Aschdod und Tel Aviv ist die Küste niedrig, mit Feldern und Weideland;
 
 ### Tel Aviv
 
-Tel Aviv und Jaffa (Yafo) sind zu einer Stadt zusammengewachsen. Seit Aschdod in Betrieb ist, ist der Hafen von Tel Aviv für die Handelsschifffahrt geschlossen. Vor dem Nordende der Stadt liegen zwei Tankerliegeplätze aus mehreren Festmachetonnen, über Leitungen mit dem Land verbunden, dazu ein kleines Leichterbecken und eine Marina; deren Wellenbrecher zeigt Fl(2) G 20s, der Wellenbrecher am Kraftwerk Fl(2) R 5s (Stand 2025). Die Marina ist nach Seglerberichten kein Einklarierungshafen; Besucher aus dem Ausland klarieren in Herzlia ein.
+Tel Aviv und Jaffa (Yafo) sind zu einer Stadt zusammengewachsen. Seit Aschdod in Betrieb ist, ist der Hafen von Tel Aviv für die Handelsschifffahrt geschlossen. Vor dem Nordende der Stadt liegen zwei Tankerliegeplätze aus mehreren Festmachetonnen, über Leitungen mit dem Land verbunden, dazu ein kleines Leichterbecken und eine Marina; deren Wellenbrecher zeigt Fl(2)G 20 s, der Wellenbrecher am Kraftwerk Fl(2)R 5 s (Stand 2025). Die Marina ist nach Seglerberichten kein Einklarierungshafen; Besucher aus dem Ausland klarieren in Herzlia ein.
 
 Vor der Stadtmitte liegt ein Gebiet mit Anker- und Fischereiverbot, das bis 10 sm seewärts reicht. Dicht nördlich des Nordendes, am Flughafen, liegt ein Gebiet mit Fahrverbot bis 0,7 sm vor der Küste. Auf den Reeden vor dem Nord- und dem Südende der Stadt ist auf 12 bis 18 m Platz genug zum Ankern; beide sind offen.
 
 ### Jaffa
 
-Vor dem Südende der Stadt liegt ein ausgedehnter Hafen für Kleinfahrzeuge und Yachten. Der Wellenbrecherkopf von Jaffa zeigt Fl G 4s, eine Richtfeuerlinie aus zwei festen roten Feuern führt in 129° hinein, und die Felsgruppe Andromeda ist mit einem gelben Funkelfeuer bezeichnet (Stand 2025).
+Vor dem Südende der Stadt liegt ein ausgedehnter Hafen für Kleinfahrzeuge und Yachten. Der Wellenbrecherkopf von Jaffa zeigt Fl G 4 s, eine Richtfeuerlinie aus zwei festen roten Feuern führt in 129° hinein, und die Felsgruppe Andromeda ist mit einem gelben Funkelfeuer bezeichnet (Stand 2025).

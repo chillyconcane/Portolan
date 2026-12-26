@@ -28,7 +28,7 @@ Die Bucht von Haifa öffnet sich zwischen Kap Karmel und Akko, 6,5 sm nordöstli
 
 ### Akko
 
-Die alte Stadt steht auf einer kleinen, von Befestigungen umgebenen Halbinsel. Das Feuer an der Südwestseite der Befestigung steht auf einem 10 m hohen Bauwerk: Fl(2) W 7s, Feuerhöhe 16 m, Tragweite 10 sm (Stand 2025). Ein 49 m hohes Minarett mit grüner Spitze 0,3 sm nordnordöstlich des Feuers und ein Uhrturm im Südwestteil der Stadt sind gute Marken. Dicht östlich der Stadt liegt ein kleiner Hafen für Kleinfahrzeuge hinter einem Wellenbrecher, dessen Kopf Q(3) R 5s zeigt; der 7 m hohe Manara-Felsen 0,3 sm östlich des Feuers trägt Q(3) G 5s (Stand 2025).
+Die alte Stadt steht auf einer kleinen, von Befestigungen umgebenen Halbinsel. Das Feuer an der Südwestseite der Befestigung steht auf einem 10 m hohen Bauwerk: Fl(2)W 7 s, Feuerhöhe 16 m, Tragweite 10 sm (Stand 2025). Ein 49 m hohes Minarett mit grüner Spitze 0,3 sm nordnordöstlich des Feuers und ein Uhrturm im Südwestteil der Stadt sind gute Marken. Dicht östlich der Stadt liegt ein kleiner Hafen für Kleinfahrzeuge hinter einem Wellenbrecher, dessen Kopf Q(3)R 5 s zeigt; der 7 m hohe Manara-Felsen 0,3 sm östlich des Feuers trägt Q(3)G 5 s (Stand 2025).
 
 Vor Akko liegen mehrere Riffe: Vernon Reefs mit mindestens 6 m rund 1,1 sm westnordwestlich, Talbot Reefs mit 8 m 1,6 sm südwestlich, Akko Ledge mit 4,9 bis 8,8 m bis 1,2 sm südsüdwestlich und Foxhound Reefs mit 8,2 m 1,4 sm südsüdwestlich des Südendes von Akko Ledge. 1,1 sm südlich der Stadt liegt ein Chemieterminal an einer Leitung, um das Ankern und Fischen verboten ist.
 
