@@ -73,3 +73,39 @@ checks:
     sec-05-01-ueberblick: sha256:9d8ae0abe06f8f95
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:00'
+  commit: 73a1e0ab389f9f9b7ea2f548fa2b5210f6f1a5e2
+  digests:
+    mat-vorwort: sha256:a0797a3e8cd5a0a3
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:00'
+  commit: 73a1e0ab389f9f9b7ea2f548fa2b5210f6f1a5e2
+  digests:
+    mat-vorwort: sha256:a0797a3e8cd5a0a3
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:00'
+  commit: 73a1e0ab389f9f9b7ea2f548fa2b5210f6f1a5e2
+  digests:
+    mat-vorwort: sha256:a0797a3e8cd5a0a3
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
