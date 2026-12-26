@@ -157,3 +157,39 @@ checks:
     sec-04-02-les-moines-und-die-kueste-nach-nordwesten: sha256:76b218d0b69cedf6
   report: editorial/lektorat-nachpruefung-q24-2026-12-24.md
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:03'
+  commit: 2a64a9893d77be8b184c1f5e5957e71f405d1c3e
+  digests:
+    mat-vorwort: sha256:dd1a242fb16fddb4
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-008
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:03'
+  commit: 2a64a9893d77be8b184c1f5e5957e71f405d1c3e
+  digests:
+    mat-vorwort: sha256:dd1a242fb16fddb4
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-009
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:03'
+  commit: 2a64a9893d77be8b184c1f5e5957e71f405d1c3e
+  digests:
+    mat-vorwort: sha256:dd1a242fb16fddb4
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
