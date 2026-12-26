@@ -2,11 +2,11 @@
 id: sec-03-02-el-alamein-und-die-oelterminals
 number: '3.2'
 title: El Alamein und die Ölterminals
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 El Alamein und die Ölterminals
 

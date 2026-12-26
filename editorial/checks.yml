@@ -1,0 +1,66 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-el-alamein-und-die-oelterminals
+  - sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
+  - sec-04-03-ergaenzende-amtliche-einordnung
+  date: '2026-12-26'
+  result: passed
+  time: '17:01'
+  commit: 786e72730a11d603aff0d9165386362468d6e94c
+  digests:
+    sec-02-01-ueberblick: sha256:3fc200a713b62619
+    sec-03-01-ueberblick: sha256:66103eb2f96e4a25
+    sec-03-02-el-alamein-und-die-oelterminals: sha256:6939d401b8646a2a
+    sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen: sha256:9c9a9b65a7618ab5
+    sec-04-03-ergaenzende-amtliche-einordnung: sha256:d98a4b2c8269126d
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-el-alamein-und-die-oelterminals
+  - sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
+  - sec-04-03-ergaenzende-amtliche-einordnung
+  date: '2026-12-26'
+  result: passed
+  time: '17:01'
+  commit: 786e72730a11d603aff0d9165386362468d6e94c
+  digests:
+    sec-02-01-ueberblick: sha256:3fc200a713b62619
+    sec-03-01-ueberblick: sha256:66103eb2f96e4a25
+    sec-03-02-el-alamein-und-die-oelterminals: sha256:6939d401b8646a2a
+    sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen: sha256:9c9a9b65a7618ab5
+    sec-04-03-ergaenzende-amtliche-einordnung: sha256:d98a4b2c8269126d
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-03-02-el-alamein-und-die-oelterminals
+  - sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen
+  - sec-04-03-ergaenzende-amtliche-einordnung
+  date: '2026-12-26'
+  result: passed
+  time: '17:01'
+  commit: 786e72730a11d603aff0d9165386362468d6e94c
+  digests:
+    sec-02-01-ueberblick: sha256:3fc200a713b62619
+    sec-03-01-ueberblick: sha256:66103eb2f96e4a25
+    sec-03-02-el-alamein-und-die-oelterminals: sha256:6939d401b8646a2a
+    sec-04-02-wind-wasserstand-und-ansteuerungsgrenzen: sha256:9c9a9b65a7618ab5
+    sec-04-03-ergaenzende-amtliche-einordnung: sha256:d98a4b2c8269126d
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

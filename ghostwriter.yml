@@ -117,7 +117,7 @@ structure:
     public: true
     title: El Alamein und die Küste bis Alexandria
     path: chapters/03-el-alamein-und-die-kueste-bis-alexandria
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
