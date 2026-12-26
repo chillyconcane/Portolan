@@ -2,11 +2,11 @@
 id: sec-03-01-porto-di-lido
 number: '3.1'
 title: Porto di Lido
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 3.1 Porto di Lido
@@ -28,6 +28,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.10, S. 457–462; Feuer Pub. 113 (Nov. 2025) Nr. 11516 (L.Fl.(2)W. 12s, 26 m, 15 sm, Bauwerk 25 m), 11520, 11524, 11528. Der Bandauszug ordnete dem Abschnitt kein Feuer zu; Nummern aus der Gesamtliste nachgeschlagen. Satz zu den Bauarbeiten 2008/2010 gestrichen; MOSE und Sportbootregeln als Befund (Nachlauf). Marker entfernt. Keine Freigabe.
 
 **Befunde geschlossen 24.12.2026 (#1315, E11/E12):** b-003: Küstenwarnung IT-70CB4073 (12./13.11.2026: Durchfahrt Lido, Malamocco, Chioggia verboten, 500 m Abstand) nach sealagom.com; Ordinanza 10/2023 Capitaneria di porto Venezia nach velaveneta.it (15.07.2025); Schleuse Malamocco für große Schiffe, Schleusen Lido und Chioggia für Fischer- und Sportboote nach Sky TG24. Verbleibende Lücken stehen als „nicht belegt“ im Text. Stufe gering. Keine Freigabe durch diesen Eintrag.
+**Nachlauf 26.12.2026 (#1315, b-003):** Verordnung 104/2020 der Capitaneria di porto Venezia vom 07.03.2020 im amtlichen PDF gelesen (Art. 1–5): Die in den Anlagen bezeichneten Wasserflächen sind während des Hochfahrens für Fahrzeuge jeder Art gesperrt, ausgenommen Küstenwache, Polizei, Rettungsdienst, Auxiliary-Küstenwache, technisch-nautischer Dienst und die Sicherungsboote nach Art. 2; Schiffe passieren die Einfahrt vor den letzten 60 Minuten vor dem Hochfahren; im Kanal hinter der künstlichen Insel gilt die kleinste Steuergeschwindigkeit; Bekanntgabe als Gefahrenmeldung, Nachricht an die Seefahrer und über UKW 13/16; Bußgeld nach Art. 53 Abs. 4 D.Lgs. 171/2005. Kleine Schleuse im Schutzhafen Treporti nach den Betreiberseiten des MOSE (Provveditorato, Konzessionär Consorzio Venezia Nuova). Gestrichen: „500 m Abstand zu den Toren“ (nur Küstenwarnung über sealagom.com, in Verordnung und Betreiberseiten nicht genannt, Anlagen nicht lesbar) und die Nummer 10/2023 (Handelspresse; im Ordinanzenregister der Guardia Costiera nicht auffindbar, dort nur 104/2020 zum Thema). Abschnitt für die Änderung geöffnet, Abschluss durch Peter.
+
 
 ## Manuskript
 
@@ -53,4 +55,6 @@ Es gelten dieselben Einlaufregeln wie für Malamocco (Abschnitt 4.2): Innerhalb 
 - Dicht nordöstlich der befeuerten Bake etwa 0,8 sm nordwestlich des Südwellenbrecherkopfs liegt ein Wrack mit 13,7 m Wassertiefe, etwa 0,6 sm nordwestlich des Kopfs ein weiteres mit 10,1 m.
 - Im Hafen und in den Kanälen fahren viele Fähren.
 
-Bei Hochwasser schließen die Sperrwerke des MOSE die Einfahrt. Während der Schließung ist die Durchfahrt verboten, und zu den Toren ist 500 m Abstand zu halten; die Schließungen werden als Küstenwarnung bekanntgegeben (Stand November 2026). Die Sicherheitsregeln für den Betrieb setzt die Capitaneria di porto Venezia (Verordnung 10/2023). Für Fischer- und Sportboote ist an der Einfahrt eine Schleuse gebaut; ob sie während einer Schließung für Yachten in Betrieb ist, ist nicht belegt. Die Geschwindigkeitsgrenzen für Sportboote stehen in den Abschnitten 3.2 und 4.3.
+#### Sperrwerk MOSE
+
+Bei Hochwasser fahren beide Barrieren aus, die am Treporti und die an San Nicolò. Während dieser Zeit gilt die Verordnung 104/2020 der Capitaneria di porto Venezia. Sie sperrt die in ihren Anlagen bezeichneten Wasserflächen an der Einfahrt für Fahrzeuge jeder Art, auch zum Anhalten und Ankern; ausgenommen sind nur Fahrzeuge von Küstenwache, Polizei und Rettungsdienst, der Auxiliary-Küstenwache und des technisch-nautischen Dienstes sowie die Sicherungsboote des Betreibers. Schiffe müssen die Einfahrt vor den letzten 60 Minuten vor dem Hochfahren passieren. Am Nordufer liegt im Schutzhafen von Treporti eine kleine Schleuse, durch die Boote und Rettungsfahrzeuge bei ausgefahrenen Toren zwischen den beiden Becken wechseln. Im Kanal hinter der künstlichen Insel gilt die kleinste Steuergeschwindigkeit. Die Geschwindigkeitsgrenzen für Sportboote stehen in den Abschnitten 3.2 und 4.3.

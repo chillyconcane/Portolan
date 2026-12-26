@@ -2,11 +2,11 @@
 id: sec-02-01-porto-di-chioggia
 number: '2.1'
 title: Porto di Chioggia
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 2.1 Porto di Chioggia
@@ -30,6 +30,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.8, S. 455–456; Feuer Pub. 113 (Nov. 2025) Nr. 11452 (L.Fl.(2)W. 10s, 20 m, 15 sm), 11460, 11464. Der Satz zu den Bauarbeiten 2008 und der QUELLE-PRÜFEN-Vermerk sind entfernt; Sportboothäfen, MOSE und Hafenregeln als Befund (Nachlauf). Marker entfernt. Keine Freigabe.
 
 **Ergänzung Liegeplätze 24.12.2026 (#1639, L-03):** Darsena Mosella nach darsenamosella.it (300 Plätze, bis 40 m, sieben Stege, Slip 5 t) und Yachtdigest (Anfahrt um Forte San Felice, Tiefen 2–3,5 m; dort abweichend 220 Plätze). Marina di Chioggia nach marinadichioggia.com (200 Plätze, bis 15 m, 1.800 m Kai, Kran 60 t). Darsena Le Saline UKW 9 nach Mondo Barca Market, Speciale Porti 2017. 7 km/h Canale di Sottomarina nach Ordinanza 09/2002 Art. 8 (archeosub.it, Abschrift). MOSE: Küstenwarnung IT-70CB4073 (12./13.11.2026, 500 m Abstand) nach sealagom.com; Ordinanze 10/2023 Venezia und 01/2023 Chioggia nach velaveneta.it (15.07.2025); Schleusen in Chioggia und Lido nach Sky TG24. Befund b-003 für 2.1 damit teilweise belegt. Stufe gering. Keine Freigabe.
+**Nachlauf 26.12.2026 (#1315, b-003):** Doppelte Schleuse im Schutzhafen Ca' Roman (zwei Becken, seeseitig 8 ha und lagunenseitig 4 ha; zwei Kammern 134 m lang, 16 m tief; Spitzen über 100 Fahrzeuge in der Stunde) nach den Betreiberseiten des MOSE (Provveditorato, Konzessionär Consorzio Venezia Nuova). Die Angaben zu den Schleusen für Fischer- und Sportboote stammten bisher aus Sky TG24 und sind damit ersetzt. Gestrichen: „500 m Abstand zu den Toren“ (nur Küstenwarnung) und die Nummer 01/2023 der Capitaneria di porto di Chioggia (Handelspresse; im Ordinanzenregister nicht auffindbar). Die Verordnung 104/2020 der Capitaneria di porto Venezia gilt für den Hafen Venedig, nicht für Chioggia; deshalb hier nicht übernommen. Offen bleibt, ob Sportboote die Schleuse bei einer Schließung benutzen dürfen. Abschnitt für die Änderung geöffnet, Abschluss durch Peter.
+
 
 ## Manuskript
 
@@ -63,4 +65,4 @@ Die Marina di Chioggia hat 200 Plätze für Motorboote bis 15 m an 1.800 m Kai, 
 
 In der Lagune gelten die Geschwindigkeitsgrenzen aus Abschnitt 4.3. Für den Canale di Sottomarina (Lusenzo) südlich der Lagunenbrücke setzte eine Verordnung von 2002 höchstens 7 km/h fest; ob dieser Wert heute noch gilt, ist nicht belegt.
 
-Bei Hochwasser schließen die Sperrwerke des MOSE auch die Einfahrt von Chioggia. Während der Schließung ist die Durchfahrt verboten, und zu den Toren ist 500 m Abstand zu halten; die Schließungen werden als Küstenwarnung bekanntgegeben (Stand November 2026). Die Sicherheitsregeln für den Betrieb setzt die Capitaneria di porto Chioggia (Verordnung 01/2023). Für Fischer- und Sportboote ist an der Einfahrt eine Schleuse gebaut; ob sie während einer Schließung für Yachten in Betrieb ist, ist nicht belegt.
+Bei Hochwasser schließen die Sperrwerke des MOSE auch die Einfahrt von Chioggia; die Durchfahrt ist dann gesperrt, und die Schließungen werden als Küstenwarnung bekanntgegeben (Stand November 2026). Am Nordufer liegt der Schutzhafen von Ca' Roman mit zwei Becken, seeseitig 8 ha und lagunenseitig 4 ha; beide verbindet eine doppelte Schleuse. Die beiden Kammern sind 134 m lang und 16 m tief; sie sind auf den dichten Verkehr der Fischerboote ausgelegt, der in Spitzen über 100 Fahrzeuge in der Stunde erreicht. Die Sicherheitsregeln für den Betrieb setzt die Capitaneria di porto di Chioggia mit eigenen Verordnungen (Stand Dezember 2026). Ob Sportboote die Schleuse bei einer Schließung benutzen dürfen, ist nicht belegt.

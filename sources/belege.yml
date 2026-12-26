@@ -193,3 +193,50 @@ belege:
   sections:
   - sec-03-02-kanaele-zur-stadt
   use: image
+- id: bel-0018
+  src: src-gc-venezia-ord-104-2020
+  claim: Während des Hochfahrens der MOSE-Barrieren sind die in den Anlagen bezeichneten Wasserflächen für Fahrzeuge
+    jeder Art gesperrt, ausgenommen Küstenwache, Polizei, Rettungsdienst, Auxiliary-Küstenwache, technisch-nautischer
+    Dienst und die Sicherungsboote nach Art. 2; Schiffe passieren die Einfahrt vor den letzten 60 Minuten vor dem
+    Hochfahren; die Schleuse an der Einfahrt Malamocco ist nach dieser Fassung für die Schifffahrt gesperrt (die
+    Verordnung beschreibt den Zustand von 2020, „già chiusa sul lato laguna“); im Kanal hinter der künstlichen
+    Insel gilt die kleinste Steuergeschwindigkeit; Hochfahren und Absenken werden als Gefahrenmeldung, Nachricht an die
+    Seefahrer und über UKW 13/16 bekanntgegeben; Verstöße von Sportfahrzeugen nach Art. 53 Abs. 4 D.Lgs. 171/2005.
+  locator: Art. 1, 2, 4 und 5; PDF-S. 2–4
+  certainty: confirmed
+  sections:
+  - sec-03-01-porto-di-lido
+  - sec-04-02-porto-di-malamocco
+  use: paraphrase
+- id: bel-0019
+  src: src-mosevenezia-bocche
+  claim: Am Nordufer der Einfahrt Lido liegt im Schutzhafen von Treporti eine kleine Schleuse für Boote und Rettungsfahrzeuge;
+    die Schleuse an der Einfahrt Malamocco nimmt Schiffe bis 280 m Länge, 39 m Breite und 12 m Tiefgang auf (Kammer
+    380 m × 50 m); der Schutzhafen von Ca' Roman bei Chioggia hat zwei Becken von 8 und 4 ha, verbunden durch eine
+    doppelte Schleuse mit zwei Kammern von 134 m Länge und 16 m Tiefe.
+  locator: Seiten Bocca di Lido (Kanäle Treporti und San Nicolò), Bocca di Malamocco (Conca di navigazione), Bocca
+    di Chioggia (Porto rifugio con la doppia conca di navigazione)
+  certainty: confirmed
+  sections:
+  - sec-02-01-porto-di-chioggia
+  - sec-03-01-porto-di-lido
+  - sec-04-02-porto-di-malamocco
+  use: paraphrase
+- id: bel-0020
+  src: src-autorita-laguna-operativita-mose
+  claim: Die Autorità per la Laguna di Venezia veröffentlicht den Betriebszustand der vier Barrieren und die Liste
+    der Schließungen; für die Saison 2025/2026 sind 49 Schließungen verzeichnet (Stand 22.12.2026).
+  locator: Tabellen „Bocche di porto / Barriere / Stato“ und „Sintesi del Passato“ sowie Liste der Schließungen
+  certainty: confirmed
+  sections:
+  - sec-04-02-porto-di-malamocco
+  use: paraphrase
+- id: bel-0021
+  src: src-velaveneta-semafori-2026-05-15
+  claim: Der Semaforo-Dienst des MOSE im Netz ist mit dem Ende des Kommissariats eingestellt; die Fachpresse erwartet
+    seine Wiederaufnahme durch die neue Autorität.
+  locator: Artikel vom 15.05.2026, Absätze 1–4
+  certainty: likely
+  sections:
+  - sec-04-02-porto-di-malamocco
+  use: paraphrase

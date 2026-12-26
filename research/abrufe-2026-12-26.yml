@@ -1,0 +1,35 @@
+abrufe:
+- id: abr-2026-12-26-01
+  quelle: src-gc-venezia-ord-104-2020
+  url: https://www.guardiacostiera.gov.it/portale/documents/49535/0/Ord+104+2020.pdf/a6ee0be9-5d9d-e26c-0c21-614776e6a4e8
+  abgerufen: '2026-12-26T05:08:00Z'
+  http: 200
+  inhalt: application/pdf, 5 Seiten, 1.258.211 Byte
+  sha256: 32ff85ad6dbe99da177281b5c33bba7b1bb947c33a3485232bf106e1149980ea
+  ausgewertet: Art. 1 bis 5 vollständig; Anlagen (Pläne) nicht ausgewertet
+- id: abr-2026-12-26-02
+  quelle: src-mosevenezia-bocche
+  url: https://mosevenezia.eu/bocca-di-lido/
+  abgerufen: '2026-12-26T05:07:00Z'
+  http: 200
+  ausgewertet: Abschnitte zur Konfiguration und zu den Schutzhäfen; ebenso die Seiten Bocca di Malamocco und
+    Bocca di Chioggia
+- id: abr-2026-12-26-03
+  quelle: src-autorita-laguna-operativita-mose
+  url: https://www.autoritalaguna.it/operativita-m-o-s-e/
+  abgerufen: '2026-12-26T05:07:00Z'
+  http: 200
+  ausgewertet: Zustandstabelle der vier Barrieren, Schließungszahlen, Schließungsliste bis 22.12.2026
+- id: abr-2026-12-26-04
+  quelle: src-velaveneta-semafori-2026-05-15
+  url: https://www.velaveneta.it/2026/05/15/semafori-mose-offline-sempre-piu-urgente-il-ritorno-del-servizio-informativo-per-la-navigazione-in-laguna/
+  abgerufen: '2026-12-26T05:09:00Z'
+  http: 200
+  ausgewertet: Meldung zur Einstellung des Semaforo-Dienstes; ergänzende Quelle
+- id: abr-2026-12-26-05
+  quelle: Ordinanzenregister der Guardia Costiera (Suche)
+  url: https://www.guardiacostiera.gov.it/portale/ordinanze/elenco?keyword=MOSE
+  abgerufen: '2026-12-26T05:10:00Z'
+  http: 200
+  ausgewertet: Treffer „MOSE“ (3), „barriere Mo.S.E.“ (33), „sollevamento“ (2); Verordnung 10/2023 und 01/2023
+    nicht gefunden, negativer Befund
