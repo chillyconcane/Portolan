@@ -69,3 +69,10 @@ entries:
   by: chat
   commit: d8323fbd9f3e5d58adfdcc6c30741c2b9d2937f2
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-26T16:46:00+00:00'
+  by: chat
+  commit: b04f1bfa67f22b01554ef4744bcfa9f72ecf25ba
+  note: content_sha256=ce1bb2c5e13d820521bf5416b666bfaee499a53e95e0aa7f6c8377379d5acbb5
