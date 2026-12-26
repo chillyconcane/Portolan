@@ -35,6 +35,6 @@ Besondere Aufmerksamkeit verlangen Raʾs al-Ḥikma, die Zufahrten von Alexandri
 
 Für den Nordsinai galt am 7. Dezember 2026 eine deutsche Reisewarnung. Deren landseitige Gebietsbezeichnung definiert keine seewärtige Sperrgrenze. Aktuelle nautische Warnungen und behördliche Anweisungen müssen daher zusätzlich vorliegen. Ohne bestätigte aktuelle Seegebietsgrenzen ist eine Passage dort nicht verlässlich zu planen.
 
-Nach dem Planungshandbuch Pub. 140 (Stand 2026) können für die Schifffahrt gesperrte Gebiete bis 25 sm vor die ägyptische Küste reichen; innerhalb von 20 sm kann die Fahrt in einzelnen Gebieten ganz untersagt sein. Zwischen Ufer und 200-m-Linie stehen zahlreiche Bohrlochköpfe, die meisten unbezeichnet, die bis zu 6 m über den Grund aufragen. Zwischen Raʾs al-Burullus und Būr Saʿīd ist mit nicht kartierten Förderplattformen zu rechnen.
+Nach den amtlichen Handbüchern (Stand 2026) können für die Schifffahrt gesperrte Gebiete bis 25 sm vor die ägyptische Küste reichen; innerhalb von 20 sm kann die Fahrt in einzelnen Gebieten ganz untersagt sein. Zwischen Ufer und 200-m-Linie stehen zahlreiche Bohrlochköpfe, die meisten unbezeichnet, die bis zu 6 m über den Grund aufragen. Zwischen Raʾs al-Burullus und Būr Saʿīd ist mit nicht kartierten Förderplattformen zu rechnen.
 
 Amtlich nicht bestätigt, Stand 12/2026: die seewärtigen Grenzen und Anordnungen im Bereich des Nordsinai. Landseitige Reisewarnungen und Abstandsangaben aus Handbüchern ersetzen diese Angaben nicht; aktuelle Warnnachrichten sind vor der Passage einzuholen.

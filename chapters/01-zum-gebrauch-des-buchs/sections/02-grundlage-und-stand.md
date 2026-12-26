@@ -29,7 +29,7 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge a
 
 Die Beschreibungen von Küste, Wind, Strömung und Wasserstand beruhen auf einem nautischen Bearbeitungsstand bis April 2024. Einzelne örtliche Erfahrungswerte können älter sein. Sie beschreiben typische oder beobachtete Verhältnisse, keine Vorhersage für einen bestimmten Reisetag.
 
-Am 15. Dezember 2026 sind die Sperr- und Meldeangaben mit der 17. Auflage von Pub. 132 (berichtigt bis 29. Oktober 2026) und der 18. Auflage von Pub. 140 (berichtigt bis 24. September 2026) abgeglichen. Der Text zu Ägypten, Israel, Libanon und Syrien ist dort fast unverändert; neu sind einzelne Melde-, Lotsen- und Ankerregeln.
+Die Sperr- und Meldeangaben sind mit den amtlichen Handbüchern für das östliche Mittelmeer, berichtigt bis Oktober 2026, abgeglichen. Für Ägypten, Israel, Libanon und Syrien haben sich dabei vor allem einzelne Melde-, Lotsen- und Ankerregeln geändert.
 
 Die Landfallfeuer sind auf den Informationsstand vom 15. November 2025 abgeglichen. In der Tabelle stehen deshalb auch Ausfallhinweise dieses Datums. Ein späterer Wiederbetrieb oder ein neuer Ausfall kann erst durch laufende Berichtigungen festgestellt werden.
 

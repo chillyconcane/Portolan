@@ -29,7 +29,7 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge a
 
 ## Manuskript
 
-Für einen israelischen Hafenanlauf sind die Anweisungen der Marine und des Hafens gesondert von der Einreise der Crew zu behandeln. Für die Ansteuerung bestehen empfohlene Wege und Sicherheitsbeschränkungen. Diese Wege sind keine selbständige Einlaufgenehmigung. Nach Pub. 140 (Stand 2026) benutzen Fahrzeuge in der Annäherung an Israel die in der Seekarte eingetragenen Wege; in den israelischen Hoheitsgewässern gilt höchstens 15 kn.
+Für einen israelischen Hafenanlauf sind die Anweisungen der Marine und des Hafens gesondert von der Einreise der Crew zu behandeln. Für die Ansteuerung bestehen empfohlene Wege und Sicherheitsbeschränkungen. Diese Wege sind keine selbständige Einlaufgenehmigung. Nach den amtlichen Handbüchern (Stand 2026) benutzen Fahrzeuge in der Annäherung an Israel die in der Seekarte eingetragenen Wege; in den israelischen Hoheitsgewässern gilt höchstens 15 kn.
 
 Stand 7. Dezember 2026: Deutsche Staatsangehörige, die nach dem 1. Januar 1928 geboren sind, benötigen für Aufenthalte bis höchstens drei Monate grundsätzlich kein Visum, jedoch eine vorherige elektronische Einreisebestätigung über ETA-IL. Für diese Reisenden muss der Pass mindestens drei Monate über die Reise hinaus gültig sein; bei anderen Einreisekonstellationen grundsätzlich sechs Monate. Besondere persönliche Konstellationen sind gesondert zu prüfen. Damit sind weder die Seeankunft zugelassen noch die Entscheidung bei der Grenzkontrolle vorweggenommen.
 

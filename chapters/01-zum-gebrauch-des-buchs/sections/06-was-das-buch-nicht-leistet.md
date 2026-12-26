@@ -31,4 +31,4 @@ Eine erreichbare Marina ist noch kein zugelassener Grenzübergang. Eine Liegepla
 
 Vor der Festlegung einer Route gehören die Reise- und Sicherheitshinweise des eigenen Außenministeriums, Versicherungsbedingungen und die Möglichkeit einer Umkehr zur Planung. Die Sicherheitseinstufung im Buch bezieht sich auf Deutschland. Für österreichische und schweizerische Staatsangehörige sind die Empfehlungen des jeweiligen Außenministeriums zusätzlich zu prüfen.
 
-Alle Angaben ohne Gewähr. Maßgeblich sind die aktuellen amtlichen Unterlagen und die Anordnungen der zuständigen Stellen. Die Verantwortung für die Schiffsführung bleibt beim Skipper.
+Maßgeblich sind die aktuellen amtlichen Unterlagen und die Anordnungen der zuständigen Stellen. Die Verantwortung für die Schiffsführung bleibt beim Skipper.
