@@ -5,29 +5,29 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: "Die Orte Karaburun und Mordoğan sind nicht beschrieben; belegt ist nur die Nordwestspitze."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Hafen- und Marinaangaben aus Betreiberseiten und Hafenverzeichnissen als Hinweis ergänzt; wo nichts Verlässliches zu finden war (Güzelbahçe, Göztepe, Çandarlı, amtliche Tiefen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11); Tiefe Dalyan Boğazı: Stand 1990 genannt, aktuelle Tiefe nicht belegt.'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-03-urla-iskelesi-und-guelbahce
   art: fakt
   schweregrad: mittel
   befund: "Urla İskele ist nicht beschrieben; Fallböen im Gülbahçe Körfezi sind nur allgemein belegt."
-  richtung: "Seekarte und Ortskenntnis im Nachlauf ergänzen."
-  status: offen
+  richtung: 'Seekarte und Ortskenntnis im Nachlauf ergänzen. Erledigt 26.12.2026 (Q6): Hafen- und Marinaangaben aus Betreiberseiten und Hafenverzeichnissen als Hinweis ergänzt; wo nichts Verlässliches zu finden war (Güzelbahçe, Göztepe, Çandarlı, amtliche Tiefen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11); Tiefe Dalyan Boğazı: Stand 1990 genannt, aktuelle Tiefe nicht belegt.'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-04-izmir
   art: fakt
   schweregrad: mittel
   befund: "Angaben zu Yachtliegeplätzen und Abfertigung in İzmir fehlen."
-  richtung: "Marina und Hafenbehörde im Nachlauf prüfen."
-  status: offen
+  richtung: 'Marina und Hafenbehörde im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Hafen- und Marinaangaben aus Betreiberseiten und Hafenverzeichnissen als Hinweis ergänzt; wo nichts Verlässliches zu finden war (Güzelbahçe, Göztepe, Çandarlı, amtliche Tiefen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11); Tiefe Dalyan Boğazı: Stand 1990 genannt, aktuelle Tiefe nicht belegt.'
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-02-eski-foca-und-yeni-foca
   art: fakt
   schweregrad: mittel
   befund: "Yeni Foça ist nicht beschrieben; Liegeplätze in Eski Foça fehlen."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Hafen- und Marinaangaben aus Betreiberseiten und Hafenverzeichnissen als Hinweis ergänzt; wo nichts Verlässliches zu finden war (Güzelbahçe, Göztepe, Çandarlı, amtliche Tiefen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11); Tiefe Dalyan Boğazı: Stand 1990 genannt, aktuelle Tiefe nicht belegt.'
+  status: entschieden
 - id: b-005
   abschnitt: sec-02-03-aliaga
   art: fakt
@@ -41,8 +41,8 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: "Angaben zu Liegeplätzen und Versorgung in Ayvalık und Cunda fehlen."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  richtung: 'Betreiberangaben mit Stand erheben. Erledigt 26.12.2026 (Q6): Hafen- und Marinaangaben aus Betreiberseiten und Hafenverzeichnissen als Hinweis ergänzt; wo nichts Verlässliches zu finden war (Güzelbahçe, Göztepe, Çandarlı, amtliche Tiefen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11); Tiefe Dalyan Boğazı: Stand 1990 genannt, aktuelle Tiefe nicht belegt.'
+  status: entschieden
 - id: b-007
   abschnitt: book
   art: fakt

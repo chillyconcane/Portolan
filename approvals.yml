@@ -31,3 +31,68 @@ entries:
   by: chat
   commit: 4b6145cddda0921748b966e595e8eb4da05b21d4
   note: content_sha256=767ff376064324f9576600184578f9860dac38c1a65be1ebb149dda3ddeb2f2f
+- kind: section
+  id: sec-01-02-karaburun-und-mordogan
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: content_sha256=bdbc5a1209cd618ce73592ea1c06dd59f7b4b509f961811c862614a715f986d9
+- kind: section
+  id: sec-01-03-urla-iskelesi-und-guelbahce
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: content_sha256=3dd66af770e024cd775b7347cfce031b26d15b40d3258c27bbf78185aa50703b
+- kind: section
+  id: sec-01-04-izmir
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: content_sha256=6448515c62e288214121bfb976344625bb61466c38d9c1a9a470a6a7ec43a7bb
+- kind: section
+  id: sec-02-02-eski-foca-und-yeni-foca
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: content_sha256=8bef2d9d6bc4dd0cf3b3bd46f41031ad9eccb94163b3555f8747450ec1a4368e
+- kind: section
+  id: sec-02-04-candarli
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: content_sha256=bd6dac73871e483913d714516396e63f3dbceb7ddb5eafaa560ffb7f208d1fec
+- kind: section
+  id: sec-02-05-dikili
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: content_sha256=f0928f92b908a70bb10f617d10676d1235dd2ba2d7e4b5ba1eefbbf451760ce7
+- kind: section
+  id: sec-02-06-ayvalik-und-cunda
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: content_sha256=23a04f2f7cf739657470160fc9b6bd890a74682e659ee7d58b175465b8c494a6
+- kind: chapter
+  id: ch-01-karaburun-und-golf-von-izmir
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-foca-candarli-und-ayvalik
+  action: granted
+  at: '2026-12-26T16:58:48+00:00'
+  by: chat
+  commit: f26f730b0ea20e682d3538c25a0fa9bde67d18b6
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
