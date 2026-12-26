@@ -190,3 +190,39 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 Lektorat 25.12.2026 (Opus, Stufe gering), nach Korrekturschleife bestanden
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:41'
+  commit: 471882e2ffe56386f5b80ac307c377955243c270
+  digests:
+    mat-vorwort: sha256:ab92f52b278f0847
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:41'
+  commit: 471882e2ffe56386f5b80ac307c377955243c270
+  digests:
+    mat-vorwort: sha256:ab92f52b278f0847
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:41'
+  commit: 471882e2ffe56386f5b80ac307c377955243c270
+  digests:
+    mat-vorwort: sha256:ab92f52b278f0847
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
