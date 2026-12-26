@@ -12,7 +12,7 @@ Staatsangehörigkeit und Ankunftsroute von Flagge, Ansässigkeit, Nutzung und Ab
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Einreise und Papiere | `revision` |
+| 5.1 | Einreise und Papiere | `approved` |
 | 5.2 | Versicherung | `approved` |
 | 5.3 | Steuern und Abgaben | `approved` |
 | 5.4 | Ankern und Bojenfelder | `approved` |
@@ -20,8 +20,8 @@ Staatsangehörigkeit und Ankunftsroute von Flagge, Ansässigkeit, Nutzung und Ab
 
 ## Kapitelstatus
 
-`review`
+`approved`
 
 ## Kapitelzusammenführung
 
-Vollständiges Sachkapitel des Überblicksbands, überarbeitet und geprüft am 7. Dezember 2026. Offene amtliche Verfahrensnachweise siehe Prüfbericht; kein Abschluss ausgewiesen.
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.
