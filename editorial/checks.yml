@@ -203,3 +203,33 @@ checks:
     sec-06-02-stratoni-und-erzverladung: sha256:0605491a9a25211f
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-008
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: a8bf92d8e346ca29da2429f489a940cd183cba76
+  digests:
+    mat-vorwort: sha256:1b8a8d113c93dec5
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-009
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: a8bf92d8e346ca29da2429f489a940cd183cba76
+  digests:
+    mat-vorwort: sha256:1b8a8d113c93dec5
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-010
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: a8bf92d8e346ca29da2429f489a940cd183cba76
+  digests:
+    mat-vorwort: sha256:1b8a8d113c93dec5
+  report: editorial/vorwort-pruefung-2026-12-26.md
