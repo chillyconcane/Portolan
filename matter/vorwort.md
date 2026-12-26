@@ -2,10 +2,10 @@
 id: mat-vorwort
 kind: foreword
 title: Vorwort
-status: writing
+status: approved
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vorwort
@@ -18,7 +18,7 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 ### Gebrauch und Redaktionsstand
 
-Dieser Band beschreibt die Westküste Sardiniens von Capo Frasca bis Capo Caccia: den Golf von Oristano mit dem Handelshafen, Capo San Marco und die Isolotto Mal di Ventre, die offene Küste über Capo Mannu bis Bosa an der Temo-Mündung, die Rada d'Alghero mit Alghero und Fertilia sowie Porto Conte und das Meeresschutzgebiet Capo Caccia – Isola Piana. Er nennt Landmarken, Gefahren, Feuer und Ankerplätze; Funk, Seekarten und die italienischen Formalitäten behandelt der Grundlagenband der Serie.
+Dieser Band beschreibt die Westküste Sardiniens von Capo Frasca bis Capo Caccia: den Golf von Oristano mit dem Handelshafen, Capo San Marco und das Isolotto Mal di Ventre, die offene Küste über Capo Mannu bis Bosa an der Temo-Mündung, die Rada d'Alghero mit Alghero und Fertilia sowie Porto Conte und das Meeresschutzgebiet Capo Caccia – Isola Piana. Er nennt Landmarken, Gefahren, Feuer und Ankerplätze; Funk, Seekarten und die italienischen Formalitäten behandelt der Grundlagenband der Serie.
 
 Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis Juli 2025 berichtigt ist; die genannten Feuer mit dem Feuerverzeichnis von November 2025. Gastplätze, Tiefen und Funkkanäle mehrerer Häfen, darunter Bosa und Alghero, waren für diesen Stand nicht zu belegen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
 
