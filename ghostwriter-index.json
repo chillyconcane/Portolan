@@ -1,6 +1,6 @@
 {"format":1,"project":{"title":"Vom Gargano bis zum Po-Delta","title_short":"Vom Gargano bis zum Po-Delta","author":"Peter Löffler","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"ch-01-vieste-und-peschici","current_section_id":"sec-01-01-ueberblick"},
 "matter":[
-{"id":"mat-vorwort","kind":"foreword","area":"front","title":"Vorwort","path":"matter/vorwort.md","status":"writing","approvals":{"writing":true,"section":false},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+{"id":"mat-vorwort","kind":"foreword","area":"front","title":"Vorwort","path":"matter/vorwort.md","status":"approved","approvals":{"writing":true,"section":true},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
 ],
 "chapters":[
 {"id":"ch-01-vieste-und-peschici","number":1,"title":"Vieste und Peschici","subtitle":"","path":"chapters/01-vieste-und-peschici","status":"approved","sections_total":5,"sections_approved":5,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
