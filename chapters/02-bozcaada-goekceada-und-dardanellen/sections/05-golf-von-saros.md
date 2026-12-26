@@ -26,6 +26,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.28, S. 294 (Küçükkemikli Burnu, Denkmäler, Büyükkemikli Burnu, Golf, Strom, Batos Saros FSRU); 20.29, S. 294–295 (Saros Adaları, Ece Limanı, Yıldız Koyu, Bakla Burnu, İbrice Burnu, Blindgänger); 20.30, S. 295 (Gremea Burnu). Landeverbote und Schießgebiete wie im Quellenabgleich Q6 (Issue #2308). Feuer Pub. 113 (Nov. 2025) Nr. 16944, 16948. Keine Freigabe.
 
+**Q6 26.12.2026:** Saros: İbrice und Erikli nur über Landspitze und Sperrgebiet belegt; keine verlässliche weitere Quelle gefunden, Text bleibt bei den belegten Angaben.
+
 ## Manuskript
 
 ### Küçükkemikli Burnu

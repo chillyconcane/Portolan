@@ -12,29 +12,29 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Ören (Marina) und Burhaniye: Einfahrt, Tiefen und Liegeplätze nicht beschrieben.'
-  richtung: Marina Ören und Burhaniye aus Revierquellen ergänzen.
-  status: offen
+  richtung: 'Marina Ören und Burhaniye aus Revierquellen ergänzen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-03-akcay-und-altinoluk
   art: fakt
   schweregrad: wesentlich
   befund: 'Akçay und Altınoluk: Häfen und Liegeplätze nicht beschrieben.'
-  richtung: Hafenangaben ergänzen.
-  status: offen
+  richtung: 'Hafenangaben ergänzen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-04-kuecuekkuyu-und-assos
   art: fakt
   schweregrad: wesentlich
   befund: 'Küçükkuyu und Assos: Häfen und Liegeplätze nicht beschrieben.'
-  richtung: Hafenangaben ergänzen.
-  status: offen
+  richtung: 'Hafenangaben ergänzen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-05-babakale
   art: fakt
   schweregrad: wesentlich
   befund: 'Babakale: Tiefen und Liegeplätze des Hafens nicht beschrieben, nur Feuer belegt.'
-  richtung: Hafenangaben ergänzen.
-  status: offen
+  richtung: 'Hafenangaben ergänzen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-006
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -48,8 +48,8 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Bozcaada: Liegeplätze für Yachten nicht beschrieben.'
-  richtung: Hafen für Yachten ergänzen.
-  status: offen
+  richtung: 'Hafen für Yachten ergänzen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-008
   abschnitt: sec-02-02-bozcaada
   art: fakt
@@ -70,15 +70,15 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Kaleköy und Kuzu Limanı: Liegeplätze für Yachten nicht beschrieben.'
-  richtung: Ergänzen.
-  status: offen
+  richtung: 'Ergänzen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-011
   abschnitt: sec-02-04-eingang-der-dardanellen
   art: fakt
   schweregrad: wesentlich
   befund: Durchfahrt und Meldepflichten der Dardanellen für Sportboote nicht beschrieben.
-  richtung: Regeln für Sportboote (TSVTS, Transitlog) ergänzen.
-  status: offen
+  richtung: 'Regeln für Sportboote (TSVTS, Transitlog) ergänzen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-012
   abschnitt: sec-02-04-eingang-der-dardanellen
   art: fakt
@@ -92,8 +92,8 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Enez: Tiefen, Liegeplätze und Abfertigung nicht beschrieben.'
-  richtung: Hafenangaben ergänzen.
-  status: offen
+  richtung: 'Hafenangaben ergänzen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-014
   abschnitt: sec-01-01-ueberblick
   art: fakt

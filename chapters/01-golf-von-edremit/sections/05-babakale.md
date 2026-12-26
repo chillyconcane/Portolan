@@ -24,6 +24,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.16, S. 291 (Müsellim-Kanal, Sivrice Burnu, Sivrice Limanı, Müsellim-Felsen, Untiefen, Landeverbot); 20.20, S. 292 (Baba Burnu, Lodos Burnu). Feuer Pub. 113 (Nov. 2025) Nr. 19700, 19696, 19697, 19697.5. Hafen Babakale (Tiefen, Liegeplätze) nicht belegt, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** Babakale: Hafenangaben als Hinweis ergänzt (surveyyat.com), amtlich nicht belegt.
+
 ## Manuskript
 
 ### Müsellim-Kanal
@@ -40,6 +42,6 @@ Sivrice Burnu Feuer: Fl(2)W 10 s, 18 m, 10 sm (Stand 2025).
 
 ### Babakale
 
-Baba Burnu (39°29′N 26°04′E), die Nordwesteinfahrt des Müsellim-Kanals, ist ein hohes, steiles Kap, die Westspitze der Troas. Von Norden scheint es fast senkrecht ins Meer abzufallen; dieser Eindruck verliert sich, sobald Lodos Burnu, 3 sm ESE, frei kommt, das niedriger ist und sanfter abfällt. Das Feuer auf Baba Burnu steht auf einem auffälligen, 10 m hohen Bauwerk und hat eine Radarantwortbake. Der Hafen des Ortes Babakale hat einen Außen- und einen Innenwellenbrecher mit Feuern; Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Baba Burnu (39°29′N 26°04′E), die Nordwesteinfahrt des Müsellim-Kanals, ist ein hohes, steiles Kap, die Westspitze der Troas. Von Norden scheint es fast senkrecht ins Meer abzufallen; dieser Eindruck verliert sich, sobald Lodos Burnu, 3 sm ESE, frei kommt, das niedriger ist und sanfter abfällt. Das Feuer auf Baba Burnu steht auf einem auffälligen, 10 m hohen Bauwerk und hat eine Radarantwortbake. Der Hafen des Ortes Babakale hat einen Außen- und einen Innenwellenbrecher mit Feuern; Nach einer Yachtprüfer-Seite (nicht amtlich) bietet der Hafen Platz für etwa 115 Boote bei 2 bis 8 m Tiefe; es gibt keine Muringleinen, man ankert. Er ist rundum geschützt, besonders bei Südwest, bei Ostwind kommen starke Fallböen; Boote mit mehr als 2 m Tiefgang liegen im tiefen Teil. Amtliche Angaben fehlen (Stand 12/2026).
 
 Baba Burnu Feuer: Fl(4)W 20 s, 32 m, 18 sm. Babakale, Außenwellenbrecherkopf Feuer: Fl.R 4 s, 12 m, 5 sm. Innenwellenbrecherkopf Feuer: Fl.G 4 s, 10 m, 5 sm (Stand 2025).

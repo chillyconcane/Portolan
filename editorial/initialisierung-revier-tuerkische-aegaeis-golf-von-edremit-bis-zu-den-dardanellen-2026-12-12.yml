@@ -5,50 +5,50 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: "Burhaniye und Ören mit Marina sind in Pub. 132 nicht beschrieben."
-  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Betreiberangaben und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-03-akcay-und-altinoluk
   art: fakt
   schweregrad: mittel
   befund: "Akçay und Altınoluk sind nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-04-kuecuekkuyu-und-assos
   art: fakt
   schweregrad: mittel
   befund: "Küçükkuyu und Assos sind nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-05-babakale
   art: fakt
   schweregrad: mittel
   befund: "Babakale ist nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-005
   abschnitt: sec-02-03-goekceada
   art: fakt
   schweregrad: mittel
   befund: "Der Hafen Uğurlu auf Gökçeada ist nicht beschrieben."
-  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Betreiberangaben und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-006
   abschnitt: sec-02-05-golf-von-saros
   art: fakt
   schweregrad: mittel
   befund: "İbrice und Erikli sind nur über die Landspitze und das Sperrgebiet belegt."
-  richtung: "Hafenangaben im Nachlauf erheben."
-  status: offen
+  richtung: 'Hafenangaben im Nachlauf erheben. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-007
   abschnitt: sec-02-06-enez
   art: fakt
   schweregrad: mittel
   befund: "Enez und sein Hafen sind nicht beschrieben; Grenzformalitäten sind nicht geprüft."
-  richtung: "Zuständige Stelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Zuständige Stelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Angaben aus Betreiber-, Ministeriums- und Hafenverzeichnissen als Hinweis ergänzt; wo keine verlässliche Quelle zu finden war (Altınoluk, Assos, Küçükkuyu, Kaleköy, Uğurlu, İbrice, Erikli, amtliche Tiefen, amtliche Meldepflicht Dardanellen), im Text offen als nicht belegt gekennzeichnet (Entscheidung E11).'
+  status: entschieden
 - id: b-008
   abschnitt: book
   art: fakt

@@ -24,11 +24,13 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.30, S. 295 (Meriç, Grenze, Landeverbot, Küstenbank, Wracks, Strom). Feuer Pub. 113 (Nov. 2025) Nr. 16943, 16943.1, 16943.2. Hafen Enez (Tiefen, Liegeplätze, Abfertigung) nicht belegt, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** Enez: Hafenausbau und noch fehlendes Seegrenztor nach denizhaber.net (11.08.2026) ergänzt, Stand beim Hafenamt bestätigen.
+
 ## Manuskript
 
 ### Enez
 
-Enez liegt an der Nordseite des Golfs von Saros nahe der Mündung der Meriç. Der Hafen hat einen West-, einen Nord- und einen Innenwellenbrecher mit Feuern. Tiefen, Liegeplätze und Abfertigung sind nicht belegt (Stand 12/2026).
+Enez liegt an der Nordseite des Golfs von Saros nahe der Mündung der Meriç. Der Hafen hat einen West-, einen Nord- und einen Innenwellenbrecher mit Feuern. Der Hafen ist nach einer Pressemeldung (Denizhaber, August 2026) noch im Ausbau; er soll als Seegrenztor genutzt werden, die Zulassung als Grenzübergang steht nach dieser Meldung noch aus. Einreiseformalitäten daher in einem anderen Einreisehafen erledigen. Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
 
 Enez, Westwellenbrecherkopf Feuer: Fl.G 5 s, 4 m, 7 sm. Nordwellenbrecherkopf Feuer: Fl.R 5 s, 6 m, 7 sm. Innenwellenbrecherkopf Feuer: Fl(2)R 4 s, 8 m, 3 sm (Stand 2025).
 
