@@ -4,7 +4,7 @@ project:
   title_short: Lesbos
   working_title: Lesbos
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Lesbos rundum: Mytilini und die Meerenge, die Golfe von Gera und Kalloni, Sigri, Skala Eresou, Molyvos, Petra, der Muselim-Kanal und Plomari, mit Feuern, Ankerplätzen und Regeln.'
@@ -12,7 +12,7 @@ project:
   target_audience: ''
   book_type: ''
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
