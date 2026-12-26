@@ -4,7 +4,7 @@ project:
   title_short: Côte Vermeille und Roussillon
   working_title: Côte Vermeille und Roussillon
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Felsküste der Côte Vermeille von Cerbère bis Collioure und die flache Sandküste des Roussillon bis Cap Leucate.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
