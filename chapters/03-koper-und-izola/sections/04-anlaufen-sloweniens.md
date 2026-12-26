@@ -55,7 +55,7 @@ Koper VTS überwacht die slowenischen inneren Gewässer und das Küstenmeer. Tei
 
 ### Verfahren der Berufsschifffahrt
 
-Handelsschiffe melden Ankunftszeit und Tiefgang nach dem amerikanischen Planungshandbuch Pub. 140 sieben Tage, drei Tage und 48 Stunden vorher und bestätigen 24 Stunden vor der Ankunft; bei Gefahrgut gilt eine Meldung 48 Stunden vorher (Stand 2026). Über 500 BRZ gilt Lotsenpflicht (Stand 2025). Ob eine bestimmte Yacht darunterfällt, beantwortet die Hafenbehörde (3.2).
+Handelsschiffe melden Ankunftszeit und Tiefgang nach dem amerikanischen Planungshandbuch Pub. 140 sieben Tage, drei Tage und 48 Stunden vorher und bestätigen 24 Stunden vor der Ankunft; bei Gefahrgut gilt eine Meldung 48 Stunden vorher (Stand 2026). Ab 500 BRZ gilt Lotsenpflicht (Stand 2025). Ob eine bestimmte Yacht darunterfällt, beantwortet die Hafenbehörde (3.2).
 
 ### Seekarten und Berichtigungen
 

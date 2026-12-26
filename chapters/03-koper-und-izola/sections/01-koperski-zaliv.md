@@ -37,7 +37,7 @@ Ergänzung aus den neuen NGA-Ausgaben am 15.12.2026 (Quellenabgleich Q6, Issue #
 
 Der Koprski zaliv (italienisch Baia di Capodistria, 45°33'N, 13°40'E) öffnet sich zwischen Rt Ronco und Rt Debeli (slowenisch Debeli rtič), 5 sm nordöstlich davon. Das Nordost- und das Südwestufer sind hügelig, flach ist nur das Ende der Bucht mit der Mündung der Rižana (Risano). Zwischen den Salzfeldern ragt einzeln der Srmin (Monte Sermino) aus dem Flusstal auf. Am Nordostufer steht ein auffälliges Kloster. Koper liegt im Nordostteil der Bucht (3.2), Izola im Südwestteil (3.3). Was beim Anlaufen Sloweniens über die allgemeinen Regeln hinaus gilt, steht in 3.4.
 
-Vor Rt Debeli liegt eine Untiefe. Ein befeuertes Westkardinalzeichen etwa 0,3 sm W des Kaps bezeichnet sie: Q(9) 15s, 8 m, 8 sm (Stand November 2025).
+Vor Rt Debeli liegt eine Untiefe. Ein befeuertes Westkardinalzeichen etwa 0,3 sm W des Kaps bezeichnet sie: Q(9) 15 s, 8 m, 8 sm (Stand November 2025).
 
 Im ganzen Golf von Triest stehen Fischnetze bis zu 3 sm vor der Küste. Ihre Pfähle ragen nicht immer aus dem Wasser.
 
