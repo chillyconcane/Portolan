@@ -125,3 +125,13 @@ checks:
     sec-03-03-bruecke-wartebecken-und-quellenstand: sha256:86c0565ec4acabfc
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-008
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: bd3979b1ba08cf0cd8c5605b8f5bfcf65ce993a1
+  digests:
+    mat-vorwort: sha256:2af30298198d83fb
+  report: editorial/vorwort-pruefung-2026-12-26.md
