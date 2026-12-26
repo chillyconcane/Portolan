@@ -196,3 +196,33 @@ checks:
     sec-03-02-tris-boukes-und-die-inselgefahren: sha256:98973c9a1b1161d7
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-013
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: ec6ea0b4964ef6aae9e646ffe95cde2ee0bf60bf
+  digests:
+    mat-vorwort: sha256:f409f7b6403aef8a
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-014
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: ec6ea0b4964ef6aae9e646ffe95cde2ee0bf60bf
+  digests:
+    mat-vorwort: sha256:f409f7b6403aef8a
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-015
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: ec6ea0b4964ef6aae9e646ffe95cde2ee0bf60bf
+  digests:
+    mat-vorwort: sha256:f409f7b6403aef8a
+  report: editorial/vorwort-pruefung-2026-12-26.md
