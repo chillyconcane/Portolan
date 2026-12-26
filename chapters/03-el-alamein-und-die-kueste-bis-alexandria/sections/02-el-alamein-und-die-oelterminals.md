@@ -24,7 +24,7 @@ Weiter Golf mit Riffen bis 5 sm vor dem Ufer und einwärts setzendem Strom, das 
 
 ## Manuskript
 
-Der Golf Khalij al’Arab reicht 75 sm von Ras ad Dab’ah bis Alexandria. Riffe und Untiefen liegen bis 5 sm vor seinem Ufer. Das Seehandbuch rät allen Fahrzeugen, die nicht eines der Ölterminals anlaufen, nicht in Tiefen unter 50 m zu gehen; außerdem soll ein kräftiger Strom in den Golf hineinsetzen. Für eine Yacht heißt das: Kurs außerhalb der 50-m-Linie und bei auflandigem Wind reichlich Raum nach Lee.
+Der Golf Khalij al’Arab reicht 75 sm von Ras ad Dab’ah bis Alexandria. Riffe und Untiefen liegen bis 5 sm vor seinem Ufer. Fahrzeuge, die kein Ölterminal anlaufen, gehen nicht in Tiefen unter 50 m; außerdem kann ein kräftiger Strom in den Golf hineinsetzen. Für eine Yacht heißt das: Kurs außerhalb der 50-m-Linie und bei auflandigem Wind reichlich Raum nach Lee.
 
 Ras Jubaysah, 18 sm ostsüdöstlich von Ras ad Dab’ah, trägt eine Station der Küstenwache. Die kleine Moschee Sidi Abd ar Rahman 1,7 sm südwestlich davon ist die einzige auffällige Landmarke dieses Küstenteils. Das Südostufer ist Sandstrand vor niedrigen Hügeln. Eine große Tonne bezeichnet den Südwestteil des Golfs bei 30°59,0′N 28°54,2′E.
 
@@ -32,7 +32,7 @@ Die vorherrschenden Winde wehen aus West, Nordwest und Nord. In den windigsten M
 
 ### El Hamra (El Alamein)
 
-Das Ölterminal liegt im Südwestteil des Golfs bei Ras ash Shaqiq, 4 sm südöstlich von Ras Jubaysah. Das Feuer Ras el Shaqiq steht auf einem 15 m hohen Bauwerk und zeigt Fl(3) W 15s, Feuerhöhe 47 m, Tragweite 20 sm (Stand 2025), mit Racon. Ein Funkmast 1,2 sm südlich, Öltanks und Verwaltungsgebäude daneben sowie zwei Kriegsdenkmäler 3 und 4,5 sm südsüdöstlich und südöstlich der Spitze sind gut zu sehen.
+Das Ölterminal liegt im Südwestteil des Golfs bei Ras ash Shaqiq, 4 sm südöstlich von Ras Jubaysah. Das Feuer Ras el Shaqiq steht auf einem 15 m hohen Bauwerk und zeigt Fl(3)W 15 s, Feuerhöhe 47 m, Tragweite 20 sm (Stand 2025), mit Racon. Ein Funkmast 1,2 sm südlich, Öltanks und Verwaltungsgebäude daneben sowie zwei Kriegsdenkmäler 3 und 4,5 sm südsüdöstlich und südöstlich der Spitze sind gut zu sehen.
 
 Die Tankerboje liegt 2,5 sm nordöstlich von Ras ash Shaqiq auf 20 m; zwei Unterwasserleitungen führen von ihr nach Südwest an Land. Um sie liegen ein Ankerverbotsgebiet und ein Gefahrengebiet, dazu gefährliche Wracks etwa 1,5 sm östlich und 1,7 sm nordwestlich der Boje. Das flache, felsige Gibisa-Riff liegt 1,3 sm nordnordwestlich von Ras ash Shaqiq. Ein Wartegebiet für Tanker ist rund 4 sm nördlich eingerichtet. Ein 250 m langer Steg mit 3 m Wasser dient nur den Versorgungsfahrzeugen des Terminals; ein Anlaufplatz für Yachten ist das nicht.
 
