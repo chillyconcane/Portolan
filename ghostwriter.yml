@@ -4,7 +4,7 @@ project:
   title_short: Argolischer Golf
   working_title: Argolischer Golf
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Der Argolische Golf: Kyparissi, Plaka, Paralion Astros, Nafplio, Tolo, Koilada, Porto Cheli, Spetses und Ermioni, mit Feuern, Ankerplätzen, Kabeln und Übungsgebieten.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn im Saronischen oder Argolischen Golf, rund um Kythira oder in den Golfen zwischen Euböa und dem Festland selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
