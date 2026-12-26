@@ -165,3 +165,13 @@ checks:
     sec-04-02-noerdliche-reeden-und-versunkene-sperre: sha256:666ac688fd814a02
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-008
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: c34547e5a985bccb024bf648e335f82077d9ce4d
+  digests:
+    mat-vorwort: sha256:db49cffaaf24e95c
+  report: editorial/vorwort-pruefung-2026-12-26.md
