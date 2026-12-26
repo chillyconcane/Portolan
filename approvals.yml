@@ -17,3 +17,75 @@ entries:
   by: chat
   commit: 62a6d80fec8356359a31e93e3feb66a0640eb3b3
   note: content_sha256=2d982adcb6f1d03a24d8dbc47214f8204ff1bfac221eb0dad5fa2edc24d8f0d9
+- kind: section
+  id: sec-01-02-guezelcamli-und-davutlar
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: content_sha256=71b16d8b250b9df0fcd48e1136ca33e0136a42547cfd82ccb05ad52ede75f77f
+- kind: section
+  id: sec-01-03-kusadasi
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: content_sha256=878173bc36c247eeb9bd1bad3eeb7489ed8a544daf147667548df5ab8164b2ee
+- kind: section
+  id: sec-01-04-oezdere
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: content_sha256=0c1f6277e2d1dc232e14c0c772806296db767fc9ec6204f419dbe09d2ec8b3de
+- kind: section
+  id: sec-02-02-sigacik
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: content_sha256=1897a587aa59cffe5a63bb1a0a8c8488a22de615cd90f2479ba93d83b2976831
+- kind: section
+  id: sec-02-03-alacati
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: content_sha256=0581f0bf42c70e6287effc5ca3ce2d78a1889942fe3478dc73167bc0d5b13b71
+- kind: section
+  id: sec-02-04-cesme
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: content_sha256=65c7317a7b66e65ca020e1c307c93ab0bea78b5c5ff37fdbe272e1fceed79354
+- kind: section
+  id: sec-02-05-dalyan-und-ilica
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: content_sha256=5139dd731e8fa224de7e67d8b774376fe1206cc3cd3d61405e630da3c13c315d
+- kind: section
+  id: sec-02-06-golf-von-ildir
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: content_sha256=183b32e30f3c18651fca0066bf08cb667b694b2a640fe2ef1c3a04901f7f33e0
+- kind: chapter
+  id: ch-01-samos-strasse-und-golf-von-kusadasi
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-sigacik-alacati-und-cesme
+  action: granted
+  at: '2026-12-26T16:56:13+00:00'
+  by: chat
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'

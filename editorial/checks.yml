@@ -46,3 +46,84 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-02-guezelcamli-und-davutlar
+  - sec-01-03-kusadasi
+  - sec-01-04-oezdere
+  - sec-02-02-sigacik
+  - sec-02-03-alacati
+  - sec-02-04-cesme
+  - sec-02-05-dalyan-und-ilica
+  - sec-02-06-golf-von-ildir
+  date: '2026-12-26'
+  result: passed
+  time: '16:56'
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  digests:
+    sec-01-02-guezelcamli-und-davutlar: sha256:71b16d8b250b9df0
+    sec-01-03-kusadasi: sha256:878173bc36c247ee
+    sec-01-04-oezdere: sha256:0c1f6277e2d1dc23
+    sec-02-02-sigacik: sha256:1897a587aa59cffe
+    sec-02-03-alacati: sha256:0581f0bf42c70e62
+    sec-02-04-cesme: sha256:65c7317a7b66e65c
+    sec-02-05-dalyan-und-ilica: sha256:5139dd731e8fa224
+    sec-02-06-golf-von-ildir: sha256:183b32e30f3c1865
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-02-guezelcamli-und-davutlar
+  - sec-01-03-kusadasi
+  - sec-01-04-oezdere
+  - sec-02-02-sigacik
+  - sec-02-03-alacati
+  - sec-02-04-cesme
+  - sec-02-05-dalyan-und-ilica
+  - sec-02-06-golf-von-ildir
+  date: '2026-12-26'
+  result: passed
+  time: '16:56'
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  digests:
+    sec-01-02-guezelcamli-und-davutlar: sha256:71b16d8b250b9df0
+    sec-01-03-kusadasi: sha256:878173bc36c247ee
+    sec-01-04-oezdere: sha256:0c1f6277e2d1dc23
+    sec-02-02-sigacik: sha256:1897a587aa59cffe
+    sec-02-03-alacati: sha256:0581f0bf42c70e62
+    sec-02-04-cesme: sha256:65c7317a7b66e65c
+    sec-02-05-dalyan-und-ilica: sha256:5139dd731e8fa224
+    sec-02-06-golf-von-ildir: sha256:183b32e30f3c1865
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-02-guezelcamli-und-davutlar
+  - sec-01-03-kusadasi
+  - sec-01-04-oezdere
+  - sec-02-02-sigacik
+  - sec-02-03-alacati
+  - sec-02-04-cesme
+  - sec-02-05-dalyan-und-ilica
+  - sec-02-06-golf-von-ildir
+  date: '2026-12-26'
+  result: passed
+  time: '16:56'
+  commit: 177f6220e6e57ec24b7a1891e78a6c929c17f1d8
+  digests:
+    sec-01-02-guezelcamli-und-davutlar: sha256:71b16d8b250b9df0
+    sec-01-03-kusadasi: sha256:878173bc36c247ee
+    sec-01-04-oezdere: sha256:0c1f6277e2d1dc23
+    sec-02-02-sigacik: sha256:1897a587aa59cffe
+    sec-02-03-alacati: sha256:0581f0bf42c70e62
+    sec-02-04-cesme: sha256:65c7317a7b66e65c
+    sec-02-05-dalyan-und-ilica: sha256:5139dd731e8fa224
+    sec-02-06-golf-von-ildir: sha256:183b32e30f3c1865
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0

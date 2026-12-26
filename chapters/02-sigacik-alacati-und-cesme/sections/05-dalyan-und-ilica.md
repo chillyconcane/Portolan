@@ -2,11 +2,11 @@
 id: sec-02-05-dalyan-und-ilica
 number: '2.5'
 title: "Dalyan und Ilıca"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Dalyan und Ilıca
 

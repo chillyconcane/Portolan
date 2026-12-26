@@ -2,11 +2,11 @@
 id: sec-01-02-guezelcamli-und-davutlar
 number: '1.2'
 title: "Güzelçamlı und Davutlar"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Güzelçamlı und Davutlar
 

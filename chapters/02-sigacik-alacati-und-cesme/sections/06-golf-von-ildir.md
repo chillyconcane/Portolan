@@ -2,11 +2,11 @@
 id: sec-02-06-golf-von-ildir
 number: '2.6'
 title: "Golf von Ildır"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.6 Golf von Ildır
 

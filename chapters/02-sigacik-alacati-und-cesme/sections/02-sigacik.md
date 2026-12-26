@@ -2,11 +2,11 @@
 id: sec-02-02-sigacik
 number: '2.2'
 title: "Sığacık"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Sığacık
 
