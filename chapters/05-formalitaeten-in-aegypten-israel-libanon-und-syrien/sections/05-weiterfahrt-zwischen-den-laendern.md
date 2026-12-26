@@ -2,11 +2,11 @@
 id: sec-05-05-weiterfahrt-zwischen-den-laendern
 number: '5.5'
 title: Weiterfahrt zwischen den Ländern
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.5 Weiterfahrt zwischen den Ländern

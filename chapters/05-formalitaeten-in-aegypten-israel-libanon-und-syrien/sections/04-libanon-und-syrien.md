@@ -2,11 +2,11 @@
 id: sec-05-04-libanon-und-syrien
 number: '5.4'
 title: Libanon und Syrien
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Libanon und Syrien

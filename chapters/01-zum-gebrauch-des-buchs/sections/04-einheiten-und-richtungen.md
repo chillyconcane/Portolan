@@ -2,11 +2,11 @@
 id: sec-01-04-einheiten-und-richtungen
 number: '1.4'
 title: Einheiten und Richtungen
-status: ready_for_approval
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.4 Einheiten und Richtungen

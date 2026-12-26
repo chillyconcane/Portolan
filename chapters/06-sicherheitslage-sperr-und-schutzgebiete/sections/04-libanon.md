@@ -2,11 +2,11 @@
 id: sec-06-04-libanon
 number: '6.4'
 title: Libanon
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.4 Libanon

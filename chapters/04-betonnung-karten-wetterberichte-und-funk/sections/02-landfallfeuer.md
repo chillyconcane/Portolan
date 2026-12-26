@@ -2,11 +2,11 @@
 id: sec-04-02-landfallfeuer
 number: '4.2'
 title: Landfallfeuer
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Landfallfeuer
