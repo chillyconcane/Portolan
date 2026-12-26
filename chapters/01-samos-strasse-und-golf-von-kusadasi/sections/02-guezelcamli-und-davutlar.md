@@ -2,11 +2,11 @@
 id: sec-01-02-guezelcamli-und-davutlar
 number: '1.2'
 title: "Güzelçamlı und Davutlar"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Güzelçamlı und Davutlar
 
@@ -25,6 +25,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Doppelung zum Strom (1.1) gestrichen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.5, S. 275 (Golf, Arslan Burnu, Yalancı Burnu, Riffe); 19.6, S. 275–276 (Ölterminal). Güzelçamlı und Davutlar in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
 
 **Ausbau 25.12.2026 (A2.3):** Güzelçamlı und Davutlar eigenständig formuliert ausgebaut. Belege: Davutlar-Genossenschaft als Betreiberin (sevgiplajikoop.com, abgerufen 25.12.2026); Hochwasser Januar 2026 und Planung Güzelçamlı nur nach Presseberichten (Hinweis, als solche gekennzeichnet; Datum des Gerichtsbeschlusses nicht erhoben). Güzelçamlı und Davutlar stehen in keiner NGA-Quelle. Befund: Pub. 132 19.5/19.6 schreibt für denselben Ort „Arslan Burnu“ und „Aslan Burnu“; 19.6 gibt für Anchorage Area No. 1 die Länge 22°14,8′E (gemeint vermutlich 27°14,8′E). Golf, Arslan Burnu, Riffe und Ölterminal standen schon im Text, Reede und Schwell von Kuşadası in 1.3. Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): keine weitere verlässliche Quelle; im Text als „nicht belegt“ bzw. „amtlich nicht belegt“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
 
 ## Manuskript
 

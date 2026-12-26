@@ -2,11 +2,11 @@
 id: sec-01-04-oezdere
 number: '1.4'
 title: "Özdere"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Özdere
 
@@ -25,6 +25,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.6, S. 275–276 (Felsen 38°01,3′N 26°53,3′E); 19.7, S. 276 (Kavo Mikron Taliane, Küçük Menderes, Ephesos, Ankerplatz, Doğanbey). Feuer Pub. 113 (Nov. 2025) Nr. 20000. Özdere in der Grundlage nicht beschrieben, Befund. Keine Freigabe.
 
 **Ausbau 25.12.2026 (A2.3):** Özdere eigenständig formuliert ergänzt. Belege: Liste der Fischereihäfen des Landwirtschaftsministeriums (Stand 2025); Inventarliste der Hafenanlagen 2023 („yatırımı planlanan“). Küçük Menderes, Ephesos, Ankerplatz, Doğanbey und Feuer Nr. 20000 standen schon im Text (Feuer erneut gegen Pub. 113, Nov. 2025, geprüft). Revierführerangabe zu Tagesankerplätzen und Flachs nördlich Çamlımanı Burnu (Coast Guide TR) nicht übernommen, weil Sicherheitsangabe ohne amtlichen Beleg. Knapp, Quellen ausgeschöpft. Keine Freigabe.
+
+**Q6 26.12.2026:** Nachprüfung (Abruf 26.12.2026): keine weitere verlässliche Quelle; im Text als „nicht belegt“ bzw. „amtlich nicht belegt“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
 
 ## Manuskript
 

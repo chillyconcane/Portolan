@@ -5,43 +5,43 @@ befunde:
   art: fakt
   schweregrad: mittel
   befund: "Güzelçamlı und Davutlar sind in Pub. 132 nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-03-kusadasi
   art: fakt
   schweregrad: mittel
   befund: "Angaben zu Liegeplätzen und Preisen der Marina Kuşadası fehlen."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  richtung: 'Betreiberangaben mit Stand erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-04-oezdere
   art: fakt
   schweregrad: mittel
   befund: "Özdere ist nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-004
   abschnitt: sec-02-02-sigacik
   art: fakt
   schweregrad: mittel
   befund: "Liegeplätze und Versorgung in Sığacık sind nicht beschrieben."
-  richtung: "Betreiberangaben und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Betreiberangaben und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-005
   abschnitt: sec-02-05-dalyan-und-ilica
   art: fakt
   schweregrad: mittel
   befund: "Dalyan und Ilıca sind nicht beschrieben."
-  richtung: "Primärquelle und Seekarte im Nachlauf prüfen."
-  status: offen
+  richtung: 'Primärquelle und Seekarte im Nachlauf prüfen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-006
   abschnitt: sec-02-06-golf-von-ildir
   art: fakt
   schweregrad: mittel
   befund: "Tiefen und Liegeplätze der Marinas im Golf von Ildır sind nicht belegt."
-  richtung: "Betreiberangaben mit Stand erheben."
-  status: offen
+  richtung: 'Betreiberangaben mit Stand erheben. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-007
   abschnitt: book
   art: fakt

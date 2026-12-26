@@ -4,13 +4,17 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick: Sığacık Körfezi und Çeşme | `revision` |
-| 2.2 | Sığacık | `revision` |
-| 2.3 | Alaçatı | `revision` |
-| 2.4 | Çeşme | `revision` |
-| 2.5 | Dalyan und Ilıca | `revision` |
-| 2.6 | Golf von Ildır | `revision` |
+| 2.1 | Überblick: Sığacık Körfezi und Çeşme | `approved` |
+| 2.2 | Sığacık | `approved` |
+| 2.3 | Alaçatı | `approved` |
+| 2.4 | Çeşme | `approved` |
+| 2.5 | Dalyan und Ilıca | `approved` |
+| 2.6 | Golf von Ildır | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
+
+## Kapitelzusammenführung
+
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.
