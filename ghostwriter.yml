@@ -4,7 +4,7 @@ project:
   title_short: Westkykladen
   working_title: Westkykladen
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Westkykladen von Kea bis Milos: Kea, Kythnos, Serifos, Sifnos, Milos, Kimolos und Polyaigos.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
