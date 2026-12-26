@@ -4,7 +4,7 @@ project:
   title_short: Costa Tropical und Almería
   working_title: Costa Tropical und Almería
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Costa Tropical und Almería: Kapitel 1 – Marina del Este und Motril; Kapitel 2 – Adra und Almerimar; Kapitel 3 – Almería; Kapitel 4 – Isla de Alborán. Der Band begleitet die Planung und Durchführung.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der spanischen Südküste oder die Passage durch die Straße von Gibraltar selbst planen und verantworten, auch als Überführung zwischen Atlantik und Mittelmeer. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
