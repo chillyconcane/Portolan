@@ -125,3 +125,33 @@ checks:
     sec-01-06-wetter-ankerflaechen-und-verkehr-in-tarent: sha256:78abdb5f3dc432c9
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-009
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 3b1eedeb0be6a20a8d0742a8901a2129bcb6460f
+  digests:
+    mat-vorwort: sha256:0671430bdee9541b
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-010
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 3b1eedeb0be6a20a8d0742a8901a2129bcb6460f
+  digests:
+    mat-vorwort: sha256:0671430bdee9541b
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-011
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 3b1eedeb0be6a20a8d0742a8901a2129bcb6460f
+  digests:
+    mat-vorwort: sha256:0671430bdee9541b
+  report: editorial/vorwort-pruefung-2026-12-26.md
