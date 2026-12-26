@@ -100,7 +100,7 @@ structure:
     public: true
     title: Şarköy und Mürefte
     path: chapters/01-sarkoy-und-murefte
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -118,7 +118,7 @@ structure:
     public: true
     title: Kumbağ und Tekirdağ
     path: chapters/02-kumbag-und-tekirdag
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -136,7 +136,7 @@ structure:
     public: true
     title: Kanlı Liman und Marmara Ereğlisi
     path: chapters/03-kanli-liman-und-marmara-ereglisi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -154,7 +154,7 @@ structure:
     public: true
     title: Silivri
     path: chapters/04-silivri
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -168,7 +168,7 @@ structure:
     public: true
     title: Güzelce und Mimarsinan
     path: chapters/05-guzelce-und-mimarsinan
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -186,7 +186,7 @@ structure:
     public: true
     title: Büyükçekmece
     path: chapters/06-buyukcekmece
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
@@ -204,7 +204,7 @@ structure:
     public: true
     title: Beylikdüzü und West Istanbul Marina
     path: chapters/07-beylikduzu-und-west-istanbul-marina
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-ueberblick
       public: false

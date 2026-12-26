@@ -2,11 +2,11 @@
 id: sec-07-01-ueberblick
 number: "7.1"
 title: "Überblick"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.1 Überblick

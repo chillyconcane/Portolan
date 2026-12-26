@@ -2,11 +2,11 @@
 id: sec-06-02-buyukcekmece
 number: "6.2"
 title: "Büyükçekmece und Baba Burnu"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Büyükçekmece und Baba Burnu

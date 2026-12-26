@@ -2,11 +2,11 @@
 id: sec-02-02-kumbag
 number: "2.2"
 title: "Kumbağ"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Kumbağ
