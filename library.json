@@ -15317,6 +15317,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 0,
+        "other": 1
+      },
       "updated_at": "2026-12-25T21:44:13+01:00",
       "last_commit": "Merge pull request #3804 from chillyconcane/claude/guide-plugin-test-golf-von-venedig",
       "editions": [],
@@ -15933,6 +15940,126 @@
       "last_edition": null,
       "series": "ser-revier-adria",
       "volume": 11
+    },
+    {
+      "branch": "queue/adria-b-003-mose-sperrwerke",
+      "title": "Golf von Venedig",
+      "title_short": "Golf von Venedig",
+      "slug": "golf-von-venedig",
+      "language": "de",
+      "status": "ready",
+      "current_edition": 0,
+      "work_branch": "ghostwriter/queue/adria-b-003-mose-sperrwerke",
+      "author": "",
+      "chapters_total": 5,
+      "chapters_approved": 5,
+      "sections_total": 17,
+      "sections_approved": 14,
+      "cost": {
+        "amount": null,
+        "estimated": false,
+        "text": "–"
+      },
+      "data_version": 1,
+      "migration_pending": false,
+      "auto_merge": false,
+      "progress": {
+        "words": 6118,
+        "sections": {
+          "total": 17,
+          "open": 0,
+          "written": 17,
+          "approved": 14
+        },
+        "history": [
+          {
+            "date": "2026-12-04",
+            "words": 2812,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 17
+            }
+          },
+          {
+            "date": "2026-12-05",
+            "words": 3007,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 17
+            }
+          },
+          {
+            "date": "2026-12-08",
+            "words": 4178,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-12",
+            "words": 4186,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "words": 4251,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 0
+            }
+          },
+          {
+            "date": "2026-12-24",
+            "words": 5839,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 17
+            }
+          },
+          {
+            "date": "2026-12-25",
+            "words": 5893,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 17
+            }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 6118,
+            "sections": {
+              "total": 17,
+              "open": 0,
+              "written": 17,
+              "approved": 14
+            }
+          }
+        ],
+        "goals": {}
+      },
+      "pending": 0,
+      "updated_at": "2026-12-26T05:19:09Z",
+      "last_commit": "Golf von Venedig: MOSE-Betrieb und Schleusen in 2.1, 3.1, 4.2 belegt (#1315)",
+      "editions": [],
+      "last_edition": null
     }
   ],
   "sessions": [],
