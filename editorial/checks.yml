@@ -421,3 +421,39 @@ checks:
     sec-05-02-moulouya-und-saidia: sha256:6f960904e550749e
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-034
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:50'
+  commit: 7fc158251a660db4873a1dff838dfd644ddf527c
+  digests:
+    mat-vorwort: sha256:5227a360354713d9
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-035
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:50'
+  commit: 7fc158251a660db4873a1dff838dfd644ddf527c
+  digests:
+    mat-vorwort: sha256:5227a360354713d9
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-036
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:50'
+  commit: 7fc158251a660db4873a1dff838dfd644ddf527c
+  digests:
+    mat-vorwort: sha256:5227a360354713d9
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
