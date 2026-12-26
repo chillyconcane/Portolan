@@ -282,3 +282,33 @@ checks:
     sec-05-02-korseon-und-enger-innerer-weg: sha256:94f1f0e8d88e283b
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-019
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: edb6147cc13dce35134e2c862be2d3ed2592c9cd
+  digests:
+    mat-vorwort: sha256:14934f8092ac6c08
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-020
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: edb6147cc13dce35134e2c862be2d3ed2592c9cd
+  digests:
+    mat-vorwort: sha256:14934f8092ac6c08
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-021
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: edb6147cc13dce35134e2c862be2d3ed2592c9cd
+  digests:
+    mat-vorwort: sha256:14934f8092ac6c08
+  report: editorial/vorwort-pruefung-2026-12-26.md
