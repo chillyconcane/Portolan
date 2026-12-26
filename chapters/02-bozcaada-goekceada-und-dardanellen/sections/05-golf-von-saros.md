@@ -2,11 +2,11 @@
 id: sec-02-05-golf-von-saros
 number: '2.5'
 title: "Golf von Saros"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Golf von Saros
 

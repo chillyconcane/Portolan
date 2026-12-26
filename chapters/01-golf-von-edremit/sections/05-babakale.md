@@ -2,11 +2,11 @@
 id: sec-01-05-babakale
 number: '1.5'
 title: "Babakale"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.5 Babakale
 

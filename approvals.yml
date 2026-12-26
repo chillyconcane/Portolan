@@ -17,3 +17,82 @@ entries:
   by: chat
   commit: 35a4eaf10b349bb36c0700700474149d9ebca5ec
   note: content_sha256=7882f3d395aebdce68d43dd7f16d69374388a46450f9634ec9011da2b378499a
+- kind: section
+  id: sec-01-02-burhaniye-und-oeren
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=e2d5cf8ec111ce64bf1991d0f56b467c7cc8ee9584e73cda2492571e8cb1b093
+- kind: section
+  id: sec-01-03-akcay-und-altinoluk
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=98ace91f10daca3cc7397175a79cc6e84463250d42791deddf4e438b424a7de9
+- kind: section
+  id: sec-01-04-kuecuekkuyu-und-assos
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=c50144d2932e25201fb289472aa5a75b3376a44a7c8b1b54c529104fa3c93b29
+- kind: section
+  id: sec-01-05-babakale
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=a874e5f1807aa0d0c687335b5ed828eaf9af89e88cf86b7c55b2d048b36ac391
+- kind: section
+  id: sec-02-02-bozcaada
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=d7c80359512cd483496c7f4bf0a91b632b8c023f14be3957c6a1a4973058cedb
+- kind: section
+  id: sec-02-03-goekceada
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=a98e1266bc91f88e66ac6f852521077c495cc3f843bce57a0a76f6bf04faf7bb
+- kind: section
+  id: sec-02-04-eingang-der-dardanellen
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=2e99a093f269888a9ed1f5e39c02df689b8e4aa6b72d88ab596d7f985d1bf7b6
+- kind: section
+  id: sec-02-05-golf-von-saros
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=0eb45978eaf4450f16b718f04a91452c8f1a88da5282ab2272a297c8effcbb54
+- kind: section
+  id: sec-02-06-enez
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: content_sha256=de74e5c2a537a9a3bbe483884b1cb18bee61efcb5ea74a90fb4ae0ae54b7b25e
+- kind: chapter
+  id: ch-01-golf-von-edremit
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-bozcaada-goekceada-und-dardanellen
+  action: granted
+  at: '2026-12-26T17:00:39+00:00'
+  by: chat
+  commit: 32ca4e140ad4417cbabef26d13780f2de2564045
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'

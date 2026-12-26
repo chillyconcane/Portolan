@@ -2,11 +2,11 @@
 id: sec-02-03-goekceada
 number: '2.3'
 title: "Gökçeada"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Gökçeada
 

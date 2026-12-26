@@ -100,7 +100,7 @@ structure:
     public: true
     title: "Golf von Edremit"
     path: chapters/01-golf-von-edremit
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: "Bozcaada, Gökçeada und die Dardanellen"
     path: chapters/02-bozcaada-goekceada-und-dardanellen
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false

@@ -2,11 +2,11 @@
 id: sec-02-04-eingang-der-dardanellen
 number: '2.4'
 title: "Eingang der Dardanellen"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Eingang der Dardanellen
 

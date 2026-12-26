@@ -2,11 +2,11 @@
 id: sec-02-06-enez
 number: '2.6'
 title: "Enez"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.6 Enez
 
