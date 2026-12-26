@@ -26,16 +26,16 @@ Küstenfeuer Tabarja, Byblos mit kleinem historischem Hafen, Ras Amchit mit Feue
 
 ## Manuskript
 
-4,8 sm nördlich von Jounieh mündet der Nahr Ibrahim; 2,5 sm landeinwärts überspannt ihn eine auffällige Brücke. 1,8 sm südsüdwestlich der Mündung steht auf einem Gittermast das Feuer Tabarja, Fl W 3s, 5 sm (Stand 2025).
+4,8 sm nördlich von Jounieh mündet der Nahr Ibrahim; 2,5 sm landeinwärts überspannt ihn eine auffällige Brücke. 1,8 sm südsüdwestlich der Mündung steht auf einem Gittermast das Feuer Tabarja, Fl W 3 s, 5 sm (Stand 2025).
 
 ### Byblos
 
-3,5 sm nördlich der Nahr-Ibrahim-Mündung liegt Jubayl (Byblos) mit einem auffälligen Turm im Ort. Die Ostseite der Einfahrt zum kleinen alten Hafen trägt Fl G 3s, 7 m, 5 sm (Stand 2025). Tiefen und Liegeplätze des Hafens sind für diesen Stand nicht belegt.
+3,5 sm nördlich der Nahr-Ibrahim-Mündung liegt Jubayl (Byblos) mit einem auffälligen Turm im Ort. Die Ostseite der Einfahrt zum kleinen alten Hafen trägt Fl G 3 s, 7 m, 5 sm (Stand 2025). Tiefen und Liegeplätze des Hafens sind für diesen Stand nicht belegt.
 
 ### Amchit
 
-2 sm nordnordöstlich von Byblos liegt das Kap Ras Amchit (Ras Aamchite) mit dem Feuer Fl W 2s, 6 m, 3 sm (Stand 2025). Vor Amchit liegen Bojenliegeplätze für Tanker mit Weißölen und Flüssiggas, für Schiffe bis 200 m Länge und 14 m Tiefgang; sie werden umfahren.
+2 sm nordnordöstlich von Byblos liegt das Kap Ras Amchit (Ras Aamchite) mit dem Feuer Fl W 2 s, 6 m, 3 sm (Stand 2025). Vor Amchit liegen Bojenliegeplätze für Tanker mit Weißölen und Flüssiggas, für Schiffe bis 200 m Länge und 14 m Tiefgang; sie werden umfahren.
 
 ### Selaata
 
-Die steile, tiefe Spitze Ras Selata liegt 9,5 sm nördlich von Byblos und trägt einen auffälligen Turm. Südlich davon zeigen Fad'us Fl R 2s und Al Batrun Fl G 2s (Stand 2025). Bei 34°17,0′N 35°39,3′E liegt der kleine, durch einen Wellenbrecher geschützte Industriehafen Selaata mit einem Hauptkai in 14 m Tiefe und dem Liegeplatz einer Chemiefabrik. Der Hafen ist auf UKW-Kanal 16 erreichbar; ein Ortslotse kommt 0,5 sm nördlich der Einfahrt an Bord.
+Die steile, tiefe Spitze Ras Selata liegt 9,5 sm nördlich von Byblos und trägt einen auffälligen Turm. Südlich davon zeigen Fad'us Fl R 2 s und Al Batrun Fl G 2 s (Stand 2025). Bei 34°17,0′N 35°39,3′E liegt der kleine, durch einen Wellenbrecher geschützte Industriehafen Selaata mit einem Hauptkai in 14 m Tiefe und dem Liegeplatz einer Chemiefabrik. Der Hafen ist auf UKW-Kanal 16 erreichbar; ein Ortslotse kommt 0,5 sm nördlich der Einfahrt an Bord.
