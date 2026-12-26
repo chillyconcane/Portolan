@@ -232,3 +232,33 @@ checks:
     sec-07-02-westlicher-zugang-und-innerer-golf: sha256:acc6dc657233b887
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 5fb60c3f32a45dfb807fd04d8f9aaddf1bccb1a7
+  digests:
+    mat-vorwort: sha256:c0e11e79bfc09674
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-008
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 5fb60c3f32a45dfb807fd04d8f9aaddf1bccb1a7
+  digests:
+    mat-vorwort: sha256:c0e11e79bfc09674
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-009
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 5fb60c3f32a45dfb807fd04d8f9aaddf1bccb1a7
+  digests:
+    mat-vorwort: sha256:c0e11e79bfc09674
+  report: editorial/vorwort-pruefung-2026-12-26.md
