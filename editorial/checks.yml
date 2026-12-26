@@ -1,0 +1,132 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-yesilkoey-und-atakoey
+  - sec-01-03-zeyport-yenikapi-und-kumkapi
+  - sec-02-01-ueberblick
+  - sec-02-02-karakoey-und-goldenes-horn
+  - sec-02-03-haydarpasa-kadikoey-und-harem
+  - sec-03-01-ueberblick
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+  - sec-04-01-ueberblick
+  - sec-04-02-moda-kalamis-und-fenerbahce
+  - sec-04-03-caddebostan-bis-kartal
+  - sec-05-01-ueberblick
+  - sec-05-02-kinaliada-und-burgazada
+  - sec-05-03-heybeliada
+  - sec-05-04-bueyuekada-und-sedef-adasi
+  date: '2026-12-26'
+  result: passed
+  time: '16:58'
+  commit: a32a1fe2ad69ada0d9b0f20b4f841301997c2e88
+  digests:
+    sec-01-01-ueberblick: sha256:3b3f749e41c0e2ce
+    sec-01-02-yesilkoey-und-atakoey: sha256:b8feb40ae157dc0e
+    sec-01-03-zeyport-yenikapi-und-kumkapi: sha256:c7d6d1da4c518171
+    sec-02-01-ueberblick: sha256:5a97c11d8094675f
+    sec-02-02-karakoey-und-goldenes-horn: sha256:fb671a95d818faba
+    sec-02-03-haydarpasa-kadikoey-und-harem: sha256:ff451b45ade33b3b
+    sec-03-01-ueberblick: sha256:04f2528350272fc8
+    sec-03-02-europaeisches-ufer-bis-tarabya: sha256:cf936376fa02fd12
+    sec-03-03-asiatisches-ufer-bis-beykoz: sha256:ac6c976d2f6b20d7
+    sec-04-01-ueberblick: sha256:e5a448cc6cf93348
+    sec-04-02-moda-kalamis-und-fenerbahce: sha256:ba01b618f6489af4
+    sec-04-03-caddebostan-bis-kartal: sha256:f5d7495972733cc1
+    sec-05-01-ueberblick: sha256:5e0cc0779ab19adc
+    sec-05-02-kinaliada-und-burgazada: sha256:cf62e811441aebfa
+    sec-05-03-heybeliada: sha256:70304d420de622ac
+    sec-05-04-bueyuekada-und-sedef-adasi: sha256:75b3ee52acc6c468
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-yesilkoey-und-atakoey
+  - sec-01-03-zeyport-yenikapi-und-kumkapi
+  - sec-02-01-ueberblick
+  - sec-02-02-karakoey-und-goldenes-horn
+  - sec-02-03-haydarpasa-kadikoey-und-harem
+  - sec-03-01-ueberblick
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+  - sec-04-01-ueberblick
+  - sec-04-02-moda-kalamis-und-fenerbahce
+  - sec-04-03-caddebostan-bis-kartal
+  - sec-05-01-ueberblick
+  - sec-05-02-kinaliada-und-burgazada
+  - sec-05-03-heybeliada
+  - sec-05-04-bueyuekada-und-sedef-adasi
+  date: '2026-12-26'
+  result: passed
+  time: '16:58'
+  commit: a32a1fe2ad69ada0d9b0f20b4f841301997c2e88
+  digests:
+    sec-01-01-ueberblick: sha256:3b3f749e41c0e2ce
+    sec-01-02-yesilkoey-und-atakoey: sha256:b8feb40ae157dc0e
+    sec-01-03-zeyport-yenikapi-und-kumkapi: sha256:c7d6d1da4c518171
+    sec-02-01-ueberblick: sha256:5a97c11d8094675f
+    sec-02-02-karakoey-und-goldenes-horn: sha256:fb671a95d818faba
+    sec-02-03-haydarpasa-kadikoey-und-harem: sha256:ff451b45ade33b3b
+    sec-03-01-ueberblick: sha256:04f2528350272fc8
+    sec-03-02-europaeisches-ufer-bis-tarabya: sha256:cf936376fa02fd12
+    sec-03-03-asiatisches-ufer-bis-beykoz: sha256:ac6c976d2f6b20d7
+    sec-04-01-ueberblick: sha256:e5a448cc6cf93348
+    sec-04-02-moda-kalamis-und-fenerbahce: sha256:ba01b618f6489af4
+    sec-04-03-caddebostan-bis-kartal: sha256:f5d7495972733cc1
+    sec-05-01-ueberblick: sha256:5e0cc0779ab19adc
+    sec-05-02-kinaliada-und-burgazada: sha256:cf62e811441aebfa
+    sec-05-03-heybeliada: sha256:70304d420de622ac
+    sec-05-04-bueyuekada-und-sedef-adasi: sha256:75b3ee52acc6c468
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-yesilkoey-und-atakoey
+  - sec-01-03-zeyport-yenikapi-und-kumkapi
+  - sec-02-01-ueberblick
+  - sec-02-02-karakoey-und-goldenes-horn
+  - sec-02-03-haydarpasa-kadikoey-und-harem
+  - sec-03-01-ueberblick
+  - sec-03-02-europaeisches-ufer-bis-tarabya
+  - sec-03-03-asiatisches-ufer-bis-beykoz
+  - sec-04-01-ueberblick
+  - sec-04-02-moda-kalamis-und-fenerbahce
+  - sec-04-03-caddebostan-bis-kartal
+  - sec-05-01-ueberblick
+  - sec-05-02-kinaliada-und-burgazada
+  - sec-05-03-heybeliada
+  - sec-05-04-bueyuekada-und-sedef-adasi
+  date: '2026-12-26'
+  result: passed
+  time: '16:59'
+  commit: a32a1fe2ad69ada0d9b0f20b4f841301997c2e88
+  digests:
+    sec-01-01-ueberblick: sha256:3b3f749e41c0e2ce
+    sec-01-02-yesilkoey-und-atakoey: sha256:b8feb40ae157dc0e
+    sec-01-03-zeyport-yenikapi-und-kumkapi: sha256:c7d6d1da4c518171
+    sec-02-01-ueberblick: sha256:5a97c11d8094675f
+    sec-02-02-karakoey-und-goldenes-horn: sha256:fb671a95d818faba
+    sec-02-03-haydarpasa-kadikoey-und-harem: sha256:ff451b45ade33b3b
+    sec-03-01-ueberblick: sha256:04f2528350272fc8
+    sec-03-02-europaeisches-ufer-bis-tarabya: sha256:cf936376fa02fd12
+    sec-03-03-asiatisches-ufer-bis-beykoz: sha256:ac6c976d2f6b20d7
+    sec-04-01-ueberblick: sha256:e5a448cc6cf93348
+    sec-04-02-moda-kalamis-und-fenerbahce: sha256:ba01b618f6489af4
+    sec-04-03-caddebostan-bis-kartal: sha256:f5d7495972733cc1
+    sec-05-01-ueberblick: sha256:5e0cc0779ab19adc
+    sec-05-02-kinaliada-und-burgazada: sha256:cf62e811441aebfa
+    sec-05-03-heybeliada: sha256:70304d420de622ac
+    sec-05-04-bueyuekada-und-sedef-adasi: sha256:75b3ee52acc6c468
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0

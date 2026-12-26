@@ -2,11 +2,11 @@
 id: sec-02-02-karakoey-und-goldenes-horn
 number: "2.2"
 title: "Karaköy und Goldenes Horn"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Karaköy und Goldenes Horn

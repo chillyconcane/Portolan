@@ -2,11 +2,11 @@
 id: sec-01-03-zeyport-yenikapi-und-kumkapi
 number: "1.3"
 title: "Zeyport, Yenikapı und Kumkapı"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Zeyport, Yenikapı und Kumkapı

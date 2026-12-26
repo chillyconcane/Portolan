@@ -2,11 +2,11 @@
 id: sec-01-02-yesilkoey-und-atakoey
 number: "1.2"
 title: "Yeşilköy und Ataköy"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.2 Yeşilköy und Ataköy

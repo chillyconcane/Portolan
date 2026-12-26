@@ -2,11 +2,11 @@
 id: sec-04-03-caddebostan-bis-kartal
 number: "4.3"
 title: "Caddebostan bis Kartal"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.3 Caddebostan bis Kartal
