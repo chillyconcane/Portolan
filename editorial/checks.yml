@@ -184,3 +184,39 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
   notes: 0
+- id: pr-010
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: c9498a95fadf0905b61ed5ad1ad3ecee3ccff2e3
+  digests:
+    mat-vorwort: sha256:2f6cf5c84dca4788
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-011
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: c9498a95fadf0905b61ed5ad1ad3ecee3ccff2e3
+  digests:
+    mat-vorwort: sha256:2f6cf5c84dca4788
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-012
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: c9498a95fadf0905b61ed5ad1ad3ecee3ccff2e3
+  digests:
+    mat-vorwort: sha256:2f6cf5c84dca4788
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
