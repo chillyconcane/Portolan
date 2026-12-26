@@ -4,7 +4,7 @@ project:
   title_short: Antibes, Nizza, Monaco und Menton
   working_title: Antibes, Nizza, Monaco und Menton
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Revierführer für die Küste der Alpes-Maritimes vom Golfe-Juan über Antibes, Nizza, Villefranche-sur-Mer und Monaco bis Menton an der italienischen Grenze.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
