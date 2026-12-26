@@ -26,7 +26,7 @@ Niedrige Halbinsel Ras Ibn Hani mit Riffbuchten, kleiner Hafen Minet el Beida, S
 
 ### Ras Ibn Hani
 
-Ras Ibn Hani ist die Nordwestspitze einer niedrigen Halbinsel mit den Resten eines Tempels. Von Süden aus der Ferne wirkt sie wie eine Kette felsiger Inselchen. Auf der Spitze steht das Feuer Fl W 5s, 18 m, 12 sm (Stand 2025). Die kleinen, flachen Buchten um die Halbinsel sind durch Riffe versperrt.
+Ras Ibn Hani ist die Nordwestspitze einer niedrigen Halbinsel mit den Resten eines Tempels. Von Süden aus der Ferne wirkt sie wie eine Kette felsiger Inselchen. Auf der Spitze steht das Feuer Fl W 5 s, 18 m, 12 sm (Stand 2025). Die kleinen, flachen Buchten um die Halbinsel sind durch Riffe versperrt.
 
 ### Minet el Beida
 
@@ -34,8 +34,8 @@ Minet el Beida liegt an der Südwestseite einer Bucht nördlich von Ras Ibn Hani
 
 ### Ras al Fasuri
 
-Ras al Fasuri ist ein auffälliges Vorgebirge aus steilen, hohen Klippen mit tiefem Wasser dicht davor; es trägt das Feuer Q(3) W 5s auf 74 m Höhe, 5 sm (Stand 2025). Dicht nordöstlich davon liegt das Flüssiggasterminal Borj Islam mit 11 m Wassertiefe; ein Zementwerk mit hohem Schornstein steht daneben. Gastanker bis 5000 t machen hier mit Buganker und Heckleinen zum Land fest, Lotsen kommen aus Latakia.
+Ras al Fasuri ist ein auffälliges Vorgebirge aus steilen, hohen Klippen mit tiefem Wasser dicht davor; es trägt das Feuer Q(3)W 5 s auf 74 m Höhe, 5 sm (Stand 2025). Dicht nordöstlich davon liegt das Flüssiggasterminal Borj Islam mit 11 m Wassertiefe; ein Zementwerk mit hohem Schornstein steht daneben. Gastanker bis 5000 t machen hier mit Buganker und Heckleinen zum Land fest, Lotsen kommen aus Latakia.
 
 ### Ras al Bassit
 
-Ras al Bassit ist ein flaches, vorspringendes Kap unter einem 50 m hohen Kalkhügel mit flachem Gipfel. Ein 12 m hoher Turm auf dem Kap trägt das Feuer Fl W 4s, 75 m, 14 sm (Stand 2025). 1 sm südlich des Feuers liegt eine markante Spitze mit einer Turmruine. Etwa 7 sm nordöstlich von Ras al Bassit verläuft bei der Kassab-Bucht die Küstengrenze zur Türkei.
+Ras al Bassit ist ein flaches, vorspringendes Kap unter einem 50 m hohen Kalkhügel mit flachem Gipfel. Ein 12 m hoher Turm auf dem Kap trägt das Feuer Fl W 4 s, 75 m, 14 sm (Stand 2025). 1 sm südlich des Feuers liegt eine markante Spitze mit einer Turmruine. Etwa 7 sm nordöstlich von Ras al Bassit verläuft bei der Kassab-Bucht die Küstengrenze zur Türkei.

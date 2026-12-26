@@ -34,4 +34,4 @@ Jableh (Jablah) liegt 6 sm nördlich von Ras Baldat al Malik inmitten von Gärte
 
 ### Ras Ziyarah
 
-Das felsige Vorgebirge Ras Ziyarah bildet die Südseite der Ansteuerung von Latakia. Auf seiner Südspitze steht das Feuer Fl(2) W 9s, 22 m, 10 sm (Stand 2025). Rund 0,2 sm südwestlich davon wurde 1983 ein gestrandetes Wrack gemeldet.
+Das felsige Vorgebirge Ras Ziyarah bildet die Südseite der Ansteuerung von Latakia. Auf seiner Südspitze steht das Feuer Fl(2)W 9 s, 22 m, 10 sm (Stand 2025). Rund 0,2 sm südwestlich davon wurde 1983 ein gestrandetes Wrack gemeldet.
