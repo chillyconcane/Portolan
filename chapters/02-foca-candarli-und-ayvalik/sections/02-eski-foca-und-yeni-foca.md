@@ -2,11 +2,11 @@
 id: sec-02-02-eski-foca-und-yeni-foca
 number: '2.2'
 title: "Eski Foça und Yeni Foça"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Eski Foça und Yeni Foça
 

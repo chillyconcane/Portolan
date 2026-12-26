@@ -2,11 +2,11 @@
 id: sec-02-06-ayvalik-und-cunda
 number: '2.6'
 title: "Ayvalık und Cunda"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.6 Ayvalık und Cunda
 

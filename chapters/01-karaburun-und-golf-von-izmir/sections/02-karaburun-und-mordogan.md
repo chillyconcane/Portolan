@@ -2,11 +2,11 @@
 id: sec-01-02-karaburun-und-mordogan
 number: '1.2'
 title: "Karaburun und Mordoğan"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Karaburun und Mordoğan
 

@@ -2,11 +2,11 @@
 id: sec-02-05-dikili
 number: '2.5'
 title: "Dikili"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Dikili
 

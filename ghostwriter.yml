@@ -100,7 +100,7 @@ structure:
     public: true
     title: "Karaburun und Golf von İzmir"
     path: chapters/01-karaburun-und-golf-von-izmir
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -126,7 +126,7 @@ structure:
     public: true
     title: "Foça, Çandarlı und Ayvalık"
     path: chapters/02-foca-candarli-und-ayvalik
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false

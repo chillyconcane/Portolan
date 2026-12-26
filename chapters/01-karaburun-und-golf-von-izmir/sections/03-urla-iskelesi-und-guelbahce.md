@@ -2,11 +2,11 @@
 id: sec-01-03-urla-iskelesi-und-guelbahce
 number: '1.3'
 title: "Urla İskele und Gülbahçe"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Urla İskele und Gülbahçe
 

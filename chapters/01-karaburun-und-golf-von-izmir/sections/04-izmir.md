@@ -2,11 +2,11 @@
 id: sec-01-04-izmir
 number: '1.4'
 title: "İzmir"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 İzmir
 

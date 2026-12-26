@@ -4,13 +4,17 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick: Küste von Foça bis Ayvalık | `revision` |
-| 2.2 | Eski Foça und Yeni Foça | `revision` |
-| 2.3 | Aliağa | `revision` |
-| 2.4 | Çandarlı | `revision` |
-| 2.5 | Dikili | `revision` |
-| 2.6 | Ayvalık und Cunda | `revision` |
+| 2.1 | Überblick: Küste von Foça bis Ayvalık | `approved` |
+| 2.2 | Eski Foça und Yeni Foça | `approved` |
+| 2.3 | Aliağa | `approved` |
+| 2.4 | Çandarlı | `approved` |
+| 2.5 | Dikili | `approved` |
+| 2.6 | Ayvalık und Cunda | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
+
+## Kapitelzusammenführung
+
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.
