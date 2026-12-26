@@ -818,3 +818,27 @@ entries:
   by: chat
   commit: 500be689a1ddc8780f4796de5aee19a0633b788b
   note: content_sha256=43037c35f1e97329a3cd373ac13cfd691ca48a27d606f9b631d537a221b9facb
+- kind: section
+  id: sec-02-01-porto-di-chioggia
+  action: revoked
+  at: '2026-12-26T05:30:00+00:00'
+  by: chat
+  commit: 3bb2ba4359cda4375bb59ed2826d0005a2c4afa6
+  note: 'INITIAL-Nachlauf b-003 (26.12.2026, #1315): MOSE-Schleuse Ca'' Roman nach Betreiberangaben eingearbeitet,
+    „500 m Abstand“ und Verordnung 01/2023 gestrichen. Abschnitt bleibt offen, Abschluss durch Peter.'
+- kind: section
+  id: sec-03-01-porto-di-lido
+  action: revoked
+  at: '2026-12-26T05:30:00+00:00'
+  by: chat
+  commit: 3bb2ba4359cda4375bb59ed2826d0005a2c4afa6
+  note: 'INITIAL-Nachlauf b-003 (26.12.2026, #1315): Verordnung 104/2020 im Wortlaut eingearbeitet, Schleuse Treporti
+    und kleinste Steuergeschwindigkeit ergänzt. Abschnitt bleibt offen, Abschluss durch Peter.'
+- kind: section
+  id: sec-04-02-porto-di-malamocco
+  action: revoked
+  at: '2026-12-26T05:30:00+00:00'
+  by: chat
+  commit: 3bb2ba4359cda4375bb59ed2826d0005a2c4afa6
+  note: 'INITIAL-Nachlauf b-003 (26.12.2026, #1315): Verordnung 104/2020 im Wortlaut, Sperrung der Schleuse und
+    Maße eingearbeitet, Schließungszahlen der Autorità ergänzt. Abschnitt bleibt offen, Abschluss durch Peter.'

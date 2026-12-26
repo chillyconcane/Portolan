@@ -91,3 +91,76 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-gc-venezia-ord-104-2020
+  type: document
+  title: 'Ordinanza n. 104/2020: Disciplina della navigazione in occasione del sollevamento delle barriere del Mo.S.E.'
+  author:
+  - literal: Capitaneria di porto di Venezia
+  issued:
+    date-parts:
+    - - 2020
+      - 3
+      - 7
+  URL: https://www.guardiacostiera.gov.it/portale/documents/49535/0/Ord+104+2020.pdf/a6ee0be9-5d9d-e26c-0c21-614776e6a4e8
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: Amtliches PDF (5 Seiten, 1.258.211 Byte, SHA256 32ff85ad6dbe99da177281b5c33bba7b1bb947c33a3485232bf106e1149980ea),
+    Art. 1 bis 5 am 26.12.2026 vollständig gelesen. Gefunden im Ordinanzenregister der Guardia Costiera (Suche „MOSE“).
+    Die Anlagen mit den Plänen der gesperrten Wasserflächen sind Bildseiten und wurden nicht ausgewertet. Spätere
+    Änderungen der Verordnung nicht geprüft.
+  gw:
+    kind: web
+- id: src-mosevenezia-bocche
+  type: webpage
+  title: 'MOSE Venezia: Bocca di Lido, Bocca di Malamocco, Bocca di Chioggia'
+  author:
+  - literal: Ministero delle Infrastrutture e dei Trasporti, Provveditorato Interregionale per le Opere Pubbliche
+      del Veneto – Trentino Alto Adige – Friuli Venezia Giulia; Konzessionär Consorzio Venezia Nuova
+  URL: https://mosevenezia.eu/bocca-di-lido/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: Betreiberseiten zu den drei Einfahrten (Bauwerke, Schleusen, Becken), am 26.12.2026 gelesen. Beschreiben
+    den Ausbauzustand; Betriebsregeln stehen dort nicht.
+  gw:
+    kind: web
+- id: src-autorita-laguna-operativita-mose
+  type: webpage
+  title: Operatività M.O.S.E.
+  author:
+  - literal: Autorità per la Laguna di Venezia – Nuovo Magistrato alle Acque
+  URL: https://www.autoritalaguna.it/operativita-m-o-s-e/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: Laufender Betriebszustand je Barriere und Liste der Schließungen mit Datum, Dauer und Höchstwasserständen;
+    am 26.12.2026 gelesen (Saison 2025/2026 49 Schließungen, 2026 45, Stand 22.12.2026).
+  gw:
+    kind: web
+- id: src-velaveneta-semafori-2026-05-15
+  type: webpage
+  title: Semafori MoSE offline, sempre più urgente il ritorno del servizio informativo per la navigazione in laguna
+  author:
+  - literal: Velaveneta.it
+  issued:
+    date-parts:
+    - - 2026
+      - 5
+      - 15
+  URL: https://www.velaveneta.it/2026/05/15/semafori-mose-offline-sempre-piu-urgente-il-ritorno-del-servizio-informativo-per-la-navigazione-in-laguna/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: Fachpresse, ergänzende Quelle. Meldet die Einstellung des Semaforo-Dienstes nach dem Ende des MOSE-Kommissariats.
+    Ersetzt keine amtliche Quelle.
+  gw:
+    kind: web

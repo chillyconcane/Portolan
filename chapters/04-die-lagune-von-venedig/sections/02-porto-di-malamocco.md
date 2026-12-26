@@ -2,11 +2,11 @@
 id: sec-04-02-porto-di-malamocco
 number: '4.2'
 title: Porto di Malamocco
-status: approved
+status: revision
 fact_check: requested
 approvals:
   writing: true
-  section: true
+  section: false
 ---
 
 # 4.2 Porto di Malamocco
@@ -30,6 +30,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 **Initialisierung 08.12.2026:** Abschnitt nach Themen am Ort gegliedert und neu gefasst. Belege: Pub. 131 (2025) Abschn. 19.9, S. 456–457, und 19.10, S. 461 (Nachtbeschränkung); Feuer Pub. 113 (Nov. 2025) Nr. 11484, 11488 (Fl.(3)W. 12s, 25 m, 16 sm), 11490, 11496, 11500. Die Molenkopffeuer stehen in der Liste unter der Gruppe CHIOGGIA, ihre Positionen (45°20'N) liegen aber an der Einfahrt Malamocco. Der 250-m-Kreis um die ozeanographische Tonne (nicht belegt, siehe Nachrecherche) und der Satz zu den Bauarbeiten 2008 sind gestrichen; Befund. Marker entfernt. Keine Freigabe.
 
 **Befunde geschlossen 24.12.2026 (#1315, E11/E12):** b-003: Küstenwarnung IT-70CB4073 (12./13.11.2026: Durchfahrt Lido, Malamocco, Chioggia verboten, 500 m Abstand) nach sealagom.com; Ordinanza 10/2023 Capitaneria di porto Venezia nach velaveneta.it (15.07.2025); Schleuse Malamocco für große Schiffe, Schleusen Lido und Chioggia für Fischer- und Sportboote nach Sky TG24. Verbleibende Lücken stehen als „nicht belegt“ im Text. Stufe gering. Keine Freigabe durch diesen Eintrag.
+**Nachlauf 26.12.2026 (#1315, b-003):** Verordnung 104/2020 der Capitaneria di porto Venezia vom 07.03.2020 im amtlichen PDF gelesen (Art. 1–5): Sperrung der in den Anlagen bezeichneten Wasserflächen für Fahrzeuge jeder Art, Ausnahmen nach Art. 1 und 2, Durchfahrt vor den letzten 60 Minuten vor dem Hochfahren, Schleuse an der Einfahrt Malamocco während des Hochfahrens für die Schifffahrt gesperrt (Art. 1 Abs. 3; die Verordnung nennt sie „già chiusa sul lato laguna“, also im Bauzustand von 2020 – im Text als Widerspruch zur Betreiberseite offengelegt), Bekanntgabe als Gefahrenmeldung, Nachricht an die Seefahrer und UKW 13/16, Bußgeld nach Art. 53 Abs. 4 D.Lgs. 171/2005. Maße der Schleuse (280 m × 39 m, 12 m Tiefgang, Kammer 380 m × 50 m) nach der Betreiberseite. Betriebszustand und Schließungsliste (Saison 2025/2026: 49) nach „Operatività M.O.S.E.“ der Autorità per la Laguna di Venezia, abgerufen 26.12.2026; Einstellung des Semaforo-Dienstes nach velaveneta.it (15.05.2026). Gestrichen: „500 m Abstand zu den Toren“ und die Nummer 10/2023 (beide nicht am amtlichen Wortlaut belegt). Abschnitt für die Änderung geöffnet, Abschluss durch Peter.
+
 
 ## Manuskript
 
@@ -56,7 +58,13 @@ Zwischen den Wellenbrechern läuft der Strom zeitweise mit mehr als 5 kn. Bei Fo
 - Im Canale Litoraneo gilt höchstens 6 kn.
 - Lotsenpflicht; die Lotsen sind über UKW-Kanal 12 oder 13 erreichbar und steigen etwa 2 sm ostsüdöstlich des Nordmolenkopfs über. Vor dem Ankern ist die Lotsenstation zu rufen (Stand 2025).
 
-Bei Hochwasser schließen die Sperrwerke des MOSE die Einfahrt. Während der Schließung ist die Durchfahrt verboten, und zu den Toren ist 500 m Abstand zu halten; die Schließungen werden als Küstenwarnung bekanntgegeben (Stand November 2026). Eine Schleuse für große Schiffe hält den Verkehr nach Porto Marghera auch bei geschlossenen Toren offen. Ob Sportboote sie benutzen dürfen, ist nicht belegt.
+#### Sperrwerk MOSE
+
+Bei Hochwasser fahren die Sperrwerke des MOSE aus. Während dieser Zeit gilt die Verordnung 104/2020 der Capitaneria di porto Venezia. Sie sperrt die in ihren Anlagen bezeichneten Wasserflächen an der Einfahrt für Fahrzeuge jeder Art, auch zum Anhalten und Ankern; ausgenommen sind Fahrzeuge von Küstenwache, Polizei und Rettungsdienst, der Auxiliary-Küstenwache und des technisch-nautischen Dienstes sowie die Sicherungsboote des Betreibers. Schiffe müssen die Einfahrt vor den letzten 60 Minuten vor dem Hochfahren passieren. Hochfahren, Absenken und Verschiebungen werden als Gefahrenmeldung und als Nachricht an die Seefahrer veröffentlicht und über UKW-Kanal 13 und 16 durchgesagt; die Grenzen des gesperrten Bereichs stehen in den Anlagen der Verordnung und in der Gefahrenmeldung. Zuwiderhandlungen von Sportfahrzeugen werden nach Art. 53 Abs. 4 des Dekrets 171/2005 geahndet.
+
+Die Schleuse auf der Südseite hält den Verkehr nach Porto Marghera offen; sie nimmt Schiffe bis 280 m Länge, 39 m Breite und 12 m Tiefgang auf. Nach der Verordnung 104/2020 ist sie während des Hochfahrens für die Schifffahrt gesperrt; ob das heute noch gilt, ist nicht belegt.
+
+Betriebszustand und Schließungen veröffentlicht die Autorità per la Laguna di Venezia; in der Saison 2025/2026 verzeichnete sie 49 Schließungen (Stand 22. Dezember 2026). Der frühere Semaforo-Dienst des MOSE-Kommissariats ist mit dessen Auflösung eingestellt.
 
 #### Ankern und Gefahren
 
