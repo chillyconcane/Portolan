@@ -4,7 +4,7 @@ project:
   title_short: Golf von La Spezia und Versilia
   working_title: Golf von La Spezia und Versilia
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Der Golf von La Spezia mit Portovenere, Palmaria und Lerici und die Versilia-Küste über Marina di Carrara bis Viareggio.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
