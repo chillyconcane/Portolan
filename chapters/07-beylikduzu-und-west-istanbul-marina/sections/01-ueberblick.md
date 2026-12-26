@@ -30,5 +30,3 @@ Beylikdüzü ist ein Distrikt der Provinz Istanbul an der Nordküste des Marmara
 Die Küste ist städtisch geprägt. Dereağzı und Gürpınar sind Küstenorte mit kleinen Ankerplätzen und einem Fischerhafen. Die West Istanbul Marina ist die größte Marina des Abschnitts; sie hat eine Zollabfertigung und ist ein Port of Entry. Für die Durchfahrt nach Osten ist mit Berufsschifffahrt und Marinaverkehr zu rechnen. Östlich von Beylikdüzü liegt der Bereich der Verkehrstrennungsanlage für die Südausfahrt des Istanbul-Bosporus; für die Durchfahrt nach Osten sind die TSS-Regeln zu beachten.
 
 Tiefen, Liegeplätze und Gebühren sind nicht für alle Plätze belegt. Vor dem Anlaufen ist der Betreiber zu fragen. Maßgeblich für die Einfahrt ist die aktuelle Seekarte.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.

@@ -7,28 +7,32 @@ befunde:
   befund: Für den Hafen Şarköy liegen keine bestätigten Tiefen, Liegeplätze, Gebühren oder Funkkanäle vor; die Community-Hinweise
     sind ungeprüft.
   richtung: Hafenmeister oder Hafenbehörde und aktuelle Seekarte im Nachlauf prüfen.
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-002
   abschnitt: sec-01-03-murefte-und-hoskoy
   art: fakt
   schweregrad: mittel
   befund: Für Mürefte und Hoşköy sind nur das Feuer Hoşköy und die Community-Hinweise belegt; Hafenangaben fehlen.
   richtung: Hafenmeister und Seekarte im Nachlauf prüfen.
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-003
   abschnitt: sec-02-03-tekirdag
   art: fakt
   schweregrad: mittel
   befund: Die Feuer in Tekirdağ sind belegt, eine Betreiberangabe für den Yachthafen fehlt.
   richtung: Betreiber oder Hafenbehörde im Nachlauf fragen.
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-004
   abschnitt: sec-03-02-kanli-liman
   art: fakt
   schweregrad: mittel
   befund: Kanlı Liman ist nur über Community-Hinweise belegt; die Bucht ist unbeleuchtet.
   richtung: Seekarte und örtliche Verifikation im Nachlauf.
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-005
   abschnitt: sec-03-03-marmara-ereglisi
   art: fakt
@@ -43,14 +47,16 @@ befunde:
   schweregrad: mittel
   befund: Die Feuer in Silivri sind belegt; Yachtliegeplätze, Tiefen und Gebühren nicht.
   richtung: Hafenmeister und Seekarte im Nachlauf prüfen.
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-007
   abschnitt: sec-05-02-guzelce
   art: fakt
   schweregrad: mittel
   befund: Die Güzelce Marina nennt keinen VHF-Kanal; die Einfahrt ist im Leuchtfeuerverzeichnis nicht geführt.
   richtung: Betreiber im Nachlauf fragen.
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-008
   abschnitt: sec-06-03-kiyi-istanbul-marina
   art: fakt
@@ -113,7 +119,8 @@ befunde:
   befund: Die operativen Anlauf- und Liegeregeln der Terminals von Opet und Botaş sind nicht beim Betreiber oder der Hafenbehörde
     erfragt.
   richtung: Betreiber und Hafenbehörde im Nachlauf fragen.
-  status: offen
+  frage: 'Lektorat A.4 26.12.2026: im Text als nicht belegt (Stand 12/2026) bzw. mit Prüfhinweis gekennzeichnet; Fachnachprüfung bleibt dem Nachlauf.'
+  status: erledigt
 - id: b-016
   abschnitt: sec-06-02-buyukcekmece
   art: fakt

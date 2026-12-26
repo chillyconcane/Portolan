@@ -27,10 +27,8 @@ Grundlage: Recherchelauf 001 und Brainstorminglauf 001. Quellen und Belege: `sou
 
 ### Dereağzı
 
-Dereağzı ist ein Küstenort im Distrikt Beylikdüzü der Provinz Istanbul. Die Erfahrungshinweise nennen einen Ankerplatz mit Schlamm als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest (3,5 aus zwei Bewertungen, letzte Bewertung 20.08.2026). Die Angaben sind schwach belegt und ohne Anspruch auf Repräsentativität. Ein eigenes Feuer ist im Leuchtfeuerverzeichnis für Dereağzı nicht geführt. Tiefen und Liegeplätze sind offen. Süd- und Westwind laufen ungehindert ein.
+Dereağzı ist ein Küstenort im Distrikt Beylikdüzü der Provinz Istanbul. Die Seglerberichte nennen einen Ankerplatz mit Schlamm als Ankergrund und Schutz bei Nord, Nordost, Ost und Nordwest (3,5 aus zwei Bewertungen, letzte Bewertung 20.08.2026). Die Angaben sind schwach belegt und ohne Anspruch auf Repräsentativität. Ein eigenes Feuer ist im Leuchtfeuerverzeichnis für Dereağzı nicht geführt. Tiefen und Liegeplätze sind offen. Süd- und Westwind laufen ungehindert ein.
 
 ### Gürpınar
 
-Gürpınar ist ein Küstenort im Distrikt Beylikdüzü der Provinz Istanbul. Der Ort hat einen kleinen Hafen. Die Erfahrungshinweise nennen für Gürpınar keine Note; der Hafen ist nur als Kandidat geführt. Ein Liegeplatz für Yachten, Tiefen und Gebühren sind nicht belegt. Ein eigenes Feuer ist im Leuchtfeuerverzeichnis für Gürpınar nicht geführt. Der Hafen ist klein; vor dem Anlaufen ist der Hafenmeister zu fragen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.
+Gürpınar ist ein Küstenort im Distrikt Beylikdüzü der Provinz Istanbul. Der Ort hat einen kleinen Hafen. Die Seglerberichte nennen für Gürpınar keine Note; der Hafen ist nur als Kandidat geführt. Ein Liegeplatz für Yachten, Tiefen und Gebühren sind nicht belegt. Ein eigenes Feuer ist im Leuchtfeuerverzeichnis für Gürpınar nicht geführt. Der Hafen ist klein; vor dem Anlaufen ist der Hafenmeister zu fragen.

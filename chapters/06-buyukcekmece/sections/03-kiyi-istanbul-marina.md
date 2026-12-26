@@ -31,7 +31,7 @@ Die Kıyı İstanbul Marina liegt an der Nordküste des Marmarameers im Distrikt
 
 #### Ansteuerung
 
-Der Betreiber gibt die Position N 41°00′56″ E 28°34,56′ an; der Funkkanal ist VHF 73. Ein eigenes Feuer für die Marina ist im Leuchtfeuerverzeichnis nicht geführt. Die Einfahrt erfolgt nach Sicht und Seekarte; die Marina ist bei Tag an den Gebäuden des Komplexes zu erkennen.
+Der Betreiber gibt die Position 41°00,9′ N 28°34,6′ E an; der Funkkanal ist VHF 73. Ein eigenes Feuer für die Marina ist im Leuchtfeuerverzeichnis nicht geführt. Die Einfahrt erfolgt nach Sicht und Seekarte; die Marina ist bei Tag an den Gebäuden des Komplexes zu erkennen.
 
 #### Liegemöglichkeiten
 
@@ -44,5 +44,3 @@ Kontakt: Fatih Mah. Rıza Küçükoğlupaşa Cad. No: 2, Yat Limanı Doğu Alan�
 #### Warnungen
 
 Die Einfahrt liegt offen zum Marmarameer und südlichen Winden frei. Tiefen sind nicht belegt; die Einfahrt ist nach der aktuellen Seekarte zu planen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Quellenstand; er ist keine flächendeckende Neubestätigung aller Revierangaben.
