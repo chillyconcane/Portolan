@@ -157,3 +157,33 @@ checks:
     sec-05-02-oreoi-glyfa-und-gardiki: sha256:4b793279d7a03a11
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 0660d37470f21882025da56ee5ca6d51296d3c49
+  digests:
+    mat-vorwort: sha256:d2c8f00b2723154b
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-008
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 0660d37470f21882025da56ee5ca6d51296d3c49
+  digests:
+    mat-vorwort: sha256:d2c8f00b2723154b
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-009
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 0660d37470f21882025da56ee5ca6d51296d3c49
+  digests:
+    mat-vorwort: sha256:d2c8f00b2723154b
+  report: editorial/vorwort-pruefung-2026-12-26.md
