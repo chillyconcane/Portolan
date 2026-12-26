@@ -2,11 +2,11 @@
 id: sec-02-02-guendogan-tuerkbuekue-und-torba
 number: '2.2'
 title: "Gündoğan, Türkbükü und Torba"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Gündoğan, Türkbükü und Torba
 

@@ -2,11 +2,11 @@
 id: sec-02-05-didim
 number: '2.5'
 title: "Didim"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Didim
 

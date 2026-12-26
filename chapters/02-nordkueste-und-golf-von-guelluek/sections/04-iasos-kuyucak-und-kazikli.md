@@ -2,11 +2,11 @@
 id: sec-02-04-iasos-kuyucak-und-kazikli
 number: '2.4'
 title: "Iasos, Kuyucak und Kazıklı"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Iasos, Kuyucak und Kazıklı
 

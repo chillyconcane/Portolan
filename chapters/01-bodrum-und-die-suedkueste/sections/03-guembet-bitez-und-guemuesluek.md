@@ -2,11 +2,11 @@
 id: sec-01-03-guembet-bitez-und-guemuesluek
 number: '1.3'
 title: "Gümbet, Bitez und Gümüşlük"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Gümbet, Bitez und Gümüşlük
 
