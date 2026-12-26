@@ -4,7 +4,7 @@ project:
   title_short: Straße von Gibraltar – Nordseite
   working_title: Straße von Gibraltar – Nordseite
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Straße von Gibraltar – Nordseite: Kapitel 1 – Cabo Trafalgar und Barbate; Kapitel 2 – Tarifa; Kapitel 3 – Algeciras und die Bucht von Gibraltar; Kapitel 4 – Gibraltar. Der Band begleitet die Planung.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der spanischen Südküste oder die Passage durch die Straße von Gibraltar selbst planen und verantworten, auch als Überführung zwischen Atlantik und Mittelmeer. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
