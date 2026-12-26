@@ -45,3 +45,83 @@ entries:
   by: chat
   commit: 604b5d9a71d3c44544a191dc9a1ed231b457fcf4
   note: content_sha256=9fe2bcf1d3e408a4f3ecbe1fc2182fd92c0d2b0e08102f5bbe7c2beb1bde60d3
+- kind: section
+  id: sec-01-03-serce-limani
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: content_sha256=9e60679fbd1aeaa05d6f692696c10209ebb8b609c2b4164090775323dff06ea7
+- kind: section
+  id: sec-01-04-soeguet
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: content_sha256=7f760ed8616e5cba3ed989656172dca745a1668408b097295e496d5a292fd76b
+- kind: section
+  id: sec-02-02-bozburun
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: content_sha256=dc4ad6969e757a0e946d977e9bf27371cad2143a223d446574aabb8aa598d27c
+- kind: section
+  id: sec-02-03-selimiye
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: content_sha256=02201c1cc546dc55839746d517e023c2099398034aa09134a403bec227f62206
+- kind: section
+  id: sec-02-04-orhaniye-und-keci-buekue
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: content_sha256=0ad07c65a65dcfcb9cef20a9fea61493384136ea9fb551afc258198539d823b7
+- kind: section
+  id: sec-03-02-datca
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: content_sha256=13d4b850e709d0f40a89cd391c0efa7209b2612b740618b04f18076544ea58cb
+- kind: section
+  id: sec-03-03-koermen
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: content_sha256=b1205e4f9e71cc1c6507d1f56183d8dc96fe9054a0d9fe456f7e8243b25b59fc
+- kind: section
+  id: sec-03-05-knidos
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: content_sha256=73507204eb5a47afeec176c6f403154901c5fe83c611df55d4658ef2cc962811
+- kind: chapter
+  id: ch-01-suedkueste-bozukkale-serce-und-soeguet
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-02-golf-von-hisaroenue
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: chapter
+  id: ch-03-datca-halbinsel
+  action: granted
+  at: '2026-12-26T16:04:52+00:00'
+  by: chat
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
