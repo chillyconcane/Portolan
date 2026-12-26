@@ -564,3 +564,39 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: 'A.4 25.12.2026: Nachprüfung nach Textänderung'
   notes: 0
+- id: pr-047
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:03'
+  commit: b385b033e23a21d3a71a22d19b924b26f6c40e66
+  digests:
+    mat-vorwort: sha256:47079984094d185e
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-048
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:04'
+  commit: b385b033e23a21d3a71a22d19b924b26f6c40e66
+  digests:
+    mat-vorwort: sha256:47079984094d185e
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-049
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '16:04'
+  commit: b385b033e23a21d3a71a22d19b924b26f6c40e66
+  digests:
+    mat-vorwort: sha256:47079984094d185e
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
