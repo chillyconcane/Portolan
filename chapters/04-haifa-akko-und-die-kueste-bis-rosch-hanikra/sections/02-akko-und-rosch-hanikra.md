@@ -2,11 +2,11 @@
 id: sec-04-02-akko-und-rosch-hanikra
 number: '4.2'
 title: Akko und Rosch haNikra
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.2 Akko und Rosch haNikra
 

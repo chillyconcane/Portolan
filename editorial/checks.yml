@@ -1,0 +1,60 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-akko-und-rosch-hanikra
+  date: '2026-12-26'
+  result: passed
+  time: '17:02'
+  commit: 495e2eb83ecaf49fdd62de5b7707b8f91729b5aa
+  digests:
+    sec-02-01-ueberblick: sha256:bd46d8bf2aa17293
+    sec-03-01-ueberblick: sha256:e45375d3c91c6336
+    sec-04-01-ueberblick: sha256:87c153c92e01ee76
+    sec-04-02-akko-und-rosch-hanikra: sha256:5799f616812b8b0c
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-akko-und-rosch-hanikra
+  date: '2026-12-26'
+  result: passed
+  time: '17:03'
+  commit: 495e2eb83ecaf49fdd62de5b7707b8f91729b5aa
+  digests:
+    sec-02-01-ueberblick: sha256:bd46d8bf2aa17293
+    sec-03-01-ueberblick: sha256:e45375d3c91c6336
+    sec-04-01-ueberblick: sha256:87c153c92e01ee76
+    sec-04-02-akko-und-rosch-hanikra: sha256:5799f616812b8b0c
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-02-01-ueberblick
+  - sec-03-01-ueberblick
+  - sec-04-01-ueberblick
+  - sec-04-02-akko-und-rosch-hanikra
+  date: '2026-12-26'
+  result: passed
+  time: '17:03'
+  commit: 495e2eb83ecaf49fdd62de5b7707b8f91729b5aa
+  digests:
+    sec-02-01-ueberblick: sha256:bd46d8bf2aa17293
+    sec-03-01-ueberblick: sha256:e45375d3c91c6336
+    sec-04-01-ueberblick: sha256:87c153c92e01ee76
+    sec-04-02-akko-und-rosch-hanikra: sha256:5799f616812b8b0c
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
