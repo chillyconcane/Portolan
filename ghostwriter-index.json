@@ -1,6 +1,6 @@
 {"format":1,"project":{"title":"Ölüdeniz bis Kekova","title_short":"Ölüdeniz bis Kekova","author":"Peter Löffler","current_edition":0,"cost":{"amount":null,"estimated":false,"text":"–"}},"workflow":{"current_chapter_id":"","current_section_id":""},
 "matter":[
-{"id":"mat-vorwort","kind":"foreword","area":"front","title":"Vorwort","path":"matter/vorwort.md","status":"writing","approvals":{"writing":true,"section":false},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
+{"id":"mat-vorwort","kind":"foreword","area":"front","title":"Vorwort","path":"matter/vorwort.md","status":"approved","approvals":{"writing":true,"section":true},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0}}
 ],
 "chapters":[
 {"id":"ch-01-von-oeluedeniz-bis-kas","number":1,"title":"Von Ölüdeniz bis Kaş","subtitle":"","path":"chapters/01-von-oeluedeniz-bis-kas","status":"approved","sections_total":4,"sections_approved":4,"cost":{"amount":null,"estimated":false,"text":"–"},"markers":{"anekdote":0,"quelle":0,"medizin":0,"recht":0,"kontinuitaet":0},"sections":[
