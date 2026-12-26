@@ -2,10 +2,10 @@
 id: mat-vorwort
 kind: foreword
 title: Vorwort
-status: writing
+status: approved
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vorwort
@@ -20,7 +20,7 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 Dieser Band beschreibt die Südwestküste Korsikas vom Golfe de Valinco bis Cargèse: den Golf mit Campomoro, Porto Pollo und Cupabia, den Hafen Propriano, den Golfe d'Ajaccio mit Isolella, Porticcio und dem Hafen Ajaccio samt seinen Ankerplätzen und Beschränkungsgebieten, La Parata und die Îles Sanguinaires sowie die Golfe de Lava und de Sagone. Er nennt Landmarken, Gefahren, Feuer, Ankerplätze und die Regeln in Hafen und Zufahrten; die Küste südlich davon bis Senetosa steht im Band Bonifacio, Wind, Funk und Einreise im Grundlagenband der Serie.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis August 2026 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit dem Seehandbuch Pub. 131 in der 19. Auflage von 2025 (berichtigt bis Juli 2025) abgeglichen, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
 
 ### Positionsangaben
 
