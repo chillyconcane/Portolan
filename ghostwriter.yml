@@ -100,7 +100,7 @@ structure:
     public: true
     title: Küçükçekmece bis Yenikapı
     path: chapters/01-kuecuekcekmece-bis-yenikapi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -118,7 +118,7 @@ structure:
     public: true
     title: Bosporus-Einfahrt und Goldenes Horn
     path: chapters/02-bosporus-einfahrt-und-goldenes-horn
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -136,7 +136,7 @@ structure:
     public: true
     title: Bosporus
     path: chapters/03-bosporus
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -154,7 +154,7 @@ structure:
     public: true
     title: Moda bis Kartal
     path: chapters/04-moda-bis-kartal
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -172,7 +172,7 @@ structure:
     public: true
     title: Prinzeninseln
     path: chapters/05-prinzeninseln
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false

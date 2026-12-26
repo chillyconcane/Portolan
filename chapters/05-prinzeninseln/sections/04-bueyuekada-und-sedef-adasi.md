@@ -2,11 +2,11 @@
 id: sec-05-04-bueyuekada-und-sedef-adasi
 number: "5.4"
 title: "Büyükada und Sedef Adası"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Büyükada und Sedef Adası

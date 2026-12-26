@@ -2,11 +2,11 @@
 id: sec-02-03-haydarpasa-kadikoey-und-harem
 number: "2.3"
 title: "Haydarpaşa, Kadıköy und Harem"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Haydarpaşa, Kadıköy und Harem

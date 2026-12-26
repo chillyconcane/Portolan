@@ -2,11 +2,11 @@
 id: sec-03-02-europaeisches-ufer-bis-tarabya
 number: "3.2"
 title: "Europäisches Ufer bis Tarabya"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Europäisches Ufer bis Tarabya

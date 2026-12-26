@@ -2,11 +2,11 @@
 id: sec-04-02-moda-kalamis-und-fenerbahce
 number: "4.2"
 title: "Moda, Kalamış und Fenerbahçe"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Moda, Kalamış und Fenerbahçe

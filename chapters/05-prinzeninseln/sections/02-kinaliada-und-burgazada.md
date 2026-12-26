@@ -2,11 +2,11 @@
 id: sec-05-02-kinaliada-und-burgazada
 number: "5.2"
 title: "Kınalıada und Burgazada"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Kınalıada und Burgazada
