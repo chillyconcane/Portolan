@@ -4,7 +4,7 @@ project:
   title_short: Die Küste der Maures und der Golf von Saint-Tropez
   working_title: Die Küste der Maures und der Golf von Saint-Tropez
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Revierführer für die Küste der Maures von Cavalaire bis Sainte-Maxime: Baie de Cavalaire und Baie de Briande, Cap Camarat und Pampelonne, Saint-Tropez und die Häfen im Golf von Saint-Tropez mit Ansteuerung, Feuern, Liegeplätzen, Ankerplätzen und den örtlichen Anker- und Strandregeln.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der Küste zwischen Cavalaire und Sainte-Maxime mit dem Golf von Saint-Tropez selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
