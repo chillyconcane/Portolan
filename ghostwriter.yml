@@ -4,7 +4,7 @@ project:
   title_short: Costa Blanca
   working_title: Costa Blanca
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Costa Blanca: Kapitel 1 – Villajoyosa und Benidorm; Kapitel 2 – Altea und Calp; Kapitel 3 – Cabo de la Nao und Jávea; Kapitel 4 – Dénia. Der Band begleitet die Planung und Durchführung eines Törns.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der spanischen Mittelmeerküste zwischen Cabo de Palos und der französischen Grenze selbst planen und verantworten, auch als Überführung entlang der Küste. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
