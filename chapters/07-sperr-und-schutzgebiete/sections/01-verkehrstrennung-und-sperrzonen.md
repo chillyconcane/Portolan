@@ -2,11 +2,11 @@
 id: sec-07-01-verkehrstrennung-und-sperrzonen
 number: '7.1'
 title: Verkehrstrennung und Sperrzonen
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.1 Verkehrstrennung und Sperrzonen

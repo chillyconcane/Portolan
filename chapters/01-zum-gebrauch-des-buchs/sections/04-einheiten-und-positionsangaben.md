@@ -2,11 +2,11 @@
 id: sec-01-04-einheiten-und-positionsangaben
 number: '1.4'
 title: Einheiten und Positionsangaben
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.4 Einheiten und Positionsangaben

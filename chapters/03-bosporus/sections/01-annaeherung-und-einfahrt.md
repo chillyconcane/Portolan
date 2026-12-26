@@ -2,11 +2,11 @@
 id: sec-03-01-annaeherung-und-einfahrt
 number: '3.1'
 title: Annäherung und Einfahrt
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.1 Annäherung und Einfahrt

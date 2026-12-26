@@ -2,11 +2,11 @@
 id: sec-04-01-winde-und-wetterlagen
 number: '4.1'
 title: Winde und Wetterlagen
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.1 Winde und Wetterlagen

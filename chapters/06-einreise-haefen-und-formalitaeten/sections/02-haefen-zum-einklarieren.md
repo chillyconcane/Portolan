@@ -2,11 +2,11 @@
 id: sec-06-02-haefen-zum-einklarieren
 number: '6.2'
 title: Häfen zum Einklarieren
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Häfen zum Einklarieren
@@ -32,9 +32,9 @@ Für die Ein- und Ausreise mit einer ausländischen Yacht kommen im und am Marma
 | Tekirdağ | Nordküste des Marmarameers | Band 3 – Thrakische Küste |
 | İstanbul | Bosporus und Stadtgebiet | Band 4 – Istanbul, Bosporus und Prinzeninseln |
 | Çanakkale | Dardanellen | Türkische Ägäis, Band 7 – Golf von Edremit bis zu den Dardanellen |
-| Bandırma | Südküste des Marmarameers | Band 2 oder Band 5 (Überlappung noch festzulegen) |
+| Bandırma | Südküste des Marmarameers | Band 2 – Südküste und Marmara-Inseln |
 | Gemlik | Golf von Gemlik | Band 5 – Östliches Marmarameer |
-| Mudanya | Südküste des Marmarameers | Band 2 oder Band 5 (Überlappung noch festzulegen) |
+| Mudanya | Südküste des Marmarameers | Band 5 – Östliches Marmarameer |
 | Derince | Golf von İzmit | Band 5 – Östliches Marmarameer |
 
 Die Liste dient der Auswahl eines Abfertigungshafens. Sie belegt nicht, dass ein Hafen rund um die Uhr besetzt ist oder dass dort alle Abfertigungsarten möglich sind. Abfertigungsstelle, Öffnungszeiten, erreichbare Behörden und aktuelle Gebühren sind vor der Anreise beim Hafen oder bei der zuständigen Behörde zu erfragen. Die ausführlichen Hafenbeschreibungen stehen in den genannten Bänden.

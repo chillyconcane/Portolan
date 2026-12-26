@@ -2,11 +2,11 @@
 id: sec-03-02-verkehrstrennung-und-vts
 number: '3.2'
 title: Verkehrstrennung, VTS und Meldungen
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Verkehrstrennung, VTS und Meldungen

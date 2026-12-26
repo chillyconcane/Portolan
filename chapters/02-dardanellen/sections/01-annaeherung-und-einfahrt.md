@@ -2,11 +2,11 @@
 id: sec-02-01-annaeherung-und-einfahrt
 number: '2.1'
 title: Annäherung und Einfahrt
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.1 Annäherung und Einfahrt
@@ -25,9 +25,9 @@ NGA Pub. 132 (2020), Sector 20, Abschnitt 20.25; VTS-Leitfaden 2020, Abschnitt 2
 
 ## Manuskript
 
-Die Dardanellen (Çanakkale Boğazı) führen von der Ägäis in das Marmarameer. Die Einfahrt liegt zwischen Kumkale Burnu auf der asiatischen und İlyasbaba Burnu (Mehmetçik) auf der europäischen Seite, rund 2,5 Seemeilen nordnordwestlich von Kumkale Burnu.
+Die Dardanellen (Çanakkale Boğazı) führen von der Ägäis in das Marmarameer. Die Einfahrt liegt zwischen Kumkale Burnu auf der asiatischen und İlyasbaba Burnu (Mehmetçik) auf der europäischen Seite; İlyasbaba Burnu liegt rund 2,5 Seemeilen nordnordwestlich von Kumkale Burnu.
 
-In den Annäherungen und im Eingang ist ein Verkehrstrennungsgebiet eingerichtet. Seine seewärtige Grenze liegt etwa 10 Seemeilen westsüdwestlich von İlyas Burnu. Fahrzeuge, die nach Osten in die Durchfahrt einlaufen, halten sich südlich der Trennzone. Kleine Fahrzeuge, die aus südlicher Richtung innerhalb der Küstenroute anreisen, können nach einer älteren Meldung nahe der Einfahrt in das Verkehrstrennungsgebiet einlaufen; diese Angabe ist vor der Nutzung an der aktuellen Karte zu prüfen.
+In den Annäherungen und im Eingang ist ein Verkehrstrennungsgebiet eingerichtet. Seine seewärtige Grenze liegt etwa 10 Seemeilen westsüdwestlich von İlyasbaba Burnu. Fahrzeuge, die nach Osten in die Durchfahrt einlaufen, halten sich südlich der Trennzone. Kleine Fahrzeuge, die aus südlicher Richtung innerhalb der Küstenroute anreisen, können nach einer älteren Angabe nahe der Einfahrt in das Verkehrstrennungsgebiet einlaufen; ob das noch gilt, ist nicht belegt (Stand 12/2026) und an der aktuellen Karte zu prüfen.
 
 Vor der Einfahrt liegt ein Sperrgebiet, in dem Ankern, Tauchen und Arbeiten am Meeresboden verboten sind. Zwischen Gökçeada und Bozcaada wird ein Gebiet mit nicht explodierter Munition ausgewiesen; dort sind Ankern, Fischen und Unterwasserarbeiten untersagt. Die Hauptströmung setzt im Eingang westsüdwestlich mit durchschnittlich 1,5 Knoten und kann 3 Knoten erreichen; an der Südseite und am Rand der Küstenbank ist sie stärker.
 

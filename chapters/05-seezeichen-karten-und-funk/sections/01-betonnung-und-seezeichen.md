@@ -2,11 +2,11 @@
 id: sec-05-01-betonnung-und-seezeichen
 number: '5.1'
 title: Betonnung und Seezeichen
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.1 Betonnung und Seezeichen
