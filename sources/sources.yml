@@ -86,3 +86,183 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-aa-tunesien-2026
+  type: webpage
+  title: 'Tunesien: Reise- und Sicherheitshinweise'
+  author:
+  - literal: Auswärtiges Amt
+  publisher: Auswärtiges Amt
+  URL: https://www.auswaertiges-amt.de/de/service/laender/tunesien-node/tunesiensicherheit-219024
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Stand laut Text 3.12.2026; abgerufen 26.12.2026. Belegt Einreise auf dem Seeweg, Sperrzonen und Sicherheitslage in Tunesien.'
+  gw:
+    kind: web
+- id: src-aa-libyen-2026
+  type: webpage
+  title: 'Libyen: Reise- und Sicherheitshinweise (Reisewarnung)'
+  author:
+  - literal: Auswärtiges Amt
+  publisher: Auswärtiges Amt
+  URL: https://www.auswaertiges-amt.de/opendata/travelwarning/219624
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Stand laut Text 2.12.2026; abgerufen 26.12.2026. Belegt Reisewarnung, Entführungsrisiko und Kriminalität in Libyen.'
+  gw:
+    kind: web
+- id: src-noonsite-libya
+  type: webpage
+  title: 'Libya – Noonsite'
+  author:
+  - literal: Noonsite
+  publisher: Noonsite
+  URL: https://www.noonsite.com/place/libya
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abgerufen 26.12.2026. Rät Fahrtenyachten ohne vorherige Absprache mit Agenten von Libyen ab; Einklarierung nur mit Mitgliedszugang sichtbar.'
+  gw:
+    kind: web
+- id: src-noonsite-tunisia
+  type: webpage
+  title: 'Tunisia – Noonsite (Hafen- und Formalitätenseiten, u. a. Monastir)'
+  author:
+  - literal: Noonsite
+  publisher: Noonsite
+  URL: https://www.noonsite.com/place/tunisia/monastir
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abgerufen 26.12.2026. Einklarierungshäfen und Formalitäten nur mit Mitgliedszugang vollständig lesbar; im Text genannte Häfen zusätzlich gegen die Zollhafenliste tunisiayachtclearance.com abgeglichen.'
+  gw:
+    kind: web
+- id: src-iho-mbshc24-navarea3
+  type: webpage
+  title: 'NAVAREA III Report, MBSHC24, Agenda 6.5'
+  author:
+  - literal: International Hydrographic Organization
+  publisher: International Hydrographic Organization
+  URL: https://iho.int/uploads/user/Inter-Regional%20Coordination/RHC/MBSHC/MBSHC24/MBSHC24_2024_06.5_EN_NAVAREA%20III%20Report.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Bericht 2024; abgerufen 26.12.2026. Belegt Kelibia (T) übergangsweise über Malta und Surt (S) nicht in Betrieb.'
+  gw:
+    kind: web
+- id: src-itu-navtex-table
+  type: webpage
+  title: 'NAVTEX Service, International 518 kHz, Table 4 (ITU-R MARS)'
+  author:
+  - literal: International Telecommunication Union
+  publisher: International Telecommunication Union
+  URL: https://www.itu.int/en/ITU-R/terrestrial/mars/Documents/Navtex.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Im Text als ITU 2021 zitiert; abgerufen 26.12.2026, die abgerufene Fassung nennt Kelibia (T) mit Status „Non Operational“ und Surt (S) ohne Antennenposition.'
+  gw:
+    kind: web
+- id: src-rempec-tunisia
+  type: webpage
+  title: 'Tunisia, Country Profile'
+  author:
+  - literal: REMPEC (Regional Marine Pollution Emergency Response Centre for the Mediterranean Sea)
+  publisher: REMPEC (Regional Marine Pollution Emergency Response Centre for the Mediterranean Sea)
+  URL: https://www.rempec.org/en/knowledge-centre/country-profiles/tunisia/country_profile_pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Im Text als REMPEC 2025 zitiert; abgerufen 26.12.2026. Das Länderprofil nennt Häfen und Behörden; die Angabe zum Service National de Surveillance Côtière La Goulette ist im abgerufenen Profil nicht wörtlich bestätigt.'
+  gw:
+    kind: web
+- id: src-racspa-zembra-plan
+  type: webpage
+  title: 'Plan de gestion de la partie marine du parc national de Zembra et Zembretta (MedMPA)'
+  author:
+  - literal: SPA/RAC (Regional Activity Centre for Specially Protected Areas)
+  publisher: SPA/RAC (Regional Activity Centre for Specially Protected Areas)
+  URL: https://spami.medchm.net/storage/228/zembra.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Im Text als RAC/SPA zitiert; abgerufen 26.12.2026. Die Jahreszahl 2019 im Text ist an diesem Dokument nicht bestätigt. Fischereiverbot 1,5 sm (Erlass vom 28.9.1995) und Parkstatus (Dekret 77-340 von 1977) sind über medpan.org-Unterlagen zum Park belegt.'
+  gw:
+    kind: web
+- id: src-tunisienumerique-2025-08-27
+  type: webpage
+  title: 'Météo du 27 août : fortes chaleurs jusqu’à 45°C et orages attendus'
+  author:
+  - literal: Tunisie Numérique
+  publisher: Tunisie Numérique
+  URL: https://www.tunisienumerique.com/meteo-du-27-aout-fortes-chaleurs-jusqua-45c-et-orages-attendus
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Meldung vom 27.8.2025; abgerufen 26.12.2026. Nennt die Vorhersage des Institut National de la Météorologie: Meer im Norden sehr bewegt, sonst bewegt bis örtlich sehr bewegt.'
+  gw:
+    kind: web
+- id: src-imrf-2019
+  type: webpage
+  title: 'Bericht des Internationalen Seenotrettungsverbands (IMRF) zu Rettungsdiensten der Mittelmeeranrainer (2019)'
+  author:
+  - literal: International Maritime Rescue Federation
+  publisher: International Maritime Rescue Federation
+  URL: https://www.international-maritime-rescue.org/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Im Text als IMRF, 2019 zitiert. Das Dokument wurde am 26.12.2026 nicht wiedergefunden (Suche auf der Verbandsseite ohne Treffer); die Angabe bleibt Berichtsangabe und ist nicht gegen das Original geprüft.'
+  gw:
+    kind: web
+- id: src-allafrica-2025-07-28
+  type: webpage
+  title: 'Presseartikel zur Sperrung von Zembra für Besucher (28.7.2025)'
+  author:
+  - literal: allAfrica
+  publisher: allAfrica
+  URL: https://fr.allafrica.com/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Im Text als allAfrica, 28.7.2025 zitiert. Der Artikel wurde am 26.12.2026 nicht wiedergefunden; gefunden wurde nur ein Beitrag vom 23.7.2025 (RFI), nach dem Zembra nur mit Genehmigung zugänglich ist. Die Angabe zur Sperrung im Sommer 2025 bleibt Presseangabe und ist nicht gegen das Original geprüft.'
+  gw:
+    kind: web
+- id: src-webdo-2017
+  type: webpage
+  title: 'Presseartikel Webdo zu geplanten Meeres- und Küstenschutzgebieten (2017)'
+  author:
+  - literal: Webdo
+  publisher: Webdo
+  URL: https://www.webdo.tn/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Im Text als Webdo, 2017 zitiert. Der Artikel wurde am 26.12.2026 nicht wiedergefunden; die Angabe bleibt Presseangabe und ist nicht gegen das Original geprüft.'
+  gw:
+    kind: web

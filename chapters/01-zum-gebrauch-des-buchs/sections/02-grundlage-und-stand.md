@@ -29,6 +29,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 
 **Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt. Befund b-001 (16.12.): Die im Text zitierten Quellen fehlen weiter im Quellenverzeichnis `sources/sources.yml`; ohne geprüfte Fundstellen nicht ergänzt, Abschnitt bleibt offen. Keine Freigabe.
 
+**Q6 26.12.2026:** Befund b-001 erledigt: Quellen mit Adresse und Abrufdatum im Verzeichnis `sources/sources.yml` (17 Einträge); drei Presse- und Verbandsangaben (IMRF 2019, allAfrica 28.7.2025, Webdo 2017) nicht wiedergefunden und im Verzeichnis als Berichtsangabe vermerkt. Strukturlektorat mit Ausführlichkeit, Sprachlektorat und Schlusskorrektur ohne Befund (Text nennt nur die NGA-Ausgaben, alle im Verzeichnis).
+
 ## Manuskript
 
 Die nautischen Grundlagen der Reihe stammen aus den Sailing Directions (Enroute) der National Geospatial-Intelligence Agency (NGA) der Vereinigten Staaten. Die tunesische Küste steht in Pub. 131, Western Mediterranean, 19. Auflage 2025, berichtigt bis 5. Juli 2025. Die libysche Küste steht in Pub. 132, Eastern Mediterranean, 17. Auflage 2026, berichtigt bis 29. Oktober 2026, Sektor 1. Die Feuer folgen der List of Lights, Pub. 113, Stand November 2025; allgemeine Regeln für Libyen und das Seegebiet der Sailing Directions (Planning Guide), Pub. 140, 18. Auflage 2025.
