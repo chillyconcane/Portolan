@@ -2,11 +2,11 @@
 id: sec-02-03-degirmencik
 number: "2.3"
 title: "Değirmencik"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Değirmencik

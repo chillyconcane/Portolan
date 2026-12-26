@@ -2,11 +2,11 @@
 id: sec-07-03-cayagzi-und-fener-adasi
 number: "7.3"
 title: "Çayağzı und Fener Adası"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.3 Çayağzı und Fener Adası

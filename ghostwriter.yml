@@ -100,7 +100,7 @@ structure:
     public: true
     title: Übergang von den Dardanellen
     path: chapters/01-uebergang-von-den-dardanellen
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Küste von Biga
     path: chapters/02-kuste-von-biga
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -136,7 +136,7 @@ structure:
     public: true
     title: Marmara Adası
     path: chapters/03-marmara-adasi
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -162,7 +162,7 @@ structure:
     public: true
     title: Avşa
     path: chapters/04-avsa
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -180,7 +180,7 @@ structure:
     public: true
     title: Paşalimanı und Ekinlik
     path: chapters/05-pasalimani-und-ekinlik
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -198,7 +198,7 @@ structure:
     public: true
     title: Kapıdağ-Halbinsel
     path: chapters/06-kapidag-halbinsel
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
@@ -220,7 +220,7 @@ structure:
     public: true
     title: Bandırma und die Küste bis Mudanya
     path: chapters/07-bandirma-und-die-kueste-bis-mudanya
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-ueberblick
       public: false

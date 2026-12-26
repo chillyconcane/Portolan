@@ -2,11 +2,11 @@
 id: sec-06-02-erdek
 number: "6.2"
 title: "Erdek"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Erdek

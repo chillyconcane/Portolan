@@ -2,11 +2,11 @@
 id: sec-02-04-karabiga
 number: "2.4"
 title: "Karabiga und Klarya Koyu"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.4 Karabiga und Klarya Koyu

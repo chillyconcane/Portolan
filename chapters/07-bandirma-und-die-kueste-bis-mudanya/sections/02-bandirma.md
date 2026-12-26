@@ -2,11 +2,11 @@
 id: sec-07-02-bandirma
 number: "7.2"
 title: "Bandırma"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Bandırma

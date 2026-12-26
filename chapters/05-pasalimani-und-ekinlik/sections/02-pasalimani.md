@@ -2,11 +2,11 @@
 id: sec-05-02-pasalimani
 number: "5.2"
 title: "Paşalimanı-Bucht, Harmanlı und Balıklı"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.2 Paşalimanı-Bucht, Harmanlı und Balıklı

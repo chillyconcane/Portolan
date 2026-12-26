@@ -2,11 +2,11 @@
 id: sec-04-02-mavikoy
 number: "4.2"
 title: "Mavikoy"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Mavikoy
