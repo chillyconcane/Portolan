@@ -29,12 +29,12 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Gemlik
 
-Gemlik liegt am Ostende des Golfs. Am Kopf des Kais steht bei 40°26,0′ N 29°09,1′ E ein Festfeuer F.R, Feuerhöhe 12 m, Nenntragweite 3 sm. Westlich davon trägt der Anleger Roda bei 40°24,8′ N 29°04,5′ E ein Feuer Fl(3)Y 10s, Feuerhöhe 8 m, Nenntragweite 5 sm.
+Gemlik liegt am Ostende des Golfs. Am Kopf des Kais steht bei 40°26,0′ N 29°09,1′ E ein Festfeuer F.R, Feuerhöhe 12 m, Nenntragweite 3 sm. Westlich davon trägt der Anleger Roda bei 40°24,8′ N 29°04,5′ E ein Feuer Fl(3)Y 10 s, Feuerhöhe 8 m, Nenntragweite 5 sm.
 
 #### Liegemöglichkeiten
 
-Navily führt einen Hafen Gemlik mit einer einzigen Bewertung von 2026. Wo genau Yachten liegen, wie tief es ist und wer den Platz betreibt, ist nicht belegt. Gemlik ist in erster Linie ein Frachthafen; die Kais sind für Yachten nicht vorgesehen, solange der Hafenmeister nichts anderes sagt.
+Seglerberichte nennen einen Hafen Gemlik mit einer einzigen Bewertung von 2026. Wo genau Yachten liegen, wie tief es ist und wer den Platz betreibt, ist nicht belegt. Gemlik ist in erster Linie ein Frachthafen; die Kais sind für Yachten nicht vorgesehen, solange der Hafenmeister nichts anderes sagt.
 
 ### Kurşunlu
 
-Für Kurşunlu führt Navily einen Marinakandidaten ohne Bewertung und ohne Angaben. Die Existenz eines Yachthafens ist in den ausgewerteten Quellen nicht belegt.
+Für Kurşunlu nennen Seglerberichte einen Marinakandidaten ohne Bewertung und ohne Angaben. Die Existenz eines Yachthafens ist nicht belegt.

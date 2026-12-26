@@ -27,16 +27,16 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Gölcük
 
-Gölcük liegt an der Südküste im inneren Golf. Das Feuer Gölcük Burnu steht bei 40°43,8′ N 29°48,8′ E, Fl.W 3s, Feuerhöhe 8 m, Nenntragweite 7 sm. Weiter östlich folgen Feuer am Batak Burun (Fl(4)G 10s) und am Kavaklı-Pier (Fl.Y 3s).
+Gölcük liegt an der Südküste im inneren Golf. Das Feuer Gölcük Burnu steht bei 40°43,8′ N 29°48,8′ E, Fl.W 3 s, Feuerhöhe 8 m, Nenntragweite 7 sm. Weiter östlich folgen Feuer am Batak Burun (Fl(4)G 10 s) und am Kavaklı-Pier (Fl.Y 3 s).
 
 #### Warnungen
 
-Vor Gölcük liegt eine Naval Prohibited Area, begrenzt durch die Küste und die Punkte 40°43′42″ N 29°47′59″ E (Küste), 40°44′19″ N 29°48′31″ E, 40°44′27″ N 29°49′22″ E, 40°44′13″ N 29°49′55″ E und 40°43′20″ N 29°49′54″ E (Küste). Das Gebiet umschließt den Bereich um Gölcük Burnu und ist nicht zu befahren. Belegte Liegeplätze für Yachten gibt es in Gölcük nicht.
+Vor Gölcük liegt eine Marinesperrgebiet, begrenzt durch die Küste und die Punkte 40°43,70′ N 29°47,98′ E (Küste), 40°44,32′ N 29°48,52′ E, 40°44,45′ N 29°49,37′ E, 40°44,22′ N 29°49,92′ E und 40°43,33′ N 29°49,90′ E (Küste). Das Gebiet umschließt den Bereich um Gölcük Burnu und ist nicht zu befahren. Belegte Liegeplätze für Yachten gibt es in Gölcük nicht.
 
 ### Değirmendere, Halıdere und Ulaşlı
 
-Westlich von Gölcük liegen Anleger mit gelben Feuern: Değirmendere-Fähranleger (Fl.Y 3s, 40°43,4′ N 29°47,1′ E), Halıdere-Pier (Fl(2)Y 8s, 40°43,1′ N 29°45,2′ E) und Ulaşlı (Iso.Y 3s, 40°42,4′ N 29°41,5′ E). Zwischen Halıdere und Ulaşlı liegt ein weiteres Naval Prohibited Area um 40°42,5′–40°43,0′ N 29°42,5′–29°43,9′ E (Eckpunkte in Pub. 140).
+Westlich von Gölcük liegen Anleger mit gelben Feuern: Değirmendere-Fähranleger (Fl.Y 3 s, 40°43,4′ N 29°47,1′ E), Halıdere-Pier (Fl(2)Y 8 s, 40°43,1′ N 29°45,2′ E) und Ulaşlı (Iso.Y 3 s, 40°42,4′ N 29°41,5′ E). Zwischen Halıdere und Ulaşlı liegt ein weiteres Marinesperrgebiet um 40°42,5′–40°43,0′ N 29°42,5′–29°43,9′ E (Eckpunkte in den amtlichen Veröffentlichungen).
 
 ### Karamürsel
 
-Karamürsel liegt weiter westlich an der Südküste; das Feuer steht bei 40°41,7′ N 29°36,9′ E und zeigt Fl.Y 3s, Feuerhöhe 8 m, Nenntragweite 5 sm. Angaben zu Yachtliegeplätzen liegen nicht vor. Nordwestlich davon beginnt das U-Boot-Übungsgebiet M-21 (siehe 2.1).
+Karamürsel liegt weiter westlich an der Südküste; das Feuer steht bei 40°41,7′ N 29°36,9′ E und zeigt Fl.Y 3 s, Feuerhöhe 8 m, Nenntragweite 5 sm. Angaben zu Yachtliegeplätzen liegen nicht vor. Nordwestlich davon beginnt das U-Boot-Übungsgebiet M-21 (siehe 2.1).

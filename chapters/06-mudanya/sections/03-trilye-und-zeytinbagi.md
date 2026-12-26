@@ -31,7 +31,7 @@ Trilye, auch Tirilye geschrieben, liegt an der Südküste des Golfs rund 3 sm we
 
 #### Liegemöglichkeiten
 
-Navily führt eine Trilye Marina, viermal bewertet, zuletzt 2026, mit mittlerer Note. Nach dem Noonsite-Eintrag (siehe 6.1) gibt es in Trilye eine Liegemöglichkeit mit Wasser, Strom und Treibstoff. Feuer, Tiefen, Liegeplatzzahl und Betreiber sind in den ausgewerteten Quellen nicht belegt.
+Seglerberichte nennen eine Trilye Marina, viermal bewertet, zuletzt 2026, mit mittlerer Note. Nach dem Noonsite-Eintrag (siehe 6.1) gibt es in Trilye eine Liegemöglichkeit mit Wasser, Strom und Treibstoff. Feuer, Tiefen, Liegeplatzzahl und Betreiber sind nicht belegt.
 
 #### Warnungen
 
@@ -39,4 +39,4 @@ Wie in Mudanya ist die Küste bei Nordwind auflandig.
 
 ### Zeytinbağı
 
-Der Abschnittstitel nennt Zeytinbağı neben Trilye. Ob Zeytinbağı ein anderer Name für Trilye oder ein eigener Liegeplatz ist, ist im Ortsregister noch nicht geprüft; Angaben zu einem eigenen Hafen liegen nicht vor.
+Der Abschnittstitel nennt Zeytinbağı neben Trilye. Ob Zeytinbağı ein anderer Name für Trilye oder ein eigener Liegeplatz ist, ist nicht geklärt; Angaben zu einem eigenen Hafen liegen nicht vor.

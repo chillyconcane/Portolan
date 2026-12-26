@@ -31,8 +31,8 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Çınarcık Taşliman
 
-Navily führt östlich von Çınarcık einen Ankerplatz Taşliman mit Sand und Seegras als Grund; Bewertungen liegen nicht vor. Die dort genannte Windschutzangabe (Schutz aus fast allen Richtungen außer Ost und Nordost) ist für eine nach Norden offene Küste nicht plausibel und ungeprüft.
+Seglerberichte nennen östlich von Çınarcık einen Ankerplatz Taşliman mit Sand und Seegras als Grund; Bewertungen liegen nicht vor. Die dort genannte Windschutzangabe (Schutz aus fast allen Richtungen außer Ost und Nordost) ist für eine nach Norden offene Küste nicht plausibel und ungeprüft.
 
 ### Esenköy
 
-Esenköy liegt rund 8 sm westlich von Çınarcık. Navily führt einen Hafen mit zwei Bewertungen (zuletzt 2026) und westlich davon den Ankerplatz Taka mit Sandgrund und einer Bewertung von 2019. Für beide Plätze fehlen Feuer, Tiefen und Liegeplatzangaben in den amtlichen Quellen. Die Angaben sind Seglerhinweise, keine geprüften Tatsachen; bei Nordwind ist die Küste vor Esenköy auflandig.
+Esenköy liegt rund 8 sm westlich von Çınarcık. Seglerberichte nennen einen Hafen mit zwei Bewertungen (zuletzt 2026) und westlich davon den Ankerplatz Taka mit Sandgrund und einer Bewertung von 2019. Für beide Plätze fehlen Feuer, Tiefen und Liegeplatzangaben in den amtlichen Quellen. Die Angaben sind Seglerhinweise, keine geprüften Tatsachen; bei Nordwind ist die Küste vor Esenköy auflandig.

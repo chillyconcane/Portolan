@@ -27,9 +27,8 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Kumla (Küçükkumla)
 
-Der Hafen Küçükkumla an der Nordküste des inneren Golfs ist durch ein gelbes Feuer bei 40°28,0′ N 29°06,0′ E bezeichnet, Fl(4)Y 15s, Feuerhöhe 7 m, Nenntragweite 3 sm. Gelbe Feuer stehen hier an Industrie- und Sonderanlagen; ob Yachten anlegen können, ist nicht belegt.
+Der Hafen Küçükkumla an der Nordküste des inneren Golfs ist durch ein gelbes Feuer bei 40°28,0′ N 29°06,0′ E bezeichnet, Fl(4)Y 15 s, Feuerhöhe 7 m, Nenntragweite 3 sm. Gelbe Feuer stehen hier an Industrie- und Sonderanlagen; ob Yachten anlegen können, ist nicht belegt.
 
 ### Çeşmealtı
 
-Für Çeşmealtı liegen in den ausgewerteten Quellen weder Feuer noch Hafen- oder Ankerangaben vor. Der Ort bleibt in der Gliederung, bis belastbare Angaben vorliegen.
-
+Für Çeşmealtı liegen weder Feuer noch Hafen- oder Ankerangaben vor.

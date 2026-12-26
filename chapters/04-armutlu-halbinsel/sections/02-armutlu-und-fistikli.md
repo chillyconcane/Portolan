@@ -27,11 +27,11 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Armutlu
 
-Armutlu liegt an der Nordküste der Halbinsel, rund 2 sm östlich von Boz Burnu. In der List of Lights ist kein eigenes Hafenfeuer verzeichnet; zur Orientierung dient das Feuer Boz Burnu (siehe 4.1).
+Armutlu liegt an der Nordküste der Halbinsel, rund 2 sm östlich von Boz Burnu. In der Leuchtfeuerverzeichnis ist kein eigenes Hafenfeuer verzeichnet; zur Orientierung dient das Feuer Boz Burnu (siehe 4.1).
 
 #### Liegemöglichkeiten
 
-Navily führt einen Hafen und zwei Ankerplätze bei Armutlu. Der Hafen ist dreimal und niedrig bewertet, zuletzt 2026; der Grund vor dem Ort wird als Sand oder Schlamm angegeben. Tiefen, Liegeplätze und Hafenbetreiber sind nicht belegt.
+Seglerberichte nennen einen Hafen und zwei Ankerplätze bei Armutlu. Der Hafen ist dreimal und niedrig bewertet, zuletzt 2026; der Grund vor dem Ort wird als Sand oder Schlamm angegeben. Tiefen, Liegeplätze und Hafenbetreiber sind nicht belegt.
 
 #### Warnungen
 
@@ -39,12 +39,12 @@ Die Buchten liegen offen nach Norden. Die für sie angegebene Schutzwirkung bei 
 
 ### İğdealtı
 
-Der Strand İğdealtı liegt unmittelbar östlich von Armutlu. Navily nennt Seegras und Schlamm als Grund, dreimal bewertet, zuletzt 2026. Weitere Angaben fehlen.
+Der Strand İğdealtı liegt unmittelbar östlich von Armutlu. Seglerberichte nennen Seegras und Schlamm als Grund, dreimal bewertet, zuletzt 2026. Weitere Angaben fehlen.
 
 ### Bayır
 
-Bayır liegt rund 1 sm östlich von Armutlu. Navily gibt Sandgrund an, dreimal bewertet, zuletzt 2026.
+Bayır liegt rund 1 sm östlich von Armutlu. Seglerberichte geben Sandgrund an, dreimal bewertet, zuletzt 2026.
 
 ### Fıstıklı
 
-Die Bucht Fıstıklı liegt rund 4 sm östlich von Armutlu. Navily gibt Sandgrund an; die einzige Bewertung stammt von 2019 und ist kein Hinweis auf den heutigen Zustand.
+Die Bucht Fıstıklı liegt rund 4 sm östlich von Armutlu. Seglerberichte geben Sandgrund an; die einzige Bewertung stammt von 2019 und ist kein Hinweis auf den heutigen Zustand.

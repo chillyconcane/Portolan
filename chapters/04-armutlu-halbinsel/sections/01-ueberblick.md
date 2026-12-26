@@ -31,11 +31,11 @@ Die Armutlu-Halbinsel ragt zwischen dem Golf von İzmit im Norden und dem Golf v
 
 ### Boz Burnu
 
-Die Westspitze Boz Burnu trägt ein Feuer bei 40°32,0′ N 28°47,1′ E, Fl.W 5s, Feuerhöhe 76 m, Nenntragweite 10 sm, mit einem Nebelsignal (Sirene, zwei Töne alle 30 s). Wer von Yalova oder dem Bosporus in den Golf von Gemlik läuft, rundet hier.
+Die Westspitze Boz Burnu trägt ein Feuer bei 40°32,0′ N 28°47,1′ E, Fl.W 5 s, Feuerhöhe 76 m, Nenntragweite 10 sm, mit einem Nebelsignal (Sirene, zwei Töne alle 30 s). Wer von Yalova oder dem Bosporus in den Golf von Gemlik läuft, rundet hier.
 
 ### İmralı und Sperrgebiet
 
-Westlich der Halbinsel liegt die Insel İmralı. Um sie ist eine Naval Prohibited Area ausgewiesen, die zwischen 40°28′ und 40°37′ N sowie 28°27′ und 28°37′ E von der Küste bis zu diesen Linien reicht. Das Gebiet ist nicht zu befahren; seine Ostgrenze liegt nur rund 8 sm westlich von Boz Burnu. Die Feuer auf İmralı (Martı Burnu, Fl.R 10s, 110 m, 10 sm; Değirmen Burnu, Fl.R 3s) bezeichnen die Insel, nicht eine Durchfahrt. Im Bereich von İmralı und in den Gewässern südlich der Insel sind örtliche Kompassablenkungen gemeldet.
+Westlich der Halbinsel liegt die Insel İmralı. Um sie ist eine Marinesperrgebiet ausgewiesen, die zwischen 40°28′ und 40°37′ N sowie 28°27′ und 28°37′ E von der Küste bis zu diesen Linien reicht. Das Gebiet ist nicht zu befahren; seine Ostgrenze liegt nur rund 8 sm westlich von Boz Burnu. Die Feuer auf İmralı (Martı Burnu, Fl.R 10 s, 110 m, 10 sm; Değirmen Burnu, Fl.R 3 s) bezeichnen die Insel, nicht eine Durchfahrt. Im Bereich von İmralı und in den Gewässern südlich der Insel sind örtliche Kompassablenkungen gemeldet.
 
 #### Übungsgebiete
 

@@ -27,12 +27,12 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 ### Eskihisar
 
-Am Hauptwellenbrecher des Fischerschutzhafens Eskihisar steht bei 40°46,1′ N 29°25,7′ E ein Feuer Fl(2)R 10s, Feuerhöhe 8 m, Nenntragweite 10 sm. Eskihisar ist als Fischerhafen verzeichnet; ob und zu welchen Bedingungen Yachten dort liegen dürfen, ist nicht belegt. Vor dem Anlaufen den Hafenmeister fragen.
+Am Hauptwellenbrecher des Fischerschutzhafens Eskihisar steht bei 40°46,1′ N 29°25,7′ E ein Feuer Fl(2)R 10 s, Feuerhöhe 8 m, Nenntragweite 10 sm. Eskihisar ist als Fischerhafen verzeichnet; ob und zu welchen Bedingungen Yachten dort liegen dürfen, ist nicht belegt. Vor dem Anlaufen den Hafenmeister fragen.
 
 ### Darıca
 
-Darıca liegt westlich von Eskihisar. Am Anleger von Darıca steht bei 40°45,4′ N 29°22,3′ E ein gelbes Feuer Fl(4)Y 10s, in Taş Liman bei 40°45,4′ N 29°21,9′ E ein Feuer Fl(2)Y 6s. Das Feuer Yelkenkaya Burnu (Fl.W 15s, 18 sm, siehe 2.1) steht unmittelbar westlich. Darıca gehört zu den Plätzen mit Lotsenpflicht für größere Schiffe; mit Frachtverkehr und Reede ist zu rechnen. Belegte Yachtliegeplätze liegen nicht vor.
+Darıca liegt westlich von Eskihisar. Am Anleger von Darıca steht bei 40°45,4′ N 29°22,3′ E ein gelbes Feuer Fl(4)Y 10 s, in Taş Liman bei 40°45,4′ N 29°21,9′ E ein Feuer Fl(2)Y 6 s. Das Feuer Yelkenkaya Burnu (Fl.W 15 s, 18 sm, siehe 2.1) steht unmittelbar westlich. Darıca gehört zu den Plätzen mit Lotsenpflicht für größere Schiffe; mit Frachtverkehr und Reede ist zu rechnen. Belegte Yachtliegeplätze liegen nicht vor.
 
 ### Hereke
 
-Hereke ist in NGA Pub. 140 als Hafen bei 40°47′ N 29°37′ E mit Lotsenpflicht für größere Schiffe verzeichnet. In der Nachbarschaft stehen die Pierfeuer von Tavşancıl (Fl.Y 3s, 40°46,0′ N 29°34,4′ E) und Dilovası (Fl(2)Y 6s, 40°45,8′ N 29°31,7′ E). Angaben zu Liegeplätzen für Yachten liegen nicht vor. Die Nordküste ist hier ein Industrieufer; Ankern vor Pieranlagen und in Terminalnähe ist nicht zu empfehlen.
+Hereke ist in die amtlichen Veröffentlichungen als Hafen bei 40°47′ N 29°37′ E mit Lotsenpflicht für größere Schiffe verzeichnet. In der Nachbarschaft stehen die Pierfeuer von Tavşancıl (Fl.Y 3 s, 40°46,0′ N 29°34,4′ E) und Dilovası (Fl(2)Y 6 s, 40°45,8′ N 29°31,7′ E). Angaben zu Liegeplätzen für Yachten liegen nicht vor. Die Nordküste ist hier ein Industrieufer; Ankern vor Pieranlagen und in Terminalnähe ist nicht zu empfehlen.
