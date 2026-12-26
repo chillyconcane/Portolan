@@ -42,7 +42,7 @@ Ras Abu Hasha’ifah, ein weißes Steilkap mit kleinem Steinmann, liegt 17,5 sm 
 
 ### Marsa Baqqush
 
-Marsa Baqqush, 1,6 sm südöstlich des Kaps, ist ein kleiner Naturhafen hinter einer Felsreihe. Seine Ostspitze ist ein großer schwarzer Fels, der sich deutlich vor den Sandhügeln abhebt und über einen schmalen Hals mit dem Land verbunden ist. Drei enge Durchfahrten führen hinein, die östliche hat 5,5 m Wasser; innen sind es nur 1 bis 5 m. Das Seehandbuch hält ihn für Kleinfahrzeuge mit Ortskenntnis geeignet.
+Marsa Baqqush, 1,6 sm südöstlich des Kaps, ist ein kleiner Naturhafen hinter einer Felsreihe. Seine Ostspitze ist ein großer schwarzer Fels, der sich deutlich vor den Sandhügeln abhebt und über einen schmalen Hals mit dem Land verbunden ist. Drei enge Durchfahrten führen hinein, die östliche hat 5,5 m Wasser; innen sind es nur 1 bis 5 m. Er ist für Kleinfahrzeuge mit Ortskenntnis geeignet.
 
 ### Ras al Hikmah
 

@@ -30,7 +30,7 @@ Marsa Matruh ist die einzige größere Einbuchtung der Küste mit Hafen und Stad
 
 ### Ras Alam ar Rum
 
-Ras Alam ar Rum, rund 6 sm östlich der Einfahrt von Marsa Matruh, ist das Ende eines 41 m hohen Ausläufers zwischen zwei Hügelketten. Das Feuer zeigt Fl W 5s, Feuerhöhe 48 m, Tragweite 12 sm (Stand 2025), mit Racon. Das Feuerverzeichnis setzt das Feuer auf 31°21,8′N 27°20,5′E; die Längenangabe 27°14′E im Seehandbuch ist dieselbe wie für Marsa Matruh und passt nicht zu dessen Entfernungsangaben. Maßgeblich ist die Seekarte.
+Ras Alam ar Rum, rund 6 sm östlich der Einfahrt von Marsa Matruh, ist das Ende eines 41 m hohen Ausläufers zwischen zwei Hügelketten. Das Feuer zeigt Fl W 5 s, Feuerhöhe 48 m, Tragweite 12 sm (Stand 2025), mit Racon. Das Feuer steht bei 31°21,8′N 27°20,5′E. Eine abweichende Längenangabe in älteren Unterlagen ist nicht belegt (Stand 12/2026); maßgeblich ist die Seekarte.
 
 ### Marsa Matruh
 
@@ -38,7 +38,7 @@ Ras Alam ar Rum, rund 6 sm östlich der Einfahrt von Marsa Matruh, ist das Ende 
 
 Bei Tag helfen das rote Lido-Hotel 0,6 sm südlich von Point Labeit mit einem 35 m hohen Minarett dicht südöstlich davon, ein Wasserturm 1,7 sm südwestlich von Point Labeit, ein Bankgebäude 0,6 sm südlich von Matruh Point, ein Fernsehmast 1 sm ostsüdöstlich davon und die Flughafengebäude 2,5 sm südsüdwestlich von Matruh Point. Die Einfahrt ist durch Q G an der West- und Q R an der Ostseite bezeichnet, beide in 6 m Höhe mit 5 sm Tragweite (Stand 2025). Das Fahrwasser durch die Riffe hat mehrere Schenkel, jeder mit eigenen Richtbaken; ohne Seekarte großen Maßstabs ist es nicht anzusteuern.
 
-Vor der Küste liegt ein ausgewiesenes Anker- und Wartegebiet, dessen Grenzen die Karte zeigt. Den besten Ankerplatz in der Einbuchtung gibt das Seehandbuch 0,15 sm nördlich von Drama Point auf 7 m an.
+Vor der Küste liegt ein ausgewiesenes Anker- und Wartegebiet, dessen Grenzen die Karte zeigt. Der beste Ankerplatz in der Einbuchtung liegt 0,15 sm nördlich von Drama Point auf 7 m.
 
 #### Hafen
 
