@@ -79,3 +79,39 @@ checks:
     sec-04-02-ornos-suedkueste-und-delos: sha256:775806656a27ef1e
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: 3fdc70f9b73572f732211990c65c8470ad4ebbbe
+  digests:
+    mat-vorwort: sha256:3305bbf2a96db3b2
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: 3fdc70f9b73572f732211990c65c8470ad4ebbbe
+  digests:
+    mat-vorwort: sha256:3305bbf2a96db3b2
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: 3fdc70f9b73572f732211990c65c8470ad4ebbbe
+  digests:
+    mat-vorwort: sha256:3305bbf2a96db3b2
+  report: editorial/vorwort-pruefung-2026-12-26.md
+  notes: 0
