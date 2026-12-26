@@ -4,7 +4,7 @@ project:
   title_short: Sant'Antioco und San Pietro
   working_title: Sant'Antioco und San Pietro
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Südwesten Sardiniens: Golf von Palmas, Sant''Antioco und Calasetta, Carloforte auf San Pietro, Canale di San Pietro, Portovesme und Portoscuso bis Capo Pecora.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
