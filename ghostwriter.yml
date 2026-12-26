@@ -84,7 +84,7 @@ structure:
     public: true
     title: Ventimiglia und Bordighera
     path: chapters/01-ventimiglia-und-bordighera
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -94,7 +94,7 @@ structure:
     public: true
     title: Sanremo
     path: chapters/02-sanremo
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -104,7 +104,7 @@ structure:
     public: true
     title: Imperia
     path: chapters/03-imperia
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -114,7 +114,7 @@ structure:
     public: true
     title: Alassio, Loano und Finale Ligure
     path: chapters/04-alassio-loano-und-finale-ligure
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -124,7 +124,7 @@ structure:
     public: true
     title: Savona und Varazze
     path: chapters/05-savona-und-varazze
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -162,3 +162,6 @@ cover:
   image: cover/front.png
   front: cover/front.png
   image_mode: finished
+
+plugins:
+  guide: {}

@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Von Capo Mele bis Finale Ligure
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Von Capo Mele bis Finale Ligure
 
@@ -32,7 +32,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Das hohe, abgerundete Kap (43°57′N 8°10′E) liegt 2,7 sm nordöstlich von Capo Cervo; auf dem Gipfel steht eine Signalstation. Vor dem Kap setzt der Strom kräftig, meist nach Südwest, am stärksten 1 bis 2 sm vor der Küste. Etwa 350 m vor dem Ufer kann zeitweise ein Gegenstrom laufen. Der Strom ist meist nicht gefährlich und setzt von der Küste weg. Etwa 4 sm ostnordöstlich des Kaps liegt ein Baggergutgebiet mit 0,5 sm Radius, in dem Ankern, Fischen, Tauchen und Schleppen verboten sind.
 
-Feuer Capo Mele: Fl(3) W 15s, Feuerhöhe 94 m, Tragweite 24 sm, sichtbar von 196° bis 056°, auf 43°57,3′N 8°10,3′E, Turm mit Wohnhaus (Stand 2025).
+Feuer Capo Mele: Fl(3)W 15 s, Feuerhöhe 94 m, Tragweite 24 sm, sichtbar von 196° bis 056°, auf 43°57,3′N 8°10,3′E, Turm mit Wohnhaus (Stand 2025).
 
 ### Marina di Andora
 
@@ -42,13 +42,13 @@ Das Dorf mit einigen roten Gebäuden liegt dicht westlich des Kaps. Etwa 0,4 sm 
 
 Zwischen Capo Mele und Capo Santa Croce, 3,7 sm nordnordöstlich, liegt eine weite Bucht, zuerst felsig, dann flach und sandig. Laigueglia liegt 1,5 sm nordnordwestlich von Capo Mele, mit einer Kirche mit zwei Glockentürmen und weißer Fassade.
 
-Feuer Laigueglia, Pier: Fl Y 3s, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
+Feuer Laigueglia, Pier: Fl.Y 3 s, Feuerhöhe 7 m, Tragweite 3 sm (Stand 2025).
 
 ### Alassio
 
 Der Badeort zieht sich 1 sm südlich von Capo Santa Croce am Strand entlang. 1,5 sm nordwestlich steht auf einem Grat die große Wallfahrtskirche Madonna della Guardia. Vor der östlichen Kirche ragt ein 160 m langer T-Pier mit 3 m Wassertiefe vom Strand, bei gutem Wetter für Kleinfahrzeuge. Etwa 0,4 sm südöstlich des Piers ankert man auf 27 m.
 
-Feuer Alassio, T-Pier: F R, Feuerhöhe 8 m, Tragweite 2 sm (Stand 2025).
+Feuer Alassio, T-Pier: F.R, Feuerhöhe 8 m, Tragweite 2 sm (Stand 2025).
 
 ### Porto Luca Ferrari
 
@@ -78,16 +78,16 @@ Ceriale liegt 3 sm nördlich von Capo Lena, mit hellgelben Neubauten und einem h
 
 Die Stadt liegt 5 sm nordnordöstlich von Capo Lena, erkennbar an der dunklen Kuppel mit Statue. Vor dem Ort liegt ein Hafen hinter zwei Wellenbrechern. Etwa 0,5 sm südöstlich der Stadt kann man auf 18 m ankern. Vor Loano liegt ein Fischschutzgebiet, in dem Ankern und Fischen verboten sind. Auf 44°05,99'N, 8°15,18'E liegt ein Wrack mit 18,4 m Wassertiefe.
 
-Feuer Loano: Fl R 3s (Stand 2025).
+Feuer Loano: Fl.R 3 s (Stand 2025).
 
 ### Pietra Ligure
 
 Das Städtchen dicht nördlich von Loano erkennt man an den Gebäuden und hohen Kränen einer Werft.
 
-Feuer Pietra Ligure: F RG übereinander, Feuerhöhe 10 m, Tragweite 3 sm (Stand 2025).
+Feuer Pietra Ligure: F.RG übereinander, Feuerhöhe 10 m, Tragweite 3 sm (Stand 2025).
 
 ### Finale Ligure
 
 Capo di Caprazoppa, 2,5 sm ostnordöstlich von Pietra Ligure, ist eine 82 m hohe, steil abfallende Felsspitze mit Turmruine. Der Monte Caprazoppa dahinter ist an roten und hellen Flecken an seinen Hängen gut zu erkennen. Finalmarina, Finalpia und Finalborgo bilden eine fast geschlossene Häuserzeile bis zur Punta San Donato, 1,5 sm ostnordöstlich. Der kleine Hafen von Finale Ligure liegt hinter einem Wellenbrecher, der von der Punta San Donato nach Nordost reicht, mit umfangreichen Einrichtungen für Yachten. Er hört UKW-Kanal 9 und 16 ab.
 
-Feuer Finale Ligure, Molenkopf: 2 F R übereinander, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).
+Feuer Finale Ligure, Molenkopf: 2 F.R übereinander, Feuerhöhe 9 m, Tragweite 3 sm (Stand 2025).

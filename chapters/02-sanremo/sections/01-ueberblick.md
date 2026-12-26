@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Ospedaletti, Sanremo und Arma di Taggia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Ospedaletti, Sanremo und Arma di Taggia
 
@@ -46,13 +46,13 @@ Die Zufahrt führt von einem Punkt 0,3 sm südöstlich der Einfahrt nach Nordwes
 
 Dicht östlich der Einfahrt ankert man auf 12 m über Sand mit gutem Halt, bei starkem Südwind ist der Platz nicht zu empfehlen. Ein weiterer Ankerplatz mit ähnlichem Grund liegt 0,75 sm westlich der Einfahrt. Etwa 0,4 sm östlich der Einfahrt liegt ein gefährliches Wrack. Drei Abwasserleitungen reichen bis 0,7 sm seewärts; ein Ankerverbotsgebiet hat seine Mitte auf 43°49,5'N, 7°47,0'E.
 
-Feuer (alle Stand 2025): Molo Sud LFl R 5s, Feuerhöhe 11 m, Tragweite 8 sm; Molo Foraneo LFl G 5s, Feuerhöhe 11 m, Tragweite 4 sm; Porto Sole F R, Feuerhöhe 3 m, Tragweite 2 sm; Einfahrt Südseite F G, Feuerhöhe 3 m, Tragweite 2 sm.
+Feuer (alle Stand 2025): Molo Sud LFl.R 5 s, Feuerhöhe 11 m, Tragweite 8 sm; Molo Foraneo LFl.G 5 s, Feuerhöhe 11 m, Tragweite 4 sm; Porto Sole F.R, Feuerhöhe 3 m, Tragweite 2 sm; Einfahrt Südseite F.G, Feuerhöhe 3 m, Tragweite 2 sm.
 
 ### Capo Verde
 
 Das abgerundete Kap, auch Capo dell’Arma, liegt 2,3 sm östlich von Sanremo. Es steigt zu einem 114 m hohen, terrassierten Hügel mit der kleinen weißen Wallfahrtskirche Nostra Signora della Guardia an.
 
-Feuer Capo Verde: Fl(2) W 15s, Feuerhöhe 50 m, Tragweite 24 sm (Stand 2025).
+Feuer Capo Verde: Fl(2)W 15 s, Feuerhöhe 50 m, Tragweite 24 sm (Stand 2025).
 
 ### Arma di Taggia
 
@@ -63,7 +63,3 @@ Feuer Capo Verde: Fl(2) W 15s, Feuerhöhe 50 m, Tragweite 24 sm (Stand 2025).
 Das niedrige, sandige Kap liegt 4,6 sm ostnordöstlich der Mündung der Fiumara di Taggia. 1,5 sm nordöstlich steht das Dorf Poggi mit zwei Glockentürmen auf einem 149 m hohen Hügel. Zwischen Capo Verde und Imperia verläuft etwa 0,5 sm vor der Küste eine Leitung; im Umkreis von 1 sm ist Ankern verboten. 4 sm östlich von Capo Verde liegt ein gefährliches Wrack, 2 sm ostsüdöstlich und 3¾ sm östlich von Capo San Lorenzo historische Wracks.
 
 Zwischen Sanremo und Capo Mele liegt ein Gebiet, das Schiffe mit Kohlenwasserstoffen meiden müssen.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
