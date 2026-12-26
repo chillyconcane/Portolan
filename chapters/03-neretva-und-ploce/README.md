@@ -13,12 +13,12 @@ Neretvanski kanal, Hafen Ploče und die Neretvamündung beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 3.1 | Neretvanski kanal | `approved` |
-| 3.2 | Ploče | `revision` |
-| 3.3 | Neretva | `revision` |
+| 3.2 | Ploče | `approved` |
+| 3.3 | Neretva | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

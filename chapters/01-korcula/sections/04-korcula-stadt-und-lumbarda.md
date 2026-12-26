@@ -2,11 +2,11 @@
 id: sec-01-04-korcula-stadt-und-lumbarda
 number: "1.4"
 title: Korčula-Stadt und Lumbarda
-status: writing
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.4 Korčula-Stadt und Lumbarda

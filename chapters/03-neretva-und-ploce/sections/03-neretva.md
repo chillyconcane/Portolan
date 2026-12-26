@@ -2,11 +2,11 @@
 id: sec-03-03-neretva
 number: '3.3'
 title: Neretva
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.3 Neretva

@@ -12,14 +12,14 @@ Die Insel Korčula mit ihren Kaps, Ankerbuchten, Häfen und Marinas beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Vela Luka | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Vela Luka | `approved` |
 | 1.3 | Korčulanski kanal | `approved` |
-| 1.4 | Korčula-Stadt und Lumbarda | `writing` |
+| 1.4 | Korčula-Stadt und Lumbarda | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

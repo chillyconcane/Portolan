@@ -2,11 +2,11 @@
 id: sec-06-02-mljetski-kanal
 number: '6.2'
 title: Mljetski kanal und Häfen der Nordküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.2 Mljetski kanal und Häfen der Nordküste

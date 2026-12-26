@@ -13,15 +13,15 @@ Die Elaphiten und den Koločepski kanal bis Slano beschreiben.
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 7.1 | Überblick | `approved` |
-| 7.2 | Koločep und Koločepska vrata | `revision` |
-| 7.3 | Lopud | `revision` |
-| 7.4 | Šipan | `revision` |
+| 7.2 | Koločep und Koločepska vrata | `approved` |
+| 7.3 | Lopud | `approved` |
+| 7.4 | Šipan | `approved` |
 | 7.5 | Sveti Andrija, Jakljan und Olipa | `approved` |
 | 7.6 | Koločepski kanal und Slano | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

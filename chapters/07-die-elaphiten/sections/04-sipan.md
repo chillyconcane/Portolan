@@ -2,11 +2,11 @@
 id: sec-07-04-sipan
 number: '7.4'
 title: Šipan
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.4 Šipan
