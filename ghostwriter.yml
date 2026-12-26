@@ -4,7 +4,7 @@ project:
   title_short: Côte d'Azur – Reviergrundlagen
   working_title: Das Revier im Überblick
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Reviergrundlagen für die Côte d’Azur: Mistral und Ostwind, Strömung und Seegang, Seezeichen, Karten, Funk und Wetterberichte, Formalitäten in Frankreich und Monaco sowie Sperr- und Schutzgebiete.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der Côte d’Azur, zu den Îles d’Hyères oder nach Monaco selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
