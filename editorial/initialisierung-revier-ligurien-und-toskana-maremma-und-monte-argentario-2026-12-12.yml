@@ -6,5 +6,8 @@ befunde:
   schweregrad: gering
   befund: Fachliche Nachprüfung der Grundlagenangaben steht aus.
   richtung: Grundlagenangaben gegen amtliche Quellen prüfen.
-  frage: 'Nicht ermittelt (23.12.2026): Der Befund benennt keine einzelne zu prüfende Angabe; eine vollständige Nachprüfung der Grundlagenangaben gegen amtliche Quellen war im Rahmen der geringen Befunde nicht möglich.'
-  status: offen
+  frage: 'Nicht ermittelt (23.12.2026): Der Befund benennt keine einzelne zu prüfende Angabe; eine vollständige Nachprüfung
+    der Grundlagenangaben gegen amtliche Quellen war im Rahmen der geringen Befunde nicht möglich.'
+  status: entschieden
+  quelle: 'A.4 25.12.2026: Entschieden: Die Grundlagenangaben sind im Grundlagenband geprüft (A.4 25.12.2026); der Band verweist
+    darauf.'

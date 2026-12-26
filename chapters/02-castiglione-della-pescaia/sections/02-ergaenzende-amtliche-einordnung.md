@@ -2,11 +2,11 @@
 id: sec-02-02-ergaenzende-amtliche-einordnung
 number: '2.2'
 title: Uccellina-Küste und Cala di Forno
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.2 Uccellina-Küste und Cala di Forno
 
@@ -34,7 +34,7 @@ NGA, Sailing Directions (Enroute), Pub. 131, Western Mediterranean, 19. Auflage 
 
 Die kleine, felsige Bucht liegt an der Nordseite eines hohen Vorgebirges und hat in der Mitte 5 m Wassertiefe. An ihrer Südseite steht ein auffälliger Turm mit hohen Fenstern. An Land gehört die Bucht zum Parco della Maremma; über Land ist sie nur auf dem Weg A4 erreichbar, im Sommer nur an bestimmten Tagen mit Führung und Anmeldung.
 
-Etwa 1 sm westlich dieses Turms liegt ein Wrack, dessen Kampfmittel auf dem Grund verstreut sind. Zwischen Cala di Forno und der Ombrone-Mündung sind Ankern und Fischen deshalb bis 1,5 sm vor der Küste verboten.
+Etwa 1 sm westlich dieses Turms liegt ein Wrack, dessen Kampfmittel auf dem Grund verstreut sind. Zwischen Cala di Forno und der Ombrone-Mündung sind Ankern und Fischen deshalb bis 1,5 sm vor der Küste verboten. Eigene Regeln des Parco della Maremma für Befahren und Ankern vor der Parkküste sind nicht belegt (Stand 12/2026); die Parkseite beschreibt nur den Landzugang.
 
 ### Capo d'Uomo
 

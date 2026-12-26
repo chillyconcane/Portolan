@@ -2,11 +2,11 @@
 id: sec-05-01-ueberblick
 number: '5.1'
 title: Porto Ercole und Ansedonia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 5.1 Porto Ercole und Ansedonia
 
@@ -42,13 +42,13 @@ Der Hafen für kleine Fahrzeuge liegt an der Südostseite Argentarios am Ende ei
 
 Vor der Hafeneinfahrt ankert man auf 14 m über Sand, nordnordwestlich der südlichen Einfahrtsspitze der Einbuchtung. Wegen eines vermuteten Sprengkörpers ist ein Kreis von 100 m Radius um 42°23,1' N, 11°12,9' E gesperrt.
 
-Feuer (alle Stand 2025): Fort La Rocca LFl WR 7s, Feuerhöhe 91 m, Tragweite weiß 16 sm, rot 13 sm, rot 177°–285°, weiß 285°–010°; Punta Santa Barbara, Molenkopf Fl R 3s, Feuerhöhe 9 m, Tragweite 8 sm; Punta Scoglione, Nordseite der Einfahrt Fl G 3s, Feuerhöhe 9 m, Tragweite 4 sm.
+Feuer (alle Stand 2025): Fort La Rocca LFl.WR 7 s, Feuerhöhe 91 m, Tragweite weiß 16 sm, rot 13 sm, rot 177°–285°, weiß 285°–010°; Punta Santa Barbara, Molenkopf Fl.R 3 s, Feuerhöhe 9 m, Tragweite 8 sm; Punta Scoglione, Nordseite der Einfahrt Fl.G 3 s, Feuerhöhe 9 m, Tragweite 4 sm.
 
 #### Cala Galera
 
 Nördlich von Porto Ercole liegt die Anlage von Cala Galera mit Schutz- und Leemole.
 
-Feuer (alle Stand 2025): Schutzmole Iso WR 2s, Feuerhöhe 10 m, Tragweite weiß 10 sm, rot 7 sm, rot 017°–197°, weiß 197°–017°; Leemole Iso G 2s, Feuerhöhe 10 m, Tragweite 6 sm, sichtbar 085°–275°.
+Feuer (alle Stand 2025): Schutzmole Iso.WR 2 s, Feuerhöhe 10 m, Tragweite weiß 10 sm, rot 7 sm, rot 017°–197°, weiß 197°–017°; Leemole Iso.G 2 s, Feuerhöhe 10 m, Tragweite 6 sm, sichtbar 085°–275°.
 
 ### Punta Ansedonia
 

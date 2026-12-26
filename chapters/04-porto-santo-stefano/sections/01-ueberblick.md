@@ -2,11 +2,11 @@
 id: sec-04-01-ueberblick
 number: '4.1'
 title: Porto Santo Stefano und Argentario
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.1 Porto Santo Stefano und Argentario
 
@@ -36,7 +36,7 @@ Auffällige Landmarken sind der hohe, dunkle Torre Argentiera 2 sm südsüdöstl
 
 Die Nordwestspitze Argentarios trägt ein aufgegebenes Leuchtfeuergebäude. Das heutige Feuer steht dicht südwestlich der Spitze auf einem 12 m hohen Bauwerk, dicht südöstlich steht ein auffälliger Mast.
 
-Feuer (Stand 2025): Punta Lividonia Fl W 5s, Feuerhöhe 47 m, Tragweite 16 sm, sichtbar 035°–228°.
+Feuer (Stand 2025): Punta Lividonia Fl.W 5 s, Feuerhöhe 47 m, Tragweite 16 sm, sichtbar 035°–228°.
 
 ### Porto Santo Stefano
 
@@ -52,7 +52,7 @@ Die Einfahrt von Porto del Valle hat 11 m Wassertiefe, im Hafen sind es allgemei
 
 #### Regeln
 
-Für Fahrzeuge über 500 t ist das Lotsen Pflicht; die Lotsen kommen an der Hafeneinfahrt an Bord. Schiffe mit gefährlicher Ladung müssen Schlepper nehmen. Auf der Reede gilt höchstens 6 kn.
+Für Fahrzeuge ab 500 t ist das Lotsen Pflicht; die Lotsen kommen an der Hafeneinfahrt an Bord. Schiffe mit gefährlicher Ladung müssen Schlepper nehmen. Auf der Reede gilt höchstens 6 kn.
 
 #### Reeden und Sperrflächen
 
@@ -60,4 +60,4 @@ Zwei Reeden mit je 0,5 sm Radius sind festgelegt: Reede A für Frachtschiffe um 
 
 #### Feuer
 
-Feuer (alle Stand 2025): Molo della Sanità F G vert., Feuerhöhe 7 m, Tragweite 3 sm; Porto del Valle, Ostmole Fl R 3s, Feuerhöhe 7 m, Tragweite 4 sm; Molo Giuseppe Garibaldi Fl G 3s, Feuerhöhe 7 m, Tragweite 3 sm, während der Bauarbeiten zeitweise gelöscht.
+Feuer (alle Stand 2025): Molo della Sanità F.G übereinander, Feuerhöhe 7 m, Tragweite 3 sm; Porto del Valle, Ostmole Fl.R 3 s, Feuerhöhe 7 m, Tragweite 4 sm; Molo Giuseppe Garibaldi Fl.G 3 s, Feuerhöhe 7 m, Tragweite 3 sm, während der Bauarbeiten zeitweise gelöscht.
