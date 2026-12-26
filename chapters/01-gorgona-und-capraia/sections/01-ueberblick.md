@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Gorgona und Capraia
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Gorgona und Capraia
 
@@ -34,13 +34,13 @@ Zum Archipel gehören Gorgona, Capraia, Elba, Pianosa, Montecristo, Giglio und G
 
 #### Nationalpark
 
-Der Parco Nazionale dell'Arcipelago Toscano umfasst Gorgona, Capraia, Elba, Pianosa, Montecristo, Giglio, Giannutri, Palmaiola und Cerboli sowie die Formiche di Grosseto und die Formiche di Montecristo. Verboten sind alle Tätigkeiten, die die Tierwelt stören, Fischen ohne besondere Erlaubnis sowie Annähern und Anlanden an Brutplätzen von Vögeln. In Zone 1 sind Zufahrt, Befahren, Halten, Ankern, Anlanden, Fischen und Tauchen verboten. In Zone 2 darf man einfahren, fahren, halten, festmachen, baden und tauchen, aber nicht fischen. Die Zonen zeigt die Karte. Um die einzelnen Inseln liegen außerdem bis 6 sm breite Sperrgebiete, in denen Fracht- und Fahrgastschiffe über 500 BRZ nur zum Anlaufen der Häfen fahren und ankern dürfen. Gorgona, Pianosa und Montecristo sind nur eingeschränkt zugänglich.
+Der Parco Nazionale dell'Arcipelago Toscano umfasst Gorgona, Capraia, Elba, Pianosa, Montecristo, Giglio, Giannutri, Palmaiola und Cerboli sowie die Formiche di Grosseto und die Formiche di Montecristo. Verboten sind alle Tätigkeiten, die die Tierwelt stören, Fischen ohne besondere Erlaubnis sowie Annähern und Anlanden an Brutplätzen von Vögeln. In Zone 1 sind Zufahrt, Befahren, Halten, Ankern, Anlanden, Fischen und Tauchen verboten. In Zone 2 darf man einfahren, fahren, halten, festmachen, baden und tauchen, aber nicht fischen. Die Zonen zeigt die Karte. Um die einzelnen Inseln liegen außerdem bis 6 sm breite Sperrgebiete, in denen Fracht- und Fahrgastschiffe ab 500 BRZ nur zum Anlaufen der Häfen fahren und ankern dürfen. Gorgona, Pianosa und Montecristo sind nur eingeschränkt zugänglich. Die Grenzen der Zonen, die neue Gliederung bei Capraia und die Zugangsregeln für Gorgona und Capraia im Einzelnen sind hier nicht belegt (Stand 12/2026); maßgeblich sind die Karten und Bekanntmachungen des Parks.
 
 ### Gorgona
 
 Die nördlichste Insel der Gruppe liegt 22 sm westlich von Punta Castiglioncello und dient als Strafkolonie. Sie ist hügelig und großteils mit niedrigem Buschwerk und lichtem Baumbestand bewachsen. Die Westküste ist felsig und steigt steil zur 255 m hohen Punta Gorgona an, dem Gipfel mit einer aufgegebenen Signalstation. Dicht nördlich steht auf einem 208 m hohen Hügelkamm das alte Fort Torre Vecchia, von Ost und West sehr auffällig. Nord- und Südspitze tragen Feuer. Cala dello Scalo, der Hauptlandeplatz, liegt etwa in der Mitte der Ostseite und ist ebenfalls befeuert. Felsiger Grund und große Tiefen dicht unter Land lassen an den meisten Stellen keinen sicheren Ankerplatz zu.
 
-Feuer (alle Stand 2025): Punta Paratella, Nordspitze Fl W 5s, Feuerhöhe 105 m, Tragweite 9 sm; Cala dello Scalo, Molenkopf Fl R 3s, Feuerhöhe 8 m, Tragweite 4 sm; Punta Cala Scirocco, Südostspitze Fl(2) W 10s, Feuerhöhe 45 m, Tragweite 9 sm.
+Feuer (alle Stand 2025): Punta Paratella, Nordspitze Fl.W 5 s, Feuerhöhe 105 m, Tragweite 9 sm; Cala dello Scalo, Molenkopf Fl.R 3 s, Feuerhöhe 8 m, Tragweite 4 sm; Punta Cala Scirocco, Südostspitze Fl(2)W 10 s, Feuerhöhe 45 m, Tragweite 9 sm.
 
 ### Capraia
 
@@ -48,9 +48,9 @@ Die vulkanische Insel liegt 29 sm westnordwestlich des Vorgebirges von Piombino.
 
 #### Porto di Capraia
 
-Der Hafen liegt im Südwestwinkel einer kleinen Bucht an der Nordostseite der Insel und wird von einer L-förmigen Mole gebildet. Die südliche Einfahrtsspitze der Bucht ist befeuert, dicht südlich steht der kleine Ort Capraia. An seiner Ostseite liegt das Forte di Capraia, in dem ein Gefängnis untergebracht ist.
+Der Hafen liegt im Südwestwinkel einer kleinen Bucht an der Nordostseite der Insel und wird von einer L-förmigen Mole gebildet. Die südliche Einfahrtsspitze der Bucht ist befeuert, dicht südlich steht der kleine Ort Capraia. An seiner Ostseite liegt das Forte di Capraia, in dem ein Gefängnis untergebracht ist. Zahl und Tiefe der Liegeplätze im Hafen sind nicht belegt (Stand 12/2026).
 
-Feuer (alle Stand 2025): Punta del Ferraione LFl W 6s, Feuerhöhe 30 m, Tragweite 16 sm; Nordostmole, Knick Fl G 3s, Feuerhöhe 6 m, Tragweite 4 sm, sichtbar 195°–074°; Innenmole Fl R 3s, Feuerhöhe 7 m, Tragweite 4 sm.
+Feuer (alle Stand 2025): Punta del Ferraione LFl.W 6 s, Feuerhöhe 30 m, Tragweite 16 sm; Nordostmole, Knick Fl.G 3 s, Feuerhöhe 6 m, Tragweite 4 sm, sichtbar 195°–074°; Innenmole Fl.R 3 s, Feuerhöhe 7 m, Tragweite 4 sm.
 
 #### Südküste
 

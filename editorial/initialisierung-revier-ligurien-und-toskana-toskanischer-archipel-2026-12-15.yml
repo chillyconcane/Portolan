@@ -7,8 +7,13 @@ befunde:
   befund: Pub. 113 (Nov. 2025) führt die Gorgona-Feuer Nr. 8852, 8856, 8860 unter La Maddalena; nach Position Gorgona. Pub.
     131 (2025) Abschn. 10.33 nennt Capraia bei 9°39' E, die Capraia-Feuer liegen bei 9°50'–9°51' E. Das in Pub. 131 genannte
     Feuer Punta del Trattoio fehlt in Pub. 113.
-  richtung: 'Feuerliste und Position gegen amtliche Liste (Elenco Fari) und Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Gorgona-Feuer Nr. 8852, 8856, 8860 liegen nach Position (43°25,3′–43°26,4′ N 9°54,0′–9°54,6′ E) auf Gorgona, wie im Text. Capraia: Pub. 131 nennt 9°39′ E, die Capraia-Feuer in Pub. 113 (Nr. 8864–8876) und OSM liegen bei etwa 9°50′ E; der Text übernimmt die Pub.-131-Länge nicht. Das Feuer Punta del Trattoio ist in Pub. 113 nicht verzeichnet, nicht ermittelt; Elenco Fari nicht herangezogen.'
+  richtung: 'Feuerliste und Position gegen amtliche Liste (Elenco Fari) und Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung
+    E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag,
+    nicht gegen Seekarte geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Gorgona-Feuer Nr. 8852, 8856, 8860 liegen nach Position (43°25,3′–43°26,4′ N 9°54,0′–9°54,6′
+    E) auf Gorgona, wie im Text. Capraia: Pub. 131 nennt 9°39′ E, die Capraia-Feuer in Pub. 113 (Nr. 8864–8876) und OSM liegen
+    bei etwa 9°50′ E; der Text übernimmt die Pub.-131-Länge nicht. Das Feuer Punta del Trattoio ist in Pub. 113 nicht verzeichnet,
+    nicht ermittelt; Elenco Fari nicht herangezogen.'
   status: entschieden
 - id: b-002
   abschnitt: sec-01-01-ueberblick
@@ -17,8 +22,11 @@ befunde:
   befund: Zonen des Nationalparks auf See (Zone 1/2, bei Capraia neu gegliedert) und Zugangsregeln für Gorgona und Capraia
     nur allgemein beschrieben; Grenzen nur in Parkkarten.
   richtung: 'Nachlauf: Parkkarten und Regeln für Capraia und Gorgona lesen; Liegeplätze Porto di Capraia ergänzen.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 1.1: Zonengrenzen, Gliederung bei Capraia, Zugangsregeln Gorgona und Capraia und Liegeplätze Porto
+    di Capraia s „nicht belegt (Stand 12/2026)“ gekennzeichnet (Peters Regel vom 25.12.2026). Vorher: Q7/E12 24.12.2026: Nicht
+    ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen
+    reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-003
   abschnitt: sec-02-01-ueberblick
   art: fakt
@@ -32,8 +40,10 @@ befunde:
   schweregrad: gering
   befund: 'Giglio Marina: UKW-Kanal und Gastliegeplätze nicht in Pub. 131; Campese und Westküste nicht beschrieben; beschränktes
     Gebiet 4 sm westlich ohne Grenzen.'
-  richtung: 'Nachlauf: Hafenseite Giglio und Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): UKW-Kanal und Gastliegeplätze Giglio Marina sowie Campese und Westküste sind in den vorhandenen Quellen nicht belegt; die Grenzen des beschränkten Gebiets 4 sm westlich liegen nicht vor.'
+  richtung: 'Nachlauf: Hafenseite Giglio und Karte prüfen. Entschieden 24.12.2026 (Peter, Entscheidung E11): Die Angabe bleibt
+    im Text als „nicht belegt“ stehen, die Recherche fand nichts; Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): UKW-Kanal und Gastliegeplätze Giglio Marina sowie Campese und Westküste sind in den
+    vorhandenen Quellen nicht belegt; die Grenzen des beschränkten Gebiets 4 sm westlich liegen nicht vor.'
   status: entschieden
 - id: b-005
   abschnitt: sec-03-02-giannutri-tiefe-buchten-und-zugangskorridore
@@ -42,14 +52,20 @@ befunde:
   befund: Lage der Zufahrtskorridore und Grenzen von Zone 1 und 2 bei Giannutri nur in der Parkkarte (PDF); Fahrverbot 0,1
     sm aus Pub. 131 gegen heutige Zonierung abgleichen.
   richtung: 'Nachlauf: Parkkarte Giannutri lesen und Korridore beschreiben.'
-  status: offen
-  quelle: 'Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
+  status: erledigt
+  quelle: 'A.4 25.12.2026: 3.2: Verhältnis des 0,1-sm-Verbots zur Zonierung s „nicht belegt (Stand 12/2026)“ gekennzeichnet
+    (Peters Regel vom 25.12.2026). Lage der Korridore nach der Parkkarte. Vorher: Q7/E12 24.12.2026: Nicht ermittelt: Verordnungstext
+    oder Zonenkarte der Behörde in diesem Lauf nicht im Volltext ausgewertet (Zusammenfassungen reichen für Koordinaten, Zeiten
+    und Gebühren nicht); der Text verweist weiter auf Zonenplan und Reglement.'
 - id: b-006
   abschnitt: book
   art: fakt
   schweregrad: gering
   befund: 5 Orte ohne Position (Toskanischer Archipel, Punta del Marchese, Punta Brigantina und Cala Ruta, Cala Maestra, Golfo
     degli Spalmatoi); Quelle src-adsp-tirreno-programma-2026 ohne Bezug entfernt.
-  richtung: 'Positionen aus Karte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert; die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
-  frage: 'Nicht ermittelt (23.12.2026): Punta del Marchese (Pianosa) mit OSM-Position im Ortsregister ergänzt. Toskanischer Archipel (Gruppe), Punta Brigantina und Cala Ruta, Cala Maestra und Golfo degli Spalmatoi sind in OSM nicht auffindbar; Pub. 131 (2025, Abschn. 10.41, 10.44) beschreibt sie nur relativ.'
+  richtung: 'Positionen aus Karte ergänzen. Entschieden 24.12.2026 (Peter, Entscheidung E7): OSM-Ortsmitte als Näherung akzeptiert;
+    die Position gilt als Übersichtspunkt (gekennzeichnet im Positionseintrag, nicht gegen Seekarte geprüft); Befund geschlossen.'
+  frage: 'Nicht ermittelt (23.12.2026): Punta del Marchese (Pianosa) mit OSM-Position im Ortsregister ergänzt. Toskanischer
+    Archipel (Gruppe), Punta Brigantina und Cala Ruta, Cala Maestra und Golfo degli Spalmatoi sind in OSM nicht auffindbar;
+    Pub. 131 (2025, Abschn. 10.41, 10.44) beschreibt sie nur relativ.'
   status: entschieden

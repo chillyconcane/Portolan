@@ -2,11 +2,11 @@
 id: sec-02-01-ueberblick
 number: '2.1'
 title: Pianosa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.1 Pianosa
 
@@ -48,12 +48,8 @@ Punta dei Bagni liegt 1,7 sm südsüdöstlich von Punta del Marchese; dicht süd
 
 Das Isolotto La Scola liegt 0,5 sm ostsüdöstlich des Feuers. Es ist 34 m hoch und damit höher als die Hauptinsel, hat eine flache Kuppe mit einem Pfeiler und liegt in einem Flachwassergebiet mit Felsen und Untiefen, das weit zu meiden ist.
 
-Feuer (alle Stand 2025): Pianosa Fl(2) W 10s, Feuerhöhe 42 m, Tragweite 16 sm; Cala San Giovanni, Molenkopf Fl R 3s, Feuerhöhe 7 m, Tragweite 4 sm.
+Feuer (alle Stand 2025): Pianosa Fl(2)W 10 s, Feuerhöhe 42 m, Tragweite 16 sm; Cala San Giovanni, Molenkopf Fl.R 3 s, Feuerhöhe 7 m, Tragweite 4 sm.
 
 ### Punta Brigantina und Cala Ruta
 
 Die 28 m hohe Punta Brigantina ist die Südspitze und trägt ein Haus; Untiefen unter 3 m reichen bis 0,1 sm nach Süd und Südwest. Punta del Segnale, 1 sm westnordwestlich, ist die östliche Einfahrtsspitze von Cala Ruta. Die kleine Bucht hat 10 bis 14 m Wassertiefe bis kurz vor ihre felsigen Ufer. Dicht westlich steht auf einem Kliff der auffällige Torre San Marco. Etwa 0,5 sm südsüdöstlich von Punta del Segnale liegt Ankergrund auf 18 m über Sand, ebenfalls in Zone 1.
-
-Redaktionsstand: Dezember 2026. Der Vermerk bezieht sich auf den in diesem Band ausgewiesenen Abgleich der Grundlagenangaben; er ist keine flächendeckende Neubestätigung aller Revierangaben.
-
-Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstandort, ein Feuer, eine Tonne oder ein Kap bezeichnen. Viele Nachkommastellen belegen keine entsprechende Genauigkeit. Die Angaben sind keine vollständige Ansteuerungsanweisung und keine automatisch sicheren Passierpunkte; maßgeblich bleiben aktuelle Seekarten, nautische Berichtigungen und die Verhältnisse vor Ort.
