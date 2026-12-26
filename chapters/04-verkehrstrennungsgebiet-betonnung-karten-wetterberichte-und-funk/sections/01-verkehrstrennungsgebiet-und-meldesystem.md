@@ -2,11 +2,11 @@
 id: sec-04-01-verkehrstrennungsgebiet-und-meldesystem
 number: '4.1'
 title: Verkehrstrennungsgebiet und Meldesystem
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.1 Verkehrstrennungsgebiet und Meldesystem
@@ -28,6 +28,8 @@ Interne Belege: research/belegzuordnung-2026-12-07.yml. Nachprüfung: editorial/
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026 (src-nga-pub140-2025), Spanien PDF-S. 696 (Wellen von Schnellfähren) und 708 (Verkehrstrennungsgebiete). Nur fehlende Stelle ergänzt, vorhandener Text unverändert. Befunde: Projektordner `quellen-abgleich/q6-west-a.md`.
 
 **Textvorschläge Q6 15.12.2026 (Issue #2308):** GIBREP-Stand nach Abgleich Pub. 131 Juli 2025 gegen August 2026 ergänzt (V4, Projektordner `quellen-abgleich/q6-west-a.md`).
+
+**Q6 26.12.2026:** GIBREP: Anwendbarkeit auf Yachten geprüft; keine amtliche Quelle für eine pauschale Sportbootausnahme (Marina-Berichte nennen eine solche, ohne Beleg). Text bleibt bei den belegten Angaben und kennzeichnet die Lücke offen.
 
 ## Manuskript
 

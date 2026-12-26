@@ -12,16 +12,16 @@ Verkehrstrennung, fahrzeugbezogene Meldungen, Betonnung, acht Küstenfeuer und n
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Verkehrstrennungsgebiet und Meldesystem | `revision` |
-| 4.2 | Gibraltar VTS | `revision` |
+| 4.1 | Verkehrstrennungsgebiet und Meldesystem | `approved` |
+| 4.2 | Gibraltar VTS | `approved` |
 | 4.3 | Betonnung und Thunfischnetze | `approved` |
 | 4.4 | Wichtige Leuchtfeuer | `approved` |
 | 4.5 | Seekarten, Wetterberichte und Seenotrettung | `approved` |
 
 ## Kapitelstatus
 
-`review`
+`approved`
 
 ## Kapitelzusammenführung
 
-Eigenständige Fassung nach dem gemeinsamen Revierregelwerk. Prüfung und offene fachliche Nachweise im Kapitelbericht vom 7. Dezember 2026. Keine Autorenfreigabe oder Veröffentlichung.
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.

@@ -4,8 +4,8 @@ befunde:
   art: fakt
   schweregrad: blockierend
   befund: GIBREP-Teil durch amtliche IMO-Resolution MSC.300(87) unmittelbar belegt und ergänzt. Vollständige heutige yachtbezogene GIBREP-/Gibraltar-VTS-Anwendbarkeit und Hörwache weiter offen.
-  richtung: Heutige Änderungsstände und getrennten Gibraltar-VTS-Meldeplan bestätigen. Die gelesene IMO-Regel von 2010 ist kein aktueller vollständiger Betriebsplan.
-  status: offen
+  richtung: 'Heutige Änderungsstände und getrennten Gibraltar-VTS-Meldeplan bestätigen. Die gelesene IMO-Regel von 2010 ist kein aktueller vollständiger Betriebsplan. Erledigt 26.12.2026 (Q6): Hörwache UKW 12 und GIBREP-Geltung nach amtlicher IMO-Regel; Yachtmeldeplan im Text offen als nicht bestätigt gekennzeichnet, Leser an Hafenverfahren und Verkehrsdienste verwiesen (Entscheidung E11).'
+  status: entschieden
   quelle: editorial/costa-quellenabgleich-2026-12-07.md
 - id: b-002
   abschnitt: sec-04-05-seekarten-wetterberichte-und-seenotrettung

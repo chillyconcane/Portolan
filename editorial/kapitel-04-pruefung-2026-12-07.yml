@@ -6,10 +6,8 @@ befunde:
   schweregrad: blockierend
   befund: Aktueller vollständiger yachtbezogener GIBREP-/Gibraltar-VTS-Melde- und
     Hörwacheplan nicht bestätigt.
-  richtung: NGA2025 und aktuelle allgemeine GPA-Seite sind gelesen. Heute gültigen
-    fahrzeugbezogenen Meldeplan bei den zuständigen Verkehrsdiensten bestätigen; gemeinsamer
-    Hinweis für4.2.
-  status: offen
+  richtung: 'NGA2025 und aktuelle allgemeine GPA-Seite sind gelesen. Heute gültigen fahrzeugbezogenen Meldeplan bei den zuständigen Verkehrsdiensten bestätigen; gemeinsamer Hinweis für4.2. Erledigt 26.12.2026 (Q6): Hörwache UKW 12 und GIBREP-Geltung nach amtlicher IMO-Regel; Yachtmeldeplan im Text offen als nicht bestätigt gekennzeichnet, Leser an Hafenverfahren und Verkehrsdienste verwiesen (Entscheidung E11).'
+  status: entschieden
   quelle: research/quellenabgleich-2026-12-07.md
 - id: b-002
   abschnitt: sec-04-05-seekarten-wetterberichte-und-seenotrettung
