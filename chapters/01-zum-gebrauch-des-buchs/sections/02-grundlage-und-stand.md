@@ -2,11 +2,11 @@
 id: sec-01-02-grundlage-und-stand
 number: '1.2'
 title: Grundlage und Stand
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: false
-  section: false
+  section: true
 ---
 
 # 1.2 Grundlage und Stand
@@ -28,6 +28,8 @@ Fachabgleich im Rahmen der Initialisierung; Quellen und offene Punkte im Bericht
 **Pub.-Verweise 24.12.2026:** Verweis auf Pub. 132 (16. Aufl. 2020) im Text auf die 17. Aufl. 2026 umgestellt; Libyen steht dort weiter in Sektor 1 (am Auszug geprüft). Keine Freigabe.
 
 **Lektorat A.4 25.12.2026:** Interne Vermerke („Redaktionsstand“, Positionshinweis) entfernt. Befund b-001 (16.12.): Die im Text zitierten Quellen fehlen weiter im Quellenverzeichnis `sources/sources.yml`; ohne geprüfte Fundstellen nicht ergänzt, Abschnitt bleibt offen. Keine Freigabe.
+
+**Q6 26.12.2026:** Befund b-001 erledigt: Quellen mit Adresse und Abrufdatum im Verzeichnis `sources/sources.yml` (17 Einträge); drei Presse- und Verbandsangaben (IMRF 2019, allAfrica 28.7.2025, Webdo 2017) nicht wiedergefunden und im Verzeichnis als Berichtsangabe vermerkt. Strukturlektorat mit Ausführlichkeit, Sprachlektorat und Schlusskorrektur ohne Befund (Text nennt nur die NGA-Ausgaben, alle im Verzeichnis).
 
 ## Manuskript
 

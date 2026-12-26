@@ -12,11 +12,11 @@ Sicherheitslage, Sperr- und Schutzgebiete so beschreiben, dass der Skipper den A
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Sicherheitslage | `revision` |
-| 6.2 | Sperrgebiete vor Libyen | `revision` |
-| 6.3 | Weitere Gefahren vor Libyen | `revision` |
-| 6.4 | Sperr- und Gefahrengebiete vor Tunesien | `revision` |
-| 6.5 | Verkehrstrennungsgebiete | `revision` |
+| 6.1 | Sicherheitslage | `approved` |
+| 6.2 | Sperrgebiete vor Libyen | `approved` |
+| 6.3 | Weitere Gefahren vor Libyen | `approved` |
+| 6.4 | Sperr- und Gefahrengebiete vor Tunesien | `approved` |
+| 6.5 | Verkehrstrennungsgebiete | `approved` |
 
 ## Kapitelstatus
 

@@ -12,17 +12,17 @@ Zum Gebrauch des Buchs so beschreiben, dass der Skipper den Abschnitt der Route 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick | `revision` |
-| 1.2 | Grundlage und Stand | `revision` |
-| 1.3 | Einheiten und Richtungen | `revision` |
-| 1.4 | Ortsnamen | `revision` |
-| 1.5 | Was das Buch nicht beschreibt | `revision` |
-| 1.6 | Nicht zur Navigation | `revision` |
+| 1.1 | Überblick | `approved` |
+| 1.2 | Grundlage und Stand | `approved` |
+| 1.3 | Einheiten und Richtungen | `approved` |
+| 1.4 | Ortsnamen | `approved` |
+| 1.5 | Was das Buch nicht beschreibt | `approved` |
+| 1.6 | Nicht zur Navigation | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
-Redaktionell bereinigt; offene Punkte im Initialisierungsbericht.
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.

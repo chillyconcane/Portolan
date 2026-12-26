@@ -6,8 +6,8 @@ befunde:
   schweregrad: mittel
   befund: Im Text genannte Quellen (Auswärtiges Amt, noonsite, IHO, ITU, REMPEC, IMRF, RAC/SPA, Webdo, allAfrica, Tunisie
     Numérique, UN-Verzeichnis) stehen nicht im Quellenverzeichnis des Bandes.
-  richtung: Quellen mit Abrufdatum ins Quellenverzeichnis aufnehmen.
-  status: offen
+  richtung: 'Quellen mit Abrufdatum ins Quellenverzeichnis aufnehmen. Erledigt 26.12.2026 (Q6): Auswärtiges Amt (Tunesien, Libyen), noonsite (Libyen, Tunesien), IHO-Bericht NAVAREA III 2024, ITU-NAVTEX-Tabelle, REMPEC-Länderprofil, SPA/RAC-Plan Zembra und Tunisie Numérique mit Adresse und Abrufdatum aufgenommen; IMRF (2019), allAfrica (28.7.2025) und Webdo (2017) als Berichtsangaben aufgenommen, die Fundstelle wurde nicht wiedergefunden und ist im Verzeichnis so vermerkt. Die Aussagen stehen in abgeschlossenen Abschnitten (4.6, 6.4) und bleiben dort als Berichtsangabe gekennzeichnet.'
+  status: entschieden
 - id: b-002
   abschnitt: sec-02-02-tunesische-nord-und-ostkueste
   art: fakt

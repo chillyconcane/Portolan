@@ -220,3 +220,42 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), nach Korrekturschleife bestanden
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-02-grundlage-und-stand
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: a343cb593dceb67fbcd63aa283bc53cfb879d414
+  digests:
+    sec-01-02-grundlage-und-stand: sha256:0cc0610069e7d4db
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-02-grundlage-und-stand
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: a343cb593dceb67fbcd63aa283bc53cfb879d414
+  digests:
+    sec-01-02-grundlage-und-stand: sha256:0cc0610069e7d4db
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-02-grundlage-und-stand
+  date: '2026-12-26'
+  result: passed
+  time: '15:58'
+  commit: a343cb593dceb67fbcd63aa283bc53cfb879d414
+  digests:
+    sec-01-02-grundlage-und-stand: sha256:0cc0610069e7d4db
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0

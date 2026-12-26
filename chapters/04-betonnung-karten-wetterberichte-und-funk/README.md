@@ -12,12 +12,12 @@ Betonnung, Karten, Wetterberichte und Funk so beschreiben, dass der Skipper den 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 4.1 | Betonnung | `revision` |
-| 4.2 | Leuchtfeuer | `revision` |
-| 4.3 | Seekarten | `revision` |
-| 4.4 | Hafenbehörden und UKW | `revision` |
-| 4.5 | Wetterberichte und Küstenfunk | `revision` |
-| 4.6 | Seenotrettung | `revision` |
+| 4.1 | Betonnung | `approved` |
+| 4.2 | Leuchtfeuer | `approved` |
+| 4.3 | Seekarten | `approved` |
+| 4.4 | Hafenbehörden und UKW | `approved` |
+| 4.5 | Wetterberichte und Küstenfunk | `approved` |
+| 4.6 | Seenotrettung | `approved` |
 
 ## Kapitelstatus
 

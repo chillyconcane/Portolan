@@ -12,10 +12,10 @@ Formalitäten in Tunesien und Libyen so beschreiben, dass der Skipper den Abschn
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Tunesien | `revision` |
-| 5.3 | Libyen | `revision` |
-| 5.4 | Überführung zwischen Tunesien und Ägypten | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Tunesien | `approved` |
+| 5.3 | Libyen | `approved` |
+| 5.4 | Überführung zwischen Tunesien und Ägypten | `approved` |
 
 ## Kapitelstatus
 
