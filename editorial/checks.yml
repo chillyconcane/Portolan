@@ -136,3 +136,33 @@ checks:
     sec-03-02-nea-moudania-und-potidea: sha256:fa8f07a70082672d
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-007
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: d3e68bcdb15898a2ea2a35cae9cc5c6e742f570c
+  digests:
+    mat-vorwort: sha256:65f6fd5b8249042d
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-008
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: d3e68bcdb15898a2ea2a35cae9cc5c6e742f570c
+  digests:
+    mat-vorwort: sha256:65f6fd5b8249042d
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-009
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: d3e68bcdb15898a2ea2a35cae9cc5c6e742f570c
+  digests:
+    mat-vorwort: sha256:65f6fd5b8249042d
+  report: editorial/vorwort-pruefung-2026-12-26.md
