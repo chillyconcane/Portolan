@@ -2,11 +2,11 @@
 id: sec-03-01-porto-di-lido
 number: '3.1'
 title: Porto di Lido
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.1 Porto di Lido
@@ -57,4 +57,4 @@ Es gelten dieselben Einlaufregeln wie für Malamocco (Abschnitt 4.2): Innerhalb 
 
 #### Sperrwerk MOSE
 
-Bei Hochwasser fahren beide Barrieren aus, die am Treporti und die an San Nicolò. Während dieser Zeit gilt die Verordnung 104/2020 der Capitaneria di porto Venezia. Sie sperrt die in ihren Anlagen bezeichneten Wasserflächen an der Einfahrt für Fahrzeuge jeder Art, auch zum Anhalten und Ankern; ausgenommen sind nur Fahrzeuge von Küstenwache, Polizei und Rettungsdienst, der Auxiliary-Küstenwache und des technisch-nautischen Dienstes sowie die Sicherungsboote des Betreibers. Schiffe müssen die Einfahrt vor den letzten 60 Minuten vor dem Hochfahren passieren. Am Nordufer liegt im Schutzhafen von Treporti eine kleine Schleuse, durch die Boote und Rettungsfahrzeuge bei ausgefahrenen Toren zwischen den beiden Becken wechseln. Im Kanal hinter der künstlichen Insel gilt die kleinste Steuergeschwindigkeit. Die Geschwindigkeitsgrenzen für Sportboote stehen in den Abschnitten 3.2 und 4.3.
+Bei Hochwasser fahren beide Barrieren aus, die bei Treporti und die bei San Nicolò. Während dieser Zeit gilt die Verordnung 104/2020 der Capitaneria di porto Venezia. Sie sperrt die in ihren Anlagen bezeichneten Wasserflächen an der Einfahrt für Fahrzeuge jeder Art, auch zum Anhalten und Ankern; ausgenommen sind nur Fahrzeuge von Küstenwache, Polizei und Rettungsdienst, der Auxiliary-Küstenwache und des technisch-nautischen Dienstes sowie die Sicherungsboote des Betreibers. Schiffe müssen die Einfahrt vor den letzten 60 Minuten vor dem Hochfahren passieren. Am Nordufer liegt im Schutzhafen von Treporti eine kleine Schleuse, durch die Boote und Rettungsfahrzeuge bei ausgefahrenen Toren zwischen den beiden Becken wechseln. Im Kanal hinter der künstlichen Insel gilt die kleinste Steuergeschwindigkeit. Die Geschwindigkeitsgrenzen für Sportboote stehen in den Abschnitten 3.2 und 4.3.
