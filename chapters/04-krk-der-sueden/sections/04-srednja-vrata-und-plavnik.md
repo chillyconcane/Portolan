@@ -31,7 +31,7 @@ Die Srednja vrata (45°00'N, 14°29'E) führen zwischen dem Nordostteil von Cres
 
 ### Kanal Krušija
 
-Der Kanal Krušija westlich von Plavnik ist wegen seiner steilen Ufer und großen Tiefe der empfohlene Weg. Je nach Wetterlage kann dort zeitweise starker Strom laufen. Beladene Tanker über 500 BRZ dürfen den Kanal Krušija nicht befahren; Yachten betrifft das Verbot nicht (Pub. 132, Ausgabe 2026).
+Der Kanal Krušija westlich von Plavnik ist wegen seiner steilen Ufer und großen Tiefe der empfohlene Weg. Je nach Wetterlage kann dort zeitweise starker Strom laufen. Beladene Tanker ab 500 BRZ dürfen den Kanal Krušija nicht befahren; Yachten betrifft das Verbot nicht (Pub. 132, Ausgabe 2026).
 
 ### Östlich von Plavnik
 
