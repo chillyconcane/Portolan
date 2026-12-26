@@ -78,3 +78,108 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-surveyyat-harbours
+  type: webpage
+  title: 'Harbours That Take Yachts (İzmir, Aegean)'
+  author:
+  - literal: SurveyYat
+  publisher: SurveyYat
+  URL: https://surveyyat.com/harbours-for-small-boats.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Hafenverzeichnis, nicht amtlich'
+  gw:
+    kind: web
+- id: src-oasis-marina-yeni-foca
+  type: webpage
+  title: 'Yeni Foça'
+  author:
+  - literal: Oasis Marina Yeni Foça
+  publisher: Oasis Marina Yeni Foça
+  URL: https://oasismarina.com.tr/yeni-foca-eng
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Betreiberseite'
+  gw:
+    kind: web
+- id: src-setur-ayvalik
+  type: webpage
+  title: 'Ayvalık Marina'
+  author:
+  - literal: Setur Marinas
+  publisher: Setur Marinas
+  URL: https://www.seturmarinas.com/en/marinas/ayvalik
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Betreiberseite'
+  gw:
+    kind: web
+- id: src-coastguide-oasis
+  type: webpage
+  title: 'Oasis Marina Yeni Foça'
+  author:
+  - literal: Coast Guide TR
+  publisher: Coast Guide TR
+  URL: https://www.coastguidetr.com/en/marina/801060101/oasis-marina-yeni-foca
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Revierführer-Portal'
+  gw:
+    kind: web
+- id: src-denizbizim-mordogan
+  type: webpage
+  title: 'Mordoğan Yat Limanı'
+  author:
+  - literal: DenizBizim
+  publisher: DenizBizim
+  URL: https://denizbizim.com/marinas/mordogan-yat-limani
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Hafenverzeichnis, nicht amtlich'
+  gw:
+    kind: web
+- id: src-foca-marina-wwg
+  type: webpage
+  title: 'Eski Foca Fok Marina'
+  author:
+  - literal: Waterway Guide
+  publisher: Waterway Guide
+  URL: https://www.waterwayguide.com/marina/eski-foca-fok-marina
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Marinaverzeichnis'
+  gw:
+    kind: web
+- id: src-levent-marina-dto
+  type: webpage
+  title: 'Türkiye’deki Marinalar'
+  author:
+  - literal: İzmir Deniz Ticaret Odası
+  publisher: İzmir Deniz Ticaret Odası
+  URL: https://www.denizticaretodasi.org.tr/tr/sayfalar/turkiyedeki-marinalar
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Marinaverzeichnis (Levent Marina)'
+  gw:
+    kind: web

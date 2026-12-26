@@ -28,6 +28,10 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Ausbau 25.12.2026 (A2.3):** Aussagen eigenständig formuliert eingearbeitet. Feuer Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) Nr. 19836, 19837, 19837.1–19837.3 erneut geprüft, Kennung und Lage passen. Ort Karaburun, Yeni Liman und Hafen Mordoğan nur nach Revierführer-Portal Coast Guide TR („Karaburun“, „Yeni Port“, „Mordoğan Port“, abgerufen 25.12.2026), als „laut Revierführer“ gekennzeichnet; Tiefen daraus (Yeni Liman 2,5–3 m, Mordoğan ca. 3 m) und der Hinweis zur flachen Einfahrt nicht übernommen, weil nicht amtlich. Befund: Pub. 132 schreibt „Kara Burum/Karaburum“; Ort Karaburun ohne eigenen Eintrag. Ausbauankündigung Mordoğan (Presse 08/2026) nicht übernommen. Knapp, Quellen ausgeschöpft. Keine Freigabe.
 
+**Q6 26.12.2026:** Karaburun-Hafen: Tiefe und Nutzung als Hinweis ergänzt (surveyyat.com, 26.12.2026), amtlich nicht belegt.
+
+**Q6 26.12.2026:** Mordoğan: Tiefe und Bootslänge als Hinweis (denizbizim.com), amtlich nicht belegt.
+
 ## Manuskript
 
 ### Kara Burun
@@ -44,10 +48,10 @@ Büyükada Feuer (im Feuerverzeichnis „Eski Saip“): Fl(2)W 10 s, 25 m, 10 sm
 
 ### Karaburun
 
-Der Ort Karaburun liegt an der Nordostküste der Halbinsel hinter Büyükada. Ein eigener Eintrag in den amtlichen Unterlagen fehlt; „Karaburun“ bezeichnet dort die Halbinsel. Laut Revierführer ist der kleine Schutzhafen am Eingang tief und wird nach hinten flach; die örtliche Genossenschaft betreibt ihn, und im Sommer liegen dort so viele Fischerboote, dass Yachten meist nicht anlegen können, sondern ankern müssen. Für Langkieler ist der Platz zum Manövrieren knapp. Etwa 9 km Straße weiter liegt an der Nordküste der Hafen Yeni Liman, in dem im Sommer laut Revierführer meist Platz für Yachten ist, im Winter kaum. Amtliche Tiefen fehlen für beide Häfen.
+Der Ort Karaburun liegt an der Nordostküste der Halbinsel hinter Büyükada. Ein eigener Eintrag in den amtlichen Unterlagen fehlt; „Karaburun“ bezeichnet dort die Halbinsel. Laut Revierführer ist der kleine Schutzhafen am Eingang tief und wird nach hinten flach; die örtliche Genossenschaft betreibt ihn, und im Sommer liegen dort so viele Fischerboote, dass Yachten meist nicht anlegen können, sondern ankern müssen. Für Langkieler ist der Platz zum Manövrieren knapp. Etwa 9 km Straße weiter liegt an der Nordküste der Hafen Yeni Liman, in dem im Sommer laut Revierführer meist Platz für Yachten ist, im Winter kaum. Amtliche Tiefen fehlen für beide Häfen. Nach Angaben einer Yachtprüfer-Seite (nicht amtlich) hat der Hafen Karaburun etwa 3 m Wassertiefe, ist ein geschützter Fischereihafen der Genossenschaft, in dem Yachten ankern; für Tiefgänge bis etwa 2,5 m ist im Sommer Platz.
 
 ### Mordoğan
 
-Der Ort Mordoğan liegt an der Ostküste der Karaburun-Halbinsel gegenüber der Uzan Ada. Der Hafen hat zwei Wellenbrecher, deren Köpfe Feuer tragen; südlich davon liegt ein Fischerhafen, ebenfalls mit befeuerten Wellenbrechern. Laut Revierführer liegen im Becken vor allem Fischerboote, und Yachten ankern meist; Diesel kommt mit dem Tankwagen, im Hafen hat die Küstenwache eine Station. Amtliche Tiefen und Liegeplätze fehlen. Der Mordoğan Geçidi führt westlich der Uzan Ada nach Süden in den Gülbahçe Körfezi; für das Ankerverbot an der Uzan Ada und die Böen im Gülbahçe Körfezi siehe 1.3.
+Der Ort Mordoğan liegt an der Ostküste der Karaburun-Halbinsel gegenüber der Uzan Ada. Der Hafen hat zwei Wellenbrecher, deren Köpfe Feuer tragen; südlich davon liegt ein Fischerhafen, ebenfalls mit befeuerten Wellenbrechern. Laut Revierführer liegen im Becken vor allem Fischerboote, und Yachten ankern meist; Diesel kommt mit dem Tankwagen, im Hafen hat die Küstenwache eine Station. Amtliche Tiefen und Liegeplätze fehlen; ein Hafenverzeichnis nennt für Mordoğan 2 bis 4 m Wassertiefe und Platz für Boote bis etwa 10 m Länge (nicht amtlich, vor Ort bestätigen lassen). Der Mordoğan Geçidi führt westlich der Uzan Ada nach Süden in den Gülbahçe Körfezi; für das Ankerverbot an der Uzan Ada und die Böen im Gülbahçe Körfezi siehe 1.3.
 
 Mordoğan, Westwellenbrecherkopf Feuer: Fl.G 5 s, 8 m, 5 sm. Ostwellenbrecherkopf Feuer: Fl.R 5 s, 8 m, 5 sm. Fischerhafen, Westwellenbrecherkopf Feuer: F.R, 10 m, 3 sm. Ostwellenbrecherkopf Feuer: F.G, 10 m, 3 sm (Stand 2025).

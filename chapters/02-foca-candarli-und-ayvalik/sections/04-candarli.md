@@ -26,6 +26,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Geringe Befunde 23.12.2026:** Pırasa Adası stimmig: Insel 37 m (Pub. 132, 2026, Abschn. 20.10, S. 297) plus Gitterturm 6,1 m (Pub. 113 Nr. 19812, „summit“) ergibt rund 44 m. Tavşan Adası widersprüchlich: Insel 41 m plus Bauwerk 6 m gegen Feuerhöhe 61 m (Nr. 19816, 2011 und 2025 gleich); nicht ermittelt, Befund b-015 bleibt offen. Keine Freigabe.
 
+**Q6 26.12.2026:** Çandarlı: keine verlässliche Quelle gefunden; offen als nicht belegt gekennzeichnet.
+
 ## Manuskript
 
 ### Golf von Çandarlı
@@ -40,7 +42,7 @@ Tavşan Adası Feuer: Fl(3)W 10 s, 61 m, 10 sm. Pırasa Adası Feuer: Fl.W 5 s, 
 
 ### Çandarlı
 
-Değirmenada Burnu (38°55′N 26°56′E), 4 sm östlich von Kemikli Burun, ist das Ende einer Landzunge, die vom Nordufer nach Süden in den Golf ragt. Im Ort Çandarlı steht 0,6 sm NNW davon eine auffällige Festung. Östlich der Landzunge kann auf 7 bis 15 m über Schlick mit gutem Halt geankert werden. Hafen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Değirmenada Burnu (38°55′N 26°56′E), 4 sm östlich von Kemikli Burun, ist das Ende einer Landzunge, die vom Nordufer nach Süden in den Golf ragt. Im Ort Çandarlı steht 0,6 sm NNW davon eine auffällige Festung. Östlich der Landzunge kann auf 7 bis 15 m über Schlick mit gutem Halt geankert werden. Der Hafen von Çandarlı und seine Liegeplätze für Yachten sind weder amtlich noch in den ausgewerteten Verzeichnissen belegt (Stand 12/2026).
 
 ### Mardalık Adası
 

@@ -26,6 +26,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Geringe Befunde 23.12.2026:** Pisa Burnu = Pub. 113 (Nov. 2025) Nr. 19808 „Adatepe Burnu“ (39°00,9′N 26°48,0′E, Q(9) WR, 31 m, W 10/R 6 sm); Lage und Kennung passen. Verzeichnisname im Text ergänzt. Befund b-017 erledigt. Keine Freigabe.
 
+**Q6 26.12.2026:** Dikili: Besucherliegeplätze als Hinweis ergänzt (surveyyat.com).
+
 ## Manuskript
 
 ### Bademli Limanı
@@ -36,7 +38,7 @@ Pisa Burnu Feuer (im Feuerverzeichnis „Adatepe Burnu“): Q(9)WR 15 s, 31 m, W
 
 ### Dikili
 
-Der kleine Hafen Dikili (39°04′N 26°53′E) liegt am Kopf einer Bucht und ist nach NW durch eine Mole geschützt. Ein 100 m langer Jetty ragt vor der Stadt nach W und NW; an beiden Seiten liegen Liegeplätze von etwa 65 m Länge mit 6 bis 10 m. Ihn nutzen kleine Fahrzeuge, Fähren, Küstenfahrer und kleine Frachter bis 6.000 tdw; Kreuzfahrtschiffe setzen hier Fahrgäste für einen Besuch der Ruinen von Pergamon ab. 0,3 bis 1 sm westlich des Hafens kann auf 20 bis 30 m geankert werden. Für ausländische Schiffe gilt Lotsenpflicht, die ETA wird 24 Stunden vorher gemeldet; der Hafen ist über UKW-Kanal 16 erreichbar (Stand 2026). Liegeplätze und Versorgung für Yachten sind nicht belegt (Stand 12/2026).
+Der kleine Hafen Dikili (39°04′N 26°53′E) liegt am Kopf einer Bucht und ist nach NW durch eine Mole geschützt. Ein 100 m langer Jetty ragt vor der Stadt nach W und NW; an beiden Seiten liegen Liegeplätze von etwa 65 m Länge mit 6 bis 10 m. Ihn nutzen kleine Fahrzeuge, Fähren, Küstenfahrer und kleine Frachter bis 6.000 tdw; Kreuzfahrtschiffe setzen hier Fahrgäste für einen Besuch der Ruinen von Pergamon ab. 0,3 bis 1 sm westlich des Hafens kann auf 20 bis 30 m geankert werden. Für ausländische Schiffe gilt Lotsenpflicht, die ETA wird 24 Stunden vorher gemeldet; der Hafen ist über UKW-Kanal 16 erreichbar (Stand 2026). Für Yachten gibt es laut einer Yachtprüfer-Seite (nicht amtlich) am Kai innerhalb der Hauptmole 6 bis 7 Liegeplätze für Besucher mit Heckanker, bei 4 bis 5 m Tiefe; der Hafen ist eng und meist voll und Einreisehafen mit Zoll. Versorgung ist amtlich nicht belegt (Stand 12/2026).
 
 Dikili, Wellenbrecher Südwestarm Feuer: F.R, 5 m, 4 sm. Jettykopf Feuer: Fl.Y 4 s, 10 m, 3 sm (Stand 2025).
 

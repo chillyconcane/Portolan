@@ -30,11 +30,15 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Ausbau 25.12.2026 (A2.3):** Yeni Foça eigenständig formuliert ausgebaut, Lage berichtigt (östlich vom Aslan Burnu im Golf von Çandarlı statt „nördlich von Foça zum Aslan Burnu hin“). Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.9, S. 287 (Golf von Çandarlı). Fischereihafen: Liste der Fischereihäfen des Landwirtschaftsministeriums (Stand 2025). Marina: Betreiber oasismarina.com.tr (abgerufen 25.12.2026; Eröffnung 2023, UKW 73, Muring), ergänzt nach Coast Guide TR („Oasis Marina Yeni Foça“) als Revierführerangabe. Befund: Plätze 330 (230/100) nach Ministerium und Presse, 245/100 nach Coast Guide; Yachtlänge 8–100 m (Betreiber) bzw. 8–30 m (ältere Betreiberangabe, Coast Guide); keine Zahl übernommen. Betreiberposition nicht übernommen. Das Marinesperrgebiet Foça betrifft Eski Foça, nicht Yeni Foça. Angaben zum alten Fischerhafen (2016), Regattameldung und Grenzabfertigung (nur Coast Guide, Rechtsangabe nicht amtlich) weggelassen. Keine Freigabe.
 
+**Q6 26.12.2026:** Yeni Foça: Oasis Marina nach Betreiberseite ergänzt (oasismarina.com.tr, coastguidetr.com).
+
+**Q6 26.12.2026:** Eski Foça: Liegeplätze ergänzt (waterwayguide.com, turkeymarinas.blogspot.com), nicht amtlich.
+
 ## Manuskript
 
 ### Eski Foça
 
-Die kleine Stadt Foça (Eski Foça, 38°40′N 26°45′E) liegt an der Ostseite des Foça Limanı, einer kleinen Bucht an der Ostseite des Golfs von İzmir 4,3 sm südlich vom Aslan Burnu. Der Küste dazwischen sind mehrere Inselchen und Untiefen bis etwa 1 sm vorgelagert. Das Inselchen Fener Adası an der Nordseite der Buchteinfahrt, 4,2 sm SSW vom Aslan Burnu, trägt an seiner Westseite ein Feuer. Deve Burnu an der Südseite der Einfahrt ist eine 34 m hohe, kleine, dunkle und steile Halbinsel; ein niedriger, sandiger Isthmus verbindet sie mit dem Festland, sodass sie wie eine Insel aussieht.
+Die kleine Stadt Foça (Eski Foça, 38°40′N 26°45′E) liegt an der Ostseite des Foça Limanı, einer kleinen Bucht an der Ostseite des Golfs von İzmir 4,3 sm südlich vom Aslan Burnu. Der Küste dazwischen sind mehrere Inselchen und Untiefen bis etwa 1 sm vorgelagert. Das Inselchen Fener Adası an der Nordseite der Buchteinfahrt, 4,2 sm SSW vom Aslan Burnu, trägt an seiner Westseite ein Feuer. Deve Burnu an der Südseite der Einfahrt ist eine 34 m hohe, kleine, dunkle und steile Halbinsel; ein niedriger, sandiger Isthmus verbindet sie mit dem Festland, sodass sie wie eine Insel aussieht. Am Kai des Hafens liegen Yachten mit Buganker oder Moorings (Heckleinen); der Kai hat 3 bis 5 m, die Hafenmitte 12 bis 17 m. Die Foça Marina (Eski Foça, 38°39,9′N 26°45,1′E) hat nach Marinaverzeichnissen etwa 150 Liegeplätze und ist auf UKW-Kanal 16 erreichbar; Wasser und Strom liegen am Kai, Diesel kommt per Tankwagen (Angaben nicht amtlich).
 
 Die Ufer im inneren Teil der Bucht säumt eine flache Bank, die Nordostseite ist mit Kai befestigt. Kleine Fahrzeuge und Fischerboote mit Ortskenntnis ankern in der Bucht auf 18 m. Ein Feuer steht an der Nordspitze eines kleinen Vorsprungs am Südufer. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
 
@@ -44,7 +48,7 @@ Fener Adası Feuer (im Feuerverzeichnis „Oglak Adasi“): Fl.W 5 s, 25 m, 10 s
 
 ### Yeni Foça
 
-Yeni Foça liegt nicht mehr im Golf von İzmir, sondern östlich vom Aslan Burnu im Südteil des Golfs von Çandarlı. Der Fischereihafen des Ortes steht auf der amtlichen Liste der Fischereihäfen (Stand 2025).
+Yeni Foça liegt nicht mehr im Golf von İzmir, sondern östlich vom Aslan Burnu im Südteil des Golfs von Çandarlı. Der Fischereihafen des Ortes steht auf der amtlichen Liste der Fischereihäfen (Stand 2025). Im Ort liegt die Oasis Marina Yeni Foça (38°44,6′N 26°50,3′E, UKW-Kanal 73, seit 2023 in Betrieb) mit rund 200 Liegeplätzen für Yachten von 8 bis 30 m Länge nach Betreiberangaben; sie ist laut einer Yachtprüfer-Seite Einreisehafen.
 
 Daneben hat 2023 die Oasis-Marina eröffnet. Laut Betreiber hört sie auf UKW-Kanal 73; festgemacht wird an Muringleinen, und die Plätze haben Strom und Wasser. Laut Revierführer gibt es eine Tankstelle und eine Entsorgungsstation. Die Zahl der Liegeplätze und die größte zugelassene Yachtlänge geben Betreiber, Ministerium und Revierführer unterschiedlich an. Amtliche Tiefen fehlen. Zu Einfahrt und Wind im Golf von Çandarlı siehe 2.4.
 

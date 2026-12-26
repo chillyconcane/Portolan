@@ -26,6 +26,8 @@ Ergänzung aus dem Quellenabgleich am 15.12.2026 (Issue #2308, Textvorschläge a
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Kontaktdaten und Liegeplatztabelle ausgelassen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 19.27, S. 281–283 (Hafen, Gezeit, Tiefen, Turan, Landmarken, Lotsen, Schlepper, UKW, Ankergebiete Nr. 1 und 2, Kabel, Fähre, Anker- und Fischereiverbot, Alaybey-Werft, Hubschrauberlandeplätze). Feuer Pub. 113 (Nov. 2025) Nr. 19873, 19873.1, 19876, 19880, 19885. Marina Göztepe nur aus dem Feuerverzeichnis, Liegeplätze nicht belegt, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** İzmir: Göztepe und İzmir Marina geprüft; siehe Absatz zur Marina.
+
 ## Manuskript
 
 ### İzmir
@@ -37,6 +39,8 @@ Der alte Innenhafen vor der Westseite der Stadt ist durch eine freistehende Mole
 Der Tidenhub beträgt etwa 0,8 m bei Springzeit und 0,1 m bei Nippzeit. Südwind kann den Wasserstand um bis zu 1,1 m heben, Nordwind ihn um ebenso viel senken.
 
 Für ausländische Schiffe über 500 BRZ gilt Lotsenpflicht; die Lotsen steigen südlich der Pelikan-Bänke bei 38°24,5′N 26°57,1′E und bei 38°26,3′N 27°06,8′E über. Schlepper sind über 2.000 BRZ vorgeschrieben. Der Hafenmeister ist über UKW-Kanal 11, 12 und 16 erreichbar, die Lotsen über Kanal 12 (Stand 2026). Das Sprengstoffankergebiet Nr. 1 liegt um 38°25,5′N 27°05,8′E, das Ankergebiet Nr. 2 um 38°25,3′N 27°06,3′E; ihre Grenzen zeigt die Seekarte.
+
+Für Yachten gibt es im Golf die Levent Marina, seit einiger Zeit İzmir Marina genannt, in Üçkuyular am Südufer (38°24,4′N 27°04,9′E, UKW-Kanal 73; Handelskammer-Verzeichnis, Betreiberangaben bestätigen lassen). Für die Marina Göztepe sind nur die Feuer der beiden Molen belegt; Liegeplätze und Betrieb sind amtlich nicht belegt (Stand 12/2026).
 
 **Vorsicht:** Im äußeren Hafen ist zwischen Karşıyaka und der Göztepe Koyu das Ankern und Fischen verboten. Um die Werft Alaybey am Nordufer am Buchtkopf liegt ein Sperrgebiet. Mehrere Unterwasserkabel queren den İzmir Limanı, und eine Fähre pendelt zwischen Nord- und Südufer des mittleren Hafens.
 

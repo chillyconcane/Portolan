@@ -26,6 +26,10 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Geringe Befunde 23.12.2026:** Güneş Adası: Insel 45 m (Pub. 132, 2026, Abschn. 20.14, S. 300), Feuer an der Südseite 66 m bei 4,9 m Turm (Pub. 113 Nr. 19780, 2011 und 2025 gleich); Widerspruch nicht ermittelt, b-021 offen. Tatlısu Körfezi: Quelle nennt nur „SE of the cape“, keine Position ableitbar, b-022 offen. Keine Freigabe.
 
+**Q6 26.12.2026:** Ayvalık: Setur Ayvalık Marina nach Betreiberseite ergänzt (seturmarinas.com); Dalyan Boğazı Tiefe 1990 amtlich, aktuell nicht belegt.
+
+**Q6 26.12.2026:** Cunda: Besucherliegeplätze als Hinweis ergänzt (surveyyat.com).
+
 ## Manuskript
 
 ### Eğribucak Burnu
@@ -44,13 +48,13 @@ Die Bucht Tatlısu Körfezi liegt SE von Eğribucak Burnu und bietet Schutz vor 
 
 ### Ayvalık
 
-Der Ayvalık Limanı (39°19′N 26°42′E) ist eine kleine, landumschlossene Bucht am Nordostende der Straße von Mytilini und bildet einen natürlichen Hafen. Eingefahren wird von W durch den Dalyan Boğazı, einen engen Kanal zwischen dem Nordende der Halbinsel, die von Eğribucak Burnu nach NE reicht, und Alibey Adası. Das gebaggerte Fahrwasser ist 37 m breit und mindestens 2,7 m tief (Stand 1990); Ortskenntnis wird empfohlen. Die kleine Stadt Ayvalık liegt auf dem Festland an der Südostseite der Bucht; ihr Hafen für kleine Fahrzeuge wird überwiegend von Yachten genutzt. Liegeplätze und Versorgung sind nicht belegt (Stand 12/2026).
+Der Ayvalık Limanı (39°19′N 26°42′E) ist eine kleine, landumschlossene Bucht am Nordostende der Straße von Mytilini und bildet einen natürlichen Hafen. Eingefahren wird von W durch den Dalyan Boğazı, einen engen Kanal zwischen dem Nordende der Halbinsel, die von Eğribucak Burnu nach NE reicht, und Alibey Adası. Das gebaggerte Fahrwasser ist 37 m breit und mindestens 2,7 m tief (Stand 1990); Ortskenntnis wird empfohlen. Die kleine Stadt Ayvalık liegt auf dem Festland an der Südostseite der Bucht; ihr Hafen für kleine Fahrzeuge wird überwiegend von Yachten genutzt. Die Setur Ayvalık Marina (39°18,8′N 26°41,3′E, UKW-Kanal 73 und 16) hat nach Betreiberangaben rund 200 Liegeplätze im Wasser und 30 an Land für Yachten bis 40 m, mit 4,7 m größter Tiefe und Travelift; Versorgung mit Strom, Wasser, Diesel und Entsorgung ist vorhanden. Zur Marina führt der Dalyan Boğazı, die 2,7 m stammen von 1990; die Marina nennt für die Zufahrt etwa 6 m (Yachtprüfer-Angabe, nicht amtlich).
 
 Korkut Burnu Feuer: Fl.W 3 s, 18 m, 7 sm. Dalyan Boğazı, Südkardinalbake Feuer: VQ(6)+LFl.W 15 s, 5 m, 7 sm. Yachthafen Feuer: Fl.G 5 s, 10 m, 5 sm. Turm Feuer: Fl.R 5 s, 10 m, 5 sm (Stand 2025).
 
 ### Cunda
 
-Alibey Adası (Cunda) ist die größte einer Gruppe kleiner Inseln und Inselchen vor der Nordosteinfahrt der Straße von Mytilini. Der Ferienort Alibey liegt an der Südseite der Insel an der Nordwestseite der Bucht von Ayvalık. Vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen mit 2 bis 6 m, den kleine Fahrzeuge und örtliche Fähren nutzen. Liegeplätze für Yachten sind nicht belegt (Stand 12/2026).
+Alibey Adası (Cunda) ist die größte einer Gruppe kleiner Inseln und Inselchen vor der Nordosteinfahrt der Straße von Mytilini. Der Ferienort Alibey liegt an der Südseite der Insel an der Nordwestseite der Bucht von Ayvalık. Vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen mit 2 bis 6 m, den kleine Fahrzeuge und örtliche Fähren nutzen. Für Besucher gibt es im Hafen nach einer Yachtprüfer-Seite (nicht amtlich) etwa 15 Liegeplätze mit Heckleinen bei 2 bis 3 m; der Hafen ist meist voll, bei Tiefgängen über 2 m vorher klären (Stand 12/2026).
 
 Alibey Adası Feuer: F.R, 10 m, 3 sm (Stand 2025).
 

@@ -28,6 +28,10 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 
 **Geringe Befunde 23.12.2026:** Güzelbahçe 18 sm in Pub. 113 Nov. 2025 und 2011 übereinstimmend (Nr. 19871); das Verzeichnis nennt die Nenntragweite, die von der Feuerhöhe unabhängig ist, daher kein Widerspruch. Feuer nördlich Yassıca Ada = Nr. 19868 „Kortas Island“ (38°25,2′N 26°47,7′E, Fl W, 7 m, 10 sm); Verzeichnisname im Text ergänzt. Befund b-007 erledigt. Hekim Adası weiter ohne Position (Kireç Burnu ohne Koordinate in den Quellen), b-008 offen. Keine Freigabe.
 
+**Q6 26.12.2026:** Urla İskele: Hafen als Hinweis ergänzt (surveyyat.com), amtlich nicht belegt.
+
+**Q6 26.12.2026:** Güzelbahçe: keine verlässliche Quelle für Liegeplätze; offen als nicht belegt gekennzeichnet.
+
 ## Manuskript
 
 ### Uzan Ada
@@ -54,12 +58,12 @@ Yassıca Ada Feuer (im Feuerverzeichnis „Kortas Island“): Fl.W 5 s, 7 m, 10 
 
 ### Urla İskele
 
-Der Urla Limanı (38°23′N 26°46′E) ist eine Bucht am Südende des Golfs, vor der die Çiçek Adaları liegen. Vor dem Kopf der Bucht liegt Karantina Adası, über einen Damm mit dem Ufer verbunden; auf dem Inselchen steht ein auffälliges Krankenhaus. Das Inselchen Adacık, 2,1 sm NW von Karantina Adası, ist ebenfalls über einen Damm verbunden und trägt ein auffälliges Hotel. Etwa 0,5 sm SE von Adacık kann auf 18 m geankert werden. Hafen und Liegeplätze von Urla İskele sind nicht belegt (Stand 12/2026).
+Der Urla Limanı (38°23′N 26°46′E) ist eine Bucht am Südende des Golfs, vor der die Çiçek Adaları liegen. Vor dem Kopf der Bucht liegt Karantina Adası, über einen Damm mit dem Ufer verbunden; auf dem Inselchen steht ein auffälliges Krankenhaus. Das Inselchen Adacık, 2,1 sm NW von Karantina Adası, ist ebenfalls über einen Damm verbunden und trägt ein auffälliges Hotel. Etwa 0,5 sm SE von Adacık kann auf 18 m geankert werden. Der Hafen von Urla İskele ist laut einer Yachtprüfer-Seite (nicht amtlich) 3 bis 5 m tief und nimmt etwa 60 Boote auf, die ankern; Yachten liegen am besten innerhalb der Hauptmole (Tiefgang bis etwa 2,5 m). Amtliche Angaben fehlen (Stand 12/2026).
 
 Urla Feuer: Fl.G 3 s, 8 m, 2 sm (Stand 2025).
 
 ### Güzelbahçe
 
-Güzelbahçe liegt am Südufer des Golfs östlich von Urla. Am Ufer steht ein Feuer, daneben liegt ein Fischerhafen mit befeuerter Haupt- und Nebenmole. Liegeplätze sind nicht belegt (Stand 12/2026).
+Güzelbahçe liegt am Südufer des Golfs östlich von Urla. Am Ufer steht ein Feuer, daneben liegt ein Fischerhafen mit befeuerter Haupt- und Nebenmole. Liegeplätze für Yachten sind weder amtlich noch in den ausgewerteten Hafenverzeichnissen belegt (Stand 12/2026).
 
 Güzelbahçe Feuer: Fl(2)W 10 s, 14 m, 18 sm. Fischerhafen, Hauptmole Feuer: Fl(2)R 6 s, 10 m, 5 sm. Nebenmole Feuer: Fl(2)G 6 s, 9 m, 5 sm (Stand 2025).
