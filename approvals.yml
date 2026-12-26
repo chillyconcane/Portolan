@@ -433,3 +433,18 @@ entries:
   by: chat
   commit: cb2bf8458feb03e3fc04312e25be95dec8545c3d
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 25.12.2026): Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-05-01-einreise-und-papiere
+  action: granted
+  at: '2026-12-26T17:02:12+00:00'
+  by: chat
+  commit: 37515b17c56dc1a9518b3e0a9b9f143dfa8e2065
+  note: content_sha256=5cc33c5527e1ade1a5eae36e9319e783243fd95251b6b120d7d6b842ce83c73b
+- kind: chapter
+  id: ch-05-formalitaeten-in-spanien
+  action: granted
+  at: '2026-12-26T17:02:12+00:00'
+  by: chat
+  commit: 37515b17c56dc1a9518b3e0a9b9f143dfa8e2065
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'

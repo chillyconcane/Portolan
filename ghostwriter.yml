@@ -195,7 +195,7 @@ structure:
     public: true
     title: Formalitäten in Spanien
     path: chapters/05-formalitaeten-in-spanien
-    status: review
+    status: approved
     sections:
     - id: sec-05-01-einreise-und-papiere
       public: false

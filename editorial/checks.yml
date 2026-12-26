@@ -1961,3 +1961,42 @@ checks:
   report: editorial/lektorat-balearen-1-2026-12-25.md
   note: Abschlusslauf 25.12.2026, Stufe gering; 5.1 ausgenommen (b-002 offen)
   notes: 0
+- id: pr-111
+  kind: structure
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-26'
+  result: passed
+  time: '17:02'
+  commit: 37515b17c56dc1a9518b3e0a9b9f143dfa8e2065
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:5cc33c5527e1ade1
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-112
+  kind: language
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-26'
+  result: passed
+  time: '17:02'
+  commit: 37515b17c56dc1a9518b3e0a9b9f143dfa8e2065
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:5cc33c5527e1ade1
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-113
+  kind: proofreading
+  scope:
+  - sec-05-01-einreise-und-papiere
+  date: '2026-12-26'
+  result: passed
+  time: '17:02'
+  commit: 37515b17c56dc1a9518b3e0a9b9f143dfa8e2065
+  digests:
+    sec-05-01-einreise-und-papiere: sha256:5cc33c5527e1ade1
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0

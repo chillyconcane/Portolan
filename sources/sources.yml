@@ -665,4 +665,18 @@ references:
   note: 'Beitrag zum VI. Kongress der Asociación Española de Climatología (2008), im Repositorium der AEMET. Daten dreier AEMET-Stationen 1993–2003. Am 22.12.2026 für Abschnitt 2.1 genutzt (Häufigkeit und Gleichzeitigkeit der Seebrise).'
   gw:
     kind: web
-
+- id: src-lantimar-ees-palma
+  type: webpage
+  title: 'Important Information for Yacht Crew in the Port of Palma – Border Control Point'
+  author:
+  - literal: Lantimar Group
+  publisher: Lantimar Group
+  URL: https://lantimar.com/ees-spain-crew-information-palma
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Agenturauskunft 21.11.2025, nicht amtlich'
+  gw:
+    kind: web
