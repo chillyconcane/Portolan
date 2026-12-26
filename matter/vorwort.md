@@ -2,10 +2,10 @@
 id: mat-vorwort
 kind: foreword
 title: Vorwort
-status: writing
+status: approved
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vorwort
@@ -20,7 +20,7 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 Dieser Band folgt der Nordküste Siziliens von Capo d'Orlando nach Westen: über Sant'Agata di Militello und Castel di Tusa nach Cefalù, an der flachen Küste nach Termini Imerese, um Capo Zafferano in den Golf von Palermo und weiter über Mondello und Capo Gallo bis zur Baia di Carini. Das letzte Kapitel gehört der Insel Ustica mit ihrem Meeresschutzgebiet. Wind, Strom, Formalitäten und Funk für das ganze Revier stehen im Band „Reviergrundlagen“. Hafenregeln, Reedeplätze und Sperrflächen tragen ein Datum und sind vor der Fahrt zu prüfen.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis August 2026 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis Juli 2025 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
 
 ### Positionsangaben
 
