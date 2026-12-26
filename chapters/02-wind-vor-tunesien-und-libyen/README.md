@@ -12,10 +12,10 @@ Wind vor Tunesien und Libyen so beschreiben, dass der Skipper den Abschnitt der 
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick | `revision` |
-| 2.2 | Tunesische Nord- und Ostküste | `revision` |
-| 2.3 | Libysche Küste | `revision` |
-| 2.4 | Ghibli und Wüstenstaub | `revision` |
+| 2.1 | Überblick | `approved` |
+| 2.2 | Tunesische Nord- und Ostküste | `approved` |
+| 2.3 | Libysche Küste | `approved` |
+| 2.4 | Ghibli und Wüstenstaub | `approved` |
 
 ## Kapitelstatus
 

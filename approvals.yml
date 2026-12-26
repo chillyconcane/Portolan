@@ -258,3 +258,18 @@ entries:
   by: chat
   commit: 88fe8c5737d0da982b524be481ad8eb52c8b705c
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-01-02-grundlage-und-stand
+  action: granted
+  at: '2026-12-26T15:58:12+00:00'
+  by: chat
+  commit: a343cb593dceb67fbcd63aa283bc53cfb879d414
+  note: content_sha256=0cc0610069e7d4dbf91f69a8abc701c870f0260595238dc1e36edbba115447c9
+- kind: chapter
+  id: ch-01-zum-gebrauch-des-buchs
+  action: granted
+  at: '2026-12-26T15:58:12+00:00'
+  by: chat
+  commit: a343cb593dceb67fbcd63aa283bc53cfb879d414
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026 (Auftrag 26.12.2026): Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt, keine offene Rückfrage.'

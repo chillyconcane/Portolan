@@ -12,12 +12,12 @@ Strömung, Gezeiten und Seegang so beschreiben, dass der Skipper den Abschnitt d
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 3.1 | Überblick | `revision` |
-| 3.2 | Strömung an der tunesischen Nordküste | `revision` |
-| 3.3 | Gezeiten in Tunesien | `revision` |
-| 3.4 | Flachwasser im Golf von Gabès | `revision` |
-| 3.5 | Strömung und Wasserstand vor Libyen | `revision` |
-| 3.6 | Seegang | `revision` |
+| 3.1 | Überblick | `approved` |
+| 3.2 | Strömung an der tunesischen Nordküste | `approved` |
+| 3.3 | Gezeiten in Tunesien | `approved` |
+| 3.4 | Flachwasser im Golf von Gabès | `approved` |
+| 3.5 | Strömung und Wasserstand vor Libyen | `approved` |
+| 3.6 | Seegang | `approved` |
 
 ## Kapitelstatus
 
