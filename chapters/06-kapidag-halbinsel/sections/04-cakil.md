@@ -2,11 +2,11 @@
 id: sec-06-04-cakil
 number: "6.4"
 title: "Çakıl"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.4 Çakıl

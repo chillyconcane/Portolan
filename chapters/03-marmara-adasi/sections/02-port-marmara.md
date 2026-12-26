@@ -2,11 +2,11 @@
 id: sec-03-02-port-marmara
 number: "3.2"
 title: "Port Marmara"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.2 Port Marmara

@@ -2,11 +2,11 @@
 id: sec-02-02-kemer
 number: "2.2"
 title: "Kemer und Uzundere"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Kemer und Uzundere
