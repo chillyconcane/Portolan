@@ -2,10 +2,10 @@
 id: mat-vorwort
 kind: foreword
 title: Vorwort
-status: writing
+status: approved
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # Vorwort
@@ -20,7 +20,7 @@ Umfang des Bandes, Redaktionsstand sowie Bedeutung und Grenzen der Positionsanga
 
 Dieser Band beschreibt die Maltesischen Inseln: Gozo mit Mgarr, Comino und die Kanäle zwischen den Inseln, Valletta mit dem Grand Harbour und Marsamxett, die Buchten der Nordküste von Cirkewwa bis St Julian's sowie Marsaxlokk, die Steilküste im Südwesten mit Filfla und die Westküste. Funk, Verkehrsdienste, Formalitäten und Schutzgebiete stehen im Band „Reviergrundlagen“. Hafenregeln, Liegeplätze und Sperrflächen tragen ein Datum und sind vor der Fahrt zu prüfen.
 
-Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis August 2026 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
+Redaktionsstand: Dezember 2026. Die Küstenbeschreibungen sind mit einem Seehandbuch abgeglichen, das bis Juli 2025 berichtigt ist, die genannten Feuer mit dem Feuerverzeichnis von November 2025. Örtliche Behörden- und Hafenangaben waren für diesen Stand nur teilweise einzusehen; wo das eine Angabe betrifft, steht es beim jeweiligen Ort.
 
 ### Positionsangaben
 
