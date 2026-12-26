@@ -195,3 +195,33 @@ checks:
     sec-05-02-baumeldung-und-oestliche-kueste: sha256:7aa6be3acaca1c6e
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-008
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 502f28f589df3ff9622743cf63bfcbe06758407f
+  digests:
+    mat-vorwort: sha256:32193b6e4070b733
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-009
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 502f28f589df3ff9622743cf63bfcbe06758407f
+  digests:
+    mat-vorwort: sha256:32193b6e4070b733
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-010
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 502f28f589df3ff9622743cf63bfcbe06758407f
+  digests:
+    mat-vorwort: sha256:32193b6e4070b733
+  report: editorial/vorwort-pruefung-2026-12-26.md
