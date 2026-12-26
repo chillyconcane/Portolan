@@ -2,11 +2,11 @@
 id: sec-07-02-guzelyali-und-kumyaka
 number: "7.2"
 title: "Güzelyalı und Kumyaka"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Güzelyalı und Kumyaka

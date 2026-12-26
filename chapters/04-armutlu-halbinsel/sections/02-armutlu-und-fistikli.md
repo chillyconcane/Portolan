@@ -2,11 +2,11 @@
 id: sec-04-02-armutlu-und-fistikli
 number: "4.2"
 title: "Armutlu und Fıstıklı"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Armutlu und Fıstıklı

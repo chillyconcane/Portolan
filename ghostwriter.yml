@@ -100,7 +100,7 @@ structure:
     public: true
     title: Pendik und Tuzla
     path: chapters/01-pendik-und-tuzla
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
@@ -118,7 +118,7 @@ structure:
     public: true
     title: Golf von İzmit
     path: chapters/02-golf-von-izmit
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false
@@ -136,7 +136,7 @@ structure:
     public: true
     title: Yalova
     path: chapters/03-yalova
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -154,7 +154,7 @@ structure:
     public: true
     title: Armutlu-Halbinsel
     path: chapters/04-armutlu-halbinsel
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-ueberblick
       public: false
@@ -172,7 +172,7 @@ structure:
     public: true
     title: Golf von Gemlik
     path: chapters/05-golf-von-gemlik
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-ueberblick
       public: false
@@ -190,7 +190,7 @@ structure:
     public: true
     title: Mudanya
     path: chapters/06-mudanya
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
@@ -208,7 +208,7 @@ structure:
     public: true
     title: Küste bis Bandırma
     path: chapters/07-kueste-bis-bandirma
-    status: in_progress
+    status: approved
     sections:
     - id: sec-07-01-ueberblick
       public: false

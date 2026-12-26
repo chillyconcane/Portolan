@@ -2,11 +2,11 @@
 id: sec-01-03-tuzla
 number: "1.3"
 title: "Tuzla"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Tuzla
