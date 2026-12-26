@@ -195,6 +195,32 @@ references:
       - 12
       - 4
   note: Amtliche Primärquelle; Abrufstand 04.12.2026. Undatierte Seite.
+- id: src-necca-zakynthos-ionian-unit
+  type: webpage
+  title: Management Unit of Zakynthos and Ainos National Parks and Protected Areas of the Ionian islands
+  author:
+  - literal: Natural Environment and Climate Change Agency
+  URL: https://necca.gov.gr/en/mdpp/management-unit-of-zakynthos-and-ainos-national-parks-and-protected-areas-of-the-ionian-islands/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  gw:
+    kind: web
+- id: src-zakynthos-park-archiv
+  type: webpage
+  title: Εθνικό Θαλάσσιο Πάρκο Ζακύνθου – Archivhinweis
+  author:
+  - literal: Ehemalige Verwaltung des Meeresnationalparks Zakynthos
+  URL: https://nmp-zak.org/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 13
+  gw:
+    kind: web
 - id: src-nga-pub113-2025-11
   type: book
   title: 'List of Lights, Radio Aids and Fog Signals, Pub. 113: The West Coasts of Europe and Africa, the Mediterranean Sea,
