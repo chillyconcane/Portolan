@@ -24,6 +24,8 @@ Die Buchten Çökertme, Kargıcık und Alakışla an der Nordküste mit Schutz, 
 
 **Ausbau 25.12.2026 (A2.3):** Aussagen eigenständig formuliert eingearbeitet (Aussagenliste A2.2 Teil 1). Keine amtliche Fundstelle in Pub. 132 und Pub. 113. Hinweise, nicht amtlich (Abruf 25.12.2026: safetyanchoralarm.com, sailonyachting.com, perapalace.com, cherrypix.blog, oggusto.com). Nicht übernommen, weil nur Hinweis: Ankertiefen aller drei Buchten, Lage von Alakışla (etwa 20 sm E von Bodrum). Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung der Revierführerangaben (Abruf 26.12.2026); keine verlässliche Ergänzung zu Position, Tiefen und Ankergrund gefunden, im Text als „amtlich nicht belegt“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Çökertme

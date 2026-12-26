@@ -22,6 +22,8 @@ Kleines Erzterminal an der Nordseite des Golfkopfs; zwei Stege mit 3,7 m für Fa
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.19, S. 268 (Gökova İskelesi). Feuer Pub. 113 (Nov. 2025) Nr. 20230.1 („Akyaka, Gökova Limanı“, Lage gleich der des Erzterminals). Liegeplätze und Versorgung für Yachten in Akyaka nicht belegt, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** Akyaka erneut gesucht (Abruf 26.12.2026): nur Navily-Eintrag (Ankern erlaubt, Sandgrund) bei 37°03,0′ N 28°19,4′ E, was zur Position im Text passt; kein Yachthafen belegt. Der Text sagt das offen („nicht belegt, Stand 12/2026“). Befund b-001 erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Gökova İskelesi

@@ -24,6 +24,8 @@ Bucht an der Südseite des Golfs, laut Revierführern Karacasöğüt; tief, umsc
 
 **Ausbau 25.12.2026 (A2.3):** Aussagen eigenständig formuliert eingearbeitet (Aussagenliste A2.2 Teil 1). Pub. 132 18.16 nennt die Bucht nicht. Zuordnung zu Karacasöğüt nur nach Hinweisen. Hinweise, nicht amtlich (Abruf 25.12.2026: safetyanchoralarm.com, coastguidetr.com). Nicht übernommen: Position, Tiefen 12 bis 14 m, Ankergrund (Schlick gegen Sand und Seegras, Widerspruch). Keine Freigabe.
 
+**Q6 26.12.2026:** Nachprüfung der Revierführerangaben (Abruf 26.12.2026); keine verlässliche Ergänzung zu Position, Tiefen und Ankergrund gefunden, im Text als „amtlich nicht belegt“ gekennzeichnet. Befunde zu diesem Abschnitt erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Söğüt Limanı

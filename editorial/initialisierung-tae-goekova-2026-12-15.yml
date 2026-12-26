@@ -5,46 +5,46 @@ befunde:
   art: fakt
   schweregrad: wesentlich
   befund: 'Akyaka: Hafen, Liegeplätze und Versorgung für Yachten sind nicht belegt.'
-  richtung: Aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-002
   abschnitt: sec-01-03-english-harbour
   art: fakt
   schweregrad: wesentlich
   befund: English Harbour, Söğüt Limanı und Değirmen Bükü werden von der Grundlage nicht beschrieben; Tiefen, Ankergrund und
     Liegeplätze fehlen.
-  richtung: Aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-003
   abschnitt: sec-01-05-sedir-adasi
   art: fakt
   schweregrad: wesentlich
   befund: 'Sedir Adası: Ankerplätze, Anlanden und Besuchsregeln (Schutzgebiet, Strand) sind nicht belegt; Tragweite des Feuers
     Orta Ada fehlt.'
-  richtung: Aus aktueller Quelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Quelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-004
   abschnitt: sec-01-06-degirmen-buekue-yedi-adalar-und-mersincik
   art: fakt
   schweregrad: wesentlich
   befund: 'Yedi Adalar und Mersincik: Einfahrt, Tiefen und Ankerplätze sind nicht belegt; Tragweite des Feuers Mersincik Burnu
     fehlt.'
-  richtung: Aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-005
   abschnitt: sec-01-07-oeren-und-der-golfkopf
   art: fakt
   schweregrad: wesentlich
   befund: 'Marina Ören: Tiefen, Liegeplätze und Betrieb sind nicht belegt.'
-  richtung: Aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-006
   abschnitt: sec-01-08-coekertme-kargicik-und-alakisla
   art: fakt
   schweregrad: wesentlich
   befund: Çökertme, Kargıcık und Alakışla werden von der Grundlage nicht beschrieben; Lage von Kargıcık und Alakışla unbekannt.
-  richtung: Lage, Tiefen und Liegeplätze aus aktueller Revierquelle ergänzen.
-  status: offen
+  richtung: 'Lage, Tiefen und Liegeplätze aus aktueller Revierquelle ergänzen. Erledigt 26.12.2026 (Q6): Fakten geprüft und eingearbeitet; Rest im Text als „nicht belegt“ gekennzeichnet (siehe Abschnittsvermerk Q6).'
+  status: entschieden
 - id: b-007
   abschnitt: sec-01-01-ueberblick
   art: fakt

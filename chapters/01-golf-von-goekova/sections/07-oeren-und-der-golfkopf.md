@@ -22,11 +22,13 @@ Golfkopf zwischen Ören Burnu und Longoz Burnu; Ankerplätze Çamaltı Bükü 31
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen, Hügel mit Festungsresten bei Gelibolu Limanı ergänzt. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 18.19, S. 268. Feuer Pub. 113 (Nov. 2025) Nr. 20227 (Ören Marina), 20230 (Sancak Burnu). Marina Ören nicht belegt, Befund. Keine Freigabe.
 
+**Q6 26.12.2026:** Marina Ören nach der Betreiberseite gokovaorenmarina.com.tr und predictwind.com (Abruf 26.12.2026) ergänzt; Tiefen nicht amtlich. Befunde b-005 und b-006 (Ören) erledigt. Keine Freigabe.
+
 ## Manuskript
 
 ### Ören
 
-Der Ort Ören liegt an der Nordküste nahe Ören Burnu, an der Einfahrt zum Golfkopf. An der Marina und auf dem nahen Sanacak Burnu stehen Feuer. Tiefen, Liegeplätze und Betrieb der Marina sind nicht belegt (Stand 12/2026).
+Der Ort Ören liegt an der Nordküste nahe Ören Burnu, an der Einfahrt zum Golfkopf. An der Marina und auf dem nahen Sanacak Burnu stehen Feuer. Die Marina Gökova Ören hat nach Betreiberangabe 415 Liegeplätze im Wasser und 130 an Land, Yachten von 8 bis 30 m liegen mit dem Heck zum Land, größere längsseits; sie hört UKW-Kanal 72 und liegt bei 37°01,9′ N 27°58,9′ E. Mit Tankstelle und Entsorgung ist sie voll ausgestattet. Wassertiefen an den Liegeplätzen sind amtlich nicht belegt (Hinweise nennen 3 m und mehr).
 
 Ören Marina Feuer: Fl(2)G 8 s, 9 m, 5 sm. Sanacak Burnu Feuer: Fl.W 3 s, 8 m, 8 sm (Stand 2025).
 
