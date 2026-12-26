@@ -4,12 +4,16 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 2.1 | Überblick: Sombeki Körfezi und Golf von Hisarönü | `revision` |
-| 2.2 | Bozburun | `revision` |
-| 2.3 | Selimiye | `revision` |
-| 2.4 | Orhaniye und Keçi Bükü | `revision` |
-| 2.5 | Hisarönü | `revision` |
+| 2.1 | Überblick: Sombeki Körfezi und Golf von Hisarönü | `approved` |
+| 2.2 | Bozburun | `approved` |
+| 2.3 | Selimiye | `approved` |
+| 2.4 | Orhaniye und Keçi Bükü | `approved` |
+| 2.5 | Hisarönü | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
+
+## Kapitelzusammenführung
+
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.

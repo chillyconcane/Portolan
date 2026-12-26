@@ -70,3 +70,84 @@ checks:
   report: editorial/lektorat-a4-2026-12-25.md
   note: A.4 Lektorat 25.12.2026 (Sonnet, Stufe gering), befundfreie Abschnitte bestanden
   notes: 0
+- id: pr-004
+  kind: structure
+  scope:
+  - sec-01-03-serce-limani
+  - sec-01-04-soeguet
+  - sec-02-02-bozburun
+  - sec-02-03-selimiye
+  - sec-02-04-orhaniye-und-keci-buekue
+  - sec-03-02-datca
+  - sec-03-03-koermen
+  - sec-03-05-knidos
+  date: '2026-12-26'
+  result: passed
+  time: '16:04'
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  digests:
+    sec-01-03-serce-limani: sha256:9e60679fbd1aeaa0
+    sec-01-04-soeguet: sha256:7f760ed8616e5cba
+    sec-02-02-bozburun: sha256:dc4ad6969e757a0e
+    sec-02-03-selimiye: sha256:02201c1cc546dc55
+    sec-02-04-orhaniye-und-keci-buekue: sha256:0ad07c65a65dcfcb
+    sec-03-02-datca: sha256:13d4b850e709d0f4
+    sec-03-03-koermen: sha256:b1205e4f9e71cc1c
+    sec-03-05-knidos: sha256:73507204eb5a47af
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-005
+  kind: language
+  scope:
+  - sec-01-03-serce-limani
+  - sec-01-04-soeguet
+  - sec-02-02-bozburun
+  - sec-02-03-selimiye
+  - sec-02-04-orhaniye-und-keci-buekue
+  - sec-03-02-datca
+  - sec-03-03-koermen
+  - sec-03-05-knidos
+  date: '2026-12-26'
+  result: passed
+  time: '16:04'
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  digests:
+    sec-01-03-serce-limani: sha256:9e60679fbd1aeaa0
+    sec-01-04-soeguet: sha256:7f760ed8616e5cba
+    sec-02-02-bozburun: sha256:dc4ad6969e757a0e
+    sec-02-03-selimiye: sha256:02201c1cc546dc55
+    sec-02-04-orhaniye-und-keci-buekue: sha256:0ad07c65a65dcfcb
+    sec-03-02-datca: sha256:13d4b850e709d0f4
+    sec-03-03-koermen: sha256:b1205e4f9e71cc1c
+    sec-03-05-knidos: sha256:73507204eb5a47af
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0
+- id: pr-006
+  kind: proofreading
+  scope:
+  - sec-01-03-serce-limani
+  - sec-01-04-soeguet
+  - sec-02-02-bozburun
+  - sec-02-03-selimiye
+  - sec-02-04-orhaniye-und-keci-buekue
+  - sec-03-02-datca
+  - sec-03-03-koermen
+  - sec-03-05-knidos
+  date: '2026-12-26'
+  result: passed
+  time: '16:04'
+  commit: 69367680ac3a593c8e5782e6cf42369a8b418329
+  digests:
+    sec-01-03-serce-limani: sha256:9e60679fbd1aeaa0
+    sec-01-04-soeguet: sha256:7f760ed8616e5cba
+    sec-02-02-bozburun: sha256:dc4ad6969e757a0e
+    sec-02-03-selimiye: sha256:02201c1cc546dc55
+    sec-02-04-orhaniye-und-keci-buekue: sha256:0ad07c65a65dcfcb
+    sec-03-02-datca: sha256:13d4b850e709d0f4
+    sec-03-03-koermen: sha256:b1205e4f9e71cc1c
+    sec-03-05-knidos: sha256:73507204eb5a47af
+  report: editorial/lektorat-q6-2026-12-26.md
+  note: Q6 Lektorat 26.12.2026 (Sonnet, Stufe gering)
+  notes: 0

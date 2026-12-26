@@ -2,11 +2,11 @@
 id: sec-02-04-orhaniye-und-keci-buekue
 number: '2.4'
 title: "Orhaniye und Keçi Bükü"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.4 Orhaniye und Keçi Bükü
 

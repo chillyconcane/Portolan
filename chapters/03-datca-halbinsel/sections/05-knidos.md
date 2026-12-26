@@ -2,11 +2,11 @@
 id: sec-03-05-knidos
 number: '3.5'
 title: "Knidos"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.5 Knidos
 

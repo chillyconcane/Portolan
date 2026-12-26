@@ -2,11 +2,11 @@
 id: sec-03-03-koermen
 number: '3.3'
 title: "Körmen"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.3 Körmen
 

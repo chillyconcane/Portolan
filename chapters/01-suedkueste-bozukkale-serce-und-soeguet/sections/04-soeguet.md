@@ -2,11 +2,11 @@
 id: sec-01-04-soeguet
 number: '1.4'
 title: "Söğüt"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.4 Söğüt
 

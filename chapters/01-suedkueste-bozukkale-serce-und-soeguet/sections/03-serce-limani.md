@@ -2,11 +2,11 @@
 id: sec-01-03-serce-limani
 number: '1.3'
 title: "Serçe Limanı"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.3 Serçe Limanı
 

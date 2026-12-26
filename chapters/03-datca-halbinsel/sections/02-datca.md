@@ -2,11 +2,11 @@
 id: sec-03-02-datca
 number: '3.2'
 title: "Datça"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 3.2 Datça
 
