@@ -2,11 +2,11 @@
 id: sec-06-03-trilye-und-zeytinbagi
 number: "6.3"
 title: "Trilye und Zeytinbağı"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Trilye und Zeytinbağı

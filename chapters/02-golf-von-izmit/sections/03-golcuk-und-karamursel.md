@@ -2,11 +2,11 @@
 id: sec-02-03-golcuk-und-karamursel
 number: "2.3"
 title: "Gölcük und Karamürsel"
-status: writing
+status: approved
 fact_check: optional
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.3 Gölcük und Karamürsel
