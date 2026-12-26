@@ -2,11 +2,11 @@
 id: sec-01-01-ueberblick
 number: '1.1'
 title: Portovenere und die Inselpassagen
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.1 Portovenere und die Inselpassagen
 
@@ -32,7 +32,7 @@ Der kegelförmige Felsen liegt 230 m vor dem Ufer, 2,3 sm südöstlich von Capo 
 
 ### Isola Palmaria
 
-Die 204 m hohe Insel zeigt breite, abwechselnd helle und dunkle Gesteinsschichten. Auf dem Gipfel steht eine Signalstation mit Gittermast. Wer in den Golf von La Spezia ein- oder ausläuft, meldet sich bei dieser Station über UKW. Die enge Durchfahrt zwischen Punta San Pietro und Palmaria ist nur für Kleinfahrzeuge befahrbar. Zwischen der Nordseite von Tino und der Südseite von Palmaria sowie zwischen der Nordwestseite von Palmaria und dem Festland liegen Gebiete, in denen Ankern, Fischen und Verklappen verboten sind.
+Die 204 m hohe Insel zeigt breite, abwechselnd helle und dunkle Gesteinsschichten. Auf dem Gipfel steht eine Signalstation mit Gittermast. Die Berufsschifffahrt meldet sich beim Ein- und Auslaufen in den Golf von La Spezia bei dieser Station über UKW; ob das auch für Sportboote gilt, ist nicht belegt (Stand 12/2026, Grundlagenband, Abschnitt 4.3). Die enge Durchfahrt zwischen Punta San Pietro und Palmaria ist nur für Kleinfahrzeuge befahrbar. Zwischen der Nordseite von Tino und der Südseite von Palmaria sowie zwischen der Nordwestseite von Palmaria und dem Festland liegen Gebiete, in denen Ankern, Fischen und Verklappen verboten sind.
 
 ### Isola del Tino
 
@@ -42,7 +42,7 @@ Das 18 m hohe Inselchen Tinetto liegt dicht südlich und ist durch einen teils t
 
 Von Capo dell’Isola bis Punta San Pietro reicht ein Meeresschutzgebiet, das die Gewässer um Tino und die Westküste von Palmaria einschließt. Einschränkungen und Verbote erfragt man bei den örtlichen Behörden.
 
-Feuer Isola del Tino: Fl(3) W 15s, Feuerhöhe 117 m, Tragweite 25 sm (Stand 2025).
+Feuer Isola del Tino: Fl(3)W 15 s, Feuerhöhe 117 m, Tragweite 25 sm (Stand 2025).
 
 ### Portovenere
 
@@ -50,4 +50,4 @@ Torre Scuola, ein viereckiger, teils abgebrochener Turm mit Vermessungssäule, s
 
 In der Bucht ankert man auf 10 bis 12 m über Schlick mit gutem Halt, geschützt vor West. Südwestlicher Seegang, der zwischen Palmaria und Festland hereinläuft, wird von der flachen Barre am Ostende dieser Durchfahrt gebrochen. Nordwestlich und westnordwestlich von Torre Scuola liegen die Ankerplätze E1 und E1A. In der Bucht zwischen Punta della Castagna und Punta Santa Maria, 0,3 sm nördlich, liegt ein Sperrgebiet.
 
-Feuer (alle Stand 2025): Torre Scuola Fl(2) W 6s, Feuerhöhe 16 m, Tragweite 10 sm; Portovenere F R, Molo Olivo F G, beide Feuerhöhe 6 m, Tragweite 3 sm; Punta Santa Maria Fl R 4s, Feuerhöhe 11 m, Tragweite 9 sm.
+Feuer (alle Stand 2025): Torre Scuola Fl(2)W 6 s, Feuerhöhe 16 m, Tragweite 10 sm; Portovenere F.R, Molo Olivo F.G, beide Feuerhöhe 6 m, Tragweite 3 sm; Punta Santa Maria Fl.R 4 s, Feuerhöhe 11 m, Tragweite 9 sm.

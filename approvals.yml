@@ -34,3 +34,66 @@ entries:
   by: chillyconcane
   commit: f8148d2a65ee69e115f2057192ae64b344944d64
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: content_sha256=43bb854118c57ea0d6e96417b68e3822ac05b475b78343b0ed343b6370d549a7
+- kind: chapter
+  id: ch-01-portovenere-und-palmaria
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: content_sha256=ee25111bfbb6621953e35e642946dd7a208a463602ce91a6f1ffcd22e41e9bdb
+- kind: chapter
+  id: ch-02-la-spezia-und-lerici
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: content_sha256=1e00b3187422702ccdb1a83067680ddc6c86414e19f520bfe5b346b971fab049
+- kind: section
+  id: sec-03-02-ergaenzende-amtliche-einordnung
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: content_sha256=4bdd2e155059e74781bf5635752d8b35483dc6df49bad8cf8d6c92060a12d2c9
+- kind: chapter
+  id: ch-03-marina-di-carrara
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+- kind: section
+  id: sec-04-01-ueberblick
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: content_sha256=349a374038a3761b79b4303273bc9149d7f7d06c2523f9aa0202d8cdf012aa96
+- kind: chapter
+  id: ch-04-viareggio
+  action: granted
+  at: '2026-12-25T20:33:49+00:00'
+  by: chat
+  commit: 7e401a391ba1d7cb33d33ecd72b3e5ccfa6c5e72
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
