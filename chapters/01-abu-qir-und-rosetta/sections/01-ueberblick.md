@@ -34,12 +34,12 @@ Die Bucht reicht 17 sm von Burg Fort bis zur Rosetta-Mündung. Ihre Ufer sind se
 
 Die Mitte der Bucht nimmt das Gasfeld Abu Qir mit zahlreichen Plattformen, Bohrköpfen und Unterwasserleitungen ein; die äußerste Plattform steht rund 13,5 sm nördlich von Nelson Island. Eine Plattform im Nordfeld ist befeuert (Stand 2025). Dibt Kawaly, eine Untiefe mit mindestens 6,4 m, liegt in der Mitte der Bucht, 7,1 sm ostnordöstlich von Nelson Island; El Dahl el Akhdar mit 15,2 m liegt 12,4 sm nördlich der Insel. Gefährliche Wracks liegen rund 1,6 und 4,7 sm nordöstlich von Nelson Island und 1,8 sm westlich von Dibt Kawaly, weitere nordnordöstlich der Insel am Südwestrand des Gasfelds. Nördlich des Küstenwegs liegen mehrere Festmachetonnen.
 
-An der Ostküste der Bucht zwischen Idku und der Nilmündung erstreckt sich ein großes Sperrgebiet, in dem Fischen und Ankern verboten sind. Bei Idku ist ein Flüssiggashafen mit vorgelagertem Wellenbrecher entstanden; dessen Enden zeigen Q G und Q(6)+LFl W 15s (Stand 2025).
+An der Ostküste der Bucht zwischen Idku und der Nilmündung erstreckt sich ein großes Sperrgebiet, in dem Fischen und Ankern verboten sind. Bei Idku ist ein Flüssiggashafen mit vorgelagertem Wellenbrecher entstanden; dessen Enden zeigen Q G und Q(6)+LFlW 15 s (Stand 2025).
 
 ### Abu Qir
 
-Der Sommerferienort liegt am Westufer der Bucht dicht südwestlich von Burg Fort; ein auffälliges Minarett steht im Ort. Der kleine Hafen davor ist überwiegend militärisch genutzt. Ein empfohlener Weg führt westlich an Nelson Island vorbei nach Südsüdwest und Südwest zur Einfahrt. Der Wellenbrecherkopf zeigt Oc W 3s, Feuerhöhe 17 m, Tragweite 5 sm (Stand 2025). Ein Anlaufplatz für fremde Yachten ist der Hafen nicht.
+Der Sommerferienort liegt am Westufer der Bucht dicht südwestlich von Burg Fort; ein auffälliges Minarett steht im Ort. Der kleine Hafen davor ist überwiegend militärisch genutzt. Ein empfohlener Weg führt westlich an Nelson Island vorbei nach Südsüdwest und Südwest zur Einfahrt. Der Wellenbrecherkopf zeigt Oc W 3 s, Feuerhöhe 17 m, Tragweite 5 sm (Stand 2025). Ein Anlaufplatz für fremde Yachten ist der Hafen nicht.
 
 ### Nelson Island
 
-Gaziret Dusuqi, die Nelson-Insel, liegt 2,5 sm nordöstlich von Burg Fort und ist 9 m hoch. Unreiner Grund umgibt sie, und zahlreiche Riffe und Felsen, auf denen die See bricht, füllen den Südwestteil der Bucht. Das Feuer auf einem 3 m hohen Bauwerk zeigt Fl W 5s, Feuerhöhe 22 m, Tragweite 12 sm (Stand 2025), mit Racon.
+Gaziret Dusuqi, die Nelson-Insel, liegt 2,5 sm nordöstlich von Burg Fort und ist 9 m hoch. Unreiner Grund umgibt sie, und zahlreiche Riffe und Felsen, auf denen die See bricht, füllen den Südwestteil der Bucht. Das Feuer auf einem 3 m hohen Bauwerk zeigt Fl W 5 s, Feuerhöhe 22 m, Tragweite 12 sm (Stand 2025), mit Racon.

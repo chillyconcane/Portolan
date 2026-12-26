@@ -34,6 +34,6 @@ Vor diesem Küstenteil setzt der Strom meist mit 0,5 bis 1 kn nach Südost und w
 
 #### Yachten
 
-Die Liegeplatztabelle des Hafens nennt einen Liegeplatz für Segelyachten und Barkassen mit 200 m Länge; seine Lage beschreibt das Seehandbuch nicht. Wer Port Said anläuft, meldet sich wie jedes Fahrzeug spätestens 48 Stunden vorher über einen Agenten bei den ägyptischen Behörden, bestätigt die Ankunft 24 Stunden vorher mit Kurs und Geschwindigkeit und nimmt 24 sm vor der Küste Funkkontakt mit dem Hafen auf. Beim Anlaufen des Kanals gelten die Anweisungen der Kanalbehörde.
+Die Liegeplatztabelle des Hafens nennt einen Liegeplatz für Segelyachten und Barkassen mit 200 m Länge; seine Lage ist nicht belegt (Stand 12/2026). Wer Port Said anläuft, meldet sich wie jedes Fahrzeug spätestens 48 Stunden vorher über einen Agenten bei den ägyptischen Behörden, bestätigt die Ankunft 24 Stunden vorher mit Kurs und Geschwindigkeit und nimmt 24 sm vor der Küste Funkkontakt mit dem Hafen auf. Beim Anlaufen des Kanals gelten die Anweisungen der Kanalbehörde.
 
 Für Yachten, die den Kanal durchfahren, gibt die Suez Canal Authority eigene Rundschreiben heraus; das Rundschreiben Nr. 4/2024 regelt Bedingungen und Gebühren für Touristenyachten. Lotsenpflicht und die Meldung bei Ismailia gelten auch für sie. Gebühren, Ermäßigungen und Liegeplatz sind vor dem Transit beim Agenten oder bei der Kanalbehörde nach dem dann geltenden Rundschreiben zu klären.
