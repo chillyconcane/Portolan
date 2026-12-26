@@ -842,3 +842,24 @@ entries:
   commit: 3bb2ba4359cda4375bb59ed2826d0005a2c4afa6
   note: 'INITIAL-Nachlauf b-003 (26.12.2026, #1315): Verordnung 104/2020 im Wortlaut, Sperrung der Schleuse und
     Maße eingearbeitet, Schließungszahlen der Autorità ergänzt. Abschnitt bleibt offen, Abschluss durch Peter.'
+- kind: section
+  id: sec-02-01-porto-di-chioggia
+  action: granted
+  at: '2026-12-26T16:57:09+00:00'
+  by: chat
+  commit: d8e2cc324fc985db40f6270eaa65aa27ba95dbb2
+  note: content_sha256=1294bf52fe48a410e3ddd71efae94f17a293914570cb4cbde6c2a4bccde4bf84
+- kind: section
+  id: sec-03-01-porto-di-lido
+  action: granted
+  at: '2026-12-26T16:57:09+00:00'
+  by: chat
+  commit: d8e2cc324fc985db40f6270eaa65aa27ba95dbb2
+  note: content_sha256=5c57e2ade20651c89f2473ac942482cf653ad18dee9939499eb86be695a4fe4c
+- kind: section
+  id: sec-04-02-porto-di-malamocco
+  action: granted
+  at: '2026-12-26T16:57:09+00:00'
+  by: chat
+  commit: d8e2cc324fc985db40f6270eaa65aa27ba95dbb2
+  note: content_sha256=4be8f3f5a46ee7da2b860c6917dea32a1a2a5870f3f3dbb639443a2663c451c0
