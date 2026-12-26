@@ -4,7 +4,7 @@ project:
   title_short: Mallorca – Nordküste
   working_title: Mallorca – Nordküste
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Mallorca – Nordküste: Kapitel 1 – Cap de Formentor und Pollença; Kapitel 2 – Alcúdia. Der Band begleitet die Planung und Durchführung eines Törns mit Ansteuerung, Häfen und Ankerplätzen, Wind- und.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn auf den Balearen selbst planen und verantworten, auch mit Überfahrt vom spanischen Festland. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
