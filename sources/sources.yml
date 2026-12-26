@@ -79,3 +79,93 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-mgm-seewetter
+  type: webpage
+  title: 'Turkish Marine Meteorological Broadcasts For Shipping'
+  author:
+  - literal: Türkischer Wetterdienst (MGM)
+  publisher: Türkischer Wetterdienst (MGM)
+  URL: https://www.mgm.gov.tr/Eng/marine-broadcasts-shipping.aspx
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Navtex İzmir (TAN, 0120 UTC) und İstanbul (TAH, 0030 UTC), UKW-Kanal 67 Seewetter, Vorhersage und Beobachtungen; genutzt in Abschnitt 4.4.'
+  gw:
+    kind: web
+- id: src-itu-navtex-table
+  type: webpage
+  title: 'NAVTEX Service, International 518 kHz, Table 4 (ITU-R MARS)'
+  author:
+  - literal: International Telecommunication Union
+  publisher: International Telecommunication Union
+  URL: https://www.itu.int/en/ITU-R/terrestrial/mars/Documents/Navtex.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Kennbuchstaben İstanbul D, İzmir I; genutzt in Abschnitt 4.4.'
+  gw:
+    kind: web
+- id: src-shod-yatharita-liste
+  type: webpage
+  title: 'SHODB Yat Haritaları (Liste der Yat-Harita-Folyoları, East Marine)'
+  author:
+  - literal: East Marine (Vertrieb der SHOD-Karten)
+  publisher: East Marine (Vertrieb der SHOD-Karten)
+  URL: https://www.eastmarine.com.tr/tr/seyir-hidrografi-ve-osinografi-daire-baskanligi-yat-haritalari
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Sieben Kartensätze mit 105 Karten seit 2006 (2901, 2902, 2002, 2003, 2004, 3001, 3002); Händlerseite, kein amtlicher Katalog; genutzt in Abschnitt 4.3.'
+  gw:
+    kind: web
+- id: src-ytb-seyir-esaslari
+  type: webpage
+  title: 'Yabancı Bayraklı Yatların Seyir Esasları'
+  author:
+  - literal: Yat Turizmi Birliği (YTB)
+  publisher: Yat Turizmi Birliği (YTB)
+  URL: https://ytb.org.tr/mevzuat/yabanci-bayrakli-yatlarin-seyir-esaslari_27
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Eignerregel, Zwei- und Fünfjahresfrist im Marina, Liste der Einreisehäfen; genutzt in Abschnitt 5.1.'
+  gw:
+    kind: web
+- id: src-ockb-oek-liste
+  type: webpage
+  title: 'Özel Çevre Koruma Bölgeleri (Liste)'
+  author:
+  - literal: Özel Çevre Koruma Kurumu Başkanlığı, Umweltministerium
+  publisher: Özel Çevre Koruma Kurumu Başkanlığı, Umweltministerium
+  URL: https://ockb.csb.gov.tr/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Saros Körfezi, Foça, Karaburun-Ildır Körfezi, Gökova, Datça-Bozburun an der Ägäisküste; genutzt in Abschnitt 6.4.'
+  gw:
+    kind: web
+- id: src-sad-boncuk-2022
+  type: webpage
+  title: 'Gökova Karacasöğüt Koyu doğal ve kültürel değerler bakımından önemi'
+  author:
+  - literal: Sualtı Araştırmaları Derneği (SAD)
+  publisher: Sualtı Araştırmaları Derneği (SAD)
+  URL: https://sadafag.org/wp-content/uploads/2023/12/gokova-karacasogut-koyu-dogal-ve-kulturel-degerler-bakimindan-onemi-sad-2022.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Abruf 26.12.2026. Boncuk-Bucht als Kernschutzgebiet mit Verbot von Fahrt, Fischerei, Tauchen und Ankern; Vereinsangabe nach Behördenstand; genutzt in Abschnitt 6.4.'
+  gw:
+    kind: web
