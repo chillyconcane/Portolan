@@ -4,7 +4,7 @@ project:
   title_short: Genua und Riviera di Levante
   working_title: Genua und Riviera di Levante
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Genua und die Riviera di Levante von Arenzano über Portofino, Rapallo und Sestri Levante bis zu den Cinque Terre.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
