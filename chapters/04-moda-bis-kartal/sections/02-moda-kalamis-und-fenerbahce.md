@@ -31,7 +31,7 @@ Am Kap Moda steht am Anlegerkopf bei 40°58,7′ N 29°01,4′ E ein festes rote
 
 #### Liegemöglichkeiten
 
-Navily führt östlich des Kaps vor Moda und Kızıltoprak einen Ankerplatz mit Schlammgrund, neunmal bewertet, zuletzt 2025, mit guter Note. Als Schutz werden Winde aus Nord bis Südost angegeben. Bei Süd- und Südwestwind (Lodos) ist die Bucht offen. Ob und wo Ankern erlaubt ist, ist amtlich nicht belegt; das Sperrgebiet am Fener Burnu (siehe 4.1) liegt unmittelbar südlich.
+Seglerberichte nennen östlich des Kaps vor Moda und Kızıltoprak einen Ankerplatz mit Schlammgrund, neunmal bewertet, zuletzt 2025, mit guter Note. Als Schutz werden Winde aus Nord bis Südost angegeben. Bei Süd- und Südwestwind (Lodos) ist die Bucht offen. Ob und wo Ankern erlaubt ist, ist amtlich nicht belegt; das Sperrgebiet am Fener Burnu (siehe 4.1) liegt unmittelbar südlich.
 
 ### Setur Kalamış und Fenerbahçe
 
@@ -39,12 +39,12 @@ Die beiden Marinas liegen nebeneinander in der Bucht zwischen Moda und Fener Bur
 
 #### Ansteuerung
 
-Die Marina hat an der Westmole ein Feuer Fl.G 10s und an der Ostmole ein Feuer Fl.R 10s, bei 40°58,6′ N 29°02,1′ bis 29°02,2′ E. Etwas südlich liegt der Hafen Fenerbahçe mit Feuern Fl(2)G 10s (West) und Fl(2)R 10s (Ost) bei 40°58,4′ N 29°02,1′ E. Bei Annäherung von Süden das Sperrgebiet am Kap und den Felsen Öreke Taşı beachten. UKW-Kanal 72, Rufname „Setur Marina“ (Angabe aus Verzeichnissen).
+Die Marina hat an der Westmole ein Feuer Fl.G 10 s und an der Ostmole ein Feuer Fl.R 10 s, bei 40°58,6′ N 29°02,1′ bis 29°02,2′ E. Etwas südlich liegt der Hafen Fenerbahçe mit Feuern Fl(2)G 10 s (West) und Fl(2)R 10 s (Ost) bei 40°58,4′ N 29°02,1′ E. Bei Annäherung von Süden das Sperrgebiet am Kap und den Felsen Öreke Taşı beachten. UKW-Kanal 72, Rufname „Setur Marina“ (Angabe aus Verzeichnissen).
 
 #### Liegemöglichkeiten
 
-Ein Verzeichnis nennt für beide Marinas zusammen 1069 Liegeplätze; die Zahl ist nicht vom Betreiber bestätigt und möglicherweise veraltet. Eine Wassertiefe von 6,5 m wird genannt; ein anderes Verzeichnis vertauscht offenbar Länge und Tiefgang. Im Sommer ist eine Reservierung angeraten. Seglerberichte auf Navily (Gemeinschaftsdaten, nicht geprüft) bewerten Kalamış gut, Fenerbahçe mit nur zwei Bewertungen schwächer.
+Ein Verzeichnis nennt für beide Marinas zusammen 1069 Liegeplätze; die Zahl ist nicht vom Betreiber bestätigt und möglicherweise veraltet. Eine Wassertiefe von 6,5 m wird genannt; ein anderes Verzeichnis vertauscht offenbar Länge und Tiefgang. Im Sommer ist eine Reservierung angeraten. Seglerberichte (Gemeinschaftsdaten, nicht geprüft) bewerten Kalamış gut, Fenerbahçe mit nur zwei Bewertungen schwächer.
 
 ### Özeller Marina
 
-Navily führt rund 2,5 sm südöstlich von Fener Burnu eine Özeller Marina mit einer einzigen Bewertung von 2022. Ob sie Gastyachten aufnimmt, ist nicht belegt.
+Seglerberichte nennen rund 2,5 sm südöstlich von Fener Burnu eine Özeller Marina mit einer einzigen Bewertung von 2022. Ob sie Gastyachten aufnimmt, ist nicht belegt.

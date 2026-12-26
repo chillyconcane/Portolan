@@ -31,12 +31,12 @@ Westlich der Istanbuler Altstadt läuft die europäische Küste rund 9 sm von K�
 
 #### Feuer und Landmarken
 
-Das Kap Yeşilköy Burnu trägt bei 40°57,5′ N 28°50,3′ E ein Feuer Fl(2)W 10s, Feuerhöhe 23 m, Nenntragweite 15 sm. Nördlich davon steht auf dem Kontrollturm des Flughafens Yeşilköy ein Luftfahrtfeuer mit wechselnd weißem und grünem Licht (Al.Fl.W.G 8s). Vor Küçükçekmece bezeichnet ein gelbes Feuer Fl.Y 5s bei 40°58,8′ N 28°45,4′ E eine Abwasserleitung, die von der Küste seewärts führt; dort ist Ankern zu unterlassen.
+Das Kap Yeşilköy Burnu trägt bei 40°57,5′ N 28°50,3′ E ein Feuer Fl(2)W 10 s, Feuerhöhe 23 m, Nenntragweite 15 sm. Nördlich davon steht auf dem Kontrollturm des Flughafens Yeşilköy ein Luftfahrtfeuer mit wechselnd weißem und grünem Licht (Al.Fl.W.G 8 s). Vor Küçükçekmece bezeichnet ein gelbes Feuer Fl.Y 5 s bei 40°58,8′ N 28°45,4′ E eine Abwasserleitung, die von der Küste seewärts führt; dort ist Ankern zu unterlassen.
 
 #### Verkehr und Reeden
 
-Vor dieser Küste sammelt sich der Verkehr zur Südeinfahrt des Bosporus. Frachter und Tanker warten auf Reede, Lotsen versetzen, Fähren und Ausflugsschiffe kreuzen. Die Verkehrstrennung im südlichen Anlauf zum Bosporus ist bei der IMO angenommen; ihre Grenzen und die Meldepflichten bei VTS İstanbul beschreibt der Band Reviergrundlagen. Eine Yacht, die sich hier auf die Ausweichpflicht anderer verlässt, unterschätzt die Lage gründlich.
+Vor dieser Küste sammelt sich der Verkehr zur Südeinfahrt des Bosporus. Frachter und Tanker warten auf Reede, Lotsen versetzen, Fähren und Ausflugsschiffe kreuzen. Die Verkehrstrennung im südlichen Anlauf zum Bosporus ist bei der IMO angenommen; ihre Grenzen und die Meldepflichten bei VTS İstanbul beschreibt der Band Reviergrundlagen. Auf die Ausweichpflicht anderer ist hier kein Verlass; Yachten halten sich aus dem Weg der Berufsschifffahrt.
 
 #### Sicherheitsgebiet Yeşilköy
 
-NGA Pub. 140 führt eine Yeşilköy Maritime Special Security Area, deren Eckpunkte dort jedoch mit 41°58′ N angegeben sind, rund 60 sm nördlich von Yeşilköy und damit im Schwarzen Meer. Die Breite ist offensichtlich fehlerhaft; Lage und Ausdehnung des Gebiets sind bis zur Klärung an der aktuellen türkischen Seekarte zu prüfen.
+Für Yeşilköy ist ein Sondersicherheitsgebiet veröffentlicht, dessen Eckpunkte mit 41°58′ N angegeben sind, rund 60 sm nördlich von Yeşilköy und damit im Schwarzen Meer. Die Breite ist offensichtlich fehlerhaft; Lage und Ausdehnung des Gebiets sind nicht belegt (Stand 12/2026) und an der aktuellen türkischen Seekarte zu prüfen.

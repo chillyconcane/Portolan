@@ -29,12 +29,12 @@ Grundlage: Recherche- und Brainstormingläufe 001 dieses Abschnitts (soweit vorh
 
 #### Ansteuerung
 
-Der Hafen von Heybeliada ist durch zwei Molenfeuer bei 40°52,4′ N 29°06,3′ E bezeichnet: Südmole Fl.R 3s, Nordmole Fl.G 3s, beide 6 m Feuerhöhe, 3 sm Nenntragweite. Weiter nördlich trägt die Mole des Bootshafens bei 40°52,9′ N 29°06,1′ E ein Feuer Fl.G 3s mit 7 sm Nenntragweite. Zwischen Heybeliada und Büyükada verläuft ein Stromkabel (siehe 5.1).
+Der Hafen von Heybeliada ist durch zwei Molenfeuer bei 40°52,4′ N 29°06,3′ E bezeichnet: Südmole Fl.R 3 s, Nordmole Fl.G 3 s, beide 6 m Feuerhöhe, 3 sm Nenntragweite. Weiter nördlich trägt die Mole des Bootshafens bei 40°52,9′ N 29°06,1′ E ein Feuer Fl.G 3 s mit 7 sm Nenntragweite. Zwischen Heybeliada und Büyükada verläuft ein Stromkabel (siehe 5.1).
 
 #### Liegemöglichkeiten
 
-Navily führt im Hafenbereich einen Ankerplatz mit Sand, Seegras und Schlamm, eine Bewertung von 2022. Ob Gastyachten im Molenhafen festmachen dürfen, ist nicht belegt.
+Seglerberichte nennen im Hafenbereich einen Ankerplatz mit Sand, Seegras und Schlamm, eine Bewertung von 2022. Ob Gastyachten im Molenhafen festmachen dürfen, ist nicht belegt.
 
 #### Ankerplätze an der West- und Südseite
 
-An der Südwestseite der Insel führt Navily einen Ankerplatz vor einem Strandclub (Ada Beach Club) mit Sandgrund, zehnmal bewertet, zuletzt 2026; als Schutz werden Winde aus Ost bis Nordwest über Süd angegeben, was für die Südwestseite einer Insel nur teilweise plausibel ist. In der Nähe führt Navily einen weiteren Platz an einer Steilküste ohne Bewertung. Bei Südwind laufen diese Plätze voll.
+An der Südwestseite der Insel nennen Seglerberichte einen Ankerplatz vor einem Strandclub (Ada Beach Club) mit Sandgrund, zehnmal bewertet, zuletzt 2026; als Schutz werden Winde aus Ost bis Nordwest über Süd angegeben, was für die Südwestseite einer Insel nur teilweise plausibel ist. In der Nähe nennen Seglerberichte einen weiteren Platz an einer Steilküste ohne Bewertung. Bei Südwind laufen diese Plätze voll.

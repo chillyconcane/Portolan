@@ -31,12 +31,12 @@ Zwischen der Altstadt mit Ahırkapı im Westen und Haydarpaşa und Kadıköy im 
 
 #### Feuer und Landmarken
 
-Das Feuer Ahırkapı Burnu steht bei 41°00,4′ N 28°59,1′ E, Fl.W 6s, Feuerhöhe 36 m, Nenntragweite 16 sm, mit einem Nebelhorn (ein Ton alle 20 s). Auf dem Leanderturm (Kız Kulesi) an der Ostseite der Einfahrt steht bei 41°01,3′ N 29°00,2′ E ein Sektorenfeuer Fl.WR 3s, weiß 14 sm, rot 11 sm; der weiße Sektor reicht von 000° bis 030°. Der Turm ist zugleich Verkehrsüberwachungsstation. Die Wellenbrecher von Haydarpaşa tragen Feuer mit Racon (siehe 2.3).
+Das Feuer Ahırkapı Burnu steht bei 41°00,4′ N 28°59,1′ E, Fl.W 6 s, Feuerhöhe 36 m, Nenntragweite 16 sm, mit einem Nebelhorn (ein Ton alle 20 s). Auf dem Leanderturm (Kız Kulesi) an der Ostseite der Einfahrt steht bei 41°01,3′ N 29°00,2′ E ein Sektorenfeuer Fl.WR 3 s, weiß 14 sm, rot 11 sm; der weiße Sektor reicht von 000° bis 030°. Der Turm ist zugleich Verkehrsüberwachungsstation. Die Wellenbrecher von Haydarpaşa tragen Feuer mit Racon (siehe 2.3).
 
 #### Lotsen und Verkehrsregeln
 
-Die Lotsen für die Südeinfahrt steigen rund 5 sm südlich des Feuers Ahırkapı zu; die Lotsenstation İstanbul liegt bei 41°00′42″ N 29°00′38″ E. Für die Durchfahrt des Bosporus ist das Lotsen für Handelsschiffe nicht vorgeschrieben, aber dringend empfohlen. Pflicht ist es unter anderem für den Hafen Galata und den inneren Hafen von Istanbul sowie für die Reede vor Dolmabahçe. Die Regeln für Yachten im Verkehrstrennungsgebiet, die Geschwindigkeitsgrenze und die Meldepflichten beschreibt der Band Reviergrundlagen im Kapitel Bosporus.
+Die Lotsen für die Südeinfahrt steigen rund 5 sm südlich des Feuers Ahırkapı zu; die Lotsenstation İstanbul liegt bei 41°00,7′ N 29°00,6′ E. Für die Durchfahrt des Bosporus ist ein Lotse für Handelsschiffe nicht allgemein vorgeschrieben, aber dringend empfohlen. Pflicht ist es unter anderem für den Hafen Galata und den inneren Hafen von Istanbul sowie für die Reede vor Dolmabahçe. Die Regeln für Yachten im Verkehrstrennungsgebiet, die Geschwindigkeitsgrenze und die Meldepflichten beschreibt der Band Reviergrundlagen im Kapitel Bosporus.
 
 #### Fähren
 
-Kadıköy, Haydarpaşa, Harem und Kabataş haben Fähranleger mit eigenen Feuern. Die Fähren queren die Einfahrt in kurzen Abständen und ändern den Kurs, sobald sie vom Anleger frei sind. Ein Segler, der hier auf Kurshalten der anderen vertraut, hat das System noch nicht beobachtet.
+Kadıköy, Haydarpaşa, Harem und Kabataş haben Fähranleger mit eigenen Feuern. Die Fähren queren die Einfahrt in kurzen Abständen und ändern den Kurs, sobald sie vom Anleger frei sind. Auf Kurshalten der Fähren ist kein Verlass.

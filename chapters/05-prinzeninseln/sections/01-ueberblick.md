@@ -31,11 +31,11 @@ Die Prinzeninseln (Adalar) liegen 2 bis 6 sm vor der asiatischen Küste zwischen
 
 #### Feuer
 
-Sivriada trägt bei 40°52,5′ N 28°58,2′ E ein Feuer Fl.W 3s, Feuerhöhe 95 m, Nenntragweite 13 sm, mit Racon O. Die Fähranleger der Inseln tragen gelbe Feuer (Iso.Y oder Fl(4)Y), die Molenköpfe rote und grüne Feuer; die Einzelfeuer stehen bei den Inseln.
+Sivriada trägt bei 40°52,5′ N 28°58,2′ E ein Feuer Fl.W 3 s, Feuerhöhe 95 m, Nenntragweite 13 sm, mit Racon O. Die Fähranleger der Inseln tragen gelbe Feuer (Iso.Y oder Fl(4)Y), die Molenköpfe rote und grüne Feuer; die Einzelfeuer stehen bei den Inseln.
 
 #### Untiefen und Kabel
 
-Nördlich der Inseln bezeichnet das Südkardinalzeichen Dilek Kayalığı (Q(6)+LFl 15s, Racon B, 40°54,9′ N 29°05,4′ E) eine Untiefe; weiter nördlich liegt vor Caddebostan das Einzelgefahrenzeichen Yıldız Kayalığı (siehe 4.1). Zwischen Büyükada und Heybeliada verläuft ein Stromkabel, das durch elektrische Lichter bezeichnet ist. Im Bereich des Kabels nicht ankern.
+Nördlich der Inseln bezeichnet das Südkardinalzeichen Dilek Kayalığı (Q(6)+LFl 15 s, Racon B, 40°54,9′ N 29°05,4′ E) eine Untiefe; weiter nördlich liegt vor Caddebostan das Einzelgefahrenzeichen Yıldız Kayalığı (siehe 4.1). Zwischen Büyükada und Heybeliada verläuft ein Stromkabel, das durch elektrische Lichter bezeichnet ist. Im Bereich des Kabels nicht ankern.
 
 #### Verkehr und Übungsgebiet
 
@@ -43,4 +43,4 @@ Die Inselfähren verkehren zwischen den Anlegern und dem Festland in dichter Fol
 
 #### Ankern bei den Inseln
 
-Die Navily-Einträge zu den Inseln nennen überwiegend Sand, teils Seegras und Fels als Grund. Viele Plätze sind nur ein- oder zweimal bewertet. Die Angaben sind Seglerhinweise und zeigen, wo Yachten liegen, nicht ob es erlaubt ist. Schwell von Fähren ist an den Anlegerbuchten zu erwarten.
+Die Seglerberichte zu den Inseln nennen überwiegend Sand, teils Seegras und Fels als Grund. Viele Plätze sind nur ein- oder zweimal bewertet. Die Angaben sind Seglerhinweise und zeigen, wo Yachten liegen, nicht ob es erlaubt ist. Schwell von Fähren ist an den Anlegerbuchten zu erwarten.
