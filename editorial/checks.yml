@@ -349,3 +349,33 @@ checks:
     sec-06-02-reede-und-unsichere-wetterlagen: sha256:a6c6f32f68d0fba6
   report: editorial/lektorat-a4-2026-12-25.md
   notes: 0
+- id: pr-022
+  kind: structure
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 9b39ebfbf3cecdb2b2bc1e76ce620d44455c01dd
+  digests:
+    mat-vorwort: sha256:f53a8c3240a877f6
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-023
+  kind: language
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 9b39ebfbf3cecdb2b2bc1e76ce620d44455c01dd
+  digests:
+    mat-vorwort: sha256:f53a8c3240a877f6
+  report: editorial/vorwort-pruefung-2026-12-26.md
+- id: pr-024
+  kind: proofreading
+  scope:
+  - mat-vorwort
+  date: '2026-12-26'
+  result: passed
+  commit: 9b39ebfbf3cecdb2b2bc1e76ce620d44455c01dd
+  digests:
+    mat-vorwort: sha256:f53a8c3240a877f6
+  report: editorial/vorwort-pruefung-2026-12-26.md
