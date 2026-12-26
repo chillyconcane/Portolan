@@ -1756,3 +1756,10 @@ entries:
   by: chat
   commit: 47e31400e67fa4df0146db9d5787c1d98ac37e76
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage. Lektorat A.4 (editorial/lektorat-a4-2026-12-25.md).'
+- kind: matter
+  id: mat-vorwort
+  action: granted
+  at: '2026-12-26T16:21:54+00:00'
+  by: chat
+  commit: faf1dc81fa6c11cc23ba44d9e6628266a426d45d
+  note: content_sha256=0de63648e3b923f6f7039d7aad0e2761e14dddad7b19804ba15fc1239448bdca
