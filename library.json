@@ -129,7 +129,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T17:56:54Z",
       "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
       "editions": [],
@@ -154,9 +161,9 @@
       "work_branch": "ghostwriter/buch/revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-alexandria",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 1,
       "sections_total": 9,
-      "sections_approved": 0,
+      "sections_approved": 5,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -166,12 +173,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3108,
+        "words": 3088,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 0
+          "approved": 5
         },
         "history": [
           {
@@ -213,13 +220,23 @@
               "written": 9,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 3088,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 5
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:44:10+01:00",
-      "last_commit": "Merge pull request #3806 from chillyconcane/claude/guide-plugin-revier-aegypten-und-levante-aegyptens-nordkueste-sollum-bis-",
+      "updated_at": "2026-12-26T18:17:51+01:00",
+      "last_commit": "Merge pull request #4388 from chillyconcane/claude/project-thread-i028sb-a2-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -236,9 +253,9 @@
       "work_branch": "ghostwriter/buch/revier-aegypten-und-levante-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 0,
+      "chapters_approved": 6,
       "sections_total": 32,
-      "sections_approved": 0,
+      "sections_approved": 32,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -248,12 +265,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6917,
+        "words": 6889,
         "sections": {
           "total": 32,
           "open": 0,
           "written": 32,
-          "approved": 0
+          "approved": 32
         },
         "history": [
           {
@@ -295,13 +312,23 @@
               "written": 32,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 6889,
+            "sections": {
+              "total": 32,
+              "open": 0,
+              "written": 32,
+              "approved": 32
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T17:57:14Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T18:25:09+01:00",
+      "last_commit": "Merge pull request #4387 from chillyconcane/claude/project-thread-i028sb-a1-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -318,9 +345,9 @@
       "work_branch": "ghostwriter/buch/revier-aegypten-und-levante-israel-und-die-kueste-vor-gaza",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 1,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 4,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -330,12 +357,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2741,
+        "words": 2763,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 4
         },
         "history": [
           {
@@ -377,13 +404,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 2763,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 4
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:44:03+01:00",
-      "last_commit": "Merge pull request #3808 from chillyconcane/claude/guide-plugin-revier-aegypten-und-levante-israel-und-die-kueste-vor-gaza",
+      "updated_at": "2026-12-26T18:17:55+01:00",
+      "last_commit": "Merge pull request #4390 from chillyconcane/claude/project-thread-i028sb-a4-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -400,9 +437,9 @@
       "work_branch": "ghostwriter/buch/revier-aegypten-und-levante-libanon",
       "author": "",
       "chapters_total": 4,
-      "chapters_approved": 0,
+      "chapters_approved": 1,
       "sections_total": 8,
-      "sections_approved": 0,
+      "sections_approved": 4,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -412,12 +449,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2757,
+        "words": 2781,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 0
+          "approved": 4
         },
         "history": [
           {
@@ -459,13 +496,23 @@
               "written": 8,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 2781,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 4
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:44:00+01:00",
-      "last_commit": "Merge pull request #3809 from chillyconcane/claude/guide-plugin-revier-aegypten-und-levante-libanon",
+      "updated_at": "2026-12-26T18:25:13+01:00",
+      "last_commit": "Merge pull request #4391 from chillyconcane/claude/project-thread-i028sb-a5-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -494,7 +541,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2533,
+        "words": 2539,
         "sections": {
           "total": 6,
           "open": 0,
@@ -541,13 +588,30 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 2539,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:44:06+01:00",
-      "last_commit": "Merge pull request #3807 from chillyconcane/claude/guide-plugin-revier-aegypten-und-levante-nildelta-und-port-said",
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T17:39:08+01:00",
+      "last_commit": "Merge pull request #4261 from chillyconcane/claude/project-thread-i028sb-ael3",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -576,7 +640,7 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1629,
+        "words": 1644,
         "sections": {
           "total": 6,
           "open": 0,
@@ -623,13 +687,30 @@
               "written": 6,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 1644,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:57+01:00",
-      "last_commit": "Merge pull request #3811 from chillyconcane/claude/guide-plugin-revier-aegypten-und-levante-syrien",
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T17:39:11+01:00",
+      "last_commit": "Merge pull request #4264 from chillyconcane/claude/project-thread-i028sb-ael6",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -719,9 +800,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:43:54+01:00",
-      "last_commit": "Merge pull request #3812 from chillyconcane/claude/guide-plugin-revier-balearen-formentera",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T17:57:44+01:00",
+      "last_commit": "Merge pull request #4284 from chillyconcane/claude/project-thread-jj7ukb",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -738,9 +826,9 @@
       "work_branch": "ghostwriter/buch/revier-balearen-grundlagen",
       "author": "Peter Löffler",
       "chapters_total": 6,
-      "chapters_approved": 5,
+      "chapters_approved": 6,
       "sections_total": 28,
-      "sections_approved": 27,
+      "sections_approved": 28,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -750,12 +838,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 7013,
+        "words": 7075,
         "sections": {
           "total": 28,
           "open": 0,
           "written": 28,
-          "approved": 27
+          "approved": 28
         },
         "history": [
           {
@@ -827,13 +915,23 @@
               "written": 28,
               "approved": 27
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 7075,
+            "sections": {
+              "total": 28,
+              "open": 0,
+              "written": 28,
+              "approved": 28
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T17:58:11Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T18:24:11+01:00",
+      "last_commit": "Merge pull request #4377 from chillyconcane/claude/q6-balearen-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -934,8 +1032,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:32:46+01:00",
-      "last_commit": "Merge pull request #3775 from chillyconcane/claude/guide-plugin-revier-balearen-ibiza",
+      "updated_at": "2026-12-26T17:20:35Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1026,8 +1124,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:51+01:00",
-      "last_commit": "Merge pull request #3813 from chillyconcane/claude/guide-plugin-revier-balearen-mallorca-bucht-von-palma-und-westkueste",
+      "updated_at": "2026-12-26T17:09:34Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1118,8 +1216,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:47+01:00",
-      "last_commit": "Merge pull request #3814 from chillyconcane/claude/guide-plugin-revier-balearen-mallorca-nordkueste",
+      "updated_at": "2026-12-26T17:17:59Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1220,8 +1318,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:44+01:00",
-      "last_commit": "Merge pull request #3815 from chillyconcane/claude/guide-plugin-revier-balearen-mallorca-ost-und-suedkueste-und-cabrera",
+      "updated_at": "2026-12-26T17:19:25Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1312,8 +1410,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:41+01:00",
-      "last_commit": "Merge pull request #3816 from chillyconcane/claude/guide-plugin-revier-balearen-menorca",
+      "updated_at": "2026-12-26T17:25:29Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1404,8 +1502,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:29+01:00",
-      "last_commit": "Merge pull request #3820 from chillyconcane/claude/guide-plugin-revier-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
+      "updated_at": "2026-12-26T18:12:26+01:00",
+      "last_commit": "Merge pull request #4326 from chillyconcane/claude/project-thread-7pwyo2-costa-del-sol-cabo-de-gata-bis-cabo-de-palos",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1496,8 +1594,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:35+01:00",
-      "last_commit": "Merge pull request #3818 from chillyconcane/claude/guide-plugin-revier-costa-del-sol-costa-del-sol",
+      "updated_at": "2026-12-26T17:16:58Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1588,8 +1686,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:32+01:00",
-      "last_commit": "Merge pull request #3819 from chillyconcane/claude/guide-plugin-revier-costa-del-sol-costa-tropical-und-almeria",
+      "updated_at": "2026-12-26T17:19:27Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1606,9 +1704,9 @@
       "work_branch": "ghostwriter/buch/revier-costa-del-sol-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 4,
+      "chapters_approved": 5,
       "sections_total": 31,
-      "sections_approved": 26,
+      "sections_approved": 28,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -1618,12 +1716,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 8108,
+        "words": 8143,
         "sections": {
           "total": 31,
           "open": 0,
           "written": 31,
-          "approved": 26
+          "approved": 28
         },
         "history": [
           {
@@ -1695,13 +1793,23 @@
               "written": 31,
               "approved": 26
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 8143,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 28
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T17:59:35Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T18:18:35+01:00",
+      "last_commit": "Merge pull request #4378 from chillyconcane/claude/q6-costa-del-sol-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1802,8 +1910,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:38+01:00",
-      "last_commit": "Merge pull request #3817 from chillyconcane/claude/guide-plugin-revier-costa-del-sol-strasse-von-gibraltar-nordseite",
+      "updated_at": "2026-12-26T17:28:37Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -1914,8 +2022,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:23+01:00",
-      "last_commit": "Merge pull request #3824 from chillyconcane/claude/guide-plugin-revier-cote-d-azur-antibes-nizza-monaco-und-menton",
+      "updated_at": "2026-12-26T17:28:04Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2016,8 +2124,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:55:50+01:00",
-      "last_commit": "Merge pull request #3823 from chillyconcane/claude/guide-plugin-revier-cote-d-azur-das-esterel-und-cannes",
+      "updated_at": "2026-12-26T17:28:53Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2118,8 +2226,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:55:53+01:00",
-      "last_commit": "Merge pull request #3822 from chillyconcane/claude/guide-plugin-revier-cote-d-azur-die-kueste-der-maures-und-der-golf-von-sa",
+      "updated_at": "2026-12-26T17:28:20Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2219,7 +2327,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T21:34:41+01:00",
       "last_commit": "Merge pull request #3772 from chillyconcane/claude/project-thread-g6rcq3-cda-grundlagen",
       "editions": [],
@@ -2342,8 +2457,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:55:57+01:00",
-      "last_commit": "Merge pull request #3821 from chillyconcane/claude/guide-plugin-revier-cote-d-azur-toulon-und-die-iles-dhyeres",
+      "updated_at": "2026-12-26T17:24:45Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2444,8 +2559,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:55:31+01:00",
-      "last_commit": "Merge pull request #3835 from chillyconcane/claude/guide-plugin-revier-ionisches-meer-golf-von-patras",
+      "updated_at": "2026-12-26T16:29:18Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2585,7 +2700,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T18:00:52Z",
       "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
       "editions": [],
@@ -2708,8 +2830,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:12+01:00",
-      "last_commit": "Merge pull request #3838 from chillyconcane/claude/guide-plugin-revier-ionisches-meer-kanal-von-korinth-und-golf-von-korinth",
+      "updated_at": "2026-12-26T16:46:31Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2840,8 +2962,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:55:41+01:00",
-      "last_commit": "Merge pull request #3828 from chillyconcane/claude/guide-plugin-revier-ionisches-meer-kefalonia-und-ithaka",
+      "updated_at": "2026-12-26T16:50:26Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2952,8 +3074,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:43:20+01:00",
-      "last_commit": "Merge pull request #3825 from chillyconcane/claude/guide-plugin-revier-ionisches-meer-korfu-und-die-kueste-von-epirus",
+      "updated_at": "2026-12-26T16:53:07Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3064,8 +3186,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:55:44+01:00",
-      "last_commit": "Merge pull request #3827 from chillyconcane/claude/guide-plugin-revier-ionisches-meer-lefkas-und-das-binnenmeer",
+      "updated_at": "2026-12-26T17:11:27Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3166,8 +3288,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:55:35+01:00",
-      "last_commit": "Merge pull request #3832 from chillyconcane/claude/guide-plugin-revier-ionisches-meer-messenien-und-die-mani",
+      "updated_at": "2026-12-26T16:56:00Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3268,8 +3390,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:55:47+01:00",
-      "last_commit": "Merge pull request #3826 from chillyconcane/claude/guide-plugin-revier-ionisches-meer-paxos-preveza-und-der-amvrakische-golf",
+      "updated_at": "2026-12-26T16:15:19Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3387,8 +3509,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T21:55:38+01:00",
-      "last_commit": "Merge pull request #3830 from chillyconcane/claude/guide-plugin-revier-ionisches-meer-zakynthos-und-die-westkueste-der-pelop",
+      "updated_at": "2026-12-26T16:49:55Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -3488,9 +3610,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:55:25+01:00",
-      "last_commit": "Merge pull request #3845 from chillyconcane/claude/guide-plugin-revier-korsika-bonifacio-und-die-strasse-von-bonifacio",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:41:12Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3580,9 +3709,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:57:16+01:00",
-      "last_commit": "Merge pull request #3840 from chillyconcane/claude/guide-plugin-revier-korsika-cap-corse-und-bastia",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:40:02Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3682,9 +3818,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:55:19+01:00",
-      "last_commit": "Merge pull request #3848 from chillyconcane/claude/guide-plugin-revier-korsika-die-nordwestkueste-und-die-balagne",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:36:53Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3784,9 +3927,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:55:28+01:00",
-      "last_commit": "Merge pull request #3843 from chillyconcane/claude/guide-plugin-revier-korsika-die-ostkueste",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:33:02Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3886,9 +4036,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:55:21+01:00",
-      "last_commit": "Merge pull request #3846 from chillyconcane/claude/guide-plugin-revier-korsika-die-suedwestkueste",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:32:04Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -3988,7 +4145,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T21:38:04+01:00",
       "last_commit": "Merge pull request #3785 from chillyconcane/claude/korsika-a4-grundlagen",
       "editions": [],
@@ -4101,8 +4265,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:48:38+01:00",
-      "last_commit": "Merge pull request #3839 from chillyconcane/claude/lt-a4-elba",
+      "updated_at": "2026-12-26T18:22:25+01:00",
+      "last_commit": "Merge pull request #4353 from chillyconcane/claude/project-thread-eevnz8-ligurien-und-toskana-elba",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4220,8 +4384,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T21:52:14+01:00",
-      "last_commit": "Merge pull request #3834 from chillyconcane/claude/lt-a4-genua-und-riviera-di-levante",
+      "updated_at": "2026-12-26T17:21:03Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4329,8 +4493,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T21:55:13+01:00",
-      "last_commit": "Merge pull request #3851 from chillyconcane/claude/guide-plugin-revier-ligurien-und-toskana-golf-von-la-spezia-und-versilia",
+      "updated_at": "2026-12-26T17:22:01Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4440,7 +4604,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T21:44:30+01:00",
       "last_commit": "Merge pull request #3831 from chillyconcane/claude/lt-a4-grundlagen",
       "editions": [],
@@ -4550,8 +4721,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T21:58:05+01:00",
-      "last_commit": "Merge pull request #3841 from chillyconcane/claude/lt-a4-maremma-und-monte-argentario",
+      "updated_at": "2026-12-26T17:27:30Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4649,8 +4820,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T21:55:15+01:00",
-      "last_commit": "Merge pull request #3849 from chillyconcane/claude/guide-plugin-revier-ligurien-und-toskana-riviera-di-ponente-ventimiglia-b",
+      "updated_at": "2026-12-26T17:22:21Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4748,8 +4919,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T21:55:09+01:00",
-      "last_commit": "Merge pull request #3852 from chillyconcane/claude/guide-plugin-revier-ligurien-und-toskana-toskanische-kueste-pisa-bis-piom",
+      "updated_at": "2026-12-26T17:27:16Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4857,8 +5028,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T21:55:03+01:00",
-      "last_commit": "Merge pull request #3855 from chillyconcane/claude/guide-plugin-revier-ligurien-und-toskana-toskanischer-archipel",
+      "updated_at": "2026-12-26T17:28:57Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4938,9 +5109,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:53:58+01:00",
-      "last_commit": "Merge pull request #3860 from chillyconcane/claude/guide-plugin-revier-lykien-und-zypern-alanya-bis-iskenderun",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:06:55Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -5010,9 +5188,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:54:02+01:00",
-      "last_commit": "Merge pull request #3859 from chillyconcane/claude/guide-plugin-revier-lykien-und-zypern-finike-bis-antalya",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:14:36Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -5112,7 +5297,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T18:05:07Z",
       "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
       "editions": [],
@@ -5184,9 +5376,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:55:00+01:00",
-      "last_commit": "Merge pull request #3857 from chillyconcane/claude/guide-plugin-revier-lykien-und-zypern-marmaris-bis-fethiye",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:08:46Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -5256,9 +5455,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:54:57+01:00",
-      "last_commit": "Merge pull request #3858 from chillyconcane/claude/guide-plugin-revier-lykien-und-zypern-oeluedeniz-bis-kekova",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:07:59Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -5328,9 +5534,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:53:55+01:00",
-      "last_commit": "Merge pull request #3861 from chillyconcane/claude/guide-plugin-revier-lykien-und-zypern-zypern",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:23:57Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -5347,9 +5560,9 @@
       "work_branch": "ghostwriter/buch/revier-marmarameer-grundlagen",
       "author": "Peter Löffler",
       "chapters_total": 7,
-      "chapters_approved": 0,
+      "chapters_approved": 7,
       "sections_total": 23,
-      "sections_approved": 0,
+      "sections_approved": 23,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5359,12 +5572,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4062,
+        "words": 4057,
         "sections": {
           "total": 23,
           "open": 0,
           "written": 23,
-          "approved": 0
+          "approved": 23
         },
         "history": [
           {
@@ -5406,13 +5619,23 @@
               "written": 23,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 4057,
+            "sections": {
+              "total": 23,
+              "open": 0,
+              "written": 23,
+              "approved": 23
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T18:05:44Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T18:06:46+01:00",
+      "last_commit": "Merge pull request #4142 from chillyconcane/claude/project-thread-i028sb-marm1",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -5429,9 +5652,9 @@
       "work_branch": "ghostwriter/buch/revier-marmarameer-istanbul-bosporus-und-prinzeninseln",
       "author": "Peter Löffler",
       "chapters_total": 5,
-      "chapters_approved": 0,
+      "chapters_approved": 5,
       "sections_total": 16,
-      "sections_approved": 0,
+      "sections_approved": 16,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5441,12 +5664,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3992,
+        "words": 4042,
         "sections": {
           "total": 16,
           "open": 0,
           "written": 16,
-          "approved": 0
+          "approved": 16
         },
         "history": [
           {
@@ -5458,13 +5681,23 @@
               "written": 16,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 4042,
+            "sections": {
+              "total": 16,
+              "open": 0,
+              "written": 16,
+              "approved": 16
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:49:01+01:00",
-      "last_commit": "Merge pull request #3864 from chillyconcane/claude/guide-plugin-revier-marmarameer-istanbul-bosporus-und-prinzeninseln",
+      "updated_at": "2026-12-26T18:17:47+01:00",
+      "last_commit": "Merge pull request #4384 from chillyconcane/claude/project-thread-i028sb-m4-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -5481,9 +5714,9 @@
       "work_branch": "ghostwriter/buch/revier-marmarameer-oestliches-marmarameer",
       "author": "Peter Löffler",
       "chapters_total": 7,
-      "chapters_approved": 0,
+      "chapters_approved": 7,
       "sections_total": 20,
-      "sections_approved": 0,
+      "sections_approved": 20,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5493,12 +5726,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3871,
+        "words": 3822,
         "sections": {
           "total": 20,
           "open": 0,
           "written": 20,
-          "approved": 0
+          "approved": 20
         },
         "history": [
           {
@@ -5540,13 +5773,23 @@
               "written": 20,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 3822,
+            "sections": {
+              "total": 20,
+              "open": 0,
+              "written": 20,
+              "approved": 20
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:57:13+01:00",
-      "last_commit": "Merge pull request #3865 from chillyconcane/claude/guide-plugin-revier-marmarameer-oestliches-marmarameer",
+      "updated_at": "2026-12-26T18:15:50+01:00",
+      "last_commit": "Merge pull request #4386 from chillyconcane/claude/project-thread-i028sb-m5-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -5563,9 +5806,9 @@
       "work_branch": "ghostwriter/buch/revier-marmarameer-suedkueste-und-marmara-inseln",
       "author": "Peter Löffler",
       "chapters_total": 7,
-      "chapters_approved": 0,
+      "chapters_approved": 7,
       "sections_total": 25,
-      "sections_approved": 0,
+      "sections_approved": 25,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5575,12 +5818,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 6505,
+        "words": 6566,
         "sections": {
           "total": 25,
           "open": 0,
           "written": 25,
-          "approved": 0
+          "approved": 25
         },
         "history": [
           {
@@ -5612,13 +5855,23 @@
               "written": 25,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 6566,
+            "sections": {
+              "total": 25,
+              "open": 0,
+              "written": 25,
+              "approved": 25
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:53:52+01:00",
-      "last_commit": "Merge pull request #3862 from chillyconcane/claude/guide-plugin-revier-marmarameer-suedkueste-und-marmara-inseln",
+      "updated_at": "2026-12-26T18:28:33+01:00",
+      "last_commit": "Merge pull request #4381 from chillyconcane/claude/project-thread-i028sb-m2-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -5635,9 +5888,9 @@
       "work_branch": "ghostwriter/buch/revier-marmarameer-thrakische-kueste",
       "author": "Peter Löffler",
       "chapters_total": 7,
-      "chapters_approved": 0,
+      "chapters_approved": 7,
       "sections_total": 20,
-      "sections_approved": 0,
+      "sections_approved": 20,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -5647,12 +5900,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4723,
+        "words": 4311,
         "sections": {
           "total": 20,
           "open": 0,
           "written": 20,
-          "approved": 0
+          "approved": 20
         },
         "history": [
           {
@@ -5674,13 +5927,23 @@
               "written": 20,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 4311,
+            "sections": {
+              "total": 20,
+              "open": 0,
+              "written": 20,
+              "approved": 20
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:53:49+01:00",
-      "last_commit": "Merge pull request #3863 from chillyconcane/claude/guide-plugin-revier-marmarameer-thrakische-kueste",
+      "updated_at": "2026-12-26T18:21:45+01:00",
+      "last_commit": "Merge pull request #4383 from chillyconcane/claude/project-thread-i028sb-m3-close",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -5780,7 +6043,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T22:00:54+01:00",
       "last_commit": "Merge pull request #3914 from chillyconcane/claude/a4-ma-grundlagen",
       "editions": [],
@@ -5883,8 +6153,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:03:13+01:00",
-      "last_commit": "Merge pull request #3920 from chillyconcane/claude/a4-ma-marokkanische-mittelmeerkueste",
+      "updated_at": "2026-12-26T17:20:48Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -5985,8 +6255,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:00:59+01:00",
-      "last_commit": "Merge pull request #3925 from chillyconcane/claude/a4-ma-ostalgerien",
+      "updated_at": "2026-12-26T17:28:22Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -6087,8 +6357,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:05:46+01:00",
-      "last_commit": "Merge pull request #3917 from chillyconcane/claude/a4-ma-strasse-von-gibraltar-suedseite",
+      "updated_at": "2026-12-26T17:17:57Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -6189,8 +6459,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:03:17+01:00",
-      "last_commit": "Merge pull request #3924 from chillyconcane/claude/a4-ma-von-tenes-bis-algier",
+      "updated_at": "2026-12-26T18:12:33+01:00",
+      "last_commit": "Merge pull request #4372 from chillyconcane/claude/project-thread-7pwyo2-marokko-und-algerien-von-tenes-bis-algier",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -6291,8 +6561,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:54:44+01:00",
-      "last_commit": "Merge pull request #3922 from chillyconcane/claude/a4-ma-westalgerien",
+      "updated_at": "2026-12-26T17:20:18Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -6402,9 +6672,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:54:52+01:00",
-      "last_commit": "Merge pull request #3877 from chillyconcane/claude/guide-plugin-revier-nordaegaeis-chalkidiki",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:43:18Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6524,9 +6801,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:03:03+01:00",
-      "last_commit": "Merge pull request #3882 from chillyconcane/claude/guide-plugin-revier-nordaegaeis-chios-oinousses-und-psara",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:45:45Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6646,7 +6930,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T21:49:34+01:00",
       "last_commit": "Merge pull request #3898 from chillyconcane/claude/project-thread-ywl7a3-grundlagen",
       "editions": [],
@@ -6758,9 +7049,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:55:50+01:00",
-      "last_commit": "Merge pull request #3913 from chillyconcane/claude/project-thread-ywl7a3-lesbos",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:39:33Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6870,9 +7168,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:57:11+01:00",
-      "last_commit": "Merge pull request #3873 from chillyconcane/claude/guide-plugin-revier-nordaegaeis-noerdliche-sporaden",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:43:35Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -6982,9 +7287,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:52:49+01:00",
-      "last_commit": "Merge pull request #3900 from chillyconcane/claude/project-thread-ywl7a3-ostkueste-euboeas-und-skyros",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:38:58Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -7094,9 +7406,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:50:54+01:00",
-      "last_commit": "Merge pull request #3903 from chillyconcane/claude/project-thread-ywl7a3-pagasitischer-golf",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:41:43Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -7216,9 +7535,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:59:45+01:00",
-      "last_commit": "Merge pull request #3921 from chillyconcane/claude/project-thread-ywl7a3-samos-ikaria-und-fourni",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:44:16Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -7328,9 +7654,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:57:09+01:00",
-      "last_commit": "Merge pull request #3879 from chillyconcane/claude/guide-plugin-revier-nordaegaeis-samothraki-limnos-und-agios-efstratios",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:46:08Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -7440,9 +7773,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:54:39+01:00",
-      "last_commit": "Merge pull request #3905 from chillyconcane/claude/project-thread-ywl7a3-thermaischer-golf-und-thessaloniki",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:43:04Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -7552,9 +7892,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:58:39+01:00",
-      "last_commit": "Merge pull request #3909 from chillyconcane/claude/project-thread-ywl7a3-thrakische-kueste-und-thasos",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:49:27Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -7655,8 +8002,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:04:54+01:00",
-      "last_commit": "Merge pull request #3966 from chillyconcane/claude/project-thread-ncu47z",
+      "updated_at": "2026-12-26T17:22:33Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7757,8 +8104,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:48:29+01:00",
-      "last_commit": "Merge pull request #3884 from chillyconcane/claude/guide-plugin-revier-provence-und-golfe-du-lion-cote-vermeille-und-roussil",
+      "updated_at": "2026-12-26T18:28:01+01:00",
+      "last_commit": "Merge pull request #4361 from chillyconcane/claude/project-thread-eevnz8-provence-und-golfe-du-lion-cote-vermeille-und-roussillon",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7859,8 +8206,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:48:25+01:00",
-      "last_commit": "Merge pull request #3885 from chillyconcane/claude/guide-plugin-revier-provence-und-golfe-du-lion-die-kueste-des-languedoc",
+      "updated_at": "2026-12-26T17:23:55Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -7960,7 +8307,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T21:38:41+01:00",
       "last_commit": "Merge pull request #3794 from chillyconcane/claude/project-thread-ncu47z",
       "editions": [],
@@ -8063,8 +8417,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:24:09+01:00",
-      "last_commit": "Merge pull request #3977 from chillyconcane/claude/project-thread-ncu47z",
+      "updated_at": "2026-12-26T17:22:50Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -8165,8 +8519,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:27:19+01:00",
-      "last_commit": "Merge pull request #3978 from chillyconcane/claude/project-thread-ncu47z",
+      "updated_at": "2026-12-26T17:23:59Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -8286,9 +8640,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:53:22+01:00",
-      "last_commit": "Merge pull request #3891 from chillyconcane/claude/guide-plugin-revier-rund-um-athen-argolischer-golf",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:50:12Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -8388,9 +8749,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:53:16+01:00",
-      "last_commit": "Merge pull request #3893 from chillyconcane/claude/guide-plugin-revier-rund-um-athen-attika-und-der-petalische-golf",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:45:45Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -8500,7 +8868,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T22:15:54+01:00",
       "last_commit": "Merge pull request #3968 from chillyconcane/claude/project-thread-q22j0q-grundlagen",
       "editions": [],
@@ -8612,9 +8987,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:53:25+01:00",
-      "last_commit": "Merge pull request #3890 from chillyconcane/claude/guide-plugin-revier-rund-um-athen-lakonien-kythira-und-monemvasia",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:41:40Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -8714,9 +9096,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:53:12+01:00",
-      "last_commit": "Merge pull request #3895 from chillyconcane/claude/guide-plugin-revier-rund-um-athen-noerdlicher-euboeischer-golf-und-malisc",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:48:31Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -8826,9 +9215,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:03:34+01:00",
-      "last_commit": "Merge pull request #3964 from chillyconcane/claude/project-thread-q22j0q-saronisch",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:46:29Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -8928,9 +9324,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:54:47+01:00",
-      "last_commit": "Merge pull request #3894 from chillyconcane/claude/guide-plugin-revier-rund-um-athen-suedlicher-euboeischer-golf-und-euripos",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:42:46Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -9031,8 +9434,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:11:38+01:00",
-      "last_commit": "Merge pull request #3970 from chillyconcane/claude/project-thread-6x9b1v-asinara",
+      "updated_at": "2026-12-26T18:28:04+01:00",
+      "last_commit": "Merge pull request #4366 from chillyconcane/claude/project-thread-eevnz8-sardinien-asinara-und-nordkueste",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9133,8 +9536,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:11:41+01:00",
-      "last_commit": "Merge pull request #3971 from chillyconcane/claude/project-thread-6x9b1v-costa-smeralda",
+      "updated_at": "2026-12-26T17:28:42Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9234,9 +9637,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:08:28+01:00",
-      "last_commit": "Merge pull request #3972 from chillyconcane/claude/project-thread-6x9b1v-cagliari",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:13:20Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9356,7 +9766,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T22:08:26+01:00",
       "last_commit": "Merge pull request #3969 from chillyconcane/claude/project-thread-6x9b1v-grundlagen",
       "editions": [],
@@ -9459,8 +9876,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:08:31+01:00",
-      "last_commit": "Merge pull request #3973 from chillyconcane/claude/project-thread-6x9b1v-ostkueste",
+      "updated_at": "2026-12-26T17:23:43Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9541,8 +9958,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:10:00+01:00",
-      "last_commit": "Merge pull request #3974 from chillyconcane/claude/project-thread-6x9b1v-sant-antioco",
+      "updated_at": "2026-12-26T17:27:45Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9653,8 +10070,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:11:44+01:00",
-      "last_commit": "Merge pull request #3975 from chillyconcane/claude/project-thread-6x9b1v-bonifacio",
+      "updated_at": "2026-12-26T17:24:25Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9755,8 +10172,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:09:23+01:00",
-      "last_commit": "Merge pull request #3976 from chillyconcane/claude/project-thread-6x9b1v-westkueste",
+      "updated_at": "2026-12-26T17:29:00Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -9886,7 +10303,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T22:06:38+01:00",
       "last_commit": "Merge pull request #3965 from chillyconcane/claude/project-thread-4124uq-grundlagen",
       "editions": [],
@@ -9968,9 +10392,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:00:22+01:00",
-      "last_commit": "Merge pull request #3912 from chillyconcane/claude/guide-plugin-revier-sizilien-und-malta-liparische-inseln",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:09:06Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10060,9 +10491,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:56:58+01:00",
-      "last_commit": "Merge pull request #3928 from chillyconcane/claude/guide-plugin-revier-sizilien-und-malta-malta",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:21:17Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10142,9 +10580,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:52:52+01:00",
-      "last_commit": "Merge pull request #3916 from chillyconcane/claude/guide-plugin-revier-sizilien-und-malta-nordkueste-cefalu-bis-palermo",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:07:13Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10244,9 +10689,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:05:29+01:00",
-      "last_commit": "Merge pull request #3926 from chillyconcane/claude/guide-plugin-revier-sizilien-und-malta-ostkueste-siracusa-bis-taormina",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:11:18Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10376,9 +10828,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:14:15+01:00",
-      "last_commit": "Merge pull request #3927 from chillyconcane/claude/guide-plugin-revier-sizilien-und-malta-pantelleria-und-die-pelagischen-in",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:14:43Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10458,9 +10917,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:54:40+01:00",
-      "last_commit": "Merge pull request #3910 from chillyconcane/claude/guide-plugin-revier-sizilien-und-malta-strasse-von-messina-und-nordostkue",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:06:40Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10540,9 +11006,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:00:18+01:00",
-      "last_commit": "Merge pull request #3923 from chillyconcane/claude/guide-plugin-revier-sizilien-und-malta-suedkueste-mazara-del-vallo-bis-ca",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:09:42Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10632,9 +11105,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:05:33+01:00",
-      "last_commit": "Merge pull request #3919 from chillyconcane/claude/guide-plugin-revier-sizilien-und-malta-trapani-und-die-aegadischen-inseln",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:25:09Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10735,8 +11215,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:05:25+01:00",
-      "last_commit": "Merge pull request #3929 from chillyconcane/claude/guide-plugin-revier-spaniens-ostkueste-cabo-de-palos-bis-alicante",
+      "updated_at": "2026-12-26T17:08:25Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10827,8 +11307,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:05:22+01:00",
-      "last_commit": "Merge pull request #3930 from chillyconcane/claude/guide-plugin-revier-spaniens-ostkueste-costa-blanca",
+      "updated_at": "2026-12-26T17:09:21Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -10929,8 +11409,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:02:53+01:00",
-      "last_commit": "Merge pull request #3934 from chillyconcane/claude/guide-plugin-revier-spaniens-ostkueste-costa-brava",
+      "updated_at": "2026-12-26T17:14:48Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -11041,8 +11521,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:00:08+01:00",
-      "last_commit": "Merge pull request #3933 from chillyconcane/claude/guide-plugin-revier-spaniens-ostkueste-costa-daurada-und-barcelona",
+      "updated_at": "2026-12-26T17:23:41Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -11133,8 +11613,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:56:52+01:00",
-      "last_commit": "Merge pull request #3932 from chillyconcane/claude/guide-plugin-revier-spaniens-ostkueste-costa-del-azahar-und-ebrodelta",
+      "updated_at": "2026-12-26T17:17:08Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -11235,8 +11715,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:00:12+01:00",
-      "last_commit": "Merge pull request #3931 from chillyconcane/claude/guide-plugin-revier-spaniens-ostkueste-golf-von-valencia",
+      "updated_at": "2026-12-26T17:23:23Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -11354,8 +11834,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-25T18:15:00Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T17:11:01Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -11465,7 +11945,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T18:15:12Z",
       "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
       "editions": [],
@@ -11567,9 +12054,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:56:42+01:00",
-      "last_commit": "Merge pull request #3942 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-karpathos-kasos-und-kastellorizo",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:35:42Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11669,9 +12163,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:56:39+01:00",
-      "last_commit": "Merge pull request #3943 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-kreta-nordkueste",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:24:53Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11771,9 +12272,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:56:38+01:00",
-      "last_commit": "Merge pull request #3944 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-kreta-west-und-suedkueste",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:26:28Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11863,9 +12371,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:07:53+01:00",
-      "last_commit": "Merge pull request #3937 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-mittlere-kykladen",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:51:09Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -11965,9 +12480,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:56:47+01:00",
-      "last_commit": "Merge pull request #3936 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-noerdliche-kykladen",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:37:21Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -12067,9 +12589,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:02:48+01:00",
-      "last_commit": "Merge pull request #3939 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-noerdlicher-dodekanes",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:45:41Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -12169,9 +12698,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:05:16+01:00",
-      "last_commit": "Merge pull request #3941 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-rhodos",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:42:01Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -12261,9 +12797,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:10:03+01:00",
-      "last_commit": "Merge pull request #3938 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-suedkykladen",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:31:51Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -12363,9 +12906,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T22:07:49+01:00",
-      "last_commit": "Merge pull request #3940 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-suedlicher-dodekanes",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:50:25Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -12455,9 +13005,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:56:50+01:00",
-      "last_commit": "Merge pull request #3935 from chillyconcane/claude/guide-plugin-revier-suedaegaeis-westkykladen",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:27:54Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -12474,9 +13031,9 @@
       "work_branch": "ghostwriter/buch/revier-tuerkische-aegaeis-bodrum-halbinsel-und-golf-von-guelluek",
       "author": "Peter Löffler",
       "chapters_total": 2,
-      "chapters_approved": 0,
+      "chapters_approved": 2,
       "sections_total": 9,
-      "sections_approved": 2,
+      "sections_approved": 9,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12486,12 +13043,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2154,
+        "words": 2318,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 2
+          "approved": 9
         },
         "history": [
           {
@@ -12543,13 +13100,23 @@
               "written": 9,
               "approved": 2
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 2318,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 9
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:16:19+01:00",
-      "last_commit": "Merge pull request #3947 from chillyconcane/claude/guide-plugin-revier-tuerkische-aegaeis-bodrum-halbinsel-und-golf-von-guel",
+      "updated_at": "2026-12-26T17:30:10+01:00",
+      "last_commit": "Merge pull request #4226 from chillyconcane/claude/q6-tuerkische-aegaeis-bodrum",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12566,9 +13133,9 @@
       "work_branch": "ghostwriter/buch/revier-tuerkische-aegaeis-bozburun-halbinsel-und-datca",
       "author": "Peter Löffler",
       "chapters_total": 3,
-      "chapters_approved": 0,
+      "chapters_approved": 3,
       "sections_total": 14,
-      "sections_approved": 6,
+      "sections_approved": 14,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12578,12 +13145,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1839,
+        "words": 2022,
         "sections": {
           "total": 14,
           "open": 0,
           "written": 14,
-          "approved": 6
+          "approved": 14
         },
         "history": [
           {
@@ -12615,13 +13182,23 @@
               "written": 14,
               "approved": 6
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 2022,
+            "sections": {
+              "total": 14,
+              "open": 0,
+              "written": 14,
+              "approved": 14
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:07:46+01:00",
-      "last_commit": "Merge pull request #3945 from chillyconcane/claude/guide-plugin-revier-tuerkische-aegaeis-bozburun-halbinsel-und-datca",
+      "updated_at": "2026-12-26T17:19:22+01:00",
+      "last_commit": "Merge pull request #4187 from chillyconcane/claude/q6-tuerkische-aegaeis-bozburun",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12638,9 +13215,9 @@
       "work_branch": "ghostwriter/buch/revier-tuerkische-aegaeis-golf-von-edremit-bis-zu-den-dardanellen",
       "author": "Peter Löffler",
       "chapters_total": 2,
-      "chapters_approved": 0,
+      "chapters_approved": 2,
       "sections_total": 11,
-      "sections_approved": 2,
+      "sections_approved": 11,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12650,12 +13227,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3766,
+        "words": 3971,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 2
+          "approved": 11
         },
         "history": [
           {
@@ -12707,13 +13284,23 @@
               "written": 11,
               "approved": 2
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 3971,
+            "sections": {
+              "total": 11,
+              "open": 0,
+              "written": 11,
+              "approved": 11
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:07:38+01:00",
-      "last_commit": "Merge pull request #3950 from chillyconcane/claude/guide-plugin-revier-tuerkische-aegaeis-golf-von-edremit-bis-zu-den-dardan",
+      "updated_at": "2026-12-26T18:20:58+01:00",
+      "last_commit": "Merge pull request #4376 from chillyconcane/claude/q6-tuerkische-aegaeis-edremit",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12730,9 +13317,9 @@
       "work_branch": "ghostwriter/buch/revier-tuerkische-aegaeis-golf-von-goekova",
       "author": "Peter Löffler",
       "chapters_total": 1,
-      "chapters_approved": 0,
+      "chapters_approved": 1,
       "sections_total": 8,
-      "sections_approved": 1,
+      "sections_approved": 8,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12742,12 +13329,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 1142,
+        "words": 1234,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 1
+          "approved": 8
         },
         "history": [
           {
@@ -12779,13 +13366,23 @@
               "written": 8,
               "approved": 1
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 1234,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 8
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:05:12+01:00",
-      "last_commit": "Merge pull request #3946 from chillyconcane/claude/guide-plugin-revier-tuerkische-aegaeis-golf-von-goekova",
+      "updated_at": "2026-12-26T17:28:11+01:00",
+      "last_commit": "Merge pull request #4211 from chillyconcane/claude/q6-tuerkische-aegaeis-goekova",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12802,9 +13399,9 @@
       "work_branch": "ghostwriter/buch/revier-tuerkische-aegaeis-golf-von-izmir-bis-ayvalik",
       "author": "Peter Löffler",
       "chapters_total": 2,
-      "chapters_approved": 0,
+      "chapters_approved": 2,
       "sections_total": 11,
-      "sections_approved": 4,
+      "sections_approved": 11,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12814,12 +13411,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 4395,
+        "words": 4794,
         "sections": {
           "total": 11,
           "open": 0,
           "written": 11,
-          "approved": 4
+          "approved": 11
         },
         "history": [
           {
@@ -12871,13 +13468,23 @@
               "written": 11,
               "approved": 4
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 4794,
+            "sections": {
+              "total": 11,
+              "open": 0,
+              "written": 11,
+              "approved": 11
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:07:42+01:00",
-      "last_commit": "Merge pull request #3949 from chillyconcane/claude/guide-plugin-revier-tuerkische-aegaeis-golf-von-izmir-bis-ayvalik",
+      "updated_at": "2026-12-26T18:12:53+01:00",
+      "last_commit": "Merge pull request #4375 from chillyconcane/claude/q6-tuerkische-aegaeis-izmir",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12894,9 +13501,9 @@
       "work_branch": "ghostwriter/buch/revier-tuerkische-aegaeis-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 2,
+      "chapters_approved": 6,
       "sections_total": 27,
-      "sections_approved": 22,
+      "sections_approved": 27,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -12906,12 +13513,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3276,
+        "words": 3423,
         "sections": {
           "total": 27,
           "open": 0,
           "written": 27,
-          "approved": 22
+          "approved": 27
         },
         "history": [
           {
@@ -12973,13 +13580,23 @@
               "written": 27,
               "approved": 22
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 3423,
+            "sections": {
+              "total": 27,
+              "open": 0,
+              "written": 27,
+              "approved": 27
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T18:17:46Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T17:11:08+01:00",
+      "last_commit": "Merge pull request #4173 from chillyconcane/claude/q6-tuerkische-aegaeis-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -12996,9 +13613,9 @@
       "work_branch": "ghostwriter/buch/revier-tuerkische-aegaeis-kusadasi-bis-cesme",
       "author": "Peter Löffler",
       "chapters_total": 2,
-      "chapters_approved": 0,
+      "chapters_approved": 2,
       "sections_total": 10,
-      "sections_approved": 2,
+      "sections_approved": 10,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13008,12 +13625,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2768,
+        "words": 2964,
         "sections": {
           "total": 10,
           "open": 0,
           "written": 10,
-          "approved": 2
+          "approved": 10
         },
         "history": [
           {
@@ -13065,13 +13682,23 @@
               "written": 10,
               "approved": 2
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 2964,
+            "sections": {
+              "total": 10,
+              "open": 0,
+              "written": 10,
+              "approved": 10
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:59:58+01:00",
-      "last_commit": "Merge pull request #3948 from chillyconcane/claude/guide-plugin-revier-tuerkische-aegaeis-kusadasi-bis-cesme",
+      "updated_at": "2026-12-26T18:12:50+01:00",
+      "last_commit": "Merge pull request #4374 from chillyconcane/claude/q6-tuerkische-aegaeis-kusadasi",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -13162,8 +13789,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:09:59+01:00",
-      "last_commit": "Merge pull request #3953 from chillyconcane/claude/guide-plugin-revier-tunesien-und-libyen-cap-bon-und-golf-von-hammamet",
+      "updated_at": "2026-12-26T16:51:55Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13254,8 +13881,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:59:49+01:00",
-      "last_commit": "Merge pull request #3954 from chillyconcane/claude/guide-plugin-revier-tunesien-und-libyen-golf-von-gabes",
+      "updated_at": "2026-12-26T16:47:08Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13356,8 +13983,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:14:11+01:00",
-      "last_commit": "Merge pull request #3956 from chillyconcane/claude/guide-plugin-revier-tunesien-und-libyen-grosse-syrte",
+      "updated_at": "2026-12-26T16:27:03Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13374,9 +14001,9 @@
       "work_branch": "ghostwriter/buch/revier-tunesien-und-libyen-grundlagen",
       "author": "",
       "chapters_total": 6,
-      "chapters_approved": 5,
+      "chapters_approved": 6,
       "sections_total": 31,
-      "sections_approved": 30,
+      "sections_approved": 31,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -13391,7 +14018,7 @@
           "total": 31,
           "open": 0,
           "written": 31,
-          "approved": 30
+          "approved": 31
         },
         "history": [
           {
@@ -13463,13 +14090,23 @@
               "written": 31,
               "approved": 30
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 5071,
+            "sections": {
+              "total": 31,
+              "open": 0,
+              "written": 31,
+              "approved": 31
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T18:18:34Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T17:11:06+01:00",
+      "last_commit": "Merge pull request #4137 from chillyconcane/claude/q6-tunesien-grundlagen",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13580,8 +14217,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:59:45+01:00",
-      "last_commit": "Merge pull request #3957 from chillyconcane/claude/guide-plugin-revier-tunesien-und-libyen-kyrenaika",
+      "updated_at": "2026-12-26T16:51:48Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13682,8 +14319,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:02:39+01:00",
-      "last_commit": "Merge pull request #3955 from chillyconcane/claude/guide-plugin-revier-tunesien-und-libyen-tripolitanien",
+      "updated_at": "2026-12-26T16:36:10Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13774,8 +14411,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:59:53+01:00",
-      "last_commit": "Merge pull request #3951 from chillyconcane/claude/guide-plugin-revier-tunesien-und-libyen-tunesische-nordkueste",
+      "updated_at": "2026-12-26T16:48:59Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -13876,8 +14513,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:59:35+01:00",
-      "last_commit": "Merge pull request #3961 from chillyconcane/claude/guide-plugin-revier-tyrrhenisches-meer-amalfikueste-und-cilento",
+      "updated_at": "2026-12-26T16:51:23Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -13978,8 +14615,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:59:41+01:00",
-      "last_commit": "Merge pull request #3959 from chillyconcane/claude/guide-plugin-revier-tyrrhenisches-meer-circeo-gaeta-und-die-pontinischen-",
+      "updated_at": "2026-12-26T17:05:20Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -14090,8 +14727,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:59:38+01:00",
-      "last_commit": "Merge pull request #3960 from chillyconcane/claude/guide-plugin-revier-tyrrhenisches-meer-golf-von-neapel",
+      "updated_at": "2026-12-26T16:50:00Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -14192,8 +14829,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:02:32+01:00",
-      "last_commit": "Merge pull request #3962 from chillyconcane/claude/guide-plugin-revier-tyrrhenisches-meer-golf-von-policastro-und-kalabrien",
+      "updated_at": "2026-12-26T16:50:53Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -14323,7 +14960,14 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
       "updated_at": "2026-12-25T18:19:52Z",
       "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
       "editions": [],
@@ -14426,8 +15070,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:02:28+01:00",
-      "last_commit": "Merge pull request #3963 from chillyconcane/claude/guide-plugin-revier-tyrrhenisches-meer-kalabrische-seite-der-strasse-von-",
+      "updated_at": "2026-12-26T16:55:19Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -14518,8 +15162,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:02:35+01:00",
-      "last_commit": "Merge pull request #3958 from chillyconcane/claude/guide-plugin-revier-tyrrhenisches-meer-latium-civitavecchia-bis-anzio",
+      "updated_at": "2026-12-26T16:55:52Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -14640,8 +15284,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T12:13:58Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T16:56:41Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -14658,9 +15302,9 @@
       "work_branch": "ghostwriter/buch/test-apulien",
       "author": "",
       "chapters_total": 7,
-      "chapters_approved": 0,
+      "chapters_approved": 7,
       "sections_total": 27,
-      "sections_approved": 17,
+      "sections_approved": 27,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -14670,12 +15314,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 8401,
+        "words": 8406,
         "sections": {
           "total": 27,
           "open": 0,
           "written": 27,
-          "approved": 17
+          "approved": 27
         },
         "history": [
           {
@@ -14747,13 +15391,23 @@
               "written": 27,
               "approved": 17
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 8406,
+            "sections": {
+              "total": 27,
+              "open": 0,
+              "written": 27,
+              "approved": 27
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T21:44:19+01:00",
-      "last_commit": "Merge pull request #3801 from chillyconcane/claude/guide-plugin-test-apulien",
+      "updated_at": "2026-12-26T18:21:45+01:00",
+      "last_commit": "Merge pull request #4380 from chillyconcane/claude/project-thread-t44lxv-close-apulien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -14874,8 +15528,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T12:14:18Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T17:17:13Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15015,9 +15669,16 @@
         ],
         "goals": {}
       },
-      "pending": 0,
-      "updated_at": "2026-12-25T21:44:23+01:00",
-      "last_commit": "Merge pull request #3800 from chillyconcane/claude/guide-plugin-test-golf-von-tarent",
+      "pending": 1,
+      "open_pulls": {
+        "total": 1,
+        "changes": 1,
+        "chat": 0,
+        "claude": 0,
+        "other": 0
+      },
+      "updated_at": "2026-12-26T16:06:57Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15034,9 +15695,9 @@
       "work_branch": "ghostwriter/buch/test-golf-von-triest-slowenien-und-westistrien",
       "author": "Peter Löffler",
       "chapters_total": 10,
-      "chapters_approved": 9,
+      "chapters_approved": 10,
       "sections_total": 38,
-      "sections_approved": 31,
+      "sections_approved": 38,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -15046,12 +15707,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 12620,
+        "words": 12628,
         "sections": {
           "total": 38,
           "open": 0,
           "written": 38,
-          "approved": 31
+          "approved": 38
         },
         "history": [
           {
@@ -15193,6 +15854,16 @@
               "written": 38,
               "approved": 31
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 12628,
+            "sections": {
+              "total": 38,
+              "open": 0,
+              "written": 38,
+              "approved": 38
+            }
           }
         ],
         "goals": {}
@@ -15205,8 +15876,8 @@
         "claude": 0,
         "other": 1
       },
-      "updated_at": "2026-12-25T22:02:18+01:00",
-      "last_commit": "Merge pull request #3952 from chillyconcane/claude/project-thread-iwx7ay-golf-von-triest-slowenien-und-westistrien",
+      "updated_at": "2026-12-26T18:21:49+01:00",
+      "last_commit": "Merge pull request #4382 from chillyconcane/claude/project-thread-t44lxv-close-golf-von-triest-slowenien-und-westistrien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15225,7 +15896,7 @@
       "chapters_total": 5,
       "chapters_approved": 5,
       "sections_total": 17,
-      "sections_approved": 14,
+      "sections_approved": 17,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -15240,7 +15911,7 @@
           "total": 17,
           "open": 0,
           "written": 17,
-          "approved": 14
+          "approved": 17
         },
         "history": [
           {
@@ -15320,15 +15991,15 @@
               "total": 17,
               "open": 0,
               "written": 17,
-              "approved": 14
+              "approved": 17
             }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T06:30:20+01:00",
-      "last_commit": "Merge pull request #3980 from chillyconcane/claude/adria-b-003-mose-sperrwerke",
+      "updated_at": "2026-12-26T18:15:45+01:00",
+      "last_commit": "Merge pull request #4379 from chillyconcane/claude/project-thread-t44lxv-close-golf-von-venedig",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15434,13 +16105,23 @@
               "written": 42,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 8800,
+            "sections": {
+              "total": 42,
+              "open": 0,
+              "written": 42,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T12:14:48Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T17:32:42+01:00",
+      "last_commit": "Merge pull request #4243 from chillyconcane/claude/project-thread-t44lxv-kvarner",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15561,8 +16242,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T12:15:03Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T16:27:28Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15708,13 +16389,23 @@
               "written": 43,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 13053,
+            "sections": {
+              "total": 43,
+              "open": 0,
+              "written": 43,
+              "approved": 0
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T12:15:17Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T17:32:44+01:00",
+      "last_commit": "Merge pull request #4245 from chillyconcane/claude/project-thread-t44lxv-norddalmatien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15731,9 +16422,9 @@
       "work_branch": "ghostwriter/buch/test-sueddalmatien",
       "author": "Peter Löffler",
       "chapters_total": 7,
-      "chapters_approved": 0,
+      "chapters_approved": 7,
       "sections_total": 26,
-      "sections_approved": 11,
+      "sections_approved": 26,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -15748,7 +16439,7 @@
           "total": 26,
           "open": 0,
           "written": 26,
-          "approved": 11
+          "approved": 26
         },
         "history": [
           {
@@ -15830,13 +16521,23 @@
               "written": 26,
               "approved": 11
             }
+          },
+          {
+            "date": "2026-12-26",
+            "words": 6054,
+            "sections": {
+              "total": 26,
+              "open": 0,
+              "written": 26,
+              "approved": 26
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T12:15:32Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.1.0 (0c4a058)",
+      "updated_at": "2026-12-26T18:27:55+01:00",
+      "last_commit": "Merge pull request #4385 from chillyconcane/claude/project-thread-t44lxv-close-sueddalmatien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -15937,8 +16638,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-25T22:02:21+01:00",
-      "last_commit": "Merge pull request #3967 from chillyconcane/claude/project-thread-iwx7ay-vom-gargano-bis-zum-po-delta",
+      "updated_at": "2026-12-26T16:54:13Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
