@@ -4,7 +4,7 @@ project:
   title_short: Straße von Gibraltar, Südseite
   working_title: Straße von Gibraltar, Südseite
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Südseite der Straße von Gibraltar von Cap Spartel über Tanger und Tanger Med bis Ceuta, mit Feuern, Reeden und Ankerplätzen.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der nordafrikanischen Küste oder eine Überführung durch die Straße von Gibraltar selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
