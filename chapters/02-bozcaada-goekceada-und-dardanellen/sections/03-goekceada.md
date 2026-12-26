@@ -2,11 +2,11 @@
 id: sec-02-03-goekceada
 number: '2.3'
 title: "Gökçeada"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.3 Gökçeada
 
@@ -25,6 +25,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.24, S. 293–294 (Gökçeada, Wind, Kefalo Burnu, Kefalo Limanı, Untiefe, Aliki Burnu); 20.25, S. 294 (Kaşkaval Burnu, Kuzu Limanı, Kaleköy, İnce Burnu, Pirgoz Burnu, Ankerplatz, Kabel). Feuer Pub. 113 (Nov. 2025) Nr. 16940 (dort „Aydinicik Burnu“, Lage passt zu Kefalo Burnu), 16932, 16936, 16936.5. Liegeplätze Kaleköy nicht belegt, Befund. Keine Freigabe.
 
 **Geringe Befunde 23.12.2026:** Feuer Kefalo Burnu: Pub. 113 (Nov. 2025, `src-nga-pub113-2025-11`) führt Nr. 16940 unter dem Namen „Aydinicik Burnu“ (Aydıncık, Ort an der Südostküste); Lage 40°09,7′ N 26°00,7′ E und Kennung Fl(3) W 20s, 23 m, 10 sm passen zu Kefalo Burnu (40°10′ N 26°01′ E). Befund b-009 erledigt. Keine Freigabe.
+
+**Q6 26.12.2026:** Kaleköy offen als nicht belegt; Kuzu Limanı als Fährhafen (surveyyat.com). Uğurlu: keine verlässliche Quelle, nicht in den Text aufgenommen.
 
 ## Manuskript
 
@@ -50,7 +52,7 @@ Kuzu Limanı, Südwellenbrecherkopf Feuer: Fl.R 3 s, 10 m, 5 sm. Nordwellenbrech
 
 ### Kaleköy
 
-Das Dorf Kaleköy liegt 2,1 sm westlich von Kaşkaval Burnu; vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen für Sportboote. Tiefen und Liegeplätze sind nicht belegt (Stand 12/2026).
+Das Dorf Kaleköy liegt 2,1 sm westlich von Kaşkaval Burnu; vor ihm liegt ein kleiner, durch einen Wellenbrecher geschützter Hafen für Sportboote. Tiefen und Liegeplätze für Yachten sind nicht belegt (Stand 12/2026). Kuzu Limanı ist ein Fährhafen unter der Hafenmeisterei; Tiefe und Platz für Yachten dort vorher erfragen.
 
 Kaleköy Feuer: Fl.W 3 s, 49 m, 7 sm (Stand 2025).
 

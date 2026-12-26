@@ -2,11 +2,11 @@
 id: sec-02-05-golf-von-saros
 number: '2.5'
 title: "Golf von Saros"
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 2.5 Golf von Saros
 
@@ -25,6 +25,8 @@ Pub. 132, Sailing Directions (Enroute), Eastern Mediterranean, Ausgabe 2020; Abs
 **Quellenabgleich Q6 15.12.2026 (Issue #2308):** Ergänzt nach NGA Pub. 132, 17. Aufl. 2026, Stand 29.10.2026, Abschn. 20.28, PDF-S. 304 (Batos Saros FSRU, neu gegenüber 2020), und NGA Pub. 140, 18. Aufl. 2025, Stand 24.09.2026, Türkei, Regulations, PDF-S. 762, und Firing Areas, PDF-S. 750–751 (Gebiete 61, 82, 83, LT-D2). Befunde: Projektordner `quellen-abgleich/q6-tae-2.md` (Teil Q6-TAE-3). Nur fehlende Stellen ergänzt, vorhandener Text unverändert.
 
 **Initialisierung 16.12.2026:** Abschnitt nach Orten gegliedert und aus der Neuausgabe neu ausgeschrieben, Quellennennungen, Redaktionsstand- und Positionsangaben-Absatz aus dem Text genommen. Belege: NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`) Abschn. 20.28, S. 294 (Küçükkemikli Burnu, Denkmäler, Büyükkemikli Burnu, Golf, Strom, Batos Saros FSRU); 20.29, S. 294–295 (Saros Adaları, Ece Limanı, Yıldız Koyu, Bakla Burnu, İbrice Burnu, Blindgänger); 20.30, S. 295 (Gremea Burnu). Landeverbote und Schießgebiete wie im Quellenabgleich Q6 (Issue #2308). Feuer Pub. 113 (Nov. 2025) Nr. 16944, 16948. Keine Freigabe.
+
+**Q6 26.12.2026:** Saros: İbrice und Erikli nur über Landspitze und Sperrgebiet belegt; keine verlässliche weitere Quelle gefunden, Text bleibt bei den belegten Angaben.
 
 ## Manuskript
 

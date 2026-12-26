@@ -4,12 +4,16 @@
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 1.1 | Überblick: Golf von Edremit | `revision` |
-| 1.2 | Burhaniye und Ören | `revision` |
-| 1.3 | Akçay und Altınoluk | `revision` |
-| 1.4 | Küçükkuyu und Assos | `revision` |
-| 1.5 | Babakale | `revision` |
+| 1.1 | Überblick: Golf von Edremit | `approved` |
+| 1.2 | Burhaniye und Ören | `approved` |
+| 1.3 | Akçay und Altınoluk | `approved` |
+| 1.4 | Küçükkuyu und Assos | `approved` |
+| 1.5 | Babakale | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
+
+## Kapitelzusammenführung
+
+Strukturlektorat, Sprachlektorat und Schlusskorrektur vom 26. Dezember 2026 bestanden; Fakten eingearbeitet, nicht belegte Angaben im Text offen gekennzeichnet. Alle Abschnitte und das Kapitel sind seit dem 26. Dezember 2026 abgeschlossen.

@@ -79,3 +79,63 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-surveyyat-harbours-q6
+  type: webpage
+  title: 'Harbours That Take Yachts (Çanakkale, Aegean)'
+  author:
+  - literal: SurveyYat
+  publisher: SurveyYat
+  URL: https://surveyyat.com/harbours-for-small-boats.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Hafenverzeichnis, nicht amtlich'
+  gw:
+    kind: web
+- id: src-ktb-yachten-einreise
+  type: webpage
+  title: 'Entry and Exit of Foreign Flagged Yachts'
+  author:
+  - literal: Kultur- und Tourismusministerium der Türkei
+  publisher: Kultur- und Tourismusministerium der Türkei
+  URL: https://www.ktb.gov.tr/EN-99341/entry-and-exit-of-foreign-flagged-yachts.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Einreisehäfen'
+  gw:
+    kind: web
+- id: src-noonsite-clearance-tr
+  type: webpage
+  title: 'Clearance Türkiye (Bosphorus/Dardanelles)'
+  author:
+  - literal: Noonsite
+  publisher: Noonsite
+  URL: https://www.noonsite.com/place/turkey/view/clearance
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Transit-Log-Regel, Suchauszug'
+  gw:
+    kind: web
+- id: src-denizhaber-enez
+  type: webpage
+  title: 'Enez Limanı İl Özel İdaresine kiralandı'
+  author:
+  - literal: Denizhaber
+  publisher: Denizhaber
+  URL: https://www.denizhaber.net/enez-limani-il-ozel-idaresine-kiralandi-haber-125711.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 26
+  note: 'Pressemeldung 11.08.2026'
+  gw:
+    kind: web
