@@ -2,11 +2,11 @@
 id: sec-04-03-ergaenzende-amtliche-einordnung
 number: '4.3'
 title: Ergänzende amtliche Einordnung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 4.3 Ergänzende amtliche Einordnung
 
