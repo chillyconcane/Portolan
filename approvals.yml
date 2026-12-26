@@ -41,3 +41,38 @@ entries:
   by: chillyconcane
   commit: a7bd30bd99ea39e677ed900a8811eaccb1e974ec
   note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+- kind: section
+  id: sec-01-01-ueberblick
+  action: granted
+  at: '2026-12-26T17:02:14+00:00'
+  by: chat
+  commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
+  note: content_sha256=fbfdb65e86852d3ca7a2b34121b0fa50622ddddd9df711cb4282e091a0e2d8f9
+- kind: section
+  id: sec-02-01-ueberblick
+  action: granted
+  at: '2026-12-26T17:02:14+00:00'
+  by: chat
+  commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
+  note: content_sha256=1dc9d2861a0ad69bdf89fd4ad25cafc6555a522d8a97b4c423f8a7fabafdbd67
+- kind: section
+  id: sec-02-02-die-veraenderliche-flussmuendung
+  action: granted
+  at: '2026-12-26T17:02:14+00:00'
+  by: chat
+  commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
+  note: content_sha256=b2f70bc4a734e9f29955c8f376b9d4e561a82f0e740c43bbd6e11321f45f00f5
+- kind: section
+  id: sec-03-01-ueberblick
+  action: granted
+  at: '2026-12-26T17:02:14+00:00'
+  by: chat
+  commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
+  note: content_sha256=c45b06339ab32ff829381270cb8ad5e2f8ba45b85d5a5ccca0f270d85f603cde
+- kind: chapter
+  id: ch-02-damietta
+  action: granted
+  at: '2026-12-26T17:02:14+00:00'
+  by: chat
+  commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt oder als nicht belegt gekennzeichnet, keine offene Rückfrage.'

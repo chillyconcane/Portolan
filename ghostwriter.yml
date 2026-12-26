@@ -103,7 +103,7 @@ structure:
     public: true
     title: Damietta
     path: chapters/02-damietta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-ueberblick
       public: false

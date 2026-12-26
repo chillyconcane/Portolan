@@ -1,0 +1,60 @@
+# Prüfprotokoll (#331): gelaufene Prüfungen mit Umfang, Fassung und Ergebnis.
+# Ein Eintrag ist keine Freigabe. Pflege: python3 scripts/checks.py record …
+checks:
+- id: pr-001
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-die-veraenderliche-flussmuendung
+  - sec-03-01-ueberblick
+  date: '2026-12-26'
+  result: passed
+  time: '17:02'
+  commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
+  digests:
+    sec-01-01-ueberblick: sha256:fbfdb65e86852d3c
+    sec-02-01-ueberblick: sha256:1dc9d2861a0ad69b
+    sec-02-02-die-veraenderliche-flussmuendung: sha256:b2f70bc4a734e9f2
+    sec-03-01-ueberblick: sha256:c45b06339ab32ff8
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-002
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-die-veraenderliche-flussmuendung
+  - sec-03-01-ueberblick
+  date: '2026-12-26'
+  result: passed
+  time: '17:02'
+  commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
+  digests:
+    sec-01-01-ueberblick: sha256:fbfdb65e86852d3c
+    sec-02-01-ueberblick: sha256:1dc9d2861a0ad69b
+    sec-02-02-die-veraenderliche-flussmuendung: sha256:b2f70bc4a734e9f2
+    sec-03-01-ueberblick: sha256:c45b06339ab32ff8
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
+- id: pr-003
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-02-01-ueberblick
+  - sec-02-02-die-veraenderliche-flussmuendung
+  - sec-03-01-ueberblick
+  date: '2026-12-26'
+  result: passed
+  time: '17:02'
+  commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
+  digests:
+    sec-01-01-ueberblick: sha256:fbfdb65e86852d3c
+    sec-02-01-ueberblick: sha256:1dc9d2861a0ad69b
+    sec-02-02-die-veraenderliche-flussmuendung: sha256:b2f70bc4a734e9f2
+    sec-03-01-ueberblick: sha256:c45b06339ab32ff8
+  report: editorial/lektorat-a4-2026-12-26.md
+  note: A.4 Lektorat 26.12.2026 (Stufe gering), nach Korrekturschleife bestanden
+  notes: 0
