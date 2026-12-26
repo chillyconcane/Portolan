@@ -2,11 +2,11 @@
 id: sec-01-03-kueste-bis-castro
 number: '1.3'
 title: Küste bis Castro
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 1.3 Küste bis Castro

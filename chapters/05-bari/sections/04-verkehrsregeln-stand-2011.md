@@ -2,11 +2,11 @@
 id: sec-05-04-verkehrsregeln-stand-2011
 number: '5.4'
 title: Verkehrsregeln
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.4 Verkehrsregeln

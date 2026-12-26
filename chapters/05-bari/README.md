@@ -12,15 +12,15 @@ Bari als größten Hafen Apuliens beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 5.1 | Überblick | `revision` |
-| 5.2 | Ansteuerung | `revision` |
-| 5.3 | Wind und Strom | `revision` |
-| 5.4 | Verkehrsregeln | `revision` |
-| 5.5 | Ankern und Gefahren | `revision` |
+| 5.1 | Überblick | `approved` |
+| 5.2 | Ansteuerung | `approved` |
+| 5.3 | Wind und Strom | `approved` |
+| 5.4 | Verkehrsregeln | `approved` |
+| 5.5 | Ankern und Gefahren | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
