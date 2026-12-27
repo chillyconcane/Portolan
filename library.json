@@ -235,6 +235,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-26T18:17:51+01:00",
       "last_commit": "Merge pull request #4388 from chillyconcane/claude/project-thread-i028sb-a2-close",
       "editions": [],
@@ -16358,6 +16365,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-26T17:32:42+01:00",
       "last_commit": "Merge pull request #4243 from chillyconcane/claude/project-thread-t44lxv-kvarner",
       "editions": [],
@@ -16642,6 +16656,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-26T17:32:44+01:00",
       "last_commit": "Merge pull request #4245 from chillyconcane/claude/project-thread-t44lxv-norddalmatien",
       "editions": [],
