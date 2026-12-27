@@ -63,6 +63,7 @@ befunde:
   richtung: 'Aktuelle amtliche Brücken-/Durchfahrtsdaten, Höhenbezug und geltende Beschränkungen beschaffen; nicht aus fehlendem Fund auf Aufhebung schließen. Fortgeführt in editorial/initialisierung-norddalmatien-2026-12-08.yml#b-006. Stand 24.12.2026 (Q3.2): D8-Brücke Maslenica 55 m über dem Meer (Wikipedia hr/en nach Hrvatske ceste, nicht amtlich im Original gelesen); A1-Brücke Fahrbahn 92 m über dem Meer. Die 65 m im Text sind nicht bestätigt. Verbotsstand 1994/1995 und aktuelle Passage nicht amtlich belegt. Bleibt offen (blockierend, Sicherheitsbezug).'
   status: offen
   quelle: editorial/initialisierung-2026-12-07.md
+  stand_20261227: '27.12.2026: Höhen geklärt (55 m und 92 m sind Fahrbahnhöhen, 54 m und 77 m Durchfahrtshöhen nach Pub. 132). Amtliche Aufhebung der Meldungen 1994/1995 nicht gefunden; bleibt offen.'
 - id: b-008
   abschnitt: sec-08-03-pirovacki-zaljev
   art: fakt

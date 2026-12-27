@@ -29,6 +29,8 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Fortschreibung 08.12.2026 (Verordnung Stand 2026):** Verkehrsregeln mit dem amtlichen Text der Verordnung NN 52/2025 und ihrer einzigen Änderung NN 40/2026 (in Kraft seit 25.04.2026, beide aus den Narodne novine gelesen) abgeglichen; NN 53/2026 und 75/2026 ändern sie nach der Fundstellenliste des Ministeriums nicht. Pašmanski tjesnac nach Art. 64 in der Fassung NN 40/2026 neu gefasst: Fahrstreifenpflicht jetzt für Schiffe und Yachten über 50 BRZ statt ab 15 m Länge, 8 kn für alle Fahrzeuge in den bezeichneten Streifenteilen, Vortrittsregel, Ankern und Liegenbleiben verboten, Lotsenpflicht ab 500/1.000 BRZ. Keine Freigabe.
 
+**Abschluss 27.12.2026:** Fehlendes Verb im Satz zum Sperrbereich ergänzt; Inhalt unverändert. Bericht: `editorial/abschluss-norddalmatien-2026-12-27.md`.
+
 ## Manuskript
 
 Der Pašmanski kanal (43°56'N, 15°25'E) ist der übliche Weg mittelgroßer Schiffe von und nach Zadar; durch ihn kommen Schiffe bis 6,4 m Tiefgang. Er öffnet sich im SO zwischen Otočić Ostarije und dem Südende von Pašman, 1 sm NO, und ist voller Inseln, Inselchen und Untiefen. Das größte Inselchen, Otočić Babac mit Feuer an der Westspitze (Fl(2)W 5 s, Stand 2025), teilt ihn in zwei Durchfahrten:
@@ -52,7 +54,7 @@ Auch außerhalb des Tjesnac gilt nach derselben Verordnung innerhalb von 300 m v
 
 #### Sperrbereich südlich Rt Podvara
 
-Die Durchfahrt im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) für Fahrzeuge ab 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge verboten (Stand 2024). Sportboote betrifft die Regel nicht; für große Yachten gilt die Lotsenpflicht der Verordnung (oben).
+Die Durchfahrt im südlichen Pašmanski kanal südlich von Rt Podvara (44°03'N, 15°18'E) ist für Fahrzeuge ab 500 BRZ, für Fahrzeuge mit gefährlichen Stoffen und für nicht gasfreie Fahrzeuge verboten (Stand 2024). Sportboote betrifft die Regel nicht; für große Yachten gilt die Lotsenpflicht der Verordnung (oben).
 
 ### Otočić Ostarije
 
