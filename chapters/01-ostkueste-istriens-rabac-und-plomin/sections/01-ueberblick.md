@@ -13,11 +13,11 @@ approvals:
 
 ## Ziel des Abschnitts
 
-Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten.
+Küstenform und Küstenverlauf Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten.
 
 ## Kurzbeschreibung
 
-Küstenform Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten.
+Küstenform und Küstenverlauf Ostistriens, Gebrauch und begrenzter Redaktionsstand des Bands sowie Trennung von Personen- und Schiffsformalitäten.
 
 ## Recherche- und Brainstorming-Ergebnisse
 
@@ -37,13 +37,17 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 Ergänzung aus dem Quellenabgleich am 15.12.2026 (Q6, Issue #2308): Redaktionsstand nach Pub. 132, 17. Aufl. 2026 (src-nga-pub132-2026, Sektor 11).
 
+**Abschluss 27.12.2026:** Überblick um belegten Küstenverlauf und Verweise ergänzt (Pub. 132, 2026, Abschn. 11.38, 11.40, 11.41); Učka aus 1.4 und Hinweis Plomin–Brestova hierher verlegt; Befunde b-001, b-012, b-013 (Teil 1) erledigt. Bericht: `editorial/lektorat-kvarner-abschluss-2026-12-27.md`.
+
 ## Manuskript
 
-Die Ostküste Istriens begleitet von Rt Marlera nach Norden die Westseite des Kvarner. Sie ist steil, mit tief eingeschnittenen Buchten, und wird von der Učka beherrscht.
+Die Ostküste Istriens begleitet von Rt Marlera nach Norden die Westseite des Kvarner. Sie ist steil, mit tief eingeschnittenen Buchten, und wird von der Učka beherrscht. Der Gipfel (Vrh Učka, 45°17'N, 14°12'E), 1.401 m hoch, doppelgipflig und mit Fernsehmast, ist von allen Teilen des Kvarner aus weithin sichtbar.
+
+Nördlich von Rt Marlera folgen die Luka Budava, die Luka Vinjole und die Luka Krnica (1.2). Danach schneidet der Raški zaljev etwa 6 sm tief ins Land (1.3). Jenseits von Rt Crna Punta liegen die Luka Rabac und die schmale Bucht von Plomin (1.4).
 
 ### Gebrauch und Redaktionsstand
 
-Dieser Band behandelt ausgewählte Häfen, Buchten, Inseln und Durchfahrten im Kvarner: Ostistrien, Riječki zaljev, Krk, Cres, Lošinj, Rab und den nördlichen Velebitski kanal. Er ist kein vollständiges Hafenverzeichnis. Die allgemeinen Grundlagen zu Wetter, Wasserstand und Formalitäten stehen im Überblicksband der Serie Adria.
+Dieser Band behandelt ausgewählte Häfen, Buchten, Inseln und Durchfahrten im Kvarner: Ostistrien, Riječki zaljev, Krk, Cres, Lošinj, Rab und den nördlichen Velebitski kanal. Er ist kein vollständiges Hafenverzeichnis. Für die Küste zwischen Plomin und Rt Brestova enthält er keine vollständige Küsten- und Gefahrenaufnahme; Rt Brestova ist in 2.2 beschrieben, die Küste von Preluk bis Mošćenička Draga in 2.5. Die allgemeinen Grundlagen zu Wetter, Wasserstand und Formalitäten stehen im Überblicksband der Serie Adria.
 
 Redaktioneller Abgleich: Dezember 2026. Die Küstenbeschreibungen sind mit dem Seehandbuch Pub. 132 in der Ausgabe 2026 abgeglichen. Gegenüber der früheren Ausgabe ergaben sich für diesen Band nur Änderungen bei Lotsen- und Kontaktangaben. Neuere Betreiber- oder Behördenangaben sind beim betreffenden Inhalt ausgewiesen. Daraus folgt kein durchgehend bis Dezember 2026 berichtigter nautischer Datenstand.
 
@@ -51,7 +55,7 @@ Positionsangaben dienen der räumlichen Zuordnung. Sie können einen Hafenstando
 
 ### Personen, Schiff und Ankunft
 
-Kroatien gehört zum Schengen-Raum. Ein Sportboot, das aus einem Drittstaat über die Außengrenze in das kroatische Küstenmeer einläuft, muss auf dem kürzesten üblichen Weg einen Hafen mit Seegrenzübergang anlaufen, damit die Grenzkontrolle stattfinden kann; ausgenommen bleibt die harmlose Durchfahrt. Bei Ankunft aus dem Ausland und vor der Ausreise übergibt der Bootsführer der Grenzpolizei die Liste von Besatzung und Passagieren und legt deren Ausweispapiere vor. Änderungen im Personenbestand sind unverzüglich zu melden. Anlegen außerhalb eines Seegrenzübergangs gestattet die zuständige Polizeidienststelle nur im Einvernehmen mit Hafenkapitän und Zollamt; bei höherer Gewalt darf ein Sportboot auch einen anderen Hafen anlaufen; der Bootsführer informiert dann den Hafenbetreiber, der die Grenzkontrolle am nächsten Übergang verständigt. An- und Abmustern außerhalb eines Grenzübergangs ist nur zur Rettung von Menschen zulässig.
+Kroatien gehört zum Schengen-Raum. Ein Sportboot, das aus einem Drittstaat über die Außengrenze in das kroatische Küstenmeer einläuft, muss auf dem kürzesten üblichen Weg einen Hafen mit Seegrenzübergang anlaufen, damit die Grenzkontrolle stattfinden kann; ausgenommen bleibt die harmlose Durchfahrt. Bei Ankunft aus dem Ausland und vor der Ausreise übergibt der Bootsführer der Grenzpolizei die Liste von Besatzung und Passagieren und legt deren Ausweispapiere vor. Änderungen im Personenbestand sind unverzüglich zu melden. Anlegen außerhalb eines Seegrenzübergangs gestattet die zuständige Polizeidienststelle nur im Einvernehmen mit Hafenkapitän und Zollamt. Bei höherer Gewalt darf ein Sportboot auch einen anderen Hafen anlaufen; der Bootsführer informiert dann den Hafenbetreiber, der die Grenzkontrolle am nächsten Übergang verständigt. An- und Abmustern außerhalb eines Grenzübergangs ist nur zur Rettung von Menschen zulässig.
 
 Für das Schiff sind Flagge, Registrierung, Nutzung und Zollstatus getrennt zu prüfen. Den Unionswarenstatus belegen eine T2L-Bescheinigung oder eine Rechnung mit den vorgeschriebenen Angaben. Ein Schiff ohne Unionswarenstatus kann vorübergehend eingeführt werden, wenn es außerhalb des Zollgebiets der Union auf eine dort ansässige Person registriert ist und von einer dort ansässigen Person genutzt wird.
 
@@ -61,8 +65,8 @@ Im Kvarner sind Rijeka und Raša-Bršica ständige Seegrenzübergänge für Pers
 
 ### Schieß- und Sperrgebiete
 
-Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt vor der Westseite des Kvarner zwei militärische Schießgebiete. P-1 beginnt bei Rt Marlera und reicht nach Südwesten und Süden in die offene See westlich von Unije und Susak; P-2 liegt südwestlich und südlich von Lošinj. Wann dort geschossen wird, geben die nautischen Warnnachrichten bekannt, die Lage zeigt die aktuelle Seekarte. Dazu nennt das Handbuch dauerhafte Sperrgebiete in einem Teil der Luka Budava und in einem 500 m breiten Gürtel um Goli (Abschnitte 1.2 und 9.3). Es richtet sich an die Berufsschifffahrt. Ob und in welcher Abgrenzung die Gebiete heute gelten, ist vor der Fahrt mit berichtigter Karte, Warnnachrichten und Hafenbehörde zu klären.
+Das amerikanische Planungshandbuch Pub. 140 (Stand 2026) führt vor der Westseite des Kvarner zwei militärische Schießgebiete. P-1 beginnt bei Rt Marlera und reicht nach Südwesten und Süden in die offene See westlich von Unije und Susak; P-2 liegt südwestlich und südlich von Lošinj. Wann dort geschossen wird, geben die nautischen Warnnachrichten bekannt, die Lage zeigt die aktuelle Seekarte. Dazu nennt das Handbuch dauerhafte Sperrgebiete in einem Teil der Luka Budava und in einem 500 m breiten Gürtel um Goli (siehe Abschnitte 1.2 und 9.3 dieses Bandes). Es richtet sich an die Berufsschifffahrt. Ob und in welcher Abgrenzung die Gebiete heute gelten, ist vor der Fahrt mit berichtigter Karte, Warnnachrichten und Hafenbehörde zu klären.
 
-### Kvarner
+### Übersichtskarte Kvarner
 
 ![](bild:img-03-01-kvarner-uebersicht)

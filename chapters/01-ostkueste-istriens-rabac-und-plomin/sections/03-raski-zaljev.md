@@ -27,12 +27,27 @@ Siehe EXTRAKTION.json und die Quellmaterialien.
 
 **Quellenabgleich 05.12.2026 (nicht-optisch, Entwurf):** Quellzuordnung (Vorschlag über gemeinsame Ortsnamen, noch nicht im Manuskript zitiert): NGA Pub. 132, 16. Aufl. 2020 (Stand 06.04.2024), Abschn. 11.45, S. 191–192. Zahlen, Wind- und Funkangaben: 6 von 6 in der Quelle bestätigt. Feuer nach der List of Lights (Pub. 113) prüfen; vorhanden ist nur die Ausgabe 2011, aktuelle Kennungen sind offen. Keine Freigabe.
 
+**Abschluss 27.12.2026:** Trget-Block aus 1.4 hierher verlegt und mit der vorhandenen Ankerangabe zusammengeführt, Gliederung nach Orten; Rt Mulac eindeutig bezogen; Feuer Rt Ubac nach Pub. 113 (Nov. 2025). Befunde b-003 und b-015 (Teil 1) erledigt. Bericht: `editorial/lektorat-kvarner-abschluss-2026-12-27.md`.
+
 ## Manuskript
 
-Der Raški zaljev (44°59'N, 14°05'E) öffnet sich zwischen Rt Ubac mit Leuchtfeuer, 3,5 sm WSW von Rt Crna Punta, und Rt Mulac, 0,5 sm WSW. Die unregelmäßige, schmale und tiefe Bucht reicht etwa 6 sm nach Norden. Geschütztere Ankerlagen sind an der Ostseite beschrieben. Ob eine konkrete Position heute nutzbar ist, hängt auch von Hafenbetrieb, Muschelzuchten, Leitungen, Konzessionen und örtlichen Verboten ab; eine allgemeine Ankererlaubnis besteht damit nicht. Etwa 0,2 sm südlich des Dorfs Trget, 4,7 sm nördlich von Rt Ubac, liegt eine historische Ankerlage auf 16 m, Schlick und Kies (Beschreibungsstand April 2024). Für das heutige Hafengebiet von Trget sind getrennte kommunale und nautische Ankerbereiche festgelegt; beide benötigen die Genehmigung der Hafenverwaltung Rabac. Aus der älteren Ankerangabe folgt keine heutige Nutzungsgenehmigung. Die Liegeplatzregelung für Trget steht in Abschnitt 1.4.
-
-Am Buchtende liegt Bršica (Raša), ein Handelsterminal für Stückgut, Holz und lebendes Vieh unter der Hafenverwaltung Rijeka. Handelsterminal, örtlicher Bootshafen und Yachtliegeplatz sind nicht gleichzusetzen.
+Der Raški zaljev (44°59'N, 14°05'E) öffnet sich 3,5 sm WSW von Rt Crna Punta zwischen Rt Ubac und dem 0,5 sm WSW davon gelegenen Rt Mulac. Rt Ubac trägt ein Leuchtfeuer (Fl.W 4 s, 16 m, 8 sm; Stand November 2025). Die unregelmäßige, schmale und tiefe Bucht reicht etwa 6 sm nach Norden. Geschütztere Ankerlagen sind an der Ostseite beschrieben. Ob eine konkrete Position heute nutzbar ist, hängt auch von Hafenbetrieb, Muschelzuchten, Leitungen, Konzessionen und örtlichen Verboten ab; eine allgemeine Ankererlaubnis besteht damit nicht.
 
 - In der Bucht sind örtliche Missweisungsstörungen gemeldet.
 - Entlang der Ufer liegen unbezeichnete Muschelzuchten.
 - Mehrere Seekabel queren den Südteil; beim Ankern meiden.
+- Aus der Raša setzt ein Strom nach Süden; Stärke und örtliche Wirkung sind nicht aktuell bestätigt.
+
+### Trget
+
+Das Dorf Trget liegt 4,7 sm nördlich von Rt Ubac. Es hat kommunale Stege und einen nautischen Liegebereich an der Südseite des äußeren, 130 m langen Pontonstegs. Im Ankerbereich sind die nummerierten Festmacheinrichtungen 1–40 kommunalen Fahrzeugen, 41–50 nautischen Yachten und Booten zugeordnet. Zuweisung und Genehmigung liegen bei der Hafenverwaltung Rabac; die Abgrenzung der Ankerbereiche zeigt Anlage 6 ihrer Hafenordnung vom Juli 2026. Die Zahl verfügbarer Gastplätze, die nutzbaren Tiefen, die zulässigen Bootsmaße und die Versorgung am Platz sind vor der Ankunft zu bestätigen.
+
+Etwa 0,2 sm südlich des Dorfs ist außerdem eine Ankerlage auf 16 m, Schlick und Kies, beschrieben (Beschreibungsstand April 2024). Daraus folgt keine heutige Nutzungsgenehmigung.
+
+### Bršica
+
+Am Buchtende liegt Bršica (Raša), ein Handelsterminal für Stückgut, Holz und lebendes Vieh unter der Hafenverwaltung Rijeka. Handelsterminal, örtlicher Bootshafen und Yachtliegeplatz sind nicht gleichzusetzen. Bršica ist ständiger Seegrenzübergang (1.1).
+
+### Weitere Buchten
+
+Uvala Tunarica, Sebešnica und Teplica sind weitere Buchten des Raški zaljev. Ihre heutige Nutzbarkeit ist nicht belegt (Stand 12/2026).
