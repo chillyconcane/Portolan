@@ -76,3 +76,17 @@ entries:
   by: chat
   commit: eb456e7753ddccdb69dd7cbe69fa3b05c3f66c2b
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt oder als nicht belegt gekennzeichnet, keine offene Rückfrage.'
+- kind: section
+  id: sec-01-02-rosetta-muendung-und-deltakueste
+  action: granted
+  at: '2026-12-27T15:33:41+00:00'
+  by: chat
+  commit: a5b8b8e9adc2a5911e8d1bd882b1166488e08b40
+  note: content_sha256=04090762e05a3a104f36f6ba776f7a48ec935722b217d81b4bf944231595f490
+- kind: chapter
+  id: ch-01-abu-qir-und-rosetta
+  action: granted
+  at: '2026-12-27T15:33:41+00:00'
+  by: chat
+  commit: a5b8b8e9adc2a5911e8d1bd882b1166488e08b40
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: alle Abschnitte abgeschlossen.'

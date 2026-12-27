@@ -2,11 +2,11 @@
 id: sec-01-02-rosetta-muendung-und-deltakueste
 number: '1.2'
 title: Rosetta-Mündung und Deltaküste
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Rosetta-Mündung und Deltaküste
 

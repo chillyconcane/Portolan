@@ -118,3 +118,9 @@ belege:
   certainty: likely
   sections:
   - sec-03-02-diba-bucht-und-yachttransit
+- id: bel-0019
+  src: src-web-noonsite-egypt-2026
+  claim: 'Port Said Yacht Club wegen Umbauten geschlossen; buchbar nur die Marina Ismailia'
+  certainty: likely
+  sections:
+  - sec-03-02-diba-bucht-und-yachttransit

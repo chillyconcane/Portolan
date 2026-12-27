@@ -89,7 +89,7 @@ structure:
     public: true
     title: Abu Qir und Rosetta
     path: chapters/01-abu-qir-und-rosetta
-    status: in_progress
+    status: approved
     sections:
     - id: sec-01-01-ueberblick
       public: false
