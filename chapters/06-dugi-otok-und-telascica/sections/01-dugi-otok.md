@@ -2,11 +2,11 @@
 id: sec-06-01-dugi-otok
 number: '6.1'
 title: Dugi otok
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.1 Dugi otok

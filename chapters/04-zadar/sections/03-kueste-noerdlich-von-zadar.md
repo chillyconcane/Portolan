@@ -2,11 +2,11 @@
 id: sec-04-03-kueste-noerdlich-von-zadar
 number: '4.3'
 title: Küste nördlich von Zadar
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.3 Küste nördlich von Zadar

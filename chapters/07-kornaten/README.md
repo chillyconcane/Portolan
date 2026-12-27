@@ -12,14 +12,14 @@ Den Nationalpark Kornaten beschreiben.
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 7.1 | Überblick | `revision` |
-| 7.2 | Kornat und Prolaz Proversa | `planned` |
-| 7.3 | Žut | `planned` |
-| 7.4 | Piškera | `planned` |
+| 7.1 | Überblick | `approved` |
+| 7.2 | Kornat und Prolaz Proversa | `approved` |
+| 7.3 | Žut | `approved` |
+| 7.4 | Piškera | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 
