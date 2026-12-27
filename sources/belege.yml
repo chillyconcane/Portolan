@@ -120,3 +120,15 @@ belege:
   certainty: likely
   sections:
   - sec-04-03-ergaenzende-amtliche-einordnung
+- id: bel-0019
+  src: src-youm7-matruh-2026
+  claim: 'Angekündigter Ausbau des Osthafens Marsa Matruh: Kai von 90 auf 700 m, 100 Fischerboote und 100 Yachten'
+  certainty: likely
+  sections:
+  - sec-02-02-tiefen-und-ausbauangaben
+- id: bel-0020
+  src: src-fcdo-egypt-regional-2026
+  claim: 'Reisehinweis für den 20-km-Streifen an der libyschen Grenze und für As Sallum'
+  certainty: likely
+  sections:
+  - sec-01-01-ueberblick

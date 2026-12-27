@@ -2,11 +2,11 @@
 id: sec-01-02-kueste-bis-marsa-matruh
 number: '1.2'
 title: Küste bis Marsa Matruh
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Küste bis Marsa Matruh
 

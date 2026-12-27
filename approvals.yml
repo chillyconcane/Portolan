@@ -104,3 +104,10 @@ entries:
   by: chat
   commit: 786e72730a11d603aff0d9165386362468d6e94c
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte erledigt oder als nicht belegt gekennzeichnet, keine offene Rückfrage.'
+- kind: section
+  id: sec-01-02-kueste-bis-marsa-matruh
+  action: granted
+  at: '2026-12-27T15:25:51+00:00'
+  by: chat
+  commit: 68d33054fd9326f55ec2621c6330a353ed4965b6
+  note: content_sha256=3f646b218942bb33a2c4946726f3daa4225448bf1a508af2ccb9710cc3fef52e
