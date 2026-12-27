@@ -2,11 +2,11 @@
 id: sec-09-05-senj
 number: '9.5'
 title: Senj
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 9.5 Senj

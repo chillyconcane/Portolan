@@ -2,11 +2,11 @@
 id: sec-07-01-losinj
 number: '7.1'
 title: Lošinj
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.1 Lošinj

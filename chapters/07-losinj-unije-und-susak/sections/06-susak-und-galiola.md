@@ -2,11 +2,11 @@
 id: sec-07-06-susak-und-galiola
 number: '7.6'
 title: Susak und Galiola
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.6 Susak und Galiola

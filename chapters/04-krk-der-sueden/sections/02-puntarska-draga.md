@@ -2,11 +2,11 @@
 id: sec-04-02-puntarska-draga
 number: '4.2'
 title: Puntarska draga
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.2 Puntarska draga
