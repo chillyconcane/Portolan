@@ -143,8 +143,8 @@ befunde:
   befund: scripts/sections.py slug_of() ersetzt nur ä/ö/ü/ß; diakritische Zeichen wie č fallen weg (sec-01-04-kor-ula-…).
     Issue im Hauptrepo ploeffler/GhostWriter anlegen (aus dieser Sitzung nicht möglich).
   richtung: Zuständige aktuelle Primärquelle lesen und den betroffenen Lesetext sowie Prüfbericht nachführen.
-  frage: 'Nicht ermittelt (23.12.2026): Ein Issue im Hauptrepo ploeffler/GhostWriter kann aus diesem Thread nicht angelegt werden (Repo außerhalb des Zugriffs).'
-  status: offen
+  status: erledigt
+  quelle: '27.12.2026: als Issue ploeffler/GhostWriter#1942 gemeldet (Adria-Queue #2276). Befund in sections.py slug_of() bestätigt: ersetzen nur ä/ö/ü/ß, danach wird jedes andere Zeichen zu einem Bindestrich (Korčula → kor-ula, Šibenik → ibenik, Čiovo → iovo). Keine Programmdatei im Buch geändert.'
 - id: b-016
   abschnitt: sec-02-02-peljeski-kanal
   art: fakt
