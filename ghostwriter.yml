@@ -125,7 +125,7 @@ structure:
       path: chapters/03-tel-aviv-jaffa-und-herzlia/sections/01-ueberblick.md
     - id: sec-03-02-herzlia-und-die-grenzen-der-quellenabdeckung
       public: false
-      title: Herzlia und die Grenzen der Quellenabdeckung
+      title: Herzlia und die Küste bis Hadera
       path: chapters/03-tel-aviv-jaffa-und-herzlia/sections/02-herzlia-und-die-grenzen-der-quellenabdeckung.md
   - id: ch-04-haifa-akko-und-die-kueste-bis-rosch-hanikra
     public: true

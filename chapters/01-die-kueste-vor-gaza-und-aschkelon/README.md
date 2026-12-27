@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Gaza: Küstenform und Zugangslage | `revision` |
-| 1.2 | Aschkelon und die Terminalgewässer | `revision` |
+| 1.2 | Aschkelon und die Terminalgewässer | `approved` |
 
 ## Kapitelstatus
 

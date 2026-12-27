@@ -114,3 +114,59 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-raspan-112-2026
+  type: webpage
+  title: 'Mitteilung an Seefahrer 112/2026, Sperrgebiet vor Aschkelon bis zur Grenze des Gazastreifens (hebräisch)'
+  author:
+  - literal: 'Israel, Administration of Shipping and Ports'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 27
+  URL: 'https://www.seaschool.co.il/raspan/112-2026/'
+  note: 'Wortlaut der amtlichen Mitteilung, wiedergegeben von der Segelschule Sea School.'
+  gw:
+    kind: web
+- id: src-raspan-liste-2026
+  type: webpage
+  title: 'Mitteilungen an Seefahrer 2026 (hebräisch)'
+  author:
+  - literal: 'Israel, Administration of Shipping and Ports'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 27
+  URL: 'https://www.seaschool.co.il/raspan.php'
+  note: 'Sammlung der amtlichen Mitteilungen, wiedergegeben von der Segelschule Sea School.'
+  gw:
+    kind: web
+- id: src-herzliya-marina-vhf
+  type: webpage
+  title: 'Funkkanal für Segler in der Marina Herzlia (hebräisch)'
+  author:
+  - literal: 'Herzliya Marina'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 27
+  URL: 'https://herzliya-marina.co.il/article/%D7%A2%D7%A8%D7%95%D7%A5-%D7%A7%D7%A9%D7%A8-%D7%9C%D7%A9%D7%99%D7%99%D7%98%D7%99%D7%9D-%D7%91%D7%9E%D7%A8%D7%99%D7%A0%D7%94-%D7%91%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94/'
+  note: 'Betreiberangabe.'
+  gw:
+    kind: web
+- id: src-raspan-004-2022
+  type: webpage
+  title: 'Mitteilung an Seefahrer 004/2022, Navigationswarnung Marina Herzlia (hebräisch)'
+  author:
+  - literal: 'Israel, Administration of Shipping and Ports'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 27
+  URL: 'https://www.gov.il/he/pages/004-2022'
+  note: 'Inhalt über Suchauszug gelesen; die Seite selbst lieferte beim Abruf nur die Navigation.'
+  gw:
+    kind: web

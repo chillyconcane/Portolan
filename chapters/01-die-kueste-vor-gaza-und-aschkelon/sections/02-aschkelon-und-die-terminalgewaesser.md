@@ -2,11 +2,11 @@
 id: sec-01-02-aschkelon-und-die-terminalgewaesser
 number: '1.2'
 title: Aschkelon und die Terminalgewässer
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Aschkelon und die Terminalgewässer
 
@@ -24,6 +24,8 @@ Aschkelon mit Ölterminal, Landmarken, Feuern und Marina sowie die Gasplattform 
 
 **Geringe Befunde 23.12.2026:** b-003 weiter offen (Marina Aschkelon: nur nichtamtliche, widersprüchliche Angaben, nicht übernommen). Mari-B 31°44′N 34°18′E (Pub. 132 Abschn. 3.4, S. 50; Pub. 140) ins Ortsregister übernommen. Keine Freigabe.
 
+**Faktennachprüfung 27.12.2026:** Sperrflächen nach Mitteilung 112/2026, Abruf 27.12.2026.
+
 ## Manuskript
 
 ### Aschkelon
@@ -32,7 +34,7 @@ Das Ölterminal Aschkelon liegt 8 sm nordöstlich von Gaza am Ende der Überland
 
 Die Stadt liegt 2 sm nördlich des Terminals und ist an ihren zahlreichen Obsthainen gut zu erkennen, die sich deutlich von der Ödnis nördlich und südlich abheben. Von der alten Stadt sind die mächtigen Wälle an der Süd- und Südostseite geblieben. Das weiße Grabmal En Nabi Hsein steht zwischen Bäumen auf einer Anhöhe 0,7 sm ostsüdöstlich der Stadt. Das Feuer Tel Ashqelon zeigt Fl(2)W 10 s, der Hafen am Terminal ist an seinen Wellenbrecherköpfen mit Fl(2)G 6 s und Fl(2)R 10 s bezeichnet (Stand 2025). Für Tanker besteht Lotsenpflicht, die Lotsen kommen aus Aschdod.
 
-Nördlich davon liegt die Marina von Aschkelon; ihr äußerer Wellenbrecher zeigt Fl(2)G 5 s mit 7 sm Tragweite, der innere ein rotes Blitzfeuer (Stand 2025). Nach Seglerberichten ist sie einer der Häfen, in denen Yachten nach Israel einklarieren, und für Yachten aus Zypern günstig gelegen. Liegeplätze und Tiefen der Marina sind für diesen Stand nicht belegt.
+Nördlich davon liegt die Marina von Aschkelon; ihr äußerer Wellenbrecher zeigt Fl(2)G 5 s mit 7 sm Tragweite, der innere ein rotes Blitzfeuer (Stand 2025). Nach Seglerberichten ist sie einer der Häfen, in denen Yachten nach Israel einklarieren, und für Yachten aus Zypern günstig gelegen. Liegeplätze und Tiefen der Marina sind für diesen Stand nicht belegt. Vor Aschkelon sind außerdem Flächen für Fahrzeuge unter 24 m durch befristete Anordnungen der Marine gesperrt (siehe Abschnitt 1.1); ihre Grenzen prüft man vor der Ansteuerung.
 
 ### Mari-B
 
