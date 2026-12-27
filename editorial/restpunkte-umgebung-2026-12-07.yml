@@ -20,6 +20,7 @@ befunde:
     verfügbare Tiefe samt Bezugsstand fehlt.'
   richtung: 'Verbindliche aktuelle Hydrographie und Betriebsbestätigung; keine zulässige Tiefgangsgrenze aus Beschreibungstiefen ableiten. Stand 24.12.2026 (Q3.2): Hafenordnung Osor (Lučka uprava Lošinj, Archivfassung 2012, nicht aktuell bestätigt) nennt Kanal 110 m lang, 12 m breit, 2,5 m tief, Durchfahrtshöhe geschlossen 1,5 m, Tiefgang über 2,2 m und Breite über 10 m verboten. Widerspruch 3/3,5 m bleibt; keine aktuelle Hydrographie gefunden. Bleibt offen (blockierend, Sicherheitsbezug).'
   status: offen
+  quelle: '27.12.2026: Text nennt alle Werte und „nicht belegt (Stand 12/2026)“. Geltende Hafenordnung (2021) enthält keine Höchstmaße für den Kanal; Pub. 132 (2026): unter 3 m Tiefgang. Brücke nach Reparatur vom 02.10.2026 am Folgetag erneut ausgefallen. Verbindliche aktuelle Tiefe nicht gefunden; bleibt offen.'
 - id: b-003
   abschnitt: sec-03-05-malinska-njivice-und-omisalj
   art: fakt
@@ -99,6 +100,7 @@ befunde:
     Zustand sind nicht abschließend abgeglichen; kein Wert als aktuell ausgewählt.'
   richtung: 'Aktuelle zuständige Kartierung/HHI-Berichtigung und eindeutige Objektzuordnung für Vinjole; umgesetzter Budava-Konzessions-/Zuchtplan und zulässige freie Ankerflächen erforderlich. Umweltbescheid ersetzt keine Standortgenehmigung oder Ausführungsmeldung. Stand 24.12.2026 (Q3.2): keine aktuelle HHI-Berichtigung zu Vinjole und kein umgesetzter Budava-Zuchtplan in höchstens 4 Seiten gefunden. Bleibt offen (blockierend, Sicherheitsbezug).'
   status: offen
+  quelle: '27.12.2026: Vinjole geklärt (HHI 12/2006 und Pub. 132 meinen dasselbe Riff, Planungswert 0,3 m). Budava: Höchstgeschwindigkeit 5 kn belegt; umgesetzte Zuchtgrenzen und zulässige Ankerflächen nicht gefunden; bleibt offen, nur noch wegen Budava.'
 - id: b-010
   abschnitt: sec-01-04-rt-crna-punta-bis-rabac
   art: fakt
