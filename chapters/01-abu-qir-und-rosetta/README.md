@@ -5,8 +5,8 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Abu Qir und seine vorgelagerten Gefahren | `revision` |
-| 1.2 | Rosetta-Mündung und Deltaküste | `revision` |
+| 1.2 | Rosetta-Mündung und Deltaküste | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
