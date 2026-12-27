@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Tartus und Arwad | `revision` |
-| 1.2 | Betreiberwechsel und heutige Nutzbarkeit | `revision` |
+| 1.2 | Betreiberwechsel und heutige Nutzbarkeit | `approved` |
 
 ## Kapitelstatus
 

@@ -2,11 +2,11 @@
 id: sec-01-02-betreiberwechsel-und-heutige-nutzbarkeit
 number: '1.2'
 title: Betreiberwechsel und heutige Nutzbarkeit
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 # 1.2 Betreiberwechsel und heutige Nutzbarkeit
 
