@@ -22,11 +22,13 @@ Niedrige Halbinsel mit kleinem, versandetem Hafen und vorgelagerter Inselkette; 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst und nach Orten gegliedert. Belege: Pub. 132 (2020) Abschn. 3.12, S. 54–55. Abgleich mit NGA Pub. 132, 17. Aufl. 2026 (`src-nga-pub132-2026`), Abschn. 3.12: keine yachtrelevante Abweichung. Sperrzone, Hafenzeiten und UNIFIL-Regeln nach NGA Pub. 140, 18. Aufl. 2025, Lebanon, PDF-S. 419–420 (`src-nga-pub140-2025`). Feuer Pub. 113 (Nov. 2025) Nr. 21188, 21192, 21196, 21200 (bei 21200 ist die Länge im Verzeichnis offensichtlich verschrieben). Sondergenehmigung für Tyros nach Seglerbericht 2022/23 (`src-web-noonsite-lebanon`). Reisewarnung FCDO (`src-fcdo-lebanon-regional-2026`), Abruf 04.12.2026. Keine Freigabe.
 
+**Faktennachprüfung 27.12.2026:** Lage nach FCDO Lebanon, Abruf 27.12.2026. NAVAREA-III-Liste und UNIFIL-Seewege nicht abgeglichen.
+
 ## Manuskript
 
 Libanons Küstenmeer reicht 12 sm hinaus. Wer libanesische Hoheitsgewässer befahren will, braucht vorher eine Erlaubnis der Maritime Chamber, die ein Agent 36 bis 24 Stunden vor der Ankunft einholt. Vor der Küste überwacht der Marineverband der UN-Truppe UNIFIL den Verkehr; Fahrzeuge müssen auf Anrufe von UN-Kriegsschiffen antworten und sich kontrollieren lassen. Die Häfen Tripoli, Sidon und Tyros werden auf festgelegten Seewegen angesteuert: aus 12 sm Abstand auf Kurs 090° bis 3 sm vor den Hafen, mit Meldung an die Militärbehörden auf UKW-Kanal 16 bei 12 und bei 6 sm; ausgelaufen wird umgekehrt auf Kurs 270°. Tripoli, Sidon und Tyros sind nur zwischen 05:00 und 20:00 Uhr geöffnet, und auch Fahrten zwischen den Häfen sind auf diese Zeit beschränkt.
 
-Zwischen 33°06′N und 33°15′N, von der israelischen Grenze bis kurz vor Tyros, ist die Küste innerhalb von 3 sm für die Schifffahrt gesperrt. Die britische Reiseinformation rät von Reisen in den Süden des Landes ab und beschreibt fortbestehende Spannungen und eine UN-Präsenz südlich des Litani.
+Zwischen 33°06′N und 33°15′N, von der israelischen Grenze bis kurz vor Tyros, ist die Küste innerhalb von 3 sm für die Schifffahrt gesperrt. Die britische Reiseinformation rät von Reisen in den Süden des Landes ab und beschreibt fortbestehende Spannungen und eine UN-Präsenz südlich des Litani. Eine im Juni 2026 verkündete Waffenruhe hat die Kämpfe und Luftangriffe nicht beendet; israelische Truppen stehen weiter im Süden (Stand 12/2026).
 
 ### Tyros
 
