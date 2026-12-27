@@ -163,7 +163,7 @@
       "chapters_total": 4,
       "chapters_approved": 1,
       "sections_total": 9,
-      "sections_approved": 5,
+      "sections_approved": 6,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -173,12 +173,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 3088,
+        "words": 3159,
         "sections": {
           "total": 9,
           "open": 0,
           "written": 9,
-          "approved": 5
+          "approved": 6
         },
         "history": [
           {
@@ -230,20 +230,23 @@
               "written": 9,
               "approved": 5
             }
+          },
+          {
+            "date": "2026-12-27",
+            "words": 3159,
+            "sections": {
+              "total": 9,
+              "open": 0,
+              "written": 9,
+              "approved": 6
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-26T18:17:51+01:00",
-      "last_commit": "Merge pull request #4388 from chillyconcane/claude/project-thread-i028sb-a2-close",
+      "updated_at": "2026-12-27T16:32:54+01:00",
+      "last_commit": "Merge pull request #4565 from chillyconcane/claude/project-thread-g0mdik",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -354,7 +357,7 @@
       "chapters_total": 4,
       "chapters_approved": 1,
       "sections_total": 8,
-      "sections_approved": 4,
+      "sections_approved": 5,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -364,12 +367,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2763,
+        "words": 2921,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 4
+          "approved": 5
         },
         "history": [
           {
@@ -421,13 +424,23 @@
               "written": 8,
               "approved": 4
             }
+          },
+          {
+            "date": "2026-12-27",
+            "words": 2921,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 5
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T18:17:55+01:00",
-      "last_commit": "Merge pull request #4390 from chillyconcane/claude/project-thread-i028sb-a4-close",
+      "updated_at": "2026-12-27T16:41:59+01:00",
+      "last_commit": "Merge pull request #4569 from chillyconcane/claude/project-thread-g0mdik",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -446,7 +459,7 @@
       "chapters_total": 4,
       "chapters_approved": 1,
       "sections_total": 8,
-      "sections_approved": 4,
+      "sections_approved": 5,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -456,12 +469,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2781,
+        "words": 2920,
         "sections": {
           "total": 8,
           "open": 0,
           "written": 8,
-          "approved": 4
+          "approved": 5
         },
         "history": [
           {
@@ -513,13 +526,23 @@
               "written": 8,
               "approved": 4
             }
+          },
+          {
+            "date": "2026-12-27",
+            "words": 2920,
+            "sections": {
+              "total": 8,
+              "open": 0,
+              "written": 8,
+              "approved": 5
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T18:25:13+01:00",
-      "last_commit": "Merge pull request #4391 from chillyconcane/claude/project-thread-i028sb-a5-close",
+      "updated_at": "2026-12-27T16:46:10+01:00",
+      "last_commit": "Merge pull request #4572 from chillyconcane/claude/project-thread-g0mdik",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -536,9 +559,9 @@
       "work_branch": "ghostwriter/buch/revier-aegypten-und-levante-nildelta-und-port-said",
       "author": "",
       "chapters_total": 3,
-      "chapters_approved": 1,
+      "chapters_approved": 2,
       "sections_total": 6,
-      "sections_approved": 4,
+      "sections_approved": 5,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -548,12 +571,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 2539,
+        "words": 2566,
         "sections": {
           "total": 6,
           "open": 0,
           "written": 6,
-          "approved": 4
+          "approved": 5
         },
         "history": [
           {
@@ -605,13 +628,23 @@
               "written": 6,
               "approved": 4
             }
+          },
+          {
+            "date": "2026-12-27",
+            "words": 2566,
+            "sections": {
+              "total": 6,
+              "open": 0,
+              "written": 6,
+              "approved": 5
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-26T18:31:04+01:00",
-      "last_commit": "Merge pull request #4389 from chillyconcane/claude/project-thread-i028sb-a3-close",
+      "updated_at": "2026-12-27T16:37:42+01:00",
+      "last_commit": "Merge pull request #4568 from chillyconcane/claude/project-thread-g0mdik",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -702,6 +735,13 @@
         "goals": {}
       },
       "pending": 0,
+      "open_pulls": {
+        "total": 1,
+        "changes": 0,
+        "chat": 0,
+        "claude": 1,
+        "other": 0
+      },
       "updated_at": "2026-12-26T18:31:46+01:00",
       "last_commit": "Merge pull request #4392 from chillyconcane/claude/project-thread-i028sb-a6-close",
       "editions": [],
@@ -16261,9 +16301,9 @@
       "work_branch": "ghostwriter/buch/test-kvarner",
       "author": "Peter Löffler",
       "chapters_total": 9,
-      "chapters_approved": 0,
+      "chapters_approved": 7,
       "sections_total": 42,
-      "sections_approved": 0,
+      "sections_approved": 40,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -16273,12 +16313,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 8800,
+        "words": 10376,
         "sections": {
           "total": 42,
           "open": 0,
           "written": 42,
-          "approved": 0
+          "approved": 40
         },
         "history": [
           {
@@ -16360,20 +16400,23 @@
               "written": 42,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-27",
+            "words": 10376,
+            "sections": {
+              "total": 42,
+              "open": 0,
+              "written": 42,
+              "approved": 40
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-26T17:32:42+01:00",
-      "last_commit": "Merge pull request #4243 from chillyconcane/claude/project-thread-t44lxv-kvarner",
+      "updated_at": "2026-12-27T16:46:02+01:00",
+      "last_commit": "Merge pull request #4571 from chillyconcane/claude/project-thread-l3o1sy-kvarner",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -16512,9 +16555,9 @@
       "work_branch": "ghostwriter/buch/test-norddalmatien",
       "author": "Peter Löffler",
       "chapters_total": 10,
-      "chapters_approved": 0,
+      "chapters_approved": 9,
       "sections_total": 43,
-      "sections_approved": 0,
+      "sections_approved": 42,
       "cost": {
         "amount": null,
         "estimated": false,
@@ -16524,12 +16567,12 @@
       "migration_pending": false,
       "auto_merge": false,
       "progress": {
-        "words": 13053,
+        "words": 13066,
         "sections": {
           "total": 43,
           "open": 0,
           "written": 43,
-          "approved": 0
+          "approved": 42
         },
         "history": [
           {
@@ -16651,20 +16694,23 @@
               "written": 43,
               "approved": 0
             }
+          },
+          {
+            "date": "2026-12-27",
+            "words": 13066,
+            "sections": {
+              "total": 43,
+              "open": 0,
+              "written": 43,
+              "approved": 42
+            }
           }
         ],
         "goals": {}
       },
       "pending": 0,
-      "open_pulls": {
-        "total": 1,
-        "changes": 0,
-        "chat": 0,
-        "claude": 1,
-        "other": 0
-      },
-      "updated_at": "2026-12-26T17:32:44+01:00",
-      "last_commit": "Merge pull request #4245 from chillyconcane/claude/project-thread-t44lxv-norddalmatien",
+      "updated_at": "2026-12-27T16:45:59+01:00",
+      "last_commit": "Merge pull request #4570 from chillyconcane/claude/project-thread-l3o1sy-norddalmatien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
