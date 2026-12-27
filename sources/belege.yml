@@ -224,3 +224,9 @@ belege:
   certainty: confirmed
   sections:
   - sec-04-02-hafen-und-aeussere-reede
+- id: bel-0036
+  src: src-atcl-acces-liban
+  claim: 'Anlaufverfahren, Unterlagen und Gebühren für Yachten in Jounieh'
+  certainty: likely
+  sections:
+  - sec-03-01-ueberblick

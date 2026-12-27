@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Tyros und die südliche Küste | `revision` |
-| 1.2 | Sidon und Zahrani | `revision` |
+| 1.2 | Sidon und Zahrani | `approved` |
 
 ## Kapitelstatus
 

@@ -116,3 +116,17 @@ references:
   gw:
     kind: book
     license: US-Regierungswerk; keine Copyright-Beanspruchung nach Titelblatt
+- id: src-atcl-acces-liban
+  type: webpage
+  title: 'Accès au Liban'
+  author:
+  - literal: 'Automobile et Touring Club du Liban'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 27
+  URL: 'https://atcl.org/maritime/acces-au-liban/'
+  note: 'Betreiberseite der ATCL Marina Jounieh, undatiert.'
+  gw:
+    kind: web
