@@ -24,6 +24,8 @@ Dünenküste mit Kliffen und den Orten Khan Yunis und Gaza; die Seezone vor Gaza
 
 **Geringe Befunde 23.12.2026:** Positionen von Gaza (31°30′N 34°28′E), Kap Karmel (32°50′N 34°58′E) und Rosch haNikra (33°06′N 35°06′E) aus Pub. 132 (2026) ins Ortsregister übernommen; b-005 bleibt für Marina Aschdod und Nahariyya offen. Keine Freigabe.
 
+**Faktennachprüfung 27.12.2026:** Sperranordnung nach Mitteilung 112/2026 (Text der Schifffahrtsverwaltung), Vorgänger 104/2026, 100/2026, 095/2026; Abruf 27.12.2026. Gebiete K, L, M aus Pub. 140 nicht mit aktuellen Nachrichten abgeglichen.
+
 ## Manuskript
 
 Vor der ganzen Küste Israels und Gazas liegen Schieß-, Sicherheits- und Sperrgebiete, deren Regeln die Fahrt teilweise oder ganz beschränken; ihre Grenzen zeigt die Seekarte. Wer sich einem solchen Gebiet nähert, ruft die israelische Marine auf UKW-Kanal 16 und folgt ihren Anweisungen.
@@ -35,3 +37,5 @@ Bei Tall Rafah verläuft die Grenze zwischen Ägypten und dem Gazastreifen. Die 
 Die Stadt Gaza liegt 2 sm landeinwärts hinter 31 bis 46 m hohen Wanderdünen. Zwei Minarette sind gelegentlich zwischen den Dünen zu erkennen, ein auffälliges Grabmal steht auf einem flachen, deutlich höheren Hügel 1 sm südöstlich der Stadt. Vor der Stadt soll eine Pier hinter einem Wellenbrecher liegen. Der Strom ist meist schwach und wechselnd; während und nach Weststürmen im Frühjahr setzt er mit bis zu 0,5 kn nach Nord.
 
 Für fremde Schiffe ist die Seezone vor dem Gazastreifen gesperrt. Sie reicht nach der Vereinbarung zwischen Israel und der Palästinensischen Autonomiebehörde 20 sm seewärts, und die israelische Marine setzt dort eine Seeblockade durch. Wer sich nähert, hält Funkkontakt mit der Marine auf UKW-Kanal 16 und muss mit Kontrolle und Durchsuchung rechnen. Die britische Reiseinformation rät von Reisen nach Gaza ab und beschreibt die Lage in Israel und den Grenzräumen als konfliktbelastet. Einen Hafen, den eine Yacht hier anlaufen könnte, gibt es nicht; die Küste vor Gaza ist weiträumig zu umfahren.
+
+Zusätzlich sperrt die israelische Marine drei Flächen von Aschkelon bis zur Grenze des Gazastreifens für alle Fahrzeuge unter 24 m Länge, Yachten eingeschlossen; Einfahrt nur mit vorheriger Genehmigung. Die Anordnung wird laufend verlängert, die hier belegte gilt vom 21. Oktober 2026 bis 1. Januar 2027. Die geltende Fassung steht in den Mitteilungen an Seefahrer der israelischen Schifffahrts- und Hafenverwaltung.
