@@ -2,11 +2,11 @@
 id: sec-03-04-premuda-und-skarda
 number: '3.4'
 title: Premuda und Škarda
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 3.4 Premuda und Škarda

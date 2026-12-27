@@ -2,11 +2,11 @@
 id: sec-04-01-zadarski-kanal-und-ansteuerung
 number: '4.1'
 title: Zadarski kanal und Ansteuerung
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 4.1 Zadarski kanal und Ansteuerung

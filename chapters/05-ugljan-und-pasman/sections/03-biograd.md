@@ -2,11 +2,11 @@
 id: sec-05-03-biograd
 number: '5.3'
 title: Biograd und Tkon
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 5.3 Biograd und Tkon

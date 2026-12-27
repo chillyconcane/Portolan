@@ -2,11 +2,11 @@
 id: sec-06-03-prolaz-maknare
 number: '6.3'
 title: Prolaz Maknare
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 6.3 Prolaz Maknare

@@ -2,11 +2,11 @@
 id: sec-07-02-kornat-und-prolaz-proversa
 number: "7.2"
 title: Kornat und Prolaz Proversa
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.2 Kornat und Prolaz Proversa

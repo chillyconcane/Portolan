@@ -2,11 +2,11 @@
 id: sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
 number: '2.2'
 title: Ljubačka vrata und Ninsko-Ljubački kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.2 Ljubačka vrata und Ninsko-Ljubački kanal
