@@ -12,14 +12,14 @@ Insel Cres, Küstenform, Gebirge, Binnensee und Orientierung. Cres-Stadt und ACI
 
 | Nummer | Abschnitt | Status |
 |---|---|---|
-| 6.1 | Überblick | `revision` |
-| 6.2 | Cres-Stadt | `revision` |
-| 6.3 | Westküste im Kvarner | `revision` |
-| 6.4 | Ostküste im Kvarnerić | `revision` |
+| 6.1 | Überblick | `approved` |
+| 6.2 | Cres-Stadt | `approved` |
+| 6.3 | Westküste im Kvarner | `approved` |
+| 6.4 | Ostküste im Kvarnerić | `approved` |
 
 ## Kapitelstatus
 
-`in_progress`
+`approved`
 
 ## Kapitelzusammenführung
 

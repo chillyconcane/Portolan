@@ -2,11 +2,11 @@
 id: sec-07-05-unijski-kanal
 number: '7.5'
 title: Unijski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 7.5 Unijski kanal

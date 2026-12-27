@@ -113,7 +113,7 @@ structure:
     public: true
     title: Opatija und Rijeka
     path: chapters/02-opatija-und-rijeka
-    status: in_progress
+    status: approved
     sections:
     - id: sec-02-01-rijecki-zaljev-und-seine-zufahrten
       public: false
@@ -139,7 +139,7 @@ structure:
     public: true
     title: 'Krk: der Norden'
     path: chapters/03-krk-der-norden
-    status: in_progress
+    status: approved
     sections:
     - id: sec-03-01-ueberblick
       public: false
@@ -165,7 +165,7 @@ structure:
     public: true
     title: 'Krk: der Süden'
     path: chapters/04-krk-der-sueden
-    status: in_progress
+    status: approved
     sections:
     - id: sec-04-01-krk-stadt-und-krcki-zaljev
       public: false
@@ -191,7 +191,7 @@ structure:
     public: true
     title: Vinodolski kanal
     path: chapters/05-vinodolski-kanal
-    status: in_progress
+    status: approved
     sections:
     - id: sec-05-01-vinodolski-kanal
       public: false
@@ -209,7 +209,7 @@ structure:
     public: true
     title: Cres
     path: chapters/06-cres
-    status: in_progress
+    status: approved
     sections:
     - id: sec-06-01-ueberblick
       public: false
@@ -261,7 +261,7 @@ structure:
     public: true
     title: Rab
     path: chapters/08-rab
-    status: in_progress
+    status: approved
     sections:
     - id: sec-08-01-ueberblick
       public: false
@@ -287,7 +287,7 @@ structure:
     public: true
     title: Senj und der nördliche Velebitkanal
     path: chapters/09-senj-und-der-noerdliche-velebitkanal
-    status: in_progress
+    status: approved
     sections:
     - id: sec-09-01-noerdlicher-velebitski-kanal
       public: false

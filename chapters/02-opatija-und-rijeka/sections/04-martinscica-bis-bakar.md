@@ -2,11 +2,11 @@
 id: sec-02-04-martinscica-bis-bakar
 number: '2.4'
 title: Martinšćica bis Bakar
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 2.4 Martinšćica bis Bakar
