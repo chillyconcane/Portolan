@@ -735,3 +735,72 @@ checks:
     sec-09-03-sibenik: sha256:6df9977f552628ab
   report: editorial/sprachlektorat-schlusskorrektur-norddalmatien-2026-12-24.md
   notes: 0
+- id: pr-026
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  - sec-02-04-novsko-zdrilo
+  - sec-04-02-zadar
+  - sec-05-02-pasmanski-kanal
+  - sec-08-03-pirovacki-zaljev
+  date: '2026-12-27'
+  result: passed
+  time: '15:27'
+  commit: 02a503e1c9b31864b2fc17cded0ed4c45b789764
+  digests:
+    sec-01-01-ueberblick: sha256:6cacd0fdbed1db26
+    sec-01-02-paski-zaljev-und-pag-stadt: sha256:72a75b5697dfcd0e
+    sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal: sha256:957b1d814a267a76
+    sec-02-04-novsko-zdrilo: sha256:48e0f9efb63e6405
+    sec-04-02-zadar: sha256:4f26f4f13ddb7711
+    sec-05-02-pasmanski-kanal: sha256:1bdc2774777ff58a
+    sec-08-03-pirovacki-zaljev: sha256:ea7c2dc9d59a587e
+  report: editorial/abschluss-norddalmatien-2026-12-27.md
+- id: pr-027
+  kind: language
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  - sec-02-04-novsko-zdrilo
+  - sec-04-02-zadar
+  - sec-05-02-pasmanski-kanal
+  - sec-08-03-pirovacki-zaljev
+  date: '2026-12-27'
+  result: passed
+  time: '15:27'
+  commit: 02a503e1c9b31864b2fc17cded0ed4c45b789764
+  digests:
+    sec-01-01-ueberblick: sha256:6cacd0fdbed1db26
+    sec-01-02-paski-zaljev-und-pag-stadt: sha256:72a75b5697dfcd0e
+    sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal: sha256:957b1d814a267a76
+    sec-02-04-novsko-zdrilo: sha256:48e0f9efb63e6405
+    sec-04-02-zadar: sha256:4f26f4f13ddb7711
+    sec-05-02-pasmanski-kanal: sha256:1bdc2774777ff58a
+    sec-08-03-pirovacki-zaljev: sha256:ea7c2dc9d59a587e
+  report: editorial/abschluss-norddalmatien-2026-12-27.md
+- id: pr-028
+  kind: proofreading
+  scope:
+  - sec-01-01-ueberblick
+  - sec-01-02-paski-zaljev-und-pag-stadt
+  - sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal
+  - sec-02-04-novsko-zdrilo
+  - sec-04-02-zadar
+  - sec-05-02-pasmanski-kanal
+  - sec-08-03-pirovacki-zaljev
+  date: '2026-12-27'
+  result: passed
+  time: '15:27'
+  commit: 02a503e1c9b31864b2fc17cded0ed4c45b789764
+  digests:
+    sec-01-01-ueberblick: sha256:6cacd0fdbed1db26
+    sec-01-02-paski-zaljev-und-pag-stadt: sha256:72a75b5697dfcd0e
+    sec-02-02-ljubacka-vrata-und-ninsko-ljubacki-kanal: sha256:957b1d814a267a76
+    sec-02-04-novsko-zdrilo: sha256:48e0f9efb63e6405
+    sec-04-02-zadar: sha256:4f26f4f13ddb7711
+    sec-05-02-pasmanski-kanal: sha256:1bdc2774777ff58a
+    sec-08-03-pirovacki-zaljev: sha256:ea7c2dc9d59a587e
+  report: editorial/abschluss-norddalmatien-2026-12-27.md
