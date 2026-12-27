@@ -80,3 +80,31 @@ references:
       - 15
   gw:
     kind: web
+- id: src-youm7-matruh-2026
+  type: webpage
+  title: 'Ministerpräsident verfolgt den Ausbau des Osthafens von Marsa Matruh (arabisch)'
+  author:
+  - literal: 'Youm7'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 27
+  URL: 'https://www.youm7.com/story/2026/8/9/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%85%D8%B1%D8%B3%D9%8A-%D9%85%D8%B7%D8%B1%D9%88%D8%AD/7508058'
+  note: 'Pressebericht vom 09.08.2026.'
+  gw:
+    kind: web
+- id: src-fcdo-egypt-regional-2026
+  type: webpage
+  title: 'Egypt travel advice: Regional risks'
+  author:
+  - literal: 'Foreign, Commonwealth & Development Office'
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 27
+  URL: 'https://www.gov.uk/foreign-travel-advice/egypt/regional-risks'
+  note: 'Reisehinweise der britischen Regierung.'
+  gw:
+    kind: web

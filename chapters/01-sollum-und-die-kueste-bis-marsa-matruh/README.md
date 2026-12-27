@@ -5,7 +5,7 @@
 | Nummer | Abschnitt | Status |
 |---|---|---|
 | 1.1 | Golf von Sollum und Sidi Barrani | `revision` |
-| 1.2 | Küste bis Marsa Matruh | `revision` |
+| 1.2 | Küste bis Marsa Matruh | `approved` |
 
 ## Kapitelstatus
 
