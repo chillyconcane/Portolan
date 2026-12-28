@@ -267,6 +267,9 @@ def check_project(project_dir):
     if (base / 'assistant.yml').is_file():   # Assistenten-Profil und persönlicher Skill (#136)
         import assistant
         errors += [f'{base}/{e}' for e in assistant.check(base)]
+    if (base / 'buchmetadaten.yml').is_file():   # Buchmetadaten getrennt erfasst (#1016)
+        import book_metadata
+        errors += [f'{base}/buchmetadaten.yml: {e}' for e in book_metadata.problems(base)]
     if (base / 'profil').is_dir():   # persönliche Designvorgabe je Login (#1448)
         for path in sorted((base / 'profil').glob('*.yml')):
             if not re.fullmatch(r'[a-z0-9-]+', path.stem):
@@ -655,9 +658,10 @@ def check_project(project_dir):
             errs = schema_errors(APPROVALS, data, approvals_path)
             errors += errs
             if not errs:
-                # Entfernte bzw. zusammengelegte Abschnitte (#293): ihre Protokolleinträge bleiben gültig.
+                # Entfernte bzw. zusammengelegte Abschnitte und entfernte Kapitel (#293, #948): ihre Protokolleinträge bleiben gültig.
                 retired = {r['id'] for r in (config['structure'].get('retired') or [])}
-                known_by_kind = {'chapter': (chapter_ids, 'Kapitel'), 'section': (section_ids | retired, 'Abschnitt'),
+                retired_chapters = {i for i in retired if i.startswith('ch-')}
+                known_by_kind = {'chapter': (chapter_ids | retired_chapters, 'Kapitel'), 'section': (section_ids | retired, 'Abschnitt'),
                                  'matter': (matter_ids, 'Teil des Vor-/Nachspanns'),
                                  'writing': (section_ids | matter_ids | retired, 'Abschnitt bzw. Teil'),
                                  'image': (image_ids, 'Bild'),

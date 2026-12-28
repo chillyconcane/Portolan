@@ -2,11 +2,11 @@
 id: sec-10-03-medulinski-zaljev
 number: '10.3'
 title: Medulinski zaljev
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 10.3 Medulinski zaljev
@@ -43,17 +43,17 @@ Schutzgebiets- und Konzessionsgrenzen sowie Hindernisse am Grund können das Ank
 
 ### Medulinski zaljev – Zufahrt
 
-Die Zufahrt zur Marina Pomer führt östlich an Fenera vorbei und zwischen den Inselchen Ceja und Bodulaš hindurch. Feuer stehen auf Rt Munat am Westufer der Bucht und auf der Südwestseite von Bodulaš. Ältere Revierangaben raten, sich näher an Ceja zu halten und nachts nur einem Feuer zu folgen. Gesicherte Tiefen für diesen Weg fehlen; nur nach aktueller Seekarte ansteuern.
+Die Zufahrt zur Marina Pomer führt östlich an Fenera vorbei und zwischen den Inselchen Ceja und Bodulaš hindurch. Feuer stehen auf Rt Munat am Westufer der Bucht und auf der Südwestseite von Bodulaš. Ältere Revierangaben raten, sich näher an Ceja zu halten und nachts nur einem Feuer zu folgen. Tiefen für diesen Weg sind nicht belegt (Stand 12/2026); nur nach aktueller Seekarte ansteuern.
 
 ### ACI Marina Pomer
 
-- ACI Marina Pomer im innersten Nordwestteil der Bucht, etwa 10 km von Pula: rund 290 Plätze, Tiefgang bis 3,5 m, UKW 17. Hinter dem Wellenbrecher liegt man ruhig; die Plätze direkt am Wellenbrecher werden bei starkem Nordwind unruhig.
+Die ACI Marina Pomer liegt im innersten Nordwestteil der Bucht, etwa 10 km von Pula, und hat rund 290 Plätze für Tiefgang bis 3,5 m, UKW 17. Hinter dem Wellenbrecher liegt man ruhig; die Plätze direkt am Wellenbrecher werden bei starkem Nordwind unruhig.
 
 Freie Plätze und Tiefe vor dem Anlaufen bei der Marina erfragen.
 
 ### Marina Porto Volme
 
-Die Marina Porto Volme liegt im Gebiet Banjole/Volme an der Bucht Soline, nicht im inneren Medulinski zaljev; sie ist nicht mit der Marina Pomer zu verwechseln. Zufahrt und Betriebsdaten sind ungeklärt; vor dem Anlaufen beim Betreiber erfragen.
+Die Marina Porto Volme liegt im Gebiet Banjole/Volme an der Bucht Soline, nicht im inneren Medulinski zaljev; sie ist nicht mit der Marina Pomer zu verwechseln. Zufahrt und Betriebsdaten sind nicht belegt (Stand 12/2026); vor dem Anlaufen beim Betreiber erfragen.
 
 ### Medulinski zaljev – Hafenbehörde
 

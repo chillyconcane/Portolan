@@ -2,11 +2,11 @@
 id: sec-08-02-fazanski-kanal
 number: '8.2'
 title: Fažanski kanal
-status: revision
+status: approved
 fact_check: requested
 approvals:
   writing: true
-  section: false
+  section: true
 ---
 
 # 8.2 Fažanski kanal
@@ -49,8 +49,8 @@ Kozada ist 9 m hoch und von einem schmalen Riff umgeben; an ihrer Nordostseite l
 
 ### Fažanski kanal – Durchfahrt und Sperrgebiete
 
-Nach der Ordnung des Nationalparks Brijuni (Pravilnik NN 75/2000, Art. 58) ist das Fahren in den Gewässern des Parks nur mit Erlaubnis der Parkverwaltung zulässig. Die Ordnung nennt eine Ausnahme: unschädliche Durchfahrt ohne Anhalten ist erlaubt zwischen der Küste von Sveti Jerolim und der Leuchttonne an Rt Rankun sowie durch einen Teil des Wassers zwischen Sveti Jerolim und Kozada. Wer ohne Erlaubnis im Park angetroffen wird, muss die Gewässer verlassen oder die Erlaubnis einholen (Art. 61). Ob und in welchem räumlichen Umfang die Parkgrenzen und diese Regeln heute gelten, ist nicht abschließend geklärt; die Ordnung stammt aus dem Jahr 2000, spätere Änderungen wurden nicht geprüft. Pub. 131 (2025) nennt die Durchfahrt für alle Fahrzeuge ohne vorherige Erlaubnis verboten; in der Nordeinfahrt üben häufig U-Boote. Der Kanal gehört zum Manövriersektor des kroatischen Verkehrsdienstes, Rufname „Pula Traffic“, UKW 9 (Pub. 131, 2025; Meldung vor dem Einlaufen nach Pula siehe 9.3). Mehrere Seekabel und Leitungen queren den südlichen und mittleren Kanal.
+Nach der Ordnung des Nationalparks Brijuni (Pravilnik NN 75/2000, Art. 58) ist das Fahren in den Gewässern des Parks nur mit Erlaubnis der Parkverwaltung zulässig. Die Ordnung nennt eine Ausnahme: unschädliche Durchfahrt ohne Anhalten ist erlaubt zwischen der Küste von Sveti Jerolim und der Leuchttonne an Rt Rankun sowie durch einen Teil des Wassers zwischen Sveti Jerolim und Kozada. Wer ohne Erlaubnis im Park angetroffen wird, muss die Gewässer verlassen oder die Erlaubnis einholen (Art. 61). Ob die Parkgrenzen und diese Regeln heute so gelten, ist nicht belegt (Stand 12/2026); die Ordnung stammt aus dem Jahr 2000. Pub. 131 (2025) nennt die Durchfahrt für alle Fahrzeuge ohne vorherige Erlaubnis verboten; in der Nordeinfahrt üben häufig U-Boote. Der Kanal gehört zum Manövriersektor des kroatischen Verkehrsdienstes, Rufname „Pula Traffic“, UKW 9 (Pub. 131, 2025; Meldung vor dem Einlaufen nach Pula siehe 9.3). Mehrere Seekabel und Leitungen queren den südlichen und mittleren Kanal.
 
 ### Fažanski kanal – Angaben des Nationalparks
 
-Nach den Angaben der Parkverwaltung (np-brijuni.hr, Naturschutzgesetz, NN 80/2013) sind Fahren, Ankern und Festmachen im Park nur an dafür vorgesehenen Stellen erlaubt; Tauchen und Fischen sind verboten. Vorübergehendes Festmachen ist nach der älteren Parkordnung nur an eigens bezeichneten Liegestellen erlaubt (Art. 59). Für Sveti Jerolim ist Anlegen und Fahren im Wasser um die Insel für Boote mit geringem Tiefgang gegen Gebühr erlaubt, an Kozada (Kotež) ohne Gebühr (Art. 58). Ankern im Kanal selbst regelt die Ordnung nicht ausdrücklich; touristische Angaben, die freies Ankern nennen, lösen den Widerspruch zu den Durchfahrtsbeschränkungen nicht auf. Eine fehlende Verbotsnennung ist keine Erlaubnis. Vor einer Passage oder einem Landgang die Zustimmung und den zulässigen Weg bei den zuständigen Stellen klären; hier wird keine freie Durchfahrt oder Ankererlaubnis zugesichert.
+Nach den Angaben der Parkverwaltung (np-brijuni.hr, Naturschutzgesetz, NN 80/2013) sind Fahren, Ankern und Festmachen im Park nur an dafür vorgesehenen Stellen erlaubt; Tauchen und Fischen sind verboten. Vorübergehendes Festmachen ist nach der älteren Parkordnung nur an eigens bezeichneten Liegestellen erlaubt (Art. 59). Für Sveti Jerolim ist Anlegen und Fahren im Wasser um die Insel für Boote mit geringem Tiefgang gegen Gebühr erlaubt, an Kozada (Kotež) ohne Gebühr (Art. 58). Ankern im Kanal selbst regelt die Ordnung nicht ausdrücklich; touristische Angaben nennen freies Ankern, die Durchfahrtsbeschränkungen sprechen dagegen. Vor einer Passage oder einem Landgang die Zustimmung und den zulässigen Weg bei der Parkverwaltung klären.
