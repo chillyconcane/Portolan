@@ -16149,7 +16149,7 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
       "open_pulls": {
         "total": 1,
         "changes": 0,
