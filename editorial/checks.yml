@@ -3451,3 +3451,16 @@ checks:
   report: editorial/nachpruefung-band-1-2026-12-23.md
   note: Otranto-Satz ändert die Gliederung nicht.
   notes: 0
+- id: pr-239
+  kind: structure
+  scope:
+  - sec-02-01-bora
+  date: '2026-12-28'
+  result: passed_with_notes
+  time: 05:05
+  commit: 299ee882b695012cf7ebc720ec64228bbb68c7db
+  digests:
+    sec-02-01-bora: sha256:e62cec13cabe1eeb
+  report: editorial/strukturlektorat-abschnitt-1-1-2026-12-28.md
+  note: Wiederholung nach sprachlicher Änderung vom 23.12.2026; Ausführlichkeit ausreichend. Vier Hinweise b-001 bis b-004 offen.
+  notes: 4
