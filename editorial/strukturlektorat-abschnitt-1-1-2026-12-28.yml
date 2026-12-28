@@ -1,0 +1,44 @@
+bericht: editorial/strukturlektorat-abschnitt-1-1-2026-12-28.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-bora
+  absatz: 5
+  art: aufbau
+  schweregrad: gering
+  befund: Der zweite Unterabschnitt setzt mit der Entstehung ein, nachdem der erste
+    bei der Wirkung geendet hat; der Übergang von der Wirkung zur Wetterlage fehlt.
+  richtung: Verbindenden Satz am Ende des ersten oder zu Beginn des zweiten Unterabschnitts
+    ergänzen; reine Verknüpfung, kein neuer Sachverhalt.
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-bora
+  absatz: 4
+  art: aufbau
+  schweregrad: gering
+  befund: Der Planungsabsatz „Die Bora ist an beiden Seiten der Adria zu spüren …“
+    bringt keine ortsspezifische Angabe, nimmt die Planungshinweise des letzten Unterabschnitts
+    vorweg und unterbricht die Gedanken zu Böenspitzen und Anlaufweg.
+  richtung: Auf einen Satz kürzen oder in „Vorzeichen und Törnplanung“ verschieben.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-bora
+  absatz: 13
+  art: wiederholung
+  schweregrad: gering
+  befund: Die Warnung, dass ein geschützt wirkender Liegeplatz die Gefahr nicht aufhebt,
+    steht in 1.1 und in 1.4 (sec-02-04-gewitter, „Ankerplatz und Liegeplatz“).
+  richtung: Warnung an einer Stelle ausführen, an der anderen mit Verweis darauf verweisen;
+    Wahl der Stelle beim Autor.
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-bora
+  absatz: 4
+  art: fakt
+  schweregrad: gering
+  befund: Der Abschnitt nennt Einzelorte und Messwerte, aber keine räumliche Verteilung
+    der Bora über das Revier; für die Törnplanung ist sie neben der Jahreszeit wesentlich.
+  richtung: Eine belegte Angabe zur Verteilung ergänzen, wenn eine tragende Fundstelle
+    vorliegt.
+  frage: Soll die räumliche Verteilung aufgenommen werden? Die ausgewerteten Stellen
+    tragen sie nicht erkennbar; dafür wäre eine gezielte Nachrecherche nötig.
+  status: offen
