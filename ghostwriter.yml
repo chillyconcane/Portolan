@@ -338,4 +338,8 @@ cover:
   image_mode: finished
 plugins:
   erinnerung: {}
-  guide: {}
+  guide:
+    profile: revier
+    season: ganzjährig
+    bildhinweis: true
+    network: true
