@@ -16151,11 +16151,11 @@
       },
       "pending": 1,
       "open_pulls": {
-        "total": 1,
+        "total": 2,
         "changes": 0,
         "chat": 0,
         "claude": 0,
-        "other": 1
+        "other": 2
       },
       "updated_at": "2026-12-26T18:21:49+01:00",
       "last_commit": "Merge pull request #4382 from chillyconcane/claude/project-thread-t44lxv-close-golf-von-triest-slowenien-und-westistrien",
