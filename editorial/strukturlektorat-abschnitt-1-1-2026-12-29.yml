@@ -1,0 +1,32 @@
+bericht: editorial/strukturlektorat-abschnitt-1-1-2026-12-29.md
+befunde:
+- id: b-001
+  abschnitt: sec-01-01-ueberblick
+  absatz: 1
+  schweregrad: gering
+  art: aufbau
+  befund: 'Die Entfernung mit Richtung steht ohne Bezugswort hinter zwei Punkten („zwischen Grado und Rt Gornja Savudrija, 11,5 sm SSO“). Die Stellung bezeichnet im Band sonst den Abstand des zweiten Punktes vom ersten; „öffnet sich“ legt dagegen die Weite der Golföffnung nahe.'
+  richtung: Bezugspunkt ausdrücklich machen („11,5 sm SSO von Grado“) oder Weite der Öffnung und Lage des Kaps in zwei Sätzen trennen.
+  alt: Der Golf von Triest (slowenisch Tržaški zaliv) öffnet sich zwischen Grado und Rt Gornja Savudrija, 11,5 sm SSO.
+  frage: Soll die Öffnung als Strecke zwischen beiden Punkten benannt werden, oder ist die Lage des Kaps von Grado aus gemeint?
+  status: offen
+- id: b-002
+  abschnitt: sec-01-01-ueberblick
+  absatz: 3
+  schweregrad: gering
+  art: aufbau
+  befund: '„Diese Küste“ im bandweiten Redaktionsstand lässt offen, ob die Küste des Bandes oder die von Kapitel 1 gemeint ist; der Vergleich aus Q6 (#2308) betraf Sektor 20 und damit den ganzen Band.'
+  richtung: Geltungsbereich ausdrücklich nennen, etwa „für die Küsten dieses Bandes“.
+  alt: Die Ausgabe 2026 des Segelhandbuchs (berichtigt bis 27. August 2026) enthält für diese Küste keine inhaltlichen Änderungen.
+  frage: Gilt der Vergleich für den ganzen Band oder nur für den in Kapitel 1 beschriebenen Abschnitt?
+  status: offen
+- id: b-003
+  abschnitt: sec-01-01-ueberblick
+  absatz: 3
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Wechsel von der Kapitel- zur Bandebene ist nicht markiert, und der Bandumfang wiederholt die Ortsnamen des Kapitelwegs („Porto Buso und Grado“) im nächsten Absatz.'
+  richtung: Ebenenwechsel in einem halben Satz ankündigen und die Doppelung der Ortsnamen auflösen.
+  alt: Dieser Band behandelt die Küste von Porto Buso und Grado über Triest, Slowenien und die Westküste Istriens bis Rt Marlera.
+  frage: Soll der Bandumfang hier stehen bleiben, oder genügt an dieser Stelle der Verweis auf die den Kapiteln folgende Übersicht?
+  status: offen

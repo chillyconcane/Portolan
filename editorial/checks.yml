@@ -2488,3 +2488,32 @@ checks:
     sec-10-04-rt-marlera: sha256:3a29e21187fe28ff
   report: editorial/lektorat-a4-2026-12-26.md
   notes: 0
+- id: pr-211
+  kind: analysis:language
+  scope:
+  - ch-01-grado-und-monfalcone
+  date: '2026-12-29'
+  result: passed_with_notes
+  time: 05:07
+  commit: a88535ef08bcb39534a655e920bab9a751a4e339
+  digests:
+    sec-01-01-ueberblick: sha256:c5245a9ec612619c
+    sec-01-02-porto-buso: sha256:6ffcdfad9af05c1e
+    sec-01-03-grado: sha256:fff73e3ec8f46561
+    sec-01-04-kueste-von-grado-bis-punta-sdobba: sha256:6b4a948553804004
+    sec-01-05-punta-sdobba-und-golfo-di-panzano: sha256:d523669ac2487164
+    sec-01-06-monfalcone: sha256:8c16489538b98eb2
+  report: analysis/language/run-001.md
+  run: run-001
+- id: pr-212
+  kind: structure
+  scope:
+  - sec-01-01-ueberblick
+  date: '2026-12-29'
+  result: passed_with_notes
+  time: 05:08
+  commit: a88535e
+  digests:
+    sec-01-01-ueberblick: sha256:c5245a9ec612619c
+  report: editorial/strukturlektorat-abschnitt-1-1-2026-12-29.md
+  notes: 3
