@@ -2517,3 +2517,16 @@ checks:
     sec-01-01-ueberblick: sha256:c5245a9ec612619c
   report: editorial/strukturlektorat-abschnitt-1-1-2026-12-29.md
   notes: 3
+- id: pr-213
+  kind: structure
+  scope:
+  - sec-01-03-grado
+  date: '2026-12-30'
+  result: passed_with_notes
+  time: 05:09
+  commit: 34109727953b556d6a2d82c7b890098e5026f3f0
+  digests:
+    sec-01-03-grado: sha256:fff73e3ec8f46561
+  report: editorial/strukturlektorat-abschnitt-1-3-2026-12-30.md
+  note: Strukturlektorat mit Ausführlichkeit; 4 Hinweise (Autorenentscheidungen), Ausführlichkeit ausreichend (387 % Median)
+  notes: 4
