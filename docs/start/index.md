@@ -47,6 +47,7 @@ Nur die zur aktuellen Aufgabe passende Datei laden.
 - [Visuelle Referenzbilder (projektweit)](visuelle-referenzbilder.md)
 - [Analyseaufträge ohne Anbieter-API (v1.0)](analyseauftrage-ohne-anbieter-api.md)
 - [Chronologie (verbindlich, #354)](chronologie.md)
+- [Ideenwerkzeug (#1683)](ideenwerkzeug.md)
 - [Illustrationen (verbindlich, #54)](illustrationen.md)
 - [Fotos colorieren (#452)](fotos-colorieren.md)
 - [Sprachnotiz (#644)](sprachnotiz.md)
