@@ -4,7 +4,7 @@ project:
   title_short: Lykien und Zypern – Reviergrundlagen
   working_title: Das Revier im Überblick
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Grundlagen für die türkische Südküste und Zypern: Wind und Strom, Wasserstand, Landfallfeuer, Karten, Funk und Wetter, Einreise in die Türkei und nach Zypern, Abwasserpflicht, Sperr- und Schutzgebiete.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der lykischen oder türkischen Südküste oder rund um Zypern selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required

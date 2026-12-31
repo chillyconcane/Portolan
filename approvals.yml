@@ -251,3 +251,17 @@ entries:
   by: chat
   commit: a7e423c3478b0d962905a83a8a1c364f1663c6e2
   note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026; Strukturentscheidung (Zusammenlegung) nach Empfehlung des Assistenten, Auftrag 25.12.2026.'
+- kind: section
+  id: sec-04-04-wetterberichte
+  action: revoked
+  at: '2026-12-31T14:40:00+00:00'
+  by: chat
+  commit: 195fb3aa6cdc23736b9cdbe945a22931f64edf5b
+  note: 'Freigabe zurückgenommen für die Berichtigung der Funk- und Navtex-Angaben (Q4, Nachprüfung 31.12.2026).'
+- kind: section
+  id: sec-04-04-wetterberichte
+  action: granted
+  at: '2026-12-31T14:40:01+00:00'
+  by: chat
+  commit: 195fb3aa6cdc23736b9cdbe945a22931f64edf5b
+  note: content_sha256=1ef16fa41d23b8c34b3ff70b685063f08f567e43ca32a13c19a8ef220dac1174
