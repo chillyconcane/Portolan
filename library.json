@@ -16149,16 +16149,16 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 0,
       "open_pulls": {
-        "total": 2,
-        "changes": 1,
+        "total": 1,
+        "changes": 0,
         "chat": 0,
         "claude": 0,
         "other": 1
       },
-      "updated_at": "2026-12-30T14:05:01Z",
-      "last_commit": "GhostWriter-Plugins aktualisiert",
+      "updated_at": "2026-12-31T06:09:28+01:00",
+      "last_commit": "Merge pull request #4714 from chillyconcane/ghostwriter/buch/test-golf-von-triest-slowenien-und-westistrien",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
