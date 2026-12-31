@@ -1,0 +1,58 @@
+bericht: editorial/strukturlektorat-abschnitt-2-1-2026-12-31.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  absatz: 12
+  schweregrad: gering
+  art: wiederholung
+  befund: 'Der Satz zur Wasserleitung steht nahezu wörtlich auch in 1.6, Ort „Duino – Leitung nach Triest“; 2.1 verweist zusätzlich auf 1.6, 2.2 auf beide. Die Gefahr steht damit an drei Stellen, an einer davon doppelt.'
+  richtung: Die Gefahr an einer Stelle vollständig führen und an den anderen nur kurz darauf verweisen.
+  alt: Vor dieser Küste verläuft zwischen Duino und Triest eine Wasserleitung am Grund, die ein dauerhaftes Hindernis bildet; in ihrer Nähe sind Ankern und Fischen verboten (siehe 1.6).
+  frage: Soll 1.6 die vollständige Beschreibung behalten und 2.1 nur die ansteuerungsrelevante Warnung mit Verweis nennen, oder umgekehrt?
+  status: offen
+- id: b-002
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  absatz: 14
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Schutzgebietsabsatz stellt den Vorbehalt voran („Ihre Grenzen und die örtlichen Regeln … sind vor der Fahrt gesondert zu prüfen“); der folgende Satz nennt dann selbst eine dieser Regeln und den negativen Befund für Yachten. Der Leser erfährt zuerst, dass er die Regeln anderswo holen muss.'
+  richtung: Die belegte Regel und den negativen Befund für Yachten zuerst nennen, den Vorbehalt zu den Grenzen und zur fehlenden Verbindlichkeit für Yachten danach.
+  alt: Ihre Grenzen und die örtlichen Regeln für Einfahren und Ankern sind vor der Fahrt gesondert zu prüfen; Küstenbeschreibung und Lageplan ersetzen das nicht.
+  status: offen
+- id: b-003
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  absatz: 13
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Absatz besteht aus einem Satz mit zwei Koordinatenpaaren. Welche Fläche zu welchem Küstenabschnitt gehört, bleibt offen; ebenso, was die Ausweisung für eine Yacht bedeutet. Die beiden übrigen Absätze desselben Unterabschnitts nennen die Folge für den Leser.'
+  richtung: Die beiden Gebiete über den nächstgelegenen Ort zuordnen und die praktische Folge nennen, soweit Pub. 131 Abschn. 20.7 sie trägt; sonst als reine Ortsangabe stehen lassen.
+  alt: Bei 45°44,8'N, 13°37,6'E und 45°42,5'N, 13°40,9'E liegen Wasserungsgebiete für Löschflugzeuge (Stand 2025).
+  status: offen
+- id: b-004
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  absatz: 4
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Abschnitt nennt an keiner Stelle ein Feuer oder eine befeuerte Tonne, obwohl er die Ansteuerung einordnet und die Nachbarabschnitte 2.2 und 2.3 Kennungen mit Höhe und Tragweite führen. Für einen Ansteuerungsteil fehlen damit Seezeichen (Kurzregel, „Fakten je Ort“; Ausführlichkeit, „Küstenstrecke und Revierteil“).'
+  richtung: In Pub. 113 (November 2025) prüfen, ob Sistiana, Valle Grignano, Barcola oder das Wrack ein Feuer beziehungsweise eine befeuerte Tonne führen, und die Angaben in der Bandform ergänzen; Faktenpunkt in INITIAL #1305, Textänderung erst danach.
+  alt: Der Ort hat einen kleinen, von zwei Wellenbrechern geschützten Hafen mit Liegeplätzen auf 200 m Länge und 4 bis 4,9 m Tiefe; er wird von kleinen Fahrzeugen, Sportbooten und Fähren genutzt.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  absatz: 10
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Abschnitt sagt nichts zu Wind, Strom und Wetterschutz. Die drei Häfen gelten als geschützt, aber gegen welche Winde, bleibt offen; Bora und Fallwinde an der Steilküste kommen nur in 2.2 vor, eine Aussage zum örtlichen Strom fehlt ganz. Die Kurzregel verlangt unter „Fakten je Ort“ Wetter und See und schließt eine Schutzgarantie aus der Hafenform aus.'
+  richtung: Je Ort die geschützten Windrichtungen und die Grenzen des Schutzes nennen, dazu die örtliche Windsituation; Belege in Pub. 131 Abschn. 20.7 sowie bei Betreibern und Hafenbehörde. Ergänzen ist ein Schreibauftrag nach der Faktenprüfung.
+  alt: Barcola ist ein kleiner Hafen 2,2 sm SO von Miramare in der nordwestlichen Zufahrt nach Triest, mit Winkelwellenbrecher und Mole, zwei Becken mit 2,5 bis 3,5 m Tiefe, vor allem für Sportboote.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-01-sistiana-bis-barcola
+  absatz: 1
+  schweregrad: gering
+  art: wiederholung
+  befund: '„Vor allem für Sportboote“ steht dreimal (Vorspann, Valle Grignano, Barcola), „kleiner Hafen“ ebenfalls dreimal; der Vorspann sagt es für die ganze Strecke bereits.'
+  richtung: Die Wendung im Vorspann belassen und an den Orten nur führen, wo sie unterscheidet.
+  alt: An der Nordostküste des Golfs zwischen Sistiana und Barcola liegen nur kleine Häfen, vor allem für Sportboote; Gastliegeplätze sind dort nicht belegt (Stand 12/2026).
+  frage: Sollen die Orte für sich lesbar bleiben (sie sind als Buch-Orte verknüpft)? Dann ist die Wiederholung berechtigt und der Befund entfällt.
+  status: offen
