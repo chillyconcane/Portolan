@@ -204,14 +204,18 @@ entries:
   at: '2026-12-23T08:19:27+00:00'
   by: chat
   commit: d126fa2e89661dc30adee6a3f1c78aabb01e8585
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-03-stroemung-gezeiten-und-seegang
   action: granted
   at: '2026-12-23T08:19:27+00:00'
   by: chat
   commit: d126fa2e89661dc30adee6a3f1c78aabb01e8585
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: writing
   id: sec-02-04-winterhalbjahr-sued-nordost-und-scirocco
   action: granted
@@ -302,56 +306,63 @@ entries:
   at: '2026-12-25T13:40:00+00:00'
   by: chat
   commit: b4829b5472c1a85cad9807e64afd5f81723724c2
-  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet,
+    nicht wieder abgeschlossen.'
 - kind: writing
   id: sec-02-01-ueberblick
   action: revoked
   at: '2026-12-25T13:40:00+00:00'
   by: chat
   commit: b4829b5472c1a85cad9807e64afd5f81723724c2
-  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet,
+    nicht wieder abgeschlossen.'
 - kind: writing
   id: sec-02-01-ueberblick
   action: granted
   at: '2026-12-25T13:40:00+00:00'
   by: chat
   commit: b4829b5472c1a85cad9807e64afd5f81723724c2
-  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet,
+    nicht wieder abgeschlossen.'
 - kind: section
   id: sec-03-01-ueberblick
   action: revoked
   at: '2026-12-25T13:40:00+00:00'
   by: chat
   commit: b4829b5472c1a85cad9807e64afd5f81723724c2
-  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet,
+    nicht wieder abgeschlossen.'
 - kind: writing
   id: sec-03-01-ueberblick
   action: revoked
   at: '2026-12-25T13:40:00+00:00'
   by: chat
   commit: b4829b5472c1a85cad9807e64afd5f81723724c2
-  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet,
+    nicht wieder abgeschlossen.'
 - kind: writing
   id: sec-03-01-ueberblick
   action: granted
   at: '2026-12-25T13:40:00+00:00'
   by: chat
   commit: b4829b5472c1a85cad9807e64afd5f81723724c2
-  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet,
+    nicht wieder abgeschlossen.'
 - kind: chapter
   id: ch-03-stroemung-gezeiten-und-seegang
   action: revoked
   at: '2026-12-25T13:40:00+00:00'
   by: chat
   commit: b4829b5472c1a85cad9807e64afd5f81723724c2
-  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet, nicht wieder abgeschlossen.'
+  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026): zum Ausbau geöffnet,
+    nicht wieder abgeschlossen.'
 - kind: writing
   id: sec-06-03-wasserflugzeuge
   action: granted
   at: '2026-12-25T13:40:00+00:00'
   by: chat
   commit: b4829b5472c1a85cad9807e64afd5f81723724c2
-  note: 'Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026).'
+  note: Ausbau A6.3 (Plan ausbau, Entscheidung 25.12.2026).
 - kind: section
   id: sec-02-01-ueberblick
   action: granted
@@ -379,7 +390,9 @@ entries:
   at: '2026-12-25T16:28:58+00:00'
   by: chat
   commit: 9accc93e8a960e80713b0d809ea090b670fef6d2
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-03-01-ueberblick
   action: granted
@@ -393,7 +406,9 @@ entries:
   at: '2026-12-25T16:28:58+00:00'
   by: chat
   commit: 9accc93e8a960e80713b0d809ea090b670fef6d2
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-04-02-leuchtfeuer
   action: granted
@@ -428,7 +443,9 @@ entries:
   at: '2026-12-25T16:28:58+00:00'
   by: chat
   commit: 9accc93e8a960e80713b0d809ea090b670fef6d2
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-05-02-ankunft-aus-albanien-oder-italien
   action: granted
@@ -470,7 +487,9 @@ entries:
   at: '2026-12-25T16:28:58+00:00'
   by: chat
   commit: 9accc93e8a960e80713b0d809ea090b670fef6d2
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-06-01-ueberblick
   action: granted
@@ -505,4 +524,9 @@ entries:
   at: '2026-12-25T16:28:58+00:00'
   by: chat
   commit: 9accc93e8a960e80713b0d809ea090b670fef6d2
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
+authority:
+  pull_request: 4118
+  review_id: 6585723597
