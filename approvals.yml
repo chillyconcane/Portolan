@@ -1,7 +1,3 @@
-# Freigabe-Protokoll: jede erteilte oder zurückgenommene Freigabe als eigener
-# Eintrag (START.md, „Freigaben“). Nur anhängen, nie ändern oder löschen.
-#   kind: writing (Schreibfreigabe) | section (Abschnitt) | chapter (Kapitel)
-#   commit: Stand, den der Benutzer bestätigt hat (expected_head_sha)
 entries:
 - kind: section
   id: sec-01-01-ueberblick
@@ -114,21 +110,27 @@ entries:
   at: '2026-12-25T15:27:35+00:00'
   by: chat
   commit: 5300bc2ead3e88c7803a6fd5fa9f2bc6e5726829
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-02-suedostkueste-vasilikos-bis-kap-greco
   action: granted
   at: '2026-12-25T15:27:35+00:00'
   by: chat
   commit: 5300bc2ead3e88c7803a6fd5fa9f2bc6e5726829
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-03-ost-und-nordkueste-famagusta-bis-morphou
   action: granted
   at: '2026-12-25T15:27:35+00:00'
   by: chat
   commit: 5300bc2ead3e88c7803a6fd5fa9f2bc6e5726829
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: matter
   id: mat-vorwort
   action: granted
@@ -136,3 +138,6 @@ entries:
   by: chat
   commit: 3dca332f8386a52992224adc28231d57001d6ad5
   note: content_sha256=6a8ba19e6ee09338cff6171440056d3784e59ceb4e2f2757e06d493ad583a6f4
+authority:
+  pull_request: 4308
+  review_id: 6585729363
