@@ -2543,3 +2543,16 @@ checks:
   report: editorial/strukturlektorat-abschnitt-2-1-2026-12-31.md
   note: 'Strukturlektorat mit Ausführlichkeit; 6 Hinweise (Autorenentscheidungen), Ausführlichkeit: strecken (Feuer, Wind/Wetterschutz)'
   notes: 6
+- id: pr-215
+  kind: structure
+  scope:
+  - sec-02-03-baia-di-muggia
+  date: '2027-01-01'
+  result: passed_with_notes
+  time: 05:05
+  commit: 83de3e274b61918c6f0381dba97bb9c5a728a181
+  digests:
+    sec-02-03-baia-di-muggia: sha256:2d5634b3c23f17d3
+  report: editorial/strukturlektorat-abschnitt-2-3-2027-01-01.md
+  note: 'Strukturlektorat 2.3 Baia di Muggia auf der Fassung 83de3e2; sechs Hinweise (b-001 bis b-006), Ausführlichkeit: strecken. Keine Textänderung.'
+  notes: 6
