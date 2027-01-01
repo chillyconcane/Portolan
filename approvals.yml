@@ -243,14 +243,18 @@ entries:
   at: '2026-12-23T09:49:48+00:00'
   by: chat
   commit: 37d9229d9e566317df65d74db55cf74fa9b73cf4
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-03-stroemung-und-seegang
   action: granted
   at: '2026-12-23T09:49:48+00:00'
   by: chat
   commit: 37d9229d9e566317df65d74db55cf74fa9b73cf4
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: writing
   id: mat-vorwort
   action: granted
@@ -271,28 +275,32 @@ entries:
   at: '2026-12-25T13:49:06Z'
   by: chat
   commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
-  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder geschlossen.'
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder
+    geschlossen.'
 - kind: section
   id: sec-01-06-nicht-zur-navigation
   action: revoked
   at: '2026-12-25T13:49:06Z'
   by: chat
   commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
-  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder geschlossen.'
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder
+    geschlossen.'
 - kind: section
   id: sec-02-01-ueberblick
   action: revoked
   at: '2026-12-25T13:49:06Z'
   by: chat
   commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
-  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder geschlossen.'
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder
+    geschlossen.'
 - kind: section
   id: sec-03-06-seegang
   action: revoked
   at: '2026-12-25T13:49:06Z'
   by: chat
   commit: 2a5af2cb03ba48c7de68ea246efdc945ddb0f5d9
-  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder geschlossen.'
+  note: 'Ausbau A17.3 (25.12.2026): Abschnitt für das Einpflegen geöffnet; nicht wieder
+    geschlossen.'
 - kind: chapter
   id: ch-01-zum-gebrauch-des-buchs
   action: revoked
@@ -453,39 +461,54 @@ entries:
   at: '2026-12-25T20:39:06+00:00'
   by: chat
   commit: ae483f13ee68a1d0d224df30584e4c06bdbc06a4
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-02-wind-in-der-strasse-von-gibraltar-und-vor-dem-maghreb
   action: granted
   at: '2026-12-25T20:39:06+00:00'
   by: chat
   commit: ae483f13ee68a1d0d224df30584e4c06bdbc06a4
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-03-stroemung-und-seegang
   action: granted
   at: '2026-12-25T20:39:06+00:00'
   by: chat
   commit: ae483f13ee68a1d0d224df30584e4c06bdbc06a4
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-04-betonnung-karten-wetterberichte-und-funk
   action: granted
   at: '2026-12-25T20:39:06+00:00'
   by: chat
   commit: ae483f13ee68a1d0d224df30584e4c06bdbc06a4
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-05-formalitaeten-in-marokko-algerien-und-den-spanischen-exklaven
   action: granted
   at: '2026-12-25T20:39:06+00:00'
   by: chat
   commit: ae483f13ee68a1d0d224df30584e4c06bdbc06a4
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-06-verkehrstrennung-sperr-und-schutzgebiete
   action: granted
   at: '2026-12-25T20:39:06+00:00'
   by: chat
   commit: ae483f13ee68a1d0d224df30584e4c06bdbc06a4
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
+authority:
+  pull_request: 4122
+  review_id: 6585724959
