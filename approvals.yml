@@ -369,21 +369,27 @@ entries:
   at: '2026-12-23T09:40:43+00:00'
   by: chat
   commit: 3af227efccd0fb54c1e4d2c43cf78d570918c66f
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-04-stroemung-gezeiten-und-seegang
   action: granted
   at: '2026-12-23T09:40:43+00:00'
   by: chat
   commit: 3af227efccd0fb54c1e4d2c43cf78d570918c66f
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-02-meltemi
   action: granted
   at: '2026-12-23T09:40:43+00:00'
   by: chat
   commit: 3af227efccd0fb54c1e4d2c43cf78d570918c66f
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: matter
   id: mat-vorwort
   action: granted
@@ -397,21 +403,24 @@ entries:
   at: '2026-12-24T10:11:26+00:00'
   by: chat
   commit: 564fe267d8d3c02a7093091bd8bc8d6557b6682d
-  note: 'Wieder geöffnet für die Umstellung der Quellenangabe auf Pub. 132 (Ausgabe 2026) (Peters Entscheidung 24.12.2026); Befund b-001 geschlossen.'
+  note: Wieder geöffnet für die Umstellung der Quellenangabe auf Pub. 132 (Ausgabe
+    2026) (Peters Entscheidung 24.12.2026); Befund b-001 geschlossen.
 - kind: writing
   id: sec-01-02-grundlage-und-stand
   action: revoked
   at: '2026-12-24T10:11:26+00:00'
   by: chat
   commit: 564fe267d8d3c02a7093091bd8bc8d6557b6682d
-  note: 'Wieder geöffnet für die Umstellung der Quellenangabe auf Pub. 132 (Ausgabe 2026) (Peters Entscheidung 24.12.2026); Befund b-001 geschlossen.'
+  note: Wieder geöffnet für die Umstellung der Quellenangabe auf Pub. 132 (Ausgabe
+    2026) (Peters Entscheidung 24.12.2026); Befund b-001 geschlossen.
 - kind: writing
   id: sec-01-02-grundlage-und-stand
   action: granted
   at: '2026-12-24T10:11:26+00:00'
   by: chat
   commit: 564fe267d8d3c02a7093091bd8bc8d6557b6682d
-  note: 'Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026); nur Quellenangabe geändert, Befund geschlossen.'
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026);
+    nur Quellenangabe geändert, Befund geschlossen.
 - kind: section
   id: sec-01-02-grundlage-und-stand
   action: granted
@@ -425,21 +434,24 @@ entries:
   at: '2026-12-24T10:11:26+00:00'
   by: chat
   commit: 564fe267d8d3c02a7093091bd8bc8d6557b6682d
-  note: 'Wieder geöffnet für die Umstellung der Quellenangabe auf Pub. 132 (Ausgabe 2026) (Peters Entscheidung 24.12.2026); Befund b-005 geschlossen.'
+  note: Wieder geöffnet für die Umstellung der Quellenangabe auf Pub. 132 (Ausgabe
+    2026) (Peters Entscheidung 24.12.2026); Befund b-005 geschlossen.
 - kind: writing
   id: sec-05-02-leuchtfeuer
   action: revoked
   at: '2026-12-24T10:11:26+00:00'
   by: chat
   commit: 564fe267d8d3c02a7093091bd8bc8d6557b6682d
-  note: 'Wieder geöffnet für die Umstellung der Quellenangabe auf Pub. 132 (Ausgabe 2026) (Peters Entscheidung 24.12.2026); Befund b-005 geschlossen.'
+  note: Wieder geöffnet für die Umstellung der Quellenangabe auf Pub. 132 (Ausgabe
+    2026) (Peters Entscheidung 24.12.2026); Befund b-005 geschlossen.
 - kind: writing
   id: sec-05-02-leuchtfeuer
   action: granted
   at: '2026-12-24T10:11:26+00:00'
   by: chat
   commit: 564fe267d8d3c02a7093091bd8bc8d6557b6682d
-  note: 'Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026); nur Quellenangabe geändert, Befund geschlossen.'
+  note: Voraussetzung für das automatische Schließen (Peters Regel vom 23.12.2026);
+    nur Quellenangabe geändert, Befund geschlossen.
 - kind: section
   id: sec-05-02-leuchtfeuer
   action: granted
@@ -467,28 +479,32 @@ entries:
   at: '2026-12-25T14:00:00+00:00'
   by: chat
   commit: 5c389bd76fd33365fb9bd3eb93201ce76b65aeea
-  note: 'Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag 25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.'
+  note: Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag
+    25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.
 - kind: section
   id: sec-03-01-ueberblick
   action: revoked
   at: '2026-12-25T14:00:00+00:00'
   by: chat
   commit: 5c389bd76fd33365fb9bd3eb93201ce76b65aeea
-  note: 'Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag 25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.'
+  note: Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag
+    25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.
 - kind: section
   id: sec-03-02-vardaris-im-thermaischen-golf
   action: revoked
   at: '2026-12-25T14:00:00+00:00'
   by: chat
   commit: 5c389bd76fd33365fb9bd3eb93201ce76b65aeea
-  note: 'Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag 25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.'
+  note: Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag
+    25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.
 - kind: chapter
   id: ch-02-meltemi
   action: revoked
   at: '2026-12-25T14:00:00+00:00'
   by: chat
   commit: 5c389bd76fd33365fb9bd3eb93201ce76b65aeea
-  note: 'Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag 25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.'
+  note: Wieder geöffnet für den Ausbau aus Quellenaussagen (A14.3, Koordinatorauftrag
+    25.12.2026); nicht wieder geschlossen, Prüfung und Schließen in A.4.
 - kind: section
   id: sec-02-01-ueberblick
   action: granted
@@ -502,7 +518,9 @@ entries:
   at: '2026-12-25T20:38:16+00:00'
   by: chat
   commit: d39f7d7f31ea2f9412c7697796216edbe0958fd7
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-03-01-ueberblick
   action: granted
@@ -537,7 +555,9 @@ entries:
   at: '2026-12-25T20:38:16+00:00'
   by: chat
   commit: d39f7d7f31ea2f9412c7697796216edbe0958fd7
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-05-04-wetterberichte
   action: granted
@@ -558,7 +578,9 @@ entries:
   at: '2026-12-25T20:38:16+00:00'
   by: chat
   commit: d39f7d7f31ea2f9412c7697796216edbe0958fd7
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-06-02-hafenbehoerden
   action: granted
@@ -614,7 +636,9 @@ entries:
   at: '2026-12-25T20:38:16+00:00'
   by: chat
   commit: d39f7d7f31ea2f9412c7697796216edbe0958fd7
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-07-02-meeresnationalpark-alonissos-und-noerdliche-sporaden
   action: granted
@@ -649,4 +673,9 @@ entries:
   at: '2026-12-25T20:38:16+00:00'
   by: chat
   commit: d39f7d7f31ea2f9412c7697796216edbe0958fd7
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
+authority:
+  pull_request: 4123
+  review_id: 6585724719
