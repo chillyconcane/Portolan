@@ -829,7 +829,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1060,7 +1060,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1159,7 +1159,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1258,7 +1258,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1367,7 +1367,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1466,7 +1466,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1565,7 +1565,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1664,7 +1664,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1763,7 +1763,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -1994,7 +1994,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -2113,7 +2113,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -2222,7 +2222,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -2331,7 +2331,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -2353,9 +2353,9 @@
       "slug": "cote-d-azur-reviergrundlagen",
       "language": "de",
       "status": "ready",
-      "current_edition": 0,
+      "current_edition": 1,
       "work_branch": "ghostwriter/buch/revier-cote-d-azur-grundlagen",
-      "author": "",
+      "author": "Peter Löffler",
       "chapters_total": 6,
       "chapters_approved": 6,
       "sections_total": 28,
@@ -2440,16 +2440,9 @@
         ],
         "goals": {}
       },
-      "pending": 1,
-      "open_pulls": {
-        "total": 1,
-        "changes": 1,
-        "chat": 0,
-        "claude": 0,
-        "other": 0
-      },
-      "updated_at": "2026-12-30T13:25:49Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "pending": 0,
+      "updated_at": "2027-01-01T20:16:03Z",
+      "last_commit": "Übersichtsdatei aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2569,7 +2562,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -2820,7 +2813,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -3730,7 +3723,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -3829,7 +3822,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -3938,7 +3931,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4047,7 +4040,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4156,7 +4149,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4265,7 +4258,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4384,7 +4377,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4503,7 +4496,7 @@
         ],
         "goals": {}
       },
-      "pending": 5,
+      "pending": 6,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4612,7 +4605,7 @@
         ],
         "goals": {}
       },
-      "pending": 5,
+      "pending": 6,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4731,7 +4724,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4840,7 +4833,7 @@
         ],
         "goals": {}
       },
-      "pending": 5,
+      "pending": 6,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -4939,7 +4932,7 @@
         ],
         "goals": {}
       },
-      "pending": 5,
+      "pending": 6,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -5038,7 +5031,7 @@
         ],
         "goals": {}
       },
-      "pending": 5,
+      "pending": 6,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -5147,7 +5140,7 @@
         ],
         "goals": {}
       },
-      "pending": 5,
+      "pending": 6,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -5236,7 +5229,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -5315,7 +5308,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -5506,7 +5499,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -5585,7 +5578,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -5664,7 +5657,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -6173,7 +6166,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -6282,7 +6275,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -6391,7 +6384,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -6500,7 +6493,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -6609,7 +6602,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -6718,7 +6711,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -6837,7 +6830,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -6966,7 +6959,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -7095,7 +7088,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -7214,7 +7207,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -7333,7 +7326,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -7452,7 +7445,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -7571,7 +7564,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -7700,7 +7693,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -7819,7 +7812,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -7938,7 +7931,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8057,7 +8050,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8166,7 +8159,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8275,7 +8268,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8384,7 +8377,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8493,7 +8486,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8602,7 +8595,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8711,7 +8704,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8840,7 +8833,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -8949,7 +8942,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9068,7 +9061,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9187,7 +9180,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9296,7 +9289,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9415,7 +9408,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9524,7 +9517,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9633,7 +9626,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9742,7 +9735,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9851,7 +9844,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -9980,7 +9973,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10089,7 +10082,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10178,7 +10171,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10297,7 +10290,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10406,7 +10399,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10545,7 +10538,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10634,7 +10627,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10733,7 +10726,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10822,7 +10815,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -10931,7 +10924,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11070,7 +11063,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11159,7 +11152,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11248,7 +11241,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11347,7 +11340,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11456,7 +11449,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11555,7 +11548,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11664,7 +11657,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11783,7 +11776,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11882,7 +11875,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -11991,7 +11984,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -12229,7 +12222,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -12338,7 +12331,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -12447,7 +12440,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -12556,7 +12549,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -12655,7 +12648,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -12764,7 +12757,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -12873,7 +12866,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -12982,7 +12975,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -13081,7 +13074,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -13190,7 +13183,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -13289,7 +13282,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -15244,7 +15237,7 @@
         ],
         "goals": {}
       },
-      "pending": 1,
+      "pending": 2,
       "open_pulls": {
         "total": 1,
         "changes": 1,
@@ -15953,7 +15946,7 @@
         ],
         "goals": {}
       },
-      "pending": 2,
+      "pending": 3,
       "open_pulls": {
         "total": 1,
         "changes": 1,
