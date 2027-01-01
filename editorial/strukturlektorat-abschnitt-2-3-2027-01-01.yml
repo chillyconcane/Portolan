@@ -1,0 +1,60 @@
+bericht: editorial/strukturlektorat-abschnitt-2-3-2027-01-01.md
+befunde:
+- id: b-001
+  abschnitt: sec-02-03-baia-di-muggia
+  absatz: 6
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Ort besteht aus genau einem Aufzählungspunkt mit Platzzahl, größter Länge, Tiefen, Funkkanal, Telefonnummer und Befeuerung; eine Ortsbeschreibung im Fließtext mit Lage, Ansteuerung und Wetterschutz fehlt. In den übrigen 37 Abschnitten des Bandes beginnt jeder Ort mit einem Fließtext-Absatz, Aufzählungen tragen nur Zusatzangaben. Abschnitt 8 der Revierübersichten nennt genau diesen Fall („Ein Ort, der nur aus einer Zeile mit Platzzahl und Tiefe besteht, ist nicht ausgearbeitet, wenn die Quellen mehr hergeben“).'
+  richtung: Einen Fließtext-Absatz zum Ort stellen (Lage und Ansteuerung, Wetterschutz, Betrieb), die Datenzeile als Aufzählung dahinter belassen und die Feuerangabe dort führen, wo die übrigen Feuer des Abschnitts stehen; Schreibauftrag nach der Faktenprüfung.
+  alt: '- Porto San Rocco bei Muggia, 0,5 sm westlich des Ortshafens: 546 Plätze bis 60 m, 4 bis 17 m, UKW 74, Tel. +39 040 273090; die 50 m breite Einfahrt ist rot und grün befeuert (Kennungen nur aus Tourismusangaben, im Feuerverzeichnis nicht geführt).'
+  frage: Soll der Porto San Rocco dieselbe Form bekommen wie die übrigen Orte, oder ist die Datenzeile hier bewusst gesetzt, weil Platzzahl, Tiefen und Funkkanal nicht beim Betreiber belegt sind?
+  status: offen
+- id: b-002
+  abschnitt: sec-02-03-baia-di-muggia
+  absatz: 7
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Vorbehalt steht als eigener Absatz nach dem Ort „Porto San Rocco“ und außerhalb von ihm; damit endet der Abschnitt mit einer Feststellung, die nur einen der drei Orte betrifft. Es ist fast derselbe Satz wie am Ende von 2.2, dort innerhalb des Ortes „Bacino Sacchetta“ und mit Stand.'
+  richtung: Den Vorbehalt in den Ort „Porto San Rocco“ ziehen, dort eigenständig formulieren statt die Formel aus 2.2 zu wiederholen und den Stand nach Bandform ergänzen.
+  alt: Platzzahl, größte Länge, Tiefen und Funkkanal sind nicht beim Betreiber bestätigt.
+  frage: Soll der Vorbehalt als eigener Absatz am Abschnittsende bleiben (dann als Aussage über den ganzen Abschnitt formulieren), oder gehört er zum Porto San Rocco?
+  status: offen
+- id: b-003
+  abschnitt: sec-02-03-baia-di-muggia
+  absatz: 2
+  schweregrad: gering
+  art: wiederholung
+  befund: 'Dieselbe Einfahrtsregel steht auch am Ende von 2.2 („Im Südkanal zur Baia di Muggia fährt jeweils nur ein Schiff; ausfahrende haben Vorrang.“). Beide Stellen meinen dasselbe Gewässer, nennen es aber verschieden („Südkanal“ gegenüber „Canale Sud“) und setzen den Vorrang unterschiedlich an („ausfahrende“ gegenüber „auslaufende Schiffe“); nur 2.3 nennt einen Stand.'
+  richtung: Die Regel an einer Stelle vollständig führen und an der anderen kurz darauf verweisen; Bezeichnung des Gewässers und Richtungsangabe bandweit gleich halten.
+  alt: im Canale Sud darf jeweils nur ein Schiff fahren, auslaufende Schiffe haben Vorrang (Stand 2025)
+  frage: Soll die Regel in 2.2 bei der Verkehrsregelung des Hafens stehen und 2.3 nur darauf verweisen, oder umgekehrt bei der Bucht, in die sie hineinführt?
+  status: offen
+- id: b-004
+  abschnitt: sec-02-03-baia-di-muggia
+  absatz: 4
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Satz nennt eine Position ohne Zweck: weder Wegpunkt noch Feuer, Tonne oder Kap, und es folgt keine Handlung daraus. Nach story/places.yml (Eintrag pl-muggia) ist es der geschätzte Punkt vor der Einfahrt zwischen und nördlich der Einfahrtsfeuer; diese Erläuterung steht nicht im Text. Die Nachbarorte nennen Positionen nur, wo sie einen Zweck tragen.'
+  richtung: Den Punkt als das benennen, was er ist, und den Zweck nennen (etwa erster Anlaufpunkt vor der Einfahrt zwischen den Molenfeuern), oder ihn streichen, wenn er keine Handlung trägt.
+  alt: Ein Punkt vor der Einfahrt liegt etwa auf 45°36,5'N, 13°46,0'E.
+  frage: Soll der Punkt im Text bleiben? Dann braucht er Punktzweck und Herkunft; sonst entfällt der Satz.
+  status: offen
+- id: b-005
+  abschnitt: sec-02-03-baia-di-muggia
+  absatz: 2
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Abschnitt sagt an keiner Stelle etwas zu Wind, Strom oder Wetterschutz. Die Bucht wird als „von bebauten Hügeln umgeben“ beschrieben, Muggia als „kleiner Ortshafen“, ohne zu sagen, gegen welche Winde Bucht und Häfen schützen und wo der Schutz endet. Die Bora ist in 2.2 für den Golf behandelt, ihre Wirkung in der Baia di Muggia fehlt; eine Aussage zum Strom fehlt ganz. Kurzregel „Fakten je Ort“ und Abschnitt 8 („Schutz nach Windrichtung“) verlangen beides.'
+  richtung: Für die Bucht und beide Liegeplätze die geschützten Windrichtungen und die Grenzen des Schutzes nennen, dazu die örtliche Windsituation und den Strom; Belege in Pub. 131 (2025) Abschn. 20.20–20.21 und 20.7 sowie bei den Betreibern. Ergänzen ist ein Schreibauftrag nach der Faktenprüfung.
+  alt: Die Baia di Muggia schließt südlich an den Hafen an.
+  status: offen
+- id: b-006
+  abschnitt: sec-02-03-baia-di-muggia
+  absatz: 4
+  schweregrad: gering
+  art: aufbau
+  befund: 'Die Orte folgen von Osten nach Westen: erst der Ortshafen Muggia, dann der Porto San Rocco, der nach dem Text 0,5 sm westlich des Ortshafens liegt. Wer über den Canale Sud einläuft, kommt aus westlicher Richtung und erreicht den Porto San Rocco zuerst. Die übrigen Küstenabschnitte des Bandes folgen der Küste ohne Rücksprung.'
+  richtung: Die Orte in der Richtung anordnen, in der sie von der Zufahrt her liegen (Porto San Rocco, dann Muggia), oder die gewählte Folge im ersten Satz begründen.
+  frage: Soll die Folge gedreht werden, oder bleiben Muggia als wichtigster Ort und der Porto San Rocco als Nachtrag?
+  status: offen
