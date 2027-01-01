@@ -187,7 +187,8 @@ entries:
   at: '2026-12-23T15:10:00+00:00'
   by: chat
   commit: 7fa858e33301b22c85593230c62aa7f015d6d6de
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, keine offenen Faktenpunkte oder Rückfragen.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, keine offenen Faktenpunkte oder Rückfragen.'
 - kind: writing
   id: sec-02-01-ueberblick
   action: granted
@@ -264,112 +265,128 @@ entries:
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für Hinweise b-005 bis b-007 aus dem Lektorat Q4.3 (Q4.4, Peters Regel vom 23.12.2026: erneutes Schließen nach Lektorat in Q4.5).'
+  note: 'Wiederöffnet für Hinweise b-005 bis b-007 aus dem Lektorat Q4.3 (Q4.4, Peters
+    Regel vom 23.12.2026: erneutes Schließen nach Lektorat in Q4.5).'
 - kind: section
   id: sec-01-04-ortsnamen
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-007 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-007 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach
+    Lektorat in Q4.5.
 - kind: writing
   id: sec-01-04-ortsnamen
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-007 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-007 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach
+    Lektorat in Q4.5.
 - kind: section
   id: sec-01-05-zahlen-und-richtungen
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-005, b-006 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-005, b-006 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen
+    nach Lektorat in Q4.5.
 - kind: writing
   id: sec-01-05-zahlen-und-richtungen
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-005, b-006 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-005, b-006 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen
+    nach Lektorat in Q4.5.
 - kind: section
   id: sec-02-02-mistral
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-014 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-014 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach
+    Lektorat in Q4.5.
 - kind: writing
   id: sec-02-02-mistral
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-014 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-014 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach
+    Lektorat in Q4.5.
 - kind: section
   id: sec-03-02-strom-vor-haefen-und-kanaelen
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-013 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-013 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach
+    Lektorat in Q4.5.
 - kind: writing
   id: sec-03-02-strom-vor-haefen-und-kanaelen
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-013 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-013 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach
+    Lektorat in Q4.5.
 - kind: section
   id: sec-06-03-nationalpark-der-calanques
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-008, b-010 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-008, b-010 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen
+    nach Lektorat in Q4.5.
 - kind: writing
   id: sec-06-03-nationalpark-der-calanques
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-008, b-010 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-008, b-010 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen
+    nach Lektorat in Q4.5.
 - kind: section
   id: sec-06-05-ankern-ueber-seegraswiesen
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-008, b-015 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-008, b-015 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen
+    nach Lektorat in Q4.5.
 - kind: writing
   id: sec-06-05-ankern-ueber-seegraswiesen
   action: revoked
   at: '2026-12-24T23:00:00+00:00'
   by: chat
   commit: 5d30ed0830ce9eed1f5d4264f1beaf9a0d51cc94
-  note: 'Wiederöffnet für b-008, b-015 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen nach Lektorat in Q4.5.'
+  note: Wiederöffnet für b-008, b-015 aus dem Lektorat Q4.3 (Q4.4); erneutes Schließen
+    nach Lektorat in Q4.5.
 - kind: section
   id: sec-01-03-stand-der-angaben
   action: revoked
   at: '2026-12-25T14:00:00Z'
   by: claude
   commit: adde55af0a4806a56ee3c326ffe09b1e140d6f24
-  note: 'A16.3 Provence und Golfe du Lion: Ausbau eingepflegt, Abschnittsfreigabe zurückgenommen'
+  note: 'A16.3 Provence und Golfe du Lion: Ausbau eingepflegt, Abschnittsfreigabe
+    zurückgenommen'
 - kind: section
   id: sec-01-06-was-das-buch-nicht-leistet
   action: revoked
   at: '2026-12-25T14:00:00Z'
   by: claude
   commit: adde55af0a4806a56ee3c326ffe09b1e140d6f24
-  note: 'A16.3 Provence und Golfe du Lion: Ausbau eingepflegt, Abschnittsfreigabe zurückgenommen'
+  note: 'A16.3 Provence und Golfe du Lion: Ausbau eingepflegt, Abschnittsfreigabe
+    zurückgenommen'
 - kind: section
   id: sec-02-06-etang-de-berre
   action: revoked
   at: '2026-12-25T14:00:00Z'
   by: claude
   commit: adde55af0a4806a56ee3c326ffe09b1e140d6f24
-  note: 'A16.3 Provence und Golfe du Lion: Ausbau eingepflegt, Abschnittsfreigabe zurückgenommen'
+  note: 'A16.3 Provence und Golfe du Lion: Ausbau eingepflegt, Abschnittsfreigabe
+    zurückgenommen'
 - kind: section
   id: sec-01-03-stand-der-angaben
   action: granted
@@ -404,7 +421,9 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 66efb78a4ae23f7023f2474a938085db3aebf8c1
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-02-02-mistral
   action: granted
@@ -439,7 +458,9 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 66efb78a4ae23f7023f2474a938085db3aebf8c1
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-03-01-kuestenstrom
   action: granted
@@ -467,7 +488,9 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 66efb78a4ae23f7023f2474a938085db3aebf8c1
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-04-01-betonnung
   action: granted
@@ -509,7 +532,9 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 66efb78a4ae23f7023f2474a938085db3aebf8c1
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-05-01-was-die-vorlage-regelt
   action: granted
@@ -523,7 +548,9 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 66efb78a4ae23f7023f2474a938085db3aebf8c1
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-06-01-ueberblick
   action: granted
@@ -579,4 +606,9 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 66efb78a4ae23f7023f2474a938085db3aebf8c1
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
+authority:
+  pull_request: 4124
+  review_id: 6585726115
