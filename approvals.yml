@@ -5,42 +5,54 @@ entries:
   at: '2026-12-04T21:37:40+00:00'
   by: chillyconcane
   commit: 452d9a85c278bb0fc53b2a73b21b7076344f498e
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-01-02-reede-und-haltegrund
   action: granted
   at: '2026-12-04T21:37:40+00:00'
   by: chillyconcane
   commit: 452d9a85c278bb0fc53b2a73b21b7076344f498e
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-02-01-ueberblick
   action: granted
   at: '2026-12-04T21:37:40+00:00'
   by: chillyconcane
   commit: 452d9a85c278bb0fc53b2a73b21b7076344f498e
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-02-02-bandol-und-bendor
   action: granted
   at: '2026-12-04T21:37:40+00:00'
   by: chillyconcane
   commit: 452d9a85c278bb0fc53b2a73b21b7076344f498e
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-03-01-ueberblick
   action: granted
   at: '2026-12-04T21:37:40+00:00'
   by: chillyconcane
   commit: 452d9a85c278bb0fc53b2a73b21b7076344f498e
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-03-02-le-brusc-embiez-und-rouveau
   action: granted
   at: '2026-12-04T21:37:40+00:00'
   by: chillyconcane
   commit: 452d9a85c278bb0fc53b2a73b21b7076344f498e
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: section
   id: sec-01-01-ueberblick
   action: granted
@@ -61,7 +73,9 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 7bc5f870b26bfb162a1c931404a9a1595a2a2058
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-02-01-ueberblick
   action: granted
@@ -82,7 +96,9 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 7bc5f870b26bfb162a1c931404a9a1595a2a2058
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: section
   id: sec-03-01-ueberblick
   action: granted
@@ -103,11 +119,16 @@ entries:
   at: '2026-12-25T21:30:00+00:00'
   by: chat
   commit: 7bc5f870b26bfb162a1c931404a9a1595a2a2058
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: matter
   id: mat-vorwort
   action: granted
   at: '2026-12-26T17:10:00+00:00'
   by: chat
   commit: bc7c84a299daaf238d9b518410c5125e9e8566a2
-  note: 'content_sha256=9d033811fa9fad751bba0c02c43006ce119ed0feb95cac9c6b2ab9a66bd7da82'
+  note: content_sha256=9d033811fa9fad751bba0c02c43006ce119ed0feb95cac9c6b2ab9a66bd7da82
+authority:
+  pull_request: 4401
+  review_id: 6585741514
