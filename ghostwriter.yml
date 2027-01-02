@@ -4,7 +4,7 @@ project:
   title_short: Costa Daurada und Barcelona
   working_title: Costa Daurada und Barcelona
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Costa Daurada und Barcelona: Kapitel 1 – Tarragona; Kapitel 2 – Vilanova i la Geltrú und Sitges; Kapitel 3 – Barcelona; Kapitel 4 – Der Maresme von El Masnou bis Arenys de Mar. Der Band begleitet die.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der spanischen Mittelmeerküste zwischen Cabo de Palos und der französischen Grenze selbst planen und verantworten, auch als Überführung entlang der Küste. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
