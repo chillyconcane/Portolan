@@ -4,7 +4,7 @@ project:
   title_short: 'Kreta: Nordküste'
   working_title: 'Kreta: Nordküste'
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Kreta, Nordküste: von Chania und der Souda-Bucht über Rethymno und Heraklion bis Agios Nikolaos, Sitia und Kap Sidero.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn in der Südägäis selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
