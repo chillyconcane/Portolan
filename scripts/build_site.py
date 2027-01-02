@@ -12,6 +12,9 @@ Was gebaut wird (immer, in jedem Repository; veröffentlicht wird nur durch .git
   buch/<slug>/index.html           Buch: Umschlag, Kurzbeschreibung, Inhalt, Auflagen, Hinweise, Lizenz
   buch/<slug>/<k>-<a>.html         Lesen: ein abgeschlossener Abschnitt mit Inhaltsverzeichnis des Kapitels, Blättern
   suche.html + search-index.json   Suche über alle Bücher im Browser (nur mit public.search), Index beim Bauen
+  auswahl.html + pdf/              Auswahl als PDF (#829, scripts/site_pdf.py): ein PDF je Kapitel im Satz der Auflagen,
+                                   die Auswahlseite und das mitgelieferte pdf-lib zum Zusammenfügen im Browser; nur mit
+                                   public.select_pdf, und nur wo pandoc und xelatex vorhanden sind
   site-status.json                 publish ja/nein mit Grund, `site_repo` und dem wirksamen Seitentitel `site_title`
                                    (#1790); bei GITHUB_OUTPUT auch `publish=true|false`, `reason` und `site_repo`
 
@@ -20,13 +23,18 @@ Quellen: Einzelbuch (Standard-Branch hat Kapitel) = der Ordner selbst; sonst Bib
 chapters/, matter/, cover/); `conversations/`, `quellen/`, `checkouts/`, `costs/`, `analysis/`, `editorial/`, `hinweisliste/`, `research/`,
 `assistant.yml` und `approvals.yml` kommen nie in die Seite.
 
+Einklinkstellen der Plugins (#829): Ein eingeschaltetes, eingespieltes Plugin erscheint ohne weitere Einstellung an
+seinen Stellen (Register, Kachel, Seitenleiste, Download, eigene Seite mit Menüeintrag); die Erklärung steht in seiner
+plugin.yml, die Schnittstelle in docs/PLUGINS.md, gesammelt und geprüft wird sie in scripts/site_plugins.py.
+
 Einstellungen (alles standardmäßig aus, Block `public:` in ghostwriter.yml, Schema schemas/ghostwriter.schema.json):
   Bibliothek: site (veröffentlichen), site_repo (owner/name des öffentlichen Seiten-Repos, #925),
               search (Suche), feedback (issue-form | off),
               site_title (Seitentitel, #1766), shelf_sort (Reihenfolge des Regals, #1766)
   Buch:       show (Pflicht, sonst erscheint das Buch nicht), content (approved | edition | excerpt | listing),
               downloads [pdf, epub, …], notices [Text], license (Text),
-              standalone (true = als Einzelbuch zeigen, obwohl das Buch zu einer Reihe gehört, #1792)
+              standalone (true = als Einzelbuch zeigen, obwohl das Buch zu einer Reihe gehört, #1792),
+              select_pdf (Auswahl als PDF, Vorgabe aus, #829)
   Auf der Seite stehen nur abgeschlossene Abschnitte (Status approved mit passendem Abschlusseintrag).
 
 Veröffentlicht wird nur, wenn das Repository öffentlich ist (nicht --private) oder public.site_repo gesetzt ist, public.site
@@ -49,6 +57,7 @@ import subprocess
 import sys
 import tempfile
 import urllib.request
+from collections import Counter
 from pathlib import Path
 from string import Template
 
@@ -60,6 +69,7 @@ from render_view import number_headings  # noqa: E402
 import book_metadata  # noqa: E402
 import library  # noqa: E402
 import site_map  # noqa: E402
+import site_plugins  # noqa: E402
 import site_register  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -68,11 +78,14 @@ THEMES = ('neutral', 'klassisch', 'revier', 'modern', 'nacht')   # #934: Dateien
 DEFAULT_THEME = 'neutral'
 SORTS = ('reihe', 'titel', 'neu')   # #1766: Reihenfolge des Regals, Schema-enum public.shelf_sort
 DEFAULT_SORT = 'reihe'
-EXPORT = ('ghostwriter.yml', 'approvals.yml', 'buchmetadaten.yml', 'chapters', 'matter', 'cover', 'characters', 'story')
+EXPORT = ('ghostwriter.yml', 'approvals.yml', 'buchmetadaten.yml', 'chapters', 'matter', 'cover', 'characters', 'story',
+          'plugins', 'exports', '.ghostwriter/plugins')   # Plugin-Daten, Ausgaben und -Programm lesen, nie veröffentlichen (#829)
 # Nie in der Seite, auch nicht durch einen Fehler in der Erlaubt-Liste.
 DENY = ('conversations', 'quellen', 'checkouts', 'costs', 'analysis', 'editorial', 'hinweisliste', 'research', 'assistant.yml',
         'approvals.yml', '.ghostwriter', '.git', '.github')
-OUTPUT_SUFFIXES = {'.html', '.css', '.js', '.json', '.xml', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.md', '.txt'}
+# Downloads der Plugins (#829) kommen aus derselben Liste, damit Prüfung und Stelle nicht auseinanderlaufen
+OUTPUT_SUFFIXES = {'.html', '.css', '.js', '.json', '.xml', '.svg', '.png', '.jpg', '.jpeg', '.webp', '.md', '.txt'} \
+    | set(site_plugins.DOWNLOAD_SUFFIXES)
 PLACEHOLDER = re.compile(r'\$\{[A-Za-z_][A-Za-z0-9_]*\}')   # nicht ersetzter Platzhalter einer Vorlage (#1791)
 SECRET_PATTERNS = {
     'GitHub-Token': r'\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{20,}\b|github_pat_[A-Za-z0-9_]{20,}',
@@ -99,6 +112,7 @@ TEXT = {
            'register': 'Register', 'characters': 'Personen', 'places': 'Orte', 'terms': 'Begriffe',
            'occurrences': 'Fundstellen', 'in_section': 'In diesem Abschnitt', 'register_hint': 'Einträge aus allen Büchern, mit Fundstellen im Text.',
            'map': 'Karte', 'map_load': 'Hintergrundkarte von OpenStreetMap laden',
+           'select_pdf': 'Auswahl als PDF',
            'map_privacy': 'Erst nach dem Klick fragt Ihr Browser Kacheln bei tile.openstreetmap.org ab; dabei sieht OpenStreetMap Ihre Adresse.'},
     'en': {'library': 'Library', 'shelf': 'Shelf', 'all': 'All', 'series': 'Series', 'new': 'New', 'book': 'Book',
            'by': 'by', 'toc': 'Contents', 'read': 'Read', 'editions': 'Editions', 'edition': 'Edition',
@@ -115,6 +129,7 @@ TEXT = {
            'register': 'Index', 'characters': 'People', 'places': 'Places', 'terms': 'Terms',
            'occurrences': 'Occurrences', 'in_section': 'In this section', 'register_hint': 'Entries from all books, with places in the text.',
            'map': 'Map', 'map_load': 'Load OpenStreetMap background',
+           'select_pdf': 'Selection as PDF',
            'map_privacy': 'Only after the click does your browser request tiles from tile.openstreetmap.org; OpenStreetMap then sees your address.'},
 }
 ALLOWED_TAGS = {'p', 'br', 'hr', 'em', 'strong', 'i', 'b', 'u', 'sub', 'sup', 'blockquote', 'ul', 'ol', 'li', 'dl', 'dt', 'dd',
@@ -139,8 +154,8 @@ def public_block(config):
 
 def export_ref(ref, dest, cwd):
     """Erlaubt-Liste eines Git-Stands (Branch oder Tag) in einen Ordner schreiben; nichts anderes verlässt das Repository."""
-    listing = subprocess.run(['git', 'ls-tree', '--name-only', ref], cwd=cwd, capture_output=True, text=True).stdout.split()
-    paths = [p for p in EXPORT if p in listing]
+    listing = subprocess.run(['git', 'ls-tree', '-r', '--name-only', ref], cwd=cwd, capture_output=True, text=True).stdout.split()
+    paths = [p for p in EXPORT if any(name == p or name.startswith(p + '/') for name in listing)]
     if not paths:
         return False
     archive = subprocess.run(['git', 'archive', '--format=tar', ref, *paths], cwd=cwd, capture_output=True)
@@ -329,9 +344,10 @@ def book_model(entry, lib_config, meta, mode_override=None):
             if not approved and mode != 'draft' and not (explicit is True and mode == 'approved'):
                 continue
             body = assemble.shift_headings(manuscript.strip(), 3)
-            markup = render_markdown(body)
+            text = clean_markdown(body)   # dieselbe Quelle für Leseseite und PDF je Kapitel (#829)
+            markup = render_markdown(text)
             sections.append({'id': section.get('id') or '', 'number': f'{ci}.{si}', 'file': f'{ci}-{si}.html', 'title': head.get('title') or section['title'],
-                             'html': markup, 'text': plain(markup), 'draft': not approved})
+                             'html': markup, 'text': plain(markup), 'md': text, 'draft': not approved})
         if sections:
             model['chapters'].append({'number': ci, 'title': chapter['title'], 'subtitle': subtitle, 'sections': sections})
         if mode == 'excerpt' and model['chapters']:
@@ -367,6 +383,11 @@ class Site:
         self.series_feed_links = []
         self.map_points = []   # Punkte der Karte (#828, Q601), von build() gesetzt
         self.register = {}   # {Art: [Eintrag]} des Registers (#828), von build() gesetzt
+        self.plugin_menu = []   # [(Titel, Pfad)] der eigenen Seiten aus Plugins (#829), von build() gesetzt
+        self.plugin_register = []   # [(Buch, Beitrag)] der Register-Arten aus Plugins (#829)
+        self.plugins_used = []   # Namen der Plugins, die etwas beigesteuert haben (#829)
+        self.select_pdf = []   # Bücher der Auswahl als PDF (#829, Q613), von build() gesetzt
+        self.base_url = ''   # öffentliche Adresse der Seite (#1028, #829), von build() gesetzt
 
     def site_title(self):
         """Seitentitel (#1766): public.site_title, sonst der Name des Repositorys bzw. der Titel der Bibliothek."""
@@ -413,6 +434,37 @@ class Site:
             notes.append('site/templates/style.css ersetzt das Grundgerüst; das Thema und site/theme.css werden trotzdem geladen.')
         return wanted, notes
 
+    def collect_plugins(self):
+        """Einklinkstellen aller eingeschalteten Plugins einsammeln (#829); ein Fehler einer Stelle wird zum Hinweis."""
+        used = set()
+        for b in self.books:
+            collected = site_plugins.gather(b, self.lang, self.notes)
+            for tile in collected['tiles']['home'] + collected['tiles']['book']:
+                tile['book_title'] = b['title']
+            b['site_plugins'] = collected
+            self.plugin_register += [(b, contrib) for contrib in collected['register']]
+            used |= {page['plugin'] for page in collected['pages']} | {tile['plugin'] for tile in collected['tiles']['home'] + collected['tiles']['book']}
+            used |= {item['plugin'] for item in collected['downloads']} | {contrib['plugin'] for contrib in collected['register']}
+            used |= {block['plugin'] for blocks in collected['sidebar'].values() for block in blocks}
+        self.plugin_menu = self.menu_entries()
+        self.plugins_used = sorted(used)
+
+    def menu_entries(self):
+        """[(Titel, Pfad)] der eigenen Seiten für das Menü; heißen zwei gleich, kommt der Buchtitel dazu (#829)."""
+        raw = [(page['title'], page['rel'], b['title']) for b in self.books for page in b['site_plugins']['pages']]
+        counts = Counter(title for title, _, _ in raw)
+        return [(f'{title} ({book})' if counts[title] > 1 else title, rel) for title, rel, book in raw]
+
+    def plugin_pages(self):
+        """Eigene Seiten der Plugins (#829), jede mit Menüeintrag; der Text gilt als Markdown und wird bereinigt."""
+        for b in self.books:
+            for page in b['site_plugins']['pages']:
+                body = (f'<nav class="crumbs"><a href="../index.html">{esc(self.name)}</a> / '
+                        f'<a href="../buch/{esc(b["slug"])}/index.html">{esc(b["title"])}</a></nav>'
+                        f'<article class="plugin-page"><h1>{esc(page["title"])}</h1>{render_markdown(page["text"])}'
+                        f'<p class="muted">Plugin {esc(page["plugin"])}</p></article>')
+                self.page(page['rel'], f'{page["title"]} – {b["title"]}', body, depth=1, book=b)
+
     def template(self, name):
         own = self.root / 'site' / 'templates' / name
         return (own if own.is_file() else TEMPLATES / name).read_text(encoding='utf-8')
@@ -420,10 +472,13 @@ class Site:
     def page(self, rel, title, body, depth=0, description='', book=None):
         base = '../' * depth
         nav = [f'<a href="{base}index.html">{esc(self.t["home"])}</a>']
-        if self.register:
+        if self.register or self.plugin_register:
             nav.append(f'<a href="{base}register/index.html">{esc(self.t["register"])}</a>')
         if self.map_points:
             nav.append(f'<a href="{base}karte.html">{esc(self.t["map"])}</a>')
+        nav += [f'<a href="{base}{esc(rel)}">{esc(title)}</a>' for title, rel in self.plugin_menu]
+        if self.select_pdf:   # Auswahl als PDF (#829, Q613): Link nur, wenn die Seite gebaut wird
+            nav.append(f'<a href="{base}auswahl.html">{esc(self.t["select_pdf"])}</a>')
         if self.search:
             nav.append(f'<a href="{base}suche.html">{esc(self.t["search"])}</a>')
         license_text = self.license_text(book)
@@ -503,6 +558,7 @@ class Site:
             newest = sorted((b for b in shown if b['updated']), key=lambda b: b['updated'], reverse=True)[:5]
             if len(shown) > 1 and newest:
                 body.append(f'<section><h2>{esc(t["new"])}</h2><ul class="plain">' + ''.join(self.new_item(b) for b in newest) + '</ul></section>')
+        body.append(self.tile_sections('home', shown))
         if self.feed:   # Feed und Änderungsverlauf (#1028): Link nur, wenn beides gebaut wurde
             body.append(f'<p class="feed"><a href="rss.xml">RSS</a> · <a href="aenderungen.html">{esc(self.feed_label)}</a></p>')
             if self.series_feed_links:
@@ -510,6 +566,56 @@ class Site:
                                    for title, rel in self.series_feed_links)
                 body.append(f'<p class="feed series-feeds">{links}</p>')
         self.page('index.html', self.name, '\n'.join(body))
+
+    def tile_sections(self, where, books, prefix=''):
+        """Kacheln der Einklinkstelle „Kachel“ (#829) als eigener Abschnitt je Plugin; ohne Kacheln nichts."""
+        groups = {}
+        for b in books:
+            for tile in ((b.get('site_plugins') or {}).get('tiles') or {}).get(where) or []:
+                groups.setdefault(tile['plugin_title'], []).append(tile)
+        many = len(books) > 1
+        out = []
+        for title, tiles in groups.items():
+            out.append(f'<section class="plugin"><h2>{esc(title)}</h2>' + self.tile_list(tiles, prefix, many) + '</section>')
+        return ''.join(out)
+
+    def tile_list(self, tiles, prefix='', with_source=False):
+        """Kacheln als Liste: nur Text, ein Ziel nur als relativer Pfad; das Plugin bestimmt den Inhalt, nicht die Seite."""
+        out = ['<ul class="plugin-tiles">']
+        for tile in tiles:
+            inside = f'<strong>{esc(tile["title"])}</strong>'
+            if tile['text']:
+                inside += f'<span>{esc(tile["text"])}</span>'
+            if with_source and tile.get('book_title'):
+                inside += f'<span class="muted">{esc(tile["book_title"])}</span>'
+            out.append(f'<li><a href="{prefix}{esc(tile["href"])}">{inside}</a></li>' if tile['href'] else f'<li>{inside}</li>')
+        out.append('</ul>')
+        return ''.join(out)
+
+    def plugin_sidebar(self, b, s):
+        """Blöcke der Einklinkstelle „Seitenleiste“ für diesen Abschnitt (#829): Überschrift, Angaben, Text."""
+        blocks = ((b.get('site_plugins') or {}).get('sidebar') or {}).get(s.get('id')) or []
+        out = []
+        for block in blocks:
+            part = [f'<p><strong>{esc(block["title"])}</strong></p>']
+            if block['rows']:
+                part.append('<dl class="facts">' + ''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k, v in block['rows']) + '</dl>')
+            if block['text']:
+                part.append(f'<p>{esc(block["text"])}</p>')
+            out.append('<section class="plugin-facts">' + ''.join(part) + '</section>')
+        return ''.join(out)
+
+    def plugin_downloads(self, b, out_dir):
+        """Dateien der Einklinkstelle „Download“ neben PDF und EPUB (#829): nur angegebene Dateien, nur aus exports/<plugin>/."""
+        files = (b.get('site_plugins') or {}).get('downloads') or []
+        links = []
+        for item in files:
+            target = out_dir / 'downloads' / item['plugin'] / item['path']
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(item['source'], target)
+            title = f' title="{esc(item["description"])}"' if item['description'] else ''
+            links.append(f'<a href="downloads/{esc(item["plugin"])}/{esc(item["path"])}"{title}>{esc(item["label"])}</a>')
+        return links
 
     def series_info(self, sid):
         return next((x for x in (self.meta_series or []) if x.get('id') == sid), {})
@@ -641,10 +747,14 @@ class Site:
                 + (f' <span class="muted">{esc(str(e.get("date", ""))[:10])}</span>' if e.get('date') else '')
                 + (f' – <a href="https://github.com/{esc(self.link_repo)}/releases/tag/{esc(e["tag"])}">{esc(e["tag"])}</a>' if self.link_repo else '')
                 + '</li>' for e in b['editions']) + '</ul>')
+        links = []
         if b['downloads'] and self.link_repo and b['editions']:
             tag = b['editions'][-1]['tag']
-            body.append(f'<p>{esc(t["downloads"])}: ' + ', '.join(
-                f'<a href="https://github.com/{esc(self.link_repo)}/releases/tag/{esc(tag)}">{esc(d.upper())}</a>' for d in b['downloads']) + '</p>')
+            links += [f'<a href="https://github.com/{esc(self.link_repo)}/releases/tag/{esc(tag)}">{esc(d.upper())}</a>' for d in b['downloads']]
+        plugin_links = self.plugin_downloads(b, out_dir)   # #829: Dateien der Plugins neben PDF und EPUB
+        if links or plugin_links:
+            body.append(f'<p class="downloads">{esc(t["downloads"])}: ' + ', '.join(links + plugin_links) + '</p>')
+        body.append(self.tile_sections('book', [b], '../../'))
         body.append('</article>')
         self.page(f'{rel}/index.html', b['title'], '\n'.join(body), depth=2, description=b['short'], book=b)
         for c in b['chapters']:
@@ -671,6 +781,7 @@ class Site:
                 here = (f'<p><strong>{esc(t["in_section"])}</strong></p><ul class="side mentions">' + ''.join(
                     f'<li><a href="../../{esc(e["href"])}">{esc(e["name"])}</a></li>' for e in mentions) + '</ul>')
             toc = ''.join(f'<li{" aria-current=\"page\"" if x is s else ""}><a href="{esc(x["file"])}">{esc(self.num(b, x))}{esc(x["title"])}</a></li>' for x in c['sections'])
+            here += self.plugin_sidebar(b, s)   # #829: Angaben der Plugins neben dem Lesetext
             report = ''
             if self.issues and self.link_repo:
                 title = f'{b["title"]}, {self.num(b, s)}{s["title"]}'
@@ -700,8 +811,10 @@ class Site:
         for kind, entries in self.register.items():
             body.append(f'<section><h2>{esc(t[kind])}</h2><ul class="plain register">' + ''.join(
                 f'<li><a href="{esc(kind)}/{esc(e["slug"])}.html">{esc(e["name"])}</a></li>' for e in entries) + '</ul></section>')
+        body.append(self.register_plugin_overview())
         text = '\n'.join(body)
         self.page('register/index.html', t['register'], text, depth=1)
+        self.register_plugin_pages()
         for kind, entries in self.register.items():
             for e in entries:
                 out = [f'<nav class="crumbs"><a href="../../index.html">{esc(self.name)}</a> / <a href="../index.html">{esc(t["register"])}</a> / {esc(t[kind])}</nav>',
@@ -718,6 +831,40 @@ class Site:
                         for s in info['sections']) + '</ul></section>')
                 out.append('</article>')
                 self.page(e['href'], f'{e["name"]} – {t["register"]}', '\n'.join(out), depth=2)
+
+    def register_plugin_overview(self):
+        """Register-Arten der Plugins (#829) in der Übersicht; leere Liste, wenn kein Plugin eine beisteuert."""
+        out = []
+        for model, contrib in self.plugin_register:
+            part = [f'<section class="plugin"><h2>{esc(contrib["title"])}</h2>']
+            for kind in contrib['kinds']:
+                part.append(f'<h3>{esc(kind["title"])}</h3><ul class="plain register">' + ''.join(
+                    f'<li><a href="{esc(e["href"].split("register/", 1)[-1])}">{esc(e["name"])}</a></li>'
+                    for e in kind['entries']) + '</ul>')
+            part.append(f'<p class="muted">Plugin {esc(contrib["plugin"])} · '
+                        f'<a href="../buch/{esc(model["slug"])}/index.html">{esc(model["title"])}</a></p></section>')
+            out.append(''.join(part))
+        return ''.join(out)
+
+    def register_plugin_pages(self):
+        """Eine Seite je Eintrag der Register-Arten aus Plugins (#829), mit den Fundstellen im Buch."""
+        t = self.t
+        for model, contrib in self.plugin_register:
+            for kind in contrib['kinds']:
+                for entry in kind['entries']:
+                    out = [f'<nav class="crumbs"><a href="../../../../index.html">{esc(self.name)}</a> / '
+                           f'<a href="../../../index.html">{esc(t["register"])}</a> / {esc(kind["title"])}</nav>',
+                           f'<article class="entry"><h1>{esc(entry["name"])}</h1>']
+                    if entry['kind']:
+                        out.append(f'<p class="muted">{esc(entry["kind"])}</p>')
+                    if entry['short']:
+                        out.append(f'<p>{esc(entry["short"])}</p>')
+                    out.append(f'<h3><a href="../../../../buch/{esc(model["slug"])}/index.html">{esc(model["title"])}</a></h3>'
+                               f'<h4>{esc(t["occurrences"])}</h4><ul class="plain">' + ''.join(
+                                   f'<li><a href="../../../../buch/{esc(model["slug"])}/{esc(s["file"])}">{esc(s["number"])} {esc(s["title"])}</a></li>'
+                                   for s in entry['sections']) + '</ul>')
+                    out.append(f'<p class="muted">Plugin {esc(contrib["plugin"])}</p></article>')
+                    self.page(entry['href'], f'{entry["name"]} – {t["register"]}', '\n'.join(out), depth=4)
 
     def search_page(self):
         t = self.t
@@ -779,9 +926,10 @@ def build_feed(site, models, args):
     print(f'✓ Feed: {len(events)} Meldungen, höchstens {site_feeds.MAX}', file=sys.stderr)
 
 
-def scan_output(out):
+def scan_output(out, pdf_files=()):
     """Unerlaubte Pfade, Dateiarten, Schlüsselmuster und übrig gebliebene Platzhalter in der fertigen Seite;
-    nie die Werte nennen."""
+    nie die Werte nennen. `pdf_files` sind die selbst erzeugten PDFs der Auswahl (#829): nur sie dürfen .pdf sein."""
+    pdf_files = {str(p).replace('\\', '/') for p in pdf_files}
     problems = []
     for p in sorted(Path(out).rglob('*')):
         if p.is_symlink():
@@ -792,7 +940,10 @@ def scan_output(out):
         rel = p.relative_to(out)
         if any(part in DENY for part in rel.parts):
             problems.append(f'{rel}: Pfad steht auf der Sperrliste')
-        if p.suffix.lower() not in OUTPUT_SUFFIXES:
+        suffix = p.suffix.lower()
+        if suffix == '.pdf' and str(rel).replace('\\', '/') in pdf_files:
+            continue   # erzeugte Kapitel-PDFs der Auswahl: Binärdatei, nur hier erlaubt (#829)
+        if suffix not in OUTPUT_SUFFIXES:
             problems.append(f'{rel}: Dateiart nicht erlaubt')
             continue
         if p.suffix.lower() in ('.png', '.jpg', '.jpeg', '.webp'):
@@ -851,17 +1002,23 @@ def build(args):
             return 1
         site = Site(root, out, args, config, models)
         site.meta_series = series
+        site.collect_plugins()   # #829: Einklinkstellen der eingeschalteten Plugins
         site.assets()
         site.register = site_register.collect(models)
         site.apply_register()
         site.map_points = site_map.points(site.register)
         build_feed(site, models, args)
+        # Auswahl als PDF (#829, Q613): erst die PDFs, dann die Seiten. So steht der Menüpunkt nur auf der Seite, wenn
+        # die Auswahl wirklich entstanden ist, und zeigt nie auf eine fehlende auswahl.html.
+        import site_pdf
+        pdf_files = site_pdf.build(site, args)
         for note in site.notes:
             print(f'ⓘ {note}', file=sys.stderr)
         site.home()
         for m in models:
             site.book(m)
-        if site.register:
+        site.plugin_pages()
+        if site.register or site.plugin_register:
             site.register_pages()
         if site.map_points:
             site.page('karte.html', site.t['map'], site_map.page_body(site.map_points, site.t))
@@ -869,7 +1026,7 @@ def build(args):
             site.search_page()
         if args.readme_out:
             Path(args.readme_out).write_text(readme_text(site), encoding='utf-8')
-    problems = scan_output(out)
+    problems = scan_output(out, pdf_files)
     if problems:
         for line in problems:
             print(f'✗ {line}', file=sys.stderr)
@@ -878,7 +1035,8 @@ def build(args):
     publish, reason = status(site, args.private, models)
     (out / 'site-status.json').write_text(json.dumps(
         {'publish': publish, 'reason': reason, 'site_repo': site.site_repo, 'site_title': site.name,
-         'books': [m['slug'] for m in models], 'search': site.search, 'theme': site.theme, 'sort': site.sort, 'notes': site.notes},
+         'books': [m['slug'] for m in models], 'search': site.search, 'theme': site.theme, 'sort': site.sort,
+         'plugins': site.plugins_used, 'select_pdf': site.select_pdf, 'notes': site.notes},
         ensure_ascii=False, indent=2), encoding='utf-8')
     gh_out = os.environ.get('GITHUB_OUTPUT')
     if gh_out:
@@ -903,6 +1061,8 @@ def main(argv):
     ap.add_argument('--pages-cname', default=os.environ.get('GW_PAGES_CNAME', ''), help='eigene Domain aus den Pages-Einstellungen')
     ap.add_argument('--feed-state', default=os.environ.get('GW_FEED_STATE', ''), help='vorheriger Feed-Zustand als Datei (lokaler Lauf)')
     ap.add_argument('--feed-state-url', default=os.environ.get('GW_FEED_STATE_URL', ''), help='vorheriger Feed-Zustand als URL der veröffentlichten Seite')
+    ap.add_argument('--select-pdf-state', default=os.environ.get('GW_SELECT_PDF_STATE', ''), help='vorheriger Zustand der Auswahl als PDF als Datei (lokaler Lauf, #829)')
+    ap.add_argument('--select-pdf-state-url', default=os.environ.get('GW_SELECT_PDF_STATE_URL', ''), help='vorheriger Zustand der Auswahl als PDF als URL der veröffentlichten Seite (#829)')
     ap.add_argument('--theme', help='Thema für diesen Bau (überschreibt public.theme): ' + ', '.join(THEMES))
     ap.add_argument('--readme-out', help='README.md aus dem Regal hierher schreiben')
     return build(ap.parse_args(argv[1:]))
