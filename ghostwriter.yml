@@ -4,7 +4,7 @@ project:
   title_short: "Zypern"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Zypern"
   subtitle: ""
-  author: "Peter Löffler"
+  author: Peter Löffler
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: 'Die Küsten Zyperns: Latsi, Paphos, Limassol, Akrotiri, Vasilikos, Larnaca, Kap Greco, Famagusta, Karpaz, Kyrenia und die Morphou-Bucht, mit Feuern, Ankerplätzen, Schutzgebieten und Einreiseregeln.'
