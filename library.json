@@ -16145,10 +16145,10 @@
         ],
         "goals": {}
       },
-      "pending": 0,
+      "pending": 1,
       "open_pulls": {
-        "total": 1,
-        "changes": 0,
+        "total": 2,
+        "changes": 1,
         "chat": 0,
         "claude": 0,
         "other": 1
