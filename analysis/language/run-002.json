@@ -1,0 +1,81 @@
+{
+ "kind": "language",
+ "scope": "7",
+ "run": "run-002",
+ "created_at": "2027-01-02T05:04:17+00:00",
+ "result_digest": "8f01667de8abec4dfd557302f4ac90898e3ae644ab825ceb3c93eec484d6adc3",
+ "items": [
+  {
+   "kind": "long_sentence",
+   "text": "Satz mit 44 Wörtern",
+   "quote": "Der Kanal ist als Sonderreservat im Meer (Posebni rezervat u moru, seit 1980, 429",
+   "where": "7.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sjole“ 3× innerhalb von 80 Wörtern",
+   "quote": "Sjole",
+   "where": "7.1"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Sveta“ 4× innerhalb von 80 Wörtern",
+   "quote": "Eine kleine Halbinsel, die nach Westen in Rt Sveta Eufemija ausläuft, teilt die Bucht",
+   "where": "7.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Eufemija“ 3× innerhalb von 80 Wörtern",
+   "quote": "Eine kleine Halbinsel, die nach Westen in Rt Sveta Eufemija ausläuft, teilt die Bucht",
+   "where": "7.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„liegt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Rovinj (italienisch Rovigno, 45°05'N, 13°38'E) liegt in einer Bucht, die sich zwischen Rt Montauro",
+   "where": "7.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Rovinj“ 3× innerhalb von 80 Wörtern",
+   "quote": "Rovinj",
+   "where": "7.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Stunden“ 3× innerhalb von 80 Wörtern",
+   "quote": "131 verlangt für Rovinj die Anforderung 72 Stunden vorher; die Fristen für Pula und",
+   "where": "7.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Marina“ 3× innerhalb von 80 Wörtern",
+   "quote": "ACI Marina Rovinj",
+   "where": "7.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Galerie“ 4× innerhalb von 80 Wörtern",
+   "quote": "Galerie",
+   "where": "7.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Säule“ 3× innerhalb von 80 Wörtern",
+   "quote": "Južna luka, Wellenbrecherkopf: Fl.R 3 s, 7 m, 3 sm, roter Turm mit Säule",
+   "where": "7.2"
+  },
+  {
+   "kind": "repetition",
+   "text": "„liegt“ 3× innerhalb von 80 Wörtern",
+   "quote": "Rt Korente (45°04'N, 13°38'E) liegt 0,4 sm SSW von Rt Montauro (7.2) und 6,5",
+   "where": "7.3"
+  },
+  {
+   "kind": "repetition",
+   "text": "„Felsen“ 3× innerhalb von 80 Wörtern",
+   "quote": "Die Küste dazwischen ist von Inselchen, Felsen und Unterwassergefahren gesäumt.",
+   "where": "7.3"
+  }
+ ]
+}

@@ -2556,3 +2556,30 @@ checks:
   report: editorial/strukturlektorat-abschnitt-2-3-2027-01-01.md
   note: 'Strukturlektorat 2.3 Baia di Muggia auf der Fassung 83de3e2; sechs Hinweise (b-001 bis b-006), Ausführlichkeit: strecken. Keine Textänderung.'
   notes: 6
+- id: pr-216
+  kind: analysis:language
+  scope:
+  - ch-07-rovinj
+  date: '2027-01-02'
+  result: passed_with_notes
+  time: 05:04
+  commit: ddfa1ce78318cb970c46408b1a30b53f510ed4ea
+  digests:
+    sec-07-01-limski-kanal: sha256:b65bff734f0c6852
+    sec-07-02-luka-rovinj: sha256:b35d82f43fd9a63b
+    sec-07-03-rt-korente-bis-rt-barbariga: sha256:2f6dc599f7a70661
+  report: analysis/language/run-002.md
+  run: run-002
+- id: pr-217
+  kind: structure
+  scope:
+  - sec-07-02-luka-rovinj
+  date: '2027-01-02'
+  result: passed_with_notes
+  time: 05:06
+  commit: ddfa1ce78318cb970c46408b1a30b53f510ed4ea
+  digests:
+    sec-07-02-luka-rovinj: sha256:b35d82f43fd9a63b
+  report: editorial/strukturlektorat-abschnitt-7-2-2027-01-02.md
+  note: 'Strukturlektorat 7.2 Luka Rovinj auf der Fassung ddfa1ce; Ausführlichkeit: strecken. Keine Textänderung.'
+  notes: 8

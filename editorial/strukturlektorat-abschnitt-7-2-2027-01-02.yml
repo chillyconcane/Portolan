@@ -1,0 +1,72 @@
+bericht: editorial/strukturlektorat-abschnitt-7-2-2027-01-02.md
+befunde:
+- id: b-001
+  abschnitt: sec-07-02-luka-rovinj
+  schweregrad: gering
+  art: aufbau
+  befund: 'Vier der fünf Sätze des Lotsenabsatzes vergleichen Quellen statt den Ort zu beschreiben: Satz 1 stellt die Lotsenpflicht aus der Verordnung der Angabe in Pub. 131 gegenüber, Satz 3 erklärt, die Fristen für Pula und Poreč gälten für andere Häfen, Satz 4 nennt eine weitere Frist, Satz 5 stellt den Unterschied fest. Nur Satz 2 trägt eine Handlung (Lotsen aus Pula, Istra Pilot, UKW 8, Übernahmestelle). Der Schluss „und die Lotsenstation bestätigt sie auf Anfrage“ hat weder im Abschnitt noch im Rechercheblock einen Beleg. Der frühere Befund b-004 vom 09.12.2026 ist mit der Einarbeitung Q3c am 22.12.2026 zurückgekehrt.'
+  richtung: Die Handlung in drei Sätzen führen (wer lotsenpflichtig ist, welche Frist für Rovinj gilt, wo und auf welchem Kanal die Übernahme erfolgt), den Quellenvergleich mit den Fristen für Pula und Poreč in den Rechercheblock verschieben und die Bestätigungsformel streichen oder belegen.
+  alt: Zwischen Verordnung und Pub. 131 bleibt für Rovinj ein Unterschied; für die Planung ist die längere Frist die sichere, und die Lotsenstation bestätigt sie auf Anfrage.
+  frage: Soll im Text nur die längere Frist (72 Stunden) stehen, oder sollen beide Fristen mit ihrer Herkunft genannt bleiben?
+  status: offen
+- id: b-002
+  abschnitt: sec-07-02-luka-rovinj
+  schweregrad: gering
+  art: aufbau
+  befund: 'Der Absatz nennt zuerst ein Ankerverbot für die ganze Bucht, danach zwei Ankerplätze „für größere Schiffe“ und drei Ankerflächen aus der Hafenordnung. In welchem Verhältnis Verbot und Flächen stehen, sagt der Text nicht; der Leser muss es aus „vor dem Ankern in der Seekarte und bei der Hafenbehörde bestätigen lassen“ schließen. Im Band lösen vergleichbare Stellen das Verhältnis ausdrücklich auf (9.4: Ankern im Hafen Pula nur mit Genehmigung). Die drei Flächen stammen aus der Ordnung der Hafenverwaltung, die Bestätigung wird aber bei der Hafenbehörde gesucht. Der räumliche Geltungsbereich des Verbots ist in INITIAL #1305 als b-006 offen; die Struktur kann ihn nicht entscheiden.'
+  richtung: Das Verhältnis einmal ausdrücklich benennen (Verbot außerhalb der ausgewiesenen Flächen und Reeden, Benutzung nur mit Erlaubnis) und die zuständige Stelle richtig zuordnen, sobald b-006 geklärt ist.
+  alt: In der Bucht von Rovinj gilt ein Ankerverbot außer im Notfall.
+  frage: Sollen die drei Flächen als Ausnahme vom Verbot erscheinen, oder als Plätze, die nur mit Erlaubnis der Hafenbehörde benutzt werden dürfen?
+  status: offen
+- id: b-003
+  abschnitt: sec-07-02-luka-rovinj
+  schweregrad: gering
+  art: aufbau
+  befund: 'Zwei Stellen stehen unmittelbar hintereinander, ohne dass ihre Rolle erkennbar wird: „Die Hafenbehörde Rovinj hört die UKW-Kanäle 10 und 16 ab (Stand 2025)“ und „Die Hafenverwaltung ruft sich ‚Rovinj Traffic‘ auf UKW 10“. Beide Angaben betreffen Kanal 10; eine der Stellen ist für die Anmeldung zuständig, die andere für die Ordnung, aus der die Ankerflächen stammen. Der Abschnitt verwendet danach beide Bezeichnungen weiter, ohne sie zu trennen. „ruft sich … auf UKW 10“ ist zudem unklar formuliert.'
+  richtung: Je einmal Rolle und Kanal nennen (Hafenverwaltung – Ordnung und Anmeldung als „Rovinj Traffic“ auf UKW 10; Hafenbehörde – Aufsicht, Anker- und Genehmigungsfragen) oder, wo dieselbe Stelle gemeint ist, nur eine Bezeichnung verwenden; die Formulierung berichtigen.
+  alt: Die Hafenbehörde Rovinj hört die UKW-Kanäle 10 und 16 ab (Stand 2025).
+  frage: Sind Hafenbehörde (lučka kapetanija) und Hafenverwaltung (lučka uprava) hier bewusst als zwei Stellen gemeint, mit den genannten Kanälen?
+  status: offen
+- id: b-004
+  abschnitt: sec-07-02-luka-rovinj
+  schweregrad: gering
+  art: aufbau
+  befund: 'Die Ansteuerung endet mit „Die Einfahrt in die beiden Häfen nach aktueller Seekarte und den Hafenfeuern planen.“ Die Einfahrtsfeuer stehen im selben Abschnitt unter „Rovinj – Feuer“ (Južna luka: Wellenbrecherkopf Fl.R 3 s und Molenkopf Fl.G 3 s; Sjeverna luka: Kai Fl.G 3 s), werden aber nicht als Zeichen der Einfahrt benannt. Welches Feuer welche Zufahrt bezeichnet, bleibt offen; der Satz gibt keine Handlung. Andere Hafenbeschreibungen des Bandes nennen die Zeichen (5.2: Einfahrt zwischen roter befeuerter und grüner unbefeuerter Tonne, Kurs etwa 060°).'
+  richtung: Die beiden Einfahrten mit ihren Feuerkennungen benennen und den Seekartenvorbehalt dahinter belassen; belegen, welches Feuer welche Zufahrt markiert.
+  alt: Die Einfahrt in die beiden Häfen nach aktueller Seekarte und den Hafenfeuern planen.
+  frage: Trägt Pub. 131 (Abschn. 20.14) oder die Seekarte die Zuordnung der vier Feuer zu den beiden Einfahrten, sodass sie im Text genannt werden kann?
+  status: offen
+- id: b-005
+  abschnitt: sec-07-02-luka-rovinj
+  schweregrad: gering
+  art: aufbau
+  befund: 'Wind, Strom und Wetterschutz fehlen für Bucht und Stadthafen. Der Stadthafen heißt „durch Wellenbrecher geschützt“, ohne zu sagen, gegen welche Winde dieser Schutz reicht und wo er endet; die Kurzregel schließt eine Schutzgarantie aus der Hafenform aus. Für die Bucht fehlen Windsituation und örtlicher Strom. Nur die Marina nennt eine Grenze („guten Schutz außer bei starkem SW-Wind“). Abschnitt 8 der Revierübersichten verlangt für Hafen und Marina den Wetterschutz nach Windrichtung und für Ankerplatz und Bucht den Schutz nach Windrichtung; die Kurzregel führt Wetter und See unter „Fakten je Ort“.'
+  richtung: Für Bucht, Stadthafen und Marina die geschützten Windrichtungen und die Grenzen des Schutzes nennen, dazu Windsituation und Strom; Belege in Pub. 131 (2025) Abschn. 20.14 und 20.7, bei der Hafenverwaltung und beim Betreiber. Ergänzen ist ein Schreibauftrag nach der Faktenprüfung.
+  alt: Der Stadthafen ist durch Wellenbrecher geschützt und hat Kais mit 2 bis 7 m Tiefe.
+  frage: Gibt die Quelle für die Bucht eine Aussage zu Wind und Strom her, oder bleibt es bei der Schutzangabe der Marina?
+  status: offen
+- id: b-006
+  abschnitt: sec-07-02-luka-rovinj
+  schweregrad: gering
+  art: aufbau
+  befund: 'Versorgung und Entgelte fehlen. Weder beim Stadthafen noch bei der Marina stehen Wasser, Strom, Treibstoff, Werft oder Service, und keine der beiden Stellen nennt ein Entgelt oder wo es erhoben wird. Die Kurzregel zählt Versorgung (nur Belegtes; „Marina“ heißt nicht Wasser und Treibstoff) und Preise und Kontakte mit Stand zu den Fakten je Ort; Abschnitt 8 nennt Versorgung, Zuständigkeit und Formalitäten als übliche Inhalte einer Hafenbeschreibung. Im Band führen andere Abschnitte diese Angaben mit Abrufdatum (1.3: Wasser und Strom an den Bojen der Lega Navale; 9.4: 19 Stege mit Strom und Wasser bei der Marina Veruda).'
+  richtung: Wasser, Strom, Treibstoff und Service nur mit Beleg ergänzen (aci-marinas.com für die Marina, port-rovinj.hr für den Stadthafen) und den Stand nennen; Entgelte und ihre Erhebung nur, wenn eine amtliche oder Betreiberquelle sie trägt. Ohne Beleg bleibt die Lücke offen und wird als solche gekennzeichnet.
+  frage: Sollen Versorgung und Entgelte in 7.2 ergänzt werden, oder bleibt der Abschnitt hier knapp, bis der Betreiber antwortet?
+  status: offen
+- id: b-007
+  abschnitt: sec-07-02-luka-rovinj
+  schweregrad: gering
+  art: wiederholung
+  befund: 'Der Kirchturm wird zweimal mit derselben vollständigen Ortsangabe eingeführt: in „Inseln und Landmarken“ und im Ankerabsatz. Beim zweiten Mal genügt der Kirchturm als Bezug; die Wiederholung der vollständigen Kennzeichnung macht den Satz länger, ohne etwas hinzuzufügen.'
+  richtung: Beim zweiten Mal kurz auf den bereits eingeführten Kirchturm verweisen.
+  alt: etwa 300 m NNW des spitzen Kirchturms nahe Rt Sveta Eufemija
+  frage: Bleibt die vollständige Ortsangabe beim Ankerplatz bewusst stehen, weil sie dort die einzige Peilhilfe ist?
+  status: offen
+- id: b-008
+  abschnitt: sec-07-02-luka-rovinj
+  schweregrad: gering
+  art: kontinuitaet
+  befund: 'Der Ortsregistereintrag pl-rovinj nennt in short „Im Band als Ort und Hafen im Abschnitt 7.1 behandelt“, während der Ort in 7.2 (Luka Rovinj) behandelt wird; 7.1 ist der Limski kanal. Die Liste sections mit 7.1, 7.2 und 7.3 ist richtig, weil Rovinj in 7.1 und 7.3 nur genannt wird. Die Position (45,08333 / 13,63333, Punktzweck Übersichtspunkt, Genauigkeit 1 sm) passt zum Lagesatz im Manuskript.'
+  richtung: short auf 7.2 setzen und den Eintrag in einem Schreibauftrag nachziehen; die Positionsangabe bleibt unverändert.
+  frage: Bleibt die Position als gerundeter Übersichtspunkt ohne neuen externen Abgleich stehen?
+  status: offen
