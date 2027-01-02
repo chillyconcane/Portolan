@@ -1,0 +1,16 @@
+# Bonifacio und die Straße von Bonifacio – Auflage 1
+
+- Tag: `bonifacio-und-die-strasse-von-bonifacio-auflage-1`
+- Erscheinungsdatum: mit dem Bau der Auflage (Dezember 2026)
+- Formate: PDF, DOCX, EPUB
+
+## Inhalt
+
+Erste Auflage des Regionalbands. Enthalten sind das Vorwort und alle 4 Kapitel (8 Abschnitte):
+
+1. Die Straße von Bonifacio
+2. Bonifacio
+3. Die Lavezzi-Inseln und Cavallo
+4. Von Bonifacio bis Senetosa
+
+Redaktionsstand Dezember 2026. Änderungsanfällige Angaben (Feuer, Hafen- und Behördenangaben, Seehandbuchstände) tragen Quelle und Stand; Angaben, die amtlich nicht belegt waren, sind im Text als „nicht belegt“ oder als Angabe von Fremdseiten gekennzeichnet. Positionsangaben sind keine Navigationsgrundlage.
