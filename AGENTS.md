@@ -53,5 +53,5 @@ Prüfen, Bauen, Hochladen, Mergen und Veröffentlichen bleiben getrennt. Ein Upl
 
 Vor einer Aufgabe, die zu einem dieser Plugins passt, dessen Hülle vollständig lesen. Plugins lockern keine Kernregeln: Freigaben nur mit ausdrücklicher Bestätigung, Prüfung und Qualitätssicherung wie im Kern, kein ganzes Buch im Chat, Budget und Kosten bleiben beim Kern. Im Zweifel gilt `START.md`.
 
-- **Guide** 0.4.0: `.claude/skills/plugin-guide/SKILL.md`; Befehle: Guide (GD)
+- **Guide** 0.5.0: `.claude/skills/plugin-guide/SKILL.md`; Befehle: Guide (GD)
 <!-- ghostwriter-plugins: Ende -->
