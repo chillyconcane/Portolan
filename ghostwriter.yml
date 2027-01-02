@@ -4,7 +4,7 @@ project:
   title_short: Thermaischer Golf und Thessaloniki
   working_title: Thermaischer Golf und Thessaloniki
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Der Thermaische Golf: Kap Dermatas, Stomio, Platamon, Axios-Delta, Bucht und Hafen Thessaloniki, Epanomi, Megalo Emvolo, Nea Michaniona, Nea Moudania und Potidea-Kanal, mit Feuern, Ankerplätzen und Regeln.'
@@ -12,7 +12,7 @@ project:
   target_audience: ''
   book_type: ''
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
