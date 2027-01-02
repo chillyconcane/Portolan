@@ -4,7 +4,7 @@ project:
   title_short: Marseille und die Calanques
   working_title: Marseille und die Calanques
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Marseille mit Frioul-Inseln, Planier und Riou, die Calanques und Cassis mit Port-Miou.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn im Golfe du Lion, an der Küste der Provence oder auf der Überführung zwischen Spanien und der Côte d’Azur selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
