@@ -4,7 +4,7 @@ project:
   title_short: Sizilien und Malta – Reviergrundlagen
   working_title: Das Revier im Überblick
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Reviergrundlagen für Sizilien und Malta: Wind, Strom und Seegang, Leuchtfeuer, Seekarten, Funk und Wetterberichte, Formalitäten zwischen Italien und Malta und die Regeln der Schutz- und Sperrgebiete.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
