@@ -4,7 +4,7 @@ Deutsch · [English](PLUGINS.en.md)
 
 Plugins erweitern GhostWriter um Abläufe für bestimmte Buchtypen oder Aufgaben, etwa einen Revierführer (Guide) oder ein Film-Paket. Sie liegen im eigenen Repository [ploeffler/ghostwriter-plugins](https://github.com/ploeffler/ghostwriter-plugins), jedes Plugin in einem eigenen Ordner mit eigener Version (Tag `<name>-v<version>`). Ein Buch nutzt ein Plugin erst, wenn es eingeschaltet ist.
 
-**Stand:** Format, Prüfung und Hüllen sind umgesetzt (ghostwriter-plugins#2, Stufe 1). Vorhanden sind `film` (Teaser und Kurzfilm, Version 0.1.0), `erinnerung` (Anekdoten und Material, Version 0.2.0), `figuren` (Figurenbild und Figurengespräch, Version 0.1.0), `pdf-gestaltung` (zwei deklarative PDF-Stile, Version 0.1.0, Tag `pdf-gestaltung-v0.1.0`) und `guide` (Revier-, Reise- und Wanderführer, mit Gerüst, Steckbrief, Karten und Prüfungen); neu mit 2.2.0 sind `hoerbuch` ([Hörbuch](#hörbuch-1007)), `queue` ([Auftrags-Queue](#auftrags-queue-835)) und das bibliotheksweite `publish` ([Veröffentlichen](#veröffentlichen-an-ziele-1329)); mit 2.3.0 kommt `verlag` ([Verlagspaket](#verlagspaket-651)). Alle Plugins mit Version stehen im [Plugin-Repository](https://github.com/ploeffler/ghostwriter-plugins); `hello` ist das Beispiel zum Format. Das **Einspielen per Update-Lauf** ist umgesetzt (#811, Stufe 2; [Update-Lauf](UPDATES.md#plugins-im-update-lauf-811)). **Geplant** sind weitere Plugin-Quellen, die Plugin-Vorgaben je Buchtyp und die Andockstellen der einzelnen Arten (Vorlagen, Prüfungen, Aufträge, Ausgaben, Ansichten); Bausteine im Text folgen mit v1.8 (#791).
+**Stand:** Format, Prüfung und Hüllen sind umgesetzt (ghostwriter-plugins#2, Stufe 1). Vorhanden sind `film` (Teaser und Kurzfilm, Version 0.1.0), `erinnerung` (Anekdoten und Material, Version 0.2.0), `figuren` (Figurenbild und Figurengespräch, Version 0.1.0), `pdf-gestaltung` (zwei deklarative PDF-Stile, Version 0.1.0, Tag `pdf-gestaltung-v0.1.0`) und `guide` (Revier-, Reise- und Wanderführer, mit Gerüst, Steckbrief, Karten, Prüfungen und seit 0.5.0 zwei [Einklinkstellen](#einklinkstellen-auf-der-website-829) auf der Website); neu mit 2.2.0 sind `hoerbuch` ([Hörbuch](#hörbuch-1007)), `queue` ([Auftrags-Queue](#auftrags-queue-835)) und das bibliotheksweite `publish` ([Veröffentlichen](#veröffentlichen-an-ziele-1329)); seit 2.3.0 gibt es `verlag` ([Verlagspaket](#verlagspaket-651)); mit 2.4.0 kann `film` zusätzlich ein [Paket für animierte Trailer](#film-paket-für-animierte-trailer-523) erzeugen (Version 0.2.0). Alle Plugins mit Version stehen im [Plugin-Repository](https://github.com/ploeffler/ghostwriter-plugins); `hello` ist das Beispiel zum Format. Das **Einspielen per Update-Lauf** ist umgesetzt (#811, Stufe 2; [Update-Lauf](UPDATES.md#plugins-im-update-lauf-811)). **Geplant** sind weitere Plugin-Quellen, die Plugin-Vorgaben je Buchtyp und die Andockstellen der einzelnen Arten (Vorlagen, Prüfungen, Aufträge, Ausgaben, Ansichten); Bausteine im Text folgen mit v1.8 (#791).
 
 ## Begriffe
 
@@ -56,6 +56,7 @@ Pflicht sind `name` (gleich dem Ordnernamen), `title` (de, en), `version` (SemVe
 | 6a Ausgaben neben dem Buch | `exports` | – |
 | 6b Bausteine und Satz-Hooks (ab v1.8, #791) | `blocks` | `blocks`, `hooks` |
 | 7 Ansichten und Widgets | `views` | – |
+| 8 Einklinkstellen der Website (#829) | `site` | `site` |
 
 ## Prüfen
 
@@ -108,6 +109,63 @@ structure:
 - Anlegen: `python scripts/matter.py <buch> add plugin --plugin index --part psm --title "PSM-Index"`. In der Liste „Vor- und Nachspann“ erscheint der Teil als „vom Plugin“; geändert wird er in den Einstellungen des Plugins (`plugins.index`), nicht wie ein Manuskript.
 - Prüfung: `validate_project.py` prüft eindeutige IDs und dass das Plugin eingeschaltet ist und den Hook `back_matter` anmeldet. Die Regel „Glossar nur einmal“ gilt für Plugin-Teile nicht.
 
+## Einklinkstellen auf der Website (#829)
+
+Die öffentliche Bibliothek (#826) bietet Plugins **fünf feste Stellen**. Ein Plugin, das in einem Buch eingeschaltet und eingespielt ist, erscheint dort ohne weitere Einstellung; ist es ausgeschaltet, ändert sich nichts.
+
+| Stelle | Wo sie erscheint | Rückgabe des Skripts |
+|---|---|---|
+| `register` | Register: eigene Arten, eine Seite je Eintrag mit den Fundstellen im Buch | `kinds` mit `entries` |
+| `tiles` | Kacheln auf der Startseite (`where: home`) oder der Buchseite (`where: book`, Vorgabe) | `tiles` |
+| `sidebar` | Seitenleiste neben dem Lesetext, je Abschnitt | `items` |
+| `downloads` | neben PDF und EPUB auf der Buchseite | `files` |
+| `pages` | eigene Seite unter `seiten/<buch>-<plugin>-<slug>.html` mit Menüeintrag | `pages` |
+
+Erklärt wird das in `plugin.yml` unter `site` (Art `site`, `capabilities.scripts` braucht `site`):
+
+```yaml
+kinds: [instructions, data, exports, site]
+capabilities:
+  scripts: [export, site]
+site:
+  sidebar:
+    script: site/sidebar.py
+    title: { de: Hafen-Steckbrief, en: Harbour fact sheet }
+  downloads:
+    script: site/downloads.py
+    title: { de: Routen, en: Routes }
+```
+
+Jede Stelle braucht `script`, dazu `title` (Überschrift auf der Seite) und wahlweise `description`; nur Kacheln kennen zusätzlich `where`.
+
+**Aufruf:** Der Seitenbau startet das Skript wie andere Plugin-Skripte (eigener Prozess, Zeitgrenze, keine Schlüssel außer den in `secrets` genannten); Arbeitsordner ist der Plugin-Ordner, `GW_BOOK` zeigt auf das Buch. JSON auf stdin:
+
+```json
+{"site": "sidebar", "plugin": "guide", "language": "de",
+ "book": {"slug": "revier-adria", "title": "Revierführer Adria", "mode": "approved"},
+ "root": "/pfad/zum/buch",
+ "sections": [{"id": "sec-02-02", "number": "2.2", "file": "2-2.html", "chapter": "Testrevier", "title": "Testhafen"}],
+ "chapters": [{"number": 2, "title": "Testrevier"}]}
+```
+
+`root` ist die Kopie des Buchs, die der Seitenbau liest: Daten liegen unter `plugins/<plugin>/`, Ausgaben unter `exports/<plugin>/`. `sections[].id` ist die stabile Abschnitts-ID aus `ghostwriter.yml`; nur sie verbindet einen Beitrag mit der richtigen Seite, und nur Abschnitte, die auf der Website stehen, sind in der Liste. Alle Texte kommen in der Sprache der Seite (`language`).
+
+**Rückgabe je Stelle** (JSON auf stdout, alle Texte reiner Text in dieser Sprache):
+
+- `register`: `{"kinds": [{"id": "haefen", "title": "Häfen", "entries": [{"name": "Triest", "kind": "Hafen", "short": "…", "sections": ["sec-02-02"]}]}]}`. `id` klein mit Bindestrich. Ein Eintrag ohne Fundstelle in einem gezeigten Abschnitt erscheint nicht (wie im Kernregister); seine Seite entsteht unter `register/<buch>/<plugin>/<art>/<eintrag>.html`.
+- `tiles`: `{"tiles": [{"title": "Heute", "text": "…", "href": "seiten/…"}]}`. `href` ist ein relativer Pfad ab der Wurzel der Seite und darf nicht aus ihr herausführen; ohne `href` ist die Kachel reiner Text.
+- `sidebar`: `{"items": [{"sections": ["sec-02-02"], "title": "Steckbrief", "rows": [["Funkkanal", "Kanal 17"]], "text": "…"}]}`. `rows` sind Paare aus Bezeichnung und Wert, `text` ist ein Absatz.
+- `downloads`: `{"files": [{"path": "kapitel-02.gpx", "label": "GPX Kapitel 2", "description": "…"}]}`. `path` liegt unter `exports/<plugin>/` und muss dort schon stehen, etwa aus `python scripts/plugins.py export guide/gpx <buch>`; erlaubt sind `.gpx`, `.geojson`, `.json`, `.csv` und `.txt`. Die Datei landet unter `buch/<slug>/downloads/<plugin>/` und behält einen Unterordner aus `path`, damit zwei gleichnamige Dateien aus verschiedenen Unterordnern sich nicht überschreiben.
+- `pages`: `{"pages": [{"slug": "karte", "title": "Karte", "text": "## …"}]}`. `slug` klein mit Bindestrich; `text` gilt als Markdown und wird bereinigt (kein Skript, kein Formular, kein eingebettetes Bild). Heißt eine Seite in zwei Büchern gleich, steht der Buchtitel im Menü dahinter.
+
+**Grenzen:** Ein Fehler im Skript, ein unbekannter Abschnitt, ein Pfad aus dem Buch heraus, eine fremde Dateiart oder eine Adresse mit fremdem Schema wird zum Hinweis: Die Stelle fehlt, die Seite entsteht trotzdem, der Grund steht in `site-status.json` und auf stderr. Je Plugin gelten Höchstzahlen: 10 Arten, 200 Register-Einträge, 12 Kacheln, 5 Blöcke je Abschnitt, 12 Zeilen je Block, 10 eigene Seiten, 30 Downloads. Ist ein eingeschaltetes Plugin noch nicht eingespielt oder fehlerhaft, sagt der Bau das als Hinweis.
+
+**Zwei Bücher, ein Plugin:** Die Pfade enthalten den Buch-Slug (`<buch>`). Jedes Buch behält damit eigene Seiten, Register-Einträge und Downloads; gleiche Slugs in zwei Büchern überschreiben sich nicht, und Register wie Menü nennen das Buch.
+
+**Wer beisteuert:** nur eingeschaltete (`ghostwriter.yml` → `plugins.<name>`), eingespielte (`.ghostwriter/plugins/<name>/`) und gültige Plugins mit Art `site`. Programm und Daten liest der Seitenbau aus dem Buch; veröffentlicht wird davon nur, was eine Stelle ausdrücklich nennt — `.ghostwriter/` nie.
+
+**Probe:** `guide` 0.5.0 trägt den Hafen-Steckbrief in die Seitenleiste und die GPX-Dateien als Download ein; Register, Kachel und eigene Seite folgen mit den nächsten Plugins.
+
 ## Veröffentlichen an Ziele (#1329)
 
 Das bibliotheksweite Plugin `publish` liefert freigegebene Inhalte an ein oder mehrere Ziele aus. Einschalten in den Bibliothek-Einstellungen, Reiter „Bibliothek“, unter **Plugins der Bibliothek**; das Programm kommt mit dem nächsten Update-Lauf. Danach zeigt die Seite je Ziel eine Karte mit Feldern, Namen des Secrets, Stand, **Probelauf** und **Jetzt veröffentlichen**.
@@ -131,9 +189,38 @@ In `plugin.yml` meldet ein bibliotheksweites Plugin (`level: library`) seine Zie
 Das Plugin `hoerbuch` liest ein Kapitel oder ausgewählte Abschnitte mit der Engine Tontaube vor. Im Buch einschalten, dann unter Actions „Hörbuch mit Tontaube erzeugen“ starten und das Kapitel angeben. Der Lauf arbeitet auf dem Rechner von GitHub, höchstens fünf Stunden je Lauf; reicht das nicht, nimmt ein zweiter Lauf die fertigen Abschnitte wieder auf.
 
 - **Ergebnis:** WAV je Abschnitt, bei einem vollständigen Kapitel auch eine WAV- und eine MP3-Datei, als Anhang einer Veröffentlichung im Buch-Repository. Lesetext und Messwerte liegen unter `exports/hoerbuch/<kapitel>/`. Audio kommt nie ins Repository.
-- **Geprüft wird der Text,** nicht die Aussprache: Anhören bleibt deine Aufgabe.
+- **Aussprache vorab** (Plugin 0.2.0, mit 2.4.0, #653): Der Assistent nennt Namen, Orte und Begriffe des Kapitels ohne bestätigte Sprechweise. Du legst sie einmal fest; sie stehen in `exports/hoerbuch/aussprache.yml` und gelten für das ganze Buch.
+- **Stimmen je Figur** (Plugin 0.3.0): Auf Wunsch spricht wörtliche Rede mit der Stimme der Figur. Die Zuordnung steht in `exports/hoerbuch/stimmen.yml`. Zugeordnet wird nur, was der Text ausdrücklich zuschreibt („sagte Moira“); sonst spricht der Erzähler, und der Lauf meldet die Stelle.
+- **Freigabe je Kapitel:** Nach dem Anhören gibst du das Kapitel frei. Ändern sich Text, Aussprache oder Stimme, gilt die Freigabe als veraltet.
+- **Geprüft wird der Text,** nicht wie er klingt: Anhören bleibt deine Aufgabe.
 - **Lizenz:** Das Sprachmodell TontaubeV1.1-Turbo ist nicht Open Source. Nicht gewerbliche Nutzung ist frei; gewerbliche Nutzung ist frei bis 200.000 EUR Umsatz im Jahr und verlangt den Hinweis „Powered by TontaubeV1“, darüber braucht es eine Lizenz des Anbieters. Viele Plattformen verlangen die Kennzeichnung als KI-Stimme. Einzelheiten: [Lizenz und Quellen](https://github.com/ploeffler/ghostwriter-plugins/blob/main/plugins/hoerbuch/README.md).
 - Läufe in einem privaten Repository zählen auf das Minuten-Kontingent von GitHub Actions.
+
+### Anderer Sprachdienst: ElevenLabs (#653)
+
+Vorgabe bleibt die Engine auf dem Rechner von GitHub, ohne Kosten je Aufruf. Wahlweise spricht ElevenLabs über deinen eigenen Schlüssel; der Dienst rechnet je Zeichen ab. Lege dazu im Buch-Repository das Secret `ELEVENLABS_API_KEY` an und trage die Stimmen-ID des Erzählers in `stimmen.yml` ein.
+
+| Feld beim Start der Action | Bedeutung |
+|---|---|
+| `dienst` | `lokal` (Vorgabe) oder `elevenlabs` |
+| `dialoge` | leer = wie im Buch eingestellt, sonst `true` oder `false` |
+| `neu` | Abschnittsnummern, die neu gesprochen werden sollen, mit Komma getrennt |
+| `kosten_bestaetigt` | Bestätigungsmarke aus dem gezeigten Plan |
+
+1. Der erste Lauf zeigt in der Zusammenfassung Plan, Zeichenzahl und eine **Bestätigungsmarke**. Gesprochen wird nichts.
+2. Erst ein zweiter Lauf mit dieser Marke spricht und kostet Geld. Ändert sich etwas am Plan, gilt die Marke nicht mehr.
+
+Den Preis je 1000 Zeichen trägst du mit Quelle und Datum in `exports/hoerbuch/preise.yml` ein. Fehlt er, nennt der Plan nur die Zeichenzahl; das Plugin schätzt keinen Preis. Eine Kostenobergrenze gibt es nicht. Für die neuen Felder braucht das Buch das Plugin ab Version 0.3.0.
+
+## Film: Paket für animierte Trailer (#523)
+
+Das Plugin `film` (ab 0.2.0) stellt aus gewählten Kapiteln oder Abschnitten ein Produktionspaket für das Programm [claude-make-an-anime](https://github.com/makevoid/claude-make-an-anime) zusammen: Manuskriptauszug, Figurenprofile, Schauplätze, Stilvorgaben, ausdrücklich gewählte Referenzbilder und einen Plan mit geschätzten Aufrufen und Wiederholungsgrenze.
+
+- **Erste Stufe:** Der Export schreibt nur Dateien unter `exports/film/`. Er startet keine Produktion, lädt nichts hoch und ändert das Manuskript nicht. Kosten entstehen erst, wenn du das Paket im Zielprogramm verwendest.
+- **Nichts erfunden:** Fehlende Angaben, etwa Stimmen, Bildanweisungen oder Lizenzen, stehen sichtbar als offen in `docs/FEHLT.md` des Pakets.
+- **Herkunft:** `herkunft.yml` hält Buchstand und Prüfsummen fest. Die Prüfung erkennt damit, ob das Paket noch zum Buch passt.
+
+Voraussetzung ist ein Storyboard im Plugin. Aufruf und Aufbau: [Anleitung im Plugin](https://github.com/ploeffler/ghostwriter-plugins/blob/main/plugins/film/ANLEITUNG.md).
 
 ## Auftrags-Queue (#835)
 
