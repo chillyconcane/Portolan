@@ -4,7 +4,7 @@ project:
   title_short: Pagasitischer Golf
   working_title: Pagasitischer Golf
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Der Pagasitische Golf: Trikeri-Kanal, Kap Kavoulia, Platanias, Pteleos, Amaliapoli, Sourpi, Vathoudi, Milina, Trikeri, Agria und Volos, mit Feuern, Ankerplätzen, Sperrgebiet und Hafenregeln.'
@@ -12,7 +12,7 @@ project:
   target_audience: ''
   book_type: ''
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
