@@ -1,10 +1,10 @@
 format: 1
 plugins:
   guide:
-    version: 0.4.0
-    tag: guide-v0.4.0
-    commit: 1576e8e361fe302e252e7feae57efb1f6386680b
-    sha256: 88f8788a4ecc57341f2052bcb291bcbf9ac72c6b26c3e62389811b8b628b6da2
+    version: 0.5.0
+    tag: guide-v0.5.0
+    commit: aa6355d956c9ab66e1d695a26a6157805a5c8c75
+    sha256: 742c6efc44cd77b24b342e0cc66b717154ce48526664cb24cea94515d42133a6
 repository: ploeffler/ghostwriter-plugins
 channel: release
-updated_at: '2026-12-29T14:41:01Z'
+updated_at: '2027-01-02T13:21:10Z'
