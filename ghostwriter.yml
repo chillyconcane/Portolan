@@ -4,7 +4,7 @@ project:
   title_short: Menorca
   working_title: Menorca
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Menorca: Kapitel 1 – Ciutadella; Kapitel 2 – Die Nordküste und Fornells; Kapitel 3 – Addaia und Cap de Favàritx; Kapitel 4 – Maó (Mahón); Kapitel 5 – Die Südküste. Der Band begleitet die Planung und.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn auf den Balearen selbst planen und verantworten, auch mit Überfahrt vom spanischen Festland. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
