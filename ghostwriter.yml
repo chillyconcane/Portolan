@@ -4,7 +4,7 @@ project:
   title_short: Samos, Ikaria und Fourni
   working_title: Samos, Ikaria und Fourni
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Samos, Ikaria und Fourni: Vathy, Pythagorio, die Samos-Straße, Karlovasi, Marathokampos, Evdilos, Agios Kirykos und die Häfen von Fourni, mit Feuern, Ankerplätzen und Regeln.'
@@ -12,7 +12,7 @@ project:
   target_audience: ''
   book_type: ''
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
