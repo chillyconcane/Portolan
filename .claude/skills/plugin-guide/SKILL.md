@@ -1,9 +1,9 @@
 ---
 name: plugin-guide
-description: "Führer-Bücher als Einheiten planen, mit Steckbrief, Ortsangaben, Seekarten-Koordinaten, GPX, Übersichtskarten und Geocoding-Vorschlägen. (GhostWriter-Plugin „Guide“ 0.4.0). Startet bei Befehl Guide (GD)."
+description: "Führer-Bücher als Einheiten planen, mit Steckbrief, Ortsangaben, Seekarten-Koordinaten, GPX, Übersichtskarten und Geocoding-Vorschlägen. (GhostWriter-Plugin „Guide“ 0.5.0). Startet bei Befehl Guide (GD)."
 ---
-<!-- python scripts/plugins.py wrappers; sha256: 18d6f0489f59d65ce2b88bc8f97892c212e5a52856a69d726ebbf27697c048a6 -->
-# Plugin „Guide“ 0.4.0
+<!-- python scripts/plugins.py wrappers; sha256: 931aee66e488c47c00bd6240a292620596518309bf13119ac5271d3db8d7a0da -->
+# Plugin „Guide“ 0.5.0
 
 Programm: `.ghostwriter/plugins/guide/` · Daten: `plugins/guide/` · Einstellungen: `ghostwriter.yml` → `plugins.guide`
 
