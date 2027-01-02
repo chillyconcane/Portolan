@@ -26,12 +26,14 @@ NGA, Sailing Directions (Enroute), Pub. 132, Eastern Mediterranean, 16. Auflage 
 
 **Initialisierung 15.12.2026:** Abschnitt neu gefasst; Titel ohne Verwaltungsbegriff. Belege: NECCA, Verwaltungseinheiten der Schutzgebiete, Abruf 04.12.2026 (`src-necca-contact-20261204`). Zonierung und Ankerregeln in Laganas ohne amtliche Karte; Nachlauf. Keine Freigabe.
 
+**Nachlauf 13.12.2026:** NECCA führt die Verwaltungseinheit mit Sitz auf Zakynthos. Die frühere Parkverwaltung nennt als Grundlage ihrer Eingliederung den Beschluss vom 14.02.2022 (FEK 800/B/23.02.2022) und kennzeichnet ihre Website ausdrücklich als Archiv. Belege: src-necca-zakynthos-ionian-unit und src-zakynthos-park-archiv, Abruf 13.12.2026. Aktuelle räumliche Abgrenzung und saisonale Regeln für Einfahrt und Ankern bleiben zu prüfen.
+
 **Q8.2 24.12.2026:** NECCA-Seite erreichbar, Parkseite nmp-zak.org gesperrt; Zonen A bis C nur aus Revierseiten und der Naturschutzorganisation Archelon, Wortlaut und Karte nicht belegt. Text mit Kennzeichnung nach Revierangaben; Befund b-001 (12-15) entschieden.
 
 ## Manuskript
 
 ### Laganas und der Meeresnationalpark
 
-Die Bucht von Laganas und Teile der Küste von Zakynthos gehören zum Meeresnationalpark Zakynthos. Er wird von einer eigenen Verwaltungseinheit der griechischen Naturschutzbehörde NECCA für Zakynthos und den Ainos auf Kefalonia betreut.
+Die Bucht von Laganas und Teile der Küste von Zakynthos gehören zum Meeresnationalpark Zakynthos. Er wird von einer eigenen Verwaltungseinheit der griechischen Naturschutzbehörde NECCA für Zakynthos und den Ainos auf Kefalonia betreut. Die Website der früheren Parkverwaltung wird seit ihrer Eingliederung in NECCA nur noch als Archiv geführt.
 
 Nach übereinstimmenden Revierangaben (keine amtliche Quelle) ist die Bucht in drei Zonen geteilt: In Zone A darf man nicht einlaufen; in Zone B gelten 6 kn, Ankern und Festmachen sind verboten; in Zone C gelten 6 kn, Ankern ist erlaubt. Der amtliche Wortlaut und die Zonenkarte sind nicht belegt (Stand 12/2026). Vor einem Aufenthalt in Laganas sind die aktuelle Zonierung und die Regeln bei der Parkverwaltung zu erfragen. Dass ein Platz frei ist und der Anker hält, bedeutet hier nicht, dass man liegen darf.
