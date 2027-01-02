@@ -103,7 +103,9 @@ entries:
   at: '2026-12-23T11:25:58+00:00'
   by: chat
   commit: 8bfbe1b651805ee5b273c565b578e4bb302c672d
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: writing
   id: sec-04-01-betonnung
   action: granted
@@ -152,21 +154,24 @@ entries:
   at: '2026-12-25T14:10:00+00:00'
   by: chat
   commit: 8a950a013f616f6bb0c34dcb718b3506ddbe541b
-  note: 'Für den Ausbau aus Quellenaussagen (A18.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+  note: Für den Ausbau aus Quellenaussagen (A18.3, Koordinator-Auftrag 25.12.2026)
+    wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.
 - kind: section
   action: revoked
   id: sec-03-01-gezeiten
   at: '2026-12-25T14:10:00+00:00'
   by: chat
   commit: 8a950a013f616f6bb0c34dcb718b3506ddbe541b
-  note: 'Für den Ausbau aus Quellenaussagen (A18.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+  note: Für den Ausbau aus Quellenaussagen (A18.3, Koordinator-Auftrag 25.12.2026)
+    wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.
 - kind: chapter
   action: revoked
   id: ch-01-zum-gebrauch-des-buchs
   at: '2026-12-25T14:10:00+00:00'
   by: chat
   commit: 8a950a013f616f6bb0c34dcb718b3506ddbe541b
-  note: 'Für den Ausbau aus Quellenaussagen (A18.3, Koordinator-Auftrag 25.12.2026) wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.'
+  note: Für den Ausbau aus Quellenaussagen (A18.3, Koordinator-Auftrag 25.12.2026)
+    wieder geöffnet; nicht wieder geschlossen, Lektorate laufen neu.
 - kind: writing
   id: sec-01-04-wofuer-das-buch-nicht-reicht
   action: granted
@@ -425,39 +430,54 @@ entries:
   at: '2026-12-25T18:00:00+00:00'
   by: chat
   commit: 4773916a6901192993800f8e3a3c81dd44ff7bce
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-02-wind-um-sardinien
   action: granted
   at: '2026-12-25T18:00:00+00:00'
   by: chat
   commit: 4773916a6901192993800f8e3a3c81dd44ff7bce
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-03-stroemung-und-seegang
   action: granted
   at: '2026-12-25T18:00:00+00:00'
   by: chat
   commit: 4773916a6901192993800f8e3a3c81dd44ff7bce
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-04-betonnung-karten-wetterberichte-und-funk
   action: granted
   at: '2026-12-25T18:00:00+00:00'
   by: chat
   commit: 4773916a6901192993800f8e3a3c81dd44ff7bce
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-05-formalitaeten-in-italien
   action: granted
   at: '2026-12-25T18:00:00+00:00'
   by: chat
   commit: 4773916a6901192993800f8e3a3c81dd44ff7bce
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-06-sperr-und-schutzgebiete
   action: granted
   at: '2026-12-25T18:00:00+00:00'
   by: chat
   commit: 4773916a6901192993800f8e3a3c81dd44ff7bce
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
+authority:
+  pull_request: 4126
+  review_id: 6585725669
