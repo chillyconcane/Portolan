@@ -4,7 +4,7 @@ project:
   title_short: Riviera di Ponente – Ventimiglia bis Savona
   working_title: Riviera di Ponente – Ventimiglia bis Savona
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Riviera di Ponente von der französischen Grenze über Sanremo, Imperia, Alassio und Finale Ligure bis Vado und Savona.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der Riviera, in der Toskana oder um Elba selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
