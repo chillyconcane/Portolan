@@ -4,7 +4,7 @@ project:
   title_short: "Alanya bis İskenderun"          # Kurztitel für Badge, Listen und Auflagen-Namen
   working_title: "Alanya bis İskenderun"
   subtitle: ""
-  author: "Peter Löffler"
+  author: Peter Löffler
   language: "de"
   translations_planned: []   # geplante Übersetzungen als Sprachcodes, z. B. [en, fr]; nur Angabe, Umsetzung #75
   description_short: 'Die Küste von Side bis İskenderun: Side, Alanya, Gazipaşa, Anamur, Aydıncık, Taşucu, Kızkalesi, Mersin, Karataş, Yumurtalık, İskenderun und Arsuz, mit Feuern, Ankerplätzen und Hafenregeln.'
