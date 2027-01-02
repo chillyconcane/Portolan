@@ -5,56 +5,72 @@ entries:
   at: '2026-12-04T21:36:40+00:00'
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-01-02-motril-und-sacratif
   action: granted
   at: '2026-12-04T21:36:40+00:00'
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-02-01-ueberblick
   action: granted
   at: '2026-12-04T21:36:40+00:00'
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-02-02-almerimar-und-die-flache-kueste
   action: granted
   at: '2026-12-04T21:36:40+00:00'
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-03-01-ueberblick
   action: granted
   at: '2026-12-04T21:36:40+00:00'
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-03-02-almeria-hafen-und-quellenfehler
   action: granted
   at: '2026-12-04T21:36:40+00:00'
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-04-01-ueberblick
   action: granted
   at: '2026-12-04T21:36:40+00:00'
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: writing
   id: sec-04-02-meeresschutz-und-fischereigebiet
   action: granted
   at: '2026-12-04T21:36:40+00:00'
   by: chillyconcane
   commit: 8b9050f8b3adcc1c98d93093b06fa4d46f26e31c
-  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts- oder Textfreigabe.'
+  note: 'Expliziter Nutzerauftrag: abschnitte selbständig nach quelle erstellen. Verifizierter
+    Repository-Eigentümer chillyconcane (ID351102904); Schreibfreigabe, keine Abschnitts-
+    oder Textfreigabe.'
 - kind: section
   id: sec-01-01-ueberblick
   action: granted
@@ -117,28 +133,36 @@ entries:
   at: '2026-12-25T14:28:16+00:00'
   by: chat
   commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-02-adra-und-almerimar
   action: granted
   at: '2026-12-25T14:28:16+00:00'
   by: chat
   commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-03-almeria
   action: granted
   at: '2026-12-25T14:28:16+00:00'
   by: chat
   commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: chapter
   id: ch-04-isla-de-alboran
   action: granted
   at: '2026-12-25T14:28:16+00:00'
   by: chat
   commit: aa4bc360eca630a66c1d39ce31d763614135ff9c
-  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit, Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine offene Rückfrage.'
+  note: 'Automatisches Schließen nach Peters Regel vom 23.12.2026: Struktur mit Ausführlichkeit,
+    Sprache, Schlusskorrektur bestanden, Faktenpunkte im INITIAL-Issue erledigt, keine
+    offene Rückfrage.'
 - kind: matter
   id: mat-vorwort
   action: granted
@@ -146,3 +170,6 @@ entries:
   by: chat
   commit: 4ffc26ebfa98bb2434ae178c891c33a19df49144
   note: content_sha256=f065174fe55b86911fe08d258ef0e3d36a94d855b77839bca55cd95322b3c5c1
+authority:
+  pull_request: 4421
+  review_id: 6585746499
