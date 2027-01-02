@@ -4,7 +4,7 @@ project:
   title_short: Straße von Messina und Nordostküste
   working_title: Straße von Messina und Nordostküste
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Straße von Messina und die Nordostküste Siziliens von Capo Scaletta bis Capo d''Orlando: Meerenge, Messina, Milazzo und der Golf von Patti.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
