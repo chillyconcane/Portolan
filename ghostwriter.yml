@@ -4,7 +4,7 @@ project:
   title_short: Westküste – Oristano bis Capo Caccia
   working_title: Westküste – Oristano bis Capo Caccia
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Westküste Sardiniens von Capo Pecora bis Capo Caccia: Golf von Oristano, Mal di Ventre, Bosa, Alghero und Fertilia, Porto Conte und Meeresschutzgebiet Capo Caccia – Isola Piana.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn rund um Sardinien oder im La-Maddalena-Archipel selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
