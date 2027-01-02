@@ -4,7 +4,7 @@ project:
   title_short: Costa del Azahar und Ebrodelta
   working_title: Costa del Azahar und Ebrodelta
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Costa del Azahar und Ebrodelta: Kapitel 1 – Oropesa und Benicàssim; Kapitel 2 – Peníscola und Vinaròs; Kapitel 3 – Ebrodelta und Sant Carles de la Ràpita; Kapitel 4 – Von L''Ampolla bis Cap de Salou..'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der spanischen Mittelmeerküste zwischen Cabo de Palos und der französischen Grenze selbst planen und verantworten, auch als Überführung entlang der Küste. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
