@@ -4,7 +4,7 @@ project:
   title_short: Nördliche Sporaden
   working_title: Nördliche Sporaden
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Die Nördlichen Sporaden: Skiathos, Skopelos mit Glossa und Agnontas, Alonnisos mit Patitiri, Peristera, Kyra Panagia, Gioura, Piperi, Psathoura und Skantzoura, mit Straßen, Feuern, Ankerplätzen und Parkregeln.'
@@ -12,7 +12,7 @@ project:
   target_audience: ''
   book_type: ''
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
