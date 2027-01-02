@@ -2,12 +2,12 @@
   "format": 1,
   "repo": "chillyconcane/Portolan",
   "program": {
-    "version": "2.3.0",
+    "version": "2.4.0",
     "upstream": "ploeffler/GhostWriter:main",
-    "ui_version": "2.3.0",
-    "ui_commit": "a0a546435fec2ea41bd15542789390436e384271",
-    "skills_version": "2.3.0",
-    "last_update": "2026-12-30T13:19:15Z",
+    "ui_version": "2.4.0",
+    "ui_commit": "8e91b52fd23637e2a094a4dcaef426ca9457070f",
+    "skills_version": "2.4.0",
+    "last_update": "2027-01-02T12:45:40Z",
     "skipped_workflows": []
   },
   "secret_names": [
@@ -130,8 +130,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-30T13:19:27Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T12:45:53Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "jobs": {
@@ -238,7 +238,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:05:30Z",
+      "updated_at": "2027-01-02T12:46:11Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -330,8 +330,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-30T13:19:54Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T12:46:21Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-aegypten-und-levante",
@@ -432,7 +432,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:05:44Z",
+      "updated_at": "2027-01-02T12:46:38Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -534,7 +534,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:05:59Z",
+      "updated_at": "2027-01-02T12:46:55Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -636,7 +636,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:06:13Z",
+      "updated_at": "2027-01-02T12:47:12Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -738,7 +738,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:06:27Z",
+      "updated_at": "2027-01-02T12:47:28Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -837,7 +837,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:06:41Z",
+      "updated_at": "2027-01-02T12:47:45Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -959,8 +959,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-30T13:21:32Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T12:47:58Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-balearen",
@@ -1068,7 +1068,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:06:59Z",
+      "updated_at": "2027-01-02T12:48:17Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -1167,7 +1167,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:07:15Z",
+      "updated_at": "2027-01-02T12:48:35Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -1266,7 +1266,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:07:30Z",
+      "updated_at": "2027-01-02T12:48:55Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -1375,7 +1375,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:07:47Z",
+      "updated_at": "2027-01-02T12:49:14Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -1474,7 +1474,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:08:02Z",
+      "updated_at": "2027-01-02T12:49:33Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -1573,7 +1573,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:08:18Z",
+      "updated_at": "2027-01-02T12:49:53Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -1672,7 +1672,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:08:34Z",
+      "updated_at": "2027-01-02T12:50:14Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -1771,7 +1771,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:08:50Z",
+      "updated_at": "2027-01-02T12:50:32Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -1893,8 +1893,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-30T13:24:19Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T12:50:45Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-costa-del-sol",
@@ -2002,7 +2002,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:09:06Z",
+      "updated_at": "2027-01-02T12:51:02Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -2121,7 +2121,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:09:22Z",
+      "updated_at": "2027-01-02T12:51:22Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -2230,7 +2230,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:09:38Z",
+      "updated_at": "2027-01-02T12:51:41Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -2339,7 +2339,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:09:54Z",
+      "updated_at": "2027-01-02T12:52:02Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -2441,8 +2441,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T20:16:03Z",
-      "last_commit": "Übersichtsdatei aktualisiert",
+      "updated_at": "2027-01-02T12:52:13Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-cote-d-azur",
@@ -2570,7 +2570,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:10:11Z",
+      "updated_at": "2027-01-02T12:52:31Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -2672,7 +2672,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:10:28Z",
+      "updated_at": "2027-01-02T12:52:52Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -2821,8 +2821,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:26:39Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T12:53:02Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ionisches-meer",
@@ -2943,7 +2943,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:10:44Z",
+      "updated_at": "2027-01-02T12:53:23Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3075,7 +3075,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:10:59Z",
+      "updated_at": "2027-01-02T12:53:41Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3187,7 +3187,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:11:14Z",
+      "updated_at": "2027-01-02T12:53:59Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3299,7 +3299,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:11:28Z",
+      "updated_at": "2027-01-02T12:54:17Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3401,7 +3401,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:11:42Z",
+      "updated_at": "2027-01-02T12:54:35Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3503,7 +3503,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:11:57Z",
+      "updated_at": "2027-01-02T12:54:53Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3622,7 +3622,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:12:13Z",
+      "updated_at": "2027-01-02T12:55:11Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3731,7 +3731,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:12:29Z",
+      "updated_at": "2027-01-02T12:55:32Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3830,7 +3830,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:12:45Z",
+      "updated_at": "2027-01-02T12:55:52Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -3939,7 +3939,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:13:01Z",
+      "updated_at": "2027-01-02T12:56:12Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -4048,7 +4048,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:13:16Z",
+      "updated_at": "2027-01-02T12:56:32Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -4157,7 +4157,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:13:32Z",
+      "updated_at": "2027-01-02T12:56:54Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -4266,8 +4266,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:30:48Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T12:57:07Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-korsika",
@@ -4385,7 +4385,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:13:49Z",
+      "updated_at": "2027-01-02T12:57:28Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -4504,7 +4504,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:14:06Z",
+      "updated_at": "2027-01-02T12:57:48Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -4613,7 +4613,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:14:21Z",
+      "updated_at": "2027-01-02T12:58:11Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -4732,8 +4732,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:32:01Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T12:58:23Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-ligurien-und-toskana",
@@ -4841,7 +4841,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:14:38Z",
+      "updated_at": "2027-01-02T12:58:43Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -4940,7 +4940,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:14:54Z",
+      "updated_at": "2027-01-02T12:59:04Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5039,7 +5039,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:15:10Z",
+      "updated_at": "2027-01-02T12:59:24Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5148,7 +5148,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:15:26Z",
+      "updated_at": "2027-01-02T12:59:44Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5237,7 +5237,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:15:42Z",
+      "updated_at": "2027-01-02T13:00:06Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5316,7 +5316,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:15:56Z",
+      "updated_at": "2027-01-02T13:00:24Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5428,8 +5428,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-31T16:43:11+01:00",
-      "last_commit": "Merge pull request #4716 from chillyconcane/claude/cover-4121",
+      "updated_at": "2027-01-02T13:00:36Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-lykien-und-zypern",
@@ -5507,7 +5507,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:16:12Z",
+      "updated_at": "2027-01-02T13:00:53Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5586,7 +5586,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:16:26Z",
+      "updated_at": "2027-01-02T13:01:11Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5665,7 +5665,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:16:40Z",
+      "updated_at": "2027-01-02T13:01:31Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5757,8 +5757,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-30T13:35:23Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:01:41Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marmarameer",
@@ -5819,7 +5819,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:16:55Z",
+      "updated_at": "2027-01-02T13:01:58Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5911,7 +5911,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:17:07Z",
+      "updated_at": "2027-01-02T13:02:15Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -5993,7 +5993,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:17:20Z",
+      "updated_at": "2027-01-02T13:02:36Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6065,7 +6065,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:17:32Z",
+      "updated_at": "2027-01-02T13:02:52Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6174,8 +6174,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:36:37Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:03:01Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-marokko-und-algerien",
@@ -6283,7 +6283,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:17:47Z",
+      "updated_at": "2027-01-02T13:03:21Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6392,7 +6392,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:18:03Z",
+      "updated_at": "2027-01-02T13:03:41Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6501,7 +6501,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:18:19Z",
+      "updated_at": "2027-01-02T13:04:01Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6610,7 +6610,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:18:36Z",
+      "updated_at": "2027-01-02T13:04:20Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6719,7 +6719,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:18:52Z",
+      "updated_at": "2027-01-02T13:04:40Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6838,7 +6838,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:19:09Z",
+      "updated_at": "2027-01-02T13:05:02Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -6967,7 +6967,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:19:25Z",
+      "updated_at": "2027-01-02T13:05:29Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -7096,8 +7096,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:39:12Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:05:44Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-nordaegaeis",
@@ -7215,7 +7215,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:19:42Z",
+      "updated_at": "2027-01-02T13:06:05Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -7334,7 +7334,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:19:58Z",
+      "updated_at": "2027-01-02T13:06:31Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -7453,7 +7453,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:20:16Z",
+      "updated_at": "2027-01-02T13:06:52Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -7572,7 +7572,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:20:32Z",
+      "updated_at": "2027-01-02T13:07:13Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -7701,7 +7701,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:20:48Z",
+      "updated_at": "2027-01-02T13:07:35Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -7820,7 +7820,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:21:05Z",
+      "updated_at": "2027-01-02T13:07:56Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -7939,7 +7939,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:21:22Z",
+      "updated_at": "2027-01-02T13:08:17Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -8058,7 +8058,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:21:39Z",
+      "updated_at": "2027-01-02T13:08:39Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -8167,7 +8167,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:21:55Z",
+      "updated_at": "2027-01-02T13:08:59Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -8276,7 +8276,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:22:12Z",
+      "updated_at": "2027-01-02T13:09:19Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -8385,7 +8385,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:22:28Z",
+      "updated_at": "2027-01-02T13:09:40Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -8494,8 +8494,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:43:12Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:09:52Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-provence-und-golfe-du-lion",
@@ -8603,7 +8603,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:22:46Z",
+      "updated_at": "2027-01-02T13:10:13Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -8712,7 +8712,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:23:02Z",
+      "updated_at": "2027-01-02T13:10:35Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -8841,7 +8841,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:23:20Z",
+      "updated_at": "2027-01-02T13:10:55Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -8950,7 +8950,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:23:36Z",
+      "updated_at": "2027-01-02T13:11:19Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -9069,8 +9069,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:44:47Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:11:31Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-rund-um-athen",
@@ -9188,7 +9188,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:23:54Z",
+      "updated_at": "2027-01-02T13:11:52Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -9297,7 +9297,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:24:11Z",
+      "updated_at": "2027-01-02T13:12:13Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -9416,7 +9416,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:24:28Z",
+      "updated_at": "2027-01-02T13:12:35Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -9525,7 +9525,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:24:44Z",
+      "updated_at": "2027-01-02T13:12:56Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -9634,7 +9634,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:25:00Z",
+      "updated_at": "2027-01-02T13:13:15Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -9743,7 +9743,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:25:17Z",
+      "updated_at": "2027-01-02T13:13:34Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -9852,7 +9852,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:25:32Z",
+      "updated_at": "2027-01-02T13:13:54Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -9981,8 +9981,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:47:24Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:14:05Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sardinien",
@@ -10090,7 +10090,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:25:50Z",
+      "updated_at": "2027-01-02T13:14:25Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -10179,7 +10179,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:26:06Z",
+      "updated_at": "2027-01-02T13:14:45Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -10298,7 +10298,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:26:22Z",
+      "updated_at": "2027-01-02T13:15:05Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -10407,7 +10407,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:26:37Z",
+      "updated_at": "2027-01-02T13:15:25Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -10546,8 +10546,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:48:58Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:15:37Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-sizilien-und-malta",
@@ -10635,7 +10635,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:26:54Z",
+      "updated_at": "2027-01-02T13:15:58Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -10734,7 +10734,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:27:10Z",
+      "updated_at": "2027-01-02T13:16:18Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -10823,7 +10823,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:27:26Z",
+      "updated_at": "2027-01-02T13:16:38Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -10932,7 +10932,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:27:42Z",
+      "updated_at": "2027-01-02T13:16:59Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11071,7 +11071,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:27:58Z",
+      "updated_at": "2027-01-02T13:17:19Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11160,7 +11160,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:28:13Z",
+      "updated_at": "2027-01-02T13:17:39Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11249,7 +11249,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:28:29Z",
+      "updated_at": "2027-01-02T13:17:59Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11348,7 +11348,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:28:44Z",
+      "updated_at": "2027-01-02T13:18:20Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11457,7 +11457,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:29:00Z",
+      "updated_at": "2027-01-02T13:18:40Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11556,7 +11556,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:29:16Z",
+      "updated_at": "2027-01-02T13:19:00Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11665,7 +11665,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:29:32Z",
+      "updated_at": "2027-01-02T13:19:19Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11784,7 +11784,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:29:47Z",
+      "updated_at": "2027-01-02T13:19:39Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11883,7 +11883,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:30:02Z",
+      "updated_at": "2027-01-02T13:19:58Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -11992,7 +11992,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:30:21Z",
+      "updated_at": "2027-01-02T13:20:18Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -12111,8 +12111,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:54:02Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:20:30Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-spaniens-ostkueste",
@@ -12230,8 +12230,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T13:54:13Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:20:42Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-suedaegaeis",
@@ -12339,7 +12339,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:30:38Z",
+      "updated_at": "2027-01-02T13:21:14Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -12448,7 +12448,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:30:54Z",
+      "updated_at": "2027-01-02T13:21:35Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -12557,7 +12557,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:31:10Z",
+      "updated_at": "2027-01-02T13:21:57Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -12656,7 +12656,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:31:26Z",
+      "updated_at": "2027-01-02T13:22:17Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -12765,7 +12765,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:31:43Z",
+      "updated_at": "2027-01-02T13:22:38Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -12874,7 +12874,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:31:59Z",
+      "updated_at": "2027-01-02T13:22:59Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -12983,7 +12983,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:32:16Z",
+      "updated_at": "2027-01-02T13:23:21Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13082,7 +13082,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:32:33Z",
+      "updated_at": "2027-01-02T13:23:42Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13191,7 +13191,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:32:49Z",
+      "updated_at": "2027-01-02T13:24:03Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13290,7 +13290,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:33:06Z",
+      "updated_at": "2027-01-02T13:24:24Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13392,7 +13392,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:33:23Z",
+      "updated_at": "2027-01-02T13:24:42Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13474,7 +13474,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:33:36Z",
+      "updated_at": "2027-01-02T13:24:58Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13576,7 +13576,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:33:48Z",
+      "updated_at": "2027-01-02T13:25:14Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13658,7 +13658,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:33:59Z",
+      "updated_at": "2027-01-02T13:25:30Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13760,7 +13760,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:34:12Z",
+      "updated_at": "2027-01-02T13:25:46Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -13872,8 +13872,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-30T13:59:15Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:25:55Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tuerkische-aegaeis",
@@ -13974,7 +13974,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:34:25Z",
+      "updated_at": "2027-01-02T13:26:11Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -14066,7 +14066,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:34:39Z",
+      "updated_at": "2027-01-02T13:26:28Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -14158,7 +14158,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:34:53Z",
+      "updated_at": "2027-01-02T13:26:45Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -14260,7 +14260,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:35:06Z",
+      "updated_at": "2027-01-02T13:27:02Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -14382,8 +14382,8 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2026-12-30T14:00:29Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:27:11Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tunesien-und-libyen",
@@ -14494,7 +14494,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:35:19Z",
+      "updated_at": "2027-01-02T13:27:29Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -14596,7 +14596,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:35:32Z",
+      "updated_at": "2027-01-02T13:27:46Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -14688,7 +14688,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:35:45Z",
+      "updated_at": "2027-01-02T13:28:03Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -14790,7 +14790,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:35:58Z",
+      "updated_at": "2027-01-02T13:28:21Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -14892,7 +14892,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:36:13Z",
+      "updated_at": "2027-01-02T13:28:39Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -15004,7 +15004,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:36:27Z",
+      "updated_at": "2027-01-02T13:28:58Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -15106,7 +15106,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:36:41Z",
+      "updated_at": "2027-01-02T13:29:17Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -15245,8 +15245,8 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2026-12-30T14:02:38Z",
-      "last_commit": "GhostWriter aktualisiert auf 2.3.0 (776af0d)",
+      "updated_at": "2027-01-02T13:29:26Z",
+      "last_commit": "GhostWriter aktualisiert auf 2.4.0 (a198cc1)",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-tyrrhenisches-meer",
@@ -15347,7 +15347,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:36:55Z",
+      "updated_at": "2027-01-02T13:29:48Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -15439,7 +15439,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:37:08Z",
+      "updated_at": "2027-01-02T13:30:07Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -15561,7 +15561,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:37:24Z",
+      "updated_at": "2027-01-02T13:30:30Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -15683,7 +15683,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:37:38Z",
+      "updated_at": "2027-01-02T13:30:51Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -15805,7 +15805,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:37:55Z",
+      "updated_at": "2027-01-02T13:31:12Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -15954,7 +15954,7 @@
         "claude": 0,
         "other": 0
       },
-      "updated_at": "2027-01-01T14:38:09Z",
+      "updated_at": "2027-01-02T13:31:31Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -16153,8 +16153,8 @@
         "claude": 0,
         "other": 1
       },
-      "updated_at": "2027-01-02T06:13:15+01:00",
-      "last_commit": "Merge pull request #4718 from chillyconcane/ghostwriter/buch/test-golf-von-triest-slowenien-und-westistrien",
+      "updated_at": "2027-01-02T13:31:58Z",
+      "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
       "series": "ser-revier-adria",
@@ -16275,7 +16275,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:38:48Z",
+      "updated_at": "2027-01-02T13:32:15Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -16407,7 +16407,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:39:08Z",
+      "updated_at": "2027-01-02T13:32:39Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -16529,7 +16529,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:39:25Z",
+      "updated_at": "2027-01-02T13:33:00Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -16701,7 +16701,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:39:41Z",
+      "updated_at": "2027-01-02T13:33:24Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -16833,7 +16833,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:39:56Z",
+      "updated_at": "2027-01-02T13:33:45Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
@@ -16935,7 +16935,7 @@
         "goals": {}
       },
       "pending": 0,
-      "updated_at": "2027-01-01T14:40:11Z",
+      "updated_at": "2027-01-02T13:34:05Z",
       "last_commit": "GhostWriter-Plugins aktualisiert",
       "editions": [],
       "last_edition": null,
