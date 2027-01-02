@@ -4,7 +4,7 @@ project:
   title_short: Pantelleria und die Pelagischen Inseln
   working_title: Pantelleria und die Pelagischen Inseln
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Pantelleria und die Pelagischen Inseln: Kapitel 1 – Die Straße von Sizilien; Kapitel 2 – Pantelleria; Kapitel 3 – Lampedusa und Linosa. Der Band begleitet die Planung und Durchführung eines Törns mit.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn rund um Sizilien, zu den Liparischen Inseln oder nach Malta selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
