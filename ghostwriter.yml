@@ -4,7 +4,7 @@ project:
   title_short: Cap Corse und Bastia
   working_title: Cap Corse und Bastia
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Das Cap Corse und Bastia: Nonza, Centuri, Giraglia, die Rade de Sainte-Marie, Macinaggio, die Schutzinseln am Kap und die drei Häfen von Bastia, mit Feuern, Ankerplätzen, Untiefen und den Regeln in der Hafenzufahrt.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn rund um Korsika oder durch die Straße von Bonifacio selbst planen und verantworten. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
