@@ -22,6 +22,7 @@ Nur die zur aktuellen Aufgabe passende Datei laden.
 - [Kurzbefehle „Speichern“ und „Zusammenführen“ (#569)](kurzbefehle-speichern-und-zusammenfuhren.md)
 - [Programmfehler melden und Anforderungen einordnen (#330, #569)](programmfehler-melden-und-anforderungen-einordnen.md)
 - [Manuskript-Editor der eigenen Web-App](manuskript-editor-der-eigenen-web-app.md)
+- [Aufträge an markierter Stelle (#1051, #1969)](auftrage-an-markierter-stelle.md)
 - [Gespräch und Manuskriptarbeit (#315)](gesprach-und-manuskriptarbeit.md)
 - [Beratungsmodus (verbindlich, #1353)](beratungsmodus.md)
 - [Standabgleich (verbindlich, #179)](standabgleich.md)
