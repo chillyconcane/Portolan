@@ -4,7 +4,7 @@ project:
   title_short: Cabo de Gata bis Cabo de Palos
   working_title: Cabo de Gata bis Cabo de Palos
   subtitle: ''
-  author: ''
+  author: Peter Löffler
   language: de
   translations_planned: []
   description_short: 'Cabo de Gata bis Cabo de Palos: Kapitel 1 – Cabo de Gata und San José; Kapitel 2 – Carboneras und Garrucha; Kapitel 3 – Águilas; Kapitel 4 – Mazarrón; Kapitel 5 – Cartagena; Kapitel 6 – Von Cartagena.'
@@ -12,7 +12,7 @@ project:
   target_audience: 'Skipper, die einen Törn an der spanischen Südküste oder die Passage durch die Straße von Gibraltar selbst planen und verantworten, auch als Überführung zwischen Atlantik und Mittelmeer. Vorausgesetzt wird das Wissen eines Segelscheins: Grundbegriffe der Navigation, Seezeichen und Seemannschaft werden nicht erklärt.'
   book_type: Fachbuch
   status: concept
-  current_edition: 0
+  current_edition: 1
 ai_settings:
   hallucination_policy: strict
   source_policy: required
